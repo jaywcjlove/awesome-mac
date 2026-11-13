@@ -328,6 +328,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Revu](https://revu.cards/) - Local-first spaced repetition app with FSRS scheduling and Anki import. [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]
 * [Saber](https://saber.adil.hanney.org/) - Cross platform stylus and text notetaking app. Supports image and pdf imports, can sync. [![][APP]](https://apps.apple.com/us/app/saber/id1671523739?platform=mac) [![][OSS]](https://github.com/adil192/saber)
 * [SideNotes](https://www.apptorium.com/sidenotes) - Quick notes on the screen side with Markdown support.
+* [Spake](https://spake.app/) - Voice-note app that records your screen as you speak, transcribes on-device, and saves each note as a folder of Markdown, audio, video and recognized screen text. ![][NAT]
 * [Standard Notes](https://standardnotes.com/) - An end-to-end encrypted notes app for digitalists and professionals. [![][OSS]](https://github.com/standardnotes/app) ![][FREE] [![][AL]](https://github.com/jonhadfield/awesome-standard-notes#readme)
 * [Stik](https://github.com/0xMassi/stik_app) - Quick-capture markdown notes app with hotkeys and AI semantic search. [![][OSS]](https://github.com/0xMassi/stik_app) ![][FREE]
 * [QOwnNotes](https://www.qownnotes.org/) - Open-source notepad with markdown support and todo list manager. [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
