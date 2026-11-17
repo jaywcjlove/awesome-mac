@@ -242,6 +242,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Office
 
+* [Eddocu](https://eddocu.com) - Edit PDF, Word and PowerPoint files in one app; imports Keynote, Pages and LaTeX projects, works offline. ![][FREE] [![][APP]](https://apps.apple.com/app/id6770074455?platform=mac)
 * [Kantor](https://kantor.paparanai.id) - Native office suite (Sheets, Docs, Slides) that opens and saves Excel, Word and PowerPoint files. [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - Build stunning presentations. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - Free, open-source office software used and tested daily by a large community. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
