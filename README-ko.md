@@ -905,6 +905,7 @@ Awesome Mac
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - 다양한 오디오와 비디오 포맷을 지원하는 미디어 플레이어.
 * [Spotifly](https://github.com/ralph/Spotifly) - 빠른 재생 제어에 초점을 맞춘 가벼운 Spotify 플레이어. [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [Spotify](https://www.spotify.com/) - 수백만 곡의 노래를 즐길 수 있는 디지털 음악 서비스. ![][FREE]
+* [VocalStack Desktop](https://vocalstack.com/vocalstack-desktop-app/) - 모든 앱에서 받아쓰기, 통화 실시간 전사, 앱이나 동영상 위에 떠 있는 자막을 제공하며 100개 이상의 언어로 번역합니다. ![][NAT]
 
 ### 비디오
 

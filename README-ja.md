@@ -1234,6 +1234,7 @@ Awesome Mac
 * [Tiny Player](https://www.catnapgames.com/tiny-player-for-mac/) - 名前の通り、小さなプレイヤー。 ![][FREE]
 * [Tuneful](https://www.tuneful.dev) - メニューバーやミニプレーヤーからSpotifyとApple Musicを操作するツール。 [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
 * [VLC](http://www.videolan.org/index.html) - 多くの音声・動画・ストリーミング形式を再生できるオープンソースプレーヤー。 [![][OSS] ![][FREE]](https://github.com/videolan/vlc)
+* [VocalStack Desktop](https://vocalstack.com/vocalstack-desktop-app/) - あらゆるアプリへの音声入力、通話のライブ文字起こし、アプリや動画に重ねて表示するフローティング字幕を、100以上の言語への翻訳付きで提供。 ![][NAT]
 * [VOX Player](https://vox.rocks/mac-music-player) - MacとiPhone用の高精細オーディオプレイヤー。音楽がもっと良く聴こえる！ ![][FREE]
 * [VidCrop](https://apps.apple.com/app/VidCrop/6752624705?platform=mac) - 複数のフォーマットと正確なトリミングをサポートするシンプルなビデオクロップツール。
 * [XLD](http://tmkk.undo.jp/xld/index_e.html) - さまざまな「ロスレス」オーディオファイルをデコード、変換、再生するツール。 [![][OSS] ![][FREE]](https://code.google.com/archive/p/xld/source)
