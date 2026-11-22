@@ -162,6 +162,7 @@ A curated list of useful command line apps
 
 * [ack](https://beyondgrep.com) - A tool like grep, optimized for programmers. ![][FREE]
 * [Airlift](https://github.com/TheAcharya/Airlift) - Upload & Merge Data with Attachments to Airtable. [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
+* [airplay-screen](https://github.com/drumandbytes/airplay-screen) - Start and stop AirPlay screen mirroring from the command line, with the menu bar hidden. [![][OSS]](https://github.com/drumandbytes/airplay-screen) ![][FREE]
 * [archey-osx](http://obihann.github.io/archey-osx/) - An archey script for OS X. [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - Easily record terminal sessions and replay them in a terminal as well as in a web browser. [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - Replace `cd` with intelligent autojump. [![][OSS]](https://github.com/wting/autojump) ![][FREE]

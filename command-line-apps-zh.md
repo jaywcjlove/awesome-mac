@@ -162,6 +162,7 @@
 
 ## Other
 
+* [airplay-screen](https://github.com/drumandbytes/airplay-screen) - 在命令行中启动和停止 AirPlay 屏幕镜像，无需显示菜单栏。 [![][OSS]](https://github.com/drumandbytes/airplay-screen) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - 告别又臭又长的路径名，一键直达任何目录。 [![][OSS]](https://github.com/wting/autojump) ![][FREE]
 * [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Autotouch AI B2B 销售互动平台的命令行工具，支持通过 Homebrew 安装，用于检索和管理潜在客户、企业信息与触达流程。 [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - 一个社区的 bash 的框架。![][OSS] ![][FREE]

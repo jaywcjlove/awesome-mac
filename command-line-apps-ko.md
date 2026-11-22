@@ -162,6 +162,7 @@
 
 ## 기타
 
+* [airplay-screen](https://github.com/drumandbytes/airplay-screen) - 명령줄에서 AirPlay 화면 미러링을 시작하고 중지. 메뉴 막대를 숨긴 상태에서도 사용 가능. [![][OSS]](https://github.com/drumandbytes/airplay-screen) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - 길고 복잡한 경로 대신 한 번의 점프로 이동하는 도구. [![][OSS]](https://github.com/wting/autojump) ![][FREE]
 * [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Homebrew로 설치할 수 있는 Autotouch AI B2B 세일즈 인게이지먼트 플랫폼용 CLI 도구로, 리드·기업 검색 및 아웃리치 워크플로를 터미널에서 관리합니다. [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - 커뮤니티 기반의 bash 프레임워크.![][OSS] ![][FREE]
