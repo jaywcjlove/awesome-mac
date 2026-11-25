@@ -985,6 +985,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Godmode Bot](https://usegodmode.com) - Coworker de IA que transforma sua assinatura do Claude em agentes persistentes que fazem trabalho no computador em seus próprios navegadores, com os seus logins.
 * [GroAsk](https://groask.com) - Lançador na barra de menu que envia o texto selecionado para assistentes de IA e agentes CLI.
 * [Grux](https://gruxai.com) - Assistente na barra de menu que lê sua janela ativa e acessa e-mail, calendário, notas e arquivos locais, usando sua própria chave de API ou um modelo local. [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
+* [Hedgehog](https://askhedgehog.com) - Agente de IA para desktop que roda no seu plano do Claude, guarda uma memória para cada projeto e deixa um chat iniciar e conduzir os outros.
 * [Holler](https://fermium.ltd.uk/apps/holler/) - Notificações grandes e sonoras para agentes de IA: um sinal sonoro, uma mensagem falada e texto grande na tela, por meio de um servidor MCP local ou API HTTP. [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [RecurseChat](https://recurse.chat) - App de chat com IA local-first e fluxos de trabalho personalizáveis.
 * [Relay](https://github.com/ahmetcankacar54/relay) - Alterne o app do Claude entre contas, mantenha o histórico do Claude Code em todas elas e veja os limites de 5 horas e semanais de cada conta. [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
