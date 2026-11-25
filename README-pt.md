@@ -2197,6 +2197,7 @@ Se você encontrar sites que oferecem software pirateado ou cracks, por favor, p
 
 * [Applite](https://aerolite.dev/applite) - Interface gráfica amigável para Homebrew Casks. Instale, atualize e desinstale apps com um único clique. ![][FREE] [![][OSS]](https://github.com/milanvarady/Applite)
 * [Brasseur](https://brasseur.0xdba.dev/) - App de código aberto para a barra de menus que mantém apps e pacotes do Homebrew sempre atualizados e só atualiza os que estão em uso depois que você termina de usá-los. ![][FREE] [![][OSS]](https://github.com/dorianbayart/brasseur) ![][NAT]
+* [CaskHub](https://caskhub.app) - Loja de apps de código aberto para explorar, instalar e atualizar casks do Homebrew. ![][FREE] [![][OSS]](https://github.com/alielsokary/CaskHub) ![][NAT]
 * [Cork](https://corkmac.app) - Uma interface gráfica do Homebrew intuitiva e completa, escrita em SwiftUI, que oferece suporte a todos os recursos do Homebrew. [![][OSS]](https://github.com/buresdv/cork)
 * [Homebrew](https://brew.sh/) - O gerenciador de pacotes que faltava para macOS. ![][FREE] [![][OSS]](https://github.com/Homebrew/brew/)
 * [MacPorts](https://www.macports.org/) - Gerenciador de pacotes para instalar e manter software de código aberto. ![][FREE] [![][OSS]](https://github.com/macports/)
