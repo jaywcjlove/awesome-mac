@@ -1274,6 +1274,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
   * [LibreWolf](https://librewolf.net) - Um fork do Firefox, focado em privacidade, segurança e liberdade. [![Open-Source Software][OSS Icon]](https://gitlab.com/librewolf-community) ![Freeware][Freeware Icon]
 * [Helium](https://helium.computer/) - Navegador baseado em Chromium com foco em privacidade e bloqueio de anúncios integrado. [![Open-Source Software][OSS Icon]](https://github.com/imputnet/helium) ![Freeware][Freeware Icon]
 * [Lilo](https://getlilo.app/) - Navegador nativo com WebKit, espaços no estilo Arc, extensões do Chrome, abas de terminal na barra lateral e um servidor MCP integrado para agentes de IA. [![Open-Source Software][OSS Icon]](https://github.com/Alexays/Lilo) ![Freeware][Freeware Icon]
+* [Lun](https://lunbrowser.com/) - Navegador WebKit pequeno e silencioso, com abas na barra lateral, espaços, Split View, extensões do Chrome e importação do Arc. [![Open-Source Software][OSS Icon]](https://github.com/petterblaasmo/lun) ![Freeware][Freeware Icon]
 * [Microsoft Edge](https://www.microsoft.com/edge) - Microsoft Edge, baseado em Chromium, mas desenvolvido pela MS ![Freeware][Freeware Icon]
 * [Min](https://minbrowser.org/) - Navegador rápido e minimalista que protege sua privacidade. [![Open-Source Software][OSS Icon]](https://github.com/minbrowser/min) ![Freeware][Freeware Icon]
 * [Opera](https://www.opera.com) - Navegue mais rápido e sem distrações, com bloqueio de anúncios e navegação privada. ![Freeware][Freeware Icon]
