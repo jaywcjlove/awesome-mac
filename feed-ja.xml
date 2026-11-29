@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:16:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:26:58 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Not Boring Notch</title>
+      <link>https://github.com/AllenReder/not-boring-notch</link>
+      <guid isPermaLink="false">5e416b5957dd280d3e08c8380044f9879522c59c:Not Boring Notch</guid>
+      <pubDate>Sun, 29 Nov 2026 05:26:58 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Not Boring Notch
+Description: コーディングエージェント（Claude Code、Codex、pi、OpenCode）の状態、同期歌詞付きの音楽、ファイルシェルフ、アプリランチャーをまとめたノッチアプリ。
+Open Source: https://github.com/AllenReder/not-boring-notch
+Commit: Add Not Boring Notch to Menu Bar Tools (#5181)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e416b5957dd280d3e08c8380044f9879522c59c</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Not Boring Notch<br/>Description: コーディングエージェント（Claude Code、Codex、pi、OpenCode）の状態、同期歌詞付きの音楽、ファイルシェルフ、アプリランチャーをまとめたノッチアプリ。<br/>Open Source: https://github.com/AllenReder/not-boring-notch<br/>Commit: Add Not Boring Notch to Menu Bar Tools (#5181)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e416b5957dd280d3e08c8380044f9879522c59c]]></content:encoded>
+    </item>
     <item>
       <title>Rapid-MLX</title>
       <link>https://rapidmlx.com/</link>
@@ -722,20 +736,6 @@ Open Source: https://github.com/jryang2026-code/MenuBarHome
 Commit: Add MenuBarHome to Menu Bar Tools (#4932)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fc7085a7c923db2e4f7f4b289f527f6d55b08fb</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: MenuBarHome<br/>Description: メニューバーから Xiaomi Mi Home と Home Assistant の機器を操作でき、キーボード検索と音声コマンドに対応（旧称 MenuBarMijia）。<br/>Open Source: https://github.com/jryang2026-code/MenuBarHome<br/>Commit: Add MenuBarHome to Menu Bar Tools (#4932)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fc7085a7c923db2e4f7f4b289f527f6d55b08fb]]></content:encoded>
-    </item>
-    <item>
-      <title>PowerLock</title>
-      <link>https://github.com/pandengyao/PowerLock</link>
-      <guid isPermaLink="false">a8e4f261464ed42c736946a05bb8aad3fef9eb9e:PowerLock</guid>
-      <pubDate>Mon, 23 Nov 2026 15:49:34 GMT</pubDate>
-      <category>ユーティリティ / システム関連ツール</category>
-      <description>Category: ユーティリティ / システム関連ツール
-App: PowerLock
-Description: 電源接続中は自動ロックせず、ふたを閉じても動作を続け、バッテリーに切り替わると通常のスリープに戻すツール。
-Open Source: https://github.com/pandengyao/PowerLock
-Commit: Add PowerLock to System Related Tools (#4930)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a8e4f261464ed42c736946a05bb8aad3fef9eb9e</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / システム関連ツール<br/>App: PowerLock<br/>Description: 電源接続中は自動ロックせず、ふたを閉じても動作を続け、バッテリーに切り替わると通常のスリープに戻すツール。<br/>Open Source: https://github.com/pandengyao/PowerLock<br/>Commit: Add PowerLock to System Related Tools (#4930)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a8e4f261464ed42c736946a05bb8aad3fef9eb9e]]></content:encoded>
     </item>
   </channel>
 </rss>
