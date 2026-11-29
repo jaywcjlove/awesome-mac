@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 28 Nov 2026 06:53:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:50:07 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Lun</title>
+      <link>https://lunbrowser.com/</link>
+      <guid isPermaLink="false">08e8967ace2dfbb39daf016707d23f6c72794a7a:Lun</guid>
+      <pubDate>Sun, 29 Nov 2026 01:50:07 GMT</pubDate>
+      <category>Browsers</category>
+      <description>Category: Browsers
+App: Lun
+Description: Small, quiet WebKit browser with tabs down the side, spaces, Split View, Chrome extensions and Arc import.
+Website: https://lunbrowser.com/
+Open Source: https://github.com/petterblaasmo/lun
+Commit: Add Lun to Browsers (#5203)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08e8967ace2dfbb39daf016707d23f6c72794a7a</description>
+      <content:encoded><![CDATA[Category: Browsers<br/>App: Lun<br/>Description: Small, quiet WebKit browser with tabs down the side, spaces, Split View, Chrome extensions and Arc import.<br/>Website: https://lunbrowser.com/<br/>Open Source: https://github.com/petterblaasmo/lun<br/>Commit: Add Lun to Browsers (#5203)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08e8967ace2dfbb39daf016707d23f6c72794a7a]]></content:encoded>
+    </item>
     <item>
       <title>Shotbox</title>
       <link>https://box.gatheon.com</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/sercanatalik/hop-remote-launcher
 Commit: Add Hop to Remote Login Software (#4915)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cfc84c253e001e1da51760b12e22c882e347422b</description>
       <content:encoded><![CDATA[Category: Remote Login Software<br/>App: Hop<br/>Description: Tiny menu-bar launcher for remote Macs, Tailscale discovery, Screen Sharing, and SSH.<br/>Website: https://sercanatalik.github.io/hop-remote-launcher/<br/>Open Source: https://github.com/sercanatalik/hop-remote-launcher<br/>Commit: Add Hop to Remote Login Software (#4915)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cfc84c253e001e1da51760b12e22c882e347422b]]></content:encoded>
-    </item>
-    <item>
-      <title>ContextRing</title>
-      <link>https://github.com/vladsboev-web/ContextRing</link>
-      <guid isPermaLink="false">4b9bb3a5c39b9cb2955af3ef5d5fd624c5c5ff42:ContextRing</guid>
-      <pubDate>Mon, 23 Nov 2026 05:20:09 GMT</pubDate>
-      <category>Developer Tools / Developer Utilities</category>
-      <description>Category: Developer Tools / Developer Utilities
-App: ContextRing
-Description: Native macOS floating context ring and menu bar token monitor for Google Antigravity 2.0, with local context breakdown and 24h/7d stats.
-Open Source: https://github.com/vladsboev-web/ContextRing
-Commit: Add ContextRing to Developer Utilities (EN/ZH/JA/KO) (#4913)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4b9bb3a5c39b9cb2955af3ef5d5fd624c5c5ff42</description>
-      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: ContextRing<br/>Description: Native macOS floating context ring and menu bar token monitor for Google Antigravity 2.0, with local context breakdown and 24h/7d stats.<br/>Open Source: https://github.com/vladsboev-web/ContextRing<br/>Commit: Add ContextRing to Developer Utilities (EN/ZH/JA/KO) (#4913)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4b9bb3a5c39b9cb2955af3ef5d5fd624c5c5ff42]]></content:encoded>
     </item>
   </channel>
 </rss>
