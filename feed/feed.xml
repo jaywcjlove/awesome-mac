@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:19:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:34:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Filewise</title>
+      <link>https://filewise.gatheon.com</link>
+      <guid isPermaLink="false">12b01f56c70d7c8dd342dce8170415f2b8340fad:Filewise</guid>
+      <pubDate>Sun, 29 Nov 2026 02:34:46 GMT</pubDate>
+      <category>Utilities / Finder Tools</category>
+      <description>Category: Utilities / Finder Tools
+App: Filewise
+Description: File manager that reads file contents on-device and suggests readable names and folders, with a preview table before any change and full undo.
+Website: https://filewise.gatheon.com
+Open Source: https://github.com/depthsky2016/filewise
+Commit: Add Filewise to Finder Tools (#5163)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/12b01f56c70d7c8dd342dce8170415f2b8340fad</description>
+      <content:encoded><![CDATA[Category: Utilities / Finder Tools<br/>App: Filewise<br/>Description: File manager that reads file contents on-device and suggests readable names and folders, with a preview table before any change and full undo.<br/>Website: https://filewise.gatheon.com<br/>Open Source: https://github.com/depthsky2016/filewise<br/>Commit: Add Filewise to Finder Tools (#5163)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/12b01f56c70d7c8dd342dce8170415f2b8340fad]]></content:encoded>
+    </item>
     <item>
       <title>KuroCat</title>
       <link>https://kurocat.org/en/</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/ahmetcankacar54/relay
 Commit: Add Relay to AI Tools (#4917)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d7a0bfd07b36d5c42668e73157cd63964d5138d8</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: Relay<br/>Description: Switch the Claude app between accounts, keep Claude Code history on all of them, and see every account’s 5-hour and weekly limits.<br/>Open Source: https://github.com/ahmetcankacar54/relay<br/>Commit: Add Relay to AI Tools (#4917)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d7a0bfd07b36d5c42668e73157cd63964d5138d8]]></content:encoded>
-    </item>
-    <item>
-      <title>Tally</title>
-      <link>https://tally-site.vercel.app</link>
-      <guid isPermaLink="false">5ba3a01222a5bab6d8bb5636cf7b742339f0630c:Tally</guid>
-      <pubDate>Mon, 23 Nov 2026 09:27:15 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Tally
-Description: Open-source menu bar app that shows usage limits, reset times, pace and spend for Claude Code, Codex, Cursor, Grok and OpenCode, plus a Wrapped-style recap of your AI coding.
-Website: https://tally-site.vercel.app
-Open Source: https://github.com/PratikRai0101/tally
-Commit: Add Tally to AI Tools (#4916)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5ba3a01222a5bab6d8bb5636cf7b742339f0630c</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Tally<br/>Description: Open-source menu bar app that shows usage limits, reset times, pace and spend for Claude Code, Codex, Cursor, Grok and OpenCode, plus a Wrapped-style recap of your AI coding.<br/>Website: https://tally-site.vercel.app<br/>Open Source: https://github.com/PratikRai0101/tally<br/>Commit: Add Tally to AI Tools (#4916)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5ba3a01222a5bab6d8bb5636cf7b742339f0630c]]></content:encoded>
     </item>
   </channel>
 </rss>
