@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:08:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:13:48 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>YummyOrange</title>
+      <link>https://yummyorange.com</link>
+      <guid isPermaLink="false">d15e40cf3dffdf89c21b91c3bb66c6bac43a421c:YummyOrange</guid>
+      <pubDate>Sun, 29 Nov 2026 05:13:48 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: YummyOrange
+Description: 메뉴 막대 파일 휠: 파일을 드래그하는 중에 Shift, Command 또는 Option을 누르고 꽃잎에 놓으면 형식 변환, PDF 텍스트 편집, 압축, 자르기, YouTube·Instagram 링크에서 동영상 저장을 할 수 있습니다.
+Website: https://yummyorange.com
+Open Source: https://github.com/furqan4545/yummyorange
+Commit: Add YummyOrange to Menu Bar Tools (#5174)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: YummyOrange<br/>Description: 메뉴 막대 파일 휠: 파일을 드래그하는 중에 Shift, Command 또는 Option을 누르고 꽃잎에 놓으면 형식 변환, PDF 텍스트 편집, 압축, 자르기, YouTube·Instagram 링크에서 동영상 저장을 할 수 있습니다.<br/>Website: https://yummyorange.com<br/>Open Source: https://github.com/furqan4545/yummyorange<br/>Commit: Add YummyOrange to Menu Bar Tools (#5174)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c]]></content:encoded>
+    </item>
     <item>
       <title>Devtop</title>
       <link>https://github.com/islandboymv/devtop</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/huangy7/lokii
 Commit: Add Lokii to Finder Tools (#4922)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d702ee188e9ee2153153ecf31d5f6e2b5844aff3</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: Lokii<br/>Description: Everything과 같은 빠른 검색 경험을 제공하는 Rust 및 AppKit 기반의 초고속 macOS 네이티브 파일 검색 도구.<br/>Website: https://lokii.huangy.top<br/>Open Source: https://github.com/huangy7/lokii<br/>Commit: Add Lokii to Finder Tools (#4922)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d702ee188e9ee2153153ecf31d5f6e2b5844aff3]]></content:encoded>
-    </item>
-    <item>
-      <title>Relay</title>
-      <link>https://github.com/ahmetcankacar54/relay</link>
-      <guid isPermaLink="false">d7a0bfd07b36d5c42668e73157cd63964d5138d8:Relay</guid>
-      <pubDate>Mon, 23 Nov 2026 09:51:12 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: Relay
-Description: Claude 앱을 여러 계정 간에 전환하고, 모든 계정에서 Claude Code 기록을 유지하며, 각 계정의 5시간·주간 한도를 표시.
-Open Source: https://github.com/ahmetcankacar54/relay
-Commit: Add Relay to AI Tools (#4917)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d7a0bfd07b36d5c42668e73157cd63964d5138d8</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: Relay<br/>Description: Claude 앱을 여러 계정 간에 전환하고, 모든 계정에서 Claude Code 기록을 유지하며, 각 계정의 5시간·주간 한도를 표시.<br/>Open Source: https://github.com/ahmetcankacar54/relay<br/>Commit: Add Relay to AI Tools (#4917)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d7a0bfd07b36d5c42668e73157cd63964d5138d8]]></content:encoded>
     </item>
   </channel>
 </rss>

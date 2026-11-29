@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:50:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:13:48 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>YummyOrange</title>
+      <link>https://yummyorange.com</link>
+      <guid isPermaLink="false">d15e40cf3dffdf89c21b91c3bb66c6bac43a421c:YummyOrange</guid>
+      <pubDate>Sun, 29 Nov 2026 05:13:48 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: YummyOrange
+Description: Roda de arquivos na barra de menus: arraste arquivos, toque em Shift, Command ou Option e solte numa pétala para converter, editar o texto de PDFs, comprimir, cortar ou salvar vídeos de links do YouTube e do Instagram.
+Website: https://yummyorange.com
+Open Source: https://github.com/furqan4545/yummyorange
+Commit: Add YummyOrange to Menu Bar Tools (#5174)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: YummyOrange<br/>Description: Roda de arquivos na barra de menus: arraste arquivos, toque em Shift, Command ou Option e solte numa pétala para converter, editar o texto de PDFs, comprimir, cortar ou salvar vídeos de links do YouTube e do Instagram.<br/>Website: https://yummyorange.com<br/>Open Source: https://github.com/furqan4545/yummyorange<br/>Commit: Add YummyOrange to Menu Bar Tools (#5174)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c]]></content:encoded>
+    </item>
     <item>
       <title>Lun</title>
       <link>https://lunbrowser.com/</link>
@@ -724,21 +739,6 @@ Open Source: https://github.com/iamarunbrahma/purr
 Commit: Add Purr to Voice-to-Text (#4647)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed4ba7d8226a6affa3c3e0d85afce8fbdd768514</description>
       <content:encoded><![CDATA[Category: Voz para Texto<br/>App: Purr<br/>Description: App de ditado no dispositivo e de código aberto que digita em qualquer app com Parakeet ou Whisper, além de notas de reunião com identificação de quem falou e resumos.<br/>Website: https://purr.arunbrahma.com<br/>Open Source: https://github.com/iamarunbrahma/purr<br/>Commit: Add Purr to Voice-to-Text (#4647)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed4ba7d8226a6affa3c3e0d85afce8fbdd768514]]></content:encoded>
-    </item>
-    <item>
-      <title>neatly</title>
-      <link>https://alpozaydin.github.io/neatly/</link>
-      <guid isPermaLink="false">2add6e1ca5f560f457ec571bc16a1dbe3a8ad7c1:neatly</guid>
-      <pubDate>Mon, 16 Nov 2026 00:38:22 GMT</pubDate>
-      <category>Utilitários / Ferramentas de Organização de Arquivos</category>
-      <description>Category: Utilitários / Ferramentas de Organização de Arquivos
-App: neatly
-Description: Renomeador de arquivos com IA que nomeia downloads, capturas de tela e fotos pelo conteúdo, no próprio dispositivo com Apple Intelligence.
-Website: https://alpozaydin.github.io/neatly/
-Open Source: https://github.com/alpozaydin/neatly
-Commit: Add neatly to File Organization Tools (#4658)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2add6e1ca5f560f457ec571bc16a1dbe3a8ad7c1</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Organização de Arquivos<br/>App: neatly<br/>Description: Renomeador de arquivos com IA que nomeia downloads, capturas de tela e fotos pelo conteúdo, no próprio dispositivo com Apple Intelligence.<br/>Website: https://alpozaydin.github.io/neatly/<br/>Open Source: https://github.com/alpozaydin/neatly<br/>Commit: Add neatly to File Organization Tools (#4658)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2add6e1ca5f560f457ec571bc16a1dbe3a8ad7c1]]></content:encoded>
     </item>
   </channel>
 </rss>
