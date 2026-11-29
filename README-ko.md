@@ -468,7 +468,7 @@ Awesome Mac
 * [Medio](https://github.com/nuance-dev/medio) - 네이티브 경량 텍스트 diff 도구. [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/nuance-dev/medio)
 * [mirroir-mcp](https://mirroir.dev) - iPhone 미러링으로 AI 에이전트가 실제 iPhone을 보고 탭, 스와이프, 입력할 수 있게 하는 오픈 소스 MCP 서버 겸 CLI. [![Open-Source Software][OSS Icon]](https://github.com/jfarcand/mirroir-mcp) ![Freeware][Freeware Icon]
 * [MJML](https://mjmlio.github.io/mjml-app/) - 반응형 이메일 제작 도구. [![OSS][OSS Icon]](https://github.com/mjmlio/mjml) ![Freeware][Freeware Icon]
-* [Mofis](https://mofcloud.com/mofis) - AWS, Azure, Google Cloud, Alibaba Cloud, Tencent Cloud, Huawei Cloud 청구서를 한곳에서 보여 주고 AI 에이전트가 줄일 비용을 제안하는 데스크톱 앱. 청구 데이터는 Mac에만 저장됩니다. 1인 무료.
+* [Mofis](https://mofcloud.com/) - AWS, Azure, Google Cloud, Alibaba Cloud, Tencent Cloud, Huawei Cloud 청구서를 한곳에서 보여 주고 AI 에이전트가 줄일 비용을 제안하는 데스크톱 앱. 청구 데이터는 Mac에만 저장됩니다. 1인 무료.
 * [NameQuick](https://namequick.app) - AI 기반 파일 이름 변경 도구.
 * [PaintCode](https://www.paintcodeapp.com/) - 코드를 생성하는 벡터 드로잉 앱.
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - Claude Code 세션을 탐색하고 diff를 확인하며 명령을 다시 실행하는 보조 도구. [![Open-Source Software][OSS Icon]](https://github.com/LeonardoCardoso/Poirot) ![Freeware][Freeware Icon]
