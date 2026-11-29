@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:19:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:34:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Filewise</title>
+      <link>https://filewise.gatheon.com</link>
+      <guid isPermaLink="false">12b01f56c70d7c8dd342dce8170415f2b8340fad:Filewise</guid>
+      <pubDate>Sun, 29 Nov 2026 02:34:46 GMT</pubDate>
+      <category>유틸리티 / 파일 정리 도구</category>
+      <description>Category: 유틸리티 / 파일 정리 도구
+App: Filewise
+Description: 파일 내용을 기기 안에서 읽고 알아보기 쉬운 이름과 폴더를 제안하는 파일 관리자. 변경 전에 대조표로 확인하고 되돌릴 수 있습니다.
+Website: https://filewise.gatheon.com
+Open Source: https://github.com/depthsky2016/filewise
+Commit: Add Filewise to Finder Tools (#5163)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/12b01f56c70d7c8dd342dce8170415f2b8340fad</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: Filewise<br/>Description: 파일 내용을 기기 안에서 읽고 알아보기 쉬운 이름과 폴더를 제안하는 파일 관리자. 변경 전에 대조표로 확인하고 되돌릴 수 있습니다.<br/>Website: https://filewise.gatheon.com<br/>Open Source: https://github.com/depthsky2016/filewise<br/>Commit: Add Filewise to Finder Tools (#5163)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/12b01f56c70d7c8dd342dce8170415f2b8340fad]]></content:encoded>
+    </item>
     <item>
       <title>KuroCat</title>
       <link>https://kurocat.org/ko/</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/PratikRai0101/tally
 Commit: Add Tally to AI Tools (#4916)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5ba3a01222a5bab6d8bb5636cf7b742339f0630c</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: Tally<br/>Description: Claude Code, Codex, Cursor, Grok, OpenCode의 사용 한도, 초기화 시간, 사용 속도와 비용을 보여 주고 AI 코딩을 Wrapped 스타일로 돌아볼 수 있는 오픈 소스 메뉴 막대 앱.<br/>Website: https://tally-site.vercel.app<br/>Open Source: https://github.com/PratikRai0101/tally<br/>Commit: Add Tally to AI Tools (#4916)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5ba3a01222a5bab6d8bb5636cf7b742339f0630c]]></content:encoded>
-    </item>
-    <item>
-      <title>Hop</title>
-      <link>https://sercanatalik.github.io/hop-remote-launcher/</link>
-      <guid isPermaLink="false">cfc84c253e001e1da51760b12e22c882e347422b:Hop</guid>
-      <pubDate>Mon, 23 Nov 2026 06:36:46 GMT</pubDate>
-      <category>원격 로그인 소프트웨어</category>
-      <description>Category: 원격 로그인 소프트웨어
-App: Hop
-Description: 원격 Mac, Tailscale 검색, 화면 공유 및 SSH를 위한 메뉴 막대 런처.
-Website: https://sercanatalik.github.io/hop-remote-launcher/
-Open Source: https://github.com/sercanatalik/hop-remote-launcher
-Commit: Add Hop to Remote Login Software (#4915)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cfc84c253e001e1da51760b12e22c882e347422b</description>
-      <content:encoded><![CDATA[Category: 원격 로그인 소프트웨어<br/>App: Hop<br/>Description: 원격 Mac, Tailscale 검색, 화면 공유 및 SSH를 위한 메뉴 막대 런처.<br/>Website: https://sercanatalik.github.io/hop-remote-launcher/<br/>Open Source: https://github.com/sercanatalik/hop-remote-launcher<br/>Commit: Add Hop to Remote Login Software (#4915)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cfc84c253e001e1da51760b12e22c882e347422b]]></content:encoded>
     </item>
   </channel>
 </rss>
