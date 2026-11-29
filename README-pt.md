@@ -829,6 +829,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Caplo](https://github.com/icloudza/caplo) - Gravador e editor de tela com movimentos automáticos de câmera, efeitos de cursor, canvas e legendas.
 * [Capso](https://github.com/lzhgus/Capso) - Ferramenta de captura de tela e gravação de código aberto, com anotações, OCR e sobreposição de webcam. [![Open-Source Software][OSS Icon]](https://github.com/lzhgus/Capso) ![Freeware][Freeware Icon]
 * [Gifox](https://gifox.app) - Gravação e compartilhamento de GIFs.
+* [Grip](https://bestboy.dev/grip) - Gravador e editor de tela de código aberto que dá zoom onde você clica, suaviza o cursor e gera legendas da sua voz no dispositivo. [![Open-Source Software][OSS Icon]](https://github.com/bestboystudio/grip) ![Freeware][Freeware Icon]
 * [Kap](https://getkap.co/) - Gravador de tela de código aberto construído com tecnologias web. [![Open-Source Software][OSS Icon]](https://github.com/wulkano/kap) ![Freeware][Freeware Icon]
 * [KeyCastr](https://github.com/keycastr/keycastr) - KeyCastr, um visualizador de teclas de código aberto. [![Open-Source Software][OSS Icon]](https://github.com/keycastr/keycastr) ![Freeware][Freeware Icon]
 * [Kyapchar](https://github.com/vishaltelangre/Kyapchar) - Gravador simples de áudio da tela e do microfone para Mac. [![Open-Source Software][OSS Icon]](https://github.com/vishaltelangre/Kyapchar) ![Freeware][Freeware Icon]
