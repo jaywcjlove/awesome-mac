@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:47:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:12:58 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>RamDock</title>
+      <link>https://github.com/simonsruggi/RamDock</link>
+      <guid isPermaLink="false">1775a90ca3d9d55ffda02d3e3f91ac4b9f9e4dfa:RamDock</guid>
+      <pubDate>Sun, 29 Nov 2026 17:12:58 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: RamDock
+Description: 부하에 따라 색이 바뀌는 가벼운 메뉴 바 RAM·CPU 모니터. 프로세스 목록에서 자원을 많이 쓰는 프로세스를 종료하거나 강제 종료할 수 있음.
+Open Source: https://github.com/simonsruggi/RamDock
+Commit: Add RamDock, point MRRDock to its repository (#3295)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1775a90ca3d9d55ffda02d3e3f91ac4b9f9e4dfa</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: RamDock<br/>Description: 부하에 따라 색이 바뀌는 가벼운 메뉴 바 RAM·CPU 모니터. 프로세스 목록에서 자원을 많이 쓰는 프로세스를 종료하거나 강제 종료할 수 있음.<br/>Open Source: https://github.com/simonsruggi/RamDock<br/>Commit: Add RamDock, point MRRDock to its repository (#3295)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1775a90ca3d9d55ffda02d3e3f91ac4b9f9e4dfa]]></content:encoded>
+    </item>
     <item>
       <title>CapyBar</title>
       <link>https://github.com/stepn1k/CapyBar</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/BitWise-0x/Vaquero
 Commit: Add Vaquero to Other Tools (#4894)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7dcd29ccfe61868867a9f45181a18ebab5019d0</description>
       <content:encoded><![CDATA[Category: 디자인 및 제품 / 기타 도구<br/>App: Vaquero<br/>Description: 몇 장의 사진으로 얼굴을 학습해 폴더에서 그 사람이 나온 모든 사진과 동영상을 완전히 오프라인으로 찾아 주는 앱.<br/>Open Source: https://github.com/BitWise-0x/Vaquero<br/>Commit: Add Vaquero to Other Tools (#4894)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7dcd29ccfe61868867a9f45181a18ebab5019d0]]></content:encoded>
-    </item>
-    <item>
-      <title>MySpotify</title>
-      <link>https://margbug01.github.io/MySpotify/en.html</link>
-      <guid isPermaLink="false">4580323872e499e3d3b67f6fd61c9baf4f9d3984:MySpotify</guid>
-      <pubDate>Tue, 24 Nov 2026 02:38:43 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: MySpotify
-Description: Go(MyGo)로 제작된 가벼운 비공식 네이티브 Spotify 데스크톱 클라이언트. 플로팅 데스크톱 가사, 동기화 가사 보완, 뮤직비디오, 비디오 팟캐스트, 노치 플레이어를 지원합니다.
-Website: https://margbug01.github.io/MySpotify/en.html
-Open Source: https://github.com/margbug01/MySpotify
-Commit: Add MySpotify to Audio and Video (EN/ZH/JA/KO) (#4904)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4580323872e499e3d3b67f6fd61c9baf4f9d3984</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: MySpotify<br/>Description: Go(MyGo)로 제작된 가벼운 비공식 네이티브 Spotify 데스크톱 클라이언트. 플로팅 데스크톱 가사, 동기화 가사 보완, 뮤직비디오, 비디오 팟캐스트, 노치 플레이어를 지원합니다.<br/>Website: https://margbug01.github.io/MySpotify/en.html<br/>Open Source: https://github.com/margbug01/MySpotify<br/>Commit: Add MySpotify to Audio and Video (EN/ZH/JA/KO) (#4904)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4580323872e499e3d3b67f6fd61c9baf4f9d3984]]></content:encoded>
     </item>
   </channel>
 </rss>
