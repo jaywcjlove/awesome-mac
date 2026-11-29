@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:13:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:16:03 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Rapid-MLX</title>
+      <link>https://rapidmlx.com/</link>
+      <guid isPermaLink="false">eabdb2d888ef63509a98fdb137e9c082a005db33:Rapid-MLX</guid>
+      <pubDate>Sun, 29 Nov 2026 05:16:03 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: Rapid-MLX
+Description: Open-source local LLM server and Mac app for Apple Silicon, with OpenAI- and Anthropic-compatible APIs.
+Website: https://rapidmlx.com/
+Open Source: https://github.com/raullenchai/Rapid-MLX
+Commit: Add Rapid-MLX Mac app to AI Tools (#3262)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eabdb2d888ef63509a98fdb137e9c082a005db33</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: Rapid-MLX<br/>Description: Open-source local LLM server and Mac app for Apple Silicon, with OpenAI- and Anthropic-compatible APIs.<br/>Website: https://rapidmlx.com/<br/>Open Source: https://github.com/raullenchai/Rapid-MLX<br/>Commit: Add Rapid-MLX Mac app to AI Tools (#3262)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eabdb2d888ef63509a98fdb137e9c082a005db33]]></content:encoded>
+    </item>
     <item>
       <title>YummyOrange</title>
       <link>https://yummyorange.com</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/pandengyao/PowerLock
 Commit: Add PowerLock to System Related Tools (#4930)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a8e4f261464ed42c736946a05bb8aad3fef9eb9e</description>
       <content:encoded><![CDATA[Category: Utilities / System Related Tools<br/>App: PowerLock<br/>Description: Keeps your Mac unlocked and awake with the lid closed while on AC power, and restores normal sleep on battery.<br/>Open Source: https://github.com/pandengyao/PowerLock<br/>Commit: Add PowerLock to System Related Tools (#4930)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a8e4f261464ed42c736946a05bb8aad3fef9eb9e]]></content:encoded>
-    </item>
-    <item>
-      <title>Breathing Room</title>
-      <link>https://breathing-room.chatic.ai/</link>
-      <guid isPermaLink="false">264b969aac42dd72394356d49542b24bc087aa6c:Breathing Room</guid>
-      <pubDate>Mon, 23 Nov 2026 14:54:01 GMT</pubDate>
-      <category>Utilities / Cleanup and Uninstall</category>
-      <description>Category: Utilities / Cleanup and Uninstall
-App: Breathing Room
-Description: See what is using your Mac&apos;s disk space, group busy apps, and review a measured cleanup plan before anything changes.
-Website: https://breathing-room.chatic.ai/
-Open Source: https://github.com/bucabay/breathing-room-app
-Commit: Add Breathing Room (#4940)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/264b969aac42dd72394356d49542b24bc087aa6c</description>
-      <content:encoded><![CDATA[Category: Utilities / Cleanup and Uninstall<br/>App: Breathing Room<br/>Description: See what is using your Mac&apos;s disk space, group busy apps, and review a measured cleanup plan before anything changes.<br/>Website: https://breathing-room.chatic.ai/<br/>Open Source: https://github.com/bucabay/breathing-room-app<br/>Commit: Add Breathing Room (#4940)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/264b969aac42dd72394356d49542b24bc087aa6c]]></content:encoded>
     </item>
   </channel>
 </rss>
