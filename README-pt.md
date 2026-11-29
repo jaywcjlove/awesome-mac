@@ -495,6 +495,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - App complementar para navegar pelas sessões do Claude Code, revisar diffs e executar comandos novamente. [![Open-Source Software][OSS Icon]](https://github.com/LeonardoCardoso/Poirot) ![Freeware][Freeware Icon]
 * [Muxy](https://github.com/muxy-app/muxy) - GUI nativa de IA para gerenciar sessões de programação com IA e projetos, com painéis divididos, integração com Git e acompanhamento de uso de IA.
 * [PortKiller](https://github.com/productdevbook/port-killer) - Ferramenta para inspecionar portas, gerenciar encaminhamentos e túneis e encerrar processos vinculados. [![Open-Source Software][OSS Icon]](https://github.com/productdevbook/port-killer)
+* [PortPup](https://github.com/xiaokaRepo/PortPup) - Gerenciador de portas nativo e ultraleve na barra de menus que identifica processos e projetos em execução e os encerra com segurança. [![Open-Source Software][OSS Icon]](https://github.com/xiaokaRepo/PortPup) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [PPRows](https://github.com/jkpang/PPRows) - Aplicativo para calcular quantas linhas de código você escreve. ![Freeware][Freeware Icon] [![Open-Source Software][OSS Icon]](https://github.com/jkpang/PPRows)
 * [ProcessSpy](https://process-spy.app/) - Um monitor de processos limpo e poderoso.
 * [PushMate](https://pushmate.app) - Resolve problemas comuns de notificações push no macOS.
