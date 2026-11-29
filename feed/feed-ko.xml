@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:34:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:56:09 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Garnet PDF</title>
+      <link>https://garnetpdf.com/</link>
+      <guid isPermaLink="false">cba476990cd4bf620e63cf16cf459c2b0fed129e:Garnet PDF</guid>
+      <pubDate>Sun, 29 Nov 2026 05:56:09 GMT</pubDate>
+      <category>읽기 및 쓰기 도구 / 기타</category>
+      <description>Category: 읽기 및 쓰기 도구 / 기타
+App: Garnet PDF
+Description: 오프라인으로 작동하는 오픈 소스 PDF 편집기로, PDF의 텍스트와 이미지를 편집하고, 페이지 순서를 바꾸고, 양식을 작성하고, 서명하고, 민감한 정보를 검게 가려 지울 수 있습니다.
+Website: https://garnetpdf.com/
+Open Source: https://github.com/garnetpdf/garnet-pdf
+Commit: Add Garnet PDF (#5195)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cba476990cd4bf620e63cf16cf459c2b0fed129e</description>
+      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 기타<br/>App: Garnet PDF<br/>Description: 오프라인으로 작동하는 오픈 소스 PDF 편집기로, PDF의 텍스트와 이미지를 편집하고, 페이지 순서를 바꾸고, 양식을 작성하고, 서명하고, 민감한 정보를 검게 가려 지울 수 있습니다.<br/>Website: https://garnetpdf.com/<br/>Open Source: https://github.com/garnetpdf/garnet-pdf<br/>Commit: Add Garnet PDF (#5195)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cba476990cd4bf620e63cf16cf459c2b0fed129e]]></content:encoded>
+    </item>
     <item>
       <title>FileCat</title>
       <link>https://github.com/benny-cz/FileCat</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/nace-ai/kapitsa
 Commit: Add Kapitsa to AI Tools (#4358)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/07c64a32a4903e91237de6715eee7e597e6e1539</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: Kapitsa<br/>Description: 네이티브 Metal 커널과 Neural Engine으로 동작하는 Apple 실리콘용 오픈 소스 LLM 추론 엔진으로, OpenAI 및 Anthropic 호환 API와 명령 하나로 시작하는 로컬 코딩 에이전트를 제공합니다.<br/>Open Source: https://github.com/nace-ai/kapitsa<br/>Commit: Add Kapitsa to AI Tools (#4358)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/07c64a32a4903e91237de6715eee7e597e6e1539]]></content:encoded>
-    </item>
-    <item>
-      <title>Clipy (Cross-Platform)</title>
-      <link>https://github.com/JunWeiUp/Clipy</link>
-      <guid isPermaLink="false">0603ac0a2371b166a10f1051f1b44f50a8948c1a:Clipy (Cross-Platform)</guid>
-      <pubDate>Mon, 23 Nov 2026 16:18:48 GMT</pubDate>
-      <category>유틸리티 / 클립보드 도구</category>
-      <description>Category: 유틸리티 / 클립보드 도구
-App: Clipy (Cross-Platform)
-Description: macOS, Windows, Android 간 암호화된 LAN 동기화, 파일 전송, Android 알림 미러링, 스크린샷 및 OCR을 지원하는 로컬 우선 클립보드 관리자.
-Open Source: https://github.com/JunWeiUp/Clipy
-Commit: Add Clipy (Cross-Platform) to Clipboard Tools (#4933)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0603ac0a2371b166a10f1051f1b44f50a8948c1a</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 클립보드 도구<br/>App: Clipy (Cross-Platform)<br/>Description: macOS, Windows, Android 간 암호화된 LAN 동기화, 파일 전송, Android 알림 미러링, 스크린샷 및 OCR을 지원하는 로컬 우선 클립보드 관리자.<br/>Open Source: https://github.com/JunWeiUp/Clipy<br/>Commit: Add Clipy (Cross-Platform) to Clipboard Tools (#4933)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0603ac0a2371b166a10f1051f1b44f50a8948c1a]]></content:encoded>
     </item>
   </channel>
 </rss>
