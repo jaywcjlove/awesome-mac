@@ -1305,6 +1305,7 @@ Awesome Mac
 * [YANA](https://github.com/veaceslavmafteiaevoluta/yana) - MacBook 노치를 미디어 제어, 볼륨·밝기 HUD, 알림, 메시지, iPhone 통화, 캘린더, 날씨, 타이머, 파일 선반을 갖춘 다이내믹 아일랜드로 바꿔줍니다. [![Open-Source Software][OSS Icon]](https://github.com/veaceslavmafteiaevoluta/yana) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [YummyOrange](https://yummyorange.com) - 메뉴 막대 파일 휠: 파일을 드래그하는 중에 Shift, Command 또는 Option을 누르고 꽃잎에 놓으면 형식 변환, PDF 텍스트 편집, 압축, 자르기, YouTube·Instagram 링크에서 동영상 저장을 할 수 있습니다. [![Open-Source Software][OSS Icon]](https://github.com/furqan4545/yummyorange) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [FunKey](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac) - 기계식 키보드 같은 타건음을 재생해 주는 키보드 사운드 도구. [![App Store][app-store Icon]](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac)
+* [Not Boring Notch](https://github.com/AllenReder/not-boring-notch) - 코딩 에이전트(Claude Code, Codex, pi, OpenCode) 상태, 싱크 가사가 있는 음악, 파일 선반, 앱 런처를 담은 노치 앱. [![Open-Source Software][OSS Icon]](https://github.com/AllenReder/not-boring-notch) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 
 ### 정리 및 제거
 
