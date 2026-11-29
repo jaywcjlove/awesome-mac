@@ -608,6 +608,7 @@ Awesome Mac
 
 ### バージョン管理
 
+* [CherryPicked](https://github.com/gshaviv/homebrew-cherrypicked) - コミットグラフ、3ウェイマージツール、プルリクエストのレビューを備えた高速なネイティブGitクライアント。 ![Freeware][Freeware Icon]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 美しいインターフェースを備えた強力なバージョン管理ツール。
 * [Fork](https://git-fork.com/) - Mac用の高速でフレンドリーなGitクライアント。
 * [Git Cola](https://git-cola.github.io/) - 強力で高速、軽量でフレンドリーなGit GUI。カフェイン中毒のユーザー向け。 ![Open-Source Software][OSS Icon]
