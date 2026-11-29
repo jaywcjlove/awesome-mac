@@ -1690,6 +1690,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Super Productivity](https://super-productivity.com) - Gerenciador de tarefas com divisão por blocos de tempo e controle de tempo. [![Open-Source Software][OSS Icon]](https://github.com/super-productivity/super-productivity) ![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/app/super-productivity/id1482572463?platform=mac)
 * [Taskade](https://www.taskade.com) - Editor colaborativo em tempo real para equipes.
 * [TaskPaper](https://www.taskpaper.com/) - Listas de tarefas em texto puro.
+* [Taskstick](https://taskstick.com/) - Lista de tarefas em Markdown que transforma caixas de seleção em tarefas executáveis. ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Things](https://culturedcode.com/things/) - Gerenciador de tarefas agradável e fácil de usar. (**App premiado**)
 * [Todoist](https://www.todoist.com/downloads) - Aplicativo de lista de tarefas multiplataforma. ![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/us/app/todoist-to-do-list-tasks/id585829637?platform=mac)
 * [Tomato 2](https://tomato2.app) - Timer Pomodoro bonito e simples. ![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/us/app/tomato-2-pomodoro-timer/id1494210770?platform=mac)
