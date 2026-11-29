@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:56:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:44:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Trek</title>
+      <link>https://trekdesktop.com</link>
+      <guid isPermaLink="false">814c9ae2e15eb9144b3aed5dbf296c3aea0bde79:Trek</guid>
+      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: Trek
+Description: Open-source native app that runs coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot) and API or local models from one inbox, where you can review or undo each turn&apos;s edits.
+Website: https://trekdesktop.com
+Open Source: https://github.com/dokyit/Trek
+Commit: Add Trek to IDEs (#5201)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/814c9ae2e15eb9144b3aed5dbf296c3aea0bde79</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Trek<br/>Description: Open-source native app that runs coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot) and API or local models from one inbox, where you can review or undo each turn&apos;s edits.<br/>Website: https://trekdesktop.com<br/>Open Source: https://github.com/dokyit/Trek<br/>Commit: Add Trek to IDEs (#5201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/814c9ae2e15eb9144b3aed5dbf296c3aea0bde79]]></content:encoded>
+    </item>
     <item>
       <title>Garnet PDF</title>
       <link>https://garnetpdf.com/</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/cwdx/out-to-sea
 Commit: Add Out to Sea to Menu Bar Tools (#4934)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/57db379c73d50071704fe596a3b40ceafe866b65</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Out to Sea<br/>Description: Menu bar break reminders: a live-rendered sea fills the screen when it is time to look into the distance, then guides a minute of slow breathing.<br/>Website: https://sea.cwdx.md<br/>Open Source: https://github.com/cwdx/out-to-sea<br/>Commit: Add Out to Sea to Menu Bar Tools (#4934)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/57db379c73d50071704fe596a3b40ceafe866b65]]></content:encoded>
-    </item>
-    <item>
-      <title>Kapitsa</title>
-      <link>https://github.com/nace-ai/kapitsa</link>
-      <guid isPermaLink="false">07c64a32a4903e91237de6715eee7e597e6e1539:Kapitsa</guid>
-      <pubDate>Tue, 24 Nov 2026 02:06:04 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Kapitsa
-Description: Open-source LLM inference engine for Apple silicon, built on native Metal kernels and the Neural Engine, with OpenAI- and Anthropic-compatible APIs and one-command local coding agents.
-Open Source: https://github.com/nace-ai/kapitsa
-Commit: Add Kapitsa to AI Tools (#4358)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/07c64a32a4903e91237de6715eee7e597e6e1539</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Kapitsa<br/>Description: Open-source LLM inference engine for Apple silicon, built on native Metal kernels and the Neural Engine, with OpenAI- and Anthropic-compatible APIs and one-command local coding agents.<br/>Open Source: https://github.com/nace-ai/kapitsa<br/>Commit: Add Kapitsa to AI Tools (#4358)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/07c64a32a4903e91237de6715eee7e597e6e1539]]></content:encoded>
     </item>
   </channel>
 </rss>
