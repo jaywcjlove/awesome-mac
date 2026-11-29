@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:47:33 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CapyBar</title>
+      <link>https://github.com/stepn1k/CapyBar</link>
+      <guid isPermaLink="false">e2a8e63050c7c1ab0512123745619a90559628f1:CapyBar</guid>
+      <pubDate>Sun, 29 Nov 2026 10:47:33 GMT</pubDate>
+      <category>Utilities / Menu Bar Tools</category>
+      <description>Category: Utilities / Menu Bar Tools
+App: CapyBar
+Description: Menu bar manager for macOS 27 that hides icons, including ones behind the notch, in a panel opened from the capybara icon.
+Open Source: https://github.com/stepn1k/CapyBar
+Commit: Add CapyBar to Menu Bar Tools (#5219)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e2a8e63050c7c1ab0512123745619a90559628f1</description>
+      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: CapyBar<br/>Description: Menu bar manager for macOS 27 that hides icons, including ones behind the notch, in a panel opened from the capybara icon.<br/>Open Source: https://github.com/stepn1k/CapyBar<br/>Commit: Add CapyBar to Menu Bar Tools (#5219)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e2a8e63050c7c1ab0512123745619a90559628f1]]></content:encoded>
+    </item>
     <item>
       <title>Pause Anything</title>
       <link>https://hollowbit.dev/pause-anything/</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/margbug01/MySpotify
 Commit: Add MySpotify to Audio and Video (EN/ZH/JA/KO) (#4904)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4580323872e499e3d3b67f6fd61c9baf4f9d3984</description>
       <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: MySpotify<br/>Description: Unofficial lightweight native Spotify desktop client built in Go (MyGo), with floating desktop lyrics, synced lyrics fallback, music videos, video podcasts, and notch player.<br/>Website: https://margbug01.github.io/MySpotify/en.html<br/>Open Source: https://github.com/margbug01/MySpotify<br/>Commit: Add MySpotify to Audio and Video (EN/ZH/JA/KO) (#4904)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4580323872e499e3d3b67f6fd61c9baf4f9d3984]]></content:encoded>
-    </item>
-    <item>
-      <title>Verticar</title>
-      <link>https://github.com/sarogreco/Verticar</link>
-      <guid isPermaLink="false">56408846bd354df71bc13196f08c5f9ad9e0f5df:Verticar</guid>
-      <pubDate>Tue, 24 Nov 2026 02:18:50 GMT</pubDate>
-      <category>Utilities / General Tools</category>
-      <description>Category: Utilities / General Tools
-App: Verticar
-Description: Open-source app for using an iPad as a portrait second display over Sidecar.
-Open Source: https://github.com/sarogreco/Verticar
-Commit: Add Verticar to General Tools (EN/ZH/JA/KO) (#4898)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/56408846bd354df71bc13196f08c5f9ad9e0f5df</description>
-      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Verticar<br/>Description: Open-source app for using an iPad as a portrait second display over Sidecar.<br/>Open Source: https://github.com/sarogreco/Verticar<br/>Commit: Add Verticar to General Tools (EN/ZH/JA/KO) (#4898)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/56408846bd354df71bc13196f08c5f9ad9e0f5df]]></content:encoded>
     </item>
   </channel>
 </rss>
