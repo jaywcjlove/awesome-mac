@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:50:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:19:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>KuroCat</title>
+      <link>https://kurocat.org/en/</link>
+      <guid isPermaLink="false">7b8ee81ee50ffff4b8d376b4a143310a702ad9ed:KuroCat</guid>
+      <pubDate>Sun, 29 Nov 2026 02:19:22 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: KuroCat
+Description: Open-source 3D/2D transparent desktop typing cat and AI coding companion built with Rust and Tauri v2, featuring OS-level password privacy guard, OBS alpha overlay, and a built-in MCP server.
+Website: https://kurocat.org/en/
+Open Source: https://github.com/qianyiai/KuroCat
+Commit: Add KuroCat to AI Tools (#5189)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7b8ee81ee50ffff4b8d376b4a143310a702ad9ed</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: KuroCat<br/>Description: Open-source 3D/2D transparent desktop typing cat and AI coding companion built with Rust and Tauri v2, featuring OS-level password privacy guard, OBS alpha overlay, and a built-in MCP server.<br/>Website: https://kurocat.org/en/<br/>Open Source: https://github.com/qianyiai/KuroCat<br/>Commit: Add KuroCat to AI Tools (#5189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7b8ee81ee50ffff4b8d376b4a143310a702ad9ed]]></content:encoded>
+    </item>
     <item>
       <title>Lun</title>
       <link>https://lunbrowser.com/</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/PratikRai0101/tally
 Commit: Add Tally to AI Tools (#4916)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5ba3a01222a5bab6d8bb5636cf7b742339f0630c</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: Tally<br/>Description: Open-source menu bar app that shows usage limits, reset times, pace and spend for Claude Code, Codex, Cursor, Grok and OpenCode, plus a Wrapped-style recap of your AI coding.<br/>Website: https://tally-site.vercel.app<br/>Open Source: https://github.com/PratikRai0101/tally<br/>Commit: Add Tally to AI Tools (#4916)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5ba3a01222a5bab6d8bb5636cf7b742339f0630c]]></content:encoded>
-    </item>
-    <item>
-      <title>Hop</title>
-      <link>https://sercanatalik.github.io/hop-remote-launcher/</link>
-      <guid isPermaLink="false">cfc84c253e001e1da51760b12e22c882e347422b:Hop</guid>
-      <pubDate>Mon, 23 Nov 2026 06:36:46 GMT</pubDate>
-      <category>Remote Login Software</category>
-      <description>Category: Remote Login Software
-App: Hop
-Description: Tiny menu-bar launcher for remote Macs, Tailscale discovery, Screen Sharing, and SSH.
-Website: https://sercanatalik.github.io/hop-remote-launcher/
-Open Source: https://github.com/sercanatalik/hop-remote-launcher
-Commit: Add Hop to Remote Login Software (#4915)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cfc84c253e001e1da51760b12e22c882e347422b</description>
-      <content:encoded><![CDATA[Category: Remote Login Software<br/>App: Hop<br/>Description: Tiny menu-bar launcher for remote Macs, Tailscale discovery, Screen Sharing, and SSH.<br/>Website: https://sercanatalik.github.io/hop-remote-launcher/<br/>Open Source: https://github.com/sercanatalik/hop-remote-launcher<br/>Commit: Add Hop to Remote Login Software (#4915)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cfc84c253e001e1da51760b12e22c882e347422b]]></content:encoded>
     </item>
   </channel>
 </rss>
