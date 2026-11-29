@@ -835,6 +835,7 @@ Awesome Mac
 ### Email
 
 * [Airmail](http://airmailapp.com) - 快速的邮件客户端支持 Mac 和 iPhone。
+* [DuperMail](https://www.dupermail.com/) - 为 Apple Mail 添加 Gmail 风格的键盘快捷键、稍后处理与归档整理。
 * [Foxmail](http://www.foxmail.com/mac/) - 快速的邮件客户端。![Freeware][Freeware Icon]
 * [网易邮箱大师](http://mail.163.com/dashi/) - 全平台的邮箱管理客户端，网易邮箱大师电脑版。 ![Freeware][Freeware Icon]
 * [MailTags](https://smallcubed.com/) - 管理和组织邮件，日程和标签进行分类邮件。
@@ -1490,6 +1491,7 @@ Awesome Mac
 * [Qbserve](https://qotoqot.com/qbserve/) - 自动追踪时间，并提供项目、工时和效率统计。
 * [QDuo](https://xueshi.dev/qduo/) - 在任意应用里选中文字后，光标旁弹出你自己配置的动作：AI 提示词、搜索、文本转换、快捷指令和 Shell 脚本。 [![Open-Source Software][OSS Icon]](https://github.com/XueshiQiao/qduo) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Rapidmg](https://rapidmg.branchseer.com/) - 一键解压 DMG 镜像里的 app 至 “应用程序” 目录。[![App Store][app-store Icon]](https://apps.apple.com/app/rapidmg/id6451349778?platform=mac)
+* [RunDMG](https://www.rundmg.app/) - 一步完成从 .dmg 文件安装 Mac 应用。
 * [Rebind](https://rebind.moduix.dev) - 开源工具，可将按键、鼠标按钮和触控板手势映射为快捷键和系统操作。 [![Open-Source Software][OSS Icon]](https://github.com/Blinks44/rebind) ![Freeware][Freeware Icon]
 * [rem](https://github.com/jasonjmcghee/rem) - 一款开源软件，可以本地记录并搜索你在 Mac 上查看的所有内容。 [![Open-Source Software][OSS Icon]](https://github.com/jasonjmcghee/rem) ![Freeware][Freeware Icon]
 * [Rewind](https://www.rewind.ai/) - 记录并检索屏幕与音频活动历史的工具。
@@ -1915,6 +1917,7 @@ Awesome Mac
 * [NotchOTP](https://github.com/Photon94/NotchOTP) - 原生 TOTP 验证器，提供与刘海等宽的面板、键盘快捷键和本地钥匙串存储。 ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [SafeInCloud](https://www.safe-in-cloud.com/) - 多功能密码保险箱 [![App Store][app-store Icon]](https://apps.apple.com/cn/app/password-manager-safeincloud/id883070818?platform=mac) ![Freeware][Freeware Icon]
 * [Strongbox](https://strongboxsafe.com/) - 兼容 KeePass 和 Password Safe 的密码管理器。 [![Open-Source Software][OSS Icon]](https://github.com/strongbox-password-safe/Strongbox) [![App Store][app-store Icon]](https://apps.apple.com/us/app/strongbox/id1270075435?platform=mac)
+* [Ursa](https://apps.apple.com/us/app/ursa-secure-id-tokens/id6830790635?platform=mac) - 在 Mac、iPhone 和 iPad 上生成 RSA SecurID 一次性验证码。 [![App Store][app-store Icon]](https://apps.apple.com/us/app/ursa-secure-id-tokens/id6830790635?platform=mac)
 
 ### Finder
 
