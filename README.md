@@ -1511,6 +1511,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Menu Bar Tools
 
+* [Spooltime](https://cleverfern.com/apps/spooltime) - Pull down from the Mac menu bar to set a countdown or clock-time reminder, with a click-through floating timer and Presenter Mode overtime counter. [![App Store][app-store Icon]](https://apps.apple.com/app/id6756150484?platform=mac) ![Native App][Native Icon]
 * [Iris](https://harshwardhangalande.github.io/Iris/) - Native 20-20-20 rule eye-care & break reminder with liquid glass UI, planned routines and Force Touch trackpad haptics. [![Open-Source Software][OSS Icon]](https://github.com/harshwardhangalande/Iris) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [AgentBar](https://github.com/michalstrnadel/AgentBar) - Menu bar and notch status for AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI), with one-click Allow or Deny for Claude Code, Codex and Copilot permission requests. [![Open-Source Software][OSS Icon]](https://github.com/michalstrnadel/AgentBar) ![Freeware][Freeware Icon]
 * [AI Footprint](https://stanczykwyatt.github.io/ai-footprint/) - Read-only menu bar app that shows the disk space, background processes, MCP servers and login items AI coding tools leave on your Mac, with a receipt for every update. [![Open-Source Software][OSS Icon]](https://github.com/stanczykwyatt/ai-footprint) ![Freeware][Freeware Icon] ![Native App][Native Icon]
@@ -1969,6 +1970,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Command X](https://sindresorhus.com/command-x) - Cut and paste files in Finder. ![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/index.html) - Quick access to your files and folders in every app.
+* [EZFolderPin](https://cleverfern.com/apps/folderpin) - Pin frequent folders to your screen edge and menu bar with hover previews, 5×10 workflow groups, and local schedule auto-switching. [![App Store][app-store Icon]](https://apps.apple.com/app/id6796276669?platform=mac) ![Native App][Native Icon]
 * [FileCat](https://github.com/benny-cz/FileCat) - Open-source file manager with configurable multi-panel layouts, tabs, and built-in viewers. [![Open-Source Software][OSS Icon]](https://github.com/benny-cz/FileCat) ![Freeware][Freeware Icon]
 * [FileMint](https://github.com/FileMintApp/FileMint) - Native Finder extension for creating files from the right-click menu with templates; free for personal and non-commercial use. ![Native App][Native Icon]
 * [FileMinutes](https://www.fileminutes.com/) - Find files and take actions, all in one.
