@@ -396,6 +396,7 @@ Awesome Mac
 * [Friday](https://www.tryfridaywork.com) - Claude Code, Codex, Cursor 등 코딩 에이전트를 하나의 팀으로 실행하는 무료 오픈 소스 앱으로, 공유 작업 보드, 에이전트별 git worktree, 줄 단위 메모가 있는 diff 검토를 제공하며 사용 한도에 도달하면 다른 에이전트에게 작업을 넘깁니다. [![Open-Source Software][OSS Icon]](https://github.com/splashxmoon/friday-code) ![Freeware][Freeware Icon]
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/) - 가장 지능적인 Java IDE. ![Freeware][Freeware Icon]
 * [LightTable](http://lighttable.com/) - 차세대 코드 편집기. [![Open-Source Software][OSS Icon]](https://github.com/LightTable/LightTable) ![Freeware][Freeware Icon]
+* [Localix Studio](https://studio.localix.ai) - AI 에이전트와 서브에이전트가 편집기, 터미널, 브라우저에서 함께 작업하는 에이전트형 개발 환경으로, 어떤 모델이든 내 컴퓨터에서 실행하는 모델이든 사용할 수 있습니다. [![Open-Source Software][OSS Icon]](https://github.com/localixai/localix-studio) ![Freeware][Freeware Icon]
 * [NetBeans](https://netbeans.org/) - 데스크톱, 모바일 및 웹 애플리케이션 개발. [![Open-Source Software][OSS Icon]](https://netbeans.org/community/sources/) ![Freeware][Freeware Icon]
 * [Oxide](https://github.com/vialer/oxide) - 고성능 오픈 소스 코드 편집기. [![Open-Source Software][OSS Icon]](https://github.com/vialer/oxide) ![Freeware][Freeware Icon]
 * [PhpStorm](https://www.jetbrains.com/phpstorm/) - 가장 지능적인 PHP IDE.
