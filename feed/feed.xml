@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:09:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:22:13 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Captionshaper</title>
+      <link>https://hollowbit.dev/captionshaper/</link>
+      <guid isPermaLink="false">7aeb0732496257caf65d4efa5a60e463a7563bb9:Captionshaper</guid>
+      <pubDate>Mon, 30 Nov 2026 03:22:13 GMT</pubDate>
+      <category>Voice-to-Text</category>
+      <description>Category: Voice-to-Text
+App: Captionshaper
+Description: Offline auto subtitles with word-level timing, caption styles, and SRT/VTT export or burned-in captions.
+Website: https://hollowbit.dev/captionshaper/
+Open Source: https://github.com/hollowbit-dev/captionshaper
+Commit: Add Captionshaper (#4504)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9</description>
+      <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: Captionshaper<br/>Description: Offline auto subtitles with word-level timing, caption styles, and SRT/VTT export or burned-in captions.<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
+    </item>
     <item>
       <title>Grip</title>
       <link>https://bestboy.dev/grip</link>
@@ -724,21 +739,6 @@ Website: https://heycue.io
 Commit: Add Cue to Voice-to-Text (#2487)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99fb4adf69c024eedfdcf59957930a85bef543fd</description>
       <content:encoded><![CDATA[Category: Terminal Apps<br/>App: Cue<br/>Description: Desktop AI assistant for voice typing, meeting transcription, and supported agent tasks using context you provide.<br/>Website: https://heycue.io<br/>Commit: Add Cue to Voice-to-Text (#2487)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99fb4adf69c024eedfdcf59957930a85bef543fd]]></content:encoded>
-    </item>
-    <item>
-      <title>CurlGo</title>
-      <link>https://curlgo.echovic.com/en/</link>
-      <guid isPermaLink="false">c46771e13280ea158bdcd6b95259ee72eac5890f:CurlGo</guid>
-      <pubDate>Tue, 24 Nov 2026 08:57:08 GMT</pubDate>
-      <category>Developer Tools / API Development and Analysis</category>
-      <description>Category: Developer Tools / API Development and Analysis
-App: CurlGo
-Description: Open-source API client for HTTP, SSE and WebSocket that keeps workspaces on your Mac and imports curl, Postman and Bruno collections.
-Website: https://curlgo.echovic.com/en/
-Open Source: https://github.com/echoVic/curlgo
-Commit: Add Add CurlGo to API Development and Analysis (EN/ZH/JA/KO) (#4888)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46771e13280ea158bdcd6b95259ee72eac5890f</description>
-      <content:encoded><![CDATA[Category: Developer Tools / API Development and Analysis<br/>App: CurlGo<br/>Description: Open-source API client for HTTP, SSE and WebSocket that keeps workspaces on your Mac and imports curl, Postman and Bruno collections.<br/>Website: https://curlgo.echovic.com/en/<br/>Open Source: https://github.com/echoVic/curlgo<br/>Commit: Add Add CurlGo to API Development and Analysis (EN/ZH/JA/KO) (#4888)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46771e13280ea158bdcd6b95259ee72eac5890f]]></content:encoded>
     </item>
   </channel>
 </rss>
