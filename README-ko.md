@@ -308,6 +308,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 소설 작성을 위한 오픈 소스 일반 텍스트 편집기. [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![Freeware][Freeware Icon]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - 작가를 위한 전형적인 워드 프로세서.
 * [THORN](https://thorn.so) - 개인 쓰기 및 웹사이트 구축을 위한 모든 것.
+* [Wryte](https://wryte.net) - 장편 소설, 단편, 논픽션, 논문, 시나리오 등을 쓰기 위한 Mac 앱. AI 없음. [![App Store][app-store Icon]](https://apps.apple.com/app/id6833380752)
 
 ### 전자책
 
