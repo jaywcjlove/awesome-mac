@@ -335,6 +335,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 最小限のMarkdown風構文で小説を書くためのオープンソースプレーンテキストエディタ。 [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![Freeware][Freeware Icon]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - ライターのための定番ワードプロセッサ。
 * [THORN](https://thorn.so) - パーソナルライティングとWebサイト構築に必要なすべてを。
+* [Wryte](https://wryte.net) - 長編小説、短編、ノンフィクション、論文、脚本などを書くための Mac アプリ。AI なし。[![App Store][app-store Icon]](https://apps.apple.com/app/id6833380752)
 
 ### 電子書籍
 

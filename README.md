@@ -336,6 +336,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [novelWriter](https://github.com/vkbo/novelWriter) - Open-source plain text editor for writing novels with minimal markdown-like syntax. [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![Freeware][Freeware Icon]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - The quintessential word processor for writers.
 * [THORN](https://thorn.so) - All you need to power personal writing and website building.
+* [Wryte](https://wryte.net) - A Mac app for writing books, including novels, short stories, non-fiction, theses and screenplays, with no AI. [![App Store][app-store Icon]](https://apps.apple.com/app/id6833380752)
 
 ### Ebooks
 
