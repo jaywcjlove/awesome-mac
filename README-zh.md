@@ -887,6 +887,7 @@ Awesome Mac
 * [VoxtMini](https://actnow.dev/voxtmini) - 默认用本地模型的语音输入：在任何 App 里转写、翻译和改写，支持英文、中文和日文。 [![Open-Source Software][OSS Icon]](https://github.com/hehehai/VoxtMini) ![Freeware][Freeware Icon]
 * [FnKey](https://github.com/evoleinik/fnkey) - 按住说话、松开即粘贴转写文本的语音输入工具。 [![Open-Source Software][OSS Icon]](https://github.com/evoleinik/fnkey) ![Freeware][Freeware Icon]
 * [Google AI Edge Eloquent](https://developers.google.com/edge/eloquent) - Google 出品的免费端侧 AI 听写与语音编辑工具，可在任意应用中全局使用，目前仅支持英语。 ![Freeware][Freeware Icon]
+* [Hushpad](https://selah-software.github.io/hushpad/) - 完全在 Mac 本地运行的私密 AI 听写工具：按住按键说话，松开后干净、带标点的文字就会出现在任意应用中。
 * [inlaut](https://inlaut.de) - 完全本地运行的按键说话听写工具，支持德语和英语，在设备上运行 Parakeet 模型并将文字输入到光标处。 [![Open-Source Software][OSS Icon]](https://github.com/tobymarks/inlaut) ![Freeware][Freeware Icon]
 * [iRemote](https://github.com/jono-shaw/iRemote) - 开源的菜单栏应用，把第一代 Apple TV Siri Remote 变成按住说话的听写麦克风和触控板，用 whisper.cpp 在本地转写。 [![Open-Source Software][OSS Icon]](https://github.com/jono-shaw/iRemote) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Larynx](https://larynx.cc) - 边想边说，Larynx 帮你写下来：免费、完全离线的按键说话听写工具，松开按键约 0.2 秒后即在光标处输入整洁的文字，自动去掉“嗯”“呃”和说错重来的部分，从你的修改中学习你的用词，从不丢失任何一段听写，并附带命令行工具和 MCP 服务器。 [![Open-Source Software][OSS Icon]](https://github.com/StopBanning/larynx) ![Freeware][Freeware Icon]
