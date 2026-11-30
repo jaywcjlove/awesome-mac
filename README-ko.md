@@ -906,6 +906,7 @@ Awesome Mac
 ### 이메일 클라이언트
 
 * [Airmail](https://airmailapp.com/) - Mac용 빠른 메일 클라이언트.
+* [Briskmail](https://briskmail.app/?ref=w439&utm_source=web&utm_medium=link&utm_campaign=listings&utm_content=w439) - AppKit과 Gmail API로 만든 네이티브 Gmail 클라이언트. 메일을 암호화해 Mac에 저장하고 자체 검색을 지원. 일회성 구매.
 * [Canary Mail](https://canarymail.io/) - PGP 및 AI를 지원하는 안전한 이메일 앱. ![Freeware][Freeware Icon]
 * [Foxmail](http://www.foxmail.com/) - 빠른 이메일 클라이언트. ![Freeware][Freeware Icon]
 * [Mailspring](https://getmailspring.com/) - 아름답고 빠른 오픈 소스 메일 클라이언트. [![Open-Source Software][OSS Icon]](https://github.com/Foundry376/Mailspring) ![Freeware][Freeware Icon]

@@ -836,6 +836,7 @@ Awesome Mac
 ### Email
 
 * [Airmail](http://airmailapp.com) - 快速的邮件客户端支持 Mac 和 iPhone。
+* [Briskmail](https://briskmail.app/?ref=w439&utm_source=web&utm_medium=link&utm_campaign=listings&utm_content=w439) - 原生 Gmail 客户端，基于 AppKit 和 Gmail API 编写，本地加密保存邮件并支持本地搜索。一次性买断。
 * [Foxmail](http://www.foxmail.com/mac/) - 快速的邮件客户端。![Freeware][Freeware Icon]
 * [网易邮箱大师](http://mail.163.com/dashi/) - 全平台的邮箱管理客户端，网易邮箱大师电脑版。 ![Freeware][Freeware Icon]
 * [MailTags](https://smallcubed.com/) - 管理和组织邮件，日程和标签进行分类邮件。
