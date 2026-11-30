@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:20:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:29:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenNavo</title>
+      <link>https://opennavo.com</link>
+      <guid isPermaLink="false">6305e95e820a02bf7aaa30df2260b29380a5225b:OpenNavo</guid>
+      <pubDate>Mon, 30 Nov 2026 08:29:55 GMT</pubDate>
+      <category>서드파티 앱 마켓</category>
+      <description>Category: 서드파티 앱 마켓
+App: OpenNavo
+Description: 앱을 원클릭으로 설치·업데이트하고 설치 전에 악성 코드를 검사하는 오픈 소스 Homebrew GUI.
+Website: https://opennavo.com
+Open Source: https://github.com/opennavo/OpenNavo
+Commit: Add OpenNavo to Package Managers (#3683)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b</description>
+      <content:encoded><![CDATA[Category: 서드파티 앱 마켓<br/>App: OpenNavo<br/>Description: 앱을 원클릭으로 설치·업데이트하고 설치 전에 악성 코드를 검사하는 오픈 소스 Homebrew GUI.<br/>Website: https://opennavo.com<br/>Open Source: https://github.com/opennavo/OpenNavo<br/>Commit: Add OpenNavo to Package Managers (#3683)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b]]></content:encoded>
+    </item>
     <item>
       <title>Subele</title>
       <link>https://github.com/carlostapiacl/subele</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/alookai/alook
 Commit: Add Alook to Developer Tools (#5038)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cef8a317e81aeee0f67aa39a149e446a19ca68f2</description>
       <content:encoded><![CDATA[Category: 개발 도구 / IDE / 코드 편집기<br/>App: Alook<br/>Description: 사람과 Claude Code, Codex 등의 코딩 에이전트가 공유 방에서 협업하는 오픈소스 로컬 우선 그룹 채팅.<br/>Website: https://alook.ai/<br/>Open Source: https://github.com/alookai/alook<br/>Commit: Add Alook to Developer Tools (#5038)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cef8a317e81aeee0f67aa39a149e446a19ca68f2]]></content:encoded>
-    </item>
-    <item>
-      <title>Meboki</title>
-      <link>https://meboki.com</link>
-      <guid isPermaLink="false">5a28cfac6bd3315bfe10aeacc0d992144e5dba99:Meboki</guid>
-      <pubDate>Wed, 25 Nov 2026 05:38:17 GMT</pubDate>
-      <category>읽기 및 쓰기 도구 / 쓰기</category>
-      <description>Category: 읽기 및 쓰기 도구 / 쓰기
-App: Meboki
-Description: Mac에서 로컬 모델을 실행해 모든 앱의 텍스트를 고쳐 주는 오픈 소스 문법 검사기.
-Website: https://meboki.com
-Open Source: https://github.com/mebokihq/meboki
-Commit: Add Meboki to Writing (#5028)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a28cfac6bd3315bfe10aeacc0d992144e5dba99</description>
-      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 쓰기<br/>App: Meboki<br/>Description: Mac에서 로컬 모델을 실행해 모든 앱의 텍스트를 고쳐 주는 오픈 소스 문법 검사기.<br/>Website: https://meboki.com<br/>Open Source: https://github.com/mebokihq/meboki<br/>Commit: Add Meboki to Writing (#5028)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a28cfac6bd3315bfe10aeacc0d992144e5dba99]]></content:encoded>
     </item>
   </channel>
 </rss>
