@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:12:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:50:28 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>paneshare</title>
+      <link>https://nexobe.github.io/paneshare/</link>
+      <guid isPermaLink="false">ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3:paneshare</guid>
+      <pubDate>Mon, 30 Nov 2026 02:50:28 GMT</pubDate>
+      <category>リモートログインソフトウェア</category>
+      <description>Category: リモートログインソフトウェア
+App: paneshare
+Description: 個々の macOS ウィンドウを、別の Mac 上のネイティブウィンドウとして共有します。
+Website: https://nexobe.github.io/paneshare/
+Open Source: https://github.com/nexobe/paneshare
+Commit: Add paneshare to Remote Login Software (#5244)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3</description>
+      <content:encoded><![CDATA[Category: リモートログインソフトウェア<br/>App: paneshare<br/>Description: 個々の macOS ウィンドウを、別の Mac 上のネイティブウィンドウとして共有します。<br/>Website: https://nexobe.github.io/paneshare/<br/>Open Source: https://github.com/nexobe/paneshare<br/>Commit: Add paneshare to Remote Login Software (#5244)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3]]></content:encoded>
+    </item>
     <item>
       <title>RamDock</title>
       <link>https://github.com/simonsruggi/RamDock</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/anton-abyzov/specwithcode
 Commit: Add SpecWithCode to AI Tools (#4926)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bff137fb5120c55ae1db7787000a6c1bb94250d</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: SpecWithCode<br/>Description: Claude Code、Codex、GitHub Copilot のスレッドを並べて実行できるオープンソース（MIT）のデスクトップアプリ。プロジェクトコーディネーターを備え、タスクごとに専用の git worktree を使います。<br/>Website: https://specwithcode.com<br/>Open Source: https://github.com/anton-abyzov/specwithcode<br/>Commit: Add SpecWithCode to AI Tools (#4926)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bff137fb5120c55ae1db7787000a6c1bb94250d]]></content:encoded>
-    </item>
-    <item>
-      <title>Vaquero</title>
-      <link>https://github.com/BitWise-0x/Vaquero</link>
-      <guid isPermaLink="false">b7dcd29ccfe61868867a9f45181a18ebab5019d0:Vaquero</guid>
-      <pubDate>Tue, 24 Nov 2026 02:50:00 GMT</pubDate>
-      <category>デザインとプロダクト / その他のツール</category>
-      <description>Category: デザインとプロダクト / その他のツール
-App: Vaquero
-Description: 数枚の写真から顔を学習し、フォルダ内でその人物が写るすべての写真と動画を完全オフラインで見つけ出すアプリ。
-Open Source: https://github.com/BitWise-0x/Vaquero
-Commit: Add Vaquero to Other Tools (#4894)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7dcd29ccfe61868867a9f45181a18ebab5019d0</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / その他のツール<br/>App: Vaquero<br/>Description: 数枚の写真から顔を学習し、フォルダ内でその人物が写るすべての写真と動画を完全オフラインで見つけ出すアプリ。<br/>Open Source: https://github.com/BitWise-0x/Vaquero<br/>Commit: Add Vaquero to Other Tools (#4894)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7dcd29ccfe61868867a9f45181a18ebab5019d0]]></content:encoded>
     </item>
   </channel>
 </rss>
