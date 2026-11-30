@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:22:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:34:48 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Larynx</title>
+      <link>https://larynx.cc</link>
+      <guid isPermaLink="false">5670d5d30ee1f398e0c61762e4962ca0f9675eb6:Larynx</guid>
+      <pubDate>Mon, 30 Nov 2026 04:34:48 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: Larynx
+Description: 边想边说，Larynx 帮你写下来：免费、完全离线的按键说话听写工具，松开按键约 0.2 秒后即在光标处输入整洁的文字，自动去掉“嗯”“呃”和说错重来的部分，从你的修改中学习你的用词，从不丢失任何一段听写，并附带命令行工具和 MCP 服务器。
+Website: https://larynx.cc
+Open Source: https://github.com/StopBanning/larynx
+Commit: Add Larynx to Voice-to-Text (#5237)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5670d5d30ee1f398e0c61762e4962ca0f9675eb6</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Larynx<br/>Description: 边想边说，Larynx 帮你写下来：免费、完全离线的按键说话听写工具，松开按键约 0.2 秒后即在光标处输入整洁的文字，自动去掉“嗯”“呃”和说错重来的部分，从你的修改中学习你的用词，从不丢失任何一段听写，并附带命令行工具和 MCP 服务器。<br/>Website: https://larynx.cc<br/>Open Source: https://github.com/StopBanning/larynx<br/>Commit: Add Larynx to Voice-to-Text (#5237)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5670d5d30ee1f398e0c61762e4962ca0f9675eb6]]></content:encoded>
+    </item>
     <item>
       <title>Captionshaper</title>
       <link>https://hollowbit.dev/captionshaper/</link>
@@ -726,20 +741,6 @@ Open Source: https://github.com/sapio-sat/vyshyvka-bar
 Commit: Add VYSHYVKA BAR to Productivity (#5005)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/90e7e6e9ea3b4bccd83792749adbac08eada9b79</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: VYSHYVKA BAR<br/>Description: 开源 Touch Bar 替代工具，带有动态乌克兰刺绣、天气预报和系统控制。<br/>Website: https://sapio-sat.github.io/vyshyvka-bar/<br/>Open Source: https://github.com/sapio-sat/vyshyvka-bar<br/>Commit: Add VYSHYVKA BAR to Productivity (#5005)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/90e7e6e9ea3b4bccd83792749adbac08eada9b79]]></content:encoded>
-    </item>
-    <item>
-      <title>CutVoke</title>
-      <link>https://github.com/frankShan001/CutVoke</link>
-      <guid isPermaLink="false">3268e8dae46024b5d880a7f1f41b7c75a0686b63:CutVoke</guid>
-      <pubDate>Wed, 25 Nov 2026 03:56:45 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: CutVoke
-Description: 开源、本地优先的视频剪辑软件，内置 MCP 服务器，AI 智能体和你编辑同一条多轨时间线。[![Open-Source Software][OSS Icon]](https://github.com/frankShan001/CutVoke)
-Open Source: https://github.com/frankShan001/CutVoke
-Commit: Add CutVoke to Audio and Video Tools (#5019)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3268e8dae46024b5d880a7f1f41b7c75a0686b63</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: CutVoke<br/>Description: 开源、本地优先的视频剪辑软件，内置 MCP 服务器，AI 智能体和你编辑同一条多轨时间线。[![Open-Source Software][OSS Icon]](https://github.com/frankShan001/CutVoke)<br/>Open Source: https://github.com/frankShan001/CutVoke<br/>Commit: Add CutVoke to Audio and Video Tools (#5019)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3268e8dae46024b5d880a7f1f41b7c75a0686b63]]></content:encoded>
     </item>
   </channel>
 </rss>
