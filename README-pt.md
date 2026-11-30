@@ -334,6 +334,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [novelWriter](https://github.com/vkbo/novelWriter) - Editor de texto simples de código aberto para escrever romances, com sintaxe mínima semelhante ao Markdown. [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![Freeware][Freeware Icon]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - O processador de texto por excelência para escritores.
 * [THORN](https://thorn.so) - Tudo o que você precisa para escrever e criar sites.
+* [Wryte](https://wryte.net) - Um aplicativo para Mac para escrever livros, incluindo romances, contos, não ficção, teses e roteiros, sem IA. [![App Store][app-store Icon]](https://apps.apple.com/app/id6833380752)
 
 ### Ebooks
 
