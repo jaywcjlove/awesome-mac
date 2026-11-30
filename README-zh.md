@@ -389,6 +389,7 @@ Awesome Mac
 
 ### 版本控制 GUI
 
+* [CherryPicked](https://github.com/gshaviv/homebrew-cherrypicked) - 快速的原生 Git 客户端，提供提交图、三方合并工具和拉取请求审查。 ![Freeware][Freeware Icon]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - Mac 上最佳的 SVN 管理工具。
 * [Fork](https://git-fork.com/) - 一个快速友好的 Git 客户端。
 * [GitFinder](https://gitfinder.com/) - 一个快速和轻量级的 Git 客户端的 Mac 与 Finder 集成。

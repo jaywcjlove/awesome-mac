@@ -590,6 +590,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Controle de Versão
 
+* [CherryPicked](https://github.com/gshaviv/homebrew-cherrypicked) - Cliente Git nativo e rápido, com grafo de commits, ferramenta de merge de três vias e revisão de pull requests. ![Freeware][Freeware Icon]
 * [Cornerstone](https://www.zennaware.com/cornerstone/) - Controle de versão poderoso com uma interface deslumbrante.
 * [Fork](https://git-fork.com/) - Cliente Git rápido e amigável para Mac.
 * [Git Cola](https://git-cola.github.io/) - Interface gráfica Git poderosa, rápida, leve e amigável. Para usuários viciados em cafeína. ![Open-Source Software][OSS Icon]

@@ -548,6 +548,7 @@ Awesome Mac
 
 ### 버전 관리
 
+* [CherryPicked](https://github.com/gshaviv/homebrew-cherrypicked) - 커밋 그래프, 3-way 병합 도구, 풀 리퀘스트 리뷰를 갖춘 빠른 네이티브 Git 클라이언트. ![Freeware][Freeware Icon]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 강력한 버전 관리 도구.
 * [Fork](https://git-fork.com/) - 빠르고 친절한 Git 클라이언트.
 * [GitButler](https://gitbutler.com/) - 병렬 및 스택 브랜치 관리. [![Open-Source Software][OSS Icon]](https://github.com/gitbutlerapp/gitbutler) ![Freeware][Freeware Icon]
