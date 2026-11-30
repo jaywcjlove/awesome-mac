@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:20:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:29:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenNavo</title>
+      <link>https://opennavo.com</link>
+      <guid isPermaLink="false">6305e95e820a02bf7aaa30df2260b29380a5225b:OpenNavo</guid>
+      <pubDate>Mon, 30 Nov 2026 08:29:55 GMT</pubDate>
+      <category>第三方应用市场APP / 正版</category>
+      <description>Category: 第三方应用市场APP / 正版
+App: OpenNavo
+Description: 一键安装和更新 App、安装前先扫描恶意软件的开源 Homebrew 图形客户端。
+Website: https://opennavo.com
+Open Source: https://github.com/opennavo/OpenNavo
+Commit: Add OpenNavo to Package Managers (#3683)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b</description>
+      <content:encoded><![CDATA[Category: 第三方应用市场APP / 正版<br/>App: OpenNavo<br/>Description: 一键安装和更新 App、安装前先扫描恶意软件的开源 Homebrew 图形客户端。<br/>Website: https://opennavo.com<br/>Open Source: https://github.com/opennavo/OpenNavo<br/>Commit: Add OpenNavo to Package Managers (#3683)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b]]></content:encoded>
+    </item>
     <item>
       <title>Subele</title>
       <link>https://github.com/carlostapiacl/subele</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/krutikJain/relaycat
 Commit: Add Relaycat (#5046)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f8cc498f389cb6b71964b06bfa5da2d199f238c6</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Relaycat<br/>Description: 运行多个 Claude 桌面账号，一键切换并带上聊天记录，同时显示每个账号的会话和每周用量限制。<br/>Open Source: https://github.com/krutikJain/relaycat<br/>Commit: Add Relaycat (#5046)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f8cc498f389cb6b71964b06bfa5da2d199f238c6]]></content:encoded>
-    </item>
-    <item>
-      <title>Alook</title>
-      <link>https://alook.ai/</link>
-      <guid isPermaLink="false">cef8a317e81aeee0f67aa39a149e446a19ca68f2:Alook</guid>
-      <pubDate>Wed, 25 Nov 2026 08:21:57 GMT</pubDate>
-      <category>开发者工具 / 编辑器</category>
-      <description>Category: 开发者工具 / 编辑器
-App: Alook
-Description: 开源、本地优先的群聊，让人与 Claude Code、Codex 等编程代理在共享房间协作。
-Website: https://alook.ai/
-Open Source: https://github.com/alookai/alook
-Commit: Add Alook to Developer Tools (#5038)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cef8a317e81aeee0f67aa39a149e446a19ca68f2</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 编辑器<br/>App: Alook<br/>Description: 开源、本地优先的群聊，让人与 Claude Code、Codex 等编程代理在共享房间协作。<br/>Website: https://alook.ai/<br/>Open Source: https://github.com/alookai/alook<br/>Commit: Add Alook to Developer Tools (#5038)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cef8a317e81aeee0f67aa39a149e446a19ca68f2]]></content:encoded>
     </item>
   </channel>
 </rss>
