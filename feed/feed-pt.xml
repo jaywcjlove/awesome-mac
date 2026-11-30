@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:09:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:22:13 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Captionshaper</title>
+      <link>https://hollowbit.dev/captionshaper/</link>
+      <guid isPermaLink="false">7aeb0732496257caf65d4efa5a60e463a7563bb9:Captionshaper</guid>
+      <pubDate>Mon, 30 Nov 2026 03:22:13 GMT</pubDate>
+      <category>Voz para Texto</category>
+      <description>Category: Voz para Texto
+App: Captionshaper
+Description: Legendas automáticas offline com tempo por palavra, estilos de legenda e exportação SRT/VTT ou legendas gravadas no vídeo.
+Website: https://hollowbit.dev/captionshaper/
+Open Source: https://github.com/hollowbit-dev/captionshaper
+Commit: Add Captionshaper (#4504)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9</description>
+      <content:encoded><![CDATA[Category: Voz para Texto<br/>App: Captionshaper<br/>Description: Legendas automáticas offline com tempo por palavra, estilos de legenda e exportação SRT/VTT ou legendas gravadas no vídeo.<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
+    </item>
     <item>
       <title>Grip</title>
       <link>https://bestboy.dev/grip</link>
@@ -725,20 +740,6 @@ Open Source: https://github.com/wes/spool
 Commit: Add Spool to Email Clients (#4695)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a64e0d7db5338ecc839a664978c64a59f1899ae4</description>
       <content:encoded><![CDATA[Category: Comunicação / Clientes de E-mail<br/>App: Spool<br/>Description: Cliente de e-mail guiado pelo teclado, escrito em Rust sobre o gpui, o framework de interface do Zed.<br/>Website: https://joedesigns.com/spool<br/>Open Source: https://github.com/wes/spool<br/>Commit: Add Spool to Email Clients (#4695)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a64e0d7db5338ecc839a664978c64a59f1899ae4]]></content:encoded>
-    </item>
-    <item>
-      <title>Escale</title>
-      <link>https://github.com/ATTILA-KRB/escale</link>
-      <guid isPermaLink="false">4ffb16803411d5490f78cc94001c7eb90c1f8382:Escale</guid>
-      <pubDate>Tue, 17 Nov 2026 14:29:02 GMT</pubDate>
-      <category>Aplicativos de Terminal</category>
-      <description>Category: Aplicativos de Terminal
-App: Escale
-Description: Cliente SSH nativo com abas, navegador SFTP ao lado do terminal, túneis, execução em vários hosts e servidor X11 integrado.
-Open Source: https://github.com/ATTILA-KRB/escale
-Commit: Add Escale to Terminal Apps (#4690)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4ffb16803411d5490f78cc94001c7eb90c1f8382</description>
-      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: Escale<br/>Description: Cliente SSH nativo com abas, navegador SFTP ao lado do terminal, túneis, execução em vários hosts e servidor X11 integrado.<br/>Open Source: https://github.com/ATTILA-KRB/escale<br/>Commit: Add Escale to Terminal Apps (#4690)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4ffb16803411d5490f78cc94001c7eb90c1f8382]]></content:encoded>
     </item>
   </channel>
 </rss>
