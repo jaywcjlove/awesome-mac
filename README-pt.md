@@ -1732,6 +1732,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [CurrentKey](https://currentkey.com) - Adicione nomes e ícones personalizados aos Spaces e acompanhe o tempo de uso dos apps. [![App Store][app-store Icon]](https://apps.apple.com/us/app/currentkey/id1456226992?mt=12)
 * [CursorSense](https://www.plentycom.jp/en/cursorsense/index.html) - Driver de mouse e trackpad que permite ajustar a curva de aceleração e muito mais.
 * [Day Progress](https://sindresorhus.com/day-progress) - Tempo restante do dia na sua barra de menus. ![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/app/id6450280202?platform=mac)
+* [Doomguin](https://doomguin.com/) - Um pinguim no notch do MacBook que fecha a aba do X, Instagram, TikTok, Reddit, Facebook ou Threads depois de um minuto de rolagem infinita; compra única, nada sai do seu Mac.
 * [Dropzone](https://aptonic.com) - Crie uma grade pop-up de ações personalizáveis. Programável em Ruby e Python.
 * [escrcpy](https://github.com/viarotel-org/escrcpy) -📱 Scrcpy com interface gráfica para exibir e controlar dispositivos Android, desenvolvido com Electron.[![Open-Source Software][OSS Icon]](https://github.com/viarotel-org/escrcpy) ![Freeware][Freeware Icon]
 * [Ferrocast](https://ferrocast.app) - Lançador de teclado rápido escrito em Rust, com histórico da área de transferência, snippets, gerenciamento de janelas e 275 conversões de arquivos locais. [![Open-Source Software][OSS Icon]](https://github.com/drumst0ck/ferrocast) ![Freeware][Freeware Icon]
