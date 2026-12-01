@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:26:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:35:04 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Fresher</title>
+      <link>https://getfresher.app/</link>
+      <guid isPermaLink="false">e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e:Fresher</guid>
+      <pubDate>Tue, 01 Dec 2026 03:35:04 GMT</pubDate>
+      <category>유틸리티 / 정리 및 제거</category>
+      <description>Category: 유틸리티 / 정리 및 제거
+App: Fresher
+Description: 개발자를 위한 오픈 소스 디스크 정리 도구. 각 항목을 쉬운 말로 설명하고 위험도를 표시하며, 삭제 항목은 휴지통으로 보내고 네트워크 요청은 전혀 하지 않는다.
+Website: https://getfresher.app/
+Open Source: https://github.com/AlexSergey/fresher
+Commit: Add Fresher to Cleanup and Uninstall (#5266)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 정리 및 제거<br/>App: Fresher<br/>Description: 개발자를 위한 오픈 소스 디스크 정리 도구. 각 항목을 쉬운 말로 설명하고 위험도를 표시하며, 삭제 항목은 휴지통으로 보내고 네트워크 요청은 전혀 하지 않는다.<br/>Website: https://getfresher.app/<br/>Open Source: https://github.com/AlexSergey/fresher<br/>Commit: Add Fresher to Cleanup and Uninstall (#5266)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e]]></content:encoded>
+    </item>
     <item>
       <title>CleanerXcode</title>
       <link>https://github.com/didisouzacosta/CleanerXcode</link>
