@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:51:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:59:07 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SwarmHub</title>
+      <link>https://swarmhub.org</link>
+      <guid isPermaLink="false">939a1ab4c1d6dee9ad247c40f0ce25bc103b9349:SwarmHub</guid>
+      <pubDate>Tue, 01 Dec 2026 02:59:07 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: SwarmHub
+Description: 开源原生应用，可在本机或 SSH 服务器上把 Claude Code、Codex、Gemini CLI (beta) 和 OpenCode 作为常驻聊天机器人运行。
+Website: https://swarmhub.org
+Open Source: https://github.com/conrader/swarmhub
+Commit: Add SwarmHub to AI Tools (#5279)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: SwarmHub<br/>Description: 开源原生应用，可在本机或 SSH 服务器上把 Claude Code、Codex、Gemini CLI (beta) 和 OpenCode 作为常驻聊天机器人运行。<br/>Website: https://swarmhub.org<br/>Open Source: https://github.com/conrader/swarmhub<br/>Commit: Add SwarmHub to AI Tools (#5279)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349]]></content:encoded>
+    </item>
     <item>
       <title>Ferris IDEA</title>
       <link>https://github.com/DamienDrash/ferris-idea</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/OlehDemishev/AIHubBar
 Commit: Add AI Hub Bar to AI Tools (#5063)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a1e7f002315e0c517017afec1aecac7538286ab8</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: AI Hub Bar<br/>Description: 开源菜单栏应用，显示 Claude、Codex、Copilot、Gemini CLI 和 Cursor 的用量限额，列出所有正在运行的代理会话，并可直接在通知中回应它们的权限请求。<br/>Website: https://olehdemishev.github.io/AIHubBar/<br/>Open Source: https://github.com/OlehDemishev/AIHubBar<br/>Commit: Add AI Hub Bar to AI Tools (#5063)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a1e7f002315e0c517017afec1aecac7538286ab8]]></content:encoded>
-    </item>
-    <item>
-      <title>Tidywise</title>
-      <link>https://github.com/floorianmb/tidywise</link>
-      <guid isPermaLink="false">2dc7973dc0635da4a6afd6f61a39ad69ed335196:Tidywise</guid>
-      <pubDate>Wed, 25 Nov 2026 13:57:07 GMT</pubDate>
-      <category>其它实用工具</category>
-      <description>Category: 其它实用工具
-App: Tidywise
-Description: 本地优先的菜单栏应用，通过 Ollama 将散落文件分类到带 Markdown 索引的主题文件夹，支持完整撤销和只读 MCP 服务器。
-Open Source: https://github.com/floorianmb/tidywise
-Commit: Add Tidywise to File Organization Tools (#5049)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2dc7973dc0635da4a6afd6f61a39ad69ed335196</description>
-      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Tidywise<br/>Description: 本地优先的菜单栏应用，通过 Ollama 将散落文件分类到带 Markdown 索引的主题文件夹，支持完整撤销和只读 MCP 服务器。<br/>Open Source: https://github.com/floorianmb/tidywise<br/>Commit: Add Tidywise to File Organization Tools (#5049)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2dc7973dc0635da4a6afd6f61a39ad69ed335196]]></content:encoded>
     </item>
   </channel>
 </rss>
