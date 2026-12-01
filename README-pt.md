@@ -1215,6 +1215,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Arq](https://www.arqbackup.com/) - Cliente de backup em nuvem que oferece suporte a AWS, GCP, DropBox e muito mais.
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - O Carbonite pode proteger seu Mac contra as formas mais comuns de perda de dados.
 * [Dropbox](https://www.dropbox.com/) - Serviço de armazenamento em nuvem e sincronização de arquivos. ![Freeware][Freeware Icon]
+* [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Backups agendados, somente leitura e com histórico de versões do Google Drive para disco externo ou NAS SMB, com restauração verificada e visual alternável estilo Mac OS X 10.4 Tiger. [![Open-Source Software][OSS Icon]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Mega](https://mega.nz) - Serviço de nuvem gratuito, oferece 50 GB de armazenamento grátis. ![Freeware][Freeware Icon]
 * [NextCloud](https://nextcloud.com/) - Fork ativamente mantido do ownCloud, mais rápido e totalmente de código aberto [![Open-Source Software][OSS Icon]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - Armazenamento em nuvem.

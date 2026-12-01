@@ -1268,6 +1268,7 @@ Awesome Mac
 * [Arq](https://www.arqbackup.com/) - AWS、GCP、DropBoxなどをサポートするクラウドストレージバックアップクライアント。
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - Carboniteは最も一般的なデータ損失からMacを保護できる。
 * [Dropbox](https://www.dropbox.com/) - クラウドストレージとファイル同期サービス。 ![Freeware][Freeware Icon]
+* [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Google Drive を外付けディスクや SMB NAS へスケジュール・読み取り専用・バージョン履歴付きでバックアップするアプリ。復元検証と Mac OS X 10.4 Tiger 風の外観切替に対応。 [![Open-Source Software][OSS Icon]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Mega](https://mega.nz) - 50GBの無料ストレージを提供する無料クラウドサービス。 ![Freeware][Freeware Icon]
 * [NextCloud](https://nextcloud.com/) - ownCloudの活発にメンテナンスされたフォーク。より高速で完全にオープンソース [![Open-Source Software][OSS Icon]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - クラウドストレージ。
