@@ -824,6 +824,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Gravação de Tela
 
+* [AutoZoom](https://autozoom.app/) - Gravador de tela que segue o cursor e dá zoom automaticamente a cada clique, com desfoque de movimento, legendas por IA e layouts de webcam. Pago (US$ 7,99/mês ou US$ 69 vitalício).
 * [Back to Bug](https://github.com/skarpovdev/backtobug) - Gravador de replay na barra de menus que salva a atividade recente da tela em vídeo para relatórios de bugs. [![Open-Source Software][OSS Icon]](https://github.com/skarpovdev/backtobug) ![Freeware][Freeware Icon]
 * [BetterCapture](https://jsattler.github.io/BetterCapture/) - Gravador de tela gratuito e de código aberto, com suporte a codificação profissional. [![Open-Source Software][OSS Icon]](https://github.com/jsattler/BetterCapture) ![Freeware][Freeware Icon]
 * [Capty](https://capty.app/) - Ferramenta de captura e gravação de tela com edição e anotações integradas.

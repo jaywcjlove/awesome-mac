@@ -706,6 +706,7 @@ Awesome Mac
 
 ### 화면 녹화
 
+* [AutoZoom](https://autozoom.app/) - 커서를 따라가며 클릭할 때마다 자동으로 확대하는 화면 녹화 도구. 모션 블러, AI 자막, 웹캠 레이아웃 지원. 유료(월 $7.99 또는 평생 $69).
 * [Back to Bug](https://github.com/skarpovdev/backtobug) - 최근 화면 활동을 버그 보고용 동영상으로 저장하는 메뉴 막대 녹화 도구. [![Open-Source Software][OSS Icon]](https://github.com/skarpovdev/backtobug) ![Freeware][Freeware Icon]
 * [BetterCapture](https://jsattler.github.io/BetterCapture/) - 전문적인 인코딩을 지원하는 무료 오픈소스 화면 녹화기. [![Open-Source Software][OSS Icon]](https://github.com/jsattler/BetterCapture) ![Freeware][Freeware Icon]
 * [Capty](https://capty.app/) - 편집과 주석 기능을 갖춘 화면 캡처 및 녹화 도구.
