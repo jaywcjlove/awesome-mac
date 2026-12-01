@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:59:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:07:50 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ClickSound</title>
+      <link>https://github.com/bananapie228/click-sound</link>
+      <guid isPermaLink="false">1aeffe15d6d20955382c6293bf94720cbbf3265e:ClickSound</guid>
+      <pubDate>Tue, 01 Dec 2026 03:07:50 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: ClickSound
+Description: 打字时播放真实机械键盘轴体的录音，支持按应用静音，通话时自动静音。
+Open Source: https://github.com/bananapie228/click-sound
+Commit: Add ClickSound to Menu Bar Tools (#5281)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: ClickSound<br/>Description: 打字时播放真实机械键盘轴体的录音，支持按应用静音，通话时自动静音。<br/>Open Source: https://github.com/bananapie228/click-sound<br/>Commit: Add ClickSound to Menu Bar Tools (#5281)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e]]></content:encoded>
+    </item>
     <item>
       <title>SwarmHub</title>
       <link>https://swarmhub.org</link>
@@ -724,21 +738,6 @@ Open Source: https://github.com/Camponotus-vagus/Squeeze7z
 Commit: Add Squeeze7z to File Organization Tools (#5066)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dd7a9c7cd19fff4b0e7b28cae380d55477368a</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Squeeze7z<br/>Description: 开源工具，将文件夹和压缩包重新打包为更小的 7z 文件，按文件类型选择压缩方法，并在保留结果前逐一校验每个文件。<br/>Open Source: https://github.com/Camponotus-vagus/Squeeze7z<br/>Commit: Add Squeeze7z to File Organization Tools (#5066)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dd7a9c7cd19fff4b0e7b28cae380d55477368a]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Hub Bar</title>
-      <link>https://olehdemishev.github.io/AIHubBar/</link>
-      <guid isPermaLink="false">a1e7f002315e0c517017afec1aecac7538286ab8:AI Hub Bar</guid>
-      <pubDate>Thu, 26 Nov 2026 05:07:12 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: AI Hub Bar
-Description: 开源菜单栏应用，显示 Claude、Codex、Copilot、Gemini CLI 和 Cursor 的用量限额，列出所有正在运行的代理会话，并可直接在通知中回应它们的权限请求。
-Website: https://olehdemishev.github.io/AIHubBar/
-Open Source: https://github.com/OlehDemishev/AIHubBar
-Commit: Add AI Hub Bar to AI Tools (#5063)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a1e7f002315e0c517017afec1aecac7538286ab8</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: AI Hub Bar<br/>Description: 开源菜单栏应用，显示 Claude、Codex、Copilot、Gemini CLI 和 Cursor 的用量限额，列出所有正在运行的代理会话，并可直接在通知中回应它们的权限请求。<br/>Website: https://olehdemishev.github.io/AIHubBar/<br/>Open Source: https://github.com/OlehDemishev/AIHubBar<br/>Commit: Add AI Hub Bar to AI Tools (#5063)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a1e7f002315e0c517017afec1aecac7538286ab8]]></content:encoded>
     </item>
   </channel>
 </rss>
