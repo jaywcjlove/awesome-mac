@@ -800,6 +800,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [capcap](https://capcap.skyrin.fun) - Ferramenta nativa de captura de tela na barra de menu, com captura ao pressionar Command duas vezes, anotação, captura com rolagem, embelezamento, fixação e envio de imagens para hospedagem. [![Open-Source Software][OSS Icon]](https://github.com/realskyrin/capcap) ![Freeware][Freeware Icon]
 * [CleanShot X](https://cleanshot.com/) - Descubra uma forma superior de capturar a tela do seu Mac.
+* [Cleanss](https://cleanss.app/) - App de capturas de tela com fundos, molduras de janela e anotações que desfoca senhas e chaves de API no próprio dispositivo antes de compartilhar. Pago (compra única, a partir de US$ 19).
 * [CloudApp](https://www.getcloudapp.com/) - Trabalhe na velocidade do olhar. ![Freeware][Freeware Icon]
 * [Dropbox](https://www.dropbox.com/) - App do Dropbox que oferece captura e compartilhamento de screenshots de forma fácil ![Freeware][Freeware Icon]
 * [Flameshot](https://github.com/flameshot-org/flameshot) - Software de captura de tela poderoso, mas simples de usar. ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
