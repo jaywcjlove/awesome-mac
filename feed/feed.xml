@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:46:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:47:25 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Lydie</title>
+      <link>https://lydie.co/</link>
+      <guid isPermaLink="false">3551a2e3c2d8a8b76acbc759ea39f7f65c880b66:Lydie</guid>
+      <pubDate>Tue, 01 Dec 2026 03:47:25 GMT</pubDate>
+      <category>Reading and Writing Tools / Note-taking</category>
+      <description>Category: Reading and Writing Tools / Note-taking
+App: Lydie
+Description: Open-source writing app for a folder of Markdown files, with Notion-style blocks and databases.
+Website: https://lydie.co/
+Open Source: https://github.com/lydiehq/lydie
+Commit: Add Lydie to Note-taking (#5276)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Note-taking<br/>App: Lydie<br/>Description: Open-source writing app for a folder of Markdown files, with Notion-style blocks and databases.<br/>Website: https://lydie.co/<br/>Open Source: https://github.com/lydiehq/lydie<br/>Commit: Add Lydie to Note-taking (#5276)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66]]></content:encoded>
+    </item>
     <item>
       <title>Plenty</title>
       <link>https://plenty.klar.run</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/MMFoundation/OhMyShot
 Commit: Add OhMyShot to Screenshot Tools (#5079)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7d3d3193d465de26d98ceb529313ccd8e82a1755</description>
       <content:encoded><![CDATA[Category: Design and Product / Screenshot Tools<br/>App: OhMyShot<br/>Description: Native menu bar tool for screenshots, scrolling capture, annotation, pinning, screen recording with Studio auto-zoom, and on-device OCR.<br/>Website: https://www.ohmyshot.org/<br/>Open Source: https://github.com/MMFoundation/OhMyShot<br/>Commit: Add OhMyShot to Screenshot Tools (#5079)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7d3d3193d465de26d98ceb529313ccd8e82a1755]]></content:encoded>
-    </item>
-    <item>
-      <title>Earpiece</title>
-      <link>https://github.com/AllanLotta/earpiece</link>
-      <guid isPermaLink="false">c46bd96fc31360f111c2fd4c2777970630dd4ccb:Earpiece</guid>
-      <pubDate>Thu, 26 Nov 2026 16:06:25 GMT</pubDate>
-      <category>Audio and Video Tools / Audio Record and Process</category>
-      <description>Category: Audio and Video Tools / Audio Record and Process
-App: Earpiece
-Description: Menu bar call copilot that transcribes on-device, spots questions aimed at you and shows a suggested answer in the notch while the call is live, using your Claude subscription.
-Open Source: https://github.com/AllanLotta/earpiece
-Commit: Add Earpiece to Audio Record and Process (#5094)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46bd96fc31360f111c2fd4c2777970630dd4ccb</description>
-      <content:encoded><![CDATA[Category: Audio and Video Tools / Audio Record and Process<br/>App: Earpiece<br/>Description: Menu bar call copilot that transcribes on-device, spots questions aimed at you and shows a suggested answer in the notch while the call is live, using your Claude subscription.<br/>Open Source: https://github.com/AllanLotta/earpiece<br/>Commit: Add Earpiece to Audio Record and Process (#5094)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46bd96fc31360f111c2fd4c2777970630dd4ccb]]></content:encoded>
     </item>
   </channel>
 </rss>
