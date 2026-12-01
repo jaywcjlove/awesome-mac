@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:16:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:35:04 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Fresher</title>
+      <link>https://getfresher.app/</link>
+      <guid isPermaLink="false">e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e:Fresher</guid>
+      <pubDate>Tue, 01 Dec 2026 03:35:04 GMT</pubDate>
+      <category>Utilitários / Limpeza e desinstalação</category>
+      <description>Category: Utilitários / Limpeza e desinstalação
+App: Fresher
+Description: Limpador de disco de código aberto para desenvolvedores que explica cada categoria em linguagem simples com um nível de risco, move o que é removido para o Lixo e não faz nenhuma requisição de rede.
+Website: https://getfresher.app/
+Open Source: https://github.com/AlexSergey/fresher
+Commit: Add Fresher to Cleanup and Uninstall (#5266)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e</description>
+      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Fresher<br/>Description: Limpador de disco de código aberto para desenvolvedores que explica cada categoria em linguagem simples com um nível de risco, move o que é removido para o Lixo e não faz nenhuma requisição de rede.<br/>Website: https://getfresher.app/<br/>Open Source: https://github.com/AlexSergey/fresher<br/>Commit: Add Fresher to Cleanup and Uninstall (#5266)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e]]></content:encoded>
+    </item>
     <item>
       <title>GravityBox</title>
       <link>https://github.com/Enzoo404/gravitybox</link>
@@ -723,22 +738,6 @@ App Store: https://apps.apple.com/app/pixtamer/id6831520622?platform=mac
 Commit: Add Pixtamer to image tools (#3969)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/57c29ef3385c1fef2379d3170d5baeec36ed6fef</description>
       <content:encoded><![CDATA[Category: Design e Produto / Outras Ferramentas<br/>App: Pixtamer<br/>Description: Converta, comprima, redimensione e renomeie imagens em lote para JPEG, PNG, WebP e AVIF prontos para a web, com larguras responsivas e predefinições. Nada é enviado para a internet.<br/>Website: https://pixtamer.pages.dev<br/>Open Source: https://github.com/heysidhant/pixtamer<br/>App Store: https://apps.apple.com/app/pixtamer/id6831520622?platform=mac<br/>Commit: Add Pixtamer to image tools (#3969)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/57c29ef3385c1fef2379d3170d5baeec36ed6fef]]></content:encoded>
-    </item>
-    <item>
-      <title>App Vanish</title>
-      <link>https://appvanish.pages.dev</link>
-      <guid isPermaLink="false">93044da0a924cd6c870bf36ab20133d645cb8b85:App Vanish</guid>
-      <pubDate>Thu, 19 Nov 2026 05:15:17 GMT</pubDate>
-      <category>Utilitários / Limpeza e desinstalação</category>
-      <description>Category: Utilitários / Limpeza e desinstalação
-App: App Vanish
-Description: Solte um app na lixeira para removê-lo junto com os arquivos que ele deixou para trás. Arquivos duvidosos começam desmarcados e tudo vai para a Lixeira. A edição da App Store encontra restos de apps que você já apagou.
-Website: https://appvanish.pages.dev
-Open Source: https://github.com/heysidhant/appvanish
-App Store: https://apps.apple.com/app/app-vanish/id6831544178?platform=mac
-Commit: Add App Vanish to Cleanup and Uninstall (#4749)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93044da0a924cd6c870bf36ab20133d645cb8b85</description>
-      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: App Vanish<br/>Description: Solte um app na lixeira para removê-lo junto com os arquivos que ele deixou para trás. Arquivos duvidosos começam desmarcados e tudo vai para a Lixeira. A edição da App Store encontra restos de apps que você já apagou.<br/>Website: https://appvanish.pages.dev<br/>Open Source: https://github.com/heysidhant/appvanish<br/>App Store: https://apps.apple.com/app/app-vanish/id6831544178?platform=mac<br/>Commit: Add App Vanish to Cleanup and Uninstall (#4749)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93044da0a924cd6c870bf36ab20133d645cb8b85]]></content:encoded>
     </item>
   </channel>
 </rss>
