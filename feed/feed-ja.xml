@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:51:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:59:07 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SwarmHub</title>
+      <link>https://swarmhub.org</link>
+      <guid isPermaLink="false">939a1ab4c1d6dee9ad247c40f0ce25bc103b9349:SwarmHub</guid>
+      <pubDate>Tue, 01 Dec 2026 02:59:07 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: SwarmHub
+Description: Claude Code、Codex、Gemini CLI (beta)、OpenCode を、自分の Mac や SSH サーバー上で常駐チャットボットとして動かせるオープンソースのネイティブアプリ。
+Website: https://swarmhub.org
+Open Source: https://github.com/conrader/swarmhub
+Commit: Add SwarmHub to AI Tools (#5279)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: SwarmHub<br/>Description: Claude Code、Codex、Gemini CLI (beta)、OpenCode を、自分の Mac や SSH サーバー上で常駐チャットボットとして動かせるオープンソースのネイティブアプリ。<br/>Website: https://swarmhub.org<br/>Open Source: https://github.com/conrader/swarmhub<br/>Commit: Add SwarmHub to AI Tools (#5279)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349]]></content:encoded>
+    </item>
     <item>
       <title>Ferris IDEA</title>
       <link>https://github.com/DamienDrash/ferris-idea</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/floorianmb/tidywise
 Commit: Add Tidywise to File Organization Tools (#5049)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2dc7973dc0635da4a6afd6f61a39ad69ed335196</description>
       <content:encoded><![CDATA[Category: ユーティリティ / ファイル管理ツール<br/>App: Tidywise<br/>Description: Ollama を使って散らばったファイルを Markdown インデックス付きのトピックフォルダにローカルで整理するメニューバーアプリ。完全な元に戻す機能と読み取り専用 MCP サーバーを搭載。<br/>Open Source: https://github.com/floorianmb/tidywise<br/>Commit: Add Tidywise to File Organization Tools (#5049)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2dc7973dc0635da4a6afd6f61a39ad69ed335196]]></content:encoded>
-    </item>
-    <item>
-      <title>AppuBot</title>
-      <link>https://appubot.com</link>
-      <guid isPermaLink="false">2f9f19748f9c772c49d7cdff9086d099491965be:AppuBot</guid>
-      <pubDate>Wed, 25 Nov 2026 11:02:17 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: AppuBot
-Description: 手持ちのClaude、ChatGPT、Cursor、Grok、Copilotのプランで動き、役割の異なるボットがタスクを引き継ぎ合って実際のアプリやファイルで作業する、オープンソース（Apache 2.0）のAIボットチーム。
-Website: https://appubot.com
-Open Source: https://github.com/sarthakguptadev/AppuBot
-Commit: Add AppuBot to AI Tools (#5044)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f9f19748f9c772c49d7cdff9086d099491965be</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: AppuBot<br/>Description: 手持ちのClaude、ChatGPT、Cursor、Grok、Copilotのプランで動き、役割の異なるボットがタスクを引き継ぎ合って実際のアプリやファイルで作業する、オープンソース（Apache 2.0）のAIボットチーム。<br/>Website: https://appubot.com<br/>Open Source: https://github.com/sarthakguptadev/AppuBot<br/>Commit: Add AppuBot to AI Tools (#5044)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f9f19748f9c772c49d7cdff9086d099491965be]]></content:encoded>
     </item>
   </channel>
 </rss>
