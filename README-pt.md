@@ -1748,6 +1748,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Launchy](https://apple.co/3PLI2AH) - Um lançador e alternador de apps que usa um menu radial.
 * [Lazy](https://www.lazy-app.com/) - Comandos pelo teclado para gerenciar o seu ambiente diretamente do seu Mac.
 * [Linear Mouse](https://linearmouse.app/) - Controle total do mouse. Altere a velocidade, a direção da rolagem, o tipo de ponteiro e muito mais. [![Open-Source Software][OSS Icon]](https://github.com/linearmouse/linearmouse)
+* [LinkerBell](https://www.linkerbell.app) - Seletor de navegador que abre cada link no navegador, perfil de navegador ou janela já aberta certa, com regras por site ou pelo app de origem e um lançador que busca abas abertas e favoritos em vários navegadores. ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [LinkUnbound](https://www.linkunbound.app/) - Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link. [![Open-Source Software][OSS Icon]](https://github.com/rgdevment/LinkUnbound) ![Freeware][Freeware Icon]
 * [Macaify](https://macaify.com) - Uso rápido do ChatGPT, leve, limpo e com foco no teclado. ![Freeware][Freeware Icon]
 * [Mac Mouse Fix](https://macmousefix.com) - Uma forma simples de melhorar o seu mouse. [![Open-Source Software][OSS Icon]](https://github.com/noah-nuebling/mac-mouse-fix) ![Freeware][Freeware Icon]
