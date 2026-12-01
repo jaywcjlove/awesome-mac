@@ -876,6 +876,7 @@ Awesome Mac
 * [ani](https://github.com/open-ani/ani) 一站式在线弹幕追番平台：全自动 BT + 在线多数据源聚合，离线缓存，Bangumi 收藏同步，弹幕云过滤 [![Open-Source Software][OSS Icon]](https://github.com/open-ani/ani) ![Freeware][Freeware Icon]
 * [AnimacX](https://github.com/AnimacX/AnimacX) - 一款可以追番时拥有在线弹幕的本地视频播放器 [![Open-Source Software][OSS Icon]](https://github.com/AnimacX/AnimacX) ![Freeware][Freeware Icon]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 离线自动生成字幕，逐词对齐时间，支持字幕样式，可导出 SRT/VTT 或直接烧录到视频。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/captionshaper) ![Freeware][Freeware Icon]
+* [Clipshaper](https://hollowbit.dev/clipshaper/) - 免费离线短视频工具，把长视频变成带字幕的竖屏短片，没有水印。 [![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/clipshaper) ![Freeware][Freeware Icon]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/fileshaper) ![Freeware][Freeware Icon]
 * [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) - 原生 FFmpeg 图形工具，支持批量转 MP4、裁剪时长与画面、旋转和合并。 [![Open-Source Software][OSS Icon]](https://github.com/ixiehao/MP4Flow) ![Freeware][Freeware Icon]
 * [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) - 将一整个文件夹的口播素材自动粗剪成 Final Cut Pro 项目，在本机用 Whisper 转写，并由本地或云端 AI 模型选择剪辑点。 [![Open-Source Software][OSS Icon]](https://github.com/Bouliw/fcpxml-roughcut) ![Freeware][Freeware Icon]
