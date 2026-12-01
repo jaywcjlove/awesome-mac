@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:42:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Whoprrr</title>
+      <link>https://whoprrr.app/?from=github</link>
+      <guid isPermaLink="false">461622809eeeb939b05d17b9522c7681cac298ca:Whoprrr</guid>
+      <pubDate>Tue, 01 Dec 2026 03:42:19 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Whoprrr
+Description: 开源菜单栏应用，集窗口吸附、剪贴板历史、按键与鼠标重映射、系统均衡器、虚拟麦克风和显示器控制于一体，并可在设备变化时通过配方自动切换设置。
+Website: https://whoprrr.app/?from=github
+Open Source: https://github.com/ticodb/whoprrr
+Commit: Add Whoprrr to Menu Bar Tools (#5274)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Whoprrr<br/>Description: 开源菜单栏应用，集窗口吸附、剪贴板历史、按键与鼠标重映射、系统均衡器、虚拟麦克风和显示器控制于一体，并可在设备变化时通过配方自动切换设置。<br/>Website: https://whoprrr.app/?from=github<br/>Open Source: https://github.com/ticodb/whoprrr<br/>Commit: Add Whoprrr to Menu Bar Tools (#5274)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca]]></content:encoded>
+    </item>
     <item>
       <title>Fresher</title>
       <link>https://getfresher.app/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/AllanLotta/earpiece
 Commit: Add Earpiece to Audio Record and Process (#5094)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46bd96fc31360f111c2fd4c2777970630dd4ccb</description>
       <content:encoded><![CDATA[Category: 音频和视频 / 音频录制与编辑<br/>App: Earpiece<br/>Description: 菜单栏通话助手，在设备上转写通话，识别向你提出的问题，并在通话进行中于刘海区域显示建议回答，使用你的 Claude 订阅。<br/>Open Source: https://github.com/AllanLotta/earpiece<br/>Commit: Add Earpiece to Audio Record and Process (#5094)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46bd96fc31360f111c2fd4c2777970630dd4ccb]]></content:encoded>
-    </item>
-    <item>
-      <title>Friday</title>
-      <link>https://www.tryfridaywork.com</link>
-      <guid isPermaLink="false">e7125a2e9aac0b2c5c03408d0b77c4b5294e560d:Friday</guid>
-      <pubDate>Thu, 26 Nov 2026 06:26:48 GMT</pubDate>
-      <category>开发者工具 / 编辑器</category>
-      <description>Category: 开发者工具 / 编辑器
-App: Friday
-Description: 免费开源应用，让 Claude Code、Codex、Cursor 等编程代理协同工作：共享任务板、每个代理独立的 git worktree、带行内批注的差异审查，并在某个代理达到用量上限时把任务交给另一个代理。
-Website: https://www.tryfridaywork.com
-Open Source: https://github.com/splashxmoon/friday-code
-Commit: Add Friday to IDEs (#4151)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e7125a2e9aac0b2c5c03408d0b77c4b5294e560d</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 编辑器<br/>App: Friday<br/>Description: 免费开源应用，让 Claude Code、Codex、Cursor 等编程代理协同工作：共享任务板、每个代理独立的 git worktree、带行内批注的差异审查，并在某个代理达到用量上限时把任务交给另一个代理。<br/>Website: https://www.tryfridaywork.com<br/>Open Source: https://github.com/splashxmoon/friday-code<br/>Commit: Add Friday to IDEs (#4151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e7125a2e9aac0b2c5c03408d0b77c4b5294e560d]]></content:encoded>
     </item>
   </channel>
 </rss>
