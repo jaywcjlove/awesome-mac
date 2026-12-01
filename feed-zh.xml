@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:47:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:56:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ForceLookupAI</title>
+      <link>https://github.com/OptiGTO/ForceLookupAI</link>
+      <guid isPermaLink="false">0b0d02ed2e6e84c76b2032e53fae50f35b465d6d:ForceLookupAI</guid>
+      <pubDate>Tue, 01 Dec 2026 03:56:15 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: ForceLookupAI
+Description: 将 Force Click 手势转换为即时 AI 查询弹窗的原生菜单栏应用，支持接入 Claude Code、Codex、Ollama、Gemini CLI 或自定义脚本等本地 AI CLI。
+Open Source: https://github.com/OptiGTO/ForceLookupAI
+Commit: Add ForceLookupAI to AI Tools (#5296)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: ForceLookupAI<br/>Description: 将 Force Click 手势转换为即时 AI 查询弹窗的原生菜单栏应用，支持接入 Claude Code、Codex、Ollama、Gemini CLI 或自定义脚本等本地 AI CLI。<br/>Open Source: https://github.com/OptiGTO/ForceLookupAI<br/>Commit: Add ForceLookupAI to AI Tools (#5296)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d]]></content:encoded>
+    </item>
     <item>
       <title>Lydie</title>
       <link>https://lydie.co/</link>
@@ -724,20 +738,6 @@ Open Source: https://github.com/krystofbe/festive-lights
 Commit: Add FestiveLights to Menu Bar Tools (#5105)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b772cbd5ff6589b5a9c1890efe1580c64a4389f1</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: FestiveLights<br/>Description: 在菜单栏下方和程序坞上挂起圣诞彩灯，还有会落在窗口上的雪花。<br/>Website: https://www.blackbox.ms/festive/en/<br/>Open Source: https://github.com/krystofbe/festive-lights<br/>Commit: Add FestiveLights to Menu Bar Tools (#5105)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b772cbd5ff6589b5a9c1890efe1580c64a4389f1]]></content:encoded>
-    </item>
-    <item>
-      <title>VirtualBuddy</title>
-      <link>https://github.com/insidegui/VirtualBuddy</link>
-      <guid isPermaLink="false">e23e94813fadfe60054b891dfb0ff28b8bd07800:VirtualBuddy</guid>
-      <pubDate>Thu, 26 Nov 2026 16:59:00 GMT</pubDate>
-      <category>虚拟机</category>
-      <description>Category: 虚拟机
-App: VirtualBuddy
-Description: 在搭载 Apple 芯片的 Mac 上运行 macOS 和 ARM Linux 虚拟机。
-Open Source: https://github.com/insidegui/VirtualBuddy
-Commit: Add VirtualBuddy to virtualization tools (#5097)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e23e94813fadfe60054b891dfb0ff28b8bd07800</description>
-      <content:encoded><![CDATA[Category: 虚拟机<br/>App: VirtualBuddy<br/>Description: 在搭载 Apple 芯片的 Mac 上运行 macOS 和 ARM Linux 虚拟机。<br/>Open Source: https://github.com/insidegui/VirtualBuddy<br/>Commit: Add VirtualBuddy to virtualization tools (#5097)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e23e94813fadfe60054b891dfb0ff28b8bd07800]]></content:encoded>
     </item>
   </channel>
 </rss>
