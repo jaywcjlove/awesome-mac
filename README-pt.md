@@ -1026,6 +1026,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Clientes de E-mail
 
 * [Airmail](https://airmailapp.com) - Cliente de e-mail rápido. Para Mac OS e iOS.
+* [Brieftaube](https://getbrieftaube.com/en/) - Cliente de e-mail nativo para macOS com núcleo em Rust, privacidade local-first, busca em PDFs e IA opcional via MCP. Gratuito para uso pessoal. ![Freeware][Freeware Icon]
 * [CanaryMail](https://canarymail.io/) - Aplicativo de e-mail seguro para Mac e iPhone, com suporte nativo a PGP e assistência de IA. ![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/us/app/canary-mail-email-meet-ai/id1236045954?platform=mac)
 * [ElectronMail](https://github.com/vladimiry/ElectronMail) - Cliente desktop não oficial baseado em Electron para o ProtonMail. [![Open-Source Software][OSS Icon]](https://github.com/vladimiry/ElectronMail) ![Freeware][Freeware Icon]
 * [Foxmail](https://www.foxmail.com/mac/en) - Cliente de e-mail rápido. ![Freeware][Freeware Icon]
