@@ -211,6 +211,7 @@ Awesome Mac
 * [Coincide](https://coincide.dev) - 开源的原生编程代理工作区（Claude Code、Codex、Cursor、Grok Build、OpenCode、Antigravity），同一个线程可以中途切换代理。 [![Open-Source Software][OSS Icon]](https://github.com/apoorvdarshan/coincide) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [CotEditor](https://coteditor.com) - 轻量级的纯文本编辑器。 [![Open-Source Software][OSS Icon]](https://github.com/coteditor/CotEditor/) ![Freeware][Freeware Icon]
 * [Cursor](https://www.cursor.com/) - 支持自动补全、聊天和智能体能力的 AI 代码编辑器。 ![Freeware][Freeware Icon]
+* [DASH](https://dashcanvas.dev/?utm_source=github&utm_medium=list&utm_content=awesome-mac) - 桌面画布，可在真实终端中并排运行 Claude Code、Codex、Antigravity、Grok、OpenCode 和 Kimi，附带任务板、实时 git 差异，并在需要你处理的项目标签上显示标记。
 * [Deco IDE](https://www.decosoftware.com/) - React Native IDE 支持控件拖拽界面实时变更。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/decosoftware/deco-ide)
 * [Espresso](http://espressoapp.com/) - Web 编程利器，具备了快速且强大的编辑功能、专业检查与分类、即时预览编辑成果、发布与同步功能等。
 * [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) - 开源的 Rust IDE，内置 SQL 客户端，并将其操作作为 MCP 工具提供给你自带的 AI 代理。 [![Open-Source Software][OSS Icon]](https://github.com/DamienDrash/ferris-idea) ![Freeware][Freeware Icon]
