@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:47:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:56:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ForceLookupAI</title>
+      <link>https://github.com/OptiGTO/ForceLookupAI</link>
+      <guid isPermaLink="false">0b0d02ed2e6e84c76b2032e53fae50f35b465d6d:ForceLookupAI</guid>
+      <pubDate>Tue, 01 Dec 2026 03:56:15 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: ForceLookupAI
+Description: Force Click ジェスチャーを Claude Code、Codex、Ollama、Gemini CLI やカスタムスクリプトなどのローカル AI CLI で動作する即時ルックアップポップオーバーに変えるネイティブメニューバーアプリ。
+Open Source: https://github.com/OptiGTO/ForceLookupAI
+Commit: Add ForceLookupAI to AI Tools (#5296)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: ForceLookupAI<br/>Description: Force Click ジェスチャーを Claude Code、Codex、Ollama、Gemini CLI やカスタムスクリプトなどのローカル AI CLI で動作する即時ルックアップポップオーバーに変えるネイティブメニューバーアプリ。<br/>Open Source: https://github.com/OptiGTO/ForceLookupAI<br/>Commit: Add ForceLookupAI to AI Tools (#5296)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d]]></content:encoded>
+    </item>
     <item>
       <title>Lydie</title>
       <link>https://lydie.co/</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/insidegui/VirtualBuddy
 Commit: Add VirtualBuddy to virtualization tools (#5097)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e23e94813fadfe60054b891dfb0ff28b8bd07800</description>
       <content:encoded><![CDATA[Category: 開発ツール / 仮想化<br/>App: VirtualBuddy<br/>Description: Appleシリコン搭載MacでmacOSとARM Linuxの仮想マシンを実行するツール。<br/>Open Source: https://github.com/insidegui/VirtualBuddy<br/>Commit: Add VirtualBuddy to virtualization tools (#5097)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e23e94813fadfe60054b891dfb0ff28b8bd07800]]></content:encoded>
-    </item>
-    <item>
-      <title>OhMyShot</title>
-      <link>https://www.ohmyshot.org/</link>
-      <guid isPermaLink="false">7d3d3193d465de26d98ceb529313ccd8e82a1755:OhMyShot</guid>
-      <pubDate>Thu, 26 Nov 2026 16:51:11 GMT</pubDate>
-      <category>デザインとプロダクト / スクリーンショットツール</category>
-      <description>Category: デザインとプロダクト / スクリーンショットツール
-App: OhMyShot
-Description: スクリーンショット、スクロールキャプチャ、注釈、ピン留め、Studio 自動ズーム録画、オンデバイス OCR を備えたネイティブなメニューバーツール。
-Website: https://www.ohmyshot.org/
-Open Source: https://github.com/MMFoundation/OhMyShot
-Commit: Add OhMyShot to Screenshot Tools (#5079)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7d3d3193d465de26d98ceb529313ccd8e82a1755</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: OhMyShot<br/>Description: スクリーンショット、スクロールキャプチャ、注釈、ピン留め、Studio 自動ズーム録画、オンデバイス OCR を備えたネイティブなメニューバーツール。<br/>Website: https://www.ohmyshot.org/<br/>Open Source: https://github.com/MMFoundation/OhMyShot<br/>Commit: Add OhMyShot to Screenshot Tools (#5079)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7d3d3193d465de26d98ceb529313ccd8e82a1755]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:47:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:56:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ForceLookupAI</title>
+      <link>https://github.com/OptiGTO/ForceLookupAI</link>
+      <guid isPermaLink="false">0b0d02ed2e6e84c76b2032e53fae50f35b465d6d:ForceLookupAI</guid>
+      <pubDate>Tue, 01 Dec 2026 03:56:15 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: ForceLookupAI
+Description: App nativo na barra de menus que transforma o Force Click em um popover de consulta com IA usando qualquer CLI local como Claude Code, Codex, Ollama, Gemini CLI ou scripts personalizados.
+Open Source: https://github.com/OptiGTO/ForceLookupAI
+Commit: Add ForceLookupAI to AI Tools (#5296)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: ForceLookupAI<br/>Description: App nativo na barra de menus que transforma o Force Click em um popover de consulta com IA usando qualquer CLI local como Claude Code, Codex, Ollama, Gemini CLI ou scripts personalizados.<br/>Open Source: https://github.com/OptiGTO/ForceLookupAI<br/>Commit: Add ForceLookupAI to AI Tools (#5296)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d]]></content:encoded>
+    </item>
     <item>
       <title>Lydie</title>
       <link>https://lydie.co/</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/KLWSharpe/tietie
 Commit: Add Tietie to Clipboard Tools (#4795)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f97b4fd262167de7615787424bce94f435f738c</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Área de Transferência<br/>App: Tietie<br/>Description: Histórico da área de transferência de código aberto para Mac e Windows, com colagem por teclas numéricas e busca de texto dentro de imagens, com interface em chinês tradicional.<br/>Open Source: https://github.com/KLWSharpe/tietie<br/>Commit: Add Tietie to Clipboard Tools (#4795)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f97b4fd262167de7615787424bce94f435f738c]]></content:encoded>
-    </item>
-    <item>
-      <title>Xylem</title>
-      <link>https://xylem.t1nkl.dev</link>
-      <guid isPermaLink="false">6ba0b4444fa5f26eefed1438cdd268eb9645a0d5:Xylem</guid>
-      <pubDate>Thu, 19 Nov 2026 05:47:10 GMT</pubDate>
-      <category>Aplicativos de Terminal</category>
-      <description>Category: Aplicativos de Terminal
-App: Xylem
-Description: Terminal nativo para o Claude Code com abas que retomam suas sessões, acompanhamento de contexto e custo e um painel com as skills, MCP e git do projeto.
-Website: https://xylem.t1nkl.dev
-Open Source: https://github.com/t1nkl/xylem
-Commit: Add Xylem to Terminal Apps (#4762)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6ba0b4444fa5f26eefed1438cdd268eb9645a0d5</description>
-      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: Xylem<br/>Description: Terminal nativo para o Claude Code com abas que retomam suas sessões, acompanhamento de contexto e custo e um painel com as skills, MCP e git do projeto.<br/>Website: https://xylem.t1nkl.dev<br/>Open Source: https://github.com/t1nkl/xylem<br/>Commit: Add Xylem to Terminal Apps (#4762)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6ba0b4444fa5f26eefed1438cdd268eb9645a0d5]]></content:encoded>
     </item>
   </channel>
 </rss>
