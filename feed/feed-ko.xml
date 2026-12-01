@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:16:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:26:47 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CleanerXcode</title>
+      <link>https://github.com/didisouzacosta/CleanerXcode</link>
+      <guid isPermaLink="false">0a28dcea69b928d47256e9362dcda8d2922d12a2:CleanerXcode</guid>
+      <pubDate>Tue, 01 Dec 2026 03:26:47 GMT</pubDate>
+      <category>개발 도구 / 개발자 유틸리티</category>
+      <description>Category: 개발 도구 / 개발자 유틸리티
+App: CleanerXcode
+Description: DerivedData, 캐시, 아카이브, 오래된 시뮬레이터와 런타임 등 Xcode가 남기는 데이터를 정리해 디스크 공간을 확보하는 오픈소스 도구입니다.
+Open Source: https://github.com/didisouzacosta/CleanerXcode
+Commit: Add CleanerXcode to Developer Utilities (#5264)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a28dcea69b928d47256e9362dcda8d2922d12a2</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: CleanerXcode<br/>Description: DerivedData, 캐시, 아카이브, 오래된 시뮬레이터와 런타임 등 Xcode가 남기는 데이터를 정리해 디스크 공간을 확보하는 오픈소스 도구입니다.<br/>Open Source: https://github.com/didisouzacosta/CleanerXcode<br/>Commit: Add CleanerXcode to Developer Utilities (#5264)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a28dcea69b928d47256e9362dcda8d2922d12a2]]></content:encoded>
+    </item>
     <item>
       <title>GravityBox</title>
       <link>https://github.com/Enzoo404/gravitybox</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/qybaihe/botark
 Commit: Add BotArk to AI Tools (EN/ZH/JA/KO/PT) (#5070)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dd656cab30d07dfffdda4791fa81c1edce3cca12</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: BotArk<br/>Description: Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, Hermes를 하나로 통합하는 오픈 소스(MIT) 데스크톱 워크스페이스. 멀티 에이전트 협업 룸, 계정별 프록시 격리, 승인 기반 로컬 MCP 지원.<br/>Website: https://qybaihe.github.io/botark/<br/>Open Source: https://github.com/qybaihe/botark<br/>Commit: Add BotArk to AI Tools (EN/ZH/JA/KO/PT) (#5070)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dd656cab30d07dfffdda4791fa81c1edce3cca12]]></content:encoded>
-    </item>
-    <item>
-      <title>Squeeze7z</title>
-      <link>https://github.com/Camponotus-vagus/Squeeze7z</link>
-      <guid isPermaLink="false">e1dd7a9c7cd19fff4b0e7b28cae380d55477368a:Squeeze7z</guid>
-      <pubDate>Thu, 26 Nov 2026 05:11:26 GMT</pubDate>
-      <category>유틸리티 / 파일 정리 도구</category>
-      <description>Category: 유틸리티 / 파일 정리 도구
-App: Squeeze7z
-Description: 파일 종류별로 압축 방식을 고르고 모든 파일을 검증한 뒤 폴더와 압축 파일을 더 작은 7z 파일로 다시 압축하는 오픈 소스 도구.
-Open Source: https://github.com/Camponotus-vagus/Squeeze7z
-Commit: Add Squeeze7z to File Organization Tools (#5066)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dd7a9c7cd19fff4b0e7b28cae380d55477368a</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: Squeeze7z<br/>Description: 파일 종류별로 압축 방식을 고르고 모든 파일을 검증한 뒤 폴더와 압축 파일을 더 작은 7z 파일로 다시 압축하는 오픈 소스 도구.<br/>Open Source: https://github.com/Camponotus-vagus/Squeeze7z<br/>Commit: Add Squeeze7z to File Organization Tools (#5066)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dd7a9c7cd19fff4b0e7b28cae380d55477368a]]></content:encoded>
     </item>
   </channel>
 </rss>
