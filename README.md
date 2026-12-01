@@ -853,6 +853,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Screen Recording
 
+* [AgentCut](https://github.com/AmirS2411/agentcut) - Screen recorder for AI agents. An agent drives the recording over MCP or a local API; one take produces a video with auto-zoom, click effects and step captions, plus a written step-by-step guide. [![Open-Source Software][OSS Icon]](https://github.com/AmirS2411/agentcut) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Back to Bug](https://github.com/skarpovdev/backtobug) - Menu bar replay recorder that saves recent screen activity as video for bug reports. [![Open-Source Software][OSS Icon]](https://github.com/skarpovdev/backtobug) ![Freeware][Freeware Icon]
 * [BetterCapture](https://jsattler.github.io/BetterCapture/) - Free and open source screen recorder with professional encoding support. [![Open-Source Software][OSS Icon]](https://github.com/jsattler/BetterCapture) ![Freeware][Freeware Icon]
 * [Capty](https://capty.app/) - Screen capture and recording tool with built-in editing and annotations.
