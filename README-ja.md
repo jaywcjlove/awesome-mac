@@ -853,6 +853,7 @@ Awesome Mac
 
 ### 画面録画
 
+* [AutoZoom](https://autozoom.app/) - カーソルを追いかけ、クリックするたびに自動でズームする画面録画ツール。モーションブラー、AI 字幕、カメラレイアウト付き。有料（月額 $7.99 または買い切り $69）。
 * [Back to Bug](https://github.com/skarpovdev/backtobug) - バグ報告用に直前の画面操作を動画として保存できるメニューバー常駐の録画ツール。 [![Open-Source Software][OSS Icon]](https://github.com/skarpovdev/backtobug) ![Freeware][Freeware Icon]
 * [BetterCapture](https://jsattler.github.io/BetterCapture/) - プロフェッショナルなエンコーディングサポートを備えた無料のオープンソーススクリーンレコーダー。 [![Open-Source Software][OSS Icon]](https://github.com/jsattler/BetterCapture) ![Freeware][Freeware Icon]
 * [Capty](https://capty.app/) - 編集機能と注釈機能を備えた画面キャプチャ・録画ツール。
