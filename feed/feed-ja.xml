@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:33:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:53:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Rota</title>
+      <link>https://github.com/psardana/rota</link>
+      <guid isPermaLink="false">a98a42e87be6361bb234ec286d132502bae8c3bd:Rota</guid>
+      <pubDate>Tue, 01 Dec 2026 13:53:22 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Rota
+Description: Claude Code や Codex などのコーディングエージェントに、Mac の CPU・メモリ・GPU をいつ使ってよいかを伝え、あなたが確保した時間を避けて作業を動かす、メニューバーアプリ付きのオープンソースのゲートキーパー。
+Open Source: https://github.com/psardana/rota
+Commit: Add Rota to AI Tools (#5311)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Rota<br/>Description: Claude Code や Codex などのコーディングエージェントに、Mac の CPU・メモリ・GPU をいつ使ってよいかを伝え、あなたが確保した時間を避けて作業を動かす、メニューバーアプリ付きのオープンソースのゲートキーパー。<br/>Open Source: https://github.com/psardana/rota<br/>Commit: Add Rota to AI Tools (#5311)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd]]></content:encoded>
+    </item>
     <item>
       <title>Transcripted</title>
       <link>https://transcripted.app</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/Hensobo/earth-now
 Commit: Add Earth Now to General Tools (all locales) (#5129)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01f740a68dd238f5fd7eb9a013c45d599750daf7</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Earth Now<br/>Description: 実際の太陽の位置、街の灯り、衛星の雲を反映したライブ3D地球をデスクトップ壁紙に。<br/>Website: https://hensobo.github.io/earth-now/<br/>Open Source: https://github.com/Hensobo/earth-now<br/>Commit: Add Earth Now to General Tools (all locales) (#5129)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01f740a68dd238f5fd7eb9a013c45d599750daf7]]></content:encoded>
-    </item>
-    <item>
-      <title>WindowShade</title>
-      <link>https://windowshade.aaronlau.me/en/</link>
-      <guid isPermaLink="false">704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034:WindowShade</guid>
-      <pubDate>Fri, 27 Nov 2026 10:23:10 GMT</pubDate>
-      <category>ユーティリティ / ウィンドウ管理</category>
-      <description>Category: ユーティリティ / ウィンドウ管理
-App: WindowShade
-Description: タイトルバーをダブルクリックすると、ウィンドウがその場で細いバーに巻き上がります。ピン留めプレビューとピクチャ・イン・ピクチャにも対応。
-Website: https://windowshade.aaronlau.me/en/
-Open Source: https://github.com/surfine/WindowShade
-Commit: Add WindowShade to Window Management (#5126)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: WindowShade<br/>Description: タイトルバーをダブルクリックすると、ウィンドウがその場で細いバーに巻き上がります。ピン留めプレビューとピクチャ・イン・ピクチャにも対応。<br/>Website: https://windowshade.aaronlau.me/en/<br/>Open Source: https://github.com/surfine/WindowShade<br/>Commit: Add WindowShade to Window Management (#5126)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034]]></content:encoded>
     </item>
   </channel>
 </rss>
