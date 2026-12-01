@@ -836,6 +836,7 @@ Awesome Mac
 ### Email
 
 * [Airmail](http://airmailapp.com) - 快速的邮件客户端支持 Mac 和 iPhone。
+* [Brieftaube](https://getbrieftaube.com/en/) - 基于 Rust 核心的原生 macOS 邮件客户端，本地优先、支持 PDF 全文搜索和可选 MCP AI 助手，个人免费使用。 ![Freeware][Freeware Icon]
 * [Foxmail](http://www.foxmail.com/mac/) - 快速的邮件客户端。![Freeware][Freeware Icon]
 * [网易邮箱大师](http://mail.163.com/dashi/) - 全平台的邮箱管理客户端，网易邮箱大师电脑版。 ![Freeware][Freeware Icon]
 * [MailTags](https://smallcubed.com/) - 管理和组织邮件，日程和标签进行分类邮件。

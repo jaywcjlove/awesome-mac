@@ -1069,6 +1069,7 @@ Awesome Mac
 ### メールクライアント
 
 * [Airmail](http://airmailapp.com) - 高速メールクライアント。Mac OSとiOSの両方に対応。
+* [Brieftaube](https://getbrieftaube.com/en/) - Rustコア採用のネイティブmacOSメールクライアント。ローカル優先のプライバシー、PDF全文検索、MCP対応AI連携（任意）。個人利用は無料。 ![Freeware][Freeware Icon]
 * [CanaryMail](https://canarymail.io/) - PGPサポートとAIアシスタンスが内蔵されたMacおよびiPhone用のセキュアなメールアプリ。 ![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/us/app/canary-mail-email-meet-ai/id1236045954?platform=mac)
 * [ElectronMail](https://github.com/vladimiry/ElectronMail) - Electronベースの非公式ProtonMailデスクトップクライアント。 [![Open-Source Software][OSS Icon]](https://github.com/vladimiry/ElectronMail) ![Freeware][Freeware Icon]
 * [Foxmail](http://www.foxmail.com/mac/en) - 高速メールクライアント。 ![Freeware][Freeware Icon]

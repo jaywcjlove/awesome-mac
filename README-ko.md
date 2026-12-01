@@ -906,6 +906,7 @@ Awesome Mac
 ### 이메일 클라이언트
 
 * [Airmail](https://airmailapp.com/) - Mac용 빠른 메일 클라이언트.
+* [Brieftaube](https://getbrieftaube.com/en/) - Rust 코어 기반 네이티브 macOS 이메일 클라이언트. 로컬 우선 프라이버시, PDF 전문 검색, 선택적 MCP AI 지원. 개인 사용 무료. ![Freeware][Freeware Icon]
 * [Canary Mail](https://canarymail.io/) - PGP 및 AI를 지원하는 안전한 이메일 앱. ![Freeware][Freeware Icon]
 * [Foxmail](http://www.foxmail.com/) - 빠른 이메일 클라이언트. ![Freeware][Freeware Icon]
 * [Mailspring](https://getmailspring.com/) - 아름답고 빠른 오픈 소스 메일 클라이언트. [![Open-Source Software][OSS Icon]](https://github.com/Foundry376/Mailspring) ![Freeware][Freeware Icon]
