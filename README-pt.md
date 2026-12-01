@@ -1289,6 +1289,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Lun](https://lunbrowser.com/) - Navegador WebKit pequeno e silencioso, com abas na barra lateral, espaços, Split View, extensões do Chrome e importação do Arc. [![Open-Source Software][OSS Icon]](https://github.com/petterblaasmo/lun) ![Freeware][Freeware Icon]
 * [Microsoft Edge](https://www.microsoft.com/edge) - Microsoft Edge, baseado em Chromium, mas desenvolvido pela MS ![Freeware][Freeware Icon]
 * [Min](https://minbrowser.org/) - Navegador rápido e minimalista que protege sua privacidade. [![Open-Source Software][OSS Icon]](https://github.com/minbrowser/min) ![Freeware][Freeware Icon]
+* [Moordeck](https://moordeck.com) - Navegador Chromium isolado local-first para macOS com proxies por perfil e controle de agentes de IA Zero-CDP via MCP/CLI, com plano local gratuito. ![Freeware][Freeware Icon]
 * [Opera](https://www.opera.com) - Navegue mais rápido e sem distrações, com bloqueio de anúncios e navegação privada. ![Freeware][Freeware Icon]
 * [Ora](https://github.com/the-ora/browser) - Navegador de código aberto com espaços, gerenciamento de abas e barra lateral vertical. [![Open-Source Software][OSS Icon]](https://github.com/the-ora/browser) ![Freeware][Freeware Icon]
 * [Orion](https://browser.kagi.com/) - Navegador leve baseado em WebKit, com suporte a extensões do Chrome e do Firefox. ![Freeware][Freeware Icon]
