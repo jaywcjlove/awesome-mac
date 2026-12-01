@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:42:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:46:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Plenty</title>
+      <link>https://plenty.klar.run</link>
+      <guid isPermaLink="false">3117bdcd629ed3861efd5587237ade7eb73a67d8:Plenty</guid>
+      <pubDate>Tue, 01 Dec 2026 03:46:01 GMT</pubDate>
+      <category>Utilities / Cleanup and Uninstall</category>
+      <description>Category: Utilities / Cleanup and Uninstall
+App: Plenty
+Description: Open-source cleaner that measures disk, memory and CPU with real numbers instead of a score, fixes only what&apos;s actually wrong, and moves what it cleans to the Trash so you can restore it from History.
+Website: https://plenty.klar.run
+Open Source: https://github.com/klar-run/plenty
+Commit: Add Plenty to Cleanup and Uninstall (#5288)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8</description>
+      <content:encoded><![CDATA[Category: Utilities / Cleanup and Uninstall<br/>App: Plenty<br/>Description: Open-source cleaner that measures disk, memory and CPU with real numbers instead of a score, fixes only what&apos;s actually wrong, and moves what it cleans to the Trash so you can restore it from History.<br/>Website: https://plenty.klar.run<br/>Open Source: https://github.com/klar-run/plenty<br/>Commit: Add Plenty to Cleanup and Uninstall (#5288)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8]]></content:encoded>
+    </item>
     <item>
       <title>Whoprrr</title>
       <link>https://whoprrr.app/?from=github</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/AllanLotta/earpiece
 Commit: Add Earpiece to Audio Record and Process (#5094)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46bd96fc31360f111c2fd4c2777970630dd4ccb</description>
       <content:encoded><![CDATA[Category: Audio and Video Tools / Audio Record and Process<br/>App: Earpiece<br/>Description: Menu bar call copilot that transcribes on-device, spots questions aimed at you and shows a suggested answer in the notch while the call is live, using your Claude subscription.<br/>Open Source: https://github.com/AllanLotta/earpiece<br/>Commit: Add Earpiece to Audio Record and Process (#5094)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46bd96fc31360f111c2fd4c2777970630dd4ccb]]></content:encoded>
-    </item>
-    <item>
-      <title>Friday</title>
-      <link>https://www.tryfridaywork.com</link>
-      <guid isPermaLink="false">e7125a2e9aac0b2c5c03408d0b77c4b5294e560d:Friday</guid>
-      <pubDate>Thu, 26 Nov 2026 06:26:48 GMT</pubDate>
-      <category>Developer Tools / IDEs</category>
-      <description>Category: Developer Tools / IDEs
-App: Friday
-Description: Free, open-source app that runs Claude Code, Codex, Cursor and other coding agents as one team, with a shared task board, a git worktree per agent, diff review with line notes, and a hand-off when one hits its usage limit.
-Website: https://www.tryfridaywork.com
-Open Source: https://github.com/splashxmoon/friday-code
-Commit: Add Friday to IDEs (#4151)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e7125a2e9aac0b2c5c03408d0b77c4b5294e560d</description>
-      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Friday<br/>Description: Free, open-source app that runs Claude Code, Codex, Cursor and other coding agents as one team, with a shared task board, a git worktree per agent, diff review with line notes, and a hand-off when one hits its usage limit.<br/>Website: https://www.tryfridaywork.com<br/>Open Source: https://github.com/splashxmoon/friday-code<br/>Commit: Add Friday to IDEs (#4151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e7125a2e9aac0b2c5c03408d0b77c4b5294e560d]]></content:encoded>
     </item>
   </channel>
 </rss>
