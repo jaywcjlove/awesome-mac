@@ -418,6 +418,7 @@ Awesome Mac
 * [Threadlines](https://www.threadlines.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode, Cursor)를 위한 오픈소스 데스크톱 앱. 여러 에이전트가 하나의 스레드를 함께 쓰고, 스레드마다 독립된 git 워크트리를 사용한다. [![Open-Source Software][OSS Icon]](https://github.com/Threadlines/threadlines) ![Freeware][Freeware Icon]
 * [Traycer](https://traycer.ai) - 22개의 코딩 에이전트와 모델 공급자를 하나의 공유 계획에서 병렬로 실행하는 오픈소스 데스크톱 앱. [![Open-Source Software][OSS Icon]](https://github.com/traycerai/traycer) ![Freeware][Freeware Icon]
 * [Trek](https://trekdesktop.com) - 코딩 에이전트(Claude Code, Codex, OpenCode, Cursor, Copilot)와 API·로컬 모델을 하나의 받은편지함에서 실행하고, 턴마다 변경 사항을 확인하거나 되돌릴 수 있는 오픈소스 네이티브 앱. [![Open-Source Software][OSS Icon]](https://github.com/dokyit/Trek) ![Freeware][Freeware Icon] ![Native App][Native Icon]
+* [Vector](https://getvector.sh/) - Claude Code, Codex, Cursor를 위한 가벼운 탭 기반 IDE로, 유연한 레이아웃과 인라인 댓글을 지원하며 작업 흐름을 유지한 채 별도 대화에서 탐색할 수 있습니다.
 * [Zed](https://zed.dev/) - 고성능 오픈 소스 코드 편집기. [![Open-Source Software][OSS Icon]](https://github.com/zed-industries/zed) ![Freeware][Freeware Icon]
 * [Spyder](https://www.spyder-ide.org/) - 파이썬을 위한 강력한 과학적 환경.
 

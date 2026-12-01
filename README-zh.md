@@ -259,6 +259,7 @@ Awesome Mac
 * [Threadlines](https://www.threadlines.dev) - 开源的编程代理桌面应用（Claude Code、Codex、OpenCode、Cursor），多个代理可以共享同一个线程，每个线程都有独立的 git worktree。 [![Open-Source Software][OSS Icon]](https://github.com/Threadlines/threadlines) ![Freeware][Freeware Icon]
 * [Traycer](https://traycer.ai) - 开源桌面应用，可从同一份共享计划并行运行 22 个编程代理和模型提供商。 [![Open-Source Software][OSS Icon]](https://github.com/traycerai/traycer) ![Freeware][Freeware Icon]
 * [Trek](https://trekdesktop.com) - 开源原生应用，在同一个收件箱中运行编程代理（Claude Code、Codex、OpenCode、Cursor、Copilot）以及 API 和本地模型，可查看或撤销每一轮的改动。 [![Open-Source Software][OSS Icon]](https://github.com/dokyit/Trek) ![Freeware][Freeware Icon] ![Native App][Native Icon]
+* [Vector](https://getvector.sh/) - 面向 Claude Code、Codex 和 Cursor 的轻量级标签页式 IDE，支持灵活布局、行内批注和旁支对话，让你在探索时保留原来的工作上下文。
 * [Zed](https://zed.dev/) - 由 Atom 和 Tree-sitter 的创建者开发的高性能多人代码编辑器。 [![Open-Source Software][OSS Icon]](https://github.com/zed-industries/zed) ![Freeware][Freeware Icon]
 
 ### 开发者实用工具
