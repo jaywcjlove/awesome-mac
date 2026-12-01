@@ -1035,7 +1035,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - Cliente de e-mail IMAP de código aberto com busca local de texto completo instantânea e uma linha de comando para scripts e agentes de IA. [![Open-Source Software][OSS Icon]](https://github.com/erict16/ragdoll-mail) ![Freeware][Freeware Icon]
 * [Spark](https://sparkmailapp.com/) - Cliente de e-mail rápido. Para Mac OS e iOS.![Freeware][Freeware Icon]
 * [Spool](https://joedesigns.com/spool) - Cliente de e-mail guiado pelo teclado, escrito em Rust sobre o gpui, o framework de interface do Zed. [![Open-Source Software][OSS Icon]](https://github.com/wes/spool) ![Freeware][Freeware Icon]
-* [Terndesk](https://terndesk.com) - Cliente de e-mail guiado pelo teclado para Gmail, Outlook, Fastmail, iCloud e IMAP, com o e-mail guardado no seu computador. Pago, com 14 dias de teste grátis.
+* [Terndesk](https://terndesk.com) - Cliente de e-mail guiado pelo teclado, com CLI integrada, para Gmail, Outlook, Fastmail, iCloud e IMAP, com o e-mail guardado no seu computador. Pago, com 14 dias de teste grátis.
 * [ThunderBird](https://www.mozilla.org/en-US/thunderbird/) - Software que facilita o e-mail. ![Freeware][Freeware Icon]
 * [Tutanota](https://tutanota.com/) - E-mail criptografado com foco em segurança e privacidade. [![Open-Source Software][OSS Icon]](https://github.com/tutao/tutanota) ![Freeware][Freeware Icon]
 * [Edison Mail](https://mail.edison.tech/mac) - Um cliente de e-mail personalizável, simples e bonito. ![Freeware][Freeware Icon]
