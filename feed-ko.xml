@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:03:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:33:25 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Transcripted</title>
+      <link>https://transcripted.app</link>
+      <guid isPermaLink="false">1d951b71ca78f665d48030c6b257c38292fa2ceb:Transcripted</guid>
+      <pubDate>Tue, 01 Dec 2026 13:33:25 GMT</pubDate>
+      <category>음성 텍스트 변환 (Voice-to-Text)</category>
+      <description>Category: 음성 텍스트 변환 (Voice-to-Text)
+App: Transcripted
+Description: 기기에서 회의 메모와 누르고 말하기 받아쓰기를 처리하고 일반 Markdown으로 저장하는 무료 오픈 소스 Mac 메뉴 막대 앱이며, 로컬 읽기 전용 MCP 서버도 포함합니다.
+Website: https://transcripted.app
+Open Source: https://github.com/r3dbars/transcripted
+Commit: Add Transcripted to Voice-to-Text (#5316)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d951b71ca78f665d48030c6b257c38292fa2ceb</description>
+      <content:encoded><![CDATA[Category: 음성 텍스트 변환 (Voice-to-Text)<br/>App: Transcripted<br/>Description: 기기에서 회의 메모와 누르고 말하기 받아쓰기를 처리하고 일반 Markdown으로 저장하는 무료 오픈 소스 Mac 메뉴 막대 앱이며, 로컬 읽기 전용 MCP 서버도 포함합니다.<br/>Website: https://transcripted.app<br/>Open Source: https://github.com/r3dbars/transcripted<br/>Commit: Add Transcripted to Voice-to-Text (#5316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d951b71ca78f665d48030c6b257c38292fa2ceb]]></content:encoded>
+    </item>
     <item>
       <title>Hmunmawi</title>
       <link>https://github.com/priyevsingh/hmunmawi</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/surfine/WindowShade
 Commit: Add WindowShade to Window Management (#5126)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 창 관리<br/>App: WindowShade<br/>Description: 제목 표시줄을 두 번 클릭하면 창이 그 자리에서 얇은 막대로 말려 올라갑니다. 고정 미리보기와 화면 속 화면도 지원합니다.<br/>Website: https://windowshade.aaronlau.me/en/<br/>Open Source: https://github.com/surfine/WindowShade<br/>Commit: Add WindowShade to Window Management (#5126)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034]]></content:encoded>
-    </item>
-    <item>
-      <title>IPA-Decrypt</title>
-      <link>https://github.com/Re13orn/IPA-Decrypt</link>
-      <guid isPermaLink="false">32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d:IPA-Decrypt</guid>
-      <pubDate>Fri, 27 Nov 2026 07:47:53 GMT</pubDate>
-      <category>보안 도구</category>
-      <description>Category: 보안 도구
-App: IPA-Decrypt
-Description: App Store 및 TestFlight IPA 다운로드와 FairPlay 복호화를 위한 GUI 도구로, macOS와 iOS를 지원하며 자격 증명 관리 기능도 포함합니다.
-Open Source: https://github.com/Re13orn/IPA-Decrypt
-Commit: Add IPA-Decrypt to Security Tools (all locales) (#5121)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d</description>
-      <content:encoded><![CDATA[Category: 보안 도구<br/>App: IPA-Decrypt<br/>Description: App Store 및 TestFlight IPA 다운로드와 FairPlay 복호화를 위한 GUI 도구로, macOS와 iOS를 지원하며 자격 증명 관리 기능도 포함합니다.<br/>Open Source: https://github.com/Re13orn/IPA-Decrypt<br/>Commit: Add IPA-Decrypt to Security Tools (all locales) (#5121)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d]]></content:encoded>
     </item>
   </channel>
 </rss>
