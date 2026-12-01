@@ -1129,6 +1129,7 @@ Awesome Mac
 ## 교육
 
 * [Buddy](https://github.com/projects-hacks/buddy) - 노치에 머무는 학습 도우미. 화면의 내용을 소리 내어 설명하면서 그 위에 그림으로 표시. [![][OSS]](https://github.com/projects-hacks/buddy)
+* [ClassDash](https://class.clottie.com/) - Google Classroom, Canvas, Edpuzzle와 학교 성적 시스템의 과제와 성적을 한 페이지에 모아 주는 오픈 소스 학교 대시보드. [![][OSS]](https://github.com/vemboy200/ClassDash) ![][FREE]
 * [Leafy](https://leafyapp.uk/) - ⌥A로 PDF와 이미지를 포함한 화면의 모든 단어를 찾아보고 검색 가능한 로컬 단어장에 저장. ![][FREE]
 * [Wokabulary](https://wokabulary.com/) - 개별 외국어 어휘를 수집, 연습 및 정리. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 

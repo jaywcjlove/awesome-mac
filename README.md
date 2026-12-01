@@ -1404,6 +1404,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ## Education
 
 * [Buddy](https://github.com/projects-hacks/buddy) - Study helper in the notch that explains what is on your screen out loud while drawing on it. [![][OSS]](https://github.com/projects-hacks/buddy)
+* [ClassDash](https://class.clottie.com/) - Open-source school dashboard that collects assignments and grades from Google Classroom, Canvas, Edpuzzle and a school grade portal into one page. [![][OSS]](https://github.com/vemboy200/ClassDash) ![][FREE]
 * [Leafy](https://leafyapp.uk/) - Look up any word on screen with ⌥A, including in PDFs and images, and save it to a searchable local library. ![][FREE]
 * [Wokabulary](https://wokabulary.com/) - Collect, practice, and organize your individual foreign language vocabulary. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
