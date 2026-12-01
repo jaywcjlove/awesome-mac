@@ -675,6 +675,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Redis Insight](https://redis.io/insight/) - Ferramenta oficial do Redis para navegar, depurar e visualizar dados. ![Freeware][Freeware Icon]
 * [RedisClient](https://github.com/UUGU/redis-client-app) - Aplicativo cliente Redis para Mac, Windows e Linux. [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/UUGU/redis-client-app)
 * [RedisDesktopManager](https://redisdesktop.com) - Ferramenta GUI de gerenciamento multiplataforma para Redis. [![Open-Source Software][OSS Icon]](https://github.com/uglide/RedisDesktopManager) ![Freeware][Freeware Icon]
+* [Seqora](https://seqora.dev/) - Cliente de banco de dados para desktop com suporte a PostgreSQL, MySQL, MariaDB, SQLite e SQL Server.
 * [Sequel Pro](https://github.com/sequelpro/sequelpro) - Gerenciamento de bancos MySQL para Mac OS X. [![Open-Source Software][OSS Icon]](https://github.com/sequelpro/sequelpro) ![Freeware][Freeware Icon]
 * [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) - O "sequel" mantido da ferramenta macOS de longa data Sequel Pro. [![Open-Source Software][oss icon]](https://github.com/Sequel-Ace/Sequel-Ace)
 * [SQLight](https://aurvan.com/sqlight/) - Ferramenta simples de gerenciamento de banco de dados SQLite. ![Freeware][Freeware Icon]
