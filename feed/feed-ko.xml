@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:29:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:45:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Clipshaper</title>
+      <link>https://hollowbit.dev/clipshaper/</link>
+      <guid isPermaLink="false">08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd:Clipshaper</guid>
+      <pubDate>Tue, 01 Dec 2026 02:45:57 GMT</pubDate>
+      <category>AI 도구 / 비디오</category>
+      <description>Category: AI 도구 / 비디오
+App: Clipshaper
+Description: 긴 영상을 자막이 있는 세로형 짧은 클립으로 만들어 주는 워터마크 없는 무료 오프라인 앱.
+Website: https://hollowbit.dev/clipshaper/
+Open Source: https://github.com/hollowbit-dev/clipshaper
+Commit: Add Clipshaper (#5232)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd</description>
+      <content:encoded><![CDATA[Category: AI 도구 / 비디오<br/>App: Clipshaper<br/>Description: 긴 영상을 자막이 있는 세로형 짧은 클립으로 만들어 주는 워터마크 없는 무료 오프라인 앱.<br/>Website: https://hollowbit.dev/clipshaper/<br/>Open Source: https://github.com/hollowbit-dev/clipshaper<br/>Commit: Add Clipshaper (#5232)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd]]></content:encoded>
+    </item>
     <item>
       <title>OpenNavo</title>
       <link>https://opennavo.com</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/krutikJain/relaycat
 Commit: Add Relaycat (#5046)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f8cc498f389cb6b71964b06bfa5da2d199f238c6</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Relaycat<br/>Description: 여러 Claude 데스크톱 계정을 한 번의 클릭으로 전환하고 채팅을 옮겨 주며, 계정별 세션 및 주간 사용 한도를 보여 줍니다.<br/>Open Source: https://github.com/krutikJain/relaycat<br/>Commit: Add Relaycat (#5046)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f8cc498f389cb6b71964b06bfa5da2d199f238c6]]></content:encoded>
-    </item>
-    <item>
-      <title>Alook</title>
-      <link>https://alook.ai/</link>
-      <guid isPermaLink="false">cef8a317e81aeee0f67aa39a149e446a19ca68f2:Alook</guid>
-      <pubDate>Wed, 25 Nov 2026 08:21:57 GMT</pubDate>
-      <category>개발 도구 / IDE / 코드 편집기</category>
-      <description>Category: 개발 도구 / IDE / 코드 편집기
-App: Alook
-Description: 사람과 Claude Code, Codex 등의 코딩 에이전트가 공유 방에서 협업하는 오픈소스 로컬 우선 그룹 채팅.
-Website: https://alook.ai/
-Open Source: https://github.com/alookai/alook
-Commit: Add Alook to Developer Tools (#5038)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cef8a317e81aeee0f67aa39a149e446a19ca68f2</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / IDE / 코드 편집기<br/>App: Alook<br/>Description: 사람과 Claude Code, Codex 등의 코딩 에이전트가 공유 방에서 협업하는 오픈소스 로컬 우선 그룹 채팅.<br/>Website: https://alook.ai/<br/>Open Source: https://github.com/alookai/alook<br/>Commit: Add Alook to Developer Tools (#5038)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cef8a317e81aeee0f67aa39a149e446a19ca68f2]]></content:encoded>
     </item>
   </channel>
 </rss>
