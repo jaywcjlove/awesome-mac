@@ -434,6 +434,7 @@ Awesome Mac
 * [Breaker](https://github.com/wata/Breaker) - 직접 만든 launchd 작업, cron 작업, 폴더 액션, SwiftBar 플러그인을 감시하고 문제가 생기면 알림. [![Open-Source Software][OSS Icon]](https://github.com/wata/Breaker) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Cacher](https://www.cacher.io/) - 클라우드 기반 코드 스니펫 관리자.
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Claude Code, Codex, OpenCode 등 AI 코딩 에이전트의 설정과 모델 전환을 관리하는 크로스 플랫폼 데스크톱 도구입니다. [![Open-Source Software][OSS Icon]](https://github.com/farion1231/cc-switch) ![Freeware][Freeware Icon]
+* [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - DerivedData, 캐시, 아카이브, 오래된 시뮬레이터와 런타임 등 Xcode가 남기는 데이터를 정리해 디스크 공간을 확보하는 오픈소스 도구입니다. [![Open-Source Software][OSS Icon]](https://github.com/didisouzacosta/CleanerXcode) ![Freeware][Freeware Icon]
 * [CodeKit](https://codekitapp.com/) - 컴파일 및 최적화 도구.
 * [CodeMenu](https://extiri.com/codemenu.html) - 고급 스니펫 관리자.
 * [CoilPad](https://coilpad.com) - 네이티브 Python 스크래치패드. ![Freeware][Freeware Icon]
