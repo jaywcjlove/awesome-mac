@@ -1085,6 +1085,7 @@ Awesome Mac
 * [MarkViewer](https://markviewer.com) - 适用于 macOS 的 Markdown 查看器和编辑器，支持 AI 辅助编辑。 ![Freeware][Freeware Icon]
 * [Marp](https://marp.app) - Markdown 制作幻灯片编辑器。[![Open-Source Software][OSS Icon]](https://github.com/marp-team/marp) ![Freeware][Freeware Icon]
 * [Marxico马克飞象](https://maxiang.io/) - 专为印象笔记打造的Markdown编辑器，结合强大的存储和同步功能，带来极致的书写体验。
+* [mdMD](https://www.mdmd.app/) - 原生 macOS Markdown 编辑器，支持同步分屏视图、所见即所得表格编辑与离线渲染 Mermaid 图表。![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/app/id6786998543?platform=mac)
 * [妙言](https://miaoyan.app/) - 轻灵的 Markdown 笔记本伴你写出妙言，原生应用，笔记就是你选的文件夹里的 Markdown 文件，支持分栏预览、LaTeX、Mermaid 和演示模式，iPhone 和 iPad 也能用。 [![Open-Source Software][OSS Icon]](https://github.com/tw93/MiaoYan) ![Freeware][Freeware Icon]
 * [MDViewer](https://mmmikael.github.io/mdviewer/) - 快速的 Markdown 查看器，支持实时刷新、Quick Look 预览、Mermaid 图表、数学公式，以及使用自己的密钥或本地模型的可选 AI 摘要。 [![Open-Source Software][OSS Icon]](https://github.com/mmmikael/mdviewer) ![Freeware][Freeware Icon]
 * [MWeb](http://zh.mweb.im/) - 专业的 Markdown 写作、记笔记、静态博客生成软件。
