@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:55:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:03:49 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Hmunmawi</title>
+      <link>https://github.com/priyevsingh/hmunmawi</link>
+      <guid isPermaLink="false">2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6:Hmunmawi</guid>
+      <pubDate>Tue, 01 Dec 2026 13:03:49 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Hmunmawi
+Description: 面向独立创作者的免费开源命令中心，可在菜单栏查看已取得的成果、需要关注的事项以及下一步行动。
+Open Source: https://github.com/priyevsingh/hmunmawi
+Commit: Add Hmunmawi to Menu Bar Tools (#5309)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Hmunmawi<br/>Description: 面向独立创作者的免费开源命令中心，可在菜单栏查看已取得的成果、需要关注的事项以及下一步行动。<br/>Open Source: https://github.com/priyevsingh/hmunmawi<br/>Commit: Add Hmunmawi to Menu Bar Tools (#5309)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6]]></content:encoded>
+    </item>
     <item>
       <title>SwitchStation Rail</title>
       <link>https://switchstation.sssflow.com/rail</link>
@@ -724,20 +738,6 @@ Open Source: https://github.com/surfine/WindowShade
 Commit: Add WindowShade to Window Management (#5126)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 窗口管理<br/>App: WindowShade<br/>Description: 双击标题栏，窗口就卷成停在原处的一条细栏，再双击展开；另有固定预览和画中画。<br/>Website: https://windowshade.aaronlau.me/<br/>Open Source: https://github.com/surfine/WindowShade<br/>Commit: Add WindowShade to Window Management (#5126)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034]]></content:encoded>
-    </item>
-    <item>
-      <title>IPA-Decrypt</title>
-      <link>https://github.com/Re13orn/IPA-Decrypt</link>
-      <guid isPermaLink="false">32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d:IPA-Decrypt</guid>
-      <pubDate>Fri, 27 Nov 2026 07:47:53 GMT</pubDate>
-      <category>安全工具</category>
-      <description>Category: 安全工具
-App: IPA-Decrypt
-Description: 图形界面的 App Store / TestFlight IPA 下载与 FairPlay 解密工具，支持 iOS 和 macOS，并带凭证管理。
-Open Source: https://github.com/Re13orn/IPA-Decrypt
-Commit: Add IPA-Decrypt to Security Tools (all locales) (#5121)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d</description>
-      <content:encoded><![CDATA[Category: 安全工具<br/>App: IPA-Decrypt<br/>Description: 图形界面的 App Store / TestFlight IPA 下载与 FairPlay 解密工具，支持 iOS 和 macOS，并带凭证管理。<br/>Open Source: https://github.com/Re13orn/IPA-Decrypt<br/>Commit: Add IPA-Decrypt to Security Tools (all locales) (#5121)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d]]></content:encoded>
     </item>
   </channel>
 </rss>
