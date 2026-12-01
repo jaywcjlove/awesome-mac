@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:35:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:42:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Whoprrr</title>
+      <link>https://whoprrr.app/?from=github</link>
+      <guid isPermaLink="false">461622809eeeb939b05d17b9522c7681cac298ca:Whoprrr</guid>
+      <pubDate>Tue, 01 Dec 2026 03:42:19 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Whoprrr
+Description: ウィンドウのスナップ、クリップボード履歴、キーとマウスのリマップ、システムEQ、仮想マイク、ディスプレイ制御をまとめ、機器が変わるとレシピで設定を切り替えるオープンソースのメニューバーアプリ。
+Website: https://whoprrr.app/?from=github
+Open Source: https://github.com/ticodb/whoprrr
+Commit: Add Whoprrr to Menu Bar Tools (#5274)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Whoprrr<br/>Description: ウィンドウのスナップ、クリップボード履歴、キーとマウスのリマップ、システムEQ、仮想マイク、ディスプレイ制御をまとめ、機器が変わるとレシピで設定を切り替えるオープンソースのメニューバーアプリ。<br/>Website: https://whoprrr.app/?from=github<br/>Open Source: https://github.com/ticodb/whoprrr<br/>Commit: Add Whoprrr to Menu Bar Tools (#5274)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca]]></content:encoded>
+    </item>
     <item>
       <title>Fresher</title>
       <link>https://getfresher.app/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/splashxmoon/friday-code
 Commit: Add Friday to IDEs (#4151)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e7125a2e9aac0b2c5c03408d0b77c4b5294e560d</description>
       <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: Friday<br/>Description: Claude Code、Codex、Cursor などのコーディングエージェントを 1 つのチームとして動かす無料のオープンソースアプリ。共有タスクボード、エージェントごとの git worktree、行コメント付きの差分レビューを備え、利用上限に達したエージェントのタスクを別のエージェントに引き継ぎます。<br/>Website: https://www.tryfridaywork.com<br/>Open Source: https://github.com/splashxmoon/friday-code<br/>Commit: Add Friday to IDEs (#4151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e7125a2e9aac0b2c5c03408d0b77c4b5294e560d]]></content:encoded>
-    </item>
-    <item>
-      <title>BotArk</title>
-      <link>https://qybaihe.github.io/botark/</link>
-      <guid isPermaLink="false">dd656cab30d07dfffdda4791fa81c1edce3cca12:BotArk</guid>
-      <pubDate>Thu, 26 Nov 2026 06:02:39 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: BotArk
-Description: Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue、Hermes をひとつの画面に統合するオープンソース（MIT）のデスクトップワークスペース。マルチエージェント協働ルーム、アカウント別プロキシ隔離、承認制ローカル MCP に対応。
-Website: https://qybaihe.github.io/botark/
-Open Source: https://github.com/qybaihe/botark
-Commit: Add BotArk to AI Tools (EN/ZH/JA/KO/PT) (#5070)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dd656cab30d07dfffdda4791fa81c1edce3cca12</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: BotArk<br/>Description: Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue、Hermes をひとつの画面に統合するオープンソース（MIT）のデスクトップワークスペース。マルチエージェント協働ルーム、アカウント別プロキシ隔離、承認制ローカル MCP に対応。<br/>Website: https://qybaihe.github.io/botark/<br/>Open Source: https://github.com/qybaihe/botark<br/>Commit: Add BotArk to AI Tools (EN/ZH/JA/KO/PT) (#5070)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dd656cab30d07dfffdda4791fa81c1edce3cca12]]></content:encoded>
     </item>
   </channel>
 </rss>
