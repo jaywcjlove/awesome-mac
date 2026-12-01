@@ -1436,6 +1436,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - Authenticate with your phone's fingerprint as a free Touch ID keyboard alternative. [![Open-Source Software][OSS Icon]](https://github.com/HMAKT99/UnTouchID) ![Freeware][Freeware Icon]
 * [Vigie](https://github.com/Bouliw/vigie) - Open-source blue team tool that runs Sigma detection rules on the macOS unified log, Windows event logs and Linux auth.log, live or on collected files, and writes a report mapped to MITRE ATT&CK. [![Open-Source Software][OSS Icon]](https://github.com/Bouliw/vigie) ![Freeware][Freeware Icon]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - Finder extension for viewing a file's code-signing information. [![Open-Source Software][OSS Icon]](https://github.com/objective-see/WhatsYourSign) ![Freeware][Freeware Icon]
+* [Yamoxy](https://mizuki.ch/documentation/yamoxy/) - Menu bar parental control for the whole Mac, built on Privoxy, that blocks unwanted websites (adult content, gambling, scams) and schedules social networks. [![Open-Source Software][OSS Icon]](https://github.com/lls-hcr/yamoxy) ![Freeware][Freeware Icon]
 
 ## Proxy and VPN Tools
 
