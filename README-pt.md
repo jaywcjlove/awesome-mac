@@ -917,6 +917,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [BitFun](https://openbitfun.com/) - Agente de IA de código aberto que dá a cada tarefa seu próprio workspace interativo, com chat vinculado ao estado ao vivo. [![Open-Source Software][OSS Icon]](https://github.com/GCWing/BitFun) ![Freeware][Freeware Icon]
 * [BoltAI](https://boltai.com) - Um app do ChatGPT bonito e poderoso para Mac. Fique à frente integrando a IA ao seu fluxo de trabalho hoje.
 * [BotArk](https://qybaihe.github.io/botark/) - Workspace desktop open-source (MIT) que reúne Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue e Hermes com salas de colaboração multiagente, isolamento de proxy por conta e MCP local com aprovação. [![Open-Source Software][OSS Icon]](https://github.com/qybaihe/botark) ![Freeware][Freeware Icon]
+* [Carousel Studio](https://carousel-studio.richexplorer.com/) - Transforma um tema em um carrossel do Instagram pesquisado e com a identidade da marca, mais um reel vertical, usando sua própria chave de IA.
 * [ChatGPT](https://openai.com/chatgpt/mac/) - Um sistema de IA conversacional que ouve, aprende e desafia.
 * [Claude](https://claude.ai/download) - Seu parceiro de IA no desktop. Rápido, focado e projetado para trabalho profundo.
 * [Claude God](https://claudegod.app) - Monitore o uso, os custos e as estatísticas de sessão do Claude. [![Open-Source Software][OSS Icon]](https://github.com/Lcharvol/Claude-God) ![Freeware][Freeware Icon]
