@@ -610,6 +610,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Version Control
 
+* [agentig](https://agentig.app/) - Git client with a built-in terminal where Claude Code and Codex run, beside a line-by-line review of what they change. ![Native App][Native Icon]
 * [Cornerstone](https://www.zennaware.com/cornerstone/) - Powerful version control with a gorgeous interface.
 * [Fork](https://git-fork.com/) - Fast and friendly Git client for Mac.
 * [Git Cola](https://git-cola.github.io/) - Powerful, Fast, Lightweight and Friendly Git GUI. For those caffeine adicting users. ![Open-Source Software][OSS Icon]

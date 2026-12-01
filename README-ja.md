@@ -611,6 +611,7 @@ Awesome Mac
 
 ### バージョン管理
 
+* [agentig](https://agentig.app/) - Claude Code や Codex が動くターミナルを内蔵し、その変更を行ごとにレビューできる Git クライアント。 ![Native App][Native Icon]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 美しいインターフェースを備えた強力なバージョン管理ツール。
 * [Fork](https://git-fork.com/) - Mac用の高速でフレンドリーなGitクライアント。
 * [Git Cola](https://git-cola.github.io/) - 強力で高速、軽量でフレンドリーなGit GUI。カフェイン中毒のユーザー向け。 ![Open-Source Software][OSS Icon]

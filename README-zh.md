@@ -391,6 +391,7 @@ Awesome Mac
 
 ### 版本控制 GUI
 
+* [agentig](https://agentig.app/) - 内置可运行 Claude Code 和 Codex 的终端，并可逐行审查其改动的 Git 客户端。 ![Native App][Native Icon]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - Mac 上最佳的 SVN 管理工具。
 * [Fork](https://git-fork.com/) - 一个快速友好的 Git 客户端。
 * [GitFinder](https://gitfinder.com/) - 一个快速和轻量级的 Git 客户端的 Mac 与 Finder 集成。
