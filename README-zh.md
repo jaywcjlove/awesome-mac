@@ -1864,6 +1864,7 @@ Awesome Mac
 * [Matcha](https://github.com/jakeantelis/Matcha) - 保持 Mac 唤醒，提供可视化计时器和悬浮徽标，并可检测正在运行的 AI 编程智能体。 [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
 * [Monity](http://www.monityapp.com/) - 帮助用户实时监控系统的一款非常漂亮的软件。
 * [Mounty](http://enjoygineering.com/mounty/) - NTFS 分区读写组件。![][FREE]
+* [NightKeys](https://github.com/fratayaydn/nightkeys) - 仅在使用内置键盘打字时点亮 MacBook 键盘背光。 [![][OSS]](https://github.com/fratayaydn/nightkeys) ![][FREE] ![][NAT]
 * [NitroShare](https://nitroshare.net/) - 跨平台网络文件传输应用程序。 [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - 免费开源的 Mac NTFS 读写工具，无需内核扩展。 [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](http://www.titanium.free.fr/) - 集清理、校验和隐藏设置于一体的系统维护工具。![][FREE]
