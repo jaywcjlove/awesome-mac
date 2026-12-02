@@ -142,7 +142,7 @@
 * [macup](https://hmarzban.github.io/macup/) - 快速、基于 DAG 并行的 macOS 更新编排工具，支持 Homebrew、开发工具链、编辑器扩展与桌面应用，提供 Bubble Tea 终端界面、静默 launchd 自动更新和离线回滚。 [![Open-Source Software][OSS Icon]](https://github.com/HMarzban/macup) ![Freeware][Freeware Icon]
 * [mdctl](https://github.com/samzong/mdctl) - 一个用于处理 Markdown 文件的命令行工具。下载图片、翻译文件等。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
 * [quokka](https://github.com/dutradotdev/quokka) - 在终端中检查和清理通过 USB 连接的 iPhone：存储、应用、媒体和实时系统日志查看器。无需越狱。 [![Open-Source Software][OSS Icon]](https://github.com/dutradotdev/quokka) ![Freeware][Freeware Icon]
-* [say-it](https://pronounce.renlab.ai) - 朗读开发者术语的正确发音 — 社区发音词典，收录 1650+ 带出处的词条（kubectl、nginx、GIF、JSON），基于 macOS say 命令。 [![Open-Source Software][OSS Icon]](https://github.com/anzy-renlab-ai/pronounce) ![Freeware][Freeware Icon]
+* [say-it](https://pronounce.renlab.ai) - 用 macOS say 朗读开发者术语 — 社区发音词典，1900+ 词条（Google 的 Gemini 4 模型 Neon、Carbon、Hydrogen、Argon），每条标明读法的确定程度。 [![Open-Source Software][OSS Icon]](https://github.com/anzy-renlab-ai/pronounce) ![Freeware][Freeware Icon] [![Open-Source Software][OSS Icon]](https://github.com/anzy-renlab-ai/pronounce) ![Freeware][Freeware Icon]
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![Open-Source Software][OSS Icon]](https://github.com/azizuysal/simtool) ![Freeware][Freeware Icon]
 * [subswap](https://github.com/x0c/subswap) - 查询剩余额度并一键切换 Claude Code、Codex、Cursor、Kimi Code 与 OpenCode 多账号，无需重复登录。 [![Open-Source Software][OSS Icon]](https://github.com/x0c/subswap) ![Freeware][Freeware Icon]
 
