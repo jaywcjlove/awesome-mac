@@ -330,6 +330,7 @@ Awesome Mac
 ### RSS
 
 * [Elytra](https://elytra.app) - 개인정보 보호를 중점을 둔 간단한 RSS 피드 리더. [![][APP]](https://apps.apple.com/app/apple-store/id1433266971?pt=119194029&ct=awesomemac&mt=8&platform=mac)
+* [Feedlight](https://www.feedlight.app) - 로컬 AI 핵심 요약과 채팅, Mac 내장 음성 읽어주기를 지원하는 개인정보 중심 RSS 리더. [![][OSS]](https://github.com/Nishanshetty/feedlight) ![][FREE]
 * [Feedy](https://krillapps.com/feedy/) - 우아하고 가벼운 RSS 클라이언트.
 * [Folo](https://github.com/RSSNext/Folo) - 차세대 정보 브라우저. [![][OSS]](https://github.com/RSSNext/Folo) ![][FREE]
 * [Leaf](http://www.rockysandstudio.com/) - 구독 관리 및 뉴스 읽기를 위한 앱.
