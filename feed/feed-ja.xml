@@ -5,9 +5,285 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:29:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:19:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CresoEdit</title>
+      <link>https://github.com/cresohq/cresoedit</link>
+      <guid isPermaLink="false">9f600f04ce1e8819a34ab71115f28e0d7f1dabe6:CresoEdit</guid>
+      <pubDate>Wed, 02 Dec 2026 08:19:21 GMT</pubDate>
+      <category>開発ツール / IDE</category>
+      <description>Category: 開発ツール / IDE
+App: CresoEdit
+Description: Rust 製の GPU 描画によるネイティブコードエディタで、Git、ターミナル、コーディングエージェントとのチャットを内蔵。
+Open Source: https://github.com/cresohq/cresoedit
+Commit: Add CresoEdit (#5346)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6</description>
+      <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: CresoEdit<br/>Description: Rust 製の GPU 描画によるネイティブコードエディタで、Git、ターミナル、コーディングエージェントとのチャットを内蔵。<br/>Open Source: https://github.com/cresohq/cresoedit<br/>Commit: Add CresoEdit (#5346)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6]]></content:encoded>
+    </item>
+    <item>
+      <title>Feedlight</title>
+      <link>https://www.feedlight.app</link>
+      <guid isPermaLink="false">286cd58d411552e613a46bf509e0b9563833a178:Feedlight</guid>
+      <pubDate>Wed, 02 Dec 2026 04:05:11 GMT</pubDate>
+      <category>読み書きツール / RSS</category>
+      <description>Category: 読み書きツール / RSS
+App: Feedlight
+Description: ローカルAIによる要点抽出とチャット、Mac内蔵の音声による読み上げに対応したプライベートなRSSリーダー。
+Website: https://www.feedlight.app
+Open Source: https://github.com/Nishanshetty/feedlight
+Commit: Add Feedlight to RSS (#5343)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/286cd58d411552e613a46bf509e0b9563833a178</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / RSS<br/>App: Feedlight<br/>Description: ローカルAIによる要点抽出とチャット、Mac内蔵の音声による読み上げに対応したプライベートなRSSリーダー。<br/>Website: https://www.feedlight.app<br/>Open Source: https://github.com/Nishanshetty/feedlight<br/>Commit: Add Feedlight to RSS (#5343)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/286cd58d411552e613a46bf509e0b9563833a178]]></content:encoded>
+    </item>
+    <item>
+      <title>Pastille</title>
+      <link>https://getpastille.pages.dev</link>
+      <guid isPermaLink="false">994647e0aefb54ada9080e70dd451f12896d7a54:Pastille</guid>
+      <pubDate>Wed, 02 Dec 2026 03:47:11 GMT</pubDate>
+      <category>ユーティリティ / クリップボードツール</category>
+      <description>Category: ユーティリティ / クリップボードツール
+App: Pastille
+Description: Mac と GNOME 向けのオープンソースでキーボード中心のクリップボードマネージャー。画像内の文字検索とボードに対応し、履歴はディスク上で暗号化。
+Website: https://getpastille.pages.dev
+Open Source: https://github.com/getpastille/pastille
+Commit: Add Pastille to Clipboard Tools (#5329)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / クリップボードツール<br/>App: Pastille<br/>Description: Mac と GNOME 向けのオープンソースでキーボード中心のクリップボードマネージャー。画像内の文字検索とボードに対応し、履歴はディスク上で暗号化。<br/>Website: https://getpastille.pages.dev<br/>Open Source: https://github.com/getpastille/pastille<br/>Commit: Add Pastille to Clipboard Tools (#5329)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54]]></content:encoded>
+    </item>
+    <item>
+      <title>Rota</title>
+      <link>https://github.com/psardana/rota</link>
+      <guid isPermaLink="false">a98a42e87be6361bb234ec286d132502bae8c3bd:Rota</guid>
+      <pubDate>Tue, 01 Dec 2026 13:53:22 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Rota
+Description: Claude Code や Codex などのコーディングエージェントに、Mac の CPU・メモリ・GPU をいつ使ってよいかを伝え、あなたが確保した時間を避けて作業を動かす、メニューバーアプリ付きのオープンソースのゲートキーパー。
+Open Source: https://github.com/psardana/rota
+Commit: Add Rota to AI Tools (#5311)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Rota<br/>Description: Claude Code や Codex などのコーディングエージェントに、Mac の CPU・メモリ・GPU をいつ使ってよいかを伝え、あなたが確保した時間を避けて作業を動かす、メニューバーアプリ付きのオープンソースのゲートキーパー。<br/>Open Source: https://github.com/psardana/rota<br/>Commit: Add Rota to AI Tools (#5311)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd]]></content:encoded>
+    </item>
+    <item>
+      <title>Transcripted</title>
+      <link>https://transcripted.app</link>
+      <guid isPermaLink="false">1d951b71ca78f665d48030c6b257c38292fa2ceb:Transcripted</guid>
+      <pubDate>Tue, 01 Dec 2026 13:33:25 GMT</pubDate>
+      <category>音声テキスト変換</category>
+      <description>Category: 音声テキスト変換
+App: Transcripted
+Description: 会議メモとプッシュトゥトーク音声入力をデバイス上で行い、結果を普通の Markdown として保存し、ローカルの読み取り専用 MCP サーバーも備えた無料オープンソースの Mac メニューバーアプリ。
+Website: https://transcripted.app
+Open Source: https://github.com/r3dbars/transcripted
+Commit: Add Transcripted to Voice-to-Text (#5316)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d951b71ca78f665d48030c6b257c38292fa2ceb</description>
+      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Transcripted<br/>Description: 会議メモとプッシュトゥトーク音声入力をデバイス上で行い、結果を普通の Markdown として保存し、ローカルの読み取り専用 MCP サーバーも備えた無料オープンソースの Mac メニューバーアプリ。<br/>Website: https://transcripted.app<br/>Open Source: https://github.com/r3dbars/transcripted<br/>Commit: Add Transcripted to Voice-to-Text (#5316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d951b71ca78f665d48030c6b257c38292fa2ceb]]></content:encoded>
+    </item>
+    <item>
+      <title>Hmunmawi</title>
+      <link>https://github.com/priyevsingh/hmunmawi</link>
+      <guid isPermaLink="false">2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6:Hmunmawi</guid>
+      <pubDate>Tue, 01 Dec 2026 13:03:49 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Hmunmawi
+Description: インディーメーカー向けの無料オープンソースのコマンドセンター。メニューバーから成果、注目すべき点、次にやることを確認できます。
+Open Source: https://github.com/priyevsingh/hmunmawi
+Commit: Add Hmunmawi to Menu Bar Tools (#5309)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Hmunmawi<br/>Description: インディーメーカー向けの無料オープンソースのコマンドセンター。メニューバーから成果、注目すべき点、次にやることを確認できます。<br/>Open Source: https://github.com/priyevsingh/hmunmawi<br/>Commit: Add Hmunmawi to Menu Bar Tools (#5309)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6]]></content:encoded>
+    </item>
+    <item>
+      <title>SwitchStation Rail</title>
+      <link>https://switchstation.sssflow.com/rail</link>
+      <guid isPermaLink="false">83f2fdb4551941c24573b20a65e9f870056cc18c:SwitchStation Rail</guid>
+      <pubDate>Tue, 01 Dec 2026 12:55:42 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: SwitchStation Rail
+Description: Claude Code、Codex、Antigravity のどのセッションが入力を待っているかをメニューバーに表示し、ワンクリックでそのウィンドウを前面に出せるオープンソースツール。
+Website: https://switchstation.sssflow.com/rail
+Open Source: https://github.com/sssflow/switchstation-rail-mac
+Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: SwitchStation Rail<br/>Description: Claude Code、Codex、Antigravity のどのセッションが入力を待っているかをメニューバーに表示し、ワンクリックでそのウィンドウを前面に出せるオープンソースツール。<br/>Website: https://switchstation.sssflow.com/rail<br/>Open Source: https://github.com/sssflow/switchstation-rail-mac<br/>Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c]]></content:encoded>
+    </item>
+    <item>
+      <title>GDrive Backup Tiger</title>
+      <link>https://github.com/AlexanderSmyslowski/gdrive-tiger-backup</link>
+      <guid isPermaLink="false">d5bca8b033f08a4fc924a5430369c18860a85cd1:GDrive Backup Tiger</guid>
+      <pubDate>Tue, 01 Dec 2026 05:06:22 GMT</pubDate>
+      <category>クラウドストレージ</category>
+      <description>Category: クラウドストレージ
+App: GDrive Backup Tiger
+Description: Google Drive を外付けディスクや SMB NAS へスケジュール・読み取り専用・バージョン履歴付きでバックアップするアプリ。復元検証と Mac OS X 10.4 Tiger 風の外観切替に対応。
+Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup
+Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1</description>
+      <content:encoded><![CDATA[Category: クラウドストレージ<br/>App: GDrive Backup Tiger<br/>Description: Google Drive を外付けディスクや SMB NAS へスケジュール・読み取り専用・バージョン履歴付きでバックアップするアプリ。復元検証と Mac OS X 10.4 Tiger 風の外観切替に対応。<br/>Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup<br/>Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1]]></content:encoded>
+    </item>
+    <item>
+      <title>ForceLookupAI</title>
+      <link>https://github.com/OptiGTO/ForceLookupAI</link>
+      <guid isPermaLink="false">0b0d02ed2e6e84c76b2032e53fae50f35b465d6d:ForceLookupAI</guid>
+      <pubDate>Tue, 01 Dec 2026 03:56:15 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: ForceLookupAI
+Description: Force Click ジェスチャーを Claude Code、Codex、Ollama、Gemini CLI やカスタムスクリプトなどのローカル AI CLI で動作する即時ルックアップポップオーバーに変えるネイティブメニューバーアプリ。
+Open Source: https://github.com/OptiGTO/ForceLookupAI
+Commit: Add ForceLookupAI to AI Tools (#5296)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: ForceLookupAI<br/>Description: Force Click ジェスチャーを Claude Code、Codex、Ollama、Gemini CLI やカスタムスクリプトなどのローカル AI CLI で動作する即時ルックアップポップオーバーに変えるネイティブメニューバーアプリ。<br/>Open Source: https://github.com/OptiGTO/ForceLookupAI<br/>Commit: Add ForceLookupAI to AI Tools (#5296)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d]]></content:encoded>
+    </item>
+    <item>
+      <title>Lydie</title>
+      <link>https://lydie.co/</link>
+      <guid isPermaLink="false">3551a2e3c2d8a8b76acbc759ea39f7f65c880b66:Lydie</guid>
+      <pubDate>Tue, 01 Dec 2026 03:47:25 GMT</pubDate>
+      <category>読み書きツール / メモ・ノート</category>
+      <description>Category: 読み書きツール / メモ・ノート
+App: Lydie
+Description: Markdownファイルのフォルダをそのまま編集できる、Notion風のブロックとデータベースを備えたオープンソースの執筆アプリ。
+Website: https://lydie.co/
+Open Source: https://github.com/lydiehq/lydie
+Commit: Add Lydie to Note-taking (#5276)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Lydie<br/>Description: Markdownファイルのフォルダをそのまま編集できる、Notion風のブロックとデータベースを備えたオープンソースの執筆アプリ。<br/>Website: https://lydie.co/<br/>Open Source: https://github.com/lydiehq/lydie<br/>Commit: Add Lydie to Note-taking (#5276)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66]]></content:encoded>
+    </item>
+    <item>
+      <title>Plenty</title>
+      <link>https://plenty.klar.run</link>
+      <guid isPermaLink="false">3117bdcd629ed3861efd5587237ade7eb73a67d8:Plenty</guid>
+      <pubDate>Tue, 01 Dec 2026 03:46:01 GMT</pubDate>
+      <category>ユーティリティ / クリーンアップとアンインストール</category>
+      <description>Category: ユーティリティ / クリーンアップとアンインストール
+App: Plenty
+Description: スコアではなく実測値でディスク・メモリ・CPUを表示し、本当に問題がある部分だけを片付けるオープンソースのクリーナー。削除した項目はゴミ箱に移動し、履歴から元に戻せます。
+Website: https://plenty.klar.run
+Open Source: https://github.com/klar-run/plenty
+Commit: Add Plenty to Cleanup and Uninstall (#5288)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: Plenty<br/>Description: スコアではなく実測値でディスク・メモリ・CPUを表示し、本当に問題がある部分だけを片付けるオープンソースのクリーナー。削除した項目はゴミ箱に移動し、履歴から元に戻せます。<br/>Website: https://plenty.klar.run<br/>Open Source: https://github.com/klar-run/plenty<br/>Commit: Add Plenty to Cleanup and Uninstall (#5288)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8]]></content:encoded>
+    </item>
+    <item>
+      <title>Whoprrr</title>
+      <link>https://whoprrr.app/?from=github</link>
+      <guid isPermaLink="false">461622809eeeb939b05d17b9522c7681cac298ca:Whoprrr</guid>
+      <pubDate>Tue, 01 Dec 2026 03:42:19 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Whoprrr
+Description: ウィンドウのスナップ、クリップボード履歴、キーとマウスのリマップ、システムEQ、仮想マイク、ディスプレイ制御をまとめ、機器が変わるとレシピで設定を切り替えるオープンソースのメニューバーアプリ。
+Website: https://whoprrr.app/?from=github
+Open Source: https://github.com/ticodb/whoprrr
+Commit: Add Whoprrr to Menu Bar Tools (#5274)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Whoprrr<br/>Description: ウィンドウのスナップ、クリップボード履歴、キーとマウスのリマップ、システムEQ、仮想マイク、ディスプレイ制御をまとめ、機器が変わるとレシピで設定を切り替えるオープンソースのメニューバーアプリ。<br/>Website: https://whoprrr.app/?from=github<br/>Open Source: https://github.com/ticodb/whoprrr<br/>Commit: Add Whoprrr to Menu Bar Tools (#5274)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca]]></content:encoded>
+    </item>
+    <item>
+      <title>Fresher</title>
+      <link>https://getfresher.app/</link>
+      <guid isPermaLink="false">e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e:Fresher</guid>
+      <pubDate>Tue, 01 Dec 2026 03:35:04 GMT</pubDate>
+      <category>ユーティリティ / クリーンアップとアンインストール</category>
+      <description>Category: ユーティリティ / クリーンアップとアンインストール
+App: Fresher
+Description: 開発者向けのオープンソースなディスククリーナー。各カテゴリを平易な言葉で説明して危険度を示し、削除項目はゴミ箱へ移動し、ネットワーク通信は一切行わない。
+Website: https://getfresher.app/
+Open Source: https://github.com/AlexSergey/fresher
+Commit: Add Fresher to Cleanup and Uninstall (#5266)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: Fresher<br/>Description: 開発者向けのオープンソースなディスククリーナー。各カテゴリを平易な言葉で説明して危険度を示し、削除項目はゴミ箱へ移動し、ネットワーク通信は一切行わない。<br/>Website: https://getfresher.app/<br/>Open Source: https://github.com/AlexSergey/fresher<br/>Commit: Add Fresher to Cleanup and Uninstall (#5266)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e]]></content:encoded>
+    </item>
+    <item>
+      <title>CleanerXcode</title>
+      <link>https://github.com/didisouzacosta/CleanerXcode</link>
+      <guid isPermaLink="false">0a28dcea69b928d47256e9362dcda8d2922d12a2:CleanerXcode</guid>
+      <pubDate>Tue, 01 Dec 2026 03:26:47 GMT</pubDate>
+      <category>開発ツール / 開発者ユーティリティ</category>
+      <description>Category: 開発ツール / 開発者ユーティリティ
+App: CleanerXcode
+Description: DerivedData、キャッシュ、アーカイブ、古いシミュレータやランタイムなど、Xcodeが残すデータを削除してディスク容量を空けるオープンソースツール。
+Open Source: https://github.com/didisouzacosta/CleanerXcode
+Commit: Add CleanerXcode to Developer Utilities (#5264)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a28dcea69b928d47256e9362dcda8d2922d12a2</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: CleanerXcode<br/>Description: DerivedData、キャッシュ、アーカイブ、古いシミュレータやランタイムなど、Xcodeが残すデータを削除してディスク容量を空けるオープンソースツール。<br/>Open Source: https://github.com/didisouzacosta/CleanerXcode<br/>Commit: Add CleanerXcode to Developer Utilities (#5264)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a28dcea69b928d47256e9362dcda8d2922d12a2]]></content:encoded>
+    </item>
+    <item>
+      <title>GravityBox</title>
+      <link>https://github.com/Enzoo404/gravitybox</link>
+      <guid isPermaLink="false">afd9459b91283946376e7eb76f57f4438058a313:GravityBox</guid>
+      <pubDate>Tue, 01 Dec 2026 03:16:54 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: GravityBox
+Description: Google Antigravity 向けのネイティブ Swift メニューバーパネル＆コンソール。5時間/週間クォータ監視、リアルタイム生成テレメトリ HUD、API コスト分析、安全なアカウント切り替え、HTTP プロキシに対応。
+Open Source: https://github.com/Enzoo404/gravitybox
+Commit: Add GravityBox to Menu Bar Tools (#5282)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: GravityBox<br/>Description: Google Antigravity 向けのネイティブ Swift メニューバーパネル＆コンソール。5時間/週間クォータ監視、リアルタイム生成テレメトリ HUD、API コスト分析、安全なアカウント切り替え、HTTP プロキシに対応。<br/>Open Source: https://github.com/Enzoo404/gravitybox<br/>Commit: Add GravityBox to Menu Bar Tools (#5282)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313]]></content:encoded>
+    </item>
+    <item>
+      <title>ClickSound</title>
+      <link>https://github.com/bananapie228/click-sound</link>
+      <guid isPermaLink="false">1aeffe15d6d20955382c6293bf94720cbbf3265e:ClickSound</guid>
+      <pubDate>Tue, 01 Dec 2026 03:07:50 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: ClickSound
+Description: タイピングに合わせて本物のメカニカルキーボードのスイッチ音を再生します。アプリごとのミュートと通話中の自動ミュートに対応。
+Open Source: https://github.com/bananapie228/click-sound
+Commit: Add ClickSound to Menu Bar Tools (#5281)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: ClickSound<br/>Description: タイピングに合わせて本物のメカニカルキーボードのスイッチ音を再生します。アプリごとのミュートと通話中の自動ミュートに対応。<br/>Open Source: https://github.com/bananapie228/click-sound<br/>Commit: Add ClickSound to Menu Bar Tools (#5281)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e]]></content:encoded>
+    </item>
+    <item>
+      <title>SwarmHub</title>
+      <link>https://swarmhub.org</link>
+      <guid isPermaLink="false">939a1ab4c1d6dee9ad247c40f0ce25bc103b9349:SwarmHub</guid>
+      <pubDate>Tue, 01 Dec 2026 02:59:07 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: SwarmHub
+Description: Claude Code、Codex、Gemini CLI (beta)、OpenCode を、自分の Mac や SSH サーバー上で常駐チャットボットとして動かせるオープンソースのネイティブアプリ。
+Website: https://swarmhub.org
+Open Source: https://github.com/conrader/swarmhub
+Commit: Add SwarmHub to AI Tools (#5279)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: SwarmHub<br/>Description: Claude Code、Codex、Gemini CLI (beta)、OpenCode を、自分の Mac や SSH サーバー上で常駐チャットボットとして動かせるオープンソースのネイティブアプリ。<br/>Website: https://swarmhub.org<br/>Open Source: https://github.com/conrader/swarmhub<br/>Commit: Add SwarmHub to AI Tools (#5279)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349]]></content:encoded>
+    </item>
+    <item>
+      <title>Ferris IDEA</title>
+      <link>https://github.com/DamienDrash/ferris-idea</link>
+      <guid isPermaLink="false">27fc046f4d92df9e13845900ac40420ff686a473:Ferris IDEA</guid>
+      <pubDate>Tue, 01 Dec 2026 02:51:43 GMT</pubDate>
+      <category>開発ツール / IDE</category>
+      <description>Category: 開発ツール / IDE
+App: Ferris IDEA
+Description: SQL クライアントを内蔵したオープンソースの Rust 製 IDE で、その操作を利用者が持ち込む AI エージェント向けの MCP ツールとして提供します。
+Open Source: https://github.com/DamienDrash/ferris-idea
+Commit: Add Ferris IDEA to IDEs (#5294)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/27fc046f4d92df9e13845900ac40420ff686a473</description>
+      <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: Ferris IDEA<br/>Description: SQL クライアントを内蔵したオープンソースの Rust 製 IDE で、その操作を利用者が持ち込む AI エージェント向けの MCP ツールとして提供します。<br/>Open Source: https://github.com/DamienDrash/ferris-idea<br/>Commit: Add Ferris IDEA to IDEs (#5294)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/27fc046f4d92df9e13845900ac40420ff686a473]]></content:encoded>
+    </item>
+    <item>
+      <title>Clipshaper</title>
+      <link>https://hollowbit.dev/clipshaper/</link>
+      <guid isPermaLink="false">08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd:Clipshaper</guid>
+      <pubDate>Tue, 01 Dec 2026 02:45:57 GMT</pubDate>
+      <category>オーディオ・ビデオツール</category>
+      <description>Category: オーディオ・ビデオツール
+App: Clipshaper
+Description: 長い動画を字幕付きの縦型ショート動画に変換する、透かしなしの無料オフラインアプリ。
+Website: https://hollowbit.dev/clipshaper/
+Open Source: https://github.com/hollowbit-dev/clipshaper
+Commit: Add Clipshaper (#5232)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Clipshaper<br/>Description: 長い動画を字幕付きの縦型ショート動画に変換する、透かしなしの無料オフラインアプリ。<br/>Website: https://hollowbit.dev/clipshaper/<br/>Open Source: https://github.com/hollowbit-dev/clipshaper<br/>Commit: Add Clipshaper (#5232)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd]]></content:encoded>
+    </item>
     <item>
       <title>OpenNavo</title>
       <link>https://opennavo.com</link>
@@ -73,12 +349,12 @@ Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7f81ecfa974f2094e
       <category>オーディオ・ビデオツール</category>
       <description>Category: オーディオ・ビデオツール
 App: Fileshaper
-Description: 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/fileshaper)
+Description: 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![][OSS]](https://github.com/hollowbit-dev/fileshaper)
 Website: https://hollowbit.dev/fileshaper/
 Open Source: https://github.com/hollowbit-dev/fileshaper
 Commit: Add Fileshaper (#4503)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Fileshaper<br/>Description: 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/fileshaper)<br/>Website: https://hollowbit.dev/fileshaper/<br/>Open Source: https://github.com/hollowbit-dev/fileshaper<br/>Commit: Add Fileshaper (#4503)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558]]></content:encoded>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Fileshaper<br/>Description: 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![][OSS]](https://github.com/hollowbit-dev/fileshaper)<br/>Website: https://hollowbit.dev/fileshaper/<br/>Open Source: https://github.com/hollowbit-dev/fileshaper<br/>Commit: Add Fileshaper (#4503)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558]]></content:encoded>
     </item>
     <item>
       <title>Larynx</title>
@@ -103,12 +379,12 @@ Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5670d5d30ee1f398e0c
       <category>音声テキスト変換</category>
       <description>Category: 音声テキスト変換
 App: Captionshaper
-Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/captionshaper)
+Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![][OSS]](https://github.com/hollowbit-dev/captionshaper)
 Website: https://hollowbit.dev/captionshaper/
 Open Source: https://github.com/hollowbit-dev/captionshaper
 Commit: Add Captionshaper (#4504)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9</description>
-      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Captionshaper<br/>Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/captionshaper)<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
+      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Captionshaper<br/>Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![][OSS]](https://github.com/hollowbit-dev/captionshaper)<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
     </item>
     <item>
       <title>Grip</title>
@@ -462,282 +738,6 @@ Website: https://hollowbit.dev/dropexe/
 Commit: Add DropExe (#5136)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e73afbe9570c6ce03571d12afb2094582e863c2</description>
       <content:encoded><![CDATA[Category: ゲームソフトウェア<br/>App: DropExe<br/>Description: Wine を通じて Apple Silicon で Windows のゲームやアプリを実行します。Steam と Epic をワンクリックでインストールでき、任意の .exe をドラッグで追加でき、「Make it run」ボタンがゲームが起動するまでグラフィックス設定（DXMT、DXVK、D3DMetal）を自動で試します。<br/>Website: https://hollowbit.dev/dropexe/<br/>Commit: Add DropExe (#5136)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e73afbe9570c6ce03571d12afb2094582e863c2]]></content:encoded>
-    </item>
-    <item>
-      <title>Pagekin (AI Novel Writer)</title>
-      <link>https://github.com/EthanYoQ/Pagekin</link>
-      <guid isPermaLink="false">55c741fe872756d9d008d734f73b0d8f04c2f410:Pagekin (AI Novel Writer)</guid>
-      <pubDate>Fri, 27 Nov 2026 12:27:33 GMT</pubDate>
-      <category>読み書きツール / ライティング</category>
-      <description>Category: 読み書きツール / ライティング
-App: Pagekin (AI Novel Writer)
-Description: キャラクター、世界観、プロット、章執筆、レビュー、改稿を1つの小説プロジェクトで管理するオープンソースのAI執筆ワークスペース。
-Open Source: https://github.com/EthanYoQ/Pagekin
-Commit: Update existing Pagekin writing entries (#5137)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55c741fe872756d9d008d734f73b0d8f04c2f410</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / ライティング<br/>App: Pagekin (AI Novel Writer)<br/>Description: キャラクター、世界観、プロット、章執筆、レビュー、改稿を1つの小説プロジェクトで管理するオープンソースのAI執筆ワークスペース。<br/>Open Source: https://github.com/EthanYoQ/Pagekin<br/>Commit: Update existing Pagekin writing entries (#5137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55c741fe872756d9d008d734f73b0d8f04c2f410]]></content:encoded>
-    </item>
-    <item>
-      <title>Coinsole</title>
-      <link>https://github.com/anvibe/coinsole</link>
-      <guid isPermaLink="false">624f0ba5d5769a4b1311fc06b328d22c3e17ebbe:Coinsole</guid>
-      <pubDate>Fri, 27 Nov 2026 10:37:40 GMT</pubDate>
-      <category>ゲームソフトウェア</category>
-      <description>Category: ゲームソフトウェア
-App: Coinsole
-Description: Mac をゲーム機に変えるアプリ。自分の Web ゲームや Mac アプリを追加し、Xbox や PlayStation のコントローラーで遊べます。
-Open Source: https://github.com/anvibe/coinsole
-Commit: Add Coinsole to Gaming Software (#5131)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/624f0ba5d5769a4b1311fc06b328d22c3e17ebbe</description>
-      <content:encoded><![CDATA[Category: ゲームソフトウェア<br/>App: Coinsole<br/>Description: Mac をゲーム機に変えるアプリ。自分の Web ゲームや Mac アプリを追加し、Xbox や PlayStation のコントローラーで遊べます。<br/>Open Source: https://github.com/anvibe/coinsole<br/>Commit: Add Coinsole to Gaming Software (#5131)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/624f0ba5d5769a4b1311fc06b328d22c3e17ebbe]]></content:encoded>
-    </item>
-    <item>
-      <title>Earth Now</title>
-      <link>https://hensobo.github.io/earth-now/</link>
-      <guid isPermaLink="false">01f740a68dd238f5fd7eb9a013c45d599750daf7:Earth Now</guid>
-      <pubDate>Fri, 27 Nov 2026 10:32:53 GMT</pubDate>
-      <category>ユーティリティ / 一般ツール</category>
-      <description>Category: ユーティリティ / 一般ツール
-App: Earth Now
-Description: 実際の太陽の位置、街の灯り、衛星の雲を反映したライブ3D地球をデスクトップ壁紙に。
-Website: https://hensobo.github.io/earth-now/
-Open Source: https://github.com/Hensobo/earth-now
-Commit: Add Earth Now to General Tools (all locales) (#5129)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01f740a68dd238f5fd7eb9a013c45d599750daf7</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Earth Now<br/>Description: 実際の太陽の位置、街の灯り、衛星の雲を反映したライブ3D地球をデスクトップ壁紙に。<br/>Website: https://hensobo.github.io/earth-now/<br/>Open Source: https://github.com/Hensobo/earth-now<br/>Commit: Add Earth Now to General Tools (all locales) (#5129)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01f740a68dd238f5fd7eb9a013c45d599750daf7]]></content:encoded>
-    </item>
-    <item>
-      <title>WindowShade</title>
-      <link>https://windowshade.aaronlau.me/en/</link>
-      <guid isPermaLink="false">704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034:WindowShade</guid>
-      <pubDate>Fri, 27 Nov 2026 10:23:10 GMT</pubDate>
-      <category>ユーティリティ / ウィンドウ管理</category>
-      <description>Category: ユーティリティ / ウィンドウ管理
-App: WindowShade
-Description: タイトルバーをダブルクリックすると、ウィンドウがその場で細いバーに巻き上がります。ピン留めプレビューとピクチャ・イン・ピクチャにも対応。
-Website: https://windowshade.aaronlau.me/en/
-Open Source: https://github.com/surfine/WindowShade
-Commit: Add WindowShade to Window Management (#5126)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: WindowShade<br/>Description: タイトルバーをダブルクリックすると、ウィンドウがその場で細いバーに巻き上がります。ピン留めプレビューとピクチャ・イン・ピクチャにも対応。<br/>Website: https://windowshade.aaronlau.me/en/<br/>Open Source: https://github.com/surfine/WindowShade<br/>Commit: Add WindowShade to Window Management (#5126)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/704fe8e2c0fb6d63b33a90d2abc35eaf81fd0034]]></content:encoded>
-    </item>
-    <item>
-      <title>IPA-Decrypt</title>
-      <link>https://github.com/Re13orn/IPA-Decrypt</link>
-      <guid isPermaLink="false">32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d:IPA-Decrypt</guid>
-      <pubDate>Fri, 27 Nov 2026 07:47:53 GMT</pubDate>
-      <category>セキュリティツール</category>
-      <description>Category: セキュリティツール
-App: IPA-Decrypt
-Description: App Store と TestFlight の IPA をダウンロードし FairPlay を復号する GUI ツール。macOS と iOS に対応し、認証情報の管理も行える。
-Open Source: https://github.com/Re13orn/IPA-Decrypt
-Commit: Add IPA-Decrypt to Security Tools (all locales) (#5121)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d</description>
-      <content:encoded><![CDATA[Category: セキュリティツール<br/>App: IPA-Decrypt<br/>Description: App Store と TestFlight の IPA をダウンロードし FairPlay を復号する GUI ツール。macOS と iOS に対応し、認証情報の管理も行える。<br/>Open Source: https://github.com/Re13orn/IPA-Decrypt<br/>Commit: Add IPA-Decrypt to Security Tools (all locales) (#5121)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32d8081dd355a580b30fcd355ad6dc8bf3d6ee1d]]></content:encoded>
-    </item>
-    <item>
-      <title>Nook</title>
-      <link>https://github.com/siliconile/Nook</link>
-      <guid isPermaLink="false">a0aab6d9a050b3a6e9d95ec0e614685e6bf3554a:Nook</guid>
-      <pubDate>Fri, 27 Nov 2026 04:25:34 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Nook
-Description: あらゆるプレーヤー（ブラウザを含む）に対応した再生コントロール、音量・輝度 HUD、集中タイマー、リマインダー、タスク、Markdown メモ、ファイルシェルフをノッチにまとめるオープンソースアプリ。
-Open Source: https://github.com/siliconile/Nook
-Commit: Add Nook to Menu Bar Tools (EN/ZH/JA/KO) (#5119)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a0aab6d9a050b3a6e9d95ec0e614685e6bf3554a</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Nook<br/>Description: あらゆるプレーヤー（ブラウザを含む）に対応した再生コントロール、音量・輝度 HUD、集中タイマー、リマインダー、タスク、Markdown メモ、ファイルシェルフをノッチにまとめるオープンソースアプリ。<br/>Open Source: https://github.com/siliconile/Nook<br/>Commit: Add Nook to Menu Bar Tools (EN/ZH/JA/KO) (#5119)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a0aab6d9a050b3a6e9d95ec0e614685e6bf3554a]]></content:encoded>
-    </item>
-    <item>
-      <title>FestiveLights</title>
-      <link>https://www.blackbox.ms/festive/en/</link>
-      <guid isPermaLink="false">b772cbd5ff6589b5a9c1890efe1580c64a4389f1:FestiveLights</guid>
-      <pubDate>Fri, 27 Nov 2026 03:36:08 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: FestiveLights
-Description: メニューバーの下と Dock に飾るクリスマスライトと、ウインドウの上に積もる雪。
-Website: https://www.blackbox.ms/festive/en/
-Open Source: https://github.com/krystofbe/festive-lights
-Commit: Add FestiveLights to Menu Bar Tools (#5105)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b772cbd5ff6589b5a9c1890efe1580c64a4389f1</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: FestiveLights<br/>Description: メニューバーの下と Dock に飾るクリスマスライトと、ウインドウの上に積もる雪。<br/>Website: https://www.blackbox.ms/festive/en/<br/>Open Source: https://github.com/krystofbe/festive-lights<br/>Commit: Add FestiveLights to Menu Bar Tools (#5105)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b772cbd5ff6589b5a9c1890efe1580c64a4389f1]]></content:encoded>
-    </item>
-    <item>
-      <title>holzBar</title>
-      <link>https://holzcloud.ch/holzbar</link>
-      <guid isPermaLink="false">44d035259b7cfee028177adb265af69add5212f8:holzBar</guid>
-      <pubDate>Fri, 27 Nov 2026 03:21:34 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: holzBar
-Description: Iceから派生したオープンソースのメニューバー管理ツールで、アイコンを非表示にし、プロファイル、ウィジェット、システム情報、ノッチハブを備える。
-Website: https://holzcloud.ch/holzbar
-Open Source: https://github.com/holzcloud/holzBar
-Commit: Add holzBar to Menu Bar Tools (#5100)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/44d035259b7cfee028177adb265af69add5212f8</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: holzBar<br/>Description: Iceから派生したオープンソースのメニューバー管理ツールで、アイコンを非表示にし、プロファイル、ウィジェット、システム情報、ノッチハブを備える。<br/>Website: https://holzcloud.ch/holzbar<br/>Open Source: https://github.com/holzcloud/holzBar<br/>Commit: Add holzBar to Menu Bar Tools (#5100)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/44d035259b7cfee028177adb265af69add5212f8]]></content:encoded>
-    </item>
-    <item>
-      <title>VirtualBuddy</title>
-      <link>https://github.com/insidegui/VirtualBuddy</link>
-      <guid isPermaLink="false">e23e94813fadfe60054b891dfb0ff28b8bd07800:VirtualBuddy</guid>
-      <pubDate>Thu, 26 Nov 2026 16:59:00 GMT</pubDate>
-      <category>開発ツール / 仮想化</category>
-      <description>Category: 開発ツール / 仮想化
-App: VirtualBuddy
-Description: Appleシリコン搭載MacでmacOSとARM Linuxの仮想マシンを実行するツール。
-Open Source: https://github.com/insidegui/VirtualBuddy
-Commit: Add VirtualBuddy to virtualization tools (#5097)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e23e94813fadfe60054b891dfb0ff28b8bd07800</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 仮想化<br/>App: VirtualBuddy<br/>Description: Appleシリコン搭載MacでmacOSとARM Linuxの仮想マシンを実行するツール。<br/>Open Source: https://github.com/insidegui/VirtualBuddy<br/>Commit: Add VirtualBuddy to virtualization tools (#5097)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e23e94813fadfe60054b891dfb0ff28b8bd07800]]></content:encoded>
-    </item>
-    <item>
-      <title>OhMyShot</title>
-      <link>https://www.ohmyshot.org/</link>
-      <guid isPermaLink="false">7d3d3193d465de26d98ceb529313ccd8e82a1755:OhMyShot</guid>
-      <pubDate>Thu, 26 Nov 2026 16:51:11 GMT</pubDate>
-      <category>デザインとプロダクト / スクリーンショットツール</category>
-      <description>Category: デザインとプロダクト / スクリーンショットツール
-App: OhMyShot
-Description: スクリーンショット、スクロールキャプチャ、注釈、ピン留め、Studio 自動ズーム録画、オンデバイス OCR を備えたネイティブなメニューバーツール。
-Website: https://www.ohmyshot.org/
-Open Source: https://github.com/MMFoundation/OhMyShot
-Commit: Add OhMyShot to Screenshot Tools (#5079)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7d3d3193d465de26d98ceb529313ccd8e82a1755</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: OhMyShot<br/>Description: スクリーンショット、スクロールキャプチャ、注釈、ピン留め、Studio 自動ズーム録画、オンデバイス OCR を備えたネイティブなメニューバーツール。<br/>Website: https://www.ohmyshot.org/<br/>Open Source: https://github.com/MMFoundation/OhMyShot<br/>Commit: Add OhMyShot to Screenshot Tools (#5079)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7d3d3193d465de26d98ceb529313ccd8e82a1755]]></content:encoded>
-    </item>
-    <item>
-      <title>Earpiece</title>
-      <link>https://github.com/AllanLotta/earpiece</link>
-      <guid isPermaLink="false">c46bd96fc31360f111c2fd4c2777970630dd4ccb:Earpiece</guid>
-      <pubDate>Thu, 26 Nov 2026 16:06:25 GMT</pubDate>
-      <category>オーディオ・ビデオツール / オーディオ録音・処理</category>
-      <description>Category: オーディオ・ビデオツール / オーディオ録音・処理
-App: Earpiece
-Description: 通話をデバイス上で文字起こしし、自分に向けられた質問を検出して、通話中にノッチへ回答案を表示するメニューバーの通話コパイロット。Claude のサブスクリプションを使用。
-Open Source: https://github.com/AllanLotta/earpiece
-Commit: Add Earpiece to Audio Record and Process (#5094)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46bd96fc31360f111c2fd4c2777970630dd4ccb</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール / オーディオ録音・処理<br/>App: Earpiece<br/>Description: 通話をデバイス上で文字起こしし、自分に向けられた質問を検出して、通話中にノッチへ回答案を表示するメニューバーの通話コパイロット。Claude のサブスクリプションを使用。<br/>Open Source: https://github.com/AllanLotta/earpiece<br/>Commit: Add Earpiece to Audio Record and Process (#5094)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c46bd96fc31360f111c2fd4c2777970630dd4ccb]]></content:encoded>
-    </item>
-    <item>
-      <title>Friday</title>
-      <link>https://www.tryfridaywork.com</link>
-      <guid isPermaLink="false">e7125a2e9aac0b2c5c03408d0b77c4b5294e560d:Friday</guid>
-      <pubDate>Thu, 26 Nov 2026 06:26:48 GMT</pubDate>
-      <category>開発ツール / IDE</category>
-      <description>Category: 開発ツール / IDE
-App: Friday
-Description: Claude Code、Codex、Cursor などのコーディングエージェントを 1 つのチームとして動かす無料のオープンソースアプリ。共有タスクボード、エージェントごとの git worktree、行コメント付きの差分レビューを備え、利用上限に達したエージェントのタスクを別のエージェントに引き継ぎます。
-Website: https://www.tryfridaywork.com
-Open Source: https://github.com/splashxmoon/friday-code
-Commit: Add Friday to IDEs (#4151)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e7125a2e9aac0b2c5c03408d0b77c4b5294e560d</description>
-      <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: Friday<br/>Description: Claude Code、Codex、Cursor などのコーディングエージェントを 1 つのチームとして動かす無料のオープンソースアプリ。共有タスクボード、エージェントごとの git worktree、行コメント付きの差分レビューを備え、利用上限に達したエージェントのタスクを別のエージェントに引き継ぎます。<br/>Website: https://www.tryfridaywork.com<br/>Open Source: https://github.com/splashxmoon/friday-code<br/>Commit: Add Friday to IDEs (#4151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e7125a2e9aac0b2c5c03408d0b77c4b5294e560d]]></content:encoded>
-    </item>
-    <item>
-      <title>BotArk</title>
-      <link>https://qybaihe.github.io/botark/</link>
-      <guid isPermaLink="false">dd656cab30d07dfffdda4791fa81c1edce3cca12:BotArk</guid>
-      <pubDate>Thu, 26 Nov 2026 06:02:39 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: BotArk
-Description: Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue、Hermes をひとつの画面に統合するオープンソース（MIT）のデスクトップワークスペース。マルチエージェント協働ルーム、アカウント別プロキシ隔離、承認制ローカル MCP に対応。
-Website: https://qybaihe.github.io/botark/
-Open Source: https://github.com/qybaihe/botark
-Commit: Add BotArk to AI Tools (EN/ZH/JA/KO/PT) (#5070)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dd656cab30d07dfffdda4791fa81c1edce3cca12</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: BotArk<br/>Description: Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue、Hermes をひとつの画面に統合するオープンソース（MIT）のデスクトップワークスペース。マルチエージェント協働ルーム、アカウント別プロキシ隔離、承認制ローカル MCP に対応。<br/>Website: https://qybaihe.github.io/botark/<br/>Open Source: https://github.com/qybaihe/botark<br/>Commit: Add BotArk to AI Tools (EN/ZH/JA/KO/PT) (#5070)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dd656cab30d07dfffdda4791fa81c1edce3cca12]]></content:encoded>
-    </item>
-    <item>
-      <title>Squeeze7z</title>
-      <link>https://github.com/Camponotus-vagus/Squeeze7z</link>
-      <guid isPermaLink="false">e1dd7a9c7cd19fff4b0e7b28cae380d55477368a:Squeeze7z</guid>
-      <pubDate>Thu, 26 Nov 2026 05:11:26 GMT</pubDate>
-      <category>ユーティリティ / ファイル管理ツール</category>
-      <description>Category: ユーティリティ / ファイル管理ツール
-App: Squeeze7z
-Description: ファイルの種類ごとに圧縮方式を選び、全ファイルを検証したうえで、フォルダやアーカイブをより小さな 7z ファイルに再圧縮するオープンソースツール。
-Open Source: https://github.com/Camponotus-vagus/Squeeze7z
-Commit: Add Squeeze7z to File Organization Tools (#5066)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dd7a9c7cd19fff4b0e7b28cae380d55477368a</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / ファイル管理ツール<br/>App: Squeeze7z<br/>Description: ファイルの種類ごとに圧縮方式を選び、全ファイルを検証したうえで、フォルダやアーカイブをより小さな 7z ファイルに再圧縮するオープンソースツール。<br/>Open Source: https://github.com/Camponotus-vagus/Squeeze7z<br/>Commit: Add Squeeze7z to File Organization Tools (#5066)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dd7a9c7cd19fff4b0e7b28cae380d55477368a]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Hub Bar</title>
-      <link>https://olehdemishev.github.io/AIHubBar/</link>
-      <guid isPermaLink="false">a1e7f002315e0c517017afec1aecac7538286ab8:AI Hub Bar</guid>
-      <pubDate>Thu, 26 Nov 2026 05:07:12 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: AI Hub Bar
-Description: Claude、Codex、Copilot、Gemini CLI、Cursor の使用量上限を表示し、実行中のエージェントセッションを一覧にして、権限リクエストに通知から応答できるオープンソースのメニューバーアプリ。
-Website: https://olehdemishev.github.io/AIHubBar/
-Open Source: https://github.com/OlehDemishev/AIHubBar
-Commit: Add AI Hub Bar to AI Tools (#5063)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a1e7f002315e0c517017afec1aecac7538286ab8</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: AI Hub Bar<br/>Description: Claude、Codex、Copilot、Gemini CLI、Cursor の使用量上限を表示し、実行中のエージェントセッションを一覧にして、権限リクエストに通知から応答できるオープンソースのメニューバーアプリ。<br/>Website: https://olehdemishev.github.io/AIHubBar/<br/>Open Source: https://github.com/OlehDemishev/AIHubBar<br/>Commit: Add AI Hub Bar to AI Tools (#5063)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a1e7f002315e0c517017afec1aecac7538286ab8]]></content:encoded>
-    </item>
-    <item>
-      <title>Tidywise</title>
-      <link>https://github.com/floorianmb/tidywise</link>
-      <guid isPermaLink="false">2dc7973dc0635da4a6afd6f61a39ad69ed335196:Tidywise</guid>
-      <pubDate>Wed, 25 Nov 2026 13:57:07 GMT</pubDate>
-      <category>ユーティリティ / ファイル管理ツール</category>
-      <description>Category: ユーティリティ / ファイル管理ツール
-App: Tidywise
-Description: Ollama を使って散らばったファイルを Markdown インデックス付きのトピックフォルダにローカルで整理するメニューバーアプリ。完全な元に戻す機能と読み取り専用 MCP サーバーを搭載。
-Open Source: https://github.com/floorianmb/tidywise
-Commit: Add Tidywise to File Organization Tools (#5049)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2dc7973dc0635da4a6afd6f61a39ad69ed335196</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / ファイル管理ツール<br/>App: Tidywise<br/>Description: Ollama を使って散らばったファイルを Markdown インデックス付きのトピックフォルダにローカルで整理するメニューバーアプリ。完全な元に戻す機能と読み取り専用 MCP サーバーを搭載。<br/>Open Source: https://github.com/floorianmb/tidywise<br/>Commit: Add Tidywise to File Organization Tools (#5049)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2dc7973dc0635da4a6afd6f61a39ad69ed335196]]></content:encoded>
-    </item>
-    <item>
-      <title>AppuBot</title>
-      <link>https://appubot.com</link>
-      <guid isPermaLink="false">2f9f19748f9c772c49d7cdff9086d099491965be:AppuBot</guid>
-      <pubDate>Wed, 25 Nov 2026 11:02:17 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: AppuBot
-Description: 手持ちのClaude、ChatGPT、Cursor、Grok、Copilotのプランで動き、役割の異なるボットがタスクを引き継ぎ合って実際のアプリやファイルで作業する、オープンソース（Apache 2.0）のAIボットチーム。
-Website: https://appubot.com
-Open Source: https://github.com/sarthakguptadev/AppuBot
-Commit: Add AppuBot to AI Tools (#5044)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f9f19748f9c772c49d7cdff9086d099491965be</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: AppuBot<br/>Description: 手持ちのClaude、ChatGPT、Cursor、Grok、Copilotのプランで動き、役割の異なるボットがタスクを引き継ぎ合って実際のアプリやファイルで作業する、オープンソース（Apache 2.0）のAIボットチーム。<br/>Website: https://appubot.com<br/>Open Source: https://github.com/sarthakguptadev/AppuBot<br/>Commit: Add AppuBot to AI Tools (#5044)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f9f19748f9c772c49d7cdff9086d099491965be]]></content:encoded>
-    </item>
-    <item>
-      <title>Relaycat</title>
-      <link>https://github.com/krutikJain/relaycat</link>
-      <guid isPermaLink="false">f8cc498f389cb6b71964b06bfa5da2d199f238c6:Relaycat</guid>
-      <pubDate>Wed, 25 Nov 2026 10:43:53 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Relaycat
-Description: 複数の Claude デスクトップアカウントを使い分け、ワンクリックで切り替えてチャットを引き継ぎ、各アカウントのセッションと週間の使用上限を表示します。
-Open Source: https://github.com/krutikJain/relaycat
-Commit: Add Relaycat (#5046)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f8cc498f389cb6b71964b06bfa5da2d199f238c6</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Relaycat<br/>Description: 複数の Claude デスクトップアカウントを使い分け、ワンクリックで切り替えてチャットを引き継ぎ、各アカウントのセッションと週間の使用上限を表示します。<br/>Open Source: https://github.com/krutikJain/relaycat<br/>Commit: Add Relaycat (#5046)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f8cc498f389cb6b71964b06bfa5da2d199f238c6]]></content:encoded>
-    </item>
-    <item>
-      <title>Alook</title>
-      <link>https://alook.ai/</link>
-      <guid isPermaLink="false">cef8a317e81aeee0f67aa39a149e446a19ca68f2:Alook</guid>
-      <pubDate>Wed, 25 Nov 2026 08:21:57 GMT</pubDate>
-      <category>開発ツール / IDE</category>
-      <description>Category: 開発ツール / IDE
-App: Alook
-Description: Claude Code や Codex などのコーディングエージェントと人が共有ルームで協働できる、オープンソースのローカルファーストなグループチャット。
-Website: https://alook.ai/
-Open Source: https://github.com/alookai/alook
-Commit: Add Alook to Developer Tools (#5038)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cef8a317e81aeee0f67aa39a149e446a19ca68f2</description>
-      <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: Alook<br/>Description: Claude Code や Codex などのコーディングエージェントと人が共有ルームで協働できる、オープンソースのローカルファーストなグループチャット。<br/>Website: https://alook.ai/<br/>Open Source: https://github.com/alookai/alook<br/>Commit: Add Alook to Developer Tools (#5038)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cef8a317e81aeee0f67aa39a149e446a19ca68f2]]></content:encoded>
     </item>
   </channel>
 </rss>
