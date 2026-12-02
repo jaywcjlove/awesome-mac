@@ -1437,6 +1437,7 @@ Awesome Mac
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - スマホの指紋で認証できるオープンソースツール。 [![Open-Source Software][OSS Icon]](https://github.com/HMAKT99/UnTouchID) ![Freeware][Freeware Icon]
 * [Vigie](https://github.com/Bouliw/vigie) - macOSの統合ログ、Windowsイベントログ、Linuxのauth.log（リアルタイムまたは収集済みファイル）にSigma検知ルールを適用し、MITRE ATT&CKに対応付けたレポートを作成するオープンソースのブルーチーム向けツール。 [![Open-Source Software][OSS Icon]](https://github.com/Bouliw/vigie) ![Freeware][Freeware Icon]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - ファイルのコード署名情報を表示するFinder拡張。 [![Open-Source Software][OSS Icon]](https://github.com/objective-see/WhatsYourSign) ![Freeware][Freeware Icon]
+* [Yamoxy](https://mizuki.ch/documentation/yamoxy/) - Privoxy をベースにしたメニューバーのペアレンタルコントロール。Mac 全体で有害なサイト（成人向け、ギャンブル、詐欺など）をブロックし、SNS を時間帯で制限。 [![Open-Source Software][OSS Icon]](https://github.com/lls-hcr/yamoxy) ![Freeware][Freeware Icon]
 
 ## プロキシ・VPNツール
 

@@ -1388,6 +1388,7 @@ Awesome Mac
 * [Vulert](https://vulert.com) - 用于监控开源依赖漏洞的服务。
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - 用于保护 USB 端口免受未授权访问的工具。 [![Open-Source Software][OSS Icon]](https://github.com/Lennolium/swiftGuard) ![Freeware][Freeware Icon]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - 用于查看文件代码签名信息的 Finder 扩展。 ![Freeware][Freeware Icon]
+* [Yamoxy](https://mizuki.ch/documentation/yamoxy/) - 基于 Privoxy 的菜单栏家长控制工具，可在整台 Mac 上屏蔽不良网站（成人内容、赌博、诈骗等），并按时间管理社交网络。 [![Open-Source Software][OSS Icon]](https://github.com/lls-hcr/yamoxy) ![Freeware][Freeware Icon]
 
 ## 科学上网
 
