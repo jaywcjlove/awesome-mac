@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:05:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:19:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CresoEdit</title>
+      <link>https://github.com/cresohq/cresoedit</link>
+      <guid isPermaLink="false">9f600f04ce1e8819a34ab71115f28e0d7f1dabe6:CresoEdit</guid>
+      <pubDate>Wed, 02 Dec 2026 08:19:21 GMT</pubDate>
+      <category>開発ツール / IDE</category>
+      <description>Category: 開発ツール / IDE
+App: CresoEdit
+Description: Rust 製の GPU 描画によるネイティブコードエディタで、Git、ターミナル、コーディングエージェントとのチャットを内蔵。
+Open Source: https://github.com/cresohq/cresoedit
+Commit: Add CresoEdit (#5346)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6</description>
+      <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: CresoEdit<br/>Description: Rust 製の GPU 描画によるネイティブコードエディタで、Git、ターミナル、コーディングエージェントとのチャットを内蔵。<br/>Open Source: https://github.com/cresohq/cresoedit<br/>Commit: Add CresoEdit (#5346)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6]]></content:encoded>
+    </item>
     <item>
       <title>Feedlight</title>
       <link>https://www.feedlight.app</link>
@@ -724,20 +738,6 @@ Website: https://hollowbit.dev/dropexe/
 Commit: Add DropExe (#5136)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e73afbe9570c6ce03571d12afb2094582e863c2</description>
       <content:encoded><![CDATA[Category: ゲームソフトウェア<br/>App: DropExe<br/>Description: Wine を通じて Apple Silicon で Windows のゲームやアプリを実行します。Steam と Epic をワンクリックでインストールでき、任意の .exe をドラッグで追加でき、「Make it run」ボタンがゲームが起動するまでグラフィックス設定（DXMT、DXVK、D3DMetal）を自動で試します。<br/>Website: https://hollowbit.dev/dropexe/<br/>Commit: Add DropExe (#5136)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e73afbe9570c6ce03571d12afb2094582e863c2]]></content:encoded>
-    </item>
-    <item>
-      <title>Pagekin (AI Novel Writer)</title>
-      <link>https://github.com/EthanYoQ/Pagekin</link>
-      <guid isPermaLink="false">55c741fe872756d9d008d734f73b0d8f04c2f410:Pagekin (AI Novel Writer)</guid>
-      <pubDate>Fri, 27 Nov 2026 12:27:33 GMT</pubDate>
-      <category>読み書きツール / ライティング</category>
-      <description>Category: 読み書きツール / ライティング
-App: Pagekin (AI Novel Writer)
-Description: キャラクター、世界観、プロット、章執筆、レビュー、改稿を1つの小説プロジェクトで管理するオープンソースのAI執筆ワークスペース。
-Open Source: https://github.com/EthanYoQ/Pagekin
-Commit: Update existing Pagekin writing entries (#5137)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55c741fe872756d9d008d734f73b0d8f04c2f410</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / ライティング<br/>App: Pagekin (AI Novel Writer)<br/>Description: キャラクター、世界観、プロット、章執筆、レビュー、改稿を1つの小説プロジェクトで管理するオープンソースのAI執筆ワークスペース。<br/>Open Source: https://github.com/EthanYoQ/Pagekin<br/>Commit: Update existing Pagekin writing entries (#5137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55c741fe872756d9d008d734f73b0d8f04c2f410]]></content:encoded>
     </item>
   </channel>
 </rss>
