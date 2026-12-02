@@ -125,7 +125,7 @@
   * [regex-railroad-diagram](https://atom.io/packages/regex-railroad-diagram) - 可以图形化显示正则表达式。
   * [tree-view-search-bar](https://atom.io/packages/tree-view-search-bar/) - 文件列表快速查找工具。
 * 前端
-  * [Nuclide](http://nuclide.io) - 用于编写 React Native，代码提示各种很厉害的样子。[![Open-Source Software][OSS Icon]](https://github.com/facebook/nuclide)
+  * [Nuclide](http://nuclide.io) - 用于编写 React Native，代码提示各种很厉害的样子。[![][OSS]](https://github.com/facebook/nuclide)
   * [TypeScript](https://github.com/TypeStrong/atom-typescript) - 支持 TypeScript 编译。
   * [Emmet](https://atom.io/packages/emmet) - 快速编写 HTML。
   * [tag](https://atom.io/packages/tag) - Sublime 风格的 HTML 标签自动闭合。
@@ -215,20 +215,20 @@
 
 ## Vim Plugin
 
-* [Vundle.vim](https://github.com/VundleVim/Vundle.vim) - Vim 插件管理工具。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/VundleVim/Vundle.vim)
-* [vim-plug](https://github.com/junegunn/vim-plug) - 一个简约的 Vim 插件管理器。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/junegunn/vim-plug)
+* [Vundle.vim](https://github.com/VundleVim/Vundle.vim) - Vim 插件管理工具。[![][OSS] ![][FREE]](https://github.com/VundleVim/Vundle.vim)
+* [vim-plug](https://github.com/junegunn/vim-plug) - 一个简约的 Vim 插件管理器。[![][OSS] ![][FREE]](https://github.com/junegunn/vim-plug)
 * [WebVim](https://github.com/krampstudio/webvim) - 倾向于开发 JavaScript 和 Web 的 Vim。
-* [vim-web](https://github.com/jaywcjlove/vim-web) - 一个前端开发工程师的 Vim。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/jaywcjlove/vim-web)
-* [Neovim](https://neovim.io/) -  提高 Vim 可扩张灵活性。[![Open-Source Software][OSS Icon]](https://github.com/neovim/neovim) ![Freeware][Freeware Icon]
+* [vim-web](https://github.com/jaywcjlove/vim-web) - 一个前端开发工程师的 Vim。[![][OSS] ![][FREE]](https://github.com/jaywcjlove/vim-web)
+* [Neovim](https://neovim.io/) -  提高 Vim 可扩张灵活性。[![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [Spacevim](https://github.com/ctjhoa/spacevim) -  模仿 Spacemacs 的使用方式。
 * [Spf13](http://vim.spf13.com/) - 一套全方位的配置项目。
-* [vimplus](https://github.com/chxuan/vimplus) - 一套完全自动化打造 Vim 开发环境的项目。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/chxuan/vimplus)
+* [vimplus](https://github.com/chxuan/vimplus) - 一套完全自动化打造 Vim 开发环境的项目。[![][OSS] ![][FREE]](https://github.com/chxuan/vimplus)
 * [ivim](https://github.com/kepbod/ivim) - 一套简单易用，高可定制化 Vim 配置方案。
 * [7th-vim](https://github.com/dofy/7th-vim) - 轻量级，可定制化的 Vim 配置方案。
 
-[OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg
-[Freeware Icon]: https://jaywcjlove.github.io/sb/ico/min-free.svg
-[app-store Icon]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg
+[OSS]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "开源软件"
+[FREE]: https://jaywcjlove.github.io/sb/ico/min-free.svg "免费软件"
+[APP]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg "苹果应用商店软件"
 
 
 <!--idoc:config:
