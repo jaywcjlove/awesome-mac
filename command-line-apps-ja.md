@@ -121,99 +121,99 @@ Awesome Command Line Apps
 
 ## データベース
 
-* [mycli](https://github.com/dbcli/mycli) - 自動補完とシンタックスハイライト機能を備えたMySQL用CLI。 [![Open-Source Software][OSS Icon]](https://github.com/dbcli/mycli) ![Freeware][Freeware Icon]
-* [pgcli](https://www.pgcli.com) - 自動補完とシンタックスハイライト機能を備えたPostgres用コマンドラインインターフェース。 [![Open-Source Software][OSS Icon]](https://github.com/dbcli/pgcli) ![Freeware][Freeware Icon]
+* [mycli](https://github.com/dbcli/mycli) - 自動補完とシンタックスハイライト機能を備えたMySQL用CLI。 [![][OSS]](https://github.com/dbcli/mycli) ![][FREE]
+* [pgcli](https://www.pgcli.com) - 自動補完とシンタックスハイライト機能を備えたPostgres用コマンドラインインターフェース。 [![][OSS]](https://github.com/dbcli/pgcli) ![][FREE]
 
 ## メディア
 
-* [cmus](https://cmus.github.io/) - Unix系オペレーティングシステム向けの小さく、高速で強力なコンソール音楽プレイヤー。 [![Open-Source Software][OSS Icon]](https://github.com/cmus) ![Freeware][Freeware Icon]
-* [trackmend](https://github.com/Bouliw/trackmend) - ローカルファイルのミュージックライブラリを修復：タイトルの整理、Deezerからのアートワークとアルバム情報、LRCLIBからの歌詞、重複の削除、アルバムの曲ごとの分割。 [![Open-Source Software][OSS Icon]](https://github.com/Bouliw/trackmend) ![Freeware][Freeware Icon]
-* [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - YouTube.comおよびその他のサイトから動画をダウンロード。 [![Open-Source Software][OSS Icon]](https://github.com/ytdl-org/youtube-dl)
+* [cmus](https://cmus.github.io/) - Unix系オペレーティングシステム向けの小さく、高速で強力なコンソール音楽プレイヤー。 [![][OSS]](https://github.com/cmus) ![][FREE]
+* [trackmend](https://github.com/Bouliw/trackmend) - ローカルファイルのミュージックライブラリを修復：タイトルの整理、Deezerからのアートワークとアルバム情報、LRCLIBからの歌詞、重複の削除、アルバムの曲ごとの分割。 [![][OSS]](https://github.com/Bouliw/trackmend) ![][FREE]
+* [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - YouTube.comおよびその他のサイトから動画をダウンロード。 [![][OSS]](https://github.com/ytdl-org/youtube-dl)
 
 ## 開発者向け
 
-* [agentsync](https://github.com/x0c/agentsync) - 単一のローカル設定ソースから Claude Code、Cursor、Codex などのルール・Skills・MCP 設定を同期。 [![Open-Source Software][OSS Icon]](https://github.com/x0c/agentsync) ![Freeware][Freeware Icon]
-* [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Claude CodeとCodex CLIのアカウントを手動で、または上限が近づいたときに自動で切り替え、各アカウントの5時間と週ごとの使用量を表示。 [![Open-Source Software][OSS Icon]](https://github.com/seangeng/ai-quota-swap) ![Freeware][Freeware Icon]
-* [aisw](https://aiswitcher.dev) - 名前付きプロファイルでClaude Code、Codex、Gemini、Antigravity CLIのアカウントを切り替え、リポジトリごとに使うアカウントを固定。 [![Open-Source Software][OSS Icon]](https://github.com/burakdede/aisw) ![Freeware][Freeware Icon]
-* [corral](https://github.com/corral-dev/corral) - ターミナルで Claude Code、Codex、OpenCode、Cursor を並べて実行し、iPhone や Mac から続けられるセッションマネージャー。 [![Open-Source Software][OSS Icon]](https://github.com/corral-dev/corral) ![Freeware][Freeware Icon]
-* [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple siliconのネイティブcontainerランタイム向けDocker Compose互換CLI。 [![Open-Source Software][OSS Icon]](https://github.com/urjitbhatia/fruitbox) ![Freeware][Freeware Icon]
-* [httpie](https://httpie.org) - モダンなコマンドラインHTTPクライアント。 [![OSS][OSS Icon]](https://github.com/jakubroztocil/httpie) ![Freeware][Freeware Icon]
-* [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON Schemaを扱うためのCLI。フォーマット、リンティング、テスト、バンドリングなど、ローカル開発からCI/CDパイプラインまでカバー。 [![Open-Source Software][OSS Icon]](https://github.com/sourcemeta/jsonschema) ![Freeware][Freeware Icon]
-* [macup](https://hmarzban.github.io/macup/) - Homebrew、開発ツールチェーン、エディタ拡張機能、macOSアプリを高速に並列更新するDAGオーケストレーター。Bubble Tea TUI、静かなlaunchdオートパイロット、オフラインロールバックに対応。 [![Open-Source Software][OSS Icon]](https://github.com/HMarzban/macup) ![Freeware][Freeware Icon]
-* [mdctl](https://github.com/samzong/mdctl) - Markdownファイルを処理するためのコマンドラインツール。画像のダウンロード、ファイルの翻訳など。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
-* [quokka](https://github.com/dutradotdev/quokka) - ターミナルからUSB接続したiPhoneを検査・整理。ストレージ、アプリ、メディア、ライブsyslogビューア。脱獄不要。 [![Open-Source Software][OSS Icon]](https://github.com/dutradotdev/quokka) ![Freeware][Freeware Icon]
-* [say-it](https://pronounce.renlab.ai) - 開発者用語の正しい発音を読み上げるコミュニティ発音辞典。出典付きの1650以上のエントリ（kubectl、nginx、GIF、JSON）を収録し、macOSのsayコマンドを利用。 [![Open-Source Software][OSS Icon]](https://github.com/anzy-renlab-ai/pronounce) ![Freeware][Freeware Icon]
-* [SimTool](https://github.com/azizuysal/simtool) - 強力なアプリブラウジングとファイル表示機能を備えたiOSシミュレーター管理用ターミナルUI。 [![Open-Source Software][OSS Icon]](https://github.com/azizuysal/simtool) ![Freeware][Freeware Icon]
-* [subswap](https://github.com/x0c/subswap) - 残り利用枠を確認し、再ログインなしで Claude Code、Codex、Cursor、Kimi Code、OpenCode のアカウントを切り替え。 [![Open-Source Software][OSS Icon]](https://github.com/x0c/subswap) ![Freeware][Freeware Icon]
+* [agentsync](https://github.com/x0c/agentsync) - 単一のローカル設定ソースから Claude Code、Cursor、Codex などのルール・Skills・MCP 設定を同期。 [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
+* [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Claude CodeとCodex CLIのアカウントを手動で、または上限が近づいたときに自動で切り替え、各アカウントの5時間と週ごとの使用量を表示。 [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
+* [aisw](https://aiswitcher.dev) - 名前付きプロファイルでClaude Code、Codex、Gemini、Antigravity CLIのアカウントを切り替え、リポジトリごとに使うアカウントを固定。 [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
+* [corral](https://github.com/corral-dev/corral) - ターミナルで Claude Code、Codex、OpenCode、Cursor を並べて実行し、iPhone や Mac から続けられるセッションマネージャー。 [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
+* [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple siliconのネイティブcontainerランタイム向けDocker Compose互換CLI。 [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
+* [httpie](https://httpie.org) - モダンなコマンドラインHTTPクライアント。 [![OSS][OSS Icon]](https://github.com/jakubroztocil/httpie) ![][FREE]
+* [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON Schemaを扱うためのCLI。フォーマット、リンティング、テスト、バンドリングなど、ローカル開発からCI/CDパイプラインまでカバー。 [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
+* [macup](https://hmarzban.github.io/macup/) - Homebrew、開発ツールチェーン、エディタ拡張機能、macOSアプリを高速に並列更新するDAGオーケストレーター。Bubble Tea TUI、静かなlaunchdオートパイロット、オフラインロールバックに対応。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
+* [mdctl](https://github.com/samzong/mdctl) - Markdownファイルを処理するためのコマンドラインツール。画像のダウンロード、ファイルの翻訳など。 ![][OSS] ![][FREE]
+* [quokka](https://github.com/dutradotdev/quokka) - ターミナルからUSB接続したiPhoneを検査・整理。ストレージ、アプリ、メディア、ライブsyslogビューア。脱獄不要。 [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
+* [say-it](https://pronounce.renlab.ai) - 開発者用語の正しい発音を読み上げるコミュニティ発音辞典。出典付きの1650以上のエントリ（kubectl、nginx、GIF、JSON）を収録し、macOSのsayコマンドを利用。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
+* [SimTool](https://github.com/azizuysal/simtool) - 強力なアプリブラウジングとファイル表示機能を備えたiOSシミュレーター管理用ターミナルUI。 [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
+* [subswap](https://github.com/x0c/subswap) - 残り利用枠を確認し、再ログインなしで Claude Code、Codex、Cursor、Kimi Code、OpenCode のアカウントを切り替え。 [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
 
 ## その他
 
-* [ack](https://beyondgrep.com) - プログラマー向けに最適化されたgrep風ツール。 ![Freeware][Freeware Icon]
-* [Airlift](https://github.com/TheAcharya/Airlift) - 添付ファイル付きデータをAirtableにアップロード＆マージ。 [![Open-Source Software][OSS Icon]](https://github.com/TheAcharya/Airlift) ![Freeware][Freeware Icon]
-* [archey-osx](http://obihann.github.io/archey-osx/) - OS X向けのarcheyスクリプト。 [![Open-Source Software][OSS Icon]](https://github.com/obihann/archey-osx) ![Freeware][Freeware Icon]
-* [asciinema](https://github.com/asciinema/asciinema) - ターミナルセッションを簡単に録画し、ターミナルやWebブラウザで再生。 [![Open-Source Software][OSS Icon]](https://github.com/asciinema/asciinema) ![Freeware][Freeware Icon]
-* [autojump](https://github.com/wting/autojump/wiki) - インテリジェントなautojumpで`cd`を置き換え。 [![OSS][OSS Icon]](https://github.com/wting/autojump) ![Freeware][Freeware Icon]
-* [bash-it](https://github.com/Bash-it/bash-it) - bash版のoh-my-zsh。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
-* [bat](https://github.com/sharkdp/bat) - シンタックスハイライトとGit統合を備えた`cat(1)`クローン。 [![Open-Source Software][OSS Icon]](https://github.com/sharkdp/bat) ![Freeware][Freeware Icon]
-* [bclm](https://github.com/zackelia/bclm) - バッテリーの最大充電量を制限するmacOSコマンドラインユーティリティ。 [![Open-Source Software][OSS Icon]](https://github.com/zackelia/bclm) ![Freeware][Freeware Icon]
-* [Clipport](https://github.com/arihantsethia/clipport) - MacのクリップボードテキストやスクリーンショットをリモートのiTerm SSHセッションへ貼り付け。 [![Open-Source Software][OSS Icon]](https://github.com/arihantsethia/clipport) ![Freeware][Freeware Icon]
-* [ccat](https://github.com/jingweno/ccat) - catと同様に動作するが、シンタックスハイライト付きでコンテンツを表示するカラーリングcat。 [![Open-Source Software][OSS Icon]](https://github.com/jingweno/ccat) ![Freeware][Freeware Icon]
-* [ClamAV](https://www.clamav.net/) - クロスプラットフォームのオープンソースアンチウイルスエンジン。 [![OSS][OSS Icon]](https://github.com/Cisco-Talos/clamav/) ![Freeware][Freeware Icon]
-* [cmatrix](https://github.com/abishekvashok/cmatrix/) - 映画「マトリックス」にインスパイアされたターミナルスクリーンセーバー。 [![OSS][OSS Icon]](https://github.com/abishekvashok/cmatrix/) ![Freeware][Freeware Icon]
-* [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 古いブラウン管ディスプレイを模倣した見た目の良いターミナルエミュレーター。 [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/Swordfish90/cool-retro-term)
-* [CSV2Notion Neo](https://github.com/TheAcharya/csv2notion-neo) - CSVまたはJSONデータを画像付きでNotionデータベースにアップロード＆マージ。 [![Open-Source Software][OSS Icon]](https://github.com/TheAcharya/csv2notion-neo) ![Freeware][Freeware Icon]
-* [dark-mode](https://github.com/sindresorhus/dark-mode) - コマンドラインからダークモードを制御。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
-* [eureka](https://github.com/simeg/eureka) - ターミナルを離れることなくアイデアを入力・保存するCLIツール。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
-* [Fish](https://fishshell.com/) - zshに似たスマートでユーザーフレンドリーなシェル。 [![Awesome List][awesome-list Icon]](https://github.com/fisherman/awesome-fish-shell#readme)
-* [fselect](https://github.com/jhspetersson/fselect) - SQLライクなクエリでファイルを検索。 [![Open-Source Software][OSS Icon]](https://github.com/jhspetersson/fselect)
-* [GitHub CLI](https://github.com/cli/cli) - ghはコマンドライン上のGitHub。プルリクエスト、イシュー、その他のGitHubの概念を、gitやコードの作業をしているターミナルに持ち込む。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
-* [Glances](https://github.com/nicolargo/glances) - クロスプラットフォームのcursesベースシステム監視ツール。 [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/nicolargo/glances)
-* [Go2Shell](https://apps.apple.com/app/go2shell/id445770608?mt=12&platform=mac) - Finderの現在のディレクトリでターミナルウィンドウを開く。 ![Freeware][Freeware Icon] [![App Store][app-store Icon]](https://apps.apple.com/app/go2shell/id445770608?mt=12&platform=mac)
-* [hbkit](https://github.com/YordiLorenzo/hbkit) - NAS なしで Synology Hyper Backup（.hbk）アーカイブを読み込み、復元できるコマンドラインツール（TUI 付き）。 [![Open-Source Software][OSS Icon]](https://github.com/YordiLorenzo/hbkit) ![Freeware][Freeware Icon]
-* [hns](https://github.com/primaprashant/hns) - マイクからの音声を直接クリップボードに文字起こしする音声テキスト変換ツール。 [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/primaprashant/hns)
-* [htop](https://github.com/hishamhm/htop) - Unixシステム向けのインタラクティブなテキストモードプロセスビューアー。より良い'top'を目指す。 [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/hishamhm/htop)
-* [job](https://github.com/liujianping/job) - 短期的なコマンドを長期的なジョブに変換。 [![Open-Source Software][OSS Icon]](https://github.com/liujianping/job) ![Freeware][Freeware Icon]
-* [lnav](http://lnav.org) - ログファイルナビゲーター。 [![Open-Source Software][OSS Icon]](https://github.com/tstack/lnav) ![Freeware][Freeware Icon]
-* [m-cli](https://github.com/rgcr/m-cli) - macOS用のスイスアーミーナイフ。 [![Open-Source Software][OSS Icon]](https://github.com/rgcr/m-cli) ![Freeware][Freeware Icon]
-* [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - プレビューファーストのワークフローを持つmacOSディスククリーンアップTUI：キャッシュと開発アーティファクトをスキャンし、結果をプレビューし、選択したアイテムをゴミ箱に移動。 [![Open-Source Software][OSS Icon]](https://github.com/2ykwang/mac-cleanup-go) ![Freeware][Freeware Icon]
-* [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - Macを管理する究極のツール。OS Xシステムの使用を自動化。 [![Open-Source Software][OSS Icon]](https://github.com/guarinogabriel/Mac-CLI) ![Freeware][Freeware Icon]
-* [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/) - コンピューター間で安全にファイルを転送。 [![Open-Source Software][OSS Icon]](https://github.com/guarinogabriel/Mac-CLI) ![Freeware][Freeware Icon]
-* [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor) - Final Cut Pro用のマーカーメタデータ抽出・変換ツールおよびライブラリ。 [![Open-Source Software][OSS Icon]](https://github.com/TheAcharya/MarkersExtractor) ![Freeware][Freeware Icon]
-* [mas](https://github.com/mas-cli/mas) - Mac App Store用のシンプルなコマンドラインインターフェース。 [![Open-Source Software][OSS Icon]](https://github.com/mas-cli/mas) ![Freeware][Freeware Icon]
-* [Miller](https://miller.readthedocs.io/en/latest/) - CSV、TSV、表形式JSONなどの名前付きインデックスデータに対するawk、sed、cut、join、sortのようなツール。 [![Open-Source Software][OSS Icon]](https://github.com/johnkerl/miller) ![Freeware][Freeware Icon]
-* [Mole](https://github.com/tw93/Mole) - ターミナルから Mac をクリーンアップ・アンインストール・分析・最適化・監視するツール。 [![Open-Source Software][OSS Icon]](https://github.com/tw93/Mole) ![Freeware][Freeware Icon]
-* [ndm](https://720kb.github.io/ndm/) - ソファから直接[npm](http://npmjs.org/)を管理。 [![Open-Source Software][OSS Icon]](https://github.com/720kb/ndm) ![Freeware][Freeware Icon]
-* [nushell](https://github.com/nushell/nushell) - Rustで書かれたモダンなGitHub時代のシェル。 [![Open-Source Software][OSS Icon]](https://sourceforge.net/projects/zsh/) ![Freeware][Freeware Icon]
-* [nvm](https://github.com/nvm-sh/nvm) - 複数のアクティブなnode.jsバージョンを管理するPOSIX準拠のbashスクリプト。 [![OSS][OSS Icon]](https://github.com/nvm-sh/nvm) ![Freeware][Freeware Icon]
-* [OpenBoot](https://github.com/openbootdotdev/openboot) - Homebrewパッケージ、Cask、dotfiles、シェル設定、git設定、macOS環境設定をキャプチャ・復元するMac開発環境マネージャー。 [![Open-Source Software][OSS Icon]](https://github.com/openbootdotdev/openboot) ![Freeware][Freeware Icon]
-* [OpenRecall](https://github.com/openrecall/openrecall) - プライバシーを維持しながら、デジタル履歴にアクセスし、記憶と生産性を向上。 [![OSS][OSS Icon]](https://github.com/openrecall/openrecall) ![Freeware][Freeware Icon]
-* [purge-cli](https://github.com/soummyaanon/purge) - 再生成可能なビルド成果物、キャッシュ、Xcode DerivedDataを検出し、対話式チェックリストでチェックした項目だけを削除するターミナル用ディスククリーナー。 [![Open-Source Software][OSS Icon]](https://github.com/soummyaanon/purge) ![Freeware][Freeware Icon]
-* [Rebound](https://github.com/shobrook/rebound/) - コンパイルエラーが発生した際にターミナルで即座にStack Overflowの結果を閲覧。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
-* [renamed.to](https://github.com/upspawn/cli.renamed.to) - ドキュメントの内容とOCRを使用したAI搭載のバルクファイルリネームCLI。Homebrewでインストール可能（`brew tap renamed-to/cli`）。 [![Open-Source Software][OSS Icon]](https://github.com/upspawn/cli.renamed.to) ![Freeware][Freeware Icon]
-* [ripgrep (rg)](https://github.com/BurntSushi/ripgrep) - ack、ag、grepに似た（しかしより高速な）非常に高速なテキスト検索ツール。 ![Freeware][Freeware Icon]
-* [rustnet](https://github.com/domcyrus/rustnet) - プロセス識別とディープパケットインスペクションを備えたクロスプラットフォームのネットワーク監視TUI。 [![Open-Source Software][OSS Icon]](https://github.com/domcyrus/rustnet) ![Freeware][Freeware Icon]
+* [ack](https://beyondgrep.com) - プログラマー向けに最適化されたgrep風ツール。 ![][FREE]
+* [Airlift](https://github.com/TheAcharya/Airlift) - 添付ファイル付きデータをAirtableにアップロード＆マージ。 [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
+* [archey-osx](http://obihann.github.io/archey-osx/) - OS X向けのarcheyスクリプト。 [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
+* [asciinema](https://github.com/asciinema/asciinema) - ターミナルセッションを簡単に録画し、ターミナルやWebブラウザで再生。 [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
+* [autojump](https://github.com/wting/autojump/wiki) - インテリジェントなautojumpで`cd`を置き換え。 [![OSS][OSS Icon]](https://github.com/wting/autojump) ![][FREE]
+* [bash-it](https://github.com/Bash-it/bash-it) - bash版のoh-my-zsh。 ![][OSS] ![][FREE]
+* [bat](https://github.com/sharkdp/bat) - シンタックスハイライトとGit統合を備えた`cat(1)`クローン。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
+* [bclm](https://github.com/zackelia/bclm) - バッテリーの最大充電量を制限するmacOSコマンドラインユーティリティ。 [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
+* [Clipport](https://github.com/arihantsethia/clipport) - MacのクリップボードテキストやスクリーンショットをリモートのiTerm SSHセッションへ貼り付け。 [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
+* [ccat](https://github.com/jingweno/ccat) - catと同様に動作するが、シンタックスハイライト付きでコンテンツを表示するカラーリングcat。 [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
+* [ClamAV](https://www.clamav.net/) - クロスプラットフォームのオープンソースアンチウイルスエンジン。 [![OSS][OSS Icon]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
+* [cmatrix](https://github.com/abishekvashok/cmatrix/) - 映画「マトリックス」にインスパイアされたターミナルスクリーンセーバー。 [![OSS][OSS Icon]](https://github.com/abishekvashok/cmatrix/) ![][FREE]
+* [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 古いブラウン管ディスプレイを模倣した見た目の良いターミナルエミュレーター。 [![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)
+* [CSV2Notion Neo](https://github.com/TheAcharya/csv2notion-neo) - CSVまたはJSONデータを画像付きでNotionデータベースにアップロード＆マージ。 [![][OSS]](https://github.com/TheAcharya/csv2notion-neo) ![][FREE]
+* [dark-mode](https://github.com/sindresorhus/dark-mode) - コマンドラインからダークモードを制御。 ![][OSS] ![][FREE]
+* [eureka](https://github.com/simeg/eureka) - ターミナルを離れることなくアイデアを入力・保存するCLIツール。 ![][OSS] ![][FREE]
+* [Fish](https://fishshell.com/) - zshに似たスマートでユーザーフレンドリーなシェル。 [![][AL]](https://github.com/fisherman/awesome-fish-shell#readme)
+* [fselect](https://github.com/jhspetersson/fselect) - SQLライクなクエリでファイルを検索。 [![][OSS]](https://github.com/jhspetersson/fselect)
+* [GitHub CLI](https://github.com/cli/cli) - ghはコマンドライン上のGitHub。プルリクエスト、イシュー、その他のGitHubの概念を、gitやコードの作業をしているターミナルに持ち込む。 ![][OSS] ![][FREE]
+* [Glances](https://github.com/nicolargo/glances) - クロスプラットフォームのcursesベースシステム監視ツール。 [![][OSS] ![][FREE]](https://github.com/nicolargo/glances)
+* [Go2Shell](https://apps.apple.com/app/go2shell/id445770608?mt=12&platform=mac) - Finderの現在のディレクトリでターミナルウィンドウを開く。 ![][FREE] [![][APP]](https://apps.apple.com/app/go2shell/id445770608?mt=12&platform=mac)
+* [hbkit](https://github.com/YordiLorenzo/hbkit) - NAS なしで Synology Hyper Backup（.hbk）アーカイブを読み込み、復元できるコマンドラインツール（TUI 付き）。 [![][OSS]](https://github.com/YordiLorenzo/hbkit) ![][FREE]
+* [hns](https://github.com/primaprashant/hns) - マイクからの音声を直接クリップボードに文字起こしする音声テキスト変換ツール。 [![][OSS] ![][FREE]](https://github.com/primaprashant/hns)
+* [htop](https://github.com/hishamhm/htop) - Unixシステム向けのインタラクティブなテキストモードプロセスビューアー。より良い'top'を目指す。 [![][OSS] ![][FREE]](https://github.com/hishamhm/htop)
+* [job](https://github.com/liujianping/job) - 短期的なコマンドを長期的なジョブに変換。 [![][OSS]](https://github.com/liujianping/job) ![][FREE]
+* [lnav](http://lnav.org) - ログファイルナビゲーター。 [![][OSS]](https://github.com/tstack/lnav) ![][FREE]
+* [m-cli](https://github.com/rgcr/m-cli) - macOS用のスイスアーミーナイフ。 [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
+* [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - プレビューファーストのワークフローを持つmacOSディスククリーンアップTUI：キャッシュと開発アーティファクトをスキャンし、結果をプレビューし、選択したアイテムをゴミ箱に移動。 [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
+* [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - Macを管理する究極のツール。OS Xシステムの使用を自動化。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/) - コンピューター間で安全にファイルを転送。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor) - Final Cut Pro用のマーカーメタデータ抽出・変換ツールおよびライブラリ。 [![][OSS]](https://github.com/TheAcharya/MarkersExtractor) ![][FREE]
+* [mas](https://github.com/mas-cli/mas) - Mac App Store用のシンプルなコマンドラインインターフェース。 [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
+* [Miller](https://miller.readthedocs.io/en/latest/) - CSV、TSV、表形式JSONなどの名前付きインデックスデータに対するawk、sed、cut、join、sortのようなツール。 [![][OSS]](https://github.com/johnkerl/miller) ![][FREE]
+* [Mole](https://github.com/tw93/Mole) - ターミナルから Mac をクリーンアップ・アンインストール・分析・最適化・監視するツール。 [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
+* [ndm](https://720kb.github.io/ndm/) - ソファから直接[npm](http://npmjs.org/)を管理。 [![][OSS]](https://github.com/720kb/ndm) ![][FREE]
+* [nushell](https://github.com/nushell/nushell) - Rustで書かれたモダンなGitHub時代のシェル。 [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE]
+* [nvm](https://github.com/nvm-sh/nvm) - 複数のアクティブなnode.jsバージョンを管理するPOSIX準拠のbashスクリプト。 [![OSS][OSS Icon]](https://github.com/nvm-sh/nvm) ![][FREE]
+* [OpenBoot](https://github.com/openbootdotdev/openboot) - Homebrewパッケージ、Cask、dotfiles、シェル設定、git設定、macOS環境設定をキャプチャ・復元するMac開発環境マネージャー。 [![][OSS]](https://github.com/openbootdotdev/openboot) ![][FREE]
+* [OpenRecall](https://github.com/openrecall/openrecall) - プライバシーを維持しながら、デジタル履歴にアクセスし、記憶と生産性を向上。 [![OSS][OSS Icon]](https://github.com/openrecall/openrecall) ![][FREE]
+* [purge-cli](https://github.com/soummyaanon/purge) - 再生成可能なビルド成果物、キャッシュ、Xcode DerivedDataを検出し、対話式チェックリストでチェックした項目だけを削除するターミナル用ディスククリーナー。 [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
+* [Rebound](https://github.com/shobrook/rebound/) - コンパイルエラーが発生した際にターミナルで即座にStack Overflowの結果を閲覧。 ![][OSS] ![][FREE]
+* [renamed.to](https://github.com/upspawn/cli.renamed.to) - ドキュメントの内容とOCRを使用したAI搭載のバルクファイルリネームCLI。Homebrewでインストール可能（`brew tap renamed-to/cli`）。 [![][OSS]](https://github.com/upspawn/cli.renamed.to) ![][FREE]
+* [ripgrep (rg)](https://github.com/BurntSushi/ripgrep) - ack、ag、grepに似た（しかしより高速な）非常に高速なテキスト検索ツール。 ![][FREE]
+* [rustnet](https://github.com/domcyrus/rustnet) - プロセス識別とディープパケットインスペクションを備えたクロスプラットフォームのネットワーク監視TUI。 [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
 * [Serial](https://www.decisivetactics.com/products/serial/) - Mac用のフル機能シリアルターミナル。
-* [shallow-backup](https://github.com/alichtman/shallow-backup) - インストール済みアプリケーション、dotfilesなどのテキストドキュメントを簡単に作成。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
-* [ShellHistory](https://loshadki.app/shellhistory/) - シェル履歴のバックアップ、同期、整理。 [![App Store][app-store Icon]](https://apps.apple.com/us/app/shellhistory/id1564015476?mt=12&platform=mac)
-* [silver searcher (ag)](https://github.com/ggreer/the_silver_searcher) - 速度を重視したackに似たコード検索ツール。 [![Open-Source Software][OSS Icon]](https://github.com/ggreer/the_silver_searcher) ![Freeware][Freeware Icon]
-* [spaceship](https://github.com/denysdovhan/spaceship-prompt) - 宇宙飛行士のためのZshプロンプト。 [![Open-Source Software][OSS Icon]](https://github.com/denysdovhan/spaceship-prompt) ![Freeware][Freeware Icon]
-* [Summon](https://github.com/juan294/summon) - GhosttyまたはRexで、設定可能なマルチペインのプロジェクトワークスペースをコマンド1つで起動するCLI（tmux不要）。 [![Open-Source Software][OSS Icon]](https://github.com/juan294/summon) ![Freeware][Freeware Icon]
-* [Taskbook](https://github.com/klaussinani/taskbook) - コマンドライン環境のためのタスク、ボード、メモ。 [![Open-Source Software][OSS Icon]](https://github.com/klaussinani/taskbook) ![Freeware][Freeware Icon]
-* [Television](https://github.com/alexpasmantier/television) - 非常に高速な汎用ファジーファインダーTUI。 [![Open-Source Software][OSS Icon]](https://github.com/alexpasmantier/television) ![Freeware][Freeware Icon]
-* [TextQL](https://github.com/dinedal/textql) - CSVやTSVなどの構造化テキストに対してSQLを実行。 [![Open-Source Software][OSS Icon]](https://github.com/dinedal/textql) ![Freeware][Freeware Icon]
-* [thefuck](https://github.com/nvbn/thefuck) - 前のコンソールコマンドのエラーを修正する面白いソフトウェア。 [![Open-Source Software][OSS Icon]](https://github.com/nvbn/thefuck)
-* [tldr](https://tldr.sh/) - コンソールコマンドの共同チートシート。 [![Open-Source Software][OSS Icon]](https://github.com/tldr-pages/tldr) ![Freeware][Freeware Icon]
+* [shallow-backup](https://github.com/alichtman/shallow-backup) - インストール済みアプリケーション、dotfilesなどのテキストドキュメントを簡単に作成。 ![][OSS] ![][FREE]
+* [ShellHistory](https://loshadki.app/shellhistory/) - シェル履歴のバックアップ、同期、整理。 [![][APP]](https://apps.apple.com/us/app/shellhistory/id1564015476?mt=12&platform=mac)
+* [silver searcher (ag)](https://github.com/ggreer/the_silver_searcher) - 速度を重視したackに似たコード検索ツール。 [![][OSS]](https://github.com/ggreer/the_silver_searcher) ![][FREE]
+* [spaceship](https://github.com/denysdovhan/spaceship-prompt) - 宇宙飛行士のためのZshプロンプト。 [![][OSS]](https://github.com/denysdovhan/spaceship-prompt) ![][FREE]
+* [Summon](https://github.com/juan294/summon) - GhosttyまたはRexで、設定可能なマルチペインのプロジェクトワークスペースをコマンド1つで起動するCLI（tmux不要）。 [![][OSS]](https://github.com/juan294/summon) ![][FREE]
+* [Taskbook](https://github.com/klaussinani/taskbook) - コマンドライン環境のためのタスク、ボード、メモ。 [![][OSS]](https://github.com/klaussinani/taskbook) ![][FREE]
+* [Television](https://github.com/alexpasmantier/television) - 非常に高速な汎用ファジーファインダーTUI。 [![][OSS]](https://github.com/alexpasmantier/television) ![][FREE]
+* [TextQL](https://github.com/dinedal/textql) - CSVやTSVなどの構造化テキストに対してSQLを実行。 [![][OSS]](https://github.com/dinedal/textql) ![][FREE]
+* [thefuck](https://github.com/nvbn/thefuck) - 前のコンソールコマンドのエラーを修正する面白いソフトウェア。 [![][OSS]](https://github.com/nvbn/thefuck)
+* [tldr](https://tldr.sh/) - コンソールコマンドの共同チートシート。 [![][OSS]](https://github.com/tldr-pages/tldr) ![][FREE]
 * [tmux](https://github.com/tmux/tmux) - 1つのターミナルから複数のターミナルを管理するターミナルマルチプレクサー。 [![OSS][OSS Icon]](https://github.com/tmux/tmux)
-* [tmuxinator](https://github.com/tmuxinator/tmuxinator) - 複雑なtmuxセッションを簡単に管理。 [![Open-Source Software][OSS Icon]](https://github.com/tmuxinator/tmuxinator)
-* [trash](https://github.com/sindresorhus/trash) - ファイルやディレクトリをゴミ箱に移動。 ![Open-Source Software][OSS Icon]
-* [VisiData](https://visidata.org) - データの発見と整理のためのターミナルスプレッドシートマルチツール。 [![Open-Source Software][OSS Icon]](https://github.com/saulpw/visidata) ![Freeware][Freeware Icon]
-* [xonsh](https://xon.sh/contents.html) - Pythonベースのクロスプラットフォーム、Unix志向のシェル言語＆コマンドプロンプト。 [![Open-Source Software][OSS Icon]](https://github.com/xonsh/xonsh) ![Freeware][Freeware Icon]
-* [Zsh](https://www.zsh.org) - 対話的な使用のために設計されたシェル。強力なスクリプト言語でもある。 [![Open-Source Software][OSS Icon]](https://sourceforge.net/projects/zsh/) ![Freeware][Freeware Icon] [![Awesome List][awesome-list Icon]](https://github.com/unixorn/awesome-zsh-plugins#readme)
-* [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - zsh設定を管理するための素晴らしいコミュニティ主導フレームワーク。 [![Open-Source Software][OSS Icon]](https://github.com/ohmyzsh/ohmyzsh) ![Freeware][Freeware Icon]
-* [xcodes](https://github.com/RobotsAndPencils/xcodes) - 複数バージョンのXcodeをインストール・切り替えするコマンドラインツール。 [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/RobotsAndPencils/xcodes)
-* [xxh](https://github.com/xxh/xxh) - SSH経由でどこにでもお気に入りのシェルを持ち運び。 [![Open-Source Software][OSS Icon]](https://github.com/xxh/xxh) ![Freeware][Freeware Icon]
-* [x-cmd](https://github.com/x-cmd/x-cmd) - Unixの哲学に基づいた膨大で興味深いツールコレクション。[![Open-Source Software][OSS Icon]](https://github.com/x-cmd/x-cmd) ![Freeware][Freeware Icon]
-* [zellij](https://zellij.dev) - バッテリー同梱のターミナルワークスペース（tmuxなどのモダンな代替）。[![Open-Source Software][OSS Icon]](https://github.com/zellij-org/zellij) ![Freeware][Freeware Icon]
+* [tmuxinator](https://github.com/tmuxinator/tmuxinator) - 複雑なtmuxセッションを簡単に管理。 [![][OSS]](https://github.com/tmuxinator/tmuxinator)
+* [trash](https://github.com/sindresorhus/trash) - ファイルやディレクトリをゴミ箱に移動。 ![][OSS]
+* [VisiData](https://visidata.org) - データの発見と整理のためのターミナルスプレッドシートマルチツール。 [![][OSS]](https://github.com/saulpw/visidata) ![][FREE]
+* [xonsh](https://xon.sh/contents.html) - Pythonベースのクロスプラットフォーム、Unix志向のシェル言語＆コマンドプロンプト。 [![][OSS]](https://github.com/xonsh/xonsh) ![][FREE]
+* [Zsh](https://www.zsh.org) - 対話的な使用のために設計されたシェル。強力なスクリプト言語でもある。 [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE] [![][AL]](https://github.com/unixorn/awesome-zsh-plugins#readme)
+* [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - zsh設定を管理するための素晴らしいコミュニティ主導フレームワーク。 [![][OSS]](https://github.com/ohmyzsh/ohmyzsh) ![][FREE]
+* [xcodes](https://github.com/RobotsAndPencils/xcodes) - 複数バージョンのXcodeをインストール・切り替えするコマンドラインツール。 [![][OSS] ![][FREE]](https://github.com/RobotsAndPencils/xcodes)
+* [xxh](https://github.com/xxh/xxh) - SSH経由でどこにでもお気に入りのシェルを持ち運び。 [![][OSS]](https://github.com/xxh/xxh) ![][FREE]
+* [x-cmd](https://github.com/x-cmd/x-cmd) - Unixの哲学に基づいた膨大で興味深いツールコレクション。[![][OSS]](https://github.com/x-cmd/x-cmd) ![][FREE]
+* [zellij](https://zellij.dev) - バッテリー同梱のターミナルワークスペース（tmuxなどのモダンな代替）。[![][OSS]](https://github.com/zellij-org/zellij) ![][FREE]
 
 
 **[⬆ トップに戻る](#目次)**
@@ -232,10 +232,10 @@ Awesome Command Line Apps
 
 この作品は[クリエイティブ・コモンズ 表示 4.0 国際ライセンス](http://creativecommons.org/licenses/by/4.0/)の下に提供されています。
 
-[OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software"
-[Freeware Icon]: https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware"
-[app-store Icon]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software"
-[awesome-list Icon]: https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesome List"
+[OSS]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software"
+[FREE]: https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware"
+[APP]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software"
+[AL]: https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesomeリスト"
 
 
 <!--idoc:config:
