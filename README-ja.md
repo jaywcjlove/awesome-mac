@@ -1501,6 +1501,7 @@ Awesome Mac
 * [Paste](http://pasteapp.me) - スマートなクリップボード履歴とスニペットマネージャー。 [![][APP]](https://apps.apple.com/us/app/paste-clipboard-history-manager/id967805235?platform=mac)
 * [PasteBar](https://github.com/PasteBar/PasteBarApp) - MacとWindows用の無制限で無料のクリップボードマネージャー。 [![][OSS]](https://github.com/PasteBar/PasteBarApp) ![][FREE]
 * [PasteBot](https://tapbots.com/pastebot/) - 強力なクリップボードマネージャー。 [![][APP]](https://apps.apple.com/us/app/pastebot-3/id6761201231?platform=mac)
+* [Pastille](https://getpastille.pages.dev) - Mac と GNOME 向けのオープンソースでキーボード中心のクリップボードマネージャー。画像内の文字検索とボードに対応し、履歴はディスク上で暗号化。 [![][OSS]](https://github.com/getpastille/pastille) ![][FREE] ![][NAT]
 * [Pesty](https://github.com/momenbasel/pesty) - 無料のオープンソースクリップボードマネージャー。色分けされたスライドストリップで履歴を表示。 [![][OSS]](https://github.com/momenbasel/pesty) ![][FREE]
 * [Pure Paste](https://sindresorhus.com/pure-paste) - デフォルトでプレーンテキストとして貼り付け。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1611378436?platform=mac)
 * [SaneClip](https://saneclip.com) - 履歴、Touch ID保護、機密データ検出を備えたクリップボードマネージャー。 [![][OSS]](https://github.com/sane-apps/SaneClip)
