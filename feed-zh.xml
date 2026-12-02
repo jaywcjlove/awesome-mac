@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:27:25 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Avatar Studio</title>
+      <link>https://github.com/keellab-dev/avatar-studio</link>
+      <guid isPermaLink="false">c2f79ad55a004b6248f30eea83ea27ab39b78b89:Avatar Studio</guid>
+      <pubDate>Wed, 02 Dec 2026 02:27:25 GMT</pubDate>
+      <category>设计和产品 / 屏幕录制</category>
+      <description>Category: 设计和产品 / 屏幕录制
+App: Avatar Studio
+Description: 100% 本机离线的 Apple Silicon 录屏与剪辑工具，支持 60Hz 自动运镜、3D VRM / Live2D 虚拟形象、隐形提词器、离线语音文字剪辑与 AI CLI 热重载。
+Open Source: https://github.com/keellab-dev/avatar-studio
+Commit: Add Avatar Studio to Screen Recording (#5323)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2f79ad55a004b6248f30eea83ea27ab39b78b89</description>
+      <content:encoded><![CDATA[Category: 设计和产品 / 屏幕录制<br/>App: Avatar Studio<br/>Description: 100% 本机离线的 Apple Silicon 录屏与剪辑工具，支持 60Hz 自动运镜、3D VRM / Live2D 虚拟形象、隐形提词器、离线语音文字剪辑与 AI CLI 热重载。<br/>Open Source: https://github.com/keellab-dev/avatar-studio<br/>Commit: Add Avatar Studio to Screen Recording (#5323)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2f79ad55a004b6248f30eea83ea27ab39b78b89]]></content:encoded>
+    </item>
     <item>
       <title>Rota</title>
       <link>https://github.com/psardana/rota</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/EthanYoQ/Pagekin
 Commit: Update existing Pagekin writing entries (#5137)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55c741fe872756d9d008d734f73b0d8f04c2f410</description>
       <content:encoded><![CDATA[Category: 阅读与写作工具 / 写作<br/>App: Pagekin（书童，原 AI 小说作家）<br/>Description: 开源 AI 小说写作工作台，把人物、世界观、大纲、章节、审稿和修订组织在同一项目中。<br/>Open Source: https://github.com/EthanYoQ/Pagekin<br/>Commit: Update existing Pagekin writing entries (#5137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55c741fe872756d9d008d734f73b0d8f04c2f410]]></content:encoded>
-    </item>
-    <item>
-      <title>Coinsole</title>
-      <link>https://github.com/anvibe/coinsole</link>
-      <guid isPermaLink="false">624f0ba5d5769a4b1311fc06b328d22c3e17ebbe:Coinsole</guid>
-      <pubDate>Fri, 27 Nov 2026 10:37:40 GMT</pubDate>
-      <category>游戏软件</category>
-      <description>Category: 游戏软件
-App: Coinsole
-Description: 把 Mac 变成游戏主机：添加自己的网页游戏或 Mac 应用，用 Xbox 或 PlayStation 手柄游玩。
-Open Source: https://github.com/anvibe/coinsole
-Commit: Add Coinsole to Gaming Software (#5131)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/624f0ba5d5769a4b1311fc06b328d22c3e17ebbe</description>
-      <content:encoded><![CDATA[Category: 游戏软件<br/>App: Coinsole<br/>Description: 把 Mac 变成游戏主机：添加自己的网页游戏或 Mac 应用，用 Xbox 或 PlayStation 手柄游玩。<br/>Open Source: https://github.com/anvibe/coinsole<br/>Commit: Add Coinsole to Gaming Software (#5131)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/624f0ba5d5769a4b1311fc06b328d22c3e17ebbe]]></content:encoded>
     </item>
   </channel>
 </rss>
