@@ -893,6 +893,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [RightFont](https://rightfontapp.com/) - Visualize, sincronize, instale e gerencie fontes no Mac, Dropbox ou Google Drive.
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - App de código aberto para geração local de imagens com IA e edição de imagens baseada em instruções em Apple silicon, escrito em Swift e Metal. [![Open-Source Software][OSS Icon]](https://github.com/gwenn-ha-dev/Siliconed) ![Freeware][Freeware Icon]
 * [Snagit](https://www.techsmith.com/snagit.html) - Software de captura de tela e gravador de tela simples e poderoso.
+* [Spark for Mac](https://sparkformac.com/) - Biblioteca visual para guardar imagens, vídeos e links e encontrá-los pelo conteúdo ou pela cor. ![Native App][Native Icon]
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - Ferramenta de código aberto para trocar personagens em vídeos com Seedance 2.5 ou Wan 2.2 Animate, com preparação no dispositivo em Apple silicon. [![Open-Source Software][OSS Icon]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![Freeware][Freeware Icon]
 * [TinyPNG4Mac](https://github.com/kyleduo/TinyPNG4Mac) - Ferramenta de código aberto para comprimir imagens. [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/kyleduo/TinyPNG4Mac)
 * [Tropy](https://tropy.org/) - Gerenciamento de fotos para pesquisa. [![Open-Source Software][OSS Icon]](https://github.com/tropy/tropy) ![Freeware][Freeware Icon]
