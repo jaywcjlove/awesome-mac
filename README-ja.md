@@ -2071,6 +2071,7 @@ Awesome Mac
 * [RamDock](https://github.com/simonsruggi/RamDock) - 負荷に応じて色が変わる軽量なメニューバー RAM・CPU モニター。プロセス一覧からリソースを食っているプロセスを終了・強制終了できる。 [![Open-Source Software][OSS Icon]](https://github.com/simonsruggi/RamDock) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [stats](https://github.com/exelban/stats) - メニューバー用の無料Macシステムモニター。 [![Open-Source Software][OSS Icon]](https://github.com/exelban/stats)
 * [Sensei](https://sensei.app/) - 監視、クリーンアップ、診断を行うパフォーマンス管理ツール。
+* [SideMount](https://sidemount.app) - USBまたはWi-Fi経由で、AndroidスマホをFinderのドライブとして使える。 ![Native App][Native Icon]
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![Open-Source Software][OSS Icon]](https://github.com/kennss/SiliconScope) ![Freeware][Freeware Icon]
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - ふたを閉じたままでもスリープを防ぎ、自動オフタイマーとバッテリー下限保護を備えるツール。 [![Open-Source Software][OSS Icon]](https://github.com/Aboudjem/Sleepless)
 * [Sleepr](https://sleepr.app/) - macOSにスリープタイマーを復活。 [![App Store][app-store Icon]](https://apps.apple.com/us/app/sleepr-app/id6465683427?platform=mac)
