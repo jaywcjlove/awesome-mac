@@ -800,6 +800,7 @@ Awesome Mac
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - DeepSeek Harness 기반의 데스크톱 AI 작업 공간으로, 웹사이트 작업을 위한 WebMCP 도구를 만들고 재사용할 수 있습니다. [![Open-Source Software][OSS Icon]](https://github.com/jo32/DeepDeck) ![Freeware][Freeware Icon]
 * [Enconvo](https://www.enconvo.com/ko) - 화면을 이해하고 다양한 앱에서 작업을 수행하는 AI 에이전트.
 * [Fazm](https://fazm.ai) - 앱, 파일, 워크플로를 음성으로 제어할 수 있는 오픈 소스 AI 에이전트. [![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/m13v/fazm)
+* [FigmaMCP](https://figmamcp.dev) - Claude Code나 Codex가 열려 있는 Figma 파일을 읽고 편집할 수 있게 해 주는 Mac 앱과 Figma 플러그인. Figma API 토큰이 필요 없고 호출 할당량도 없음. ![Freeware][Freeware Icon]
 * [Flock](https://github.com/Divagation/flock) - 하나의 작업 공간에서 여러 Claude Code와 셸 세션을 병렬로 실행하는 터미널 멀티플렉서. [![Open-Source Software][OSS Icon]](https://github.com/Divagation/flock) ![Freeware][Freeware Icon]
 * [Fluent](https://fluentmac.app) - 여러 앱에서 모델과 컨텍스트를 활용하는 AI 어시스턴트.
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - Force Click 제스처를 Claude Code, Codex, Ollama, Gemini CLI 또는 커스텀 스크립트 등 로컬 AI CLI 기반의 즉시 조회 팝오버로 바꿔 주는 네이티브 메뉴 막대 앱. [![Open-Source Software][OSS Icon]](https://github.com/OptiGTO/ForceLookupAI) ![Freeware][Freeware Icon] ![Native App][Native Icon]
