@@ -1236,6 +1236,7 @@ Awesome Mac
 * [Swads](https://swads.app/) - 群晖 Download Station 客户端，现代、原生、凭直觉再设计。
 * [TBD](https://tbd.yt/) - 基于 yt-dlp 的开源 YouTube 视频和音频下载工具，也可在同一 Wi-Fi 下用手机操控。 [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - 免费的 BitTorrent 客户端 [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
+* [VODForge](https://getvodforge.com/?ref=awesome-mac) - 开源 YouTube 视频和音频下载工具，提供可浏览的媒体库。 [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
 * [XGetter](https://xgetter.com/) - 用于从主流网站下载音视频的媒体下载器。 ![][FREE]
 * [You-Get](https://you-get.org/) - 网络富媒体命令行下载工具。[![][OSS]](https://github.com/soimort/you-get) ![][FREE]
 * [yt-dlp](https://github.com/yt-dlp/yt-dlp) - 一款功能丰富的命令行音视频下载器。 [![][OSS]](https://github.com/yt-dlp/yt-dlp) ![][FREE]
