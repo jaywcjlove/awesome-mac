@@ -439,6 +439,7 @@ Awesome Mac
 * [Trae](https://www.trae.ai/) - コーディングとソフトウェア開発のためのAI IDE。
 * [Traycer](https://traycer.ai) - 22のコーディングエージェントとモデルプロバイダーを1つの共有プランから並列実行するオープンソースのデスクトップアプリ。 [![Open-Source Software][OSS Icon]](https://github.com/traycerai/traycer) ![Freeware][Freeware Icon]
 * [Trek](https://trekdesktop.com) - コーディングエージェント（Claude Code、Codex、OpenCode、Cursor、Copilot）とAPI・ローカルモデルを1つの受信箱で実行し、ターンごとの変更を確認・取り消しできるオープンソースのネイティブアプリ。 [![Open-Source Software][OSS Icon]](https://github.com/dokyit/Trek) ![Freeware][Freeware Icon] ![Native App][Native Icon]
+* [Vector](https://getvector.sh/) - Claude Code、Codex、Cursor向けの軽量なタブ型IDEで、柔軟なレイアウトとインラインコメントに対応し、元の作業の流れを保ったまま別の会話で掘り下げられる。
 * [Visual Studio Code](https://code.visualstudio.com/) - Microsoft製の無料でオープンソースなエディタ。TypeScriptに対応、[VSCode プラグイン](editor-plugin.md#vscode-plugin)。 [![Open-Source Software][OSS Icon]](https://github.com/Microsoft/vscode) ![Freeware][Freeware Icon] [![Awesome List][awesome-list Icon]](https://github.com/viatsko/awesome-vscode#readme)
 * [VSCodium](https://vscodium.com/) - コミュニティ主導の VS Code 向け自由オープンソースバイナリ配布版。 [![Open-Source Software][OSS Icon]](https://github.com/vscodium/vscodium) ![Freeware][Freeware Icon]
 * [Wavefunction](https://www.wavefunction.si) - ローカルモデル、自分のAPIキー、ChatGPTサインインに対応し、複数のチャットを並行して実行できるオープンソースのデスクトップコーディングエージェント。 [![Open-Source Software][OSS Icon]](https://github.com/stoyan-stoyanov/wavefunction) ![Freeware][Freeware Icon]
