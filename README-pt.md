@@ -1442,6 +1442,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Paste](https://pasteapp.me) - Gerenciador inteligente de histórico da área de transferência e trechos. [![][APP]](https://apps.apple.com/us/app/paste-clipboard-history-manager/id967805235?platform=mac)
 * [PasteBar](https://github.com/PasteBar/PasteBarApp) - Gerenciador de área de transferência ilimitado e gratuito para Mac e Windows. [![][OSS]](https://github.com/PasteBar/PasteBarApp) ![][FREE]
 * [PasteBot](https://tapbots.com/pastebot/) - Gerenciador de área de transferência poderoso. [![][APP]](https://apps.apple.com/us/app/pastebot-3/id6761201231?platform=mac)
+* [Pastille](https://getpastille.pages.dev) - Gerenciador de área de transferência de código aberto e focado no teclado, para Mac e GNOME, com busca de texto dentro de imagens, quadros e histórico criptografado no disco. [![][OSS]](https://github.com/getpastille/pastille) ![][FREE] ![Native App][NAT]
 * [Pure Paste](https://sindresorhus.com/pure-paste) - Cola como texto simples por padrão. ![][FREE] [![][APP]](https://apps.apple.com/app/id1611378436?platform=mac)
 * [SaneClip](https://saneclip.com) - Gerenciador de área de transferência com histórico, proteções de privacidade e detecção de dados sensíveis. [![][OSS]](https://github.com/sane-apps/SaneClip)
 * [SnippetCraft](https://getsnippetcraft.com) - Expansão de texto em todo o sistema, gerenciamento de trechos e histórico da área de transferência para macOS.
