@@ -358,6 +358,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### RSS
 
 * [Elytra](https://elytra.app) - A Simple & Private RSS Feed Reader with native rendering for macOS & iOS. [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id1433266971?pt=119194029&ct=awesomemac&mt=8&platform=mac)
+* [Feedlight](https://www.feedlight.app) - Private RSS reader with local AI key points and chat, and read aloud with the Mac's built-in voices. [![Open-Source Software][OSS Icon]](https://github.com/Nishanshetty/feedlight) ![Freeware][Freeware Icon]
 * [Feedy](https://krillapps.com/feedy/) - An elegant and lightweight RSS client and news reader for your Mac.
 * [Folo](https://github.com/RSSNext/Folo) 🧡 Next generation information browser. [![Open-Source Software][OSS Icon]](https://github.com/RSSNext/Folo) ![Freeware][Freeware Icon]
 * [Leaf](https://www.rockysandstudio.com/) - A news reader for managing subscriptions and enjoying daily news.

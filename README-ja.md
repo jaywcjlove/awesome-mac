@@ -357,6 +357,7 @@ Awesome Mac
 ### RSS
 
 * [Elytra](https://elytra.app) - macOSとiOS向けのネイティブレンダリングに対応したシンプルでプライベートなRSSフィードリーダー。 [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id1433266971?pt=119194029&ct=awesomemac&mt=8&platform=mac)
+* [Feedlight](https://www.feedlight.app) - ローカルAIによる要点抽出とチャット、Mac内蔵の音声による読み上げに対応したプライベートなRSSリーダー。 [![Open-Source Software][OSS Icon]](https://github.com/Nishanshetty/feedlight) ![Freeware][Freeware Icon]
 * [Feedy](https://krillapps.com/feedy/) - Mac用のエレガントで軽量なRSSクライアント兼ニュースリーダー。
 * [Folo](https://github.com/RSSNext/Folo) 🧡 次世代情報ブラウザ。 [![Open-Source Software][OSS Icon]](https://github.com/RSSNext/Folo) ![Freeware][Freeware Icon]
 * [Leaf](http://www.rockysandstudio.com/) - 購読管理と日々のニュースを楽しむためのニュースリーダー。

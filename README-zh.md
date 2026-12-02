@@ -1057,6 +1057,7 @@ Awesome Mac
 ### RSS
 
 * [Elytra](https://elytra.app) - 一款简单又私密的 RSS 提要阅读器，支持原生渲染，适用于 macOS 和 iOS [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id1433266971?platform=mac)
+* [Feedlight](https://www.feedlight.app) - 注重隐私的 RSS 阅读器，支持本地 AI 生成要点与对话，并可用 Mac 自带语音朗读文章。 [![Open-Source Software][OSS Icon]](https://github.com/Nishanshetty/feedlight) ![Freeware][Freeware Icon]
 * [Folo](https://github.com/RSSNext/Folo) 🧡 下一代信息浏览器。[![Open-Source Software][OSS Icon]](https://github.com/RSSNext/Folo) ![Freeware][Freeware Icon]
 * [irreader](http://irreader.fatecore.com) - 多功能的 RSS 阅读器，支持订阅播客和任何网站。![Freeware][Freeware Icon]
 * [Leaf](http://www.rockysandstudio.com/) - RSS 客户端程序。
