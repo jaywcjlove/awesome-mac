@@ -417,6 +417,7 @@ Awesome Mac
 * [Windsurf](https://windsurf.com/) - 에이전트형 코딩, 자동 완성, MCP를 지원하는 AI 코드 편집기.
 * [Xcode](https://developer.apple.com/xcode/) - Swift 및 Objective-C용 IDE. ![][FREE]
 * [Nimbalyst](https://nimbalyst.com/) - AI 코딩 세션, 작업, 프로젝트 파일을 관리하는 시각적 워크스페이스.
+* [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 기존 CLI 구독으로 Claude Code, Codex, Gemini가 한 공간에서 상호 리뷰하고 git 기반 Markdown 공유 메모리를 함께 쓰는 로컬 우선 오픈소스 작업 공간. [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 여러 AI 코딩 에이전트를 각각 독립된 git 워크트리에서 병렬로 실행하는 오픈소스 IDE. [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Sikemux](https://sikemux.com) - 각 채팅 옆에 터미널, Git, 편집기, 브라우저 탭을 갖춘 코딩 에이전트(Claude Code, Codex, OpenCode, Pi)용 오픈소스 네이티브 작업 공간. [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode, Cursor)를 위한 오픈소스 데스크톱 앱. 여러 에이전트가 하나의 스레드를 함께 쓰고, 스레드마다 독립된 git 워크트리를 사용한다. [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
@@ -688,7 +689,7 @@ Awesome Mac
 * [CleanShot X](https://cleanshot.com/) - Mac 화면 캡처를 위한 최고의 방법.
 * [CloudApp](https://www.getcloudapp.com/) - 빠른 화면 캡처 및 공유. ![][FREE]
 * [Glint](https://github.com/brentc22/glint) - 공유하기 전에 이메일, IBAN, 카드 번호, API 키를 기기에서 찾아 모자이크 처리하는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
-* [Lumela](https://github.com/tw4/lumela) - 기기 내 OCR로 이메일, 카드 번호, IP 주소, API 키를 찾아 흐리게 처리하고 스크린샷을 보기 좋게 꾸며 주는 크로스 플랫폼 도구. [![][OSS]](https://github.com/tw4/lumela) ![][FREE]
+* [Lumela](https://github.com/mert-turkoglu/lumela) - 기기 내 OCR로 이메일, 카드 번호, IP 주소, API 키를 찾아 흐리게 처리하고 스크린샷을 보기 좋게 꾸며 주는 크로스 플랫폼 도구. [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - 화면 녹화, 스크롤 캡처, OCR을 지원하는 스크린샷 주석 도구. [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
 * [OhMyShot](https://www.ohmyshot.org/) - 스크린샷, 스크롤 캡처, 주석, 핀 고정, Studio 자동 줌 화면 녹화, 온디바이스 OCR을 지원하는 네이티브 메뉴 막대 도구. [![][OSS]](https://github.com/MMFoundation/OhMyShot) ![][FREE] ![][NAT]
 * [Photon](https://www.piedol.top/photon/) - macOS와 Windows를 지원하는 오픈 소스 스크린샷, 주석, 화면 녹화 도구로, 네트워크 코드가 없습니다. [![][OSS]](https://github.com/piedol/photon) ![][FREE] ![][NAT]
@@ -698,6 +699,7 @@ Awesome Mac
 * [Shottr](https://shottr.cc/) - 스크롤 캡처, OCR 등 기능을 갖춘 캡처 앱.
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 스타일 스크린샷 도구. ⌘C로 클립보드에 바로 복사, 캡처 후 작업 자동 실행, 마지막 영역 다시 캡처, 스크롤 캡처 지원. [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - 테이퍼드 화살표, 블러, 모자이크를 지원하며 완전히 오프라인으로 동작하는 Skitch 스타일 스크린샷 주석 도구. [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
+* [SnapApp](https://snapapp.im/) - Windows 캡처 도구처럼 쓰는 무료 화면 캡처 도구로, 캡처한 이미지를 바로 편집기에서 화살표, 도형, 텍스트, 형광펜으로 표시할 수 있습니다(흐림, 가리기, OCR은 Pro). [![App Store][app-store Icon]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![Native App][Native Icon]
 * [Snappy](https://beqaabu.github.io/Snappy/) - 선택 영역 조정, 창 및 전체 화면 캡처, 주석, 블러, 텍스트 복사를 지원하는 Ubuntu 스타일 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/beqaabu/Snappy) ![][FREE]
 * [Snapzy](https://snapzy.app/) - 스크린샷, 화면 녹화, 주석, 동영상 편집을 지원하는 무료 오픈 소스 네이티브 macOS 앱입니다. [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
 * [Snipaste](https://www.snipaste.com) - 단순하지만 강력한 캡처 도구. ![][FREE]
@@ -1076,6 +1078,7 @@ Awesome Mac
 * [Point](https://point-site-opal.vercel.app) - 말하면서 화면 일부에 동그라미를 그리면 받아쓴 텍스트와 표시된 스크린샷을 Claude Code, Cursor 또는 모든 채팅 앱으로 보내 주는 오픈 소스 푸시 투 토크 음성 받아쓰기 앱. 음성 인식은 온디바이스. [![][OSS]](https://github.com/sksareen/point) ![][FREE] ![][NAT]
 * [Presspeech](https://github.com/rcourtman/presspeech) - Parakeet TDT v3(CoreML/ANE)를 사용하여 로컬에서 작동하는 Apple Silicon Mac용 네이티브 푸시 투 토크(Push-to-Talk) 음성 받아쓰기 앱. [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - Parakeet 또는 Whisper로 모든 앱에 입력하는 오픈 소스 온디바이스 받아쓰기 앱으로, 화자 구분과 요약이 포함된 회의 노트도 지원. [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
+* [Sayglyph](https://github.com/DamienDrash/sayglyph) - 99개 언어를 지원하는 무료 푸시 투 토크 받아쓰기. Whisper와 로컬 LLM이 사용 중인 앱의 어조에 맞춰 군말과 고쳐 말한 부분을 지우며, 데이터는 Mac 밖으로 나가지 않습니다. CLI와 MCP 서버 포함. [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
 * [shepetal](https://shepetal.app/?ref=awesome-mac) - 오프라인으로 작동하고 모든 앱에서 쓸 수 있으며 음성은 Mac에 남고 회의도 Mac에서 전사하는 받아쓰기 도구.
 * [Tamka](https://www.piedol.top/tamka/) - Neural Engine에서 NVIDIA Parakeet 모델을 실행해 모든 앱의 커서 위치에 입력하는 오픈 소스 온디바이스 받아쓰기 도구입니다. [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
 * [Transcripted](https://transcripted.app) - 기기에서 회의 메모와 누르고 말하기 받아쓰기를 처리하고 일반 Markdown으로 저장하는 무료 오픈 소스 Mac 메뉴 막대 앱이며, 로컬 읽기 전용 MCP 서버도 포함합니다. [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
@@ -1103,6 +1106,7 @@ Awesome Mac
 * [Safari](https://www.apple.com/safari/) - Mac용 네이티브 브라우저. ![][FREE]
 * [Stedding](https://stedding.dev/) - Chromium 기반 오픈소스 Arc 스타일 브라우저. Spaces, 세로 탭, 고정 폴더, 명령 바, Arc 가져오기 지원. [![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 문맥을 이해하고 웹페이지 대화와 작업 자동화를 지원하는 AI 네이티브 브라우저. ![][FREE]
+* [Tarn](https://tarnbrowser.com/) - 세로 탭, 프로필 기반 스페이스, 분할 보기, 광고 및 추적기 차단 기능을 내장한 오픈소스 브라우저. 시스템 WebKit을 사용하며 탭별로 Chromium을 선택할 수 있음. [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [Vivaldi](https://vivaldi.com/) - 사용자가 제어하는 브라우저. ![][FREE]
 * [Yalqen](https://yalqen.com/) - 수직 탭, 키보드 중심 명령 바, 내장 개발자 도구, 광고 및 추적기 차단 기능을 갖춘 개발자용 오픈 소스 Chromium 브라우저. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 
@@ -1368,6 +1372,7 @@ Awesome Mac
 * [Purge](https://github.com/jithin-sabu/purge-app) - 파일을 삭제하지 않고 휴지통으로 이동하며, 고정 허용 목록을 사용하고 텔레메트리가 없는 오픈소스 캐시 정리 도구. [![][OSS]](https://github.com/jithin-sabu/purge-app) ![][FREE]
 * [Qingo](https://github.com/chenmozhe008/qingo) - CapCut, DaVinci Resolve, Adobe 앱, Cursor, Claude Code 등 60개 이상의 영상·디자인·AI 도구 캐시를 식별해 자동으로 다시 만들어지는 것만 휴지통으로 옮기고 되돌릴 수 있는 클리너. 프로젝트와 대화는 건드리지 않음 (UI는 중국어). [![][OSS]](https://github.com/chenmozhe008/qingo) ![][FREE] ![][NAT]
 * [RefreshYourMac](https://refreshyourmac.com/) - 모든 항목을 “안전하게 삭제 가능”, “검토 필요”, “백업으로 이동”, “보호됨”으로 평가하고, 삭제하기 전에 어떤 앱이 남긴 파일인지 보여 주는 Mac 정리 도구. ![][NAT]
+* [Sectr](https://sectr.one/) - 클릭해 들어갈 수 있는 선버스트 지도, 주간 증가량 추적, 삭제 전에 검토하는 개발·AI 잔여 파일 정리 기능을 갖춘 소스 공개 디스크 공간 분석기. [![][OSS]](https://github.com/OlixIgnacious/sectr) ![][FREE] ![][NAT]
 * [ShinyMac](https://github.com/pballada/shinyMac) - 한 번의 검사로 끝나는 Smart Care, 남은 파일까지 찾는 앱 제거, Xcode 정리, Space Lens 디스크 맵, 숨은 설정을 갖춘 오픈소스 SwiftUI Mac 클리너. [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - 디스크를 확대해 들어갈 수 있는 중첩 트리맵으로 그려 주는 디스크 사용량 분석기로, 스캔하는 동안 실시간으로 채워집니다. [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 무료 오픈소스 디스크 사용량 분석기. 선버스트와 트리맵으로 디스크와 클라우드 스토리지를 시각화. [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
