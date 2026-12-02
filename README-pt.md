@@ -592,6 +592,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Controle de Versão
 
+* [agentig](https://agentig.app/) - Cliente Git com um terminal integrado onde o Claude Code e o Codex rodam, ao lado de uma revisão linha a linha do que eles mudam. ![Native App][Native Icon]
 * [Cornerstone](https://www.zennaware.com/cornerstone/) - Controle de versão poderoso com uma interface deslumbrante.
 * [Fork](https://git-fork.com/) - Cliente Git rápido e amigável para Mac.
 * [Git Cola](https://git-cola.github.io/) - Interface gráfica Git poderosa, rápida, leve e amigável. Para usuários viciados em cafeína. ![][OSS]

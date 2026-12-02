@@ -553,6 +553,7 @@ Awesome Mac
 
 ### 버전 관리
 
+* [agentig](https://agentig.app/) - Claude Code와 Codex가 실행되는 터미널을 내장하고, 그 변경 사항을 줄 단위로 리뷰할 수 있는 Git 클라이언트. ![Native App][Native Icon]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 강력한 버전 관리 도구.
 * [Fork](https://git-fork.com/) - 빠르고 친절한 Git 클라이언트.
 * [GitButler](https://gitbutler.com/) - 병렬 및 스택 브랜치 관리. [![][OSS]](https://github.com/gitbutlerapp/gitbutler) ![][FREE]
