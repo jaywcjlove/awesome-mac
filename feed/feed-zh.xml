@@ -319,12 +319,12 @@ Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7f81ecfa974f2094e
       <category>音频和视频</category>
       <description>Category: 音频和视频
 App: Fileshaper
-Description: 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/fileshaper)
+Description: 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![][OSS]](https://github.com/hollowbit-dev/fileshaper)
 Website: https://hollowbit.dev/fileshaper/
 Open Source: https://github.com/hollowbit-dev/fileshaper
 Commit: Add Fileshaper (#4503)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Fileshaper<br/>Description: 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/fileshaper)<br/>Website: https://hollowbit.dev/fileshaper/<br/>Open Source: https://github.com/hollowbit-dev/fileshaper<br/>Commit: Add Fileshaper (#4503)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558]]></content:encoded>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Fileshaper<br/>Description: 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![][OSS]](https://github.com/hollowbit-dev/fileshaper)<br/>Website: https://hollowbit.dev/fileshaper/<br/>Open Source: https://github.com/hollowbit-dev/fileshaper<br/>Commit: Add Fileshaper (#4503)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558]]></content:encoded>
     </item>
     <item>
       <title>Larynx</title>
@@ -349,12 +349,12 @@ Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5670d5d30ee1f398e0c
       <category>音频和视频</category>
       <description>Category: 音频和视频
 App: Captionshaper
-Description: 离线自动生成字幕，逐词对齐时间，支持字幕样式，可导出 SRT/VTT 或直接烧录到视频。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/captionshaper)
+Description: 离线自动生成字幕，逐词对齐时间，支持字幕样式，可导出 SRT/VTT 或直接烧录到视频。[![][OSS]](https://github.com/hollowbit-dev/captionshaper)
 Website: https://hollowbit.dev/captionshaper/
 Open Source: https://github.com/hollowbit-dev/captionshaper
 Commit: Add Captionshaper (#4504)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Captionshaper<br/>Description: 离线自动生成字幕，逐词对齐时间，支持字幕样式，可导出 SRT/VTT 或直接烧录到视频。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/captionshaper)<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Captionshaper<br/>Description: 离线自动生成字幕，逐词对齐时间，支持字幕样式，可导出 SRT/VTT 或直接烧录到视频。[![][OSS]](https://github.com/hollowbit-dev/captionshaper)<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
     </item>
     <item>
       <title>Grip</title>
@@ -395,12 +395,12 @@ Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e35f3b7a523cc775f3b
       <category>远程协助</category>
       <description>Category: 远程协助
 App: paneshare
-Description: 在多台 Mac 之间以原生窗口共享单个 macOS 窗口。[![Open-Source Software][OSS Icon]](https://github.com/nexobe/paneshare)
+Description: 在多台 Mac 之间以原生窗口共享单个 macOS 窗口。[![][OSS]](https://github.com/nexobe/paneshare)
 Website: https://nexobe.github.io/paneshare/
 Open Source: https://github.com/nexobe/paneshare
 Commit: Add paneshare to Remote Login Software (#5244)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3</description>
-      <content:encoded><![CDATA[Category: 远程协助<br/>App: paneshare<br/>Description: 在多台 Mac 之间以原生窗口共享单个 macOS 窗口。[![Open-Source Software][OSS Icon]](https://github.com/nexobe/paneshare)<br/>Website: https://nexobe.github.io/paneshare/<br/>Open Source: https://github.com/nexobe/paneshare<br/>Commit: Add paneshare to Remote Login Software (#5244)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3]]></content:encoded>
+      <content:encoded><![CDATA[Category: 远程协助<br/>App: paneshare<br/>Description: 在多台 Mac 之间以原生窗口共享单个 macOS 窗口。[![][OSS]](https://github.com/nexobe/paneshare)<br/>Website: https://nexobe.github.io/paneshare/<br/>Open Source: https://github.com/nexobe/paneshare<br/>Commit: Add paneshare to Remote Login Software (#5244)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3]]></content:encoded>
     </item>
     <item>
       <title>RamDock</title>

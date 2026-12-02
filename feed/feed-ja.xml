@@ -305,12 +305,12 @@ Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7f81ecfa974f2094e
       <category>オーディオ・ビデオツール</category>
       <description>Category: オーディオ・ビデオツール
 App: Fileshaper
-Description: 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/fileshaper)
+Description: 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![][OSS]](https://github.com/hollowbit-dev/fileshaper)
 Website: https://hollowbit.dev/fileshaper/
 Open Source: https://github.com/hollowbit-dev/fileshaper
 Commit: Add Fileshaper (#4503)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Fileshaper<br/>Description: 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/fileshaper)<br/>Website: https://hollowbit.dev/fileshaper/<br/>Open Source: https://github.com/hollowbit-dev/fileshaper<br/>Commit: Add Fileshaper (#4503)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558]]></content:encoded>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Fileshaper<br/>Description: 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![][OSS]](https://github.com/hollowbit-dev/fileshaper)<br/>Website: https://hollowbit.dev/fileshaper/<br/>Open Source: https://github.com/hollowbit-dev/fileshaper<br/>Commit: Add Fileshaper (#4503)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558]]></content:encoded>
     </item>
     <item>
       <title>Larynx</title>
@@ -335,12 +335,12 @@ Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5670d5d30ee1f398e0c
       <category>音声テキスト変換</category>
       <description>Category: 音声テキスト変換
 App: Captionshaper
-Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/captionshaper)
+Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![][OSS]](https://github.com/hollowbit-dev/captionshaper)
 Website: https://hollowbit.dev/captionshaper/
 Open Source: https://github.com/hollowbit-dev/captionshaper
 Commit: Add Captionshaper (#4504)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9</description>
-      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Captionshaper<br/>Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![Open-Source Software][OSS Icon]](https://github.com/hollowbit-dev/captionshaper)<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
+      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Captionshaper<br/>Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![][OSS]](https://github.com/hollowbit-dev/captionshaper)<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
     </item>
     <item>
       <title>Grip</title>

@@ -172,7 +172,7 @@
 ## Vim プラグイン
 
 * [WebVim](https://github.com/krampstudio/webvim) - JavaScriptとWeb開発をターゲットにしたVimベースのディストリビューション
-* [Neovim](https://neovim.io/) - 拡張性とアジリティに重点を置いたVimフォーク。 [![Open-Source Software][OSS Icon]](https://github.com/neovim/neovim) ![Freeware][Freeware Icon]
+* [Neovim](https://neovim.io/) - 拡張性とアジリティに重点を置いたVimフォーク。 [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [ivim](https://github.com/kepbod/ivim) - 簡単かつ高度にカスタマイズ可能なvim設定。
 * [7th-vim](https://github.com/dofy/7th-vim) - 軽量かつカスタマイズ可能なVim設定オプション。
 
@@ -180,9 +180,9 @@
 
 * [TabNine](https://tabnine.com) - すべての主要IDE/テキストエディタに対応した、さまざまなプログラミング言語とシンタックス拡張（JSXなど）をサポートするディープラーニングベースのコード自動補完
 
-[OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg
-[Freeware Icon]: https://jaywcjlove.github.io/sb/ico/min-free.svg
-[app-store Icon]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg
+[OSS]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "オープンソースソフトウェア"
+[FREE]: https://jaywcjlove.github.io/sb/ico/min-free.svg "フリーソフトウェア"
+[APP]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store アプリ"
 
 <!--idoc:config:
 title: エディタプラグインのおすすめ -

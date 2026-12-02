@@ -172,7 +172,7 @@ Editors Plugin
 ## Vim Plugin
 
 * [WebVim](https://github.com/krampstudio/webvim) - Vim-based distribution targeting JavaScript and Web development
-* [Neovim](https://neovim.io/) - Vim-fork focused on extensibility and agility. [![Open-Source Software][OSS Icon]](https://github.com/neovim/neovim) ![Freeware][Freeware Icon]
+* [Neovim](https://neovim.io/) - Vim-fork focused on extensibility and agility. [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [ivim](https://github.com/kepbod/ivim) - An easy & highly customizable vim configuration.
 * [7th-vim](https://github.com/dofy/7th-vim) - Lightweight & Customizable Vim configuration options.
 
@@ -180,9 +180,9 @@ Editors Plugin
 
 * [TabNine](https://tabnine.com) - Code autocompletion based on deep learning for all major IDEs / Text Editors for a variety of programming languages and syntax extensions (like JSX)
 
-[OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg
-[Freeware Icon]: https://jaywcjlove.github.io/sb/ico/min-free.svg
-[app-store Icon]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg
+[OSS]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software"
+[FREE]: https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware"
+[APP]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software"
 
 <!--idoc:config:
 title: Editors Plugin Sharing Recommendation -

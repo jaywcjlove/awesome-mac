@@ -15,8 +15,8 @@ const targets = [
 const website = 'https://example.com/app';
 const source = 'https://github.com/example/app';
 const store = 'https://apps.apple.com/app/id123';
-const sourceBadge = `[![Open-Source Software][OSS Icon]](${source})`;
-const storeBadge = `[![App Store][app-store Icon]](${store})`;
+const sourceBadge = `[![][OSS]](${source})`;
+const storeBadge = `[![][APP]](${store})`;
 const cases = [
   { name: 'Both badges', url: website, tail: `${sourceBadge} ${storeBadge}`, website, source, store },
   { name: 'Source badge', url: website, tail: sourceBadge, website, source },
