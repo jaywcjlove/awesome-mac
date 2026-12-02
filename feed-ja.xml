@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:21:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:59:24 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tarn</title>
+      <link>https://tarnbrowser.com/</link>
+      <guid isPermaLink="false">09f48988f5fcd30c77c805e13fbdd65ce7c72fce:Tarn</guid>
+      <pubDate>Wed, 02 Dec 2026 16:59:24 GMT</pubDate>
+      <category>ブラウザ</category>
+      <description>Category: ブラウザ
+App: Tarn
+Description: 垂直タブ、プロファイルごとのスペース、スプリットビュー、広告とトラッカーの内蔵ブロックを備えたオープンソースブラウザ。システムのWebKitを使い、タブごとにChromiumも選べる。
+Website: https://tarnbrowser.com/
+Open Source: https://github.com/Quavon-dev/tarn-browser
+Commit: Add Tarn to Browsers (#5370)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce</description>
+      <content:encoded><![CDATA[Category: ブラウザ<br/>App: Tarn<br/>Description: 垂直タブ、プロファイルごとのスペース、スプリットビュー、広告とトラッカーの内蔵ブロックを備えたオープンソースブラウザ。システムのWebKitを使い、タブごとにChromiumも選べる。<br/>Website: https://tarnbrowser.com/<br/>Open Source: https://github.com/Quavon-dev/tarn-browser<br/>Commit: Add Tarn to Browsers (#5370)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce]]></content:encoded>
+    </item>
     <item>
       <title>OneBrain Rooms</title>
       <link>https://github.com/0xTaoZ/onebrain-rooms</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/ordino-app/ordino
 Commit: Add ordino to Window Management (#5143)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ecbac1709fd0b882683861549bb6c307463a7ccb</description>
       <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: ordino<br/>Description: ワンキーでディスプレイ上のすべてのウィンドウを整列するメニューバーアプリ。ウィンドウ数と画面の形に合わせてレイアウトを選びます。<br/>Website: https://ordino-app.github.io/ordino/<br/>Open Source: https://github.com/ordino-app/ordino<br/>Commit: Add ordino to Window Management (#5143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ecbac1709fd0b882683861549bb6c307463a7ccb]]></content:encoded>
-    </item>
-    <item>
-      <title>Seawall</title>
-      <link>https://seawall.work/?utm_source=awesome-mac&amp;utm_medium=listing</link>
-      <guid isPermaLink="false">f80aafed98c40dc3308155e36636d16491d4d57a:Seawall</guid>
-      <pubDate>Sat, 28 Nov 2026 03:05:09 GMT</pubDate>
-      <category>ユーティリティ / 生産性ツール</category>
-      <description>Category: ユーティリティ / 生産性ツール
-App: Seawall
-Description: 設定した時刻まで注意をそらすサイトやアプリをロックし、途中で解除するには待機が必要なメニューバーアプリ。
-Website: https://seawall.work/?utm_source=awesome-mac&amp;utm_medium=listing
-Open Source: https://github.com/NikOneZ1/seawall
-Commit: Add Seawall to Productivity (#5139)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f80aafed98c40dc3308155e36636d16491d4d57a</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Seawall<br/>Description: 設定した時刻まで注意をそらすサイトやアプリをロックし、途中で解除するには待機が必要なメニューバーアプリ。<br/>Website: https://seawall.work/?utm_source=awesome-mac&amp;utm_medium=listing<br/>Open Source: https://github.com/NikOneZ1/seawall<br/>Commit: Add Seawall to Productivity (#5139)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f80aafed98c40dc3308155e36636d16491d4d57a]]></content:encoded>
     </item>
   </channel>
 </rss>
