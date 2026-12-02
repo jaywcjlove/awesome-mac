@@ -245,6 +245,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Archimedes](https://furnacecreek.org/archimedes/) - Native macOS Markdown editor geared toward mathematical writing with inline LaTeX support.
 * [Downright](https://downright.cc/) - Native, open-source Markdown reader and editor for ordinary files, with Quick Look previews, Finder thumbnails, and live reload when another app or agent changes the file. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
+* [EazyReader](https://eazyreader.ai) - Markdown reader for the long plans, specs and notes your coding agents write, with Reading Rooms to group them by project. ![][FREE]
 * [Edmund](https://github.com/I7T5/Edmund) - Minimal, native macOS Markdown editor with live preview; works with your existing files, no vault. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE] ![][NAT]
 * [EME](https://github.com/egoist/eme) - Open-source Markdown editor with an interface like Chrome. ![][OSS]
 * [iA Writer](https://ia.net/writer/) - Writing app with an emphasis on simplicity and design.
