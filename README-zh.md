@@ -885,6 +885,7 @@ Awesome Mac
 * [Amical](https://amical.ai) - 开源 AI 语音输入与笔记应用，可在任何应用中输入文字，并按当前应用调整格式，支持本地 Whisper 或 Parakeet 模型。 [![][OSS]](https://github.com/amicalhq/amical)
 * [ani](https://github.com/open-ani/ani) 一站式在线弹幕追番平台：全自动 BT + 在线多数据源聚合，离线缓存，Bangumi 收藏同步，弹幕云过滤 [![][OSS]](https://github.com/open-ani/ani) ![][FREE]
 * [AnimacX](https://github.com/AnimacX/AnimacX) - 一款可以追番时拥有在线弹幕的本地视频播放器 [![][OSS]](https://github.com/AnimacX/AnimacX) ![][FREE]
+* [BalanceKeeper](https://github.com/fratayaydn/balancekeeper) - macOS 擅自改变左右声道平衡时自动将其复原。 [![][OSS]](https://github.com/fratayaydn/balancekeeper) ![][FREE] ![][NAT]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 离线自动生成字幕，逐词对齐时间，支持字幕样式，可导出 SRT/VTT 或直接烧录到视频。[![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - 免费离线短视频工具，把长视频变成带字幕的竖屏短片，没有水印。 [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
