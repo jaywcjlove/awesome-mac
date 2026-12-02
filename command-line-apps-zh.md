@@ -138,6 +138,7 @@
 * [corral](https://github.com/corral-dev/corral) - 在终端分屏并排运行 Claude Code、Codex、OpenCode 与 Cursor 的会话管理器，支持从 iPhone 或 Mac 远程接力。 [![Open-Source Software][OSS Icon]](https://github.com/corral-dev/corral) ![Freeware][Freeware Icon]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - 适用于 Apple silicon 原生 container 运行时、兼容 Docker Compose 的 CLI。 [![Open-Source Software][OSS Icon]](https://github.com/urjitbhatia/fruitbox) ![Freeware][Freeware Icon]
 * [httpie](https://httpie.org) - HTTPie 是一个让你微笑的命令行 HTTP 客户端。 [![Open-Source Software][OSS Icon]](https://github.com/jakubroztocil/httpie) ![Freeware][Freeware Icon]
+* [ipatool-rs](https://github.com/Kosthi/ipatool-rs) - 在终端中搜索、获取授权并流式下载 iOS App Store IPA 安装包（支持查询与下载历史旧版本）的交互式 TUI 与 CLI 工具。 [![Open-Source Software][OSS Icon]](https://github.com/Kosthi/ipatool-rs) ![Freeware][Freeware Icon]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines. [![Open-Source Software][OSS Icon]](https://github.com/sourcemeta/jsonschema) ![Freeware][Freeware Icon]
 * [macup](https://hmarzban.github.io/macup/) - 快速、基于 DAG 并行的 macOS 更新编排工具，支持 Homebrew、开发工具链、编辑器扩展与桌面应用，提供 Bubble Tea 终端界面、静默 launchd 自动更新和离线回滚。 [![Open-Source Software][OSS Icon]](https://github.com/HMarzban/macup) ![Freeware][Freeware Icon]
 * [mdctl](https://github.com/samzong/mdctl) - 一个用于处理 Markdown 文件的命令行工具。下载图片、翻译文件等。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]

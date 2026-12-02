@@ -138,6 +138,7 @@
 * [corral](https://github.com/corral-dev/corral) - 터미널에서 Claude Code, Codex, OpenCode, Cursor를 나란히 실행하고 iPhone이나 Mac에서 이어서 작업하는 세션 관리자. [![Open-Source Software][OSS Icon]](https://github.com/corral-dev/corral) ![Freeware][Freeware Icon]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple silicon의 기본 container 런타임을 위한 Docker Compose 호환 CLI. [![Open-Source Software][OSS Icon]](https://github.com/urjitbhatia/fruitbox) ![Freeware][Freeware Icon]
 * [httpie](https://httpie.org) - 당신을 미소 짓게 할 명령줄 HTTP 클라이언트. [![Open-Source Software][OSS Icon]](https://github.com/jakubroztocil/httpie) ![Freeware][Freeware Icon]
+* [ipatool-rs](https://github.com/Kosthi/ipatool-rs) - 터미널에서 iOS App Store IPA 패키지(이전 버전 포함)를 검색, 라이선스 취득 및 다운로드할 수 있는 대화형 TUI 및 CLI 도구. [![Open-Source Software][OSS Icon]](https://github.com/Kosthi/ipatool-rs) ![Freeware][Freeware Icon]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON 스키마 작업을 위한 CLI. 포맷팅, 린팅, 테스트, 번들링 등을 지원하며 로컬 개발 및 CI/CD 파이프라인에서 사용 가능. [![Open-Source Software][OSS Icon]](https://github.com/sourcemeta/jsonschema) ![Freeware][Freeware Icon]
 * [macup](https://hmarzban.github.io/macup/) - Homebrew, 개발 툴체인, 에디터 확장 및 macOS 앱을 빠르게 병렬 업데이트하는 DAG 오케스트레이터. Bubble Tea TUI, 조용한 launchd 오토파일럿 및 오프라인 롤백 지원. [![Open-Source Software][OSS Icon]](https://github.com/HMarzban/macup) ![Freeware][Freeware Icon]
 * [mdctl](https://github.com/samzong/mdctl) - 마크다운 파일 처리를 위한 명령줄 도구. 이미지 다운로드, 파일 번역 등 지원. ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]

@@ -138,6 +138,7 @@ Awesome Command Line Apps
 * [corral](https://github.com/corral-dev/corral) - ターミナルで Claude Code、Codex、OpenCode、Cursor を並べて実行し、iPhone や Mac から続けられるセッションマネージャー。 [![Open-Source Software][OSS Icon]](https://github.com/corral-dev/corral) ![Freeware][Freeware Icon]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple siliconのネイティブcontainerランタイム向けDocker Compose互換CLI。 [![Open-Source Software][OSS Icon]](https://github.com/urjitbhatia/fruitbox) ![Freeware][Freeware Icon]
 * [httpie](https://httpie.org) - モダンなコマンドラインHTTPクライアント。 [![OSS][OSS Icon]](https://github.com/jakubroztocil/httpie) ![Freeware][Freeware Icon]
+* [ipatool-rs](https://github.com/Kosthi/ipatool-rs) - iOS App Store の IPA ファイル（過去バージョンを含む）を検索・取得・ダウンロードできる対話型 TUI および CLI ツール。 [![Open-Source Software][OSS Icon]](https://github.com/Kosthi/ipatool-rs) ![Freeware][Freeware Icon]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON Schemaを扱うためのCLI。フォーマット、リンティング、テスト、バンドリングなど、ローカル開発からCI/CDパイプラインまでカバー。 [![Open-Source Software][OSS Icon]](https://github.com/sourcemeta/jsonschema) ![Freeware][Freeware Icon]
 * [macup](https://hmarzban.github.io/macup/) - Homebrew、開発ツールチェーン、エディタ拡張機能、macOSアプリを高速に並列更新するDAGオーケストレーター。Bubble Tea TUI、静かなlaunchdオートパイロット、オフラインロールバックに対応。 [![Open-Source Software][OSS Icon]](https://github.com/HMarzban/macup) ![Freeware][Freeware Icon]
 * [mdctl](https://github.com/samzong/mdctl) - Markdownファイルを処理するためのコマンドラインツール。画像のダウンロード、ファイルの翻訳など。 ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]
