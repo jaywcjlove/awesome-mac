@@ -5,9 +5,140 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:59:24 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tarn</title>
+      <link>https://tarnbrowser.com/</link>
+      <guid isPermaLink="false">09f48988f5fcd30c77c805e13fbdd65ce7c72fce:Tarn</guid>
+      <pubDate>Wed, 02 Dec 2026 16:59:24 GMT</pubDate>
+      <category>Browsers</category>
+      <description>Category: Browsers
+App: Tarn
+Description: Open-source browser with vertical tabs, spaces backed by profiles, Split View and built-in ad and tracker blocking, on the system WebKit with Chromium optional per tab.
+Website: https://tarnbrowser.com/
+Open Source: https://github.com/Quavon-dev/tarn-browser
+Commit: Add Tarn to Browsers (#5370)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce</description>
+      <content:encoded><![CDATA[Category: Browsers<br/>App: Tarn<br/>Description: Open-source browser with vertical tabs, spaces backed by profiles, Split View and built-in ad and tracker blocking, on the system WebKit with Chromium optional per tab.<br/>Website: https://tarnbrowser.com/<br/>Open Source: https://github.com/Quavon-dev/tarn-browser<br/>Commit: Add Tarn to Browsers (#5370)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce]]></content:encoded>
+    </item>
+    <item>
+      <title>OneBrain Rooms</title>
+      <link>https://github.com/0xTaoZ/onebrain-rooms</link>
+      <guid isPermaLink="false">d1e3018f199b37a3a74c6033a15131d2f1003691:OneBrain Rooms</guid>
+      <pubDate>Wed, 02 Dec 2026 16:21:55 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: OneBrain Rooms
+Description: Open-source, local-first workspace for coding agents (Claude Code, Codex, Gemini) with cross-model review, shared git-tracked Markdown memory, and per-agent incremental reading on existing CLI subscriptions.
+Open Source: https://github.com/0xTaoZ/onebrain-rooms
+Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: OneBrain Rooms<br/>Description: Open-source, local-first workspace for coding agents (Claude Code, Codex, Gemini) with cross-model review, shared git-tracked Markdown memory, and per-agent incremental reading on existing CLI subscriptions.<br/>Open Source: https://github.com/0xTaoZ/onebrain-rooms<br/>Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691]]></content:encoded>
+    </item>
+    <item>
+      <title>SnapApp</title>
+      <link>https://snapapp.im/</link>
+      <guid isPermaLink="false">92c4118fa3db61c0b61955736efb291efb96ea87:SnapApp</guid>
+      <pubDate>Wed, 02 Dec 2026 16:11:58 GMT</pubDate>
+      <category>Design and Product / Screenshot Tools</category>
+      <description>Category: Design and Product / Screenshot Tools
+App: SnapApp
+Description: Free snipping tool modeled on the Windows Snipping Tool, with an editor for arrows, shapes, text and highlights (blur, redaction and OCR in Pro).
+Website: https://snapapp.im/
+Commit: Add SnapApp to Screenshot Tools (#5365)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92c4118fa3db61c0b61955736efb291efb96ea87</description>
+      <content:encoded><![CDATA[Category: Design and Product / Screenshot Tools<br/>App: SnapApp<br/>Description: Free snipping tool modeled on the Windows Snipping Tool, with an editor for arrows, shapes, text and highlights (blur, redaction and OCR in Pro).<br/>Website: https://snapapp.im/<br/>Commit: Add SnapApp to Screenshot Tools (#5365)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92c4118fa3db61c0b61955736efb291efb96ea87]]></content:encoded>
+    </item>
+    <item>
+      <title>Sectr</title>
+      <link>https://sectr.one/</link>
+      <guid isPermaLink="false">7345daf5a65b38c5eb2f864b5d4e1166331d8b52:Sectr</guid>
+      <pubDate>Wed, 02 Dec 2026 13:16:04 GMT</pubDate>
+      <category>Utilities / Cleanup and Uninstall</category>
+      <description>Category: Utilities / Cleanup and Uninstall
+App: Sectr
+Description: Source-available disk space analyzer with a clickable sunburst map, week-to-week growth tracking, and a review-first cleaner for developer and AI leftovers.
+Website: https://sectr.one/
+Open Source: https://github.com/OlixIgnacious/sectr
+Commit: Add Sectr to Cleanup and Uninstall (#5361)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7345daf5a65b38c5eb2f864b5d4e1166331d8b52</description>
+      <content:encoded><![CDATA[Category: Utilities / Cleanup and Uninstall<br/>App: Sectr<br/>Description: Source-available disk space analyzer with a clickable sunburst map, week-to-week growth tracking, and a review-first cleaner for developer and AI leftovers.<br/>Website: https://sectr.one/<br/>Open Source: https://github.com/OlixIgnacious/sectr<br/>Commit: Add Sectr to Cleanup and Uninstall (#5361)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7345daf5a65b38c5eb2f864b5d4e1166331d8b52]]></content:encoded>
+    </item>
+    <item>
+      <title>gitā</title>
+      <link>https://getgita.app/</link>
+      <guid isPermaLink="false">5a3aa63a5286a5bd33a19d1082f57bc203550101:gitā</guid>
+      <pubDate>Wed, 02 Dec 2026 13:06:05 GMT</pubDate>
+      <category>Developer Tools / Version Control</category>
+      <description>Category: Developer Tools / Version Control
+App: gitā
+Description: Free, open-source native macOS Git client built around repository history with GitHub PRs, Vercel deploys, worktrees, and AI coding agent tracking.
+Website: https://getgita.app/
+Open Source: https://github.com/clever-mechanisms/gita
+Commit: Add gitā to Version Control (#5356)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3aa63a5286a5bd33a19d1082f57bc203550101</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Version Control<br/>App: gitā<br/>Description: Free, open-source native macOS Git client built around repository history with GitHub PRs, Vercel deploys, worktrees, and AI coding agent tracking.<br/>Website: https://getgita.app/<br/>Open Source: https://github.com/clever-mechanisms/gita<br/>Commit: Add gitā to Version Control (#5356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3aa63a5286a5bd33a19d1082f57bc203550101]]></content:encoded>
+    </item>
+    <item>
+      <title>CresoEdit</title>
+      <link>https://github.com/cresohq/cresoedit</link>
+      <guid isPermaLink="false">9f600f04ce1e8819a34ab71115f28e0d7f1dabe6:CresoEdit</guid>
+      <pubDate>Wed, 02 Dec 2026 08:19:21 GMT</pubDate>
+      <category>Developer Tools / IDEs</category>
+      <description>Category: Developer Tools / IDEs
+App: CresoEdit
+Description: Native GPU-rendered code editor built in Rust with integrated Git, terminal, and coding-agent chat.
+Open Source: https://github.com/cresohq/cresoedit
+Commit: Add CresoEdit (#5346)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6</description>
+      <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: CresoEdit<br/>Description: Native GPU-rendered code editor built in Rust with integrated Git, terminal, and coding-agent chat.<br/>Open Source: https://github.com/cresohq/cresoedit<br/>Commit: Add CresoEdit (#5346)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6]]></content:encoded>
+    </item>
+    <item>
+      <title>Feedlight</title>
+      <link>https://www.feedlight.app</link>
+      <guid isPermaLink="false">286cd58d411552e613a46bf509e0b9563833a178:Feedlight</guid>
+      <pubDate>Wed, 02 Dec 2026 04:05:11 GMT</pubDate>
+      <category>Reading and Writing Tools / RSS</category>
+      <description>Category: Reading and Writing Tools / RSS
+App: Feedlight
+Description: Private RSS reader with local AI key points and chat, and read aloud with the Mac&apos;s built-in voices.
+Website: https://www.feedlight.app
+Open Source: https://github.com/Nishanshetty/feedlight
+Commit: Add Feedlight to RSS (#5343)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/286cd58d411552e613a46bf509e0b9563833a178</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / RSS<br/>App: Feedlight<br/>Description: Private RSS reader with local AI key points and chat, and read aloud with the Mac&apos;s built-in voices.<br/>Website: https://www.feedlight.app<br/>Open Source: https://github.com/Nishanshetty/feedlight<br/>Commit: Add Feedlight to RSS (#5343)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/286cd58d411552e613a46bf509e0b9563833a178]]></content:encoded>
+    </item>
+    <item>
+      <title>Pastille</title>
+      <link>https://getpastille.pages.dev</link>
+      <guid isPermaLink="false">994647e0aefb54ada9080e70dd451f12896d7a54:Pastille</guid>
+      <pubDate>Wed, 02 Dec 2026 03:47:11 GMT</pubDate>
+      <category>Utilities / Clipboard Tools</category>
+      <description>Category: Utilities / Clipboard Tools
+App: Pastille
+Description: Open-source, keyboard-first clipboard manager for Mac and GNOME with search inside images, boards and a history encrypted on disk.
+Website: https://getpastille.pages.dev
+Open Source: https://github.com/getpastille/pastille
+Commit: Add Pastille to Clipboard Tools (#5329)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54</description>
+      <content:encoded><![CDATA[Category: Utilities / Clipboard Tools<br/>App: Pastille<br/>Description: Open-source, keyboard-first clipboard manager for Mac and GNOME with search inside images, boards and a history encrypted on disk.<br/>Website: https://getpastille.pages.dev<br/>Open Source: https://github.com/getpastille/pastille<br/>Commit: Add Pastille to Clipboard Tools (#5329)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54]]></content:encoded>
+    </item>
+    <item>
+      <title>Avatar Studio</title>
+      <link>https://github.com/keellab-dev/avatar-studio</link>
+      <guid isPermaLink="false">c2f79ad55a004b6248f30eea83ea27ab39b78b89:Avatar Studio</guid>
+      <pubDate>Wed, 02 Dec 2026 02:27:25 GMT</pubDate>
+      <category>Design and Product / Screen Recording</category>
+      <description>Category: Design and Product / Screen Recording
+App: Avatar Studio
+Description: Open-source, 100% local Apple Silicon screen recorder and editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech editing, and AI CLI.
+Open Source: https://github.com/keellab-dev/avatar-studio
+Commit: Add Avatar Studio to Screen Recording (#5323)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2f79ad55a004b6248f30eea83ea27ab39b78b89</description>
+      <content:encoded><![CDATA[Category: Design and Product / Screen Recording<br/>App: Avatar Studio<br/>Description: Open-source, 100% local Apple Silicon screen recorder and editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech editing, and AI CLI.<br/>Open Source: https://github.com/keellab-dev/avatar-studio<br/>Commit: Add Avatar Studio to Screen Recording (#5323)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2f79ad55a004b6248f30eea83ea27ab39b78b89]]></content:encoded>
+    </item>
     <item>
       <title>Rota</title>
       <link>https://github.com/psardana/rota</link>
@@ -606,137 +737,6 @@ Open Source: https://github.com/elie222/rakazo
 Commit: Add Rakazo to the AI tools list (#5147)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75577ab17c42cdfd02b5136b8bff6fd94fb19710</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: Rakazo<br/>Description: Open-source app for running self-hosted AI agents with their own computers, memory, and scheduled tasks.<br/>Website: https://rakazo.com<br/>Open Source: https://github.com/elie222/rakazo<br/>Commit: Add Rakazo to the AI tools list (#5147)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75577ab17c42cdfd02b5136b8bff6fd94fb19710]]></content:encoded>
-    </item>
-    <item>
-      <title>CoPanda</title>
-      <link>https://www.copanda.app/</link>
-      <guid isPermaLink="false">ea1e223628d04a08e4bf94bd535ff6e0d0b646e6:CoPanda</guid>
-      <pubDate>Sat, 28 Nov 2026 03:15:04 GMT</pubDate>
-      <category>Utilities / Clipboard Tools</category>
-      <description>Category: Utilities / Clipboard Tools
-App: CoPanda
-Description: Open-source clipboard manager with a searchable local history, no account and no telemetry.
-Website: https://www.copanda.app/
-Open Source: https://github.com/rgdevment/CopyPaste
-Commit: Add CoPanda to Clipboard Tools (#4518)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea1e223628d04a08e4bf94bd535ff6e0d0b646e6</description>
-      <content:encoded><![CDATA[Category: Utilities / Clipboard Tools<br/>App: CoPanda<br/>Description: Open-source clipboard manager with a searchable local history, no account and no telemetry.<br/>Website: https://www.copanda.app/<br/>Open Source: https://github.com/rgdevment/CopyPaste<br/>Commit: Add CoPanda to Clipboard Tools (#4518)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea1e223628d04a08e4bf94bd535ff6e0d0b646e6]]></content:encoded>
-    </item>
-    <item>
-      <title>ordino</title>
-      <link>https://ordino-app.github.io/ordino/</link>
-      <guid isPermaLink="false">ecbac1709fd0b882683861549bb6c307463a7ccb:ordino</guid>
-      <pubDate>Sat, 28 Nov 2026 03:09:36 GMT</pubDate>
-      <category>Utilities / Window Management</category>
-      <description>Category: Utilities / Window Management
-App: ordino
-Description: Menu bar app that arranges every window on the display with one keystroke, with layouts that adapt to the window count and screen shape.
-Website: https://ordino-app.github.io/ordino/
-Open Source: https://github.com/ordino-app/ordino
-Commit: Add ordino to Window Management (#5143)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ecbac1709fd0b882683861549bb6c307463a7ccb</description>
-      <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: ordino<br/>Description: Menu bar app that arranges every window on the display with one keystroke, with layouts that adapt to the window count and screen shape.<br/>Website: https://ordino-app.github.io/ordino/<br/>Open Source: https://github.com/ordino-app/ordino<br/>Commit: Add ordino to Window Management (#5143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ecbac1709fd0b882683861549bb6c307463a7ccb]]></content:encoded>
-    </item>
-    <item>
-      <title>Seawall</title>
-      <link>https://seawall.work/?utm_source=awesome-mac&amp;utm_medium=listing</link>
-      <guid isPermaLink="false">f80aafed98c40dc3308155e36636d16491d4d57a:Seawall</guid>
-      <pubDate>Sat, 28 Nov 2026 03:05:09 GMT</pubDate>
-      <category>Utilities / Productivity</category>
-      <description>Category: Utilities / Productivity
-App: Seawall
-Description: Menu bar app that locks distracting sites and apps until a set time, with a wait if you leave early.
-Website: https://seawall.work/?utm_source=awesome-mac&amp;utm_medium=listing
-Open Source: https://github.com/NikOneZ1/seawall
-Commit: Add Seawall to Productivity (#5139)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f80aafed98c40dc3308155e36636d16491d4d57a</description>
-      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Seawall<br/>Description: Menu bar app that locks distracting sites and apps until a set time, with a wait if you leave early.<br/>Website: https://seawall.work/?utm_source=awesome-mac&amp;utm_medium=listing<br/>Open Source: https://github.com/NikOneZ1/seawall<br/>Commit: Add Seawall to Productivity (#5139)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f80aafed98c40dc3308155e36636d16491d4d57a]]></content:encoded>
-    </item>
-    <item>
-      <title>WinPlug</title>
-      <link>https://winplug.app/</link>
-      <guid isPermaLink="false">71f6992aed32fcb5dad5f0871d2a095242b1cbe5:WinPlug</guid>
-      <pubDate>Sat, 28 Nov 2026 02:16:17 GMT</pubDate>
-      <category>Utilities / Window Management</category>
-      <description>Category: Utilities / Window Management
-App: WinPlug
-Description: Windows-style taskbar with window previews, Alt-Tab between windows, snipping tool and Ctrl shortcuts in one app for people switching from Windows.
-Website: https://winplug.app/
-Commit: Add WinPlug to Window Management (EN/ZH/JA/KO/PT) (#5133)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/71f6992aed32fcb5dad5f0871d2a095242b1cbe5</description>
-      <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: WinPlug<br/>Description: Windows-style taskbar with window previews, Alt-Tab between windows, snipping tool and Ctrl shortcuts in one app for people switching from Windows.<br/>Website: https://winplug.app/<br/>Commit: Add WinPlug to Window Management (EN/ZH/JA/KO/PT) (#5133)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/71f6992aed32fcb5dad5f0871d2a095242b1cbe5]]></content:encoded>
-    </item>
-    <item>
-      <title>Umbra</title>
-      <link>https://umbraeditor.com/</link>
-      <guid isPermaLink="false">d3b3c86e27b4ec038bd9daa283541276e1b59b99:Umbra</guid>
-      <pubDate>Sat, 28 Nov 2026 02:12:36 GMT</pubDate>
-      <category>Reading and Writing Tools / Text Editors</category>
-      <description>Category: Reading and Writing Tools / Text Editors
-App: Umbra
-Description: Native macOS code editor with a built-in coding agent and integrated debugging.
-Website: https://umbraeditor.com/
-Open Source: https://github.com/alex-cova/Penumbra
-Commit: Add Umbra to Text Editors (#5141)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d3b3c86e27b4ec038bd9daa283541276e1b59b99</description>
-      <content:encoded><![CDATA[Category: Reading and Writing Tools / Text Editors<br/>App: Umbra<br/>Description: Native macOS code editor with a built-in coding agent and integrated debugging.<br/>Website: https://umbraeditor.com/<br/>Open Source: https://github.com/alex-cova/Penumbra<br/>Commit: Add Umbra to Text Editors (#5141)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d3b3c86e27b4ec038bd9daa283541276e1b59b99]]></content:encoded>
-    </item>
-    <item>
-      <title>DropExe</title>
-      <link>https://hollowbit.dev/dropexe/</link>
-      <guid isPermaLink="false">8e73afbe9570c6ce03571d12afb2094582e863c2:DropExe</guid>
-      <pubDate>Fri, 27 Nov 2026 12:30:11 GMT</pubDate>
-      <category>Gaming Software</category>
-      <description>Category: Gaming Software
-App: DropExe
-Description: Run Windows games and apps on Apple Silicon through Wine, with one-click Steam and Epic installs, drag-and-drop for any .exe, and a Make it run button that tries graphics settings (DXMT, DXVK, D3DMetal) until a game starts.
-Website: https://hollowbit.dev/dropexe/
-Commit: Add DropExe (#5136)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e73afbe9570c6ce03571d12afb2094582e863c2</description>
-      <content:encoded><![CDATA[Category: Gaming Software<br/>App: DropExe<br/>Description: Run Windows games and apps on Apple Silicon through Wine, with one-click Steam and Epic installs, drag-and-drop for any .exe, and a Make it run button that tries graphics settings (DXMT, DXVK, D3DMetal) until a game starts.<br/>Website: https://hollowbit.dev/dropexe/<br/>Commit: Add DropExe (#5136)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e73afbe9570c6ce03571d12afb2094582e863c2]]></content:encoded>
-    </item>
-    <item>
-      <title>Pagekin (AI Novel Writer)</title>
-      <link>https://github.com/EthanYoQ/Pagekin</link>
-      <guid isPermaLink="false">55c741fe872756d9d008d734f73b0d8f04c2f410:Pagekin (AI Novel Writer)</guid>
-      <pubDate>Fri, 27 Nov 2026 12:27:33 GMT</pubDate>
-      <category>Reading and Writing Tools / Writing</category>
-      <description>Category: Reading and Writing Tools / Writing
-App: Pagekin (AI Novel Writer)
-Description: Open-source AI writing workspace for organizing characters, worldbuilding, outlines, chapters, review, and revision in one novel project.
-Open Source: https://github.com/EthanYoQ/Pagekin
-Commit: Update existing Pagekin writing entries (#5137)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55c741fe872756d9d008d734f73b0d8f04c2f410</description>
-      <content:encoded><![CDATA[Category: Reading and Writing Tools / Writing<br/>App: Pagekin (AI Novel Writer)<br/>Description: Open-source AI writing workspace for organizing characters, worldbuilding, outlines, chapters, review, and revision in one novel project.<br/>Open Source: https://github.com/EthanYoQ/Pagekin<br/>Commit: Update existing Pagekin writing entries (#5137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55c741fe872756d9d008d734f73b0d8f04c2f410]]></content:encoded>
-    </item>
-    <item>
-      <title>Coinsole</title>
-      <link>https://github.com/anvibe/coinsole</link>
-      <guid isPermaLink="false">624f0ba5d5769a4b1311fc06b328d22c3e17ebbe:Coinsole</guid>
-      <pubDate>Fri, 27 Nov 2026 10:37:40 GMT</pubDate>
-      <category>Gaming Software</category>
-      <description>Category: Gaming Software
-App: Coinsole
-Description: Turns your Mac into a game console: add your own web games or Mac apps and play with an Xbox or PlayStation controller.
-Open Source: https://github.com/anvibe/coinsole
-Commit: Add Coinsole to Gaming Software (#5131)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/624f0ba5d5769a4b1311fc06b328d22c3e17ebbe</description>
-      <content:encoded><![CDATA[Category: Gaming Software<br/>App: Coinsole<br/>Description: Turns your Mac into a game console: add your own web games or Mac apps and play with an Xbox or PlayStation controller.<br/>Open Source: https://github.com/anvibe/coinsole<br/>Commit: Add Coinsole to Gaming Software (#5131)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/624f0ba5d5769a4b1311fc06b328d22c3e17ebbe]]></content:encoded>
-    </item>
-    <item>
-      <title>Earth Now</title>
-      <link>https://hensobo.github.io/earth-now/</link>
-      <guid isPermaLink="false">01f740a68dd238f5fd7eb9a013c45d599750daf7:Earth Now</guid>
-      <pubDate>Fri, 27 Nov 2026 10:32:53 GMT</pubDate>
-      <category>Utilities / General Tools</category>
-      <description>Category: Utilities / General Tools
-App: Earth Now
-Description: Live 3D Earth as your desktop wallpaper, with the real sun position, city lights and satellite clouds.
-Website: https://hensobo.github.io/earth-now/
-Open Source: https://github.com/Hensobo/earth-now
-Commit: Add Earth Now to General Tools (all locales) (#5129)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01f740a68dd238f5fd7eb9a013c45d599750daf7</description>
-      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Earth Now<br/>Description: Live 3D Earth as your desktop wallpaper, with the real sun position, city lights and satellite clouds.<br/>Website: https://hensobo.github.io/earth-now/<br/>Open Source: https://github.com/Hensobo/earth-now<br/>Commit: Add Earth Now to General Tools (all locales) (#5129)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01f740a68dd238f5fd7eb9a013c45d599750daf7]]></content:encoded>
     </item>
   </channel>
 </rss>
