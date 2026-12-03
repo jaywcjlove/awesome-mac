@@ -1121,7 +1121,7 @@ Awesome Mac
 * [Evernote](https://evernote.com/) - 笔记本应用程序。 ![][FREE]
 * [Inkdrop](https://www.inkdrop.info/) - Markdown 爱好者的笔记本应用程序。
 * [Knopo](https://github.com/alkalim/Knopo) - 原生 macOS 本地优先大纲笔记应用，以纯 Markdown 文件存储笔记。 [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
-* [Knovum](https://github.com/madebyzan/knovum) - 本地优先的二维空间 AI 知识库，集成嵌入式 LanceDB 向量检索、无限画布与端侧 Whisper 语音转录。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
+* [Knovum](https://github.com/madebyzan/knovum) - 本地优先的桌面研究与创作工作台，把笔记、PDF、录音和视频集中到一处，回答会标明出自哪一页、哪一段或哪个时间点。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - 使用 Rust 构建的离线优先开源工作区，用于笔记和文档，支持端到端加密的设备间同步。 [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
 * [LawPulse 法脉](https://lttxzmj.github.io/lawpulse-site/) - 给中国执业律师的本地离线法律库与法条笔记工具：500+ 部现行法律法规逐条检索，笔记挂在法条下自动成链，数据不出本机。 ![][FREE]
 * [leanote](http://app.leanote.com) - 支持 Markdown 的一款开源笔记软件，支持直接成为个人博客。[![][OSS]](https://github.com/leanote/leanote) ![][FREE]
