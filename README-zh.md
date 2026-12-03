@@ -712,6 +712,7 @@ Awesome Mac
 
 ## AI 工具
 
+* [Agent Duel](https://agentduel.com) - 盲测 AI 编码模型的开源桌面应用。两个匿名模型在你的项目中针对同一提示并排工作，你保留更好的结果，投票汇总为公开排行榜。 [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - 通过团队消息、任务看板和代码审查协调自主 AI 编码代理的开源桌面应用。 [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - 本地优先的 TUI，可检查 AI 编程代理会话、成本、Token、延迟、工具失败、健康度和差异。 [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - 开源菜单栏应用，显示 Claude、Codex、Copilot、Gemini CLI 和 Cursor 的用量限额，列出所有正在运行的代理会话，并可直接在通知中回应它们的权限请求。 [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
