@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:03:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:11:43 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Veil</title>
+      <link>https://yorben.me/veil/</link>
+      <guid isPermaLink="false">f04f67330bc7a9b0e37e2beb34edec7e3bae6112:Veil</guid>
+      <pubDate>Thu, 03 Dec 2026 03:11:43 GMT</pubDate>
+      <category>Utilities / Productivity</category>
+      <description>Category: Utilities / Productivity
+App: Veil
+Description: Focus tool that freezes the whole screen over, except the one or two apps you&apos;re working in.
+Website: https://yorben.me/veil/
+Open Source: https://github.com/Yvsleyen00941/Veil
+Commit: Add Veil to Productivity (#5376)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112</description>
+      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Veil<br/>Description: Focus tool that freezes the whole screen over, except the one or two apps you&apos;re working in.<br/>Website: https://yorben.me/veil/<br/>Open Source: https://github.com/Yvsleyen00941/Veil<br/>Commit: Add Veil to Productivity (#5376)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112]]></content:encoded>
+    </item>
     <item>
       <title>Cublet</title>
       <link>https://cublet.cc/</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/qianyiai/KuroCat
 Commit: Add KuroCat to AI Tools (#5189)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7b8ee81ee50ffff4b8d376b4a143310a702ad9ed</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: KuroCat<br/>Description: Open-source 3D/2D transparent desktop typing cat and AI coding companion built with Rust and Tauri v2, featuring OS-level password privacy guard, OBS alpha overlay, and a built-in MCP server.<br/>Website: https://kurocat.org/en/<br/>Open Source: https://github.com/qianyiai/KuroCat<br/>Commit: Add KuroCat to AI Tools (#5189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7b8ee81ee50ffff4b8d376b4a143310a702ad9ed]]></content:encoded>
-    </item>
-    <item>
-      <title>Lun</title>
-      <link>https://lunbrowser.com/</link>
-      <guid isPermaLink="false">08e8967ace2dfbb39daf016707d23f6c72794a7a:Lun</guid>
-      <pubDate>Sun, 29 Nov 2026 01:50:07 GMT</pubDate>
-      <category>Browsers</category>
-      <description>Category: Browsers
-App: Lun
-Description: Small, quiet WebKit browser with tabs down the side, spaces, Split View, Chrome extensions and Arc import.
-Website: https://lunbrowser.com/
-Open Source: https://github.com/petterblaasmo/lun
-Commit: Add Lun to Browsers (#5203)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08e8967ace2dfbb39daf016707d23f6c72794a7a</description>
-      <content:encoded><![CDATA[Category: Browsers<br/>App: Lun<br/>Description: Small, quiet WebKit browser with tabs down the side, spaces, Split View, Chrome extensions and Arc import.<br/>Website: https://lunbrowser.com/<br/>Open Source: https://github.com/petterblaasmo/lun<br/>Commit: Add Lun to Browsers (#5203)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08e8967ace2dfbb39daf016707d23f6c72794a7a]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:17:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:11:43 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Veil</title>
+      <link>https://yorben.me/veil/</link>
+      <guid isPermaLink="false">f04f67330bc7a9b0e37e2beb34edec7e3bae6112:Veil</guid>
+      <pubDate>Thu, 03 Dec 2026 03:11:43 GMT</pubDate>
+      <category>ユーティリティ / 生産性ツール</category>
+      <description>Category: ユーティリティ / 生産性ツール
+App: Veil
+Description: 作業中の1つか2つのアプリだけを残し、画面全体を霜で覆う集中支援ツール。
+Website: https://yorben.me/veil/
+Open Source: https://github.com/Yvsleyen00941/Veil
+Commit: Add Veil to Productivity (#5376)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Veil<br/>Description: 作業中の1つか2つのアプリだけを残し、画面全体を霜で覆う集中支援ツール。<br/>Website: https://yorben.me/veil/<br/>Open Source: https://github.com/Yvsleyen00941/Veil<br/>Commit: Add Veil to Productivity (#5376)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112]]></content:encoded>
+    </item>
     <item>
       <title>Sayglyph</title>
       <link>https://github.com/DamienDrash/sayglyph</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/elie222/rakazo
 Commit: Add Rakazo to the AI tools list (#5147)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75577ab17c42cdfd02b5136b8bff6fd94fb19710</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: Rakazo<br/>Description: 各エージェントに専用のコンピューター、メモリ、スケジュールタスクを備えたセルフホスト型のオープンソースAIエージェントアプリ。<br/>Website: https://rakazo.com<br/>Open Source: https://github.com/elie222/rakazo<br/>Commit: Add Rakazo to the AI tools list (#5147)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75577ab17c42cdfd02b5136b8bff6fd94fb19710]]></content:encoded>
-    </item>
-    <item>
-      <title>CoPanda</title>
-      <link>https://www.copanda.app/</link>
-      <guid isPermaLink="false">ea1e223628d04a08e4bf94bd535ff6e0d0b646e6:CoPanda</guid>
-      <pubDate>Sat, 28 Nov 2026 03:15:04 GMT</pubDate>
-      <category>ユーティリティ / クリップボードツール</category>
-      <description>Category: ユーティリティ / クリップボードツール
-App: CoPanda
-Description: 検索できるローカル履歴を備えた、アカウント不要でテレメトリなしのオープンソースのクリップボードマネージャー。
-Website: https://www.copanda.app/
-Open Source: https://github.com/rgdevment/CopyPaste
-Commit: Add CoPanda to Clipboard Tools (#4518)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea1e223628d04a08e4bf94bd535ff6e0d0b646e6</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / クリップボードツール<br/>App: CoPanda<br/>Description: 検索できるローカル履歴を備えた、アカウント不要でテレメトリなしのオープンソースのクリップボードマネージャー。<br/>Website: https://www.copanda.app/<br/>Open Source: https://github.com/rgdevment/CopyPaste<br/>Commit: Add CoPanda to Clipboard Tools (#4518)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea1e223628d04a08e4bf94bd535ff6e0d0b646e6]]></content:encoded>
     </item>
   </channel>
 </rss>
