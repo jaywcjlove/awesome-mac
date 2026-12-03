@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:23:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:46:47 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tlumach</title>
+      <link>https://github.com/jlab13/tlumach</link>
+      <guid isPermaLink="false">f2aca4be23b8b77d3132a838d0c9c4aa08b99a40:Tlumach</guid>
+      <pubDate>Thu, 03 Dec 2026 04:46:47 GMT</pubDate>
+      <category>번역 도구</category>
+      <description>Category: 번역 도구
+App: Tlumach
+Description: 키보드 중심의 메뉴바 번역 도구로, 어떤 앱에서든 선택한 텍스트를 Google, DeepL, Apple 온디바이스 엔진으로 번역.
+Open Source: https://github.com/jlab13/tlumach
+Commit: Add Tlumach (#5381)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40</description>
+      <content:encoded><![CDATA[Category: 번역 도구<br/>App: Tlumach<br/>Description: 키보드 중심의 메뉴바 번역 도구로, 어떤 앱에서든 선택한 텍스트를 Google, DeepL, Apple 온디바이스 엔진으로 번역.<br/>Open Source: https://github.com/jlab13/tlumach<br/>Commit: Add Tlumach (#5381)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40]]></content:encoded>
+    </item>
     <item>
       <title>C2D Terminal</title>
       <link>https://c2dterminal.com</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/qianyiai/KuroCat
 Commit: Add KuroCat to AI Tools (#5189)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7b8ee81ee50ffff4b8d376b4a143310a702ad9ed</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: KuroCat<br/>Description: Rust + Tauri v2 기반 무료 오픈소스 3D/2D 투명 데스크톱 타이핑 검은 고양이 및 AI 코딩 동반자. 비밀번호 자동 눈 감기, OBS 투명 소스, 내장 MCP 서버를 지원합니다.<br/>Website: https://kurocat.org/ko/<br/>Open Source: https://github.com/qianyiai/KuroCat<br/>Commit: Add KuroCat to AI Tools (#5189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7b8ee81ee50ffff4b8d376b4a143310a702ad9ed]]></content:encoded>
-    </item>
-    <item>
-      <title>Lun</title>
-      <link>https://lunbrowser.com/</link>
-      <guid isPermaLink="false">08e8967ace2dfbb39daf016707d23f6c72794a7a:Lun</guid>
-      <pubDate>Sun, 29 Nov 2026 01:50:07 GMT</pubDate>
-      <category>브라우저</category>
-      <description>Category: 브라우저
-App: Lun
-Description: 사이드바 탭, 스페이스, 분할 보기, Chrome 확장 프로그램, Arc 가져오기를 갖춘 작고 조용한 WebKit 브라우저.
-Website: https://lunbrowser.com/
-Open Source: https://github.com/petterblaasmo/lun
-Commit: Add Lun to Browsers (#5203)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08e8967ace2dfbb39daf016707d23f6c72794a7a</description>
-      <content:encoded><![CDATA[Category: 브라우저<br/>App: Lun<br/>Description: 사이드바 탭, 스페이스, 분할 보기, Chrome 확장 프로그램, Arc 가져오기를 갖춘 작고 조용한 WebKit 브라우저.<br/>Website: https://lunbrowser.com/<br/>Open Source: https://github.com/petterblaasmo/lun<br/>Commit: Add Lun to Browsers (#5203)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08e8967ace2dfbb39daf016707d23f6c72794a7a]]></content:encoded>
     </item>
   </channel>
 </rss>

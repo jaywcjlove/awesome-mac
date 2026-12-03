@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:23:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:46:47 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tlumach</title>
+      <link>https://github.com/jlab13/tlumach</link>
+      <guid isPermaLink="false">f2aca4be23b8b77d3132a838d0c9c4aa08b99a40:Tlumach</guid>
+      <pubDate>Thu, 03 Dec 2026 04:46:47 GMT</pubDate>
+      <category>Translation Tools</category>
+      <description>Category: Translation Tools
+App: Tlumach
+Description: Keyboard-first menu bar translator for selected text, with Google, DeepL and on-device Apple engines.
+Open Source: https://github.com/jlab13/tlumach
+Commit: Add Tlumach (#5381)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40</description>
+      <content:encoded><![CDATA[Category: Translation Tools<br/>App: Tlumach<br/>Description: Keyboard-first menu bar translator for selected text, with Google, DeepL and on-device Apple engines.<br/>Open Source: https://github.com/jlab13/tlumach<br/>Commit: Add Tlumach (#5381)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40]]></content:encoded>
+    </item>
     <item>
       <title>C2D Terminal</title>
       <link>https://c2dterminal.com</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/furqan4545/yummyorange
 Commit: Add YummyOrange to Menu Bar Tools (#5174)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: YummyOrange<br/>Description: Menu bar file wheel: drag files, tap Shift, Command or Option and drop them on a petal to convert, edit PDF text, compress, trim, or save videos from YouTube and Instagram links.<br/>Website: https://yummyorange.com<br/>Open Source: https://github.com/furqan4545/yummyorange<br/>Commit: Add YummyOrange to Menu Bar Tools (#5174)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c]]></content:encoded>
-    </item>
-    <item>
-      <title>Devtop</title>
-      <link>https://github.com/islandboymv/devtop</link>
-      <guid isPermaLink="false">8fc5fe33a6548deeafc3251109dc4f7e7c02e7cc:Devtop</guid>
-      <pubDate>Sun, 29 Nov 2026 03:08:37 GMT</pubDate>
-      <category>Developer Tools / Developer Utilities</category>
-      <description>Category: Developer Tools / Developer Utilities
-App: Devtop
-Description: Process and port monitor for developers that shows every dev server, port, project, container and database, and lets you start or stop them.
-Open Source: https://github.com/islandboymv/devtop
-Commit: Add Devtop to Developer Utilities (#5192)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fc5fe33a6548deeafc3251109dc4f7e7c02e7cc</description>
-      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: Devtop<br/>Description: Process and port monitor for developers that shows every dev server, port, project, container and database, and lets you start or stop them.<br/>Open Source: https://github.com/islandboymv/devtop<br/>Commit: Add Devtop to Developer Utilities (#5192)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fc5fe33a6548deeafc3251109dc4f7e7c02e7cc]]></content:encoded>
     </item>
   </channel>
 </rss>
