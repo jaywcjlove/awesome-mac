@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:14:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:11:14 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Zigzag</title>
+      <link>https://zigzagbrowser.com/</link>
+      <guid isPermaLink="false">ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f:Zigzag</guid>
+      <pubDate>Thu, 03 Dec 2026 11:11:14 GMT</pubDate>
+      <category>Navegadores</category>
+      <description>Category: Navegadores
+App: Zigzag
+Description: Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox.
+Website: https://zigzagbrowser.com/
+Open Source: https://github.com/ZigaoWang/zigzag
+Commit: Add Zigzag to Browsers (#5389)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f</description>
+      <content:encoded><![CDATA[Category: Navegadores<br/>App: Zigzag<br/>Description: Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox.<br/>Website: https://zigzagbrowser.com/<br/>Open Source: https://github.com/ZigaoWang/zigzag<br/>Commit: Add Zigzag to Browsers (#5389)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f]]></content:encoded>
+    </item>
     <item>
       <title>Helmr</title>
       <link>https://neelrocketbots.github.io/helmr/</link>
@@ -720,21 +735,6 @@ Open Source: https://github.com/ahmetcankacar54/relay
 Commit: Add Relay to AI Tools (#4917)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d7a0bfd07b36d5c42668e73157cd63964d5138d8</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Relay<br/>Description: Alterne o app do Claude entre contas, mantenha o histórico do Claude Code em todas elas e veja os limites de 5 horas e semanais de cada conta.<br/>Open Source: https://github.com/ahmetcankacar54/relay<br/>Commit: Add Relay to AI Tools (#4917)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d7a0bfd07b36d5c42668e73157cd63964d5138d8]]></content:encoded>
-    </item>
-    <item>
-      <title>Hop</title>
-      <link>https://sercanatalik.github.io/hop-remote-launcher/</link>
-      <guid isPermaLink="false">cfc84c253e001e1da51760b12e22c882e347422b:Hop</guid>
-      <pubDate>Mon, 23 Nov 2026 06:36:46 GMT</pubDate>
-      <category>Software de Login Remoto</category>
-      <description>Category: Software de Login Remoto
-App: Hop
-Description: Iniciador da barra de menus para Macs remotos, descoberta de Tailscale, Compartilhamento de Tela e SSH.
-Website: https://sercanatalik.github.io/hop-remote-launcher/
-Open Source: https://github.com/sercanatalik/hop-remote-launcher
-Commit: Add Hop to Remote Login Software (#4915)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cfc84c253e001e1da51760b12e22c882e347422b</description>
-      <content:encoded><![CDATA[Category: Software de Login Remoto<br/>App: Hop<br/>Description: Iniciador da barra de menus para Macs remotos, descoberta de Tailscale, Compartilhamento de Tela e SSH.<br/>Website: https://sercanatalik.github.io/hop-remote-launcher/<br/>Open Source: https://github.com/sercanatalik/hop-remote-launcher<br/>Commit: Add Hop to Remote Login Software (#4915)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cfc84c253e001e1da51760b12e22c882e347422b]]></content:encoded>
     </item>
   </channel>
 </rss>
