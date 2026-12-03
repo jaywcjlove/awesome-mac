@@ -490,6 +490,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Gas Mask](https://github.com/2ndalpha/gasmask) - Simple hosts file manager for Mac OS X. [![][OSS] ![][FREE]](https://github.com/2ndalpha/gasmask)
 * [Gemini](https://macpaw.com/gemini) - Intelligent duplicate file finder.
 * [GraphCode](https://graphcode.app) - Runs coding-agent sessions as a graph, where each node is a live terminal you can attach to mid-run and each edge a hand-off that fires unattended. Claude Code, Copilot CLI, Codex. ![][FREE]
+* [Helmr](https://neelrocketbots.github.io/helmr/) - Open-source menu bar app that sets up, supervises, and repairs GitHub Actions self-hosted runners for your private repositories. [![][OSS]](https://github.com/neelrocketbots/helmr) ![][FREE] ![][NAT]
 * [Hex Fiend](https://ridiculousfish.com/hexfiend/) - Fast and clever open source hex editor. [![][OSS]](https://github.com/ridiculousfish/HexFiend/) ![][FREE] [![][APP]](https://apps.apple.com/app/hex-fiend/id1342896380?platform=mac)
 * [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - System preference pane to manage your hosts file. [![][OSS] ![][FREE]](https://github.com/specialunderwear/Hosts.prefpane)
 * [Icon Preview](https://sindresorhus.com/icon-preview) - Preview your app icon and menu bar icon. ![][FREE] [![][APP]](https://apps.apple.com/app/id6480373509?platform=mac)
