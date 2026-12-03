@@ -692,6 +692,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [alacritty](https://github.com/jwilm/alacritty) - Emulador de terminal multiplataforma e acelerado por GPU. [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - Emulador de terminal nativo para IA, com perfis de múltiplos provedores e entrada por voz. [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
+* [C2D Terminal](https://c2dterminal.com) - Espaço de trabalho nativo do macOS onde o Claude Code roda em terminais reais, ao lado de um editor, um explorador de arquivos e um painel Git. [![][OSS]](https://github.com/cemozbeyy/c2d-terminal) ![][FREE] ![][NAT]
 * [Calyx](https://github.com/yuuichieguchi/Calyx) - Terminal nativo do macOS para executar e supervisionar agentes de programação em paralelo. [![][OSS]](https://github.com/yuuichieguchi/Calyx) ![][FREE]
 * [ClaudeTTY](https://github.com/aqilc/ClaudeTTY) - Terminal nativo do macOS para executar muito Claude Code ao mesmo tempo, em que cada aba continua rodando depois que o app é fechado. [![][OSS]](https://github.com/aqilc/ClaudeTTY) ![][FREE]
 * [Command Book](https://commandbookapp.com) - Um companheiro de terminal para comandos de terminal de longa duração (freemium)
