@@ -976,6 +976,7 @@ Awesome Mac
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - 複数のデータベースを、読み取り専用保護と監査を備えた単一のアクセスポイントに集約し、AIエージェントに提供するオープンソースのデスクトップ向けデータベースMCPゲートウェイ。 [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - DeepSeek Harnessを基盤とし、Webサイト上のタスク向けにWebMCPツールを作成・再利用できるデスクトップAIワークスペース。 [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
 * [Enconvo](https://www.enconvo.com/ja) - 画面を理解し、さまざまなアプリで作業をこなすAIエージェント。
+* [Even](https://even.dev) - Claude Code、Codex、opencode、Grokを実際のターミナルペインで実行し、エージェントごとに独立したGit worktreeを使い、エージェントがMCP経由で操作できるブラウザを内蔵したデスクトップワークスペース。 ![][FREE]
 * [Fazm](https://fazm.ai) - アプリ、ファイル、ワークフローを音声で操作できるオープンソースのAIエージェント。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
 * [Flock](https://github.com/Divagation/flock) - 1つのワークスペースで複数のClaude Codeとシェルセッションを並列実行できるターミナルマルチプレクサ。 [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - 各種アプリでモデルとコンテキストを使えるAIアシスタント。
