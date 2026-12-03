@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:29:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:54:44 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Keyly</title>
+      <link>https://keyly-docs.com</link>
+      <guid isPermaLink="false">c0c1bc772890d50f3d2ffd4ef495078aeafefe06:Keyly</guid>
+      <pubDate>Thu, 03 Dec 2026 11:54:44 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: Keyly
+Description: 双击 Caps Lock 即可查看当前应用的全部键盘快捷键，直接从菜单栏读取。
+Website: https://keyly-docs.com
+Open Source: https://github.com/hoaiphongdev/keyly
+Commit: Add Keyly to Utilities &gt; Productivity (#5404)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Keyly<br/>Description: 双击 Caps Lock 即可查看当前应用的全部键盘快捷键，直接从菜单栏读取。<br/>Website: https://keyly-docs.com<br/>Open Source: https://github.com/hoaiphongdev/keyly<br/>Commit: Add Keyly to Utilities &gt; Productivity (#5404)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06]]></content:encoded>
+    </item>
     <item>
       <title>RemoveMacAI</title>
       <link>https://github.com/omlahore/RemoveMacAI</link>
@@ -723,21 +738,6 @@ Website: https://hollowbit.dev/pause-anything/
 Commit: Add Pause Anything (#5212)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2234bb57af5f11a2d7d482f25e19ee2aaa54cc7c</description>
       <content:encoded><![CDATA[Category: 游戏软件<br/>App: Pause Anything<br/>Description: 轻按一个键即可暂停任何游戏，包括过场动画和通过 Wine 运行的 Windows 游戏。窗口会结冰，恢复时冰面碎裂。<br/>Website: https://hollowbit.dev/pause-anything/<br/>Commit: Add Pause Anything (#5212)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2234bb57af5f11a2d7d482f25e19ee2aaa54cc7c]]></content:encoded>
-    </item>
-    <item>
-      <title>Trek</title>
-      <link>https://trekdesktop.com</link>
-      <guid isPermaLink="false">814c9ae2e15eb9144b3aed5dbf296c3aea0bde79:Trek</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <category>开发者工具 / 编辑器</category>
-      <description>Category: 开发者工具 / 编辑器
-App: Trek
-Description: 开源原生应用，在同一个收件箱中运行编程代理（Claude Code、Codex、OpenCode、Cursor、Copilot）以及 API 和本地模型，可查看或撤销每一轮的改动。
-Website: https://trekdesktop.com
-Open Source: https://github.com/dokyit/Trek
-Commit: Add Trek to IDEs (#5201)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/814c9ae2e15eb9144b3aed5dbf296c3aea0bde79</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 编辑器<br/>App: Trek<br/>Description: 开源原生应用，在同一个收件箱中运行编程代理（Claude Code、Codex、OpenCode、Cursor、Copilot）以及 API 和本地模型，可查看或撤销每一轮的改动。<br/>Website: https://trekdesktop.com<br/>Open Source: https://github.com/dokyit/Trek<br/>Commit: Add Trek to IDEs (#5201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/814c9ae2e15eb9144b3aed5dbf296c3aea0bde79]]></content:encoded>
     </item>
   </channel>
 </rss>
