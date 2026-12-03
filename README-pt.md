@@ -472,6 +472,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Gas Mask](https://github.com/2ndalpha/gasmask) - Gerenciador simples de arquivo hosts para Mac OS X. [![][OSS] ![][FREE]](https://github.com/2ndalpha/gasmask)
 * [Gemini](https://macpaw.com/gemini) - Localizador inteligente de arquivos duplicados.
 * [GraphCode](https://graphcode.app) - Executa sessões de agentes de programação como um grafo, em que cada nó é um terminal ativo ao qual você pode se conectar durante a execução e cada aresta é uma transferência que acontece sem supervisão. Claude Code, Copilot CLI, Codex. ![][FREE]
+* [Helmr](https://neelrocketbots.github.io/helmr/) - App de barra de menus de código aberto que configura, supervisiona e repara runners auto-hospedados do GitHub Actions para seus repositórios privados. [![][OSS]](https://github.com/neelrocketbots/helmr) ![][FREE] ![][NAT]
 * [Hex Fiend](https://ridiculousfish.com/hexfiend/) - Editor hexadecimal de código aberto, rápido e inteligente. [![][OSS]](https://github.com/ridiculousfish/HexFiend/) ![][FREE] [![][APP]](https://apps.apple.com/app/hex-fiend/id1342896380?platform=mac)
 * [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - Painel de preferências do Sistema para gerenciar seu arquivo hosts. [![][OSS] ![][FREE]](https://github.com/specialunderwear/Hosts.prefpane)
 * [Icon Preview](https://sindresorhus.com/icon-preview) - Visualize o ícone do seu app e o ícone da barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id6480373509?platform=mac)
