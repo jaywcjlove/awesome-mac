@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:03:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:11:43 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Veil</title>
+      <link>https://yorben.me/veil/</link>
+      <guid isPermaLink="false">f04f67330bc7a9b0e37e2beb34edec7e3bae6112:Veil</guid>
+      <pubDate>Thu, 03 Dec 2026 03:11:43 GMT</pubDate>
+      <category>其它实用工具 / 效率工具</category>
+      <description>Category: 其它实用工具 / 效率工具
+App: Veil
+Description: 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。
+Website: https://yorben.me/veil/
+Open Source: https://github.com/Yvsleyen00941/Veil
+Commit: Add Veil to Productivity (#5376)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: Veil<br/>Description: 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。<br/>Website: https://yorben.me/veil/<br/>Open Source: https://github.com/Yvsleyen00941/Veil<br/>Commit: Add Veil to Productivity (#5376)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112]]></content:encoded>
+    </item>
     <item>
       <title>Cublet</title>
       <link>https://cublet.cc/zh/</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/depthsky2016/filewise
 Commit: Add Filewise to Finder Tools (#5163)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/12b01f56c70d7c8dd342dce8170415f2b8340fad</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / Finder<br/>App: Filewise<br/>Description: 在本机读文件内容并给出新文件名和归类建议的文件管理器，先出对照表确认后才改，可撤销。<br/>Website: https://filewise.gatheon.com<br/>Open Source: https://github.com/depthsky2016/filewise<br/>Commit: Add Filewise to Finder Tools (#5163)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/12b01f56c70d7c8dd342dce8170415f2b8340fad]]></content:encoded>
-    </item>
-    <item>
-      <title>KuroCat</title>
-      <link>https://kurocat.org/</link>
-      <guid isPermaLink="false">7b8ee81ee50ffff4b8d376b4a143310a702ad9ed:KuroCat</guid>
-      <pubDate>Sun, 29 Nov 2026 02:19:22 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: KuroCat
-Description: 免费开源的 3D/2D 透明置顶桌面打字小黑猫与 AI 编程伴侣，基于 Rust + Tauri v2 构建，支持密码框自动闭眼、OBS 透明源与内置 MCP 定制宠物。
-Website: https://kurocat.org/
-Open Source: https://github.com/qianyiai/KuroCat
-Commit: Add KuroCat to AI Tools (#5189)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7b8ee81ee50ffff4b8d376b4a143310a702ad9ed</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: KuroCat<br/>Description: 免费开源的 3D/2D 透明置顶桌面打字小黑猫与 AI 编程伴侣，基于 Rust + Tauri v2 构建，支持密码框自动闭眼、OBS 透明源与内置 MCP 定制宠物。<br/>Website: https://kurocat.org/<br/>Open Source: https://github.com/qianyiai/KuroCat<br/>Commit: Add KuroCat to AI Tools (#5189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7b8ee81ee50ffff4b8d376b4a143310a702ad9ed]]></content:encoded>
     </item>
   </channel>
 </rss>
