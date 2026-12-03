@@ -1310,6 +1310,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Yalqen](https://yalqen.com/) - Navegador Chromium de código aberto para desenvolvedores, com abas verticais, barra de comandos priorizando o teclado, ferramentas de desenvolvedor integradas e bloqueio de anúncios e rastreadores. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Yandex](https://browser.yandex.com/) - O navegador rápido e seguro da Yandex para computadores. ![][FREE]
 * [Zen](https://zen-browser.app/) - Um navegador lindamente projetado, focado em privacidade e com muitos recursos ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
+* [Zigzag](https://zigzagbrowser.com/) - Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
 
 ## Ferramentas de Tradução
 
