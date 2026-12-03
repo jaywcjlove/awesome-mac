@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:05:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:26:38 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CodePad</title>
+      <link>https://github.com/Himanshu8881212/codepad</link>
+      <guid isPermaLink="false">396204ff78e2a0c59fae1beb83184854879dfb13:CodePad</guid>
+      <pubDate>Thu, 03 Dec 2026 17:26:38 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: CodePad
+Description: 开源菜单栏应用，用 Xbox 或 PlayStation 手柄操控 Claude Code、Codex、OpenCode 和 Pi，语音转文字在本地完成。
+Open Source: https://github.com/Himanshu8881212/codepad
+Commit: Add CodePad to AI Tools (#5405)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/396204ff78e2a0c59fae1beb83184854879dfb13</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: CodePad<br/>Description: 开源菜单栏应用，用 Xbox 或 PlayStation 手柄操控 Claude Code、Codex、OpenCode 和 Pi，语音转文字在本地完成。<br/>Open Source: https://github.com/Himanshu8881212/codepad<br/>Commit: Add CodePad to AI Tools (#5405)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/396204ff78e2a0c59fae1beb83184854879dfb13]]></content:encoded>
+    </item>
     <item>
       <title>Even</title>
       <link>https://even.dev</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/stepn1k/CapyBar
 Commit: Add CapyBar to Menu Bar Tools (#5219)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e2a8e63050c7c1ab0512123745619a90559628f1</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: CapyBar<br/>Description: 适用于 macOS 27 的菜单栏管理工具，把图标（包括被刘海挡住的图标）收进点击水豚图标打开的面板。<br/>Open Source: https://github.com/stepn1k/CapyBar<br/>Commit: Add CapyBar to Menu Bar Tools (#5219)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e2a8e63050c7c1ab0512123745619a90559628f1]]></content:encoded>
-    </item>
-    <item>
-      <title>AFFiNE</title>
-      <link>https://affine.pro/</link>
-      <guid isPermaLink="false">c3eaf8cb0405b5ca45992d91bdaafe50b1b35013:AFFiNE</guid>
-      <pubDate>Sun, 29 Nov 2026 10:31:01 GMT</pubDate>
-      <category>阅读与写作工具 / 笔记</category>
-      <description>Category: 阅读与写作工具 / 笔记
-App: AFFiNE
-Description: 面向专业人士的下一代协作知识库，融合文档、白板和数据库，本地优先、开源且可免费使用。
-Website: https://affine.pro/
-Open Source: https://github.com/toeverything/AFFiNE
-Commit: Add AFFiNE to the Chinese 笔记 section (#5218)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c3eaf8cb0405b5ca45992d91bdaafe50b1b35013</description>
-      <content:encoded><![CDATA[Category: 阅读与写作工具 / 笔记<br/>App: AFFiNE<br/>Description: 面向专业人士的下一代协作知识库，融合文档、白板和数据库，本地优先、开源且可免费使用。<br/>Website: https://affine.pro/<br/>Open Source: https://github.com/toeverything/AFFiNE<br/>Commit: Add AFFiNE to the Chinese 笔记 section (#5218)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c3eaf8cb0405b5ca45992d91bdaafe50b1b35013]]></content:encoded>
     </item>
   </channel>
 </rss>
