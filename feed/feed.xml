@@ -5,9 +5,38 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:59:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:03:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Cublet</title>
+      <link>https://cublet.cc/</link>
+      <guid isPermaLink="false">f620203a06178342f4234ac8c6b68390d6a84855:Cublet</guid>
+      <pubDate>Thu, 03 Dec 2026 03:03:11 GMT</pubDate>
+      <category>Utilities / Cleanup and Uninstall</category>
+      <description>Category: Utilities / Cleanup and Uninstall
+App: Cublet
+Description: Open-source macOS disk space analyzer with proportional treemap, scan-to-scan Growth diffs, and a local stdio MCP server for authorized Rust/Go build cache cleanup.
+Website: https://cublet.cc/
+Open Source: https://github.com/Undertone0809/Cublet
+Commit: Add Cublet to Cleanup and Uninstall (#5375)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f620203a06178342f4234ac8c6b68390d6a84855</description>
+      <content:encoded><![CDATA[Category: Utilities / Cleanup and Uninstall<br/>App: Cublet<br/>Description: Open-source macOS disk space analyzer with proportional treemap, scan-to-scan Growth diffs, and a local stdio MCP server for authorized Rust/Go build cache cleanup.<br/>Website: https://cublet.cc/<br/>Open Source: https://github.com/Undertone0809/Cublet<br/>Commit: Add Cublet to Cleanup and Uninstall (#5375)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f620203a06178342f4234ac8c6b68390d6a84855]]></content:encoded>
+    </item>
+    <item>
+      <title>Sayglyph</title>
+      <link>https://github.com/DamienDrash/sayglyph</link>
+      <guid isPermaLink="false">8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a:Sayglyph</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:44 GMT</pubDate>
+      <category>Voice-to-Text</category>
+      <description>Category: Voice-to-Text
+App: Sayglyph
+Description: Free push-to-talk dictation in 99 languages: Whisper and a local LLM remove fillers and self-corrections in the tone of the app you are in, nothing leaves your Mac; with CLI and MCP server.
+Open Source: https://github.com/DamienDrash/sayglyph
+Commit: Add Sayglyph to Voice-to-Text (#5371)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a</description>
+      <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: Sayglyph<br/>Description: Free push-to-talk dictation in 99 languages: Whisper and a local LLM remove fillers and self-corrections in the tone of the app you are in, nothing leaves your Mac; with CLI and MCP server.<br/>Open Source: https://github.com/DamienDrash/sayglyph<br/>Commit: Add Sayglyph to Voice-to-Text (#5371)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a]]></content:encoded>
+    </item>
     <item>
       <title>Tarn</title>
       <link>https://tarnbrowser.com/</link>
@@ -707,36 +736,6 @@ Open Source: https://github.com/petterblaasmo/lun
 Commit: Add Lun to Browsers (#5203)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08e8967ace2dfbb39daf016707d23f6c72794a7a</description>
       <content:encoded><![CDATA[Category: Browsers<br/>App: Lun<br/>Description: Small, quiet WebKit browser with tabs down the side, spaces, Split View, Chrome extensions and Arc import.<br/>Website: https://lunbrowser.com/<br/>Open Source: https://github.com/petterblaasmo/lun<br/>Commit: Add Lun to Browsers (#5203)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08e8967ace2dfbb39daf016707d23f6c72794a7a]]></content:encoded>
-    </item>
-    <item>
-      <title>Shotbox</title>
-      <link>https://box.gatheon.com</link>
-      <guid isPermaLink="false">56a9c12f59f14a549257aa36b29fe84e6fb8d8c1:Shotbox</guid>
-      <pubDate>Sat, 28 Nov 2026 06:53:21 GMT</pubDate>
-      <category>Design and Product / Screenshot Tools</category>
-      <description>Category: Design and Product / Screenshot Tools
-App: Shotbox
-Description: Menu bar screenshot tool that reads the text in every capture on-device, titles it automatically and lets you find it later by any word in the image; includes scrolling capture.
-Website: https://box.gatheon.com
-Open Source: https://github.com/depthsky2016/shotbox
-Commit: Add Shotbox to Screenshot Tools (#5164)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/56a9c12f59f14a549257aa36b29fe84e6fb8d8c1</description>
-      <content:encoded><![CDATA[Category: Design and Product / Screenshot Tools<br/>App: Shotbox<br/>Description: Menu bar screenshot tool that reads the text in every capture on-device, titles it automatically and lets you find it later by any word in the image; includes scrolling capture.<br/>Website: https://box.gatheon.com<br/>Open Source: https://github.com/depthsky2016/shotbox<br/>Commit: Add Shotbox to Screenshot Tools (#5164)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/56a9c12f59f14a549257aa36b29fe84e6fb8d8c1]]></content:encoded>
-    </item>
-    <item>
-      <title>Rakazo</title>
-      <link>https://rakazo.com</link>
-      <guid isPermaLink="false">75577ab17c42cdfd02b5136b8bff6fd94fb19710:Rakazo</guid>
-      <pubDate>Sat, 28 Nov 2026 03:40:11 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Rakazo
-Description: Open-source app for running self-hosted AI agents with their own computers, memory, and scheduled tasks.
-Website: https://rakazo.com
-Open Source: https://github.com/elie222/rakazo
-Commit: Add Rakazo to the AI tools list (#5147)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75577ab17c42cdfd02b5136b8bff6fd94fb19710</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Rakazo<br/>Description: Open-source app for running self-hosted AI agents with their own computers, memory, and scheduled tasks.<br/>Website: https://rakazo.com<br/>Open Source: https://github.com/elie222/rakazo<br/>Commit: Add Rakazo to the AI tools list (#5147)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75577ab17c42cdfd02b5136b8bff6fd94fb19710]]></content:encoded>
     </item>
   </channel>
 </rss>
