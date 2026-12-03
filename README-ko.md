@@ -556,6 +556,7 @@ Awesome Mac
 
 ### 버전 관리
 
+* [Branchline](https://vladboyarinov1.github.io/branchline/) - 파일 변경 사항을 검토하고 푸시할 커밋을 미리 볼 수 있는 네이티브 Git 클라이언트. [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 강력한 버전 관리 도구.
 * [Fork](https://git-fork.com/) - 빠르고 친절한 Git 클라이언트.
 * [GitButler](https://gitbutler.com/) - 병렬 및 스택 브랜치 관리. [![][OSS]](https://github.com/gitbutlerapp/gitbutler) ![][FREE]
