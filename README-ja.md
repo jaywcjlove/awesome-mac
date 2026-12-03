@@ -412,6 +412,7 @@ Awesome Mac
 * [Cate](https://cate.cero-ai.com) - 無限ズームキャンバス上のオープンソース IDE。エディタ、ターミナル、ブラウザ、AI エージェントのパネルを空間的に配置できます。 [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
 * [CodeRunner](https://coderunnerapp.com) - 軽量のマルチ言語対応プログラミングテキストエディタ兼IDE。
 * [Coincide](https://coincide.dev) - コーディングエージェント（Claude Code、Codex、Cursor、Grok Build、OpenCode、Antigravity）のためのオープンソースのネイティブワークスペース。スレッドの途中でエージェントを切り替えられる。 [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
+* [CresoEdit](https://github.com/cresohq/cresoedit) - Rust 製の GPU 描画によるネイティブコードエディタで、Git、ターミナル、コーディングエージェントとのチャットを内蔵。 [![][OSS]](https://github.com/cresohq/cresoedit) ![][FREE] ![][NAT]
 * [Deco IDE](https://www.decoide.org) - React Nativeアプリ構築に最適なIDE。 [![][OSS]](https://github.com/decosoftware/deco-ide) ![][FREE]
 * [Eclipse](https://www.eclipse.org) - 多言語のプラグインサポートを備えたJava用の人気オープンソースIDE。 ![OSS][OSS Icon] ![][FREE]
 * [Espresso](http://espressoapp.com/) - Mac用Webエディタが復活。洗練された革新的で高速なWebサイトを作る人のために。
@@ -434,6 +435,7 @@ Awesome Mac
 * [Haskell for Mac](http://haskellformac.com) - Haskellのためのモダンな開発環境。 [![][APP]](https://apps.apple.com/app/haskell-development-platform/id841285201?platform=mac)
 * [NetBeans IDE](https://netbeans.org/) - Javaおよびその他の言語のための無料オープンソースIDE。 [![OSS][OSS Icon]](https://github.com/apache/netbeans) ![][FREE]
 * [Nova](https://nova.app/) - [Panic](https://panic.com/)製の美しく、高速で、柔軟なMacコードエディタ。
+* [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 既存のCLIサブスクリプションのまま、Claude Code、Codex、Geminiが1つのルームで相互レビューとgit管理のMarkdown共有メモリを行える、ローカルファーストのオープンソースワークスペース。 [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 複数のAIコーディングエージェントをそれぞれ独立したgitワークツリーで並列実行できるオープンソースIDE。 [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Sikemux](https://sikemux.com) - 各チャットの横にターミナル、Git、エディタ、ブラウザタブを備えた、コーディングエージェント（Claude Code、Codex、OpenCode、Pi）のためのオープンソースのネイティブワークスペース。 [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - コーディングエージェント（Claude Code、Codex、OpenCode、Cursor）のためのオープンソースのデスクトップアプリ。複数のエージェントが1つのスレッドを共有でき、スレッドごとに独立したgitワークツリーを使える。 [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
@@ -477,6 +479,7 @@ Awesome Mac
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Android エミュレーターと端末、iOS シミュレーターと iPhone を並べてミラーリング・操作・テストできるツール。 [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
 * [Devtop](https://github.com/islandboymv/devtop) - 開発者向けのプロセス・ポートモニター。開発サーバー、ポート、プロジェクト、コンテナ、データベースを一覧表示し、起動や停止ができます。 [![][OSS]](https://github.com/islandboymv/devtop) ![][FREE] ![][NAT]
 * [DiffMerge](http://sourcegear.com/diffmerge/) - ファイルの視覚的な比較とマージを行うアプリケーション。 ![][FREE]
+* [EasyAlias](https://easyalias.org) - スケジュール実行とグローバルホットキーに対応した、シェルエイリアスと複数ステップのターミナル自動化を管理するオープンソースツール。 [![][OSS]](https://github.com/hannesgnann-hub/easyalias) ![][FREE] [![][APP]](https://apps.apple.com/app/easyalias/id6794944241)
 * [Eleven](https://github.com/Zfinix/eleven) - AI エージェントがバイナリ、Android アプリ、GPU カーネルを読み取り、リネームし、パッチを当てるオープンソースのリバースエンジニアリングアプリ。 [![][OSS]](https://github.com/Zfinix/eleven) ![][FREE]
 * [EnvPane](https://github.com/hschmidt/EnvPane) - 環境変数用のOS Xプリファレンスペイン。 [![][OSS] ![][FREE]](https://github.com/hschmidt/EnvPane)
 * [FinderGo](https://github.com/onmyway133/FinderGo) - Finderからターミナルを素早く開く。 [![][FREE] ![][OSS]](https://github.com/onmyway133/FinderGo)
@@ -713,6 +716,7 @@ Awesome Mac
 
 * [alacritty](https://github.com/jwilm/alacritty) - クロスプラットフォームでGPUアクセラレーションに対応したターミナルエミュレーター。 [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - 複数プロバイダープロファイルと音声入力に対応したAIネイティブのターミナルエミュレーター。 [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
+* [C2D Terminal](https://c2dterminal.com) - Claude Code を本物のターミナルで実行し、エディタ、ファイルエクスプローラー、Git パネルを並べて使えるネイティブ macOS ワークスペース。 [![][OSS]](https://github.com/cemozbeyy/c2d-terminal) ![][FREE] ![][NAT]
 * [Calyx](https://github.com/yuuichieguchi/Calyx) - コーディングエージェントを並列に実行・管理するためのネイティブ macOS ターミナル。 [![][OSS]](https://github.com/yuuichieguchi/Calyx) ![][FREE]
 * [ClaudeTTY](https://github.com/aqilc/ClaudeTTY) - アプリを終了しても各タブが動き続ける、大量の Claude Code を同時に実行するためのネイティブ macOS ターミナル。 [![][OSS]](https://github.com/aqilc/ClaudeTTY) ![][FREE]
 * [Command Book](https://commandbookapp.com) - 長時間実行されるターミナルコマンド用のターミナルコンパニオン（フリーミアム）。
@@ -841,6 +845,7 @@ Awesome Mac
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 風のスクリーンショットツール。⌘C でクリップボードへ直接コピー、キャプチャ後の自動タスク、前回の範囲の再キャプチャ、スクロールキャプチャに対応。 [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - テーパー矢印、ぼかし、モザイクに対応し、完全オフラインで動作する Skitch 風のスクリーンショット注釈ツール。 [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
 * [Skitch](https://evernote.com/skitch/) - 強力な注釈機能を備えたスクリーンキャプチャアプリケーション。 ![][FREE]
+* [SnapApp](https://snapapp.im/) - Windows の Snipping Tool のように使える無料の切り取りツールで、切り取った画像をそのままエディタで矢印、図形、テキスト、ハイライトで注釈できます（ぼかし、墨消し、OCR は Pro）。 [![App Store][app-store Icon]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![Native App][Native Icon]
 * [SnapCapture](https://rovellum.com/) - スクロール撮影、レイヤー注釈、オンデバイス OCR による Excel 書き出し、画面収録に対応したネイティブ macOS スクリーンショットアプリ（14 日間試用）。 ![][NAT]
 * [Snappy](https://beqaabu.github.io/Snappy/) - 選択範囲の調整、ウィンドウ・全画面キャプチャ、注釈、ぼかし、テキストのコピーに対応した Ubuntu 風のオープンソーススクリーンショットツール。 [![][OSS]](https://github.com/beqaabu/Snappy) ![][FREE]
 * [Snapzy](https://snapzy.app/) - スクリーンショット、画面録画、注釈、動画編集に対応した無料のオープンソースmacOSネイティブアプリ。 [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
@@ -1316,6 +1321,7 @@ Awesome Mac
 * [Point](https://point-site-opal.vercel.app) - 話しながら画面の一部を丸で囲むと、音声の文字起こしと注釈付きスクリーンショットを Claude Code、Cursor、任意のチャットに送れるオープンソースのプッシュ・トゥ・トーク音声入力アプリ。音声認識はオンデバイス。 [![][OSS]](https://github.com/sksareen/point) ![][FREE] ![][NAT]
 * [Presspeech](https://github.com/rcourtman/presspeech) - Parakeet TDT v3（CoreML/ANE）を使用した、Apple Silicon Mac 用のネイティブなプッシュ・トゥ・トーク対応ローカル音声入力アプリ。 [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - Parakeet または Whisper であらゆるアプリに文字入力できるオープンソースのオンデバイス音声入力アプリで、話者を区別した会議メモと要約にも対応。 [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
+* [Sayglyph](https://github.com/DamienDrash/sayglyph) - 99言語に対応した無料のプッシュトゥトーク音声入力。Whisperとローカル LLM が、使用中のアプリに合った文体でフィラーや言い直しを取り除き、データは Mac から出ません。CLI と MCP サーバー付き。 [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
 * [Spokenly](https://spokenly.app/) - 100以上の言語、オフラインモード、AI搭載のフォーマットを備えた音声テキスト変換。
 * [Tambourine](https://tambourinevoice.com/) - あらゆるアプリで動作するオープンソースのカスタマイズ可能なAI音声ディクテーション。 [![][OSS]](https://github.com/kstonekuan/tambourine-voice/) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - Neural EngineでNVIDIA Parakeetモデルを動かし、あらゆるアプリのカーソル位置に入力する、オープンソースのオンデバイス音声入力ツール。 [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
@@ -1356,6 +1362,7 @@ Awesome Mac
 * [Safari](https://www.apple.com/safari/) - Mac用のネイティブブラウザ。 ![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)
 * [Stedding](https://stedding.dev/) - Chromiumベースのオープンソース Arc スタイルブラウザ。Spaces、垂直タブ、固定フォルダ、コマンドバー、Arc からのインポートに対応。 [![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 文脈を理解し、Webページとの対話やタスク自動化ができるAIネイティブブラウザ。 ![][FREE]
+* [Tarn](https://tarnbrowser.com/) - 垂直タブ、プロファイルごとのスペース、スプリットビュー、広告とトラッカーの内蔵ブロックを備えたオープンソースブラウザ。システムのWebKitを使い、タブごとにChromiumも選べる。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [Tor Browser](https://www.torproject.org/projects/torbrowser.html) - 匿名ブラウジング向けのプライバシーブラウザ。 [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/tor-browser/)
 * [Mullvad Browser](https://mullvad.net/en/download/browser/) - フィンガープリント対策に重点を置いたプライバシーブラウザ。 [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/mullvad-browser/)
 * [Web](https://github.com/nuance-dev/Web) - SwiftUIで構築されたmacOS用のミニマルAIブラウザ。 [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
@@ -1699,6 +1706,7 @@ Awesome Mac
 * [Purge](https://github.com/jithin-sabu/purge-app) - ファイルを削除せずゴミ箱に移動する、固定許可リストとテレメトリーなしのオープンソースキャッシュクリーナー。 [![][OSS]](https://github.com/jithin-sabu/purge-app) ![][FREE]
 * [Qingo](https://github.com/chenmozhe008/qingo) - CapCut、DaVinci Resolve、Adobe 製品、Cursor、Claude Code など 60 以上の動画・デザイン・AI ツールのキャッシュを識別し、自動で再生成されるものだけをゴミ箱へ移して取り消し可能にするクリーナー。プロジェクトや会話には触れない（UI は中国語）。 [![][OSS]](https://github.com/chenmozhe008/qingo) ![][FREE] ![][NAT]
 * [RefreshYourMac](https://refreshyourmac.com/) - すべてのカテゴリーを「安全に削除可能」「要確認」「バックアップへ移動」「保護」で評価し、削除する前に残存元のアプリを表示する Mac クリーナー。 ![][NAT]
+* [Sectr](https://sectr.one/) - クリックで掘り下げられるサンバーストマップ、週ごとの増加の追跡、削除前に確認できる開発・AI の残りファイル向けクリーナーを備えた、ソース公開のディスク容量アナライザー。 [![][OSS]](https://github.com/OlixIgnacious/sectr) ![][FREE] ![][NAT]
 * [ShinyMac](https://github.com/pballada/shinyMac) - ワンスキャンの Smart Care、残りファイルも見つけるアプリアンインストーラー、Xcode クリーンアップ、Space Lens ディスクマップ、隠し設定を備えたオープンソースの SwiftUI 製 Mac クリーナー。 [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - ディスクをズームで掘り下げられる入れ子のツリーマップとして描くディスク使用量アナライザー。スキャン中もリアルタイムに表示されます。 [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 無料オープンソースのディスク使用量アナライザー。サンバーストとツリーマップでディスクやクラウドストレージを可視化。 [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
@@ -1891,6 +1899,7 @@ Awesome Mac
 * [TripleClick](https://github.com/wilu222/tripleclick) - トラックパッドの3本指クリックを中クリックに変換し、中ボタンドラッグにも対応するオープンソースのメニューバーツール。 [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
 * [Ukelele](http://scripts.sil.org/ukelele) - Unicodeキーボードレイアウトエディター。
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Google、iCloud、Outlook、Apple リマインダー、Canvas などの LMS の締め切り、Todoist、Asana、Trello をまとめて表示し、メニューバーから素早く追加できるデスクトップカレンダーウィジェット。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
+* [Veil](https://yorben.me/veil/) - 作業中の1つか2つのアプリだけを残し、画面全体を霜で覆う集中支援ツール。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Velja](https://sindresorhus.com/velja) - 特定のブラウザやデスクトップアプリでリンクを開けるブラウザピッカー。 [![][APP]](https://apps.apple.com/app/id1607635845?platform=mac)
 * [Volant](https://usevolant.com) - アプリ、ファイル、計算、メモ、クリップボード履歴、コーディングエージェントをまとめて扱える、プライバシー重視のオープンソースランチャー。 [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - アニメーションするウクライナ刺繍、天気予報、システム操作を備えたオープンソースの Touch Bar 置き換えツール。 [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]
