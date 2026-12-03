@@ -1972,8 +1972,8 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - Gestos de trackpad com três dedos para clique do meio e arrastar com o botão do meio no macOS. [![][OSS]](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) ![][FREE]
 * [Monny](https://monny.moduix.dev) - Monitor de sistema de código aberto na barra de menus, com consulta de processos e limite de carga da bateria. [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
 * [Mounty](https://mounty.app) - Ferramenta pequena para remontar volumes NTFS protegidos contra gravação no Mac OS X 10.9+ em modo de leitura e escrita. ![][FREE]
-* [NitroShare](https://nitroshare.net/) - Utilitário multiplataforma para transferência de arquivos em rede. [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [Mouse Jiggler for Mac](https://mousejigglermac.com) - Mouse mover na barra de menus que mantém o Mac acordado, com agendamento por dias da semana e horário de parada. ![][FREE] [![][APP]](https://apps.apple.com/app/id6740313656?platform=mac)
+* [NitroShare](https://nitroshare.net/) - Utilitário multiplataforma para transferência de arquivos em rede. [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - NTFS gratuito e de código aberto com leitura e escrita para Mac, sem extensão de kernel. [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](https://www.titanium-software.fr/en/onyx.html) - Utilitário de manutenção do sistema para limpeza, verificação e configurações ocultas. ![][FREE]
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - Acesso de leitura e escrita ao NTFS no macOS Sierra.
