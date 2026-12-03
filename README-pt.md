@@ -282,6 +282,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dnote](https://www.getdnote.com/) - Um bloco de notas simples de linha de comando, com sincronização entre dispositivos e interface web. [![][OSS]](https://github.com/dnote/dnote) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - Envie e-mails para você mesmo e muito mais com um toque, nativo para macOS, iOS e WatchOS. [![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - App de anotações famoso, disponível em muitas plataformas. ![][FREE]
+* [Flow Notes](https://inchigor.com/flow-notes/) - Notas local-first em uma conversa com você mesmo, com sincronização criptografada opcional entre macOS e Android. [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
 * [FSNotes](https://fsnot.es/) - File System Notes é um gerenciador de notas moderno, nativo para macOS e iOS. [![][OSS]](https://github.com/glushchenko/fsnotes) [![][APP]](https://apps.apple.com/gb/app/fsnotes/id1277179284?platform=mac)
 * [Gooba](https://goobapp.com/) - App de escrita e gerenciador de tarefas com design simples e interativo.
 * [Inkdrop](https://www.inkdrop.info/) - App de cadernos para amantes de Markdown, construído sobre o Electron.

@@ -1119,6 +1119,7 @@ Awesome Mac
 * [EdgeEver](https://edgeever.org/) - 开源笔记与知识管理工作区，支持自托管、多端同步和 MCP 集成。 [![][OSS]](https://github.com/tianma-if/edgeever) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - 使用单次点击，在macOS、iOS 和 WatchOS上原生地给自己发送邮件以及更多功能。[![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - 笔记本应用程序。 ![][FREE]
+* [Flow Notes](https://inchigor.com/flow-notes/) - 本地优先的笔记应用，像和自己聊天一样随手记录，可选在 macOS 与 Android 之间加密同步。 [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
 * [Inkdrop](https://www.inkdrop.info/) - Markdown 爱好者的笔记本应用程序。
 * [Knopo](https://github.com/alkalim/Knopo) - 原生 macOS 本地优先大纲笔记应用，以纯 Markdown 文件存储笔记。 [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - 本地优先的二维空间 AI 知识库，集成嵌入式 LanceDB 向量检索、无限画布与端侧 Whisper 语音转录。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
