@@ -1759,6 +1759,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - Remapeie teclas e personalize o comportamento do teclado no macOS. [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Cowboy](https://github.com/zenangst/KeyboardCowboy) - O utilitário de atalhos de teclado que faltava no macOS. [![][OSS] ![][FREE]](https://github.com/zenangst/KeyboardCowboy)
 * [Keyboard Maestro](https://www.keyboardmaestro.com) - Automatize tarefas repetitivas com gatilhos e macros.
+* [Keyly](https://keyly-docs.com) - Toque duas vezes no Caps Lock para ver todos os atalhos de teclado do app ativo, lidos direto da barra de menus. [![][OSS]](https://github.com/hoaiphongdev/keyly) ![][FREE] ![][NAT]
 * [Keytty](https://keytty.com) - App para manter as mãos no teclado. Mova, clique, role, arraste e muito mais com poucos toques.
 * [Launchy](https://apple.co/3PLI2AH) - Um lançador e alternador de apps que usa um menu radial.
 * [Lazy](https://www.lazy-app.com/) - Comandos pelo teclado para gerenciar o seu ambiente diretamente do seu Mac.
