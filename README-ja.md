@@ -1238,6 +1238,7 @@ Awesome Mac
 * [Shiyin](https://shiyin.weibuilds.com) - 会議を録音してデバイス上で文字起こしし、話者を識別して、手持ちの Claude や ChatGPT のサブスクリプションでタイムスタンプ付きの議事録を作るオープンソースのレコーダー。 [![][OSS]](https://github.com/juinwei7/Shiyin) ![][FREE]
 * [Stargate DAW](https://github.com/stargatedaw/stargate) - オールインワンのデジタルオーディオワークステーション（DAW）およびプラグインスイート。 [![][OSS]](https://github.com/aria2) ![][FREE]
 * [Stelix](https://getstelix.com) - Mac向けのリアルタイムステム分離：あらゆるアプリで再生中の音声をボーカル、ドラム、ベース、その他に分け、各パートの音量調整や単独再生ができ、すべてデバイス上で動作する。 [![][OSS]](https://github.com/stelix-app/stelix) ![][FREE]
+* [Stenografista](https://github.com/pantafive/stenografista) - あらゆるアプリの通話を録音し、デバイス上で文字起こし、話者の識別、要約を行う通話レコーダーで、全文検索と AI エージェント向けのローカル MCP サーバーを備える。 [![][OSS]](https://github.com/pantafive/stenografista) ![][FREE]
 * [SystemEQ for Mac](https://denzam.github.io/SystemEQ-for-Mac/) - 無料のオープンソース全体音声向けパラメトリックEQで、AutoEQプリセット、聴力キャリブレーション、リアルタイム可視化に対応。 [![][OSS]](https://github.com/denzam/SystemEQ-for-Mac) ![][FREE]
 * [Tingo](https://github.com/tancheng33/tingo) - あらゆる通話を録音し、デバイス上で文字起こしと話者分離を行い、好きな LLM で各項目が元の音声にリンクされた議事録を作るオープンソースの会議メモアプリ。 [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
 * [Utter](https://github.com/h3x-levi/Utter) - whisper.cpp と Metal を活用した完全ローカルな音声入力・会議書き起こしツール。 [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]
