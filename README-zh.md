@@ -1872,6 +1872,7 @@ Awesome Mac
 * [Monity](http://www.monityapp.com/) - 帮助用户实时监控系统的一款非常漂亮的软件。
 * [Mounty](http://enjoygineering.com/mounty/) - NTFS 分区读写组件。![][FREE]
 * [NitroShare](https://nitroshare.net/) - 跨平台网络文件传输应用程序。 [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
+* [Mouse Jiggler for Mac](https://mousejigglermac.com) - 菜单栏鼠标移动工具，可防止 Mac 进入睡眠，支持按工作日设置计划和停止时间。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6740313656?platform=mac)
 * [NTFSTool](https://ntfstool.com) - 免费开源的 Mac NTFS 读写工具，无需内核扩展。 [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](http://www.titanium.free.fr/) - 集清理、校验和隐藏设置于一体的系统维护工具。![][FREE]
 * [Sensei](https://sensei.app/) - 提供监控、清理和硬件诊断的性能管理工具。
