@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:45:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:14:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Helmr</title>
+      <link>https://neelrocketbots.github.io/helmr/</link>
+      <guid isPermaLink="false">82956105dc0fce75690d788b6be067eef3459175:Helmr</guid>
+      <pubDate>Thu, 03 Dec 2026 08:14:15 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: Helmr
+Description: Open-source menu bar app that sets up, supervises, and repairs GitHub Actions self-hosted runners for your private repositories.
+Website: https://neelrocketbots.github.io/helmr/
+Open Source: https://github.com/neelrocketbots/helmr
+Commit: Add Helmr to Developer Utilities (#5388)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82956105dc0fce75690d788b6be067eef3459175</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: Helmr<br/>Description: Open-source menu bar app that sets up, supervises, and repairs GitHub Actions self-hosted runners for your private repositories.<br/>Website: https://neelrocketbots.github.io/helmr/<br/>Open Source: https://github.com/neelrocketbots/helmr<br/>Commit: Add Helmr to Developer Utilities (#5388)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82956105dc0fce75690d788b6be067eef3459175]]></content:encoded>
+    </item>
     <item>
       <title>VODForge</title>
       <link>https://getvodforge.com/?ref=awesome-mac</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/AllenReder/not-boring-notch
 Commit: Add Not Boring Notch to Menu Bar Tools (#5181)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e416b5957dd280d3e08c8380044f9879522c59c</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Not Boring Notch<br/>Description: Notch app for coding agent status (Claude Code, Codex, pi, OpenCode), music with synced lyrics, a file shelf and an app launcher.<br/>Open Source: https://github.com/AllenReder/not-boring-notch<br/>Commit: Add Not Boring Notch to Menu Bar Tools (#5181)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e416b5957dd280d3e08c8380044f9879522c59c]]></content:encoded>
-    </item>
-    <item>
-      <title>Rapid-MLX</title>
-      <link>https://rapidmlx.com/</link>
-      <guid isPermaLink="false">eabdb2d888ef63509a98fdb137e9c082a005db33:Rapid-MLX</guid>
-      <pubDate>Sun, 29 Nov 2026 05:16:03 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Rapid-MLX
-Description: Open-source local LLM server and Mac app for Apple Silicon, with OpenAI- and Anthropic-compatible APIs.
-Website: https://rapidmlx.com/
-Open Source: https://github.com/raullenchai/Rapid-MLX
-Commit: Add Rapid-MLX Mac app to AI Tools (#3262)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eabdb2d888ef63509a98fdb137e9c082a005db33</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Rapid-MLX<br/>Description: Open-source local LLM server and Mac app for Apple Silicon, with OpenAI- and Anthropic-compatible APIs.<br/>Website: https://rapidmlx.com/<br/>Open Source: https://github.com/raullenchai/Rapid-MLX<br/>Commit: Add Rapid-MLX Mac app to AI Tools (#3262)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eabdb2d888ef63509a98fdb137e9c082a005db33]]></content:encoded>
     </item>
   </channel>
 </rss>
