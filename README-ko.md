@@ -1029,6 +1029,7 @@ Awesome Mac
 * [Free Download Manager](https://www.freedownloadmanager.org/) - 강력하고 사용하기 쉬운 무료 다운로드 가속기 및 관리자. ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - HTTP(S), 마그넷 링크, `.torrent` 파일을 지원하는 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
 * [JDownloader](http://jdownloader.org/) - 링크, 파일, 호스팅 콘텐츠를 위한 오픈 소스 다운로드 관리자. ![][FREE] ![][OSS]
+* [MacGet](https://macget.suryansh.work/) - 호스트별 연결 한도를 학습하고, 끊긴 다운로드를 이어받고, 브라우저 다운로드를 가져오며, 동영상과 BitTorrent도 지원하는 네이티브 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/Suryansh-Codes2209/Macget) ![][FREE] ![][NAT]
 * [Motrix](https://motrix.app/) - HTTP, FTP, BitTorrent, Magnet 등을 지원하는 모든 기능을 갖춘 다운로드 관리자. [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - 최적화된 전송 엔진을 갖춘 경량 다운로드 관리자. ![][FREE]
 * [Prism](https://prismdl.site/) - 여러 병렬 연결로 빠르게 내려받고 브라우저 다운로드 가로채기와 동영상 저장을 지원하는 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/FortoGraphy/prism-download-manager) ![][FREE]
