@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:46:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:45:45 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>VODForge</title>
+      <link>https://getvodforge.com/?ref=awesome-mac</link>
+      <guid isPermaLink="false">fdcf4b3d8ed3b5851fe17082c9979000dc014217:VODForge</guid>
+      <pubDate>Thu, 03 Dec 2026 06:45:45 GMT</pubDate>
+      <category>Download Management Tools</category>
+      <description>Category: Download Management Tools
+App: VODForge
+Description: Open-source YouTube video and audio downloader with a browsable media library.
+Website: https://getvodforge.com/?ref=awesome-mac
+Open Source: https://github.com/SnowfallHD/vodforge
+Commit: Add VODForge to download management tools (#5386)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fdcf4b3d8ed3b5851fe17082c9979000dc014217</description>
+      <content:encoded><![CDATA[Category: Download Management Tools<br/>App: VODForge<br/>Description: Open-source YouTube video and audio downloader with a browsable media library.<br/>Website: https://getvodforge.com/?ref=awesome-mac<br/>Open Source: https://github.com/SnowfallHD/vodforge<br/>Commit: Add VODForge to download management tools (#5386)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fdcf4b3d8ed3b5851fe17082c9979000dc014217]]></content:encoded>
+    </item>
     <item>
       <title>Tlumach</title>
       <link>https://github.com/jlab13/tlumach</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/raullenchai/Rapid-MLX
 Commit: Add Rapid-MLX Mac app to AI Tools (#3262)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eabdb2d888ef63509a98fdb137e9c082a005db33</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: Rapid-MLX<br/>Description: Open-source local LLM server and Mac app for Apple Silicon, with OpenAI- and Anthropic-compatible APIs.<br/>Website: https://rapidmlx.com/<br/>Open Source: https://github.com/raullenchai/Rapid-MLX<br/>Commit: Add Rapid-MLX Mac app to AI Tools (#3262)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eabdb2d888ef63509a98fdb137e9c082a005db33]]></content:encoded>
-    </item>
-    <item>
-      <title>YummyOrange</title>
-      <link>https://yummyorange.com</link>
-      <guid isPermaLink="false">d15e40cf3dffdf89c21b91c3bb66c6bac43a421c:YummyOrange</guid>
-      <pubDate>Sun, 29 Nov 2026 05:13:48 GMT</pubDate>
-      <category>Utilities / Menu Bar Tools</category>
-      <description>Category: Utilities / Menu Bar Tools
-App: YummyOrange
-Description: Menu bar file wheel: drag files, tap Shift, Command or Option and drop them on a petal to convert, edit PDF text, compress, trim, or save videos from YouTube and Instagram links.
-Website: https://yummyorange.com
-Open Source: https://github.com/furqan4545/yummyorange
-Commit: Add YummyOrange to Menu Bar Tools (#5174)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c</description>
-      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: YummyOrange<br/>Description: Menu bar file wheel: drag files, tap Shift, Command or Option and drop them on a petal to convert, edit PDF text, compress, trim, or save videos from YouTube and Instagram links.<br/>Website: https://yummyorange.com<br/>Open Source: https://github.com/furqan4545/yummyorange<br/>Commit: Add YummyOrange to Menu Bar Tools (#5174)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c]]></content:encoded>
     </item>
   </channel>
 </rss>
