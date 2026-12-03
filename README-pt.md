@@ -852,6 +852,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Screenize](https://syi0808.github.io/screenize/) - Gravador de tela de código aberto com zoom automático, efeitos de cursor e edição em linha do tempo. [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]
 * [Screenpipe](https://github.com/screenpipe/screenpipe) - Gravador de tela e áudio com código disponível, histórico local pesquisável, IA na nuvem opcional e planos gratuito e pago.
 * [Snagit](https://www.techsmith.com/screen-capture.html) - Software de captura e gravação de tela. Simples e poderoso.
+* [StepCast](https://stepcast.meloza.app) - Gravador de passos na barra de menus que transforma cliques em guias HTML interativos, tutoriais em Markdown e capturas com dados sensíveis ocultados, com cofre local pesquisável e planos gratuito e pago. [![][OSS]](https://github.com/zhanghucheng/stepcast) ![][NAT]
 * [Tight Studio](https://tight.studio/) - Gravador de tela com zoom inteligente, legendas e narrações com IA.
 * [TinyRecorder](https://www.tinyrecorder.app/en/) - Gravador de tela leve para telas, janelas, apps, áudio do sistema e iPhone ou iPad conectado; um fork mantido do QuickRecorder. [![][OSS]](https://github.com/33to9/TinyRecorder) ![][FREE]
 * [Zappy](https://zapier.com/zappy) - Zappy é um app de captura de tela e gravação de tela em um só. Tem algumas ferramentas simples de edição integradas.
