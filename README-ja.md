@@ -664,6 +664,7 @@ Awesome Mac
 * [Virtual Box](http://www.virtualbox.org) - 強力なx86およびAMD64/Intel64仮想化製品。 ![][FREE]
 * [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - Appleシリコン搭載MacでmacOSとARM Linuxの仮想マシンを実行するツール。 [![][OSS]](https://github.com/insidegui/VirtualBuddy) ![][FREE]
 * [VMware Fusion](http://www.vmware.com/) - VMwareが開発した強力な商用VM。
+* [vz](https://rayanparsa.github.io/vz/) - 1つのYAMLファイルからLinux仮想マシン、スイッチ、ケーブルで構成されるラボを構築するオープンソースのコマンドラインツール。 [![][OSS]](https://github.com/rayanparsa/vz) ![][FREE]
 
 ### データベース
 

@@ -589,6 +589,7 @@ Awesome Mac
 * [VirtualBox](http://www.virtualbox.org) - 강력한 x86 및 AMD64/Intel64 가상화 제품. ![][FREE]
 * [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - Apple Silicon Mac에서 macOS 및 ARM Linux 가상 머신을 실행하는 도구. [![][OSS]](https://github.com/insidegui/VirtualBuddy) ![][FREE]
 * [VMware Fusion](http://www.vmware.com/) - 강력한 상용 VM.
+* [vz](https://rayanparsa.github.io/vz/) - 하나의 YAML 파일로 Linux 가상 머신, 스위치, 케이블로 구성된 랩을 만드는 오픈소스 명령줄 도구. [![][OSS]](https://github.com/rayanparsa/vz) ![][FREE]
 
 ### 데이터베이스
 

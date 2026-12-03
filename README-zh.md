@@ -706,6 +706,7 @@ Awesome Mac
 * [Virtual Box](http://www.virtualbox.org) - 免费，带 NTFS 读写，不用买 ParagonNTFS，省100块。![][FREE]
 * [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - 在搭载 Apple 芯片的 Mac 上运行 macOS 和 ARM Linux 虚拟机。 [![][OSS]](https://github.com/insidegui/VirtualBuddy) ![][FREE]
 * [VMware Fusion Pro](http://www.vmware.com/) - 功能强大的虚拟机软件，个人使用免费，企业需要许可![][FREE]
+* [vz](https://rayanparsa.github.io/vz/) - 开源命令行工具，用一个 YAML 文件创建由 Linux 虚拟机、交换机和网线组成的实验环境。 [![][OSS]](https://github.com/rayanparsa/vz) ![][FREE]
 
 ## AI 工具
 
