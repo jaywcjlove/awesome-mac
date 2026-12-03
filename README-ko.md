@@ -1112,6 +1112,7 @@ Awesome Mac
 * [Tarn](https://tarnbrowser.com/) - 세로 탭, 프로필 기반 스페이스, 분할 보기, 광고 및 추적기 차단 기능을 내장한 오픈소스 브라우저. 시스템 WebKit을 사용하며 탭별로 Chromium을 선택할 수 있음. [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [Vivaldi](https://vivaldi.com/) - 사용자가 제어하는 브라우저. ![][FREE]
 * [Yalqen](https://yalqen.com/) - 수직 탭, 키보드 중심 명령 바, 내장 개발자 도구, 광고 및 추적기 차단 기능을 갖춘 개발자용 오픈 소스 Chromium 브라우저. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
+* [Zigzag](https://zigzagbrowser.com/) - Safari와 같은 WebKit 기반의 가벼운 네이티브 브라우저. 사이드바 탭을 스페이스로 정리하고 분할 보기, Arc 가져오기, Chrome 및 Firefox 확장 프로그램을 지원합니다. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
 
 ## 번역 도구
 
