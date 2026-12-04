@@ -644,6 +644,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Virtual Box](https://www.virtualbox.org) - Produto de virtualização x86 e AMD64/Intel64 poderoso. ![][FREE]
 * [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - Execute máquinas virtuais com macOS e Linux ARM em Macs com Apple silicon. [![][OSS]](https://github.com/insidegui/VirtualBuddy) ![][FREE]
 * [VMware Fusion](https://www.vmware.com/) - VM poderosa e comercial desenvolvida pela VMware.
+* [vz](https://rayanparsa.github.io/vz/) - Ferramenta de linha de comando de código aberto que cria laboratórios de VMs Linux, switches e cabos a partir de um único arquivo YAML. [![][OSS]](https://github.com/rayanparsa/vz) ![][FREE]
 
 ### Bancos de dados
 
