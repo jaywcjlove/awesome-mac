@@ -427,6 +427,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
   * [Rider](https://www.jetbrains.com/rider/) - IDE multiplataforma para C# com recursos do Resharper.
   * [WebStorm](https://www.jetbrains.com/webstorm/) - A IDE de JavaScript mais inteligente da JetBrains. **GRATUITA** para estudantes, veja [aqui](https://www.jetbrains.com/student/) mais informações.
 * [Haskell for Mac](https://haskellformac.com) - Um Ambiente de Desenvolvimento Moderno para Haskell. [![][APP]](https://apps.apple.com/app/haskell-development-platform/id841285201?platform=mac)
+* [Molt Code](https://moltcode.com/) - Espaço de trabalho onde uma equipe marca agentes de programação (Claude Code, Codex, Copilot, Cursor, OpenCode, Pi) em threads compartilhadas; cada agente roda em um dos computadores da própria equipe, com o próprio login, e responde na thread com concluído, bloqueado ou precisa de revisão.
 * [NetBeans IDE](https://netbeans.org/) - IDE gratuita e de código aberto para Java e outras linguagens. [![OSS][OSS Icon]](https://github.com/apache/netbeans) ![][FREE]
 * [Nimbalyst](https://nimbalyst.com/) - Um espaço de trabalho visual para gerenciar sessões de programação com IA, tarefas e arquivos de projeto.
 * [Nova](https://nova.app/) - Editor de código para Mac bonito, rápido e flexível, da [Panic](https://panic.com/).
