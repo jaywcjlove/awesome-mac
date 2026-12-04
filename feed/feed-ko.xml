@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:01:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:07:16 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Glim</title>
+      <link>https://github.com/glimapp/glim</link>
+      <guid isPermaLink="false">65c04b9b2658db3f5491027f73ee5beebc0f07fa:Glim</guid>
+      <pubDate>Fri, 04 Dec 2026 05:07:16 GMT</pubDate>
+      <category>읽기 및 쓰기 도구 / 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: 읽기 및 쓰기 도구 / 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Glim
+Description: 마크다운 다이어그램과 수식, 문서 및 데이터 미리보기, 기본 텍스트 편집을 지원하는 오픈 소스 파일 뷰어.
+Open Source: https://github.com/glimapp/glim
+Commit: Add Glim Markdown file viewer (#3533)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa</description>
+      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Glim<br/>Description: 마크다운 다이어그램과 수식, 문서 및 데이터 미리보기, 기본 텍스트 편집을 지원하는 오픈 소스 파일 뷰어.<br/>Open Source: https://github.com/glimapp/glim<br/>Commit: Add Glim Markdown file viewer (#3533)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa]]></content:encoded>
+    </item>
     <item>
       <title>AccordAgents</title>
       <link>https://accordagents.com/</link>
@@ -723,22 +737,6 @@ Open Source: https://github.com/bestboystudio/grip
 Commit: Add Grip to Screen Recording (#5235)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f5dcb94c890ea2530bb9507266bf9f59e66346b</description>
       <content:encoded><![CDATA[Category: 디자인 및 제품 / 화면 녹화<br/>App: Grip<br/>Description: 클릭한 곳을 확대하고 커서를 부드럽게 다듬으며 음성 자막을 기기에서 만드는 오픈 소스 화면 녹화 및 편집 도구입니다.<br/>Website: https://bestboy.dev/grip<br/>Open Source: https://github.com/bestboystudio/grip<br/>Commit: Add Grip to Screen Recording (#5235)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f5dcb94c890ea2530bb9507266bf9f59e66346b]]></content:encoded>
-    </item>
-    <item>
-      <title>OffSight</title>
-      <link>https://storiinnovations.github.io/OffSight/</link>
-      <guid isPermaLink="false">e35f3b7a523cc775f3babb913a92d9a48847eae9:OffSight</guid>
-      <pubDate>Mon, 30 Nov 2026 02:57:34 GMT</pubDate>
-      <category>보안 도구</category>
-      <description>Category: 보안 도구
-App: OffSight
-Description: 실시간 영상을 승인하기 전까지 화상회의 앱에 &quot;카메라 꺼짐&quot; 화면을 보여주는 소프트웨어 카메라 셔터.
-Website: https://storiinnovations.github.io/OffSight/
-Open Source: https://github.com/StoriInnovations/OffSight
-App Store: https://apps.apple.com/us/app/offsight/id6821906917
-Commit: Add OffSight to Security Tools (#5230)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e35f3b7a523cc775f3babb913a92d9a48847eae9</description>
-      <content:encoded><![CDATA[Category: 보안 도구<br/>App: OffSight<br/>Description: 실시간 영상을 승인하기 전까지 화상회의 앱에 &quot;카메라 꺼짐&quot; 화면을 보여주는 소프트웨어 카메라 셔터.<br/>Website: https://storiinnovations.github.io/OffSight/<br/>Open Source: https://github.com/StoriInnovations/OffSight<br/>App Store: https://apps.apple.com/us/app/offsight/id6821906917<br/>Commit: Add OffSight to Security Tools (#5230)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e35f3b7a523cc775f3babb913a92d9a48847eae9]]></content:encoded>
     </item>
   </channel>
 </rss>
