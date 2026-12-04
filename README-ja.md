@@ -546,6 +546,7 @@ Awesome Mac
 * [TeXstudio](http://www.texstudio.org) - LaTeXドキュメントを作成するための統合執筆環境。 [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]
 * [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) - どのMacでもTouch Barを使えるようにするツール。 ![][OSS] ![][FREE]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - ローカル転送、リモート転送、動的SOCKS5転送に対応したモダンなSSHトンネルおよびポートフォワーディング管理ツール。 [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
+* [VerdictUI](https://vohux.com/verdictui) - SwiftUI、AppKit、実行中の macOS アプリ、ヘッドレス Chrome に対応した決定論的 UI 検証エンジンおよび 21 ツールの MCP サーバー。
 * [Visual Paradigm](https://www.visual-paradigm.com/) - UML、SysML、BPMNモデリングのオールインワンプラットフォーム。
 * [Woodpecker](http://www.woodpeck.cn) - MacでiOSアプリのSandboxファイル、UserDefaults、Keychainアイテムを表示するツール。 [![][APP]](https://apps.apple.com/app/woodpecker/id1333548463?platform=mac)
 * [WWDC](https://github.com/insidegui/WWDC) - Mac OS非公式WWDCアプリ。 [![][OSS] ![][FREE]](https://github.com/insidegui/WWDC)
