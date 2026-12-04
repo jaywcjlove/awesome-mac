@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:19:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:26:09 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacGet</title>
+      <link>https://macget.suryansh.work/</link>
+      <guid isPermaLink="false">ad270d4f879d9f87f73b687f85831e199375f850:MacGet</guid>
+      <pubDate>Fri, 04 Dec 2026 05:26:09 GMT</pubDate>
+      <category>Download Management Tools</category>
+      <description>Category: Download Management Tools
+App: MacGet
+Description: Native open-source download manager that learns each host&apos;s connection limit, resumes dropped downloads, catches browser downloads, and handles video and BitTorrent.
+Website: https://macget.suryansh.work/
+Open Source: https://github.com/Suryansh-Codes2209/Macget
+Commit: Add MacGet to Download Management Tools (#5410)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad270d4f879d9f87f73b687f85831e199375f850</description>
+      <content:encoded><![CDATA[Category: Download Management Tools<br/>App: MacGet<br/>Description: Native open-source download manager that learns each host&apos;s connection limit, resumes dropped downloads, catches browser downloads, and handles video and BitTorrent.<br/>Website: https://macget.suryansh.work/<br/>Open Source: https://github.com/Suryansh-Codes2209/Macget<br/>Commit: Add MacGet to Download Management Tools (#5410)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad270d4f879d9f87f73b687f85831e199375f850]]></content:encoded>
+    </item>
     <item>
       <title>Flow Notes</title>
       <link>https://inchigor.com/flow-notes/</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/jono-shaw/iRemote
 Commit: Add iRemote to Voice-to-Text (#5253)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eaafaa153ca5126c0a41fa72d7d10080116c5e43</description>
       <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: iRemote<br/>Description: Open-source menu bar app that turns the first-generation Apple TV Siri Remote into a push-to-talk dictation mic and trackpad, transcribing on-device with whisper.cpp.<br/>Open Source: https://github.com/jono-shaw/iRemote<br/>Commit: Add iRemote to Voice-to-Text (#5253)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eaafaa153ca5126c0a41fa72d7d10080116c5e43]]></content:encoded>
-    </item>
-    <item>
-      <title>Dazzi</title>
-      <link>https://dazziapp.com/</link>
-      <guid isPermaLink="false">fc7f81ecfa974f2094e846a9eb61b7e5e0c849da:Dazzi</guid>
-      <pubDate>Mon, 30 Nov 2026 06:57:50 GMT</pubDate>
-      <category>Utilities / File Organization Tools</category>
-      <description>Category: Utilities / File Organization Tools
-App: Dazzi
-Description: AI file manager that searches inside documents, chats and mail, answers with cited sources, and stacks versions of the same file.
-Website: https://dazziapp.com/
-Commit: Add Dazzi to File Organization Tools (#5252)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7f81ecfa974f2094e846a9eb61b7e5e0c849da</description>
-      <content:encoded><![CDATA[Category: Utilities / File Organization Tools<br/>App: Dazzi<br/>Description: AI file manager that searches inside documents, chats and mail, answers with cited sources, and stacks versions of the same file.<br/>Website: https://dazziapp.com/<br/>Commit: Add Dazzi to File Organization Tools (#5252)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7f81ecfa974f2094e846a9eb61b7e5e0c849da]]></content:encoded>
     </item>
   </channel>
 </rss>
