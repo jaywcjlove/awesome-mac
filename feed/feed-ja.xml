@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:33:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:23:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LuxCurve</title>
+      <link>https://github.com/nonml/LuxCurve</link>
+      <guid isPermaLink="false">8fee27c4912c719dab75945ce9267ca9505be512:LuxCurve</guid>
+      <pubDate>Fri, 04 Dec 2026 17:23:15 GMT</pubDate>
+      <category>ユーティリティ / 生活の質の向上</category>
+      <description>Category: ユーティリティ / 生活の質の向上
+App: LuxCurve
+Description: 内蔵ディスプレイの自動輝度調整を、自分の好みに合わせて校正した輝度と色温度のカーブで置き換えるオープンソースのメニューバーアプリ。
+Open Source: https://github.com/nonml/LuxCurve
+Commit: Add LuxCurve to Quality of Life Improvements (#5455)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 生活の質の向上<br/>App: LuxCurve<br/>Description: 内蔵ディスプレイの自動輝度調整を、自分の好みに合わせて校正した輝度と色温度のカーブで置き換えるオープンソースのメニューバーアプリ。<br/>Open Source: https://github.com/nonml/LuxCurve<br/>Commit: Add LuxCurve to Quality of Life Improvements (#5455)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512]]></content:encoded>
+    </item>
     <item>
       <title>AMR</title>
       <link>https://amraudio.app</link>
@@ -724,20 +738,6 @@ Open Source: https://github.com/Enzoo404/gravitybox
 Commit: Add GravityBox to Menu Bar Tools (#5282)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: GravityBox<br/>Description: Google Antigravity 向けのネイティブ Swift メニューバーパネル＆コンソール。5時間/週間クォータ監視、リアルタイム生成テレメトリ HUD、API コスト分析、安全なアカウント切り替え、HTTP プロキシに対応。<br/>Open Source: https://github.com/Enzoo404/gravitybox<br/>Commit: Add GravityBox to Menu Bar Tools (#5282)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313]]></content:encoded>
-    </item>
-    <item>
-      <title>ClickSound</title>
-      <link>https://github.com/bananapie228/click-sound</link>
-      <guid isPermaLink="false">1aeffe15d6d20955382c6293bf94720cbbf3265e:ClickSound</guid>
-      <pubDate>Tue, 01 Dec 2026 03:07:50 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: ClickSound
-Description: タイピングに合わせて本物のメカニカルキーボードのスイッチ音を再生します。アプリごとのミュートと通話中の自動ミュートに対応。
-Open Source: https://github.com/bananapie228/click-sound
-Commit: Add ClickSound to Menu Bar Tools (#5281)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: ClickSound<br/>Description: タイピングに合わせて本物のメカニカルキーボードのスイッチ音を再生します。アプリごとのミュートと通話中の自動ミュートに対応。<br/>Open Source: https://github.com/bananapie228/click-sound<br/>Commit: Add ClickSound to Menu Bar Tools (#5281)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e]]></content:encoded>
     </item>
   </channel>
 </rss>
