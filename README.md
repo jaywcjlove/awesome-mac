@@ -1916,6 +1916,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Qbserve](https://qotoqot.com/qbserve/) - Automatic time tracking with projects, timesheets, and productivity insights.
 * [QDuo](https://xueshi.dev/qduo/) - Popup at the cursor that runs your own actions on selected text in any app: AI prompts, search, text transforms, Shortcuts, and shell scripts. [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
 * [Raycast](https://raycast.com?via=ae02) - Launcher and command palette with extensions, snippets, notes, and AI.
+* [Slashtype](https://slashtype.co) - Text expander that types snippets from one cloud library on every Mac you use when you type a /keyword. ![Native App][Native Icon]
 * [Rebind](https://rebind.moduix.dev) - Open-source tool for remapping keys, mouse buttons and trackpad gestures to shortcuts and system actions. [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Open-source launcher with Raycast-compatible extensions, voice workflows, text-to-speech, memory, and AI actions. [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [Rustcast](https://rustcast.app) - Workflow launcher for modes, quick app access, file search, clipboard history, and more. [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
