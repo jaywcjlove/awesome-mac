@@ -1133,6 +1133,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DiskWarrior](https://www.alsoft.com/DiskWarrior/) - The world’s most advanced repair and recovery tool for Mac.
 * [MicaRec](https://micalius.com/micarec/) - Find hidden files and recover deleted recordings and other files from SD cards and external drives, with free scanning and preview before paid recovery.
 * [R-Studio for Mac](https://www.r-studio.com/data_recovery_macintosh/) - Data recovery tool for damaged, deleted, or formatted disks.
+* [Retrova](https://retrova.jishnumahanta.in) - Free data recovery that copies files off damaged or unmountable drives read-only and verifies every copy byte for byte. [![Open-Source Software][OSS Icon]](https://github.com/jishnumahanta/retrova) ![Freeware][Freeware Icon]
 * [SuperDuper!](https://shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - Painless fully bootable disk backups.
 * [Disk Drill](https://www.cleverfiles.com/) - Free data recovery tool. Also has a PRO version.
 
