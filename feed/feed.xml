@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:27:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:53:12 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>EQ</title>
+      <link>https://dylenq.github.io/macos-parametric-eq/</link>
+      <guid isPermaLink="false">92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8:EQ</guid>
+      <pubDate>Fri, 04 Dec 2026 10:53:12 GMT</pubDate>
+      <category>Audio and Video Tools / Audio Record and Process</category>
+      <description>Category: Audio and Video Tools / Audio Record and Process
+App: EQ
+Description: Free, open-source system-wide parametric equalizer that imports AutoEq profiles and needs no audio driver.
+Website: https://dylenq.github.io/macos-parametric-eq/
+Open Source: https://github.com/dylenq/macos-parametric-eq
+Commit: Add EQ to Audio and Video Tools (#5394)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8</description>
+      <content:encoded><![CDATA[Category: Audio and Video Tools / Audio Record and Process<br/>App: EQ<br/>Description: Free, open-source system-wide parametric equalizer that imports AutoEq profiles and needs no audio driver.<br/>Website: https://dylenq.github.io/macos-parametric-eq/<br/>Open Source: https://github.com/dylenq/macos-parametric-eq<br/>Commit: Add EQ to Audio and Video Tools (#5394)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8]]></content:encoded>
+    </item>
     <item>
       <title>vz</title>
       <link>https://rayanparsa.github.io/vz/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/bananapie228/click-sound
 Commit: Add ClickSound to Menu Bar Tools (#5281)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: ClickSound<br/>Description: Plays real mechanical keyboard switch recordings as you type, with per-app mute and automatic mute during calls.<br/>Open Source: https://github.com/bananapie228/click-sound<br/>Commit: Add ClickSound to Menu Bar Tools (#5281)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e]]></content:encoded>
-    </item>
-    <item>
-      <title>SwarmHub</title>
-      <link>https://swarmhub.org</link>
-      <guid isPermaLink="false">939a1ab4c1d6dee9ad247c40f0ce25bc103b9349:SwarmHub</guid>
-      <pubDate>Tue, 01 Dec 2026 02:59:07 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: SwarmHub
-Description: Open-source native app that runs Claude Code, Codex, Gemini CLI (beta) and OpenCode as persistent chat bots on your Mac or an SSH server.
-Website: https://swarmhub.org
-Open Source: https://github.com/conrader/swarmhub
-Commit: Add SwarmHub to AI Tools (#5279)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: SwarmHub<br/>Description: Open-source native app that runs Claude Code, Codex, Gemini CLI (beta) and OpenCode as persistent chat bots on your Mac or an SSH server.<br/>Website: https://swarmhub.org<br/>Open Source: https://github.com/conrader/swarmhub<br/>Commit: Add SwarmHub to AI Tools (#5279)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349]]></content:encoded>
     </item>
   </channel>
 </rss>
