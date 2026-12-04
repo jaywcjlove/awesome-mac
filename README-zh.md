@@ -776,6 +776,7 @@ Awesome Mac
 * [Lumilo](https://github.com/kotuke/lumilo) - 开源菜单栏应用，运行 Splash 或 llama.cpp 服务器，显示内存与生成速度，并从 Hugging Face 下载模型。 [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
 * [Maestro](https://runmaestro.ai) - 采用规格驱动工作流的多 AI 编码代理协作工具。 [![][OSS]](https://github.com/pedramamini/Maestro)
 * [o8](https://o8.run) - 开源桌面应用，用于审查编码代理的工作，将未通过的改动退回修改，通过后合并。 [![][OSS]](https://github.com/o8-run/o8)
+* [Ottante](https://glplabs.eu/en/ottante/) - 菜单栏应用，在 Claude Code、Codex、Grok Build (ex Cursor) 等 AI 编程代理每次会话结束时检查其工作，将每个项目与其来源模板对比，只提示新的变化。 ![Native App][Native Icon]
 * [Rakazo](https://rakazo.com) - 用于自托管 AI 智能体的开源应用，每个智能体都有自己的电脑、记忆和定时任务。 [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
 * [Rapid-MLX](https://rapidmlx.com/) - 面向 Apple 芯片的开源本地大模型服务器和 Mac 应用，提供兼容 OpenAI 与 Anthropic 的 API。 [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
 * [RecurseChat](https://recurse.chat) - 支持自定义工作流的本地优先 AI 聊天应用。

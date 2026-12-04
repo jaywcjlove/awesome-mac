@@ -1000,6 +1000,7 @@ Awesome Mac
 * [Grux](https://gruxai.com) - アクティブなウィンドウを読み取り、ローカルのメール・カレンダー・メモ・ファイルにアクセスできるメニューバーアシスタント。自分のAPIキーまたはローカルモデルで動作。 [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - AIエージェントがあらゆるMacアプリをバックグラウンドで操作できるオープンソースのCLI兼MCPサーバー。1アクション約178ミリ秒で、フォーカスを奪わず、ポインタも動かさない。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
 * [o8](https://o8.run) - コーディングエージェントの成果をレビューし、合格するまで差し戻し、合格後にマージするオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/o8-run/o8)
+* [Ottante](https://glplabs.eu/en/ottante/) - Claude Code、Codex、Grok Build (ex Cursor)などのAIコーディングエージェントの作業を各セッションの終了時に確認するメニューバーアプリ。各プロジェクトを元になったテンプレートと比較し、新しい変更だけを知らせる。 ![Native App][Native Icon]
 * [Rakazo](https://rakazo.com) - 各エージェントに専用のコンピューター、メモリ、スケジュールタスクを備えたセルフホスト型のオープンソースAIエージェントアプリ。 [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
 * [Rapid-MLX](https://rapidmlx.com/) - Appleシリコン向けのオープンソースLLMサーバー兼Macアプリで、OpenAIとAnthropic互換のAPIを提供。 [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
 * [RecurseChat](https://recurse.chat) - カスタマイズ可能なローカルファーストのAIチャットアプリ。
