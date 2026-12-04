@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:52:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:37:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Aster</title>
+      <link>https://aster.foo/</link>
+      <guid isPermaLink="false">d632b9e2b72418a3cfe42b49bffa8824094ea504:Aster</guid>
+      <pubDate>Fri, 04 Dec 2026 06:37:46 GMT</pubDate>
+      <category>Terminal Apps</category>
+      <description>Category: Terminal Apps
+App: Aster
+Description: Open-source AppKit terminal workspace powered by Ghostty, with split panes, file browsing, and Markdown previews.
+Website: https://aster.foo/
+Open Source: https://github.com/OpenFabrica/aster
+Commit: Add Aster to Terminal Apps (EN/ZH/JA/KO) (#3889)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d632b9e2b72418a3cfe42b49bffa8824094ea504</description>
+      <content:encoded><![CDATA[Category: Terminal Apps<br/>App: Aster<br/>Description: Open-source AppKit terminal workspace powered by Ghostty, with split panes, file browsing, and Markdown previews.<br/>Website: https://aster.foo/<br/>Open Source: https://github.com/OpenFabrica/aster<br/>Commit: Add Aster to Terminal Apps (EN/ZH/JA/KO) (#3889)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d632b9e2b72418a3cfe42b49bffa8824094ea504]]></content:encoded>
+    </item>
     <item>
       <title>Metanoia Clean</title>
       <link>https://github.com/juanfraguirao/metanoia-clean</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/DamienDrash/ferris-idea
 Commit: Add Ferris IDEA to IDEs (#5294)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/27fc046f4d92df9e13845900ac40420ff686a473</description>
       <content:encoded><![CDATA[Category: Developer Tools / IDEs<br/>App: Ferris IDEA<br/>Description: Open-source Rust IDE with a built-in SQL client, whose operations are MCP tools for the AI agent you bring.<br/>Open Source: https://github.com/DamienDrash/ferris-idea<br/>Commit: Add Ferris IDEA to IDEs (#5294)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/27fc046f4d92df9e13845900ac40420ff686a473]]></content:encoded>
-    </item>
-    <item>
-      <title>Clipshaper</title>
-      <link>https://hollowbit.dev/clipshaper/</link>
-      <guid isPermaLink="false">08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd:Clipshaper</guid>
-      <pubDate>Tue, 01 Dec 2026 02:45:57 GMT</pubDate>
-      <category>Audio and Video Tools</category>
-      <description>Category: Audio and Video Tools
-App: Clipshaper
-Description: Free, offline clip maker that turns long videos into short vertical clips with captions and no watermark.
-Website: https://hollowbit.dev/clipshaper/
-Open Source: https://github.com/hollowbit-dev/clipshaper
-Commit: Add Clipshaper (#5232)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd</description>
-      <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: Clipshaper<br/>Description: Free, offline clip maker that turns long videos into short vertical clips with captions and no watermark.<br/>Website: https://hollowbit.dev/clipshaper/<br/>Open Source: https://github.com/hollowbit-dev/clipshaper<br/>Commit: Add Clipshaper (#5232)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd]]></content:encoded>
     </item>
   </channel>
 </rss>
