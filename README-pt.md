@@ -445,6 +445,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Utilitários para Desenvolvedores
 
+* [Architect](https://github.com/abhiramshaji-cyber/Architect) - Aplicativo de código aberto que classifica cada função de uma base de código JS/TS por importância, desenha a árvore de chamadas e fornece um contrato de arquitetura a agentes de programação via MCP. [![][OSS]](https://github.com/abhiramshaji-cyber/Architect) ![][FREE]
 * [AXe](https://github.com/cameroncooke/AXe) - Ferramenta de linha de comando para controlar Simuladores de iOS por meio das APIs de Acessibilidade e automação HID. [![][OSS]](https://github.com/cameroncooke/AXe) ![][FREE]
 * [BetterRename](https://www.publicspace.net/BetterRename/) - O aplicativo de renomeação de arquivos para Mac mais poderoso e completo do mercado. [![][APP]](https://apps.apple.com/us/app/better-rename-11/id1501308038?platform=mac)
 * [Beyond Compare](https://www.scootersoftware.com/) - Compare arquivos e pastas com comandos poderosos. ![][FREE]
