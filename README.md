@@ -516,6 +516,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [mirroir-mcp](https://mirroir.dev) - Open-source MCP server and CLI that lets AI agents see, tap, swipe and type on a real iPhone through iPhone Mirroring, without Developer Mode or Xcode. [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
 * [MJML](https://mjmlio.github.io/mjml-app/) - Create responsive emails with a semantic syntax and rich components. [![OSS][OSS Icon]](https://github.com/mjmlio/mjml) ![][FREE]
 * [NameQuick](https://namequick.app) - AI-powered file renaming tool for macOS
+* [Notchi Pet Farm](https://github.com/EstebanRicom/notchi) - Open-source notch companion that gives each Claude Code session its own pixel pet, on a farm that can pop out into a floating window. [![][OSS]](https://github.com/EstebanRicom/notchi) ![][FREE] ![][NAT]
 * [PaintCode](https://www.paintcodeapp.com/) - Vector drawing app that generates Objective-C or Swift code in real time.
 * [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) - Inspect the system pasteboards. [![][OSS]](https://github.com/sindresorhus/Pasteboard-Viewer) ![][FREE] [![][APP]](https://apps.apple.com/app/id1499215709?platform=mac)
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - Companion app for browsing Claude Code sessions, reviewing diffs, and rerunning commands. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
