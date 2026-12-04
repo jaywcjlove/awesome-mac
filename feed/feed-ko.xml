@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:34:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:43:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SpaceGlance</title>
+      <link>https://github.com/DenisVisualStudio/SpaceGlance</link>
+      <guid isPermaLink="false">198f1a38e32f69e3a69d221c820a8bc1b4486a28:SpaceGlance</guid>
+      <pubDate>Fri, 04 Dec 2026 05:43:17 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: SpaceGlance
+Description: 모든 디스크의 사용 공간과 남은 공간을 메뉴 막대(링, 막대, 숫자)와 데스크톱 위젯에 표시하고, 공간이 부족하면 색으로 알려 줍니다.
+Open Source: https://github.com/DenisVisualStudio/SpaceGlance
+Commit: Add SpaceGlance (#5430)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: SpaceGlance<br/>Description: 모든 디스크의 사용 공간과 남은 공간을 메뉴 막대(링, 막대, 숫자)와 데스크톱 위젯에 표시하고, 공간이 부족하면 색으로 알려 줍니다.<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
+    </item>
     <item>
       <title>MicaRec</title>
       <link>https://micalius.com/micarec/</link>
@@ -721,21 +735,6 @@ Website: https://dazziapp.com/
 Commit: Add Dazzi to File Organization Tools (#5252)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7f81ecfa974f2094e846a9eb61b7e5e0c849da</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: Dazzi<br/>Description: 문서, 채팅, 메일 안의 내용을 검색하고 출처와 함께 답하며, 같은 파일의 여러 버전을 하나로 묶어 보여주는 AI 파일 관리자.<br/>Website: https://dazziapp.com/<br/>Commit: Add Dazzi to File Organization Tools (#5252)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7f81ecfa974f2094e846a9eb61b7e5e0c849da]]></content:encoded>
-    </item>
-    <item>
-      <title>Fileshaper</title>
-      <link>https://hollowbit.dev/fileshaper/</link>
-      <guid isPermaLink="false">c319736ac7e99210651ad1c8f01c00b19fa1d558:Fileshaper</guid>
-      <pubDate>Mon, 30 Nov 2026 05:43:52 GMT</pubDate>
-      <category>AI 도구 / 비디오</category>
-      <description>Category: AI 도구 / 비디오
-App: Fileshaper
-Description: 동영상을 원하는 용량으로 압축하고 HEIC 사진을 변환하며 PDF를 병합·분할·서명하는 오프라인 파일 도구.
-Website: https://hollowbit.dev/fileshaper/
-Open Source: https://github.com/hollowbit-dev/fileshaper
-Commit: Add Fileshaper (#4503)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558</description>
-      <content:encoded><![CDATA[Category: AI 도구 / 비디오<br/>App: Fileshaper<br/>Description: 동영상을 원하는 용량으로 압축하고 HEIC 사진을 변환하며 PDF를 병합·분할·서명하는 오프라인 파일 도구.<br/>Website: https://hollowbit.dev/fileshaper/<br/>Open Source: https://github.com/hollowbit-dev/fileshaper<br/>Commit: Add Fileshaper (#4503)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558]]></content:encoded>
     </item>
   </channel>
 </rss>

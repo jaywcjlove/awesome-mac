@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:34:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:43:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SpaceGlance</title>
+      <link>https://github.com/DenisVisualStudio/SpaceGlance</link>
+      <guid isPermaLink="false">198f1a38e32f69e3a69d221c820a8bc1b4486a28:SpaceGlance</guid>
+      <pubDate>Fri, 04 Dec 2026 05:43:17 GMT</pubDate>
+      <category>Utilities / Menu Bar Tools</category>
+      <description>Category: Utilities / Menu Bar Tools
+App: SpaceGlance
+Description: Shows used and free space of every disk in the menu bar (ring, bar or numbers) and in desktop widgets, with warning colors.
+Open Source: https://github.com/DenisVisualStudio/SpaceGlance
+Commit: Add SpaceGlance (#5430)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
+      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: SpaceGlance<br/>Description: Shows used and free space of every disk in the menu bar (ring, bar or numbers) and in desktop widgets, with warning colors.<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
+    </item>
     <item>
       <title>MicaRec</title>
       <link>https://micalius.com/micarec/</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/opennavo/OpenNavo
 Commit: Add OpenNavo to Package Managers (#3683)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b</description>
       <content:encoded><![CDATA[Category: Third Party App Markets / Package Managers<br/>App: OpenNavo<br/>Description: Open-source Homebrew GUI that installs and updates apps in one click and scans them for malware before installing.<br/>Website: https://opennavo.com<br/>Open Source: https://github.com/opennavo/OpenNavo<br/>Commit: Add OpenNavo to Package Managers (#3683)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b]]></content:encoded>
-    </item>
-    <item>
-      <title>Subele</title>
-      <link>https://github.com/carlostapiacl/subele</link>
-      <guid isPermaLink="false">fc7493e98cf786d0e2d7743a9f383e257d956c62:Subele</guid>
-      <pubDate>Mon, 30 Nov 2026 08:20:05 GMT</pubDate>
-      <category>Audio and Video Tools</category>
-      <description>Category: Audio and Video Tools
-App: Subele
-Description: Menu bar app that raises the system volume past 100% without a driver, using the macOS 14.2 process tap API and a limiter that prevents clipping.
-Open Source: https://github.com/carlostapiacl/subele
-Commit: Add Subele (#5254)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7493e98cf786d0e2d7743a9f383e257d956c62</description>
-      <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: Subele<br/>Description: Menu bar app that raises the system volume past 100% without a driver, using the macOS 14.2 process tap API and a limiter that prevents clipping.<br/>Open Source: https://github.com/carlostapiacl/subele<br/>Commit: Add Subele (#5254)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7493e98cf786d0e2d7743a9f383e257d956c62]]></content:encoded>
     </item>
   </channel>
 </rss>
