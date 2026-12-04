@@ -218,6 +218,7 @@ Awesome Mac
 * [MacVim](https://github.com/macvim-dev/macvim) - macOS用のテキストエディタVim。 [![][OSS]](https://github.com/macvim-dev/macvim) ![][FREE]
 * [micro](https://micro-editor.github.io) - モダンで直感的なターミナルベースのテキストエディタ。 [![][OSS]](https://github.com/ory/editor) ![][FREE]
 * [Neovim](https://github.com/neovim/neovim) - 拡張性と使いやすさに重点を置いたVimフォーク。 [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
+* [notePad++++](https://notepad-plus-plus-mac.com/) - Notepad++スタイルのテキストエディタ。マルチタブ、列モード、正規表現検索、Markdown・HTML・JSON・YAML・XMLツールを備える。オープンソースのTauri開発版はmacOSに対応し、App Store版は別配布。 [![][OSS]](https://github.com/stevetalkai/notepad4plus) [![][APP]](https://apps.apple.com/app/id6759166160?platform=mac)
 * [Nova](https://nova.app/) - Panic製の美しく、高速で、柔軟なネイティブMacコードエディタ。
 * [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - シンプルで集中できるメモ帳。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
 * [Sublime Text](http://www.sublimetext.com/3) - 高速なインターフェースと豊富なプラグインを備えたテキストエディタ。プラグインの詳細は[Sublime Text Plugins](editor-plugin-ja.md#sublime-text-plugin)をご覧ください。 [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)
