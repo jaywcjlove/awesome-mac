@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:07:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:19:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Flow Notes</title>
+      <link>https://inchigor.com/flow-notes/</link>
+      <guid isPermaLink="false">fedf35115addc4b9239ba6fa9284ed6499104147:Flow Notes</guid>
+      <pubDate>Fri, 04 Dec 2026 05:19:41 GMT</pubDate>
+      <category>読み書きツール / メモ・ノート</category>
+      <description>Category: 読み書きツール / メモ・ノート
+App: Flow Notes
+Description: 自分とのチャットのように記録するローカルファーストのメモアプリ。macOSとAndroid間の暗号化同期は任意で利用できます。
+Website: https://inchigor.com/flow-notes/
+Open Source: https://github.com/inchigor/flow-notes
+Commit: Add Flow Notes to Note-taking (#5408)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Flow Notes<br/>Description: 自分とのチャットのように記録するローカルファーストのメモアプリ。macOSとAndroid間の暗号化同期は任意で利用できます。<br/>Website: https://inchigor.com/flow-notes/<br/>Open Source: https://github.com/inchigor/flow-notes<br/>Commit: Add Flow Notes to Note-taking (#5408)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147]]></content:encoded>
+    </item>
     <item>
       <title>Glim</title>
       <link>https://github.com/glimapp/glim</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/hollowbit-dev/captionshaper
 Commit: Add Captionshaper (#4504)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9</description>
       <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Captionshaper<br/>Description: 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![][OSS]](https://github.com/hollowbit-dev/captionshaper)<br/>Website: https://hollowbit.dev/captionshaper/<br/>Open Source: https://github.com/hollowbit-dev/captionshaper<br/>Commit: Add Captionshaper (#4504)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aeb0732496257caf65d4efa5a60e463a7563bb9]]></content:encoded>
-    </item>
-    <item>
-      <title>Grip</title>
-      <link>https://bestboy.dev/grip</link>
-      <guid isPermaLink="false">8f5dcb94c890ea2530bb9507266bf9f59e66346b:Grip</guid>
-      <pubDate>Mon, 30 Nov 2026 03:09:19 GMT</pubDate>
-      <category>デザインとプロダクト / 画面録画</category>
-      <description>Category: デザインとプロダクト / 画面録画
-App: Grip
-Description: クリック位置への自動ズーム、カーソルの平滑化、オンデバイスでの音声字幕に対応したオープンソースの画面録画・編集ツール。
-Website: https://bestboy.dev/grip
-Open Source: https://github.com/bestboystudio/grip
-Commit: Add Grip to Screen Recording (#5235)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f5dcb94c890ea2530bb9507266bf9f59e66346b</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / 画面録画<br/>App: Grip<br/>Description: クリック位置への自動ズーム、カーソルの平滑化、オンデバイスでの音声字幕に対応したオープンソースの画面録画・編集ツール。<br/>Website: https://bestboy.dev/grip<br/>Open Source: https://github.com/bestboystudio/grip<br/>Commit: Add Grip to Screen Recording (#5235)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f5dcb94c890ea2530bb9507266bf9f59e66346b]]></content:encoded>
     </item>
   </channel>
 </rss>
