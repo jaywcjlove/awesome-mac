@@ -2112,6 +2112,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Juice](https://github.com/brianmichel/Juice) - Enhanced battery information display. [![][OSS]](https://github.com/brianmichel/Juice) ![][FREE]
 * [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - Caffeine alternative with dark mode support. [![][OSS]](https://github.com/newmarcel/KeepingYouAwake)
 * [Kombucha](https://github.com/askuksov/kombucha) - Menu bar battery charge limiter that stops charging at a chosen level to extend battery lifespan. [![][OSS]](https://github.com/askuksov/kombucha) ![][FREE] ![][NAT]
+* [LaunchGate](https://launchgate.dev) - Holds chosen macOS login items until a real network reachability probe answers, with per-app staggering and one-click startup restoration.
 * [LD Manager](https://codonic.dev/apps/ldmanager) - Open-source launchd manager that shows every LaunchAgent and LaunchDaemon, explains why a job isn't running, and edits plists losslessly with diffs and backups. [![][OSS]](https://github.com/roeehrl/ldmanager) ![][FREE] ![][NAT]
 * [Lockpaw](https://getlockpaw.com) - Covers the screen and keeps your Mac awake while AI coding agents run, and glows when one needs you. [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]
 * [Mac Monitor](https://github.com/Ahmadjondev/MacMonitor) - Lightweight menu bar monitor for RAM, CPU, network and disk, focused on memory pressure. [![][OSS]](https://github.com/Ahmadjondev/MacMonitor) ![][FREE] ![][NAT]
