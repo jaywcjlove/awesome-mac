@@ -886,6 +886,7 @@ Awesome Mac
 * [Quick Recorder](https://lihaoyun6.github.io/quickrecorder/) - macOS用の軽量で高パフォーマンスのスクリーンレコーダー。 [![][OSS]](https://github.com/lihaoyun6/QuickRecorder) ![][FREE]
 * [Recordly](https://recordly.dev/) - デモ、チュートリアル、プロダクト動画向けのオープンソース画面録画・編集ツール。 [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - 内蔵エディター付きの画面録画ツール。 [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
+* [ReMynd](https://remyndai.com/) - 画面と通話を記録し、ローカルで検索・質問できる履歴を作るアプリ。AIエージェント向けのMCPサーバーを備え、無料・有料プランに対応。 ![][NAT]
 * [Screen Studio](https://www.screen.studio/) - 自動モーション効果で見栄えのする動画を作れる画面録画ツール。
 * [ScreenKite](https://www.screenkite.com/) - 自動ズーム、AI機能強化、デバイスモックアップ、テレプロンプターを備えたネイティブ画面録画・編集ツール。 ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - 数分で洗練された画面録画動画を作れるツール。
