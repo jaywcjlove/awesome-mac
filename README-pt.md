@@ -46,6 +46,7 @@
 
 <p style="display: inline_block">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -852,6 +853,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Screenize](https://syi0808.github.io/screenize/) - Gravador de tela de código aberto com zoom automático, efeitos de cursor e edição em linha do tempo. [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]
 * [Screenpipe](https://github.com/screenpipe/screenpipe) - Gravador de tela e áudio com código disponível, histórico local pesquisável, IA na nuvem opcional e planos gratuito e pago.
 * [Snagit](https://www.techsmith.com/screen-capture.html) - Software de captura e gravação de tela. Simples e poderoso.
+* [StepCast](https://stepcast.meloza.app) - Gravador de passos na barra de menus que transforma cliques em guias HTML interativos, tutoriais em Markdown e capturas com dados sensíveis ocultados, com cofre local pesquisável e planos gratuito e pago. [![][OSS]](https://github.com/zhanghucheng/stepcast) ![][NAT]
 * [Tight Studio](https://tight.studio/) - Gravador de tela com zoom inteligente, legendas e narrações com IA.
 * [TinyRecorder](https://www.tinyrecorder.app/en/) - Gravador de tela leve para telas, janelas, apps, áudio do sistema e iPhone ou iPad conectado; um fork mantido do QuickRecorder. [![][OSS]](https://github.com/33to9/TinyRecorder) ![][FREE]
 * [Zappy](https://zapier.com/zappy) - Zappy é um app de captura de tela e gravação de tela em um só. Tem algumas ferramentas simples de edição integradas.
@@ -908,6 +910,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Ferramentas de IA
 
+* [Agent Duel](https://agentduel.com) - App de desktop de código aberto para testes cegos de modelos de IA para programação. Dois modelos ocultos trabalham lado a lado no mesmo prompt no seu projeto, você fica com o melhor resultado e os votos formam um ranking público. [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - App de desktop de código aberto para coordenar agentes autônomos de programação com IA por meio de mensagens de equipe, quadros de tarefas e revisão de código. [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - TUI local-first para inspecionar sessões de agentes de programação com IA, custos, tokens, latência, falhas de ferramentas, saúde e diffs. [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - App de barra de menu de código aberto que mostra os limites de uso do Claude, Codex, Copilot, Gemini CLI e Cursor, lista todas as sessões de agentes em execução e responde aos pedidos de permissão a partir de uma notificação. [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
@@ -1183,6 +1186,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Shiyin](https://shiyin.weibuilds.com) - Gravador de reuniões de código aberto que transcreve no dispositivo, identifica os falantes e gera anotações com marcação de tempo usando sua própria assinatura do Claude ou do ChatGPT. [![][OSS]](https://github.com/juinwei7/Shiyin) ![][FREE]
 * [Stargate DAW](https://github.com/stargatedaw/stargate) - Uma estação de trabalho de áudio digital (DAW) completa e um conjunto de plug-ins. [![][OSS]](https://github.com/aria2) ![][FREE]
 * [Stelix](https://getstelix.com) - Separação de stems ao vivo para o Mac: divide o áudio de qualquer app em voz, bateria, baixo e outros em tempo real, para aumentar, baixar ou ouvir sozinha cada parte, tudo no próprio dispositivo. [![][OSS]](https://github.com/stelix-app/stelix) ![][FREE]
+* [Stenografista](https://github.com/pantafive/stenografista) - Gravador de chamadas que transcreve, identifica os falantes e resume chamadas de qualquer app no próprio dispositivo, com busca em texto completo e um servidor MCP local para agentes de IA. [![][OSS]](https://github.com/pantafive/stenografista) ![][FREE]
 * [SystemEQ for Mac](https://denzam.github.io/SystemEQ-for-Mac/) - Equalizador paramétrico gratuito e de código aberto para todo o sistema, com predefinições AutoEQ, calibração auditiva e visualização em tempo real. [![][OSS]](https://github.com/denzam/SystemEQ-for-Mac) ![][FREE]
 * [Tingo](https://github.com/tancheng33/tingo) - Aplicativo de notas de reunião de código aberto que grava qualquer chamada, transcreve e diferencia os falantes no dispositivo, e gera atas em que cada ponto leva ao áudio original, usando o LLM que você escolher. [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
 * [Utter](https://github.com/h3x-levi/Utter) - Ditado de voz e transcrição de reuniões no dispositivo, com tecnologia whisper.cpp e Metal. [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]
@@ -1310,6 +1314,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Yalqen](https://yalqen.com/) - Navegador Chromium de código aberto para desenvolvedores, com abas verticais, barra de comandos priorizando o teclado, ferramentas de desenvolvedor integradas e bloqueio de anúncios e rastreadores. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Yandex](https://browser.yandex.com/) - O navegador rápido e seguro da Yandex para computadores. ![][FREE]
 * [Zen](https://zen-browser.app/) - Um navegador lindamente projetado, focado em privacidade e com muitos recursos ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
+* [Zigzag](https://zigzagbrowser.com/) - Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
 
 ## Ferramentas de Tradução
 
@@ -1759,6 +1764,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - Remapeie teclas e personalize o comportamento do teclado no macOS. [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Cowboy](https://github.com/zenangst/KeyboardCowboy) - O utilitário de atalhos de teclado que faltava no macOS. [![][OSS] ![][FREE]](https://github.com/zenangst/KeyboardCowboy)
 * [Keyboard Maestro](https://www.keyboardmaestro.com) - Automatize tarefas repetitivas com gatilhos e macros.
+* [Keyly](https://keyly-docs.com) - Toque duas vezes no Caps Lock para ver todos os atalhos de teclado do app ativo, lidos direto da barra de menus. [![][OSS]](https://github.com/hoaiphongdev/keyly) ![][FREE] ![][NAT]
 * [Keytty](https://keytty.com) - App para manter as mãos no teclado. Mova, clique, role, arraste e muito mais com poucos toques.
 * [Launchy](https://apple.co/3PLI2AH) - Um lançador e alternador de apps que usa um menu radial.
 * [Lazy](https://www.lazy-app.com/) - Comandos pelo teclado para gerenciar o seu ambiente diretamente do seu Mac.
