@@ -909,6 +909,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Ferramentas de IA
 
+* [Agent Duel](https://agentduel.com) - App de desktop de código aberto para testes cegos de modelos de IA para programação. Dois modelos ocultos trabalham lado a lado no mesmo prompt no seu projeto, você fica com o melhor resultado e os votos formam um ranking público. [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - App de desktop de código aberto para coordenar agentes autônomos de programação com IA por meio de mensagens de equipe, quadros de tarefas e revisão de código. [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - TUI local-first para inspecionar sessões de agentes de programação com IA, custos, tokens, latência, falhas de ferramentas, saúde e diffs. [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - App de barra de menu de código aberto que mostra os limites de uso do Claude, Codex, Copilot, Gemini CLI e Cursor, lista todas as sessões de agentes em execução e responde aos pedidos de permissão a partir de uma notificação. [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
