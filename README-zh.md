@@ -620,6 +620,7 @@ Awesome Mac
 * [Avatar Studio](https://github.com/keellab-dev/avatar-studio) - 100% 本机离线的 Apple Silicon 录屏与剪辑工具，支持 60Hz 自动运镜、3D VRM / Live2D 虚拟形象、隐形提词器、离线语音文字剪辑与 AI CLI 热重载。 [![][OSS]](https://github.com/keellab-dev/avatar-studio) ![][FREE]
 * [Back to Bug](https://github.com/skarpovdev/backtobug) - 菜单栏录屏工具，可将最近一段时间的屏幕活动保存为视频，用于报告错误。 [![][OSS]](https://github.com/skarpovdev/backtobug) ![][FREE]
 * [BetterCapture](https://jsattler.github.io/BetterCapture/) - 免费开源的专业屏幕录制工具。[![][OSS]](https://github.com/jsattler/BetterCapture) ![][FREE]
+* [CamSwitch](https://camswitch.app/) - 支持实时切换机位、独立录制各机位和直播的屏幕与多机位录制工具。
 * [Caplo](https://github.com/icloudza/caplo) - 录屏后可直接编辑，支持自动运镜、光标美化、画布与字幕处理。
 * [GifCapture](https://github.com/onmyway133/GifCapture) - 开源 macOS 截屏生成 Gif 工具。[![][OSS]](https://github.com/onmyway133/GifCapture) ![][FREE]
 * [Gifox](https://gifox.app) - 专业的高颜值 GIF 录制应用。
