@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:27:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:53:12 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>EQ</title>
+      <link>https://dylenq.github.io/macos-parametric-eq/</link>
+      <guid isPermaLink="false">92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8:EQ</guid>
+      <pubDate>Fri, 04 Dec 2026 10:53:12 GMT</pubDate>
+      <category>オーディオ・ビデオツール / オーディオ録音・処理</category>
+      <description>Category: オーディオ・ビデオツール / オーディオ録音・処理
+App: EQ
+Description: AutoEq プロファイルを読み込める、オーディオドライバ不要の無料オープンソースのシステム全体向けパラメトリックイコライザー。
+Website: https://dylenq.github.io/macos-parametric-eq/
+Open Source: https://github.com/dylenq/macos-parametric-eq
+Commit: Add EQ to Audio and Video Tools (#5394)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール / オーディオ録音・処理<br/>App: EQ<br/>Description: AutoEq プロファイルを読み込める、オーディオドライバ不要の無料オープンソースのシステム全体向けパラメトリックイコライザー。<br/>Website: https://dylenq.github.io/macos-parametric-eq/<br/>Open Source: https://github.com/dylenq/macos-parametric-eq<br/>Commit: Add EQ to Audio and Video Tools (#5394)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8]]></content:encoded>
+    </item>
     <item>
       <title>vz</title>
       <link>https://rayanparsa.github.io/vz/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/hollowbit-dev/clipshaper
 Commit: Add Clipshaper (#5232)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd</description>
       <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Clipshaper<br/>Description: 長い動画を字幕付きの縦型ショート動画に変換する、透かしなしの無料オフラインアプリ。<br/>Website: https://hollowbit.dev/clipshaper/<br/>Open Source: https://github.com/hollowbit-dev/clipshaper<br/>Commit: Add Clipshaper (#5232)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenNavo</title>
-      <link>https://opennavo.com</link>
-      <guid isPermaLink="false">6305e95e820a02bf7aaa30df2260b29380a5225b:OpenNavo</guid>
-      <pubDate>Mon, 30 Nov 2026 08:29:55 GMT</pubDate>
-      <category>サードパーティアプリマーケット / パッケージマネージャー</category>
-      <description>Category: サードパーティアプリマーケット / パッケージマネージャー
-App: OpenNavo
-Description: ワンクリックでアプリをインストール・更新し、インストール前にマルウェアをスキャンするオープンソースのHomebrew GUI。
-Website: https://opennavo.com
-Open Source: https://github.com/opennavo/OpenNavo
-Commit: Add OpenNavo to Package Managers (#3683)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b</description>
-      <content:encoded><![CDATA[Category: サードパーティアプリマーケット / パッケージマネージャー<br/>App: OpenNavo<br/>Description: ワンクリックでアプリをインストール・更新し、インストール前にマルウェアをスキャンするオープンソースのHomebrew GUI。<br/>Website: https://opennavo.com<br/>Open Source: https://github.com/opennavo/OpenNavo<br/>Commit: Add OpenNavo to Package Managers (#3683)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b]]></content:encoded>
     </item>
   </channel>
 </rss>
