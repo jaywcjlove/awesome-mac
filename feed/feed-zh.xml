@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:34:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:43:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SpaceGlance</title>
+      <link>https://github.com/DenisVisualStudio/SpaceGlance</link>
+      <guid isPermaLink="false">198f1a38e32f69e3a69d221c820a8bc1b4486a28:SpaceGlance</guid>
+      <pubDate>Fri, 04 Dec 2026 05:43:17 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: SpaceGlance
+Description: 在菜单栏（圆环、条形或数字）和桌面小组件里显示每块磁盘的已用和剩余空间，空间不足时变色提醒。
+Open Source: https://github.com/DenisVisualStudio/SpaceGlance
+Commit: Add SpaceGlance (#5430)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: SpaceGlance<br/>Description: 在菜单栏（圆环、条形或数字）和桌面小组件里显示每块磁盘的已用和剩余空间，空间不足时变色提醒。<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
+    </item>
     <item>
       <title>MicaRec</title>
       <link>https://micalius.com/micarec/</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/opennavo/OpenNavo
 Commit: Add OpenNavo to Package Managers (#3683)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b</description>
       <content:encoded><![CDATA[Category: 第三方应用市场APP / 正版<br/>App: OpenNavo<br/>Description: 一键安装和更新 App、安装前先扫描恶意软件的开源 Homebrew 图形客户端。<br/>Website: https://opennavo.com<br/>Open Source: https://github.com/opennavo/OpenNavo<br/>Commit: Add OpenNavo to Package Managers (#3683)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b]]></content:encoded>
-    </item>
-    <item>
-      <title>Subele</title>
-      <link>https://github.com/carlostapiacl/subele</link>
-      <guid isPermaLink="false">fc7493e98cf786d0e2d7743a9f383e257d956c62:Subele</guid>
-      <pubDate>Mon, 30 Nov 2026 08:20:05 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: Subele
-Description: 菜单栏应用，无需安装驱动即可将系统音量提升到 100% 以上，基于 macOS 14.2 的 process tap API，并用限幅器避免削波。
-Open Source: https://github.com/carlostapiacl/subele
-Commit: Add Subele (#5254)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7493e98cf786d0e2d7743a9f383e257d956c62</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Subele<br/>Description: 菜单栏应用，无需安装驱动即可将系统音量提升到 100% 以上，基于 macOS 14.2 的 process tap API，并用限幅器避免削波。<br/>Open Source: https://github.com/carlostapiacl/subele<br/>Commit: Add Subele (#5254)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7493e98cf786d0e2d7743a9f383e257d956c62]]></content:encoded>
     </item>
   </channel>
 </rss>
