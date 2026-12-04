@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:37:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:27:34 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>vz</title>
+      <link>https://rayanparsa.github.io/vz/</link>
+      <guid isPermaLink="false">6e458f635531d6170c3191a2a2fd46d39f4b017e:vz</guid>
+      <pubDate>Fri, 04 Dec 2026 07:27:34 GMT</pubDate>
+      <category>虚拟机</category>
+      <description>Category: 虚拟机
+App: vz
+Description: 开源命令行工具，用一个 YAML 文件创建由 Linux 虚拟机、交换机和网线组成的实验环境。
+Website: https://rayanparsa.github.io/vz/
+Open Source: https://github.com/rayanparsa/vz
+Commit: Add vz to Virtualization (#5392)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e</description>
+      <content:encoded><![CDATA[Category: 虚拟机<br/>App: vz<br/>Description: 开源命令行工具，用一个 YAML 文件创建由 Linux 虚拟机、交换机和网线组成的实验环境。<br/>Website: https://rayanparsa.github.io/vz/<br/>Open Source: https://github.com/rayanparsa/vz<br/>Commit: Add vz to Virtualization (#5392)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e]]></content:encoded>
+    </item>
     <item>
       <title>Aster</title>
       <link>https://aster.foo/</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/conrader/swarmhub
 Commit: Add SwarmHub to AI Tools (#5279)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: SwarmHub<br/>Description: 开源原生应用，可在本机或 SSH 服务器上把 Claude Code、Codex、Gemini CLI (beta) 和 OpenCode 作为常驻聊天机器人运行。<br/>Website: https://swarmhub.org<br/>Open Source: https://github.com/conrader/swarmhub<br/>Commit: Add SwarmHub to AI Tools (#5279)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349]]></content:encoded>
-    </item>
-    <item>
-      <title>Ferris IDEA</title>
-      <link>https://github.com/DamienDrash/ferris-idea</link>
-      <guid isPermaLink="false">27fc046f4d92df9e13845900ac40420ff686a473:Ferris IDEA</guid>
-      <pubDate>Tue, 01 Dec 2026 02:51:43 GMT</pubDate>
-      <category>开发者工具 / 编辑器</category>
-      <description>Category: 开发者工具 / 编辑器
-App: Ferris IDEA
-Description: 开源的 Rust IDE，内置 SQL 客户端，并将其操作作为 MCP 工具提供给你自带的 AI 代理。
-Open Source: https://github.com/DamienDrash/ferris-idea
-Commit: Add Ferris IDEA to IDEs (#5294)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/27fc046f4d92df9e13845900ac40420ff686a473</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 编辑器<br/>App: Ferris IDEA<br/>Description: 开源的 Rust IDE，内置 SQL 客户端，并将其操作作为 MCP 工具提供给你自带的 AI 代理。<br/>Open Source: https://github.com/DamienDrash/ferris-idea<br/>Commit: Add Ferris IDEA to IDEs (#5294)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/27fc046f4d92df9e13845900ac40420ff686a473]]></content:encoded>
     </item>
   </channel>
 </rss>
