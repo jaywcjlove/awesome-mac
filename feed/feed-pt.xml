@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:40:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:55:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>StepCast</title>
+      <link>https://stepcast.meloza.app</link>
+      <guid isPermaLink="false">0a145a0e42806510b79bc1b6a485e8b82eee08d9:StepCast</guid>
+      <pubDate>Fri, 04 Dec 2026 04:55:05 GMT</pubDate>
+      <category>Design e Produto / Gravação de Tela</category>
+      <description>Category: Design e Produto / Gravação de Tela
+App: StepCast
+Description: Gravador de passos na barra de menus que transforma cliques em guias HTML interativos, tutoriais em Markdown e capturas com dados sensíveis ocultados, com cofre local pesquisável e planos gratuito e pago.
+Website: https://stepcast.meloza.app
+Open Source: https://github.com/zhanghucheng/stepcast
+Commit: Add StepCast to Screen Recording (#5426)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9</description>
+      <content:encoded><![CDATA[Category: Design e Produto / Gravação de Tela<br/>App: StepCast<br/>Description: Gravador de passos na barra de menus que transforma cliques em guias HTML interativos, tutoriais em Markdown e capturas com dados sensíveis ocultados, com cofre local pesquisável e planos gratuito e pago.<br/>Website: https://stepcast.meloza.app<br/>Open Source: https://github.com/zhanghucheng/stepcast<br/>Commit: Add StepCast to Screen Recording (#5426)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9]]></content:encoded>
+    </item>
     <item>
       <title>Stenografista</title>
       <link>https://github.com/pantafive/stenografista</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/anton-abyzov/specwithcode
 Commit: Add SpecWithCode to AI Tools (#4926)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bff137fb5120c55ae1db7787000a6c1bb94250d</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: SpecWithCode<br/>Description: App de desktop de código aberto (MIT) que executa threads do Claude Code, Codex e GitHub Copilot lado a lado, com um coordenador de projeto e um git worktree por tarefa.<br/>Website: https://specwithcode.com<br/>Open Source: https://github.com/anton-abyzov/specwithcode<br/>Commit: Add SpecWithCode to AI Tools (#4926)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bff137fb5120c55ae1db7787000a6c1bb94250d]]></content:encoded>
-    </item>
-    <item>
-      <title>Vaquero</title>
-      <link>https://github.com/BitWise-0x/Vaquero</link>
-      <guid isPermaLink="false">b7dcd29ccfe61868867a9f45181a18ebab5019d0:Vaquero</guid>
-      <pubDate>Tue, 24 Nov 2026 02:50:00 GMT</pubDate>
-      <category>Design e Produto / Outras Ferramentas</category>
-      <description>Category: Design e Produto / Outras Ferramentas
-App: Vaquero
-Description: Aprende um rosto a partir de algumas fotos e encontra todas as fotos e vídeos dessa pessoa nas suas pastas, totalmente offline.
-Open Source: https://github.com/BitWise-0x/Vaquero
-Commit: Add Vaquero to Other Tools (#4894)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7dcd29ccfe61868867a9f45181a18ebab5019d0</description>
-      <content:encoded><![CDATA[Category: Design e Produto / Outras Ferramentas<br/>App: Vaquero<br/>Description: Aprende um rosto a partir de algumas fotos e encontra todas as fotos e vídeos dessa pessoa nas suas pastas, totalmente offline.<br/>Open Source: https://github.com/BitWise-0x/Vaquero<br/>Commit: Add Vaquero to Other Tools (#4894)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7dcd29ccfe61868867a9f45181a18ebab5019d0]]></content:encoded>
     </item>
   </channel>
 </rss>
