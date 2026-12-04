@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:53:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:05:40 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Bento</title>
+      <link>https://takeitapart.app/</link>
+      <guid isPermaLink="false">55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5:Bento</guid>
+      <pubDate>Fri, 04 Dec 2026 11:05:40 GMT</pubDate>
+      <category>教育</category>
+      <description>Category: 教育
+App: Bento
+Description: 学习软件是如何运作的：提问即可得到代码能直接运行的课程，或粘贴 GitHub 仓库，用一张图和通俗的语言看懂整个应用。
+Website: https://takeitapart.app/
+Open Source: https://github.com/lhz56/bento
+Commit: Add Bento to Education (#5395)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5</description>
+      <content:encoded><![CDATA[Category: 教育<br/>App: Bento<br/>Description: 学习软件是如何运作的：提问即可得到代码能直接运行的课程，或粘贴 GitHub 仓库，用一张图和通俗的语言看懂整个应用。<br/>Website: https://takeitapart.app/<br/>Open Source: https://github.com/lhz56/bento<br/>Commit: Add Bento to Education (#5395)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5]]></content:encoded>
+    </item>
     <item>
       <title>EQ</title>
       <link>https://dylenq.github.io/macos-parametric-eq/</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/Enzoo404/gravitybox
 Commit: Add GravityBox to Menu Bar Tools (#5282)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: GravityBox<br/>Description: Google Antigravity 原生 Swift 菜单栏面板与控制台，支持 5 小时/周配额监控、对话实时遥测 HUD、等效 API 费用统计、多账号安全切换与免 TUN 代理。<br/>Open Source: https://github.com/Enzoo404/gravitybox<br/>Commit: Add GravityBox to Menu Bar Tools (#5282)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313]]></content:encoded>
-    </item>
-    <item>
-      <title>ClickSound</title>
-      <link>https://github.com/bananapie228/click-sound</link>
-      <guid isPermaLink="false">1aeffe15d6d20955382c6293bf94720cbbf3265e:ClickSound</guid>
-      <pubDate>Tue, 01 Dec 2026 03:07:50 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: ClickSound
-Description: 打字时播放真实机械键盘轴体的录音，支持按应用静音，通话时自动静音。
-Open Source: https://github.com/bananapie228/click-sound
-Commit: Add ClickSound to Menu Bar Tools (#5281)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: ClickSound<br/>Description: 打字时播放真实机械键盘轴体的录音，支持按应用静音，通话时自动静音。<br/>Open Source: https://github.com/bananapie228/click-sound<br/>Commit: Add ClickSound to Menu Bar Tools (#5281)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e]]></content:encoded>
     </item>
   </channel>
 </rss>
