@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:27:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:53:12 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>EQ</title>
+      <link>https://dylenq.github.io/macos-parametric-eq/</link>
+      <guid isPermaLink="false">92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8:EQ</guid>
+      <pubDate>Fri, 04 Dec 2026 10:53:12 GMT</pubDate>
+      <category>오디오 및 비디오 도구</category>
+      <description>Category: 오디오 및 비디오 도구
+App: EQ
+Description: AutoEq 프로필을 불러올 수 있고 오디오 드라이버가 필요 없는 무료 오픈 소스 시스템 전체 파라메트릭 이퀄라이저.
+Website: https://dylenq.github.io/macos-parametric-eq/
+Open Source: https://github.com/dylenq/macos-parametric-eq
+Commit: Add EQ to Audio and Video Tools (#5394)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8</description>
+      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: EQ<br/>Description: AutoEq 프로필을 불러올 수 있고 오디오 드라이버가 필요 없는 무료 오픈 소스 시스템 전체 파라메트릭 이퀄라이저.<br/>Website: https://dylenq.github.io/macos-parametric-eq/<br/>Open Source: https://github.com/dylenq/macos-parametric-eq<br/>Commit: Add EQ to Audio and Video Tools (#5394)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8]]></content:encoded>
+    </item>
     <item>
       <title>vz</title>
       <link>https://rayanparsa.github.io/vz/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/hollowbit-dev/clipshaper
 Commit: Add Clipshaper (#5232)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd</description>
       <content:encoded><![CDATA[Category: AI 도구 / 비디오<br/>App: Clipshaper<br/>Description: 긴 영상을 자막이 있는 세로형 짧은 클립으로 만들어 주는 워터마크 없는 무료 오프라인 앱.<br/>Website: https://hollowbit.dev/clipshaper/<br/>Open Source: https://github.com/hollowbit-dev/clipshaper<br/>Commit: Add Clipshaper (#5232)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenNavo</title>
-      <link>https://opennavo.com</link>
-      <guid isPermaLink="false">6305e95e820a02bf7aaa30df2260b29380a5225b:OpenNavo</guid>
-      <pubDate>Mon, 30 Nov 2026 08:29:55 GMT</pubDate>
-      <category>서드파티 앱 마켓</category>
-      <description>Category: 서드파티 앱 마켓
-App: OpenNavo
-Description: 앱을 원클릭으로 설치·업데이트하고 설치 전에 악성 코드를 검사하는 오픈 소스 Homebrew GUI.
-Website: https://opennavo.com
-Open Source: https://github.com/opennavo/OpenNavo
-Commit: Add OpenNavo to Package Managers (#3683)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b</description>
-      <content:encoded><![CDATA[Category: 서드파티 앱 마켓<br/>App: OpenNavo<br/>Description: 앱을 원클릭으로 설치·업데이트하고 설치 전에 악성 코드를 검사하는 오픈 소스 Homebrew GUI.<br/>Website: https://opennavo.com<br/>Open Source: https://github.com/opennavo/OpenNavo<br/>Commit: Add OpenNavo to Package Managers (#3683)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b]]></content:encoded>
     </item>
   </channel>
 </rss>
