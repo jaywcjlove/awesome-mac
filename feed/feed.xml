@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:33:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:40:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Stenografista</title>
+      <link>https://github.com/pantafive/stenografista</link>
+      <guid isPermaLink="false">d5dd7389805ed95d0cc669836f507ed4c273aeed:Stenografista</guid>
+      <pubDate>Fri, 04 Dec 2026 04:40:11 GMT</pubDate>
+      <category>Audio and Video Tools / Audio Record and Process</category>
+      <description>Category: Audio and Video Tools / Audio Record and Process
+App: Stenografista
+Description: Call recorder that transcribes, labels speakers and summarizes calls from any app on-device, with full-text search and a local MCP server for AI agents.
+Open Source: https://github.com/pantafive/stenografista
+Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed</description>
+      <content:encoded><![CDATA[Category: Audio and Video Tools / Audio Record and Process<br/>App: Stenografista<br/>Description: Call recorder that transcribes, labels speakers and summarizes calls from any app on-device, with full-text search and a local MCP server for AI agents.<br/>Open Source: https://github.com/pantafive/stenografista<br/>Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed]]></content:encoded>
+    </item>
     <item>
       <title>Branchline</title>
       <link>https://vladboyarinov1.github.io/branchline/</link>
@@ -723,22 +737,6 @@ Open Source: https://github.com/bestboystudio/grip
 Commit: Add Grip to Screen Recording (#5235)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f5dcb94c890ea2530bb9507266bf9f59e66346b</description>
       <content:encoded><![CDATA[Category: Design and Product / Screen Recording<br/>App: Grip<br/>Description: Open-source screen recorder and editor that zooms where you click, smooths the cursor, and captions your voice on device.<br/>Website: https://bestboy.dev/grip<br/>Open Source: https://github.com/bestboystudio/grip<br/>Commit: Add Grip to Screen Recording (#5235)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f5dcb94c890ea2530bb9507266bf9f59e66346b]]></content:encoded>
-    </item>
-    <item>
-      <title>OffSight</title>
-      <link>https://storiinnovations.github.io/OffSight/</link>
-      <guid isPermaLink="false">e35f3b7a523cc775f3babb913a92d9a48847eae9:OffSight</guid>
-      <pubDate>Mon, 30 Nov 2026 02:57:34 GMT</pubDate>
-      <category>Security Tools</category>
-      <description>Category: Security Tools
-App: OffSight
-Description: A software camera shutter that shows meeting apps a &quot;Camera off&quot; picture until you approve live video.
-Website: https://storiinnovations.github.io/OffSight/
-Open Source: https://github.com/StoriInnovations/OffSight
-App Store: https://apps.apple.com/us/app/offsight/id6821906917
-Commit: Add OffSight to Security Tools (#5230)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e35f3b7a523cc775f3babb913a92d9a48847eae9</description>
-      <content:encoded><![CDATA[Category: Security Tools<br/>App: OffSight<br/>Description: A software camera shutter that shows meeting apps a &quot;Camera off&quot; picture until you approve live video.<br/>Website: https://storiinnovations.github.io/OffSight/<br/>Open Source: https://github.com/StoriInnovations/OffSight<br/>App Store: https://apps.apple.com/us/app/offsight/id6821906917<br/>Commit: Add OffSight to Security Tools (#5230)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e35f3b7a523cc775f3babb913a92d9a48847eae9]]></content:encoded>
     </item>
   </channel>
 </rss>
