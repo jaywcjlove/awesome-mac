@@ -1934,6 +1934,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Luminescent](https://naden.co) - Traga de volta os Atalhos de Retroiluminação do Teclado para o MacBook.
 * [MaCursor](https://github.com/writronic/MaCursor) - Temas de cursor personalizados para macOS. [![][OSS]](https://github.com/writronic/MaCursor) ![][FREE]
 * [Lunar](https://lunar.fyi/) - Ajuda você a ajustar o brilho, o contraste e o volume do seu monitor externo. [![][OSS]](https://github.com/alin23/Lunar) ![][FREE]
+* [LuxCurve](https://github.com/nonml/LuxCurve) - App de código aberto na barra de menus que substitui o brilho automático da tela integrada por uma curva de brilho e temperatura de cor calibrada conforme suas preferências. [![][OSS]](https://github.com/nonml/LuxCurve) ![][FREE] ![][NAT]
 * [Pokelet](https://smcnab1.github.io/pokelet/) - Um app leve e divertido para macOS que dá vida ao cursor com personagens animados, efeitos de clique e sons. [![][OSS]](https://github.com/smcnab1/pokelet) ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - App de código aberto na barra de menus que agenda o filtro de cor, o brilho e a aparência Claro/Escuro, escurecendo a tela para vermelho profundo à noite. [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [Shifty](https://shifty.natethompson.io) - App para macOS na barra de menus que oferece mais controle sobre o Night Shift. [![][OSS]](https://github.com/thompsonate/Shifty)
