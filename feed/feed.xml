@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:43:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:52:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Metanoia Clean</title>
+      <link>https://github.com/juanfraguirao/metanoia-clean</link>
+      <guid isPermaLink="false">c2392edb504220046073be07b7668c6695e5631a:Metanoia Clean</guid>
+      <pubDate>Fri, 04 Dec 2026 05:52:05 GMT</pubDate>
+      <category>Utilities / Cleanup and Uninstall</category>
+      <description>Category: Utilities / Cleanup and Uninstall
+App: Metanoia Clean
+Description: Free, open-source SwiftUI cleaner for junk, large files, duplicates and app leftovers, with a sunburst disk map, that moves everything to the Trash and never touches protected folders.
+Open Source: https://github.com/juanfraguirao/metanoia-clean
+Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a</description>
+      <content:encoded><![CDATA[Category: Utilities / Cleanup and Uninstall<br/>App: Metanoia Clean<br/>Description: Free, open-source SwiftUI cleaner for junk, large files, duplicates and app leftovers, with a sunburst disk map, that moves everything to the Trash and never touches protected folders.<br/>Open Source: https://github.com/juanfraguirao/metanoia-clean<br/>Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a]]></content:encoded>
+    </item>
     <item>
       <title>SpaceGlance</title>
       <link>https://github.com/DenisVisualStudio/SpaceGlance</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/hollowbit-dev/clipshaper
 Commit: Add Clipshaper (#5232)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd</description>
       <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: Clipshaper<br/>Description: Free, offline clip maker that turns long videos into short vertical clips with captions and no watermark.<br/>Website: https://hollowbit.dev/clipshaper/<br/>Open Source: https://github.com/hollowbit-dev/clipshaper<br/>Commit: Add Clipshaper (#5232)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenNavo</title>
-      <link>https://opennavo.com</link>
-      <guid isPermaLink="false">6305e95e820a02bf7aaa30df2260b29380a5225b:OpenNavo</guid>
-      <pubDate>Mon, 30 Nov 2026 08:29:55 GMT</pubDate>
-      <category>Third Party App Markets / Package Managers</category>
-      <description>Category: Third Party App Markets / Package Managers
-App: OpenNavo
-Description: Open-source Homebrew GUI that installs and updates apps in one click and scans them for malware before installing.
-Website: https://opennavo.com
-Open Source: https://github.com/opennavo/OpenNavo
-Commit: Add OpenNavo to Package Managers (#3683)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b</description>
-      <content:encoded><![CDATA[Category: Third Party App Markets / Package Managers<br/>App: OpenNavo<br/>Description: Open-source Homebrew GUI that installs and updates apps in one click and scans them for malware before installing.<br/>Website: https://opennavo.com<br/>Open Source: https://github.com/opennavo/OpenNavo<br/>Commit: Add OpenNavo to Package Managers (#3683)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6305e95e820a02bf7aaa30df2260b29380a5225b]]></content:encoded>
     </item>
   </channel>
 </rss>
