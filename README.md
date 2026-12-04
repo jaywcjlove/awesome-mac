@@ -245,6 +245,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### Markdown Tools [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
 * [Archimedes](https://furnacecreek.org/archimedes/) - Native macOS Markdown editor geared toward mathematical writing with inline LaTeX support.
+* [dotPen](https://dotpen.app) - Markdown reader that marks what changed since you last read a file, made for the plans and specs coding agents write. [![][OSS]](https://github.com/dotbrainhq/dotpen) ![][FREE] ![][NAT]
 * [Downright](https://downright.cc/) - Native, open-source Markdown reader and editor for ordinary files, with Quick Look previews, Finder thumbnails, and live reload when another app or agent changes the file. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Edmund](https://github.com/I7T5/Edmund) - Minimal, native macOS Markdown editor with live preview; works with your existing files, no vault. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE] ![][NAT]
 * [EME](https://github.com/egoist/eme) - Open-source Markdown editor with an interface like Chrome. ![][OSS]
