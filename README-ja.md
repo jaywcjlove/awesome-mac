@@ -720,6 +720,7 @@ Awesome Mac
 ## ターミナルアプリ
 
 * [alacritty](https://github.com/jwilm/alacritty) - クロスプラットフォームでGPUアクセラレーションに対応したターミナルエミュレーター。 [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
+* [Aster](https://aster.foo/) - Ghostty を使用したオープンソースの AppKit ターミナルワークスペースで、分割ペイン、ファイル閲覧、Markdown プレビューに対応。 [![][OSS]](https://github.com/OpenFabrica/aster) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - 複数プロバイダープロファイルと音声入力に対応したAIネイティブのターミナルエミュレーター。 [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
 * [C2D Terminal](https://c2dterminal.com) - Claude Code を本物のターミナルで実行し、エディタ、ファイルエクスプローラー、Git パネルを並べて使えるネイティブ macOS ワークスペース。 [![][OSS]](https://github.com/cemozbeyy/c2d-terminal) ![][FREE] ![][NAT]
 * [Calyx](https://github.com/yuuichieguchi/Calyx) - コーディングエージェントを並列に実行・管理するためのネイティブ macOS ターミナル。 [![][OSS]](https://github.com/yuuichieguchi/Calyx) ![][FREE]
