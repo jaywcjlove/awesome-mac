@@ -162,6 +162,7 @@
 * [hbkit](https://github.com/YordiLorenzo/hbkit) - 无需 NAS，即可在命令行或 TUI 中读取并恢复群晖 Hyper Backup（.hbk）备份。 [![][OSS]](https://github.com/YordiLorenzo/hbkit) ![][FREE]
 * [job](https://github.com/liujianping/job) - 短命令并发、重复执行工具, 适用于压测. [![][OSS]](https://github.com/liujianping/job) ![][FREE]
 * [LNav](http://lnav.org) - 日志文件阅读器. [![][OSS]](https://github.com/tstack/lnav) ![][FREE]
+* [lysosome](https://github.com/lysosome-dev/cli) - 查找并回收编程智能体和开发工具遗留的磁盘空间，例如已合并的 Git worktree、构建产物和缓存，并将文件移至废纸篓。 [![][OSS]](https://github.com/lysosome-dev/cli) ![][FREE]
 * [m-cli](https://github.com/rgcr/m-cli) - 用于 macOS 的瑞士军刀。 [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - 基于终端界面的 macOS 磁盘清理工具，支持预览优先的清理流程，可扫描缓存和开发构建产物，并安全地将选定文件移至废纸篓。 [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - 自动化您的 OS X 系统的使用。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
