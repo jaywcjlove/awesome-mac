@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:55:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:01:20 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AccordAgents</title>
+      <link>https://accordagents.com/</link>
+      <guid isPermaLink="false">811011640ef36d459f83d7aaedd631eca3e44986:AccordAgents</guid>
+      <pubDate>Fri, 04 Dec 2026 05:01:20 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: AccordAgents
+Description: Claude Code、Codex CLI、Gemini、オープンモデルが一つのプロジェクトチャットでコードの開発に協力し、ユーザーが操作を承認したり、複数のモデルが決定に署名したりできる無料のデスクトップアプリ。
+Website: https://accordagents.com/
+Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app
+Commit: Add AccordAgents to AI Tools (#5406)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: AccordAgents<br/>Description: Claude Code、Codex CLI、Gemini、オープンモデルが一つのプロジェクトチャットでコードの開発に協力し、ユーザーが操作を承認したり、複数のモデルが決定に署名したりできる無料のデスクトップアプリ。<br/>Website: https://accordagents.com/<br/>Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app<br/>Commit: Add AccordAgents to AI Tools (#5406)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986]]></content:encoded>
+    </item>
     <item>
       <title>StepCast</title>
       <link>https://stepcast.meloza.app</link>
@@ -724,21 +739,6 @@ App Store: https://apps.apple.com/us/app/offsight/id6821906917
 Commit: Add OffSight to Security Tools (#5230)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e35f3b7a523cc775f3babb913a92d9a48847eae9</description>
       <content:encoded><![CDATA[Category: セキュリティツール<br/>App: OffSight<br/>Description: ライブ映像を許可するまで会議アプリに「カメラオフ」画像を表示する、ソフトウェア製のカメラシャッター。<br/>Website: https://storiinnovations.github.io/OffSight/<br/>Open Source: https://github.com/StoriInnovations/OffSight<br/>App Store: https://apps.apple.com/us/app/offsight/id6821906917<br/>Commit: Add OffSight to Security Tools (#5230)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e35f3b7a523cc775f3babb913a92d9a48847eae9]]></content:encoded>
-    </item>
-    <item>
-      <title>paneshare</title>
-      <link>https://nexobe.github.io/paneshare/</link>
-      <guid isPermaLink="false">ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3:paneshare</guid>
-      <pubDate>Mon, 30 Nov 2026 02:50:28 GMT</pubDate>
-      <category>リモートログインソフトウェア</category>
-      <description>Category: リモートログインソフトウェア
-App: paneshare
-Description: 個々の macOS ウィンドウを、別の Mac 上のネイティブウィンドウとして共有します。
-Website: https://nexobe.github.io/paneshare/
-Open Source: https://github.com/nexobe/paneshare
-Commit: Add paneshare to Remote Login Software (#5244)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3</description>
-      <content:encoded><![CDATA[Category: リモートログインソフトウェア<br/>App: paneshare<br/>Description: 個々の macOS ウィンドウを、別の Mac 上のネイティブウィンドウとして共有します。<br/>Website: https://nexobe.github.io/paneshare/<br/>Open Source: https://github.com/nexobe/paneshare<br/>Commit: Add paneshare to Remote Login Software (#5244)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ee12e67e0e63645254b2f5fb86ac4c0934f6d2f3]]></content:encoded>
     </item>
   </channel>
 </rss>
