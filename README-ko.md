@@ -451,6 +451,7 @@ Awesome Mac
 * [Swifka](https://github.com/Ender-Wang/Swifka) - 토픽, 메시지, 컨슈머 상태를 안전하게 확인할 수 있는 읽기 전용 Kafka 모니터. [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
 * [Configs](https://github.com/iHongRen/configEditor) - 구성 파일을 빠르게 보기, 편집 및 관리하는 구성 파일 관리기. [![][OSS]](https://github.com/iHongRen/configEditor) ![][FREE]
 * [ContextRing](https://github.com/vladsboev-web/ContextRing) - Google Antigravity 2.0용 네이티브 macOS 플로팅 컨텍스트 링 및 메뉴 바 모니터로, 로컬 컨텍스트 분석과 24시간/7일 통계를 제공합니다. [![][OSS]](https://github.com/vladsboev-web/ContextRing) ![][FREE] ![][NAT]
+* [Continua](https://continua-nu.vercel.app/download/#beta-test) - 사용량 한도로 중단된 Codex Desktop 코딩 작업을 보존하고 사용량이 복구되면 같은 작업의 재개를 시도하도록 설계된 서명되지 않은 실험적 베타 버전입니다. ![][FREE]
 * [CubicBezier](https://github.com/isaced/CubicBezier) - CubicBezier 생성기. [![][OSS]](https://github.com/isaced/CubicBezier) ![][FREE]
 * [Dash](https://kapeli.com/dash) - API 문서 브라우저 및 코드 스니펫 관리자. ![][FREE]
 * [Deeplink Buddy](https://deeplinkbuddy.com) - 딥링크 관리자.
