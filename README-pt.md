@@ -2083,6 +2083,7 @@ Se você encontrar sites que oferecem software pirateado ou cracks, por favor, p
 * App Shopper：[https://appshopper.com/](https://appshopper.com/)
 * [Buy software, once](https://buyoncesoftware.com/) - O lugar para encontrar todos os softwares que você pode comprar uma vez e possuir para sempre.
 * [Open Alternative](https://openalternative.co/) - Descubra alternativas de código aberto para software popular. Uma coleção selecionada das melhores alternativas de código aberto para produtos SaaS do dia a dia. Economize dinheiro com ferramentas confiáveis escolhidas a dedo para você.
+* [qmetrics.net](https://qmetrics.net/) - Diretório de alternativas de código aberto a softwares pagos, com detalhes de auto-hospedagem e manutenção, e a evidência de cada listagem retirada do próprio README ou site do projeto.
 * MacUpdate：[https://www.macupdate.com/](https://www.macupdate.com/)
 * Outros sites como [MacStories](https://www.macstories.net/), [LifeHacker](https://lifehacker.com/), [ProductHunt](https://www.producthunt.com/topics/mac) são ótimos recursos.
 
