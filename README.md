@@ -1927,6 +1927,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SuperCorners](https://supercorners.vercel.app/) - Turn Hot Corners into custom workflow triggers. [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
 * [Rize](https://rize.io/) - AI time tracker that helps you focus and build better work habits.
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - Add more useful actions to the Finder right-click menu. [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
+* [Screen Time History](https://screentimehistory.com/) - Keeps your Mac and iPhone Screen Time beyond the four weeks Apple shows, by week, month and year, with per-app export.
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - Open-source menu bar tool that reverses scroll direction for external mice only, so the trackpad keeps natural scrolling, with an on/off switch per mouse. [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - Menu bar app that locks distracting sites and apps until a set time, with a wait if you leave early. [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Selectric](https://selectric.io/) - Private search across email, documents, and chat apps.
