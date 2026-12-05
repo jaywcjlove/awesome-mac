@@ -2093,6 +2093,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [AirStats](https://airstats.app) - Lightweight menu bar system monitor for CPU, GPU, memory, network, disk, battery, and temperature, with a desktop widget. [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
 * [Background Music](https://github.com/kyleneideck/BackgroundMusic) - Control app volumes and record system audio. [![][OSS]](https://github.com/kyleneideck/BackgroundMusic)
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - Shows what is draining the battery: live watts, per-app energy, charge history, and drain insights. 100% local. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
+* [Clamshell](https://clamshell.dev) - Keeps Apple Silicon MacBooks awake with the lid closed, without an external display or administrator access.
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Mac battery information and statistics.
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - Screen activity timeline with AI support. [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - Lock the macOS Dock to a single screen in a multi-monitor setup. [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
