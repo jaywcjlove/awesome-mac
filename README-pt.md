@@ -567,6 +567,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [James](https://github.com/james-proxy/james) - Ferramenta de proxy de código aberto para verificar e mapear requisições tanto em http quanto em https. [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - Monitor de rede com mapa-múndi para visualizar conexões de rede.
 * [mitmproxy](https://mitmproxy.org/) - Proxy HTTP interativo com interceptação para testadores de penetração e desenvolvedores de software. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
+* [Netfox](https://netfox.app) - Monitor de rede que identifica cada dispositivo da sua LAN em linguagem simples, avalia a segurança das redes Wi-Fi próximas e detecta serviços deixados abertos. ![][FREE] ![][NAT]
 * [Proxie](https://proxie.app) - Proxy de depuração HTTP.
 * [Proxyman](https://proxyman.app) - Proxy de depuração HTTP moderno e intuitivo para macOS. ![][FREE]
 * [Rockxy](https://rockxy.io) - Proxy de depuração HTTP(S) de código aberto para interceptar, inspecionar, modificar e reenviar requisições. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]

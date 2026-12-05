@@ -540,6 +540,7 @@ Awesome Mac
 * [Charles](https://www.charlesproxy.com/) - HTTP 프록시/모니터.
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - 네트워크 연결 시각화 도구.
 * [mitmproxy](https://mitmproxy.org/) - 인터랙티브 가로채기 HTTP 프록시. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
+* [Netfox](https://netfox.app) - LAN의 모든 기기를 쉬운 말로 알려 주고, 주변 Wi-Fi 네트워크의 보안을 평가하며, 열린 채로 남은 서비스를 찾아내는 네트워크 모니터. ![][FREE] ![][NAT]
 * [Proxyman](https://proxyman.app) - 현대적이고 직관적인 HTTP 디버깅 프록시. ![][FREE]
 * [Rockxy](https://rockxy.io) - 요청 가로채기, 검사, 수정, 재전송을 지원하는 오픈 소스 HTTP(S) 디버깅 프록시입니다. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - 네트워크 트래픽 모니터링 앱. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
