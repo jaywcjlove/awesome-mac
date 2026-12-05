@@ -563,6 +563,7 @@ Awesome Mac
 
 * [Branchline](https://vladboyarinov1.github.io/branchline/) - 파일 변경 사항을 검토하고 푸시할 커밋을 미리 볼 수 있는 네이티브 Git 클라이언트. [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 강력한 버전 관리 도구.
+* [Falkenblick](https://getfalkenblick.com/en/) - Swift와 AppKit으로 만든 네이티브 macOS Git 클라이언트. 시스템 Git, 인터랙티브 리베이스, 3-way 충돌 해결, 안전한 실행 취소를 지원합니다.
 * [Fork](https://git-fork.com/) - 빠르고 친절한 Git 클라이언트.
 * [GitButler](https://gitbutler.com/) - 병렬 및 스택 브랜치 관리. [![][OSS]](https://github.com/gitbutlerapp/gitbutler) ![][FREE]
 * [Gitfox](https://www.gitfox.app) - 더 빠른 커밋과 우수한 diff.

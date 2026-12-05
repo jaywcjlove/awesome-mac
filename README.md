@@ -622,6 +622,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Branchline](https://vladboyarinov1.github.io/branchline/) - Native Git client for reviewing diffs and previewing outgoing commits. [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](https://www.zennaware.com/cornerstone/) - Powerful version control with a gorgeous interface.
+* [Falkenblick](https://getfalkenblick.com/en/) - Native macOS Git client built with Swift and AppKit, using system Git, interactive rebase, 3-way conflict resolution, and safe undo.
 * [Fork](https://git-fork.com/) - Fast and friendly Git client for Mac.
 * [Git Cola](https://git-cola.github.io/) - Powerful, Fast, Lightweight and Friendly Git GUI. For those caffeine adicting users. ![][OSS]
 * [Gitbar](https://github.com/Shikkic/gitbar) - Open-source，display GitHub contribution statistics on your menu bar. [![][OSS] ![][FREE]](https://github.com/Shikkic/gitbar)
