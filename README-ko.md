@@ -1115,6 +1115,7 @@ Awesome Mac
 * [WhisPaste](https://whispaste.de/en/) - macOS, Windows, Linux용 푸시투톡 받아쓰기 도구로, Whisper 또는 Parakeet로 기기에서 전사하고 어떤 앱이든 커서 위치에 텍스트를 붙여 넣습니다. [![][OSS]](https://github.com/whispaste/whispaste) ![][FREE]
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - 오디오, 동영상, YouTube, 회의를 로컬에서 전사하고 다른 앱에 받아쓰기도 할 수 있는 오픈 소스 도구. [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Whispering](https://epicenter.md/whispering/) - AI 변환 및 키보드 단축키를 지원하는 음성 텍스트 변환 도구. [![][OSS]](https://github.com/EpicenterHQ/epicenter) ![][FREE]
+* [Yap](https://yapapp.cc) - Parakeet v3 및 Whisper 모델을 사용하는 macOS용 오프라인 온디바이스 음성 받아쓰기 앱으로, 사용자 지정 단어장과 25개 이상 언어를 지원하며 오디오를 클라우드로 전송하지 않습니다. [![][APP]](https://apps.apple.com/app/id6817714973)
 
 ## 브라우저
 

@@ -1367,6 +1367,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - Open-source local transcription for audio, video, YouTube, and meetings, with dictation into any app. [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Whispering](https://epicenter.md/whispering/) - Multi-provider speech-to-text with AI transformations and keyboard shortcuts. [![][OSS]](https://github.com/EpicenterHQ/epicenter/tree/main/apps/whispering) ![][FREE]
 * [Willow Voice](https://willowvoice.com/) - AI dictation with automatic editing, style-matching, and noise optimization.
+* [Yap](https://yapapp.cc) - Offline on-device voice dictation for macOS using Parakeet v3 and Whisper with custom vocabulary, 25+ languages, and zero cloud audio uploads. [![][APP]](https://apps.apple.com/app/id6817714973)
 
 ## Browsers
 
