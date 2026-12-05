@@ -1265,6 +1265,7 @@ Awesome Mac
 * [Bartender](https://www.macbartender.com/) - 메뉴 바 아이콘 정리 및 관리.
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - 실시간 와트 수, 앱별 에너지 사용량, 충전 기록, 배터리 소모 분석으로 무엇이 배터리를 소모하는지 100% 로컬로 보여주는 도구. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [Belay](https://perfectoweb.github.io/Belay/) - Keeps your Mac awake only while a local AI coding agent is working, and lets it sleep the moment the work stops. ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
+* [Browser Cookie Bridge](https://cookiebridge.apoorvdarshan.com/) - 메뉴 막대에서 브라우저와 자동화 도구 간에 인증된 Chromium 세션을 전송하는 도구. [![][OSS]](https://github.com/apoorvdarshan/browser-cookie-bridge) ![][FREE]
 * [Candela](https://candela.fyi) - 외장 모니터를 돌보는 메뉴 막대 앱. OLED 번인 방지, 패널 상태 기록, 그리고 밝기, 음량, 대비의 일상 제어. [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
 * [CapyBar](https://github.com/stepn1k/CapyBar) - 노치에 가려진 아이콘까지 숨겨 카피바라 아이콘에서 여는 패널에 모아 주는 macOS 27용 메뉴 막대 관리 도구. [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
 * [cctop](https://cctop.app) - AI 코딩 세션(Claude Code, Codex, opencode, pi)의 상태를 메뉴 막대에서 보여주고 해당 터미널 창이나 에디터 창으로 바로 이동하는 오픈 소스 도구. [![][OSS]](https://github.com/st0012/cctop) ![][FREE]
