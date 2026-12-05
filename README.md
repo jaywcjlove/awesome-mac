@@ -1329,6 +1329,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Aiko](https://sindresorhus.com/aiko) - High-quality on-device transcription. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Amical](https://amical.ai) - Open-source AI dictation and note-taking app that types into any app and formats the text for the app you are in, using local Whisper or Parakeet models. [![][OSS]](https://github.com/amicalhq/amical)
 * [buzz](https://github.com/chidiwilliams/buzz) - Transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. [![][OSS]](https://github.com/chidiwilliams/buzz)
+* [Cadenza](https://dragonkingio.github.io/cadenza-site/) - Free open-source voice input for macOS: hold a hotkey, speak, and text is typed at your cursor, transcribed on-device with local speech models and no account or telemetry. [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - Offline auto subtitles with word-level timing, caption styles, and SRT/VTT export or burned-in captions. [![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
 * [Cue](https://heycue.io) - Desktop AI assistant for voice typing, meeting transcription, and supported agent tasks using context you provide.
 * [Earshot](https://github.com/Bouliw/earshot) - Menu bar app that transcribes the audio of any app you pick, fully on-device, with speaker names in Microsoft Teams. [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
