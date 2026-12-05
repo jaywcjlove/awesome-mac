@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:24:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:46:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MyXterm</title>
+      <link>https://myxterm.org</link>
+      <guid isPermaLink="false">2c4024de4204cf0f77417681ea18f2344cb1a8a6:MyXterm</guid>
+      <pubDate>Sat, 05 Dec 2026 11:46:21 GMT</pubDate>
+      <category>开发者工具 / 命令行应用</category>
+      <description>Category: 开发者工具 / 命令行应用
+App: MyXterm
+Description: 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。
+Website: https://myxterm.org
+Open Source: https://github.com/adramelech/MyXterm
+Commit: Add MyXterm to Terminal Apps (#5474)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: MyXterm<br/>Description: 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
+    </item>
     <item>
       <title>Explorer for Mac</title>
       <link>https://github.com/vp-k/explorer-for-mac</link>
@@ -724,21 +739,6 @@ Open Source: https://github.com/psardana/rota
 Commit: Add Rota to AI Tools (#5311)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: Rota<br/>Description: 开源的守门工具，带菜单栏应用，告诉 Claude Code、Codex 等编程智能体何时可以使用 Mac 的 CPU、内存和 GPU，并让它们的任务避开你预留的时间。<br/>Open Source: https://github.com/psardana/rota<br/>Commit: Add Rota to AI Tools (#5311)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd]]></content:encoded>
-    </item>
-    <item>
-      <title>Transcripted</title>
-      <link>https://transcripted.app</link>
-      <guid isPermaLink="false">1d951b71ca78f665d48030c6b257c38292fa2ceb:Transcripted</guid>
-      <pubDate>Tue, 01 Dec 2026 13:33:25 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: Transcripted
-Description: 免费开源的 Mac 菜单栏应用，可在本地完成会议记录和按住说话听写，并将笔记保存为普通 Markdown，还带有本地只读 MCP 服务器。
-Website: https://transcripted.app
-Open Source: https://github.com/r3dbars/transcripted
-Commit: Add Transcripted to Voice-to-Text (#5316)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d951b71ca78f665d48030c6b257c38292fa2ceb</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Transcripted<br/>Description: 免费开源的 Mac 菜单栏应用，可在本地完成会议记录和按住说话听写，并将笔记保存为普通 Markdown，还带有本地只读 MCP 服务器。<br/>Website: https://transcripted.app<br/>Open Source: https://github.com/r3dbars/transcripted<br/>Commit: Add Transcripted to Voice-to-Text (#5316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d951b71ca78f665d48030c6b257c38292fa2ceb]]></content:encoded>
     </item>
   </channel>
 </rss>
