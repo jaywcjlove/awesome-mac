@@ -915,6 +915,7 @@ Awesome Mac
 * [Google AI Edge Eloquent](https://developers.google.com/edge/eloquent) - Google 出品的免费端侧 AI 听写与语音编辑工具，可在任意应用中全局使用，目前仅支持英语。 ![][FREE]
 * [inlaut](https://inlaut.de) - 完全本地运行的按键说话听写工具，支持德语和英语，在设备上运行 Parakeet 模型并将文字输入到光标处。 [![][OSS]](https://github.com/tobymarks/inlaut) ![][FREE]
 * [iRemote](https://github.com/jono-shaw/iRemote) - 开源的菜单栏应用，把第一代 Apple TV Siri Remote 变成按住说话的听写麦克风和触控板，用 whisper.cpp 在本地转写。 [![][OSS]](https://github.com/jono-shaw/iRemote) ![][FREE] ![][NAT]
+* [Keyvo](https://keyvo.needslab.ai/en/) - 原生 AI 语音输入工具，按住热键可实时流式输入文字，轻按模式可去除口头禅与自我更正，支持自定义词表和 36 种语言。 ![][NAT]
 * [Larynx](https://larynx.cc) - 边想边说，Larynx 帮你写下来：免费、完全离线的按键说话听写工具，松开按键约 0.2 秒后即在光标处输入整洁的文字，自动去掉“嗯”“呃”和说错重来的部分，从你的修改中学习你的用词，从不丢失任何一段听写，并附带命令行工具和 MCP 服务器。 [![][OSS]](https://github.com/StopBanning/larynx) ![][FREE]
 * [LocalScribe](https://github.com/maddylaneeee/ShengJi) - 面向麦克风、媒体文件和 Mac 系统音频的开源本地转录与字幕编辑器。 [![][OSS]](https://github.com/maddylaneeee/ShengJi) ![][FREE]
 * [Lowspeak](https://github.com/sventmueller/lowspeak) - 原生、极速的 AI 听写工具，使用 Rust 编写：按住 fn 即可在任意应用中用 35 种语言语音输入，可用自己的 Groq 密钥免费在线转写，也可通过 Whisper 和 Parakeet 离线运行。 [![][OSS]](https://github.com/sventmueller/lowspeak) ![][FREE]
