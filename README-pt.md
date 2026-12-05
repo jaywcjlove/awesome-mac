@@ -1991,6 +1991,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - Acesso de leitura e escrita ao NTFS no macOS Sierra.
 * [stats](https://github.com/exelban/stats) - Monitor de sistema gratuito para a barra de menus. [![][OSS]](https://github.com/exelban/stats)
 * [Sensei](https://sensei.app/) - Kit de ferramentas de desempenho para monitoramento, limpeza e diagnóstico de hardware.
+* [Sightglass](https://getsightglass.app/?ref=awesome-mac) - Monitor de sistema somente leitura na barra de menus para CPU, GPU, memória, temperatura, rede, disco e energia. ![][FREE] ![][NAT]
 * [SiliconScope](https://siliconscope.calidalab.ai) - Monitor de sistema para Apple Silicon sem necessidade de sudo (barra de menus + painel), com rastreamento de ANE, Media Engine e largura de banda de memória, além de detalhamento por núcleos E/P. São sinais em nível de chip que o Monitor de Atividade não mostra. [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - Mantém o notebook acordado com suporte a tampa fechada, temporizador de desligamento automático e corte por nível mínimo de bateria. [![][OSS]](https://github.com/Aboudjem/Sleepless)
 * [Sleepr](https://sleepr.app/) - O Sleepr traz de volta o temporizador de suspensão no macOS. [![][APP]](https://apps.apple.com/us/app/sleepr-app/id6465683427?platform=mac)
