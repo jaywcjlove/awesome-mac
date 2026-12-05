@@ -1920,6 +1920,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Perplexity](https://www.perplexity.ai/) - Search and discovery with AI.
 * [Pomodoro Cycle](https://github.com/jet8a/pomodoro-cycle-app) - Pomodoro tracker
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - Use one board to manage all your project information efficiently.[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
+* [Purrsistant](https://purrsistant.zincirx.com/) - Desktop cats that fix grammar, translate, draft replies, and run focus timers in any app. ![][NAT]
 * [Qbserve](https://qotoqot.com/qbserve/) - Automatic time tracking with projects, timesheets, and productivity insights.
 * [QDuo](https://xueshi.dev/qduo/) - Popup at the cursor that runs your own actions on selected text in any app: AI prompts, search, text transforms, Shortcuts, and shell scripts. [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
 * [Raycast](https://raycast.com?via=ae02) - Launcher and command palette with extensions, snippets, notes, and AI.
