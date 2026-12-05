@@ -1124,6 +1124,7 @@ Awesome Mac
 * [Lilo](https://getlilo.app/) - Arc 스타일 스페이스, Chrome 확장 프로그램, 사이드바 터미널 탭, AI 에이전트용 내장 MCP 서버를 갖춘 네이티브 WebKit 브라우저. [![][OSS]](https://github.com/Alexays/Lilo) ![][FREE]
 * [Lun](https://lunbrowser.com/) - 사이드바 탭, 스페이스, 분할 보기, Chrome 확장 프로그램, Arc 가져오기를 갖춘 작고 조용한 WebKit 브라우저. [![][OSS]](https://github.com/petterblaasmo/lun) ![][FREE]
 * [Meridian](https://undermove.github.io/meridian-browser/) - Chromium 기반의 오픈 소스 Arc 스타일 브라우저로, 스페이스, 고정 탭, 커맨드 바, Arc 및 Chrome 원클릭 가져오기, AI 에이전트용 내장 MCP 서버를 제공합니다. [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
+* [Moordeck](https://moordeck.com) - 프로필별 독립 프록시와 MCP/CLI 기반 Zero-CDP AI 에이전트 제어를 지원하는 로컬 우선 격리 Chromium 워크스페이스 브라우저(무료 로컬 플랜 제공). ![][FREE]
 * [Pilion](https://pilion.echovic.com/en/) - Claude Code, Codex 등 ACP 에이전트가 MCP를 통해 로그인된 탭을 조작할 수 있고 승인과 즉시 인수를 지원하는 오픈 소스 브라우저. [![][OSS]](https://github.com/echoVic/pilion-browser) ![][FREE]
 * [Roar](https://roarbrowser.app/) - 로컬 또는 자신의 AI 모델로 웹을 대신 열고 읽고 입력하는 에이전트 내장 오픈소스 브라우저. [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
 * [Safari](https://www.apple.com/safari/) - Mac용 네이티브 브라우저. ![][FREE]
