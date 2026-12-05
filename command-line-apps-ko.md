@@ -49,6 +49,7 @@
 
 <p style="display: inline_block">
   <sup><a href="https://wangchujiang.com/#/app" target="_blank">내 앱</a>을 사용하는 것도 <a href="https://wangchujiang.com/#/sponsor" target="_blank">후원</a>하는 한 가지 방법입니다:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -158,6 +159,7 @@
 * [Fish Shell](https://fishshell.com/) - 지능적이고 사용자 친화적인 명령줄 쉘. [![][AL]](https://github.com/fisherman/awesome-fish-shell#readme)
 * [Glances](https://github.com/nicolargo/glances) - 명령줄에서 시스템 리소스 상태를 확인하는 도구. [![][OSS] ![][FREE]](https://github.com/nicolargo/glances)
 * [hbkit](https://github.com/YordiLorenzo/hbkit) - NAS 없이 Synology Hyper Backup(.hbk) 아카이브를 읽고 복원하는 명령줄 도구(TUI 포함). [![][OSS]](https://github.com/YordiLorenzo/hbkit) ![][FREE]
+* [lysosome](https://github.com/lysosome-dev/cli) - 코딩 에이전트와 개발 도구가 남긴 디스크 공간(병합된 Git worktree, 빌드 산출물, 캐시 등)을 찾아 파일을 휴지통으로 옮겨 확보하는 도구. [![][OSS]](https://github.com/lysosome-dev/cli) ![][FREE]
 * [m-cli](https://github.com/rgcr/m-cli) - macOS를 위한 스위스 아미 나이프 같은 도구. [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - 간단한 Mac App Store 명령줄 인터페이스. [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [Mole](https://github.com/tw93/Mole) - 터미널에서 Mac을 정리·제거·분석·최적화·모니터링하는 도구. [![][OSS]](https://github.com/tw93/Mole) ![][FREE]

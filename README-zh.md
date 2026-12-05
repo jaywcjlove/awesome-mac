@@ -49,6 +49,7 @@
 
 <p style="display: inline_block">
   <sup>使用 <a href="https://wangchujiang.com/#/app" target="_blank">我的应用</a> 也是支持我的一种方式：<a href="https://wangchujiang.com/#/sponsor" target="_blank">支持我</a></sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: 点击 Dock 应用窗口回到当前屏幕"><img alt="DockLift: 点击 Dock 应用窗口回到当前屏幕" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z 解压工具"><img alt="Zipora: Zip/RAR/7Z 解压工具" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -256,6 +257,7 @@ Awesome Mac
 * [Xamarin Studio](https://www.visualstudio.com/vs/visual-studio-mac/) - 免费的跨平台的 C# IDE。支持 IOS、Android 和 .net 开发。[![][OSS]](https://github.com/mono/monodevelop) ![][FREE] [![][AL]](https://github.com/benoitjadinon/awesome-xamarin#readme)
 * [Xcode](https://developer.apple.com/xcode/) - 开发 iOS 和 MacOS 基本 IDE。 [![][APP]](https://apps.apple.com/cn/app/xcode/id497799835?platform=mac)
 * [Nimbalyst](https://nimbalyst.com/) - 一款用于管理 AI 编码会话、任务和项目文件的可视化工作区。
+* [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 开源、本地优先的多编程代理工作区（Claude Code、Codex、Gemini），沿用本机已有 CLI 订阅，支持跨模型互审、git 追踪的共享 Markdown 记忆与按代理增量读取。 [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 开源 IDE，支持并行运行多个 AI 编程代理，每个代理在独立的 git worktree 中。 [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Sikemux](https://sikemux.com) - 开源的原生编程代理工作区（Claude Code、Codex、OpenCode、Pi），每个对话旁都有终端、Git、编辑器和浏览器标签页。 [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - 开源的编程代理桌面应用（Claude Code、Codex、OpenCode、Cursor），多个代理可以共享同一个线程，每个线程都有独立的 git worktree。 [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
@@ -285,6 +287,7 @@ Awesome Mac
 * [DevUtils.app](https://devutils.com/) - 用于格式化、转换和调试常见数据的开发者工具箱。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
 * [Dash](https://kapeli.com/dash) - 强大到你无法想象的 API 离线文档软件。![][FREE]
 * [DiffMerge](http://sourcegear.com/diffmerge/) - 可视化的文件比较（也可进行目录比较）与合并工具。![][FREE]
+* [EasyAlias](https://easyalias.org) - 开源的 Shell 别名与多步骤终端自动化管理工具，支持定时运行和全局快捷键。 [![][OSS]](https://github.com/hannesgnann-hub/easyalias) ![][FREE] [![][APP]](https://apps.apple.com/app/easyalias/id6794944241)
 * [Eleven](https://github.com/Zfinix/eleven) - 开源逆向工程工具，AI 智能体可在你身旁阅读、重命名和修补二进制文件、Android 应用和 GPU 内核。[![][OSS]](https://github.com/Zfinix/eleven) ![][FREE]
 * [EnvPane](https://github.com/hschmidt/EnvPane) - 图形终端查看环境变量的应用工具。[![][OSS] ![][FREE]](https://github.com/hschmidt/EnvPane)
 * [Fanvas](https://github.com/TencentOpen/Fanvas) - 把 swf 转为 HTML5 canvas 动画的系统。[![][OSS] ![][FREE]](https://github.com/oklai/koala/)
@@ -296,6 +299,7 @@ Awesome Mac
 * [Go2Shell](http://zipzapmac.com/Go2Shell) - 从 Finder 打开命令行。![][FREE]
 * [Gemini](https://macpaw.com/gemini) - 智能的重复文件查找器。
 * [GraphCode](https://graphcode.app) - 将编码代理会话组织成图：每个节点都是可在运行中接入的实时终端，每条边则是无人值守时自动触发的交接。支持 Claude Code、Copilot CLI 和 Codex。![][FREE]
+* [Helmr](https://neelrocketbots.github.io/helmr/) - 开源菜单栏应用，为你的私有仓库设置、监控并修复 GitHub Actions 自托管运行器。 [![][OSS]](https://github.com/neelrocketbots/helmr) ![][FREE] ![][NAT]
 * [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - 编辑 hosts 文件的工具。[![][OSS] ![][FREE]](https://github.com/specialunderwear/Hosts.prefpane)
 * [Hex Fiend](https://ridiculousfish.com/hexfiend/) - 快速而聪明的开源十六进制编辑器。 [![][OSS]](https://github.com/ridiculousfish/HexFiend/) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/hex-fiend/id1342896380?platform=mac)
 * [iHosts](https://en.toolinbox.net/iHosts/) - 唯一上架 Mac App Store 的 /etc/hosts 编辑神器。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1102004240?platform=mac)
@@ -392,6 +396,7 @@ Awesome Mac
 
 ### 版本控制 GUI
 
+* [Branchline](https://vladboyarinov1.github.io/branchline/) - 用于审阅文件差异和预览待推送提交的原生 Git 客户端。 [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - Mac 上最佳的 SVN 管理工具。
 * [Fork](https://git-fork.com/) - 一个快速友好的 Git 客户端。
 * [GitFinder](https://gitfinder.com/) - 一个快速和轻量级的 Git 客户端的 Mac 与 Finder 集成。
@@ -465,7 +470,9 @@ Awesome Mac
 
 * [alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator. [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [arowser](https://github.com/HankMonster/arowser) - 面向 agent 可编程的 macOS 无边框网页窗口，由为编码 agent 设计的 CLI 驱动。 [![][OSS]](https://github.com/HankMonster/arowser) ![][FREE]
+* [Aster](https://aster.foo/) - 基于 Ghostty 的开源 AppKit 终端工作区，支持分屏、文件浏览和 Markdown 预览。 [![][OSS]](https://github.com/OpenFabrica/aster) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - 支持多提供商配置和语音输入的 AI 原生终端模拟器。 [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
+* [C2D Terminal](https://c2dterminal.com) - 原生 macOS 工作区，Claude Code 在真实终端中运行，旁边是编辑器、文件浏览器和 Git 面板。 [![][OSS]](https://github.com/cemozbeyy/c2d-terminal) ![][FREE] ![][NAT]
 * [Calyx](https://github.com/yuuichieguchi/Calyx) - 用于并行运行和管理编码 agent 的原生 macOS 终端。 [![][OSS]](https://github.com/yuuichieguchi/Calyx) ![][FREE]
 * [ClaudeTTY](https://github.com/aqilc/ClaudeTTY) - 用于同时运行大量 Claude Code 的原生 macOS 终端，应用退出后每个标签页仍会继续运行。 [![][OSS]](https://github.com/aqilc/ClaudeTTY) ![][FREE]
 * [Cue](https://cue.8starlabs.com) - 为 Apple Terminal 和 VS Code 集成终端中的 Zsh 提供类似 IDE 的命令、选项、Git 分支和文件补全。 [![][OSS]](https://github.com/8starlabs/cue) ![][FREE]
@@ -480,6 +487,8 @@ Awesome Mac
 * [kitty](https://github.com/kovidgoyal/kitty) - A cross-platform, fast, feature full, GPU based terminal emulator. [![][OSS]](https://github.com/kovidgoyal/kitty) ![][FREE]
 * [lmux](https://github.com/sooftware/lmux) - 基于 libghostty 构建的轻量终端，用于运行 Claude Code 和 Codex 会话，并在侧边栏显示 agent 状态。 [![][OSS]](https://github.com/sooftware/lmux) ![][FREE]
 * [Localix Terminal](https://terminal.localix.ai) - 为你和你的编程 agent 打造的原生终端，项目会话会按你离开时的样子恢复，旁边还有浏览器和看板。 [![][OSS]](https://github.com/localixai/localix-terminal) ![][FREE]
+* [MyXterm](https://myxterm.org) - 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。 [![][OSS]](https://github.com/adramelech/MyXterm) ![][FREE]
+* [Lokyr](https://lokyr.dev) - 使用 Rust 编写的快速终端，标签页、分屏和搜索都是插件，第三方插件在 Luau 沙盒中运行。 [![][OSS]](https://github.com/sephiroth74/lokyr) ![][FREE] ![][NAT]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - 跨平台 SSH 客户端，集成终端、会话管理器和跟随当前目录的 SFTP 文件浏览器。 [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - 兼容 PuTTY 的 SSH、Telnet 和串口终端，支持标签页、分屏、SFTP/SCP 文件管理器，并可一键导入 PuTTY 会话。 [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
 * [Tabby (formerly Terminus)](https://github.com/Eugeny/terminus) - 免费的终端工具，基于 Web 技术的终端，用 TypeScript 写成的跨平台终端工具。深受 hyper 启发。 [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
@@ -595,6 +604,7 @@ Awesome Mac
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 风格的截图工具，支持 ⌘C 直接复制到剪贴板、截图后自动任务、重新截取上次区域和滚动截屏。 [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - Skitch 风格的截图标注工具，支持锥形箭头、模糊和马赛克，完全离线运行。 [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
 * [Skitch](https://evernote.com/intl/zh-cn/skitch/) - 截图附带强大的标注功能。![][FREE]
+* [SnapApp](https://snapapp.im/) - 仿照 Windows 截图工具的免费截图工具，截图后直接在编辑器中添加箭头、形状、文字和高亮（模糊、遮盖和文字识别属于 Pro）。 [![App Store][app-store Icon]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![Native App][Native Icon]
 * [Snappy](https://beqaabu.github.io/Snappy/) - 开源的 Ubuntu 风格截图工具，支持可调整的选区、窗口和全屏截图、标注、模糊以及复制选区中的文字。 [![][OSS]](https://github.com/beqaabu/Snappy) ![][FREE]
 * [Snapzy](https://snapzy.app/) - 支持截图、屏幕录制、标注和视频编辑的免费开源原生 macOS 应用。 [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
 * [Snip](http://snip.qq.com/) - 高效的截图工具，支持滚动截屏，腾讯作品。![][FREE]
@@ -633,6 +643,7 @@ Awesome Mac
 * [ScreenSage Pro](https://screensage.pro/) - 一款可在几分钟内制作精美录屏视频的工具。
 * [Screenize](https://syi0808.github.io/screenize/) - 支持自动缩放、光标效果和时间轴编辑的开源录屏工具。 [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]
 * [Screenpipe](https://github.com/screenpipe/screenpipe) - 提供源代码的屏幕与音频录制工具，可搜索本地历史记录，支持可选云端 AI，并提供免费及付费方案。
+* [StepCast](https://stepcast.meloza.app) - 菜单栏操作步骤录制工具，可将点击自动转化为交互式 HTML 指南、Markdown 教程与敏感信息打码截图，内置本地可搜索知识库并提供免费及付费方案。 [![][OSS]](https://github.com/zhanghucheng/stepcast) ![][NAT]
 * [Tight Studio](https://tight.studio/) - 支持智能缩放、字幕和 AI 配音的录屏工具。
 * [TinyRecorder](https://www.tinyrecorder.app/zh-Hans/) - 轻量录屏工具，可录制屏幕、窗口、应用、系统声音和连接的 iPhone 或 iPad，是持续维护的 QuickRecorder 分支。 [![][OSS]](https://github.com/33to9/TinyRecorder) ![][FREE]
 
@@ -704,9 +715,12 @@ Awesome Mac
 * [Virtual Box](http://www.virtualbox.org) - 免费，带 NTFS 读写，不用买 ParagonNTFS，省100块。![][FREE]
 * [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - 在搭载 Apple 芯片的 Mac 上运行 macOS 和 ARM Linux 虚拟机。 [![][OSS]](https://github.com/insidegui/VirtualBuddy) ![][FREE]
 * [VMware Fusion Pro](http://www.vmware.com/) - 功能强大的虚拟机软件，个人使用免费，企业需要许可![][FREE]
+* [vz](https://rayanparsa.github.io/vz/) - 开源命令行工具，用一个 YAML 文件创建由 Linux 虚拟机、交换机和网线组成的实验环境。 [![][OSS]](https://github.com/rayanparsa/vz) ![][FREE]
 
 ## AI 工具
 
+* [AccordAgents](https://accordagents.com/) - 免费的桌面应用，让 Claude Code、Codex CLI、Gemini 和开放模型在同一个项目聊天中协作编写代码，用户可以在聊天中审批操作，多个模型可共同签署决策。 [![][OSS]](https://github.com/juliakrivchikova/AccordAgents-desktop-app) ![][FREE]
+* [Agent Duel](https://agentduel.com) - 盲测 AI 编码模型的开源桌面应用。两个匿名模型在你的项目中针对同一提示并排工作，你保留更好的结果，投票汇总为公开排行榜。 [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - 通过团队消息、任务看板和代码审查协调自主 AI 编码代理的开源桌面应用。 [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - 本地优先的 TUI，可检查 AI 编程代理会话、成本、Token、延迟、工具失败、健康度和差异。 [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - 开源菜单栏应用，显示 Claude、Codex、Copilot、Gemini CLI 和 Cursor 的用量限额，列出所有正在运行的代理会话，并可直接在通知中回应它们的权限请求。 [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
@@ -732,6 +746,7 @@ Awesome Mac
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - 适用于 Claude Code 的菜单栏代码块选择器和会话浏览器。 [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
 * [Cherry Studio](https://www.cherry-ai.com/) - 支持多个大语言模型（LLM）提供商的桌面客户端。 [![][OSS] ![][FREE]](https://github.com/CherryHQ/cherry-studio)
 * [Chatbox](https://chatboxai.app) - 用户友好的 AI 模型/大语言模型（GPT、Claude、Gemini、Ollama 等）桌面客户端应用。 [![][OSS] ![][FREE]](https://github.com/chatboxai/chatbox)
+* [CodePad](https://github.com/Himanshu8881212/codepad) - 开源菜单栏应用，用 Xbox 或 PlayStation 手柄操控 Claude Code、Codex、OpenCode 和 Pi，语音转文字在本地完成。 [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - 显示 OpenAI Codex 和 Claude Code 的使用统计，无需登录。 [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [Corral](https://github.com/corral-dev/corral-apple) - 面向 Claude Code、Codex、OpenCode 与 Cursor 的原生 macOS 及 iPhone 客户端，支持分屏视图与远程会话接力。 [![][OSS]](https://github.com/corral-dev/corral-apple) ![][FREE] ![][NAT]
 * [Cove](https://huyanxius.github.io/Cove/) - 面向 Claude Code 和 Codex 的开源原生输入、会话侧栏与差异查看工具，目前为 Apple Silicon 预览版。 [![][OSS]](https://github.com/huyanxius/Cove) ![][FREE]
@@ -740,6 +755,7 @@ Awesome Mac
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - 开源的桌面端数据库 MCP 网关，把多种数据库聚合为一个具备只读防护且可审计的入口，供 AI Agent 访问。 [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - 基于 DeepSeek Harness 的桌面 AI 工作区，可为网站任务创建并复用 WebMCP 工具。 [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
 * [Enconvo](https://www.enconvo.com/zh-CN) - 能看懂屏幕并在各类应用中执行任务的 AI 智能体。
+* [Even](https://even.dev) - 在真实终端窗格中运行 Claude Code、Codex、opencode 和 Grok 的桌面工作区，每个代理使用独立的 Git worktree，并内置可由代理通过 MCP 操控的浏览器。 ![][FREE]
 * [Fazm](https://fazm.ai) - 一款可用语音控制应用、文件和工作流的开源 AI 代理。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
 * [Flock](https://github.com/Divagation/flock) - 可在同一工作区并行运行多个 Claude Code 与 Shell 会话的终端多路复用工具。 [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - 可在各类应用中调用模型和上下文的 AI 助手。
@@ -874,6 +890,7 @@ Awesome Mac
 
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - 恢复文件系统损坏时，磁盘工具进行选择。
 * [Data Rescue](https://www.prosofteng.com/datarescue-mac-data-recovery/) - 多种情况下的全面和专业的数据恢复。
+* [MicaRec](https://micalius.com/micarec/) - 查找 SD 卡和外置驱动器上的隐藏文件，并恢复已删除的录音及其他文件，扫描和预览免费，恢复文件需付费。
 * [R-Studio for Mac](http://www.r-studio.com/data_recovery_macintosh/) - 用于恢复损坏、删除或格式化磁盘数据的工具。
 
 ## 音频和视频
@@ -881,9 +898,11 @@ Awesome Mac
 * [Adapter](https://macroplant.com/adapter) - 视频，音频和图像转换工具。![][FREE]
 * [Aegisub](https://github.com/Aegisub/Aegisub) - 支持时间轴和样式编辑的开源字幕编辑器。 [![][OSS]](https://github.com/Aegisub/Aegisub/) ![][FREE]
 * [Amical](https://amical.ai) - 开源 AI 语音输入与笔记应用，可在任何应用中输入文字，并按当前应用调整格式，支持本地 Whisper 或 Parakeet 模型。 [![][OSS]](https://github.com/amicalhq/amical)
+* [AMR](https://amraudio.app) - 面向 Apple Music 的菜单栏无损音频服务端，支持自动切换 DAC 采样率（最高 192 kHz）、64 位 DSD256/PCM DSP、房间 Auto-PEQ 校准，以及手机与平板远程控制。 [![][OSS]](https://github.com/1orgar/amr) ![][FREE]
 * [ani](https://github.com/open-ani/ani) 一站式在线弹幕追番平台：全自动 BT + 在线多数据源聚合，离线缓存，Bangumi 收藏同步，弹幕云过滤 [![][OSS]](https://github.com/open-ani/ani) ![][FREE]
 * [AnimacX](https://github.com/AnimacX/AnimacX) - 一款可以追番时拥有在线弹幕的本地视频播放器 [![][OSS]](https://github.com/AnimacX/AnimacX) ![][FREE]
 * [Aria](https://hfioafio.github.io/Aria-Downloads/en.html) - 在应用的光标处输入听写，支持本地音频处理和音频文件转写。 ![][FREE]
+* [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 免费开源的 macOS 语音输入工具：按住快捷键说话，松开即在光标处输入文字，语音在本地模型上识别，无需账号，也不会上传音频。 [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 离线自动生成字幕，逐词对齐时间，支持字幕样式，可导出 SRT/VTT 或直接烧录到视频。[![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - 免费离线短视频工具，把长视频变成带字幕的竖屏短片，没有水印。 [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
@@ -909,6 +928,7 @@ Awesome Mac
 * [Point](https://point-site-opal.vercel.app) - 开源的按住说话听写工具，说话时可圈出屏幕区域，把文字和标注截图一起发送给 Claude Code、Cursor 或任意聊天应用，语音在本地识别。 [![][OSS]](https://github.com/sksareen/point) ![][FREE] ![][NAT]
 * [Presspeech](https://github.com/rcourtman/presspeech) - 基于 Parakeet TDT v3（CoreML/ANE）的 Apple Silicon Mac 本地极速全局热键语音输入工具。 [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - 开源的本地语音听写工具，使用 Parakeet 或 Whisper 在任意应用中输入文字，还能记录会议笔记、区分发言人并生成摘要。 [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
+* [Sayglyph](https://github.com/DamienDrash/sayglyph) - 免费的按住说话听写工具，支持 99 种语言：Whisper 和本地大语言模型按当前应用的语气去除口头语和自我更正，数据不离开你的 Mac；附带命令行工具和 MCP 服务器。 [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - 开源的本地语音听写工具，在神经网络引擎上运行 NVIDIA Parakeet 模型，并在任意应用的光标处输入文字。 [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
 * [Transcripted](https://transcripted.app) - 免费开源的 Mac 菜单栏应用，可在本地完成会议记录和按住说话听写，并将笔记保存为普通 Markdown，还带有本地只读 MCP 服务器。 [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
 * [TypeWhisper](https://www.typewhisper.com) - 支持全局热键的本地 Whisper 语音转文字工具。 [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
@@ -1007,6 +1027,7 @@ Awesome Mac
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - 非官方的轻量级 SoundCloud macOS 应用。 [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - 轻量级 Spotify 播放器，专注于快速播放控制。 [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [Spotify](https://www.spotify.com) - 全球流行的音乐流媒体服务，提供海量音乐和个性化推荐。
+* [Spotube](https://spotube.org) - 跨平台开源音乐流媒体应用，由插件驱动，支持同步歌词和歌曲下载。 [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
 * [YesPlayMusic](https://github.com/qier222/YesPlayMusic) - 高颜值的第三方网易云音乐客户端[![][OSS]](https://github.com/qier222/YesPlayMusic) ![][FREE]
 * [波点音乐](https://bodian.kuwo.cn/) ![][FREE]
 * [酷狗音乐](http://download.kugou.com/mac.html) ![][FREE]
@@ -1021,6 +1042,7 @@ Awesome Mac
 * [Carbon](https://carbon.alexandrejoly.me) - 无需机器人或云端，在设备上转写会议并将每场会议保存为 Markdown 文件的菜单栏应用。 [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
 * [Digisensus Recorder](https://digisensus.com/call-recorder-mac/) - 通话录音与无机器人 AI 会议纪要工具，可录制 Zoom、Meet、Teams、FaceTime、WhatsApp 和电话通话。 [![][OSS]](https://github.com/Digisensus/digisensus-recorder) ![][FREE]
 * [Earpiece](https://github.com/AllanLotta/earpiece) - 菜单栏通话助手，在设备上转写通话，识别向你提出的问题，并在通话进行中于刘海区域显示建议回答，使用你的 Claude 订阅。 [![][OSS]](https://github.com/AllanLotta/earpiece) ![][FREE]
+* [EQ](https://dylenq.github.io/macos-parametric-eq/) - 免费开源的系统级参数均衡器，可导入 AutoEq 配置，无需安装音频驱动。 [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
 * [GarageBand](https://www.apple.com.cn/mac/garageband/) - 用于录音和音乐制作的数字音频工作站。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/garageband/id682658836?l=zh&ls=1&platform=mac)
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - 在菜单栏中为全部系统音频应用 JamesDSP 音效，包括均衡器、AutoEQ、卷积器、交叉馈送和 ViPER-DDC。 [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
 * [Local Transcriber](https://transcriber.teconomix.net) - 在菜单栏中录制通话和会议，并使用 Whisper 在设备上完成转写，支持说话人识别、通话检测以及在任意应用中听写。 [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
@@ -1031,6 +1053,7 @@ Awesome Mac
 * [Segue](https://segue.npearce.me/) - 面向直播电台和播客的广播音频播出工具，支持交叉淡入淡出、裁剪、倒计时提示和暂停垫乐。 [![][OSS]](https://github.com/pearcenuk/Segue) ![][FREE]
 * [Shiyin](https://shiyin.weibuilds.com) - 开源的会议录音工具，在设备上完成转写并区分说话人，再用你自己的 Claude 或 ChatGPT 订阅生成带时间戳的会议纪要。 [![][OSS]](https://github.com/juinwei7/Shiyin) ![][FREE]
 * [Stelix](https://getstelix.com) - Mac 实时音轨分离：将任意应用正在播放的音频实时分离为人声、鼓、贝斯和其他，可调节每个声部的音量或单独收听，全部在本机运行。 [![][OSS]](https://github.com/stelix-app/stelix) ![][FREE]
+* [Stenografista](https://github.com/pantafive/stenografista) - 通话录音工具，在设备上对任意应用中的通话进行转写、区分说话人并生成摘要，支持全文搜索，并提供供 AI 智能体使用的本地 MCP 服务器。 [![][OSS]](https://github.com/pantafive/stenografista) ![][FREE]
 * [SystemEQ for Mac](https://denzam.github.io/SystemEQ-for-Mac/) - 免费开源的全局参数均衡器，支持 AutoEQ 预设、听力校准和实时可视化。 [![][OSS]](https://github.com/denzam/SystemEQ-for-Mac) ![][FREE]
 * [Tingo](https://github.com/tancheng33/tingo) - 开源的本地会议纪要工具，能录下任意线上会议，在设备上转写并区分说话人，再用你选的大模型生成每条都能点回原话的纪要。 [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
 * [Utter](https://github.com/h3x-levi/Utter) - 基于 whisper.cpp 与 Metal 的完全本地语音听写与会议转录工具。 [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]
@@ -1077,10 +1100,12 @@ Awesome Mac
 > A curated list of delightful Markdown stuff. [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
 * [Cmd Markdown](https://www.zybuluo.com/) - Cmd Markdown 编辑阅读器，支持实时同步预览，区分写作和阅读模式，支持在线存储，分享文稿网址。 ![][FREE]
+* [dotPen](https://dotpen.app) - 为编程代理写的计划和规格文档打造的 Markdown 阅读器，会标出你上次阅读后文件里改动的内容。 [![][OSS]](https://github.com/dotbrainhq/dotpen) ![][FREE] ![][NAT]
 * [Downright](https://downright.cc/) - 原生开源的 Markdown 阅读器和编辑器，直接打开普通文件，支持 Quick Look 预览和 Finder 缩略图，文件被其他应用或 AI 代理修改时实时刷新。 [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Effie](https://www.effie.co/) - 轻量级 Markdown 写作软件，支持大纲笔记和思维导图。![][FREE]
 * [Edmund](https://github.com/I7T5/Edmund) - 极简 Markdown 编辑器，支持实时预览，直接编辑现有文件，无需建立资料库。 [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE]
 * [EME](https://github.com/egoist/eme) - 一款 Markdown 编辑器，界面很像 Chrome 浏览器的界面，很简约。
+* [Glim](https://github.com/glimapp/glim) - 开源多格式文件查看器，支持 Markdown 图表与公式、文档和数据预览及基础文本编辑。 [![][OSS]](https://github.com/glimapp/glim) ![][FREE]
 * [iA Writer](https://ia.net/writer/) - Markdown 文本预览编辑，注重语法检查，专门为作家提供的编辑器。
 * [Imark](https://github.com/migsilva89/imark) - 开源 Markdown 阅读器，将批注以 HTML 注释的形式直接保存在文档中。 [![][OSS]](https://github.com/migsilva89/imark) ![][FREE]
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - 开源 Markdown 工作台，可将选定笔记整理为 Wiki，并在 AI 回答中引用原文段落（提供 Apple Silicon 源码预览）。 [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
@@ -1111,12 +1136,14 @@ Awesome Mac
 * [AFFiNE](https://affine.pro/) - 面向专业人士的下一代协作知识库，融合文档、白板和数据库，本地优先、开源且可免费使用。 [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
 * [AliYuQue](https://www.yuque.com/install/desktop) - 一款基于云的知识管理与协作平台，支持Markdown写作、流程图、代码渲染等功能，由阿里巴巴蚂蚁金服开发。 ![][FREE]
 * [Anytype](https://anytype.io/) - 本地优先的笔记与知识管理应用。 ![][FREE]
+* [Devot](https://devot.online) - 本地优先的 Markdown 笔记应用，支持端到端加密同步，并提供双向 Markdown 文件夹供外部编辑器使用。
 * [EdgeEver](https://edgeever.org/) - 开源笔记与知识管理工作区，支持自托管、多端同步和 MCP 集成。 [![][OSS]](https://github.com/tianma-if/edgeever) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - 使用单次点击，在macOS、iOS 和 WatchOS上原生地给自己发送邮件以及更多功能。[![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - 笔记本应用程序。 ![][FREE]
+* [Flow Notes](https://inchigor.com/flow-notes/) - 本地优先的笔记应用，像和自己聊天一样随手记录，可选在 macOS 与 Android 之间加密同步。 [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
 * [Inkdrop](https://www.inkdrop.info/) - Markdown 爱好者的笔记本应用程序。
 * [Knopo](https://github.com/alkalim/Knopo) - 原生 macOS 本地优先大纲笔记应用，以纯 Markdown 文件存储笔记。 [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
-* [Knovum](https://github.com/madebyzan/knovum) - 本地优先的二维空间 AI 知识库，集成嵌入式 LanceDB 向量检索、无限画布与端侧 Whisper 语音转录。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
+* [Knovum](https://github.com/madebyzan/knovum) - 以本地数据为核心的 AI 知识工作空间，把零散资料连成知识，再转化为内容与作品。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - 使用 Rust 构建的离线优先开源工作区，用于笔记和文档，支持端到端加密的设备间同步。 [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
 * [LawPulse 法脉](https://lttxzmj.github.io/lawpulse-site/) - 给中国执业律师的本地离线法律库与法条笔记工具：500+ 部现行法律法规逐条检索，笔记挂在法条下自动成链，数据不出本机。 ![][FREE]
 * [leanote](http://app.leanote.com) - 支持 Markdown 的一款开源笔记软件，支持直接成为个人博客。[![][OSS]](https://github.com/leanote/leanote) ![][FREE]
@@ -1226,6 +1253,7 @@ Awesome Mac
 * [FOLX](http://mac.eltima.com/download-manager.html) - 一个 Mac osx 系统风格界面的下载管理工具。 ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - 支持 HTTP(S)、磁力链接和 `.torrent` 文件的开源下载管理器。 [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
 * [JDownloader](http://jdownloader.org/) - 用于链接、文件和网盘内容的下载管理器。![][FREE]
+* [MacGet](https://macget.suryansh.work/) - 原生开源下载管理器，可学习每个主机的连接上限，支持断点续传、接管浏览器下载，并支持视频和 BitTorrent。 [![][OSS]](https://github.com/Suryansh-Codes2209/Macget) ![][FREE] ![][NAT]
 * [Motrix](https://motrix.app/) - 支持 HTTP、FTP、BT、磁力链等协议的下载管理器。 [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - 具备优化传输引擎的轻量下载管理器。![][FREE]
 * [Prism](https://prismdl.site/) - 多连接并行下载、可接管浏览器下载并保存视频的开源下载管理器。 [![][OSS]](https://github.com/FortoGraphy/prism-download-manager) ![][FREE]
@@ -1234,6 +1262,7 @@ Awesome Mac
 * [Swads](https://swads.app/) - 群晖 Download Station 客户端，现代、原生、凭直觉再设计。
 * [TBD](https://tbd.yt/) - 基于 yt-dlp 的开源 YouTube 视频和音频下载工具，也可在同一 Wi-Fi 下用手机操控。 [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - 免费的 BitTorrent 客户端 [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
+* [VODForge](https://getvodforge.com/?ref=awesome-mac) - 开源 YouTube 视频和音频下载工具，提供可浏览的媒体库。 [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
 * [XGetter](https://xgetter.com/) - 用于从主流网站下载音视频的媒体下载器。 ![][FREE]
 * [You-Get](https://you-get.org/) - 网络富媒体命令行下载工具。[![][OSS]](https://github.com/soimort/you-get) ![][FREE]
 * [yt-dlp](https://github.com/yt-dlp/yt-dlp) - 一款功能丰富的命令行音视频下载器。 [![][OSS]](https://github.com/yt-dlp/yt-dlp) ![][FREE]
@@ -1266,6 +1295,7 @@ Awesome Mac
 * [AllInOneIME](https://allinoneime.com) - 在任意输入框中使用 @improve、@translate、@question 等 AI 命令的输入法，内置拼音输入。 ![][FREE] ![][NAT]
 * [imewlconverter](https://github.com/studyzy/imewlconverter) 深蓝词库转换,一款开源免费的输入法词库转换程序 [![][OSS]](https://github.com/studyzy/imewlconverter) ![][FREE]
 * [fcitx5-macos](https://github.com/fcitx-contrib/fcitx5-macos) - 小企鹅输入法 macOS版本 [![][OSS]](https://github.com/fcitx-contrib/fcitx5-macos) ![][FREE]
+* [FastRevers](https://fastrevers.com) - 俄语/英语键盘布局切换工具，自动重新输入在错误布局下键入的单词并切换布局。 [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - 为每个物理键盘分别设定输入法，并在你用该键盘打字时自动切换的开源工具。 [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - 用于纠正错误键盘布局输入文本的转换工具。 [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [RIME](http://rime.im/) - 中州韻輸入法引擎。[![][OSS]](https://github.com/rime) ![][FREE]
@@ -1309,11 +1339,13 @@ Awesome Mac
 * [Safari](http://www.apple.com/cn/safari/) - Mac 预装自带浏览器。![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)
 * [Stedding](https://stedding.dev/) - 基于 Chromium 的开源 Arc 风格浏览器，支持 Spaces、垂直标签页、置顶文件夹、命令栏和 Arc 导入。[![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 理解上下文、支持网页对话与任务自动化的 AI 原生浏览器。![][FREE]
+* [Tarn](https://tarnbrowser.com/) - 开源浏览器，提供垂直标签页、基于配置文件的空间、分屏视图以及内置广告和跟踪器拦截，使用系统 WebKit，可按标签页选用 Chromium。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium/) - ungoogled-chromium 移除了 Google 专有组件加强了隐私控制使其更加透明 [![][OSS]](https://github.com/ungoogled-software/ungoogled-chromium/) ![][FREE]
 * [Vivaldi](https://vivaldi.com/) - Opera 开发商出品新的浏览器。![][FREE]
 * [Web](https://github.com/nuance-dev/Web) - 为 macOS 打造的极简 AI 浏览器，基于 SwiftUI。 [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
 * [Yalqen](https://yalqen.com/) - 面向开发者的开源 Chromium 浏览器，支持垂直标签页、键盘优先的命令栏、内置开发者工具及广告和跟踪器拦截。 [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Zen](https://zen-browser.app/) - 设计优美、注重隐私、功能强大的浏览器 ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
+* [Zigzag](https://zigzagbrowser.com/) - 基于 Safari 同款 WebKit 内核的轻量原生浏览器，支持侧边栏标签页与空间分组、分屏浏览、从 Arc 一键导入，并可安装 Chrome 与 Firefox 扩展。 [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
 * [Ōryōki](http://oryoki.io/) - 小的 web 浏览器。这是一个试验性的项目，目前正在开发中![][FREE]
 * [傲游云浏览器](http://www.maxthon.cn/mac/) - 傲游云浏览器。![][FREE]
 * [360极速浏览器](https://browser.360.cn/ee/mac/index.html) - 更好用，不将就。![][FREE]
@@ -1334,7 +1366,9 @@ Awesome Mac
 * [Nani](https://nani.now) - 快速AI翻译，附带清晰解释。
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - 基于 AI 模型的翻译应用和浏览器扩展。 [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
 * [ScreenTranslate](https://screentranslate.filient.ai/) - 屏幕任意区域截取或选择文本即时翻译，完全在设备上运行。 [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
+* [Seven](https://github.com/crismakes/Seven) - 可在截图原位显示译文的菜单栏工具，支持截图标注和本机 OCR。 [![][OSS]](https://github.com/crismakes/Seven) ![][FREE]
 * [SwaprTrans](https://linrol.github.io/swapr-trans/) - 极轻量（<2MB）的原生菜单栏工具，支持敲空格查词与敲回车原地覆写翻译，基于 macOS 端侧模型离线运行。 [![][OSS]](https://github.com/linrol/swapr-trans) ![][FREE]
+* [Tlumach](https://github.com/jlab13/tlumach) - 键盘优先的菜单栏翻译工具，可翻译任意应用中选中的文本，支持 Google、DeepL 和 Apple 端侧离线翻译。 [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
 * [Tomoru](https://tomoru.acane.dev) - 为直播、生肉番剧、游戏和会议提供实时双语字幕与截屏文字翻译，支持按应用收音、专名词表防听错，可在 Mac 本地完全离线运行或使用云端。 [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
 * [Translate Tab](http://translate-tab.com/) - 菜单栏翻译插件，封装了谷歌翻译，支持自动识别语言。
 * [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - 开源菜单栏翻译工具，借助 Claude、ChatGPT 或 Grok 就地替换任意应用中选中的文本，并可套用你自己的写作风格。 [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
@@ -1344,6 +1378,7 @@ Awesome Mac
 
 ## 教育
 
+* [Bento](https://takeitapart.app/) - 学习软件是如何运作的：提问即可得到代码能直接运行的课程，或粘贴 GitHub 仓库，用一张图和通俗的语言看懂整个应用。 [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - 住在刘海里的学习助手，一边朗读讲解屏幕上的内容，一边在上面画图标注。 [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - 用 ⌥A 查询屏幕上的任意单词，支持 PDF 和图片，并保存到可搜索的本地词库。 ![][FREE]
 * [Wokabulary](https://wokabulary.com/) - 收集、练习和整理个人外语词汇。 [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
@@ -1351,6 +1386,7 @@ Awesome Mac
 ## 金融
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - 仿 Windows HTS 的韩股、美股只读看盘工具，支持十档盘口、四图表布局、自选股和工作区保存，实时行情需使用自己的 Kiwoom REST API 密钥。 ![][FREE]
+* [OpenWick](https://openwick.netlify.app) - 覆盖六大市场的股票、指数、加密货币和外汇看盘软件，内置 92 个指标、选股器、价格提醒和交易日志；无需账户，数据只保存在你的 Mac 上。 [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 面向零售商店和餐厅的离线优先开源 POS 与计费软件。 [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 原生菜单栏行情工具，支持美股、港股、A 股、加密货币、指数、ETF 和持仓盈亏。 [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
 * [SubManager](https://submanager.app) - 带续费提醒的订阅管理工具。 [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)
@@ -1480,6 +1516,7 @@ Awesome Mac
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - 在 macOS 上重映射按键并自定义键盘行为。 [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Maestro](http://www.keyboardmaestro.com) - 用触发器和宏自动执行重复操作。
 * [Keylane](https://github.com/Acckion/Keylane) - 面向 macOS 26 及以上版本的源码公开键盘启动器，支持应用与文件搜索、剪贴板历史和系统操作。
+* [Keyly](https://keyly-docs.com) - 双击 Caps Lock 即可查看当前应用的全部键盘快捷键，直接从菜单栏读取。 [![][OSS]](https://github.com/hoaiphongdev/keyly) ![][FREE] ![][NAT]
 * [Keytty](http://keytty.com) - 让你通过键盘使用鼠标。
 * [Keka](https://github.com/aonez/Keka) - 开源压缩解压工具，支持多种压缩格式。 [![][OSS]](https://github.com/aonez/Keka) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/keka/id470158793?platform=mac)
 * [Liftoff](https://github.com/firstfu/Liftoff) - 开源的 Launchpad 替代品，支持窗口实时预览、窗口标题搜索和一键整理文件夹。 [![][OSS]](https://github.com/firstfu/Liftoff) ![][FREE]
@@ -1487,6 +1524,7 @@ Awesome Mac
 * [Lucid](https://lucid-wallpaper.vercel.app) - 在每块显示器上播放太空、自然与海洋循环视频及 Apple Aerials 的 4K 动态壁纸。 [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]
 * [Lunar](https://lunar.fyi/) - 外接显示器亮度/对比度调节工具，从此告别物理按键。[![][OSS]](https://github.com/alin23/Lunar) ![][FREE]
 * [Lungo](https://sindresorhus.com/lungo) - 防止Mac进入睡眠状态。 [![][APP]](https://apps.apple.com/cn/app/lungo/id1263070803?platform=mac)
+* [LuxCurve](https://github.com/nonml/LuxCurve) - 开源菜单栏应用，用按个人偏好校准的亮度与色温曲线取代内置显示屏的自动亮度调节。 [![][OSS]](https://github.com/nonml/LuxCurve) ![][FREE] ![][NAT]
 * [LaunchNext](https://github.com/RoversX/LaunchNext) - 经典 Launchpad 体验，重现旧版 macOS。 [![][OSS]](https://github.com/RoversX/LaunchNext) ![][FREE]
 * [macUSB](https://github.com/Kruszoneq/macUSB) - 为 Apple Silicon Mac 创建可启动 macOS/OS X 安装器的工具。 [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [Memo](http://memo-app.net/) - 给你的便笺加个密。![][FREE] [![][APP]](https://apps.apple.com/app/id1212409035?platform=mac)
@@ -1655,6 +1693,7 @@ Awesome Mac
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - 通过 SSH 监控远程 NVIDIA GPU 服务器的开源菜单栏应用。 [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - 在菜单栏下方和程序坞上挂起圣诞彩灯，还有会落在窗口上的雪花。 [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Fishing Funds](https://ff.1zilc.top) - 基金，大盘，股票状态栏实时显示。 [![][OSS]](https://github.com/1zilc/fishing-funds) ![][FREE]
+* [Frostline](https://yorben.me/frostline/) - 让雪堆积在每个窗口的顶部，一辆红色的小铲雪车会不时过来把雪推下去，也支持 Windows。 [![][OSS]](https://github.com/Yvsleyen00941/Frostline) ![][FREE]
 * [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) - 无缝 Google Drive 同步的菜单栏应用。[![][OSS]](https://github.com/saihgupr/GoogleDriveSync)
 * [GravityBox](https://github.com/Enzoo404/gravitybox) - Google Antigravity 原生 Swift 菜单栏面板与控制台，支持 5 小时/周配额监控、对话实时遥测 HUD、等效 API 费用统计、多账号安全切换与免 TUN 代理。 [![][OSS]](https://github.com/Enzoo404/gravitybox) ![][FREE] ![][NAT]
 * [GravityNotch](https://adrielakak.github.io/GravityNotch/) - 将刘海区域变成灵动岛，提供适配 macOS Tahoe 的系统 HUD、带同步歌词的锁屏播放器、剪贴板历史以及 Claude Code 代理实时追踪。 [![][OSS]](https://github.com/adrielakak/GravityNotch) ![][FREE] ![][NAT]
@@ -1719,6 +1758,7 @@ Awesome Mac
 * [SketchyBar](https://github.com/FelixKratz/SketchyBar) - A highly customizable macOS status bar replacement. [![][OSS]](https://github.com/FelixKratz/SketchyBar) ![][FREE]
 * [RamDock](https://github.com/simonsruggi/RamDock) - 轻量级菜单栏 RAM 和 CPU 监视器，按负载变色，可在进程列表中退出或强制退出占用资源的进程。 [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
 * [SoundLadder](https://github.com/dirkkredinger/SoundLadder) - 按优先级列表选择音频输出设备的菜单栏应用，首选设备未连接时自动切换到下一个已连接设备。 [![][OSS]](https://github.com/dirkkredinger/SoundLadder) ![][FREE] ![][NAT]
+* [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - 在菜单栏（圆环、条形或数字）和桌面小组件里显示每块磁盘的已用和剩余空间，空间不足时变色提醒。 [![][OSS]](https://github.com/DenisVisualStudio/SpaceGlance) ![][FREE] ![][NAT]
 * [StableBar](https://stablebar.app) - 可自定义的菜单栏替代品，提供主题、小组件、弹出面板以及 AeroSpace、yabai 或 OmniWM 工作区。 [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]
 * [stats](https://github.com/exelban/stats) - 免费的 Mac 系统监视器，显示在菜单栏中。 [![][OSS]](https://github.com/exelban/stats) ![][FREE]
 * [Swamp Converter](https://github.com/aansonsa/swamp-converter) - 菜单栏文件转换工具：拖动文件时按一下按键，把文件放到转盘上即可转换视频、音频、图片和 PDF。 [![][OSS]](https://github.com/aansonsa/swamp-converter) ![][FREE] ![][NAT]
@@ -1768,6 +1808,7 @@ Awesome Mac
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - 桌面日历小组件，汇总 Google、iCloud、Outlook、Apple 提醒事项、Canvas 等学习平台的截止日期以及 Todoist、Asana、Trello，并支持菜单栏快速添加。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [Ferrocast](https://ferrocast.app) - 用 Rust 编写的快速键盘启动器，内置剪贴板历史、文本片段、窗口管理和 275 种本地文件转换。 [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
+* [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 
 ### 清理卸载
 
@@ -1782,6 +1823,7 @@ Awesome Mac
 * [Cleaner One](https://apps.apple.com/cn/app/apple-store/id1133028347?pt=444218&ct=GitHub&mt=8&platform=mac) - 多合一磁盘清理管理器：清理您的 Mac 并优化其性能，立即运行快速扫描以验证什么占用了您的存储空间。![][FREE] [![][APP]](https://apps.apple.com/cn/app/apple-store/id1133028347?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [Cleanzo](https://cleanzo.echovic.com/) - 开源 Mac / Windows 清理工具，先看清系统与磁盘占用，确认后再清理缓存、大文件和久未改动的构建产物。 [![][OSS]](https://github.com/echoVic/cleanzo) ![][FREE]
 * [ClearDisk](https://github.com/bysiber/cleardisk) - 可视化清理开发缓存，快速释放磁盘空间。 [![][OSS]](https://github.com/bysiber/cleardisk) ![][FREE]
+* [Cublet](https://cublet.cc/zh/) - 开源 macOS 磁盘空间分析工具，支持矩形树图、跨扫描增长对比（Growth）与本机 stdio MCP 安全清理（可授权回收 Rust/Go 构建缓存）。 [![][OSS]](https://github.com/Undertone0809/Cublet) ![][FREE]
 * [DaisyDisk](https://daisydiskapp.com/) - 磁盘空间使用扫描工具。
 * [DiskPilot](https://diskpilot.live) - 免费开源的开发者存储分析工具，逐个解释每个文件夹（Docker、node_modules、Xcode DerivedData、AI 工具缓存），标明哪些可以安全删除，并且所有内容都先移到废纸篓。 [![][OSS]](https://github.com/Devanshgoel-123/diskpilot) ![][FREE]
 * [DiskWise](https://github.com/DreamOfXM/diskwise) - 开源 SwiftUI 磁盘清理工具，唯一删除路径是废纸篓，支持本次会话撤销，并逐条说明每个缓存项是什么、删掉会怎样。 [![][OSS]](https://github.com/DreamOfXM/diskwise) ![][FREE]
@@ -1797,6 +1839,7 @@ Awesome Mac
 * [MacDirStat](https://github.com/phalladar/MacDirStat) - 受 WinDirStat 启发的开源磁盘空间分析工具，用交互式矩形树图展示空间占用情况。 [![][OSS]](https://github.com/phalladar/MacDirStat) ![][FREE]
 * [MacSift](https://lcharvol.github.io/MacSift/) - 按应用分组文件并移入废纸篓的开源磁盘清理工具。 [![][OSS]](https://github.com/Lcharvol/MacSift) ![][FREE]
 * [MangoDisk](https://mangodisk.app/zh) - 免费开源的磁盘清理与空间分析工具，本地扫描并在删除前显示具体路径和大小。 [![][OSS]](https://github.com/harry0703/MangoDisk) ![][FREE]
+* [Metanoia Clean](https://github.com/juanfraguirao/metanoia-clean) - 免费开源的 SwiftUI 清理工具，可清理垃圾、大文件、重复文件和应用残留，带有旭日图磁盘地图，所有删除都先移到废纸篓，且从不触碰受保护的文件夹。 [![][OSS]](https://github.com/juanfraguirao/metanoia-clean) ![][FREE] ![][NAT]
 * [Mole](https://mole.fit/) - 原生 Mac 系统维护工具，支持清理、应用管理、磁盘分析和系统监控。 ![][NAT]
 * [OmniDiskSweeper](https://www.omnigroup.com/more) - 按体积扫描文件，快速找出占空间内容。 ![][FREE]
 * [Pear cleaner](https://itsalin.com/appInfo/?id=pearcleaner) - 免费、开源的 Mac 应用程序清理工具 ![][FREE] [![][OSS]](https://github.com/alienator88/Pearcleaner)
@@ -1841,6 +1884,7 @@ Awesome Mac
 * [FanPilot](https://github.com/zyvren/FanPilot) - Apple Silicon Mac 的风扇控制与温度监控：菜单栏温度，手动、最大、自动加速规则或自定义曲线，带安全保护的辅助进程和命令行工具。 [![][OSS]](https://github.com/zyvren/FanPilot) ![][FREE] ![][NAT]
 * [FanShift](https://github.com/KrisWonka/FanShift) - 适用于 Apple Silicon Mac 的菜单栏风扇控制工具，用一个全局快捷键在自己设定的几条温度曲线之间切换。 [![][OSS]](https://github.com/KrisWonka/FanShift) ![][FREE] ![][NAT]
 * [FixStat](https://github.com/BurakFixLab/fixstat) - 面向 Mac 维修的菜单栏监控与诊断工具：按机型命名的传感器、电池电芯数据、SSD SMART（含 USB 外接硬盘）、内核崩溃记录和引导式硬件测试。 [![][OSS]](https://github.com/BurakFixLab/fixstat) ![][FREE] ![][NAT]
+* [Freshen](https://freshen.gatheon.com) - 更新「应用程序」里所有 App，新版本取自各 App 自己的更新源、Homebrew、GitHub 或 App Store，旧版本保留 3 天可还原，还带一份核对过开发者签名的 App 目录。 [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
 * [ftop](https://github.com/Nongfsq/ftop) - 可任意缩放的 Apple Silicon 浮动系统监视器，显示每个核心的占用与频率、GPU、内存压力和网络。 [![][OSS]](https://github.com/Nongfsq/ftop) ![][FREE] ![][NAT]
 * [gfxCardStatus](https://gfx.io/) - 控制Mac独立显卡与集成显卡之间的切换。![][FREE]
 * [HandShaker](http://www.smartisan.com/apps/handshaker) - Mac 电脑上也可以方便自如地管理您在 Android 手机中的内容。 ![][FREE]
@@ -1864,6 +1908,7 @@ Awesome Mac
 * [NitroShare](https://nitroshare.net/) - 跨平台网络文件传输应用程序。 [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - 免费开源的 Mac NTFS 读写工具，无需内核扩展。 [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](http://www.titanium.free.fr/) - 集清理、校验和隐藏设置于一体的系统维护工具。![][FREE]
+* [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - 在 macOS 27 上关闭 Apple Intelligence 并删除已下载模型的开源命令行工具。 [![][OSS]](https://github.com/omlahore/RemoveMacAI) ![][FREE] ![][NAT]
 * [Sensei](https://sensei.app/) - 提供监控、清理和硬件诊断的性能管理工具。
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
 * [PowerLock](https://github.com/pandengyao/PowerLock) - 插着电时不自动锁屏、合盖继续运行，拔电自动恢复睡眠。 [![][OSS]](https://github.com/pandengyao/PowerLock) ![][FREE] ![][NAT]
@@ -1953,6 +1998,7 @@ Awesome Mac
 * [AppPorts](https://github.com/wzh4869/AppPorts) - 一键将 `/Applications` 中的应用迁移到外部存储，并在原位置保留可启动入口的链接工具。 [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
 * [Dazzi](https://dazziapp.com/) - AI 文件管理器，可搜索文档、聊天记录和邮件中的内容，回答附带出处，并将同一文件的多个版本堆叠在一起。
 * [DropKeeper](https://direcat.net/dropkeeper/) - 开源工具，为每个新下载的文件设置过期时间，到期后移至废纸篓，并可一键撤销。 [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
+* [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - 像 Windows 11 文件资源管理器一样操作的原生文件管理器，支持 Enter 打开、F2 重命名、剪切粘贴，以及可直接输入路径的地址栏。 [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
 * [FileCat](https://github.com/benny-cz/FileCat) - 开源文件管理器，提供可自定义的多面板布局、标签页和内置文件查看器。 [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
 * [FileMint](https://github.com/FileMintApp/FileMint) - 原生 Finder 扩展，可通过右键菜单使用模板新建文件，个人及非商业用途免费。 ![][NAT]
 * [Findly](https://findly.rocavence.com) - 用快捷键从屏幕任意边缘滑出的 Finder 风格文件抽屉，切换到其他应用时自动收起。 [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]

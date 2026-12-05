@@ -48,6 +48,7 @@
 
 <p style="display: inline_block">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -173,6 +174,7 @@ A curated list of useful command line apps
 * [htop](https://github.com/hishamhm/htop) - htop is an interactive text-mode process viewer for Unix systems. It aims to be a better 'top'. [![][OSS] ![][FREE]](https://github.com/hishamhm/htop)
 * [job](https://github.com/liujianping/job) - JOB, make your short-term command as a long-term job. [![][OSS]](https://github.com/liujianping/job) ![][FREE]
 * [lnav](http://lnav.org) - A log file navigator. [![][OSS]](https://github.com/tstack/lnav) ![][FREE]
+* [lysosome](https://github.com/lysosome-dev/cli) - Find and reclaim the disk space that coding agents and dev tools leave behind, such as merged Git worktrees, build output and caches, moving files to the Trash. [![][OSS]](https://github.com/lysosome-dev/cli) ![][FREE]
 * [m-cli](https://github.com/rgcr/m-cli) - Swiss Army Knife for macOS. [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - macOS disk cleanup TUI with a preview-first workflow: scan caches and development artifacts, preview results, and move selected items to Trash. [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - The ultimate tool to manage your Mac. Automatize the usage of your OS X system. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
