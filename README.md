@@ -1974,6 +1974,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Divvy](https://mizage.com/divvy/) - Window management at its finest with its amazing Divvy Grid system.
 * [Fenestra](https://github.com/PRMotorWorks/Fenestra) - Windows 11 desktop for macOS with a taskbar, Start menu, Snap Layouts, Alt+Tab and clipboard history. [![][OSS]](https://github.com/PRMotorWorks/Fenestra) ![][FREE] ![][NAT]
 * [Flickbar](https://flickbar.github.io/) - Open-source window manager driven by trackpad gestures on window title bars. [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
+* [Gesturely](https://aryxzing.pages.dev/) - Menu bar app that snaps windows with three-finger trackpad swipes or by dragging to an edge, and turns the trackpad edges into brightness and volume sliders. ![][NAT]
 * [Hummingbird](https://finestructure.co/hummingbird) - Easily move and resize windows without mouse clicks, from anywhere within a window.  [![][OSS] ![][FREE]](https://github.com/finestructure/Hummingbird)
 * [HyprMac](https://hyprmac.app) - Keyboard-driven tiling window manager inspired by Hyprland, with automatic dwindle layout and ten workspaces. [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - Hides the Dock, Automatically.
