@@ -142,6 +142,7 @@ Awesome Command Line Apps
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON Schemaを扱うためのCLI。フォーマット、リンティング、テスト、バンドリングなど、ローカル開発からCI/CDパイプラインまでカバー。 [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Homebrew、開発ツールチェーン、エディタ拡張機能、macOSアプリを高速に並列更新するDAGオーケストレーター。Bubble Tea TUI、静かなlaunchdオートパイロット、オフラインロールバックに対応。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - Markdownファイルを処理するためのコマンドラインツール。画像のダウンロード、ファイルの翻訳など。 ![][OSS] ![][FREE]
+* [octoscope](https://gfazioli.github.io/octoscope/) - プロフィール、アクティビティ、リポジトリの健全性、ネットワークをひと目で確認でき、自動更新される GitHub アカウント向けターミナルダッシュボード。 [![][OSS]](https://github.com/gfazioli/octoscope) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - ターミナルからUSB接続したiPhoneを検査・整理。ストレージ、アプリ、メディア、ライブsyslogビューア。脱獄不要。 [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - 開発者用語の正しい発音を読み上げるコミュニティ発音辞典。出典付きの1650以上のエントリ（kubectl、nginx、GIF、JSON）を収録し、macOSのsayコマンドを利用。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - 強力なアプリブラウジングとファイル表示機能を備えたiOSシミュレーター管理用ターミナルUI。 [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
