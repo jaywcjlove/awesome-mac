@@ -887,6 +887,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OpenScreen](https://github.com/getopenscreen/openscreen) - Open-source tool for creating polished screen demos and walkthrough videos. [![][OSS]](https://github.com/getopenscreen/openscreen) ![][FREE]
 * [Quick Recorder](https://lihaoyun6.github.io/quickrecorder/) - A lightweight and high-performance screen recorder for macOS [![][OSS]](https://github.com/lihaoyun6/QuickRecorder) ![][FREE]
 * [Recordly](https://recordly.dev/) - Open-source screen recorder and editor for polished demos, tutorials, and product videos. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
+* [Reel](https://desktopgoods.app/apps/reel) - Auto-zoom screen recorder that zooms in on every click, smooths the cursor and exports MP4 up to 4K. One-time purchase.
 * [Reframed](https://reframed.dev) - Screen recorder with a built-in editor. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - Screen recorder for polished videos with automatic motion effects.
 * [ScreenKite](https://www.screenkite.com/) - Native screen recorder and editor with auto-zoom, AI enhancements, device mockups, and teleprompter. ![][FREE]
@@ -2105,6 +2106,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [FixStat](https://github.com/BurakFixLab/fixstat) - Menu bar monitor and diagnostics for Mac repair: per-model sensor names, battery cell data, SSD SMART including USB drives, panic history and guided hardware tests. [![][OSS]](https://github.com/BurakFixLab/fixstat) ![][FREE] ![][NAT]
 * [ftop](https://github.com/Nongfsq/ftop) - Floating system monitor for Apple Silicon that adapts its layout to any window size, showing per-core usage and frequency, GPU, memory pressure, and network. [![][OSS]](https://github.com/Nongfsq/ftop) ![][FREE] ![][NAT]
 * [gfxCardStatus](https://gfx.io/) - Monitor graphics card usage and battery impact. ![][FREE]
+* [Governor](https://desktopgoods.app/apps/governor) - Battery charge limiter for MacBooks (Apple silicon and Intel) with heat protection and one-click top up. One-time purchase.
 * [GrandPerspective](https://grandperspectiv.sourceforge.net) - Visualize disk usage with tree maps. [![][OSS]](https://git.code.sf.net/p/grandperspectiv/source) [![][FREE]](https://sourceforge.net/projects/grandperspectiv/files/grandperspective/) [![][APP]](https://apps.apple.com/us/app/grandperspective/id1111570163?platform=mac)
 * [Gray](https://github.com/zenangst/Gray) - Per-app light/dark mode switcher. ![][FREE] [![][OSS]](https://github.com/zenangst/Gray)
 * [HandShaker](https://www.smartisan.com/apps/handshaker) - Manage Android phone content on Mac. ![][FREE]
