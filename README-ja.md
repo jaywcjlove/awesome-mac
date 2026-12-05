@@ -1865,6 +1865,7 @@ Awesome Mac
 * [Focus Firewall](https://focusfirewall.com) - 作業中にSNSやその他の気を散らすものをブロックするミニマルなフォーカスアプリ。 [![][APP]](https://apps.apple.com/app/apple-store/id6476942786?pt=124015613&ct=awesome-mac&mt=8&platform=mac)
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - メニューバーからファンクションキーをすばやく使えるツール。 [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - アプリ、リンク、ファイルをプロジェクトごとにまとめるワークスペースツール。 [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
+* [Gestures & Scroll](https://github.com/sailjkeee/gestures-and-scroll) - マウスとトラックパッドのスクロール方向を個別に設定し、ジェスチャーをカスタマイズしたり図形を描いてアプリを開いたりできるツール。 [![][OSS]](https://github.com/sailjkeee/gestures-and-scroll) ![][FREE]
 * [Hammerspoon](http://www.hammerspoon.org/) - Luaスクリプトエンジンを使った強力なOSX自動化ツール。 [![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Touch Bar操作に触覚フィードバックを追加するツール。 [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [HazeOver](https://hazeover.com) - バックグラウンドのアプリウィンドウを暗くしてメインタスクに集中できるアプリ！ [![][APP]](https://apps.apple.com/ph/app/hazeover-distraction-dimmer/id430798174?platform=mac)
