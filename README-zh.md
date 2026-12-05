@@ -2000,6 +2000,7 @@ Awesome Mac
 * [fman](https://fman.io) - 先进的双窗口文件管理器，拥有很多特性。
 * [ForkLift](http://binarynights.com/forklift/) - 先进的双窗口文件管理器和文件传输客户端。
 * [FlowVision](https://flowvision.app) - 瀑布流式图像与视频查看器。 [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
+* [LeafFiles](https://leaffiles.github.io/LeafFiles/) - 双栏文件管理器，可比较两个目录，并把不同位置的文件集中到临时中转区。 ![][FREE]
 * [Lokii](https://lokii.huangy.top) - 基于 Rust 与 AppKit 的原生 macOS 极速即时文件搜索工具，带来 Everything 级的检索体验。 [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
 * [Hazel](https://www.noodlesoft.com) - 设计精美的自动文件管理软件。
 * [Marta](https://marta.sh) - 完全用 Swift 编写的 macOS 文件管理器 ![][FREE]
