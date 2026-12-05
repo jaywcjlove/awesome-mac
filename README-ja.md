@@ -623,6 +623,7 @@ Awesome Mac
 
 * [Branchline](https://vladboyarinov1.github.io/branchline/) - 差分のレビューとプッシュ前のコミット確認ができるネイティブ Git クライアント。 [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 美しいインターフェースを備えた強力なバージョン管理ツール。
+* [FinderGit](https://findergit.app) - すべてのリポジトリのブランチ、ステータス、差分をひと目で確認し、その場でコミット、プッシュ、ブランチ作成もできる Git 内蔵のファイルブラウザ。 ![][FREE] ![][NAT]
 * [Fork](https://git-fork.com/) - Mac用の高速でフレンドリーなGitクライアント。
 * [Git Cola](https://git-cola.github.io/) - 強力で高速、軽量でフレンドリーなGit GUI。カフェイン中毒のユーザー向け。 ![][OSS]
 * [Gitbar](https://github.com/Shikkic/gitbar) - オープンソース、メニューバーにGitHubの貢献統計を表示。 [![][OSS] ![][FREE]](https://github.com/Shikkic/gitbar)
