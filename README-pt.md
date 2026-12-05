@@ -948,6 +948,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Desktop Control](https://github.com/yaroshevych/desktopctl) - CLI acelerada por GPU para agentes de IA controlarem qualquer app do macOS por meio de tela, mouse e teclado.
 * [Enconvo](https://www.enconvo.com/) - Agente de IA que entende sua tela e conclui tarefas em vários apps.
 * [Fazm](https://fazm.ai) - Agente de IA de código aberto controlado por voz para apps, arquivos e fluxos de trabalho. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
+* [Features](https://getfeatures.app/?c=directory-awesome-mac) - Espaço de trabalho que executa Claude Code, Codex e OpenCode com suas próprias contas: um agente líder por funcionalidade planeja o trabalho e inicia uma trilha em cada repositório que ela envolve, cada uma em seu próprio Git worktree. ![][FREE] ![][NAT]
 * [Flock](https://github.com/Divagation/flock) - Multiplexador de terminal para executar várias sessões do Claude Code e de shell em um único workspace. [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - Assistente de IA que funciona entre apps, com integração de modelo e contexto.
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - App nativo na barra de menus que transforma o Force Click em um popover de consulta com IA usando qualquer CLI local como Claude Code, Codex, Ollama, Gemini CLI ou scripts personalizados. [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]
