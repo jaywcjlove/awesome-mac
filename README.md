@@ -868,6 +868,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [WellSnap](https://wellsnap.net/) - Open-source screenshot tool for macOS and Windows with arrows, numbered callouts, and a blur that never uses the hidden pixels. [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
 * [Xnip](https://xnipapp.com/) - Handy Screenshot App. [![][APP]](https://apps.apple.com/app/xnip-handy-screenshot-app/id1221250572?platform=mac) ![][FREE]
 * [Shotbox](https://box.gatheon.com) - Menu bar screenshot tool that reads the text in every capture on-device, titles it automatically and lets you find it later by any word in the image; includes scrolling capture. [![][OSS]](https://github.com/depthsky2016/shotbox) ![][FREE]
+* [松鼠截图 F6](https://f6.lowpower.me/) - Mac screenshot tool that is free, requires no account, and keeps screenshots on your Mac. ![][FREE] ![][NAT]
 
 ### Screen Recording
 
