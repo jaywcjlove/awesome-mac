@@ -1285,6 +1285,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - Transcrição local de código aberto para áudio, vídeo, YouTube e reuniões, com ditado em qualquer app. [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Whispering](https://epicenter.md/whispering/) - Conversão de fala em texto com vários provedores, transformações com IA e atalhos de teclado. [![][OSS]](https://github.com/EpicenterHQ/epicenter/tree/main/apps/whispering) ![][FREE]
 * [Willow Voice](https://willowvoice.com/) - Ditado por IA com edição automática, adaptação ao seu estilo e otimização de ruído.
+* [Yap](https://yapapp.cc) - Ditado por voz offline no dispositivo para macOS usando Parakeet v3 e Whisper, com vocabulário personalizado, mais de 25 idiomas e sem envio de áudio para a nuvem. [![][APP]](https://apps.apple.com/app/id6817714973)
 
 ## Navegadores
 
