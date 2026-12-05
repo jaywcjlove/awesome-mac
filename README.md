@@ -863,6 +863,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Snip](https://snip.qq.com/) - Application for sharing captured images on QQ Mail. ![][FREE]
 * [Snipaste](https://www.snipaste.com) -  Simple but powerful snipping tool. ![][FREE]
 * [Teampaper Snap](https://teampaper.me/) - Let your screenshots speak up. ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
+* [TetherShot](https://tethershot.apoorvdarshan.com) - Capture pixel-perfect iPhone screenshots from the macOS menu bar over USB or Wi-Fi. [![][OSS]](https://github.com/apoorvdarshan/TetherShot) ![][FREE] ![][NAT]
 * [Tuji](https://tuji.app/) - Take a screenshot, annotate it, and beautify it. [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - Free native screenshot editor with annotations, custom frames and local OCR (unnotarized preview). [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - Open-source screenshot tool for macOS and Windows with arrows, numbered callouts, and a blur that never uses the hidden pixels. [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
