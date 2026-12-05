@@ -1817,6 +1817,7 @@ Awesome Mac
 * [ClearDisk](https://github.com/bysiber/cleardisk) - 可视化清理开发缓存，快速释放磁盘空间。 [![][OSS]](https://github.com/bysiber/cleardisk) ![][FREE]
 * [Cublet](https://cublet.cc/zh/) - 开源 macOS 磁盘空间分析工具，支持矩形树图、跨扫描增长对比（Growth）与本机 stdio MCP 安全清理（可授权回收 Rust/Go 构建缓存）。 [![][OSS]](https://github.com/Undertone0809/Cublet) ![][FREE]
 * [DaisyDisk](https://daisydiskapp.com/) - 磁盘空间使用扫描工具。
+* [Diskling](https://diskling.com) - 显示是什么占满了 Mac 的磁盘、由哪个应用或工具产生，用通俗的话解释每一项，确认一次后再移到废纸篓。 ![][NAT]
 * [DiskPilot](https://diskpilot.live) - 免费开源的开发者存储分析工具，逐个解释每个文件夹（Docker、node_modules、Xcode DerivedData、AI 工具缓存），标明哪些可以安全删除，并且所有内容都先移到废纸篓。 [![][OSS]](https://github.com/Devanshgoel-123/diskpilot) ![][FREE]
 * [DiskWise](https://github.com/DreamOfXM/diskwise) - 开源 SwiftUI 磁盘清理工具，唯一删除路径是废纸篓，支持本次会话撤销，并逐条说明每个缓存项是什么、删掉会怎样。 [![][OSS]](https://github.com/DreamOfXM/diskwise) ![][FREE]
 * [Dusty](https://toprak.sh/dusty) - 开源菜单栏磁盘清理工具，只删除固定白名单内的内容，删除前列出每个路径，并且可以撤销清理。 [![][OSS]](https://github.com/yagcioglutoprak/dusty) ![][FREE]
