@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:24:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:30:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Lokyr</title>
+      <link>https://lokyr.dev</link>
+      <guid isPermaLink="false">75c5578ecd408c2dff6471162429e57eb8845f37:Lokyr</guid>
+      <pubDate>Sat, 05 Dec 2026 04:30:27 GMT</pubDate>
+      <category>Terminal Apps</category>
+      <description>Category: Terminal Apps
+App: Lokyr
+Description: Fast terminal written in Rust whose tabs, splits and search are plugins, with third-party plugins sandboxed in Luau.
+Website: https://lokyr.dev
+Open Source: https://github.com/sephiroth74/lokyr
+Commit: Add Lokyr to Terminal Apps (#5467)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37</description>
+      <content:encoded><![CDATA[Category: Terminal Apps<br/>App: Lokyr<br/>Description: Fast terminal written in Rust whose tabs, splits and search are plugins, with third-party plugins sandboxed in Luau.<br/>Website: https://lokyr.dev<br/>Open Source: https://github.com/sephiroth74/lokyr<br/>Commit: Add Lokyr to Terminal Apps (#5467)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37]]></content:encoded>
+    </item>
     <item>
       <title>Frostline</title>
       <link>https://yorben.me/frostline/</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/sssflow/switchstation-rail-mac
 Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: SwitchStation Rail<br/>Description: Open-source menu bar app that shows which Claude Code, Codex or Antigravity session is waiting for you and brings its window to the front in one click.<br/>Website: https://switchstation.sssflow.com/rail<br/>Open Source: https://github.com/sssflow/switchstation-rail-mac<br/>Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c]]></content:encoded>
-    </item>
-    <item>
-      <title>GDrive Backup Tiger</title>
-      <link>https://github.com/AlexanderSmyslowski/gdrive-tiger-backup</link>
-      <guid isPermaLink="false">d5bca8b033f08a4fc924a5430369c18860a85cd1:GDrive Backup Tiger</guid>
-      <pubDate>Tue, 01 Dec 2026 05:06:22 GMT</pubDate>
-      <category>Cloud Storage</category>
-      <description>Category: Cloud Storage
-App: GDrive Backup Tiger
-Description: Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look.
-Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup
-Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1</description>
-      <content:encoded><![CDATA[Category: Cloud Storage<br/>App: GDrive Backup Tiger<br/>Description: Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look.<br/>Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup<br/>Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1]]></content:encoded>
     </item>
   </channel>
 </rss>
