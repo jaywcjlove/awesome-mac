@@ -1004,6 +1004,7 @@ Awesome Mac
 * [YouTube Music](https://github.com/th-ch/youtube-music) - 支持插件扩展的 YouTube Music 桌面播放器。 [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
 * [VOX Player](https://vox.rocks/mac-music-player) - 免费全能音乐播放器，撸码之余听听歌是一种享受。![][FREE]
 * [VidCrop](https://apps.apple.com/app/VidCrop/6752624705?platform=mac) - 简单实用的视频裁剪工具，支持多种格式，精确截取所需片段。
+* [VidFinder](https://vidfinder.io/) - 将 Mac、外置硬盘、iCloud 和 Google Drive 中的所有视频汇集成一个可视化素材库，支持悬停拖动预览和设备端 AI 搜索。
 * [XLD](http://tmkk.undo.jp/xld/index_e.html) - 解码/解码/转换/播放各种“无损”音频文件。[![][OSS]](https://sourceforge.net/projects/xld/) ![][FREE]
 * [YPlayer](https://www.engineerdraft.com/yplayer/) - 一款多功能应用，支持实时字幕、音视频转文字、录音转写和字幕翻译。 [![][OSS]](https://github.com/Hiram-Wong/ZyPlayer) ![][FREE]
 * [ZyPlayer](https://github.com/Hiram-Wong/ZyPlayer) - 一款采用现代化技术栈开发的高颜值媒体播放器，它基于 electron-vite 框架，集成了 TDesign UI 组件库与 Vue3 全家桶，以清新的薄荷绿为主题，旨在为用户提供流畅的跨平台娱乐体验。[![][OSS]](https://github.com/Hiram-Wong/ZyPlayer) ![][FREE]

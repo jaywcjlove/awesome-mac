@@ -1228,6 +1228,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [trax](https://github.com/nbonamy/trax) - Music library manager with audio conversion and tag editing. [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
 * [Tiny Player](https://www.catnapgames.com/tiny-player-for-mac/) - As the name suggests, a tiny player. ![][FREE]
 * [Tuneful](https://www.tuneful.dev) - Controller for Spotify and Apple Music from the menu bar or mini player. [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
+* [VidFinder](https://vidfinder.io/) - Visual library for every video on your Mac, external drives, iCloud and Google Drive, with hover-scrub previews and on-device AI search.
 * [VLC](https://www.videolan.org/index.html) - Open-source multimedia player for most audio, video, and streaming formats. [![][OSS] ![][FREE]](https://github.com/videolan/vlc)
 * [VOX Player](https://vox.rocks/mac-music-player) - High-definition audio player for Mac and iPhone. Music just sounds better! ![][FREE]
 * [VidCrop](https://apps.apple.com/app/VidCrop/6752624705?platform=mac) - A simple video cropping tool that supports multiple formats and precise trimming.
