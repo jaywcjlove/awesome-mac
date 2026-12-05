@@ -499,6 +499,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PaintCode](https://www.paintcodeapp.com/) - App de desenho vetorial que gera código Objective-C ou Swift em tempo real.
 * [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) - Inspecione as áreas de transferência do sistema. [![][OSS]](https://github.com/sindresorhus/Pasteboard-Viewer) ![][FREE] [![][APP]](https://apps.apple.com/app/id1499215709?platform=mac)
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - App complementar para navegar pelas sessões do Claude Code, revisar diffs e executar comandos novamente. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
+* [Polaris](https://polarisaso.com/) - Bancada nativa de ASO e Apple Search Ads para macOS voltada a desenvolvedores indie (rankings na App Store e Google Play, Radar de concorrentes, verificações Preflight e 152 ferramentas MCP locais). ![][NAT]
 * [Muxy](https://github.com/muxy-app/muxy) - GUI nativa de IA para gerenciar sessões de programação com IA e projetos, com painéis divididos, integração com Git e acompanhamento de uso de IA.
 * [PortKiller](https://github.com/productdevbook/port-killer) - Ferramenta para inspecionar portas, gerenciar encaminhamentos e túneis e encerrar processos vinculados. [![][OSS]](https://github.com/productdevbook/port-killer)
 * [PPRows](https://github.com/jkpang/PPRows) - Aplicativo para calcular quantas linhas de código você escreve. ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
