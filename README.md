@@ -1577,6 +1577,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Candela](https://candela.fyi) - Display care for external monitors: OLED burn-in protection, panel health history, and everyday brightness, volume, and contrast controls. [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
 * [CapyBar](https://github.com/stepn1k/CapyBar) - Menu bar manager for macOS 27 that hides icons, including ones behind the notch, in a panel opened from the capybara icon. [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
 * [cctop](https://cctop.app) - Open-source menu bar monitor that shows live status for AI coding sessions (Claude Code, Codex, opencode, pi) and jumps to the right terminal pane or editor window. [![][OSS]](https://github.com/st0012/cctop) ![][FREE]
+* [Motion Cues](https://mercuriolabs.app/motion-cues/) - Dots at the edge of the screen move with the car, train or bus while you work, using AirPods or iPhone motion. ![][NAT] [![][APP]](https://apps.apple.com/app/id6832728108?platform=mac)
 * [Çentik](https://github.com/YusufEmreYazici/Centik) - Turns the MacBook notch into a live island for music, system stats, an AI chat with your own Claude, Gemini or Ollama, clipboard history and meeting alerts. [![][OSS]](https://github.com/YusufEmreYazici/Centik) ![][FREE] ![][NAT]
 * [ChargeMonitor](https://github.com/CrashSystemZ/ChargeMonitor) - Menu bar battery monitor with real-time charging stats and energy impact insights. ![][FREE] [![][OSS]](https://github.com/CrashSystemZ/ChargeMonitor)
 * [Claude Accounts](https://github.com/jomonkj/claude-accounts) - Switches the Claude desktop app between your accounts with one click, without losing sessions. [![][OSS]](https://github.com/jomonkj/claude-accounts) ![][FREE] ![][NAT]
@@ -2063,6 +2064,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [AI Actions](https://sindresorhus.com/ai-actions) - AI actions for the Shortcuts app. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465250302)
 * [Crisp](https://didriksg.github.io/Crisp/) - Manage external displays from the menu bar: HiDPI scaling, DDC brightness, color, and presets. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - Control external display brightness, contrast, and input source.
+* [Display Plus](https://mercuriolabs.app/displays/) - Brightness (DDC and XDR), resolution and HiDPI, colour, picture in picture and virtual screens for every display, in one menu bar app. ![][NAT]
 * [Dimly](https://feuerbacher.me/projects/dimly) - Control brightness across mixed monitor setups from one menu bar app. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - Open-source menu bar app for per-display brightness, warmth, and contrast, with presets, schedules, and DDC/CI monitor control. [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
 * [f.lux](https://justgetflux.com/) - Makes the color of your computer's display adapt to the time of day. ![][FREE]
