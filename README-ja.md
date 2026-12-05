@@ -1785,6 +1785,7 @@ Awesome Mac
 * [Equinox](https://github.com/rlxone/Equinox) - macOS用のダイナミック壁紙を作成。 ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/us/app/equinox-create-wallpaper/id1591510203?platform=mac)
 * [Freshen](https://freshen.gatheon.com) - 「アプリケーション」内のすべてのアプリを各アプリの配信元、Homebrew、GitHub、App Storeから更新。旧バージョンを3日間保持して元に戻せ、開発者署名を確認済みのアプリ一覧も付属。 [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
 * [HTTrack](http://www.httrack.com) - Webサイト全体をダウンロードしてオフラインブラウジングするのに便利なツール。 ![][FREE]
+* [Hue Configurator](https://github.com/syky27/hue-configurator) - Philips Hueのホームを設定。部屋とゾーン、シーン、スイッチとモーションセンサーのプログラム、ファームウェア更新、ブリッジのバックアップを、ローカルネットワークだけで扱う。 [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
 * [Latest](https://github.com/mangerlahn/Latest) - あらゆるソースからインストールしたアプリが最新かどうかをチェックする小さなアプリ。 [![][OSS] ![][FREE]](https://github.com/mangerlahn/Latest)
 * [Liftoff](https://github.com/firstfu/Liftoff) - ウインドウのライブプレビュー、ウインドウタイトル検索、ワンクリックのフォルダ整理に対応したオープンソースのLaunchpad代替アプリ。 [![][OSS]](https://github.com/firstfu/Liftoff) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - ローカルのAIモデルで写真や動画をアップスケール・ノイズ除去・修復するオープンソースアプリ。 [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
