@@ -1903,6 +1903,7 @@ Awesome Mac
 * [Sensei](https://sensei.app/) - 提供监控、清理和硬件诊断的性能管理工具。
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
 * [PowerLock](https://github.com/pandengyao/PowerLock) - 插着电时不自动锁屏、合盖继续运行，拔电自动恢复睡眠。 [![][OSS]](https://github.com/pandengyao/PowerLock) ![][FREE] ![][NAT]
+* [Possum](https://possum-app.web.app/r/github) - 伪屏保：像屏幕保护程序一样遮住所有显示器，同时让 Mac 保持唤醒，AI 代理、构建和下载继续运行，输入 PIN 即可返回。
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - 合盖后也能保持唤醒，支持自动关闭计时和最低电量保护。 [![][OSS]](https://github.com/Aboudjem/Sleepless)
 * [SteerMouse](https://plentycom.jp/en/steermouse/) - 自定义鼠标按键、滚轮和指针速度的工具。
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - 在 Mac OS X 中完全读写、修改、访问 Windows NTFS 硬盘、U 盘等外接设备的文件。
