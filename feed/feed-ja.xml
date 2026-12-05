@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:46:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:30:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Seven</title>
+      <link>https://github.com/crismakes/Seven</link>
+      <guid isPermaLink="false">81c242e20c8b279d956066a9413ec50814aebdaa:Seven</guid>
+      <pubDate>Sat, 05 Dec 2026 14:30:57 GMT</pubDate>
+      <category>翻訳ツール</category>
+      <description>Category: 翻訳ツール
+App: Seven
+Description: スクリーンショット上の元の位置に翻訳を表示し、注釈とオンデバイスOCRにも対応するメニューバーツール。
+Open Source: https://github.com/crismakes/Seven
+Commit: Add Seven to Translation Tools (#5492)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa</description>
+      <content:encoded><![CDATA[Category: 翻訳ツール<br/>App: Seven<br/>Description: スクリーンショット上の元の位置に翻訳を表示し、注釈とオンデバイスOCRにも対応するメニューバーツール。<br/>Open Source: https://github.com/crismakes/Seven<br/>Commit: Add Seven to Translation Tools (#5492)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa]]></content:encoded>
+    </item>
     <item>
       <title>MyXterm</title>
       <link>https://myxterm.org</link>
@@ -724,21 +738,6 @@ Open Source: https://github.com/priyevsingh/hmunmawi
 Commit: Add Hmunmawi to Menu Bar Tools (#5309)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Hmunmawi<br/>Description: インディーメーカー向けの無料オープンソースのコマンドセンター。メニューバーから成果、注目すべき点、次にやることを確認できます。<br/>Open Source: https://github.com/priyevsingh/hmunmawi<br/>Commit: Add Hmunmawi to Menu Bar Tools (#5309)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6]]></content:encoded>
-    </item>
-    <item>
-      <title>SwitchStation Rail</title>
-      <link>https://switchstation.sssflow.com/rail</link>
-      <guid isPermaLink="false">83f2fdb4551941c24573b20a65e9f870056cc18c:SwitchStation Rail</guid>
-      <pubDate>Tue, 01 Dec 2026 12:55:42 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: SwitchStation Rail
-Description: Claude Code、Codex、Antigravity のどのセッションが入力を待っているかをメニューバーに表示し、ワンクリックでそのウィンドウを前面に出せるオープンソースツール。
-Website: https://switchstation.sssflow.com/rail
-Open Source: https://github.com/sssflow/switchstation-rail-mac
-Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: SwitchStation Rail<br/>Description: Claude Code、Codex、Antigravity のどのセッションが入力を待っているかをメニューバーに表示し、ワンクリックでそのウィンドウを前面に出せるオープンソースツール。<br/>Website: https://switchstation.sssflow.com/rail<br/>Open Source: https://github.com/sssflow/switchstation-rail-mac<br/>Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c]]></content:encoded>
     </item>
   </channel>
 </rss>
