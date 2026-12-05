@@ -1725,6 +1725,7 @@ Awesome Mac
 * [Metanoia Clean](https://github.com/juanfraguirao/metanoia-clean) - ジャンク、大きなファイル、重複ファイル、アプリの残骸を掃除できる無料・オープンソースのSwiftUIクリーナー。サンバースト型のディスクマップを備え、削除はすべてゴミ箱へ移動し、保護フォルダには触れません。 [![][OSS]](https://github.com/juanfraguirao/metanoia-clean) ![][FREE] ![][NAT]
 * [Mole](https://mole.fit/) - クリーンアップ、アプリ管理、ディスク分析、システム監視に対応するネイティブMacメンテナンスツール。 ![][NAT]
 * [OmniDiskSweeper](https://www.omnigroup.com/more) - ファイルを容量順に表示して不要な大容量ファイルを見つけるツール。 ![][FREE]
+* [Pangalin Space Manager](https://pangalin.com/space-manager/) - 各項目が何か、消しても容量が戻るかを説明し、大きなフォルダを外付けドライブへ移動でき、何かを削除する前に必ず確認するディスク容量管理アプリ。 ![][NAT]
 * [Pearcleaner](https://itsalin.com/appInfo/?id=pearcleaner) - 無料でソースが公開されたフェアコードライセンスのMacアプリクリーナー。 ![][FREE] [![][OSS]](https://github.com/alienator88/Pearcleaner)
 * [Peel](https://peel.tuguidragos.com/) - アプリを残ったファイルごと取り除き、それぞれのファイルがなぜそのアプリのものかを教えてくれて、すべてゴミ箱に入れるのであとから戻せる、無料でオープンソースのアンインストーラ兼クリーナー。 [![][OSS]](https://github.com/TuguiDragos/Peel) ![][FREE] ![][NAT]
 * [Photo Review](https://danielyaa5.github.io/photo-review/) - iCloud写真ライブラリを容量順に一覧表示し、大きなビデオの圧縮や選んだ項目の削除ができるオープンソースツール。 [![][OSS]](https://github.com/danielyaa5/photo-review) ![][FREE]
