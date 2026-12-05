@@ -1064,6 +1064,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Adium](https://adium.im/) - Free instant messaging application for Mac OS X. Connect to AIM, MSN, SMPP, Yahoo and more. ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - Instantly blur sensitive on-screen content for recording or screen sharing.
 * [Caprine](https://github.com/sindresorhus/caprine) - Third-party privacy-focused Facebook Messenger app. ![][OSS] ![][FREE]
+* [CursorFlow](https://apps.apple.com/app/apple-store/id6744538347?pt=127116872&ct=github-list&mt=8) - Presentation and screen recording companion with cursor halo, click ripples, spotlight, real-time magnifier, and screen drawing without Accessibility or Input Monitoring permissions. ![][APP] ![][NAT]
 * [DingTalk](https://www.dingtalk.com/en) - Team communication and collaboration platform. ![][FREE]
 * [Discord](https://discordapp.com/) - Voice, text, and community chat platform.
 * [Element](https://element.io/) - Create, share communicate. Chat and call securely. [![][OSS] ![][FREE]](https://github.com/vector-im)

@@ -1061,6 +1061,7 @@ Awesome Mac
 * [Adium](https://adium.im/) - Mac OS X用の無料インスタントメッセージングアプリケーション。AIM、MSN、SMPP、Yahooなどに接続。 ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 録画や画面共有中の機密情報を即座にぼかせるツール。
 * [Caprine](https://github.com/sindresorhus/caprine) - プライバシー重視のサードパーティFacebook Messengerアプリ。 ![][OSS] ![][FREE]
+* [CursorFlow](https://apps.apple.com/app/apple-store/id6744538347?pt=127116872&ct=github-list&mt=8) - アクセシビリティや入力監視の権限なしで使える、カーソル強調・クリック波紋・スポットライト・拡大鏡・画面描画を備えたプレゼン＆画面録画向けツール。 ![][APP] ![][NAT]
 * [DingTalk](https://www.dingtalk.com/en) - チーム向けのコミュニケーションとコラボレーションのプラットフォーム。 ![][FREE]
 * [Discord](https://discordapp.com/) - 音声、テキスト、コミュニティ向けのチャットプラットフォーム。
 * [Element](https://element.io/) - 作成、共有、コミュニケーション。安全なチャットと通話。 [![][OSS] ![][FREE]](https://github.com/vector-im)

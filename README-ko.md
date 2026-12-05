@@ -914,6 +914,7 @@ Awesome Mac
 
 * [Adium](https://adium.im/) - Mac OS X용 무료 인스턴트 메시징 앱. ![][FREE]
 * [Caprine](https://github.com/sindresorhus/caprine) - 프라이버시 중심의 Facebook Messenger 앱. ![][OSS] ![][FREE]
+* [CursorFlow](https://apps.apple.com/app/apple-store/id6744538347?pt=127116872&ct=github-list&mt=8) - 손쉬운 사용 및 입력 모니터링 권한 없이 커서 강조, 클릭 효과, 스포트라이트, 실시간 돋보기, 화면 주석을 제공하는 프레젠테이션 및 화면 녹화 도구. ![][APP] ![][NAT]
 * [DingTalk](https://www.dingtalk.com/en) - 팀 커뮤니케이션과 협업을 위한 플랫폼. ![][FREE]
 * [Discord](https://discord.com/) - 음성, 텍스트, 커뮤니티 중심의 채팅 플랫폼. ![][FREE]
 * [Element](https://element.io/) - 안전한 메시징 및 협업 도구. [![][OSS]](https://github.com/vector-im) ![][FREE]
