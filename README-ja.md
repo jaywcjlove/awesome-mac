@@ -1358,6 +1358,7 @@ Awesome Mac
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - 音声、動画、YouTube、会議をローカルで文字起こしし、任意のアプリへ音声入力もできるオープンソースツール。 [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Whispering](https://epicenter.md/whispering/) - AI変換とキーボードショートカットを備えたマルチプロバイダー音声テキスト変換。 [![][OSS]](https://github.com/EpicenterHQ/epicenter/tree/main/apps/whispering) ![][FREE]
 * [Willow Voice](https://willowvoice.com/) - 自動編集、スタイルマッチング、ノイズ最適化を備えたAIディクテーション。
+* [Yap](https://yapapp.cc) - Parakeet v3 と Whisper を用いた macOS 向けオフライン音声入力アプリ。カスタム辞書や 25 言語以上に対応し、音声をクラウドへ送信しません。 [![][APP]](https://apps.apple.com/app/id6817714973)
 
 ## ブラウザ
 
