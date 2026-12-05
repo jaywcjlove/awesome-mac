@@ -1442,6 +1442,7 @@ Awesome Mac
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - 어떤 동영상이든 잠금 화면과 데스크톱용 네이티브 Aerial 배경화면으로 바꿔 시스템 설정의 전용 그룹에 추가합니다. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [Aman Check](https://github.com/MidZai/aman_check) - 중고 Mac의 날짜가 기록된 정직한 상태 보고서: 잠금, 배터리, SSD, 안내형 하드웨어 테스트. [![][OSS]](https://github.com/MidZai/aman_check) ![][FREE] ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - 메뉴 막대에서 외부 디스플레이 관리: HiDPI 스케일링, DDC 밝기, 색상 및 프리셋. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
+* [ChillDesk](https://chilldesk.app) - 데스크톱 아이콘 뒤에서 살아 움직이는 손그림 겨울 마을로, 주민을 집어 올릴 수 있고 열린 창 위에 눈이 쌓입니다.
 * [Earth Now](https://hensobo.github.io/earth-now/) - 실제 태양 위치, 도시 불빛, 위성 구름을 반영한 실시간 3D 지구를 데스크톱 배경화면으로 사용하세요. [![][OSS]](https://github.com/Hensobo/earth-now) ![][FREE]
 * [macUSB](https://github.com/Kruszoneq/macUSB) - Apple Silicon Mac용 부팅 가능한 macOS/OS X 설치 프로그램 생성기. [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - 로컬 AI 모델로 사진과 동영상을 업스케일, 노이즈 제거, 복원하는 오픈소스 앱. [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
