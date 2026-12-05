@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:51:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:24:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Frostline</title>
+      <link>https://yorben.me/frostline/</link>
+      <guid isPermaLink="false">46bd40fa8a3868a1710adcaa24f9199723a7f632:Frostline</guid>
+      <pubDate>Sat, 05 Dec 2026 04:24:57 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Frostline
+Description: 모든 창 위에 눈이 쌓이고, 작은 빨간 제설차가 가끔 와서 눈을 밀어 떨어뜨리는 앱. Windows도 지원.
+Website: https://yorben.me/frostline/
+Open Source: https://github.com/Yvsleyen00941/Frostline
+Commit: Add Frostline to Menu Bar Tools (#5466)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Frostline<br/>Description: 모든 창 위에 눈이 쌓이고, 작은 빨간 제설차가 가끔 와서 눈을 밀어 떨어뜨리는 앱. Windows도 지원.<br/>Website: https://yorben.me/frostline/<br/>Open Source: https://github.com/Yvsleyen00941/Frostline<br/>Commit: Add Frostline to Menu Bar Tools (#5466)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632]]></content:encoded>
+    </item>
     <item>
       <title>Devot</title>
       <link>https://devot.online</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/klar-run/plenty
 Commit: Add Plenty to Cleanup and Uninstall (#5288)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 정리 및 제거<br/>App: Plenty<br/>Description: 점수 대신 실제 측정값으로 디스크·메모리·CPU를 보여 주고, 정말 문제가 있는 것만 정리하는 오픈소스 정리 도구. 정리한 항목은 휴지통으로 옮겨져 기록에서 되돌릴 수 있습니다.<br/>Website: https://plenty.klar.run<br/>Open Source: https://github.com/klar-run/plenty<br/>Commit: Add Plenty to Cleanup and Uninstall (#5288)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8]]></content:encoded>
-    </item>
-    <item>
-      <title>Whoprrr</title>
-      <link>https://whoprrr.app/?from=github</link>
-      <guid isPermaLink="false">461622809eeeb939b05d17b9522c7681cac298ca:Whoprrr</guid>
-      <pubDate>Tue, 01 Dec 2026 03:42:19 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: Whoprrr
-Description: 창 스냅, 클립보드 기록, 키·마우스 리매핑, 시스템 EQ, 가상 마이크, 디스플레이 제어를 한곳에 모으고 장비가 바뀌면 레시피로 설정을 전환하는 오픈 소스 메뉴 막대 앱.
-Website: https://whoprrr.app/?from=github
-Open Source: https://github.com/ticodb/whoprrr
-Commit: Add Whoprrr to Menu Bar Tools (#5274)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Whoprrr<br/>Description: 창 스냅, 클립보드 기록, 키·마우스 리매핑, 시스템 EQ, 가상 마이크, 디스플레이 제어를 한곳에 모으고 장비가 바뀌면 레시피로 설정을 전환하는 오픈 소스 메뉴 막대 앱.<br/>Website: https://whoprrr.app/?from=github<br/>Open Source: https://github.com/ticodb/whoprrr<br/>Commit: Add Whoprrr to Menu Bar Tools (#5274)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca]]></content:encoded>
     </item>
   </channel>
 </rss>
