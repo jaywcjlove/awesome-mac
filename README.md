@@ -1085,6 +1085,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rambox](https://rambox.pro/) - Messaging and emailing app that combines common web applications into one. [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 * [Signal Desktop](https://signal.org/download/) - Fast, simple, secure. Privacy that fits in your pocket. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/downloads/mac) - Awesome tool for team collaboration and communication. ![][FREE]
+* [Sylas](https://getsylas.com/) - Shared workspace where teams discuss company knowledge and ask AI questions about information they can access.
 * [Teams](https://teams.live.com/) - Free online meetings and video calls
 * [Teambition](https://www.teambition.com) - Team collaboration tool for tasks, schedules, files, and discussions. ![][FREE]
 * [Telegram](https://desktop.telegram.org) - Messaging app with a focus on speed and security. [![][APP]](https://apps.apple.com/us/app/telegram/id747648890?platform=mac)
