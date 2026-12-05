@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:30:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:12:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Freshen</title>
+      <link>https://freshen.gatheon.com</link>
+      <guid isPermaLink="false">82f96df72f91c4274f0a547b87acb6c51a708a8f:Freshen</guid>
+      <pubDate>Sat, 05 Dec 2026 09:12:08 GMT</pubDate>
+      <category>ユーティリティ / 一般ツール</category>
+      <description>Category: ユーティリティ / 一般ツール
+App: Freshen
+Description: 「アプリケーション」内のすべてのアプリを各アプリの配信元、Homebrew、GitHub、App Storeから更新。旧バージョンを3日間保持して元に戻せ、開発者署名を確認済みのアプリ一覧も付属。
+Website: https://freshen.gatheon.com
+Open Source: https://github.com/depthsky2016/freshen
+Commit: Add Freshen to General Tools (#5482)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Freshen<br/>Description: 「アプリケーション」内のすべてのアプリを各アプリの配信元、Homebrew、GitHub、App Storeから更新。旧バージョンを3日間保持して元に戻せ、開発者署名を確認済みのアプリ一覧も付属。<br/>Website: https://freshen.gatheon.com<br/>Open Source: https://github.com/depthsky2016/freshen<br/>Commit: Add Freshen to General Tools (#5482)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f]]></content:encoded>
+    </item>
     <item>
       <title>Lokyr</title>
       <link>https://lokyr.dev</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/OptiGTO/ForceLookupAI
 Commit: Add ForceLookupAI to AI Tools (#5296)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: ForceLookupAI<br/>Description: Force Click ジェスチャーを Claude Code、Codex、Ollama、Gemini CLI やカスタムスクリプトなどのローカル AI CLI で動作する即時ルックアップポップオーバーに変えるネイティブメニューバーアプリ。<br/>Open Source: https://github.com/OptiGTO/ForceLookupAI<br/>Commit: Add ForceLookupAI to AI Tools (#5296)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d]]></content:encoded>
-    </item>
-    <item>
-      <title>Lydie</title>
-      <link>https://lydie.co/</link>
-      <guid isPermaLink="false">3551a2e3c2d8a8b76acbc759ea39f7f65c880b66:Lydie</guid>
-      <pubDate>Tue, 01 Dec 2026 03:47:25 GMT</pubDate>
-      <category>読み書きツール / メモ・ノート</category>
-      <description>Category: 読み書きツール / メモ・ノート
-App: Lydie
-Description: Markdownファイルのフォルダをそのまま編集できる、Notion風のブロックとデータベースを備えたオープンソースの執筆アプリ。
-Website: https://lydie.co/
-Open Source: https://github.com/lydiehq/lydie
-Commit: Add Lydie to Note-taking (#5276)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Lydie<br/>Description: Markdownファイルのフォルダをそのまま編集できる、Notion風のブロックとデータベースを備えたオープンソースの執筆アプリ。<br/>Website: https://lydie.co/<br/>Open Source: https://github.com/lydiehq/lydie<br/>Commit: Add Lydie to Note-taking (#5276)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66]]></content:encoded>
     </item>
   </channel>
 </rss>
