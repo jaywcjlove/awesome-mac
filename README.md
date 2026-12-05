@@ -848,6 +848,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Lumela](https://github.com/mert-turkoglu/lumela) - Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then beautifies the shot. [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - Screenshot and annotation tool with screen recording, scrolling capture, and OCR. [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
 * [OhMyShot](https://www.ohmyshot.org/) - Native menu bar tool for screenshots, scrolling capture, annotation, pinning, screen recording with Studio auto-zoom, and on-device OCR. [![][OSS]](https://github.com/MMFoundation/OhMyShot) ![][FREE] ![][NAT]
+* [Paneshot](https://paneshot.com/) - Menu bar screenshot tool with annotation, on-device text recognition and redaction, and one-step handoff to apps and coding agents, free with an optional one-off Pro upgrade. ![Native App][Native Icon]
 * [Photon](https://www.piedol.top/photon/) - Open-source screenshot, markup and screen recording tool for macOS and Windows, with no network code. [![][OSS]](https://github.com/piedol/photon) ![][FREE] ![][NAT]
 * [Pinstill](https://pinstill.echovic.com/en/) - Open-source screenshot tool that marks up the selection in place, then copies, saves or pins the shot to your desktop. [![][OSS]](https://github.com/echoVic/Pinstill) ![][FREE]
 * [Scap](https://wangchujiang.com/scap/) - Screenshot annotation and canvas tool with blur, mosaic, and watermark features. [![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
@@ -887,6 +888,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OBS Studio](https://github.com/obsproject/obs-studio) - A free and open source software for live streaming and screen recording. [![][OSS]](https://github.com/obsproject/obs-studio)
 * [OpenScreen](https://github.com/getopenscreen/openscreen) - Open-source tool for creating polished screen demos and walkthrough videos. [![][OSS]](https://github.com/getopenscreen/openscreen) ![][FREE]
 * [Quick Recorder](https://lihaoyun6.github.io/quickrecorder/) - A lightweight and high-performance screen recorder for macOS [![][OSS]](https://github.com/lihaoyun6/QuickRecorder) ![][FREE]
+* Paneshot](https://paneshot.com/) - Menu bar screenshot tool with annotation and screen recording. ![Native App][Native Icon]
 * [Recordly](https://recordly.dev/) - Open-source screen recorder and editor for polished demos, tutorials, and product videos. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - Screen recorder with a built-in editor. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - Screen recorder for polished videos with automatic motion effects.
