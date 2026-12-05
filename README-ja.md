@@ -1333,6 +1333,7 @@ Awesome Mac
 * [inlaut](https://inlaut.de) - ドイツ語と英語に対応した完全ローカルのプッシュトゥトーク音声入力ツール。デバイス上でParakeetモデルを動かし、カーソル位置に入力。 [![][OSS]](https://github.com/tobymarks/inlaut) ![][FREE]
 * [iRemote](https://github.com/jono-shaw/iRemote) - 第1世代 Apple TV Siri Remote をプッシュトゥトークの音声入力マイクとトラックパッドに変えるオープンソースのメニューバーアプリ。文字起こしは whisper.cpp でオンデバイス。 [![][OSS]](https://github.com/jono-shaw/iRemote) ![][FREE] ![][NAT]
 * [Larynx](https://larynx.cc) - 考えながら話せば、Larynxが書き留めます。無料で完全オフラインのプッシュトゥトーク音声入力ツール。キーを離して約0.2秒でカーソル位置に整った文章を入力し、「えー」や言い直しを取り除き、あなたの修正から語彙を学習し、音声入力を失うことはありません。CLIとMCPサーバーも付属。 [![][OSS]](https://github.com/StopBanning/larynx) ![][FREE]
+* [Lipwrite](https://lipwrite.com) - キーを押しながら話すと、どのアプリにも整った文章を入力できます。Zoom、Meet、Teams、FaceTime の通話もボットなしで会議メモにします。音声は Whisper により Mac 上で文字起こしされ、Claude 用のローカル読み取り専用 MCP サーバーも備えています。 ![][NAT]
 * [LocalScribe](https://github.com/maddylaneeee/ShengJi) - マイク、メディアファイル、Macのシステム音声に対応するオープンソースのローカル文字起こし・字幕編集アプリ。 [![][OSS]](https://github.com/maddylaneeee/ShengJi) ![][FREE]
 * [Lowspeak](https://github.com/sventmueller/lowspeak) - Rustで書かれたネイティブで超高速なAI音声入力ツール。fnを押しながら話すとどのアプリにも35言語で入力でき、自分のGroqキーで無料のオンライン変換、またはWhisperとParakeetによるオフライン動作に対応。 [![][OSS]](https://github.com/sventmueller/lowspeak) ![][FREE]
 * [OpenDictation](https://github.com/kdcokenny/OpenDictation) - ローカルとクラウドの音声テキスト変換に対応したオープンソースのディクテーションツール。 [![][OSS]](https://github.com/kdcokenny/OpenDictation) ![][FREE]
