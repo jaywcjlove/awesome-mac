@@ -1254,6 +1254,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Amical](https://amical.ai) - App de código aberto para ditado e anotações com IA que digita em qualquer app e formata o texto para o app em que você está, usando modelos Whisper ou Parakeet locais. [![][OSS]](https://github.com/amicalhq/amical)
 * [buzz](https://github.com/chidiwilliams/buzz) - Transcreve e traduz áudio offline no seu computador pessoal. Desenvolvido com o Whisper da OpenAI. [![][OSS]](https://github.com/chidiwilliams/buzz)
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - Legendas automáticas offline com tempo por palavra, estilos de legenda e exportação SRT/VTT ou legendas gravadas no vídeo. [![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
+* [Cue](https://heycue.io) - Assistente de IA para ditar textos e transcrever reuniões no Mac.
 * [Earshot](https://github.com/Bouliw/earshot) - App de barra de menus que transcreve o áudio de qualquer app que você escolher, totalmente no dispositivo, com o nome de quem fala no Microsoft Teams. [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
 * [EnviousWispr](https://enviouswispr.com) - Ditado em menos de um segundo, rodando Whisper/Parakeet localmente, com revisão de texto por IA focada em privacidade. ![][FREE]
 * [FnKey](https://github.com/evoleinik/fnkey) - Ferramenta de entrada de voz com pressionar para falar que cola o texto transcrito instantaneamente. [![][OSS]](https://github.com/evoleinik/fnkey) ![][FREE]
