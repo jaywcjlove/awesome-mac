@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:30:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:37:00 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Spotube</title>
+      <link>https://spotube.org</link>
+      <guid isPermaLink="false">7ee1b8605db2e09c7bbe0657a658fe740517d642:Spotube</guid>
+      <pubDate>Sat, 05 Dec 2026 14:37:00 GMT</pubDate>
+      <category>オーディオ・ビデオツール</category>
+      <description>Category: オーディオ・ビデオツール
+App: Spotube
+Description: クロスプラットフォームのオープンソース音楽ストリーミングアプリ。プラグインで拡張でき、同期歌詞と曲のダウンロードに対応。
+Website: https://spotube.org
+Open Source: https://github.com/KRTirtho/spotube
+Commit: Add Spotube to Audio and Video Tools (#5494)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Spotube<br/>Description: クロスプラットフォームのオープンソース音楽ストリーミングアプリ。プラグインで拡張でき、同期歌詞と曲のダウンロードに対応。<br/>Website: https://spotube.org<br/>Open Source: https://github.com/KRTirtho/spotube<br/>Commit: Add Spotube to Audio and Video Tools (#5494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642]]></content:encoded>
+    </item>
     <item>
       <title>Seven</title>
       <link>https://github.com/crismakes/Seven</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/r3dbars/transcripted
 Commit: Add Transcripted to Voice-to-Text (#5316)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d951b71ca78f665d48030c6b257c38292fa2ceb</description>
       <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Transcripted<br/>Description: 会議メモとプッシュトゥトーク音声入力をデバイス上で行い、結果を普通の Markdown として保存し、ローカルの読み取り専用 MCP サーバーも備えた無料オープンソースの Mac メニューバーアプリ。<br/>Website: https://transcripted.app<br/>Open Source: https://github.com/r3dbars/transcripted<br/>Commit: Add Transcripted to Voice-to-Text (#5316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d951b71ca78f665d48030c6b257c38292fa2ceb]]></content:encoded>
-    </item>
-    <item>
-      <title>Hmunmawi</title>
-      <link>https://github.com/priyevsingh/hmunmawi</link>
-      <guid isPermaLink="false">2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6:Hmunmawi</guid>
-      <pubDate>Tue, 01 Dec 2026 13:03:49 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Hmunmawi
-Description: インディーメーカー向けの無料オープンソースのコマンドセンター。メニューバーから成果、注目すべき点、次にやることを確認できます。
-Open Source: https://github.com/priyevsingh/hmunmawi
-Commit: Add Hmunmawi to Menu Bar Tools (#5309)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Hmunmawi<br/>Description: インディーメーカー向けの無料オープンソースのコマンドセンター。メニューバーから成果、注目すべき点、次にやることを確認できます。<br/>Open Source: https://github.com/priyevsingh/hmunmawi<br/>Commit: Add Hmunmawi to Menu Bar Tools (#5309)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6]]></content:encoded>
     </item>
   </channel>
 </rss>
