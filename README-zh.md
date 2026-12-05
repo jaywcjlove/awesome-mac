@@ -843,6 +843,7 @@ Awesome Mac
 * [Rambox](http://rambox.pro/) - 消息和电子邮件应用程序，将常见的Web应用程序组合成一个程序。 [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 * [Signal](https://signal.org/) - 畅所欲言来尝试一种别样的通讯体验吧。Signal 不仅提供各种常见的功能，还尤为注重隐私安全。![][FREE]
 * [Slack](https://slack.com/) - 团队协作，沟通工具。
+* [Sylas](https://getsylas.com/) - 团队可以在共享工作区中讨论公司知识，并用 AI 查询自己有权访问的信息。
 * [Teams](https://teams.live.com/) - 免费在线会议和视频通话。
 * [Telegram](https://desktop.telegram.org) - 通讯新时代。
 * [Textual](https://www.codeux.com/textual) - 最受欢迎的世界与我们相关的 KPI 应用 for OS X。[![][OSS]](https://github.com/Codeux-Software/Textual)
