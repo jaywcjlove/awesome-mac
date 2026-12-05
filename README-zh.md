@@ -2111,6 +2111,7 @@ Awesome Mac
 * [Buy software, once](https://buyoncesoftware.com/) - 收集买断制软件的网站。
 * [Slant](https://www.slant.co) - 用于比较软件并查看社区推荐的平台。
 * [Open Alternative](https://openalternative.co/) - 发现流行软件的开源替代品。一个精心策划的最佳开源替代品集合 ，替代日常的SaaS产品。使用为您精心挑选的可靠工具节省金钱。
+* [TopMac](https://topmac.app/) - 人工精选的优质 macOS 应用目录，可按分类浏览并查看 Homebrew 安装量。
 
 
 ### 盗版软件下载网站黑名单

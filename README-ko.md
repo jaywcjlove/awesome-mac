@@ -1660,6 +1660,7 @@ Awesome Mac
 * [alternativeTo](http://alternativeto.net/) - 소프트웨어 대안 검색 커뮤니티.
 * [ProductHunt](https://www.producthunt.com/topics/mac) - 새로운 최고의 Mac 앱을 발견하는 곳.
 * [Slant](https://www.slant.co) - 소프트웨어를 비교하고 커뮤니티 추천을 살펴볼 수 있는 플랫폼.
+* [TopMac](https://topmac.app/) - 카테고리별로 탐색하고 Homebrew 설치 수를 확인할 수 있는, 직접 선별한 macOS 앱 디렉터리.
 
 **[⬆ 상단으로 이동](#목차)**
 

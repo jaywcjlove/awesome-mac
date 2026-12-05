@@ -2084,6 +2084,7 @@ Se você encontrar sites que oferecem software pirateado ou cracks, por favor, p
 * [Buy software, once](https://buyoncesoftware.com/) - O lugar para encontrar todos os softwares que você pode comprar uma vez e possuir para sempre.
 * [Open Alternative](https://openalternative.co/) - Descubra alternativas de código aberto para software popular. Uma coleção selecionada das melhores alternativas de código aberto para produtos SaaS do dia a dia. Economize dinheiro com ferramentas confiáveis escolhidas a dedo para você.
 * MacUpdate：[https://www.macupdate.com/](https://www.macupdate.com/)
+* [TopMac](https://topmac.app/) - Diretório com curadoria manual dos melhores apps para macOS, com navegação por categoria e contagem de instalações do Homebrew.
 * Outros sites como [MacStories](https://www.macstories.net/), [LifeHacker](https://lifehacker.com/), [ProductHunt](https://www.producthunt.com/topics/mac) são ótimos recursos.
 
 ### Lista de bloqueio de sites de download de software pirata
