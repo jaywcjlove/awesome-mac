@@ -722,6 +722,7 @@ Awesome Mac
 
 * [Back to Bug](https://github.com/skarpovdev/backtobug) - 최근 화면 활동을 버그 보고용 동영상으로 저장하는 메뉴 막대 녹화 도구. [![][OSS]](https://github.com/skarpovdev/backtobug) ![][FREE]
 * [BetterCapture](https://jsattler.github.io/BetterCapture/) - 전문적인 인코딩을 지원하는 무료 오픈소스 화면 녹화기. [![][OSS]](https://github.com/jsattler/BetterCapture) ![][FREE]
+* [CamSwitch](https://camswitch.app/) - 실시간 카메라 전환, 카메라별 개별 녹화, 라이브 스트리밍을 지원하는 화면 및 멀티카메라 녹화 도구.
 * [Capty](https://capty.app/) - 편집과 주석 기능을 갖춘 화면 캡처 및 녹화 도구.
 * [Caplo](https://github.com/icloudza/caplo) - 녹화 직후 편집할 수 있으며 자동 카메라 움직임, 커서 효과, 캔버스와 자막을 지원합니다.
 * [Capso](https://github.com/lzhgus/Capso) - 주석, OCR, 웹캠 오버레이를 지원하는 오픈 소스 스크린샷 및 화면 녹화 도구입니다. [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
