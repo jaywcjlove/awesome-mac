@@ -1141,6 +1141,7 @@ Awesome Mac
 * [Audacity](http://www.audacityteam.org/) - マルチトラック録音と編集のための無料のオープンソース、クロスプラットフォームオーディオソフトウェア。 [![][OSS] ![][FREE]](https://github.com/audacity/audacity)
 * [Audio Hijack](http://www.rogueamoeba.com/audiohijack/) - SkypeからのVoIP通話、SafariからのWebストリームなど、あらゆるアプリケーションのオーディオを録音。
 * [AudioSync](https://github.com/yassersutojoyo/audiosync) - MacのオーディオをAirPlay、Google Cast、ローカルスピーカーで同時に同期再生。 [![][OSS]](https://github.com/yassersutojoyo/audiosync) ![][FREE]
+* [BalanceKeeper](https://github.com/fratayaydn/balancekeeper) - macOSが勝手にずらした左右の音量バランスを元に戻す。 [![][OSS]](https://github.com/fratayaydn/balancekeeper) ![][FREE] ![][NAT]
 * [BeMyEars](https://www.bemyears.cn/) - オンデバイス文字起こしと多言語字幕に対応したライブ字幕ツール。 ![][FREE]
 * [BitSpring](https://bitspring.app/) - ネイティブ DSD、曲ごとのサンプルレート切り替え（最大 768 kHz）、AutoEQ ヘッドホン EQ に対応したオープンソースのビットパーフェクト音楽プレーヤー。 [![][OSS]](https://github.com/crash2bash/bitspring) ![][FREE]
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - 内部オーディオの録音/ルーティング用のフリーミアムオープンソース仮想出力/入力オーディオドライバー。 [![][OSS]](https://github.com/ExistentialAudio/BlackHole) [![][FREE]](https://github.com/ExistentialAudio/BlackHole)
