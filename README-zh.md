@@ -905,6 +905,7 @@ Awesome Mac
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) - 原生 FFmpeg 图形工具，支持批量转 MP4、裁剪时长与画面、旋转和合并。 [![][OSS]](https://github.com/ixiehao/MP4Flow) ![][FREE]
 * [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) - 将一整个文件夹的口播素材自动粗剪成 Final Cut Pro 项目，在本机用 Whisper 转写，并由本地或云端 AI 模型选择剪辑点。 [![][OSS]](https://github.com/Bouliw/fcpxml-roughcut) ![][FREE]
+* [shepetal](https://shepetal.app/?ref=awesome-mac) - 听写工具：离线可用，适用于所有应用，语音留在你的 Mac 上，会议也在你的 Mac 上转写。
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - 将视频拼成分镜图，支持智能选帧、手动微调和本地 PNG/JPG 导出。 [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
 * [Subele](https://github.com/carlostapiacl/subele) - 菜单栏应用，无需安装驱动即可将系统音量提升到 100% 以上，基于 macOS 14.2 的 process tap API，并用限幅器避免削波。 [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
 * [VoiceInk](https://github.com/Beingpax/VoiceInk) - 实时语音转文字工具。 [![][OSS]](https://github.com/Beingpax/VoiceInk)

@@ -1103,6 +1103,7 @@ Awesome Mac
 * [Presspeech](https://github.com/rcourtman/presspeech) - Parakeet TDT v3(CoreML/ANE)를 사용하여 로컬에서 작동하는 Apple Silicon Mac용 네이티브 푸시 투 토크(Push-to-Talk) 음성 받아쓰기 앱. [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - Parakeet 또는 Whisper로 모든 앱에 입력하는 오픈 소스 온디바이스 받아쓰기 앱으로, 화자 구분과 요약이 포함된 회의 노트도 지원. [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
 * [Sayglyph](https://github.com/DamienDrash/sayglyph) - 99개 언어를 지원하는 무료 푸시 투 토크 받아쓰기. Whisper와 로컬 LLM이 사용 중인 앱의 어조에 맞춰 군말과 고쳐 말한 부분을 지우며, 데이터는 Mac 밖으로 나가지 않습니다. CLI와 MCP 서버 포함. [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
+* [shepetal](https://shepetal.app/?ref=awesome-mac) - 오프라인으로 작동하고 모든 앱에서 쓸 수 있으며 음성은 Mac에 남고 회의도 Mac에서 전사하는 받아쓰기 도구.
 * [Tamka](https://www.piedol.top/tamka/) - Neural Engine에서 NVIDIA Parakeet 모델을 실행해 모든 앱의 커서 위치에 입력하는 오픈 소스 온디바이스 받아쓰기 도구입니다. [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
 * [Transcripted](https://transcripted.app) - 기기에서 회의 메모와 누르고 말하기 받아쓰기를 처리하고 일반 Markdown으로 저장하는 무료 오픈 소스 Mac 메뉴 막대 앱이며, 로컬 읽기 전용 MCP 서버도 포함합니다. [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
 * [TypeWhisper](https://www.typewhisper.com) - 전역 단축키를 지원하는 로컬 Whisper 기반 음성 텍스트 변환 도구입니다. [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
