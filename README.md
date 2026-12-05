@@ -1544,6 +1544,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Paste](https://pasteapp.me) - Smart clipboard history & snippets manager. [![][APP]](https://apps.apple.com/us/app/paste-clipboard-history-manager/id967805235?platform=mac)
 * [PasteBar](https://github.com/PasteBar/PasteBarApp) - Limitless, Free Clipboard Manager for Mac and Windows. [![][OSS]](https://github.com/PasteBar/PasteBarApp) ![][FREE]
 * [PasteBot](https://tapbots.com/pastebot/) - Powerful clipboard manager. [![][APP]](https://apps.apple.com/us/app/pastebot-3/id6761201231?platform=mac)
+* [Pastepane](https://pastepane.app) - Keyboard-first clipboard manager that keeps copied formats intact and masks secrets. ![][NAT]
 * [Pastille](https://getpastille.pages.dev) - Open-source, keyboard-first clipboard manager for Mac and GNOME with search inside images, boards and a history encrypted on disk. [![][OSS]](https://github.com/getpastille/pastille) ![FREE][] ![Native App][NAT]
 * [Pure Paste](https://sindresorhus.com/pure-paste) - Paste as plain text by default. ![][FREE] [![][APP]](https://apps.apple.com/app/id1611378436?platform=mac)
 * [SaneClip](https://saneclip.com) - Clipboard manager with history, privacy protections, and sensitive data detection. [![][OSS]](https://github.com/sane-apps/SaneClip)
