@@ -2101,6 +2101,7 @@ Awesome Mac
 ### 正版/介绍
 
 * App Shopper：[http://appshopper.com/](http://appshopper.com/)
+* [MacSoftPark](https://macsoftpark.net/zh/) - 只链接开发者官方下载的 Mac 应用目录，并根据安装包标明每款应用支持的芯片和所需的 macOS 版本。
 * MacUpdate：[https://www.macupdate.com/](https://www.macupdate.com/)
 * 少数派：[http://sspai.com/tag/Mac](http://sspai.com/tag/Mac)
 * Mac玩儿法：[http://www.waerfa.com](http://www.waerfa.com) ![][FREE]
