@@ -1525,6 +1525,7 @@ Awesome Mac
 * [ClipTools](https://macmost.com/cliptools) - コピー、ペースト、テキスト整形を手早くこなせるクリップボードツール集。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/cliptools/id1619348240?platform=mac)
 * [Clipy](https://clipy-app.com/) - ClipMenuをベースにしたmacOS用クリップボード拡張アプリ。 [![][OSS]](https://github.com/Clipy/Clipy) ![][FREE]
 * [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - macOS・Windows・Android 間の暗号化 LAN 同期、ファイル転送、Android 通知ミラーリング、スクリーンショット＆OCR を備えたローカルファーストのクリップボード管理ツール。 [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
+* [Clivra](https://clivra.app) - スクリーンショット、Mac上で動作するOCR、コレクション、クイックペーストに対応したビジュアルなクリップボード履歴。 ![][NAT]
 * [CoPanda](https://www.copanda.app/) - 検索できるローカル履歴を備えた、アカウント不要でテレメトリなしのオープンソースのクリップボードマネージャー。 [![][OSS]](https://github.com/rgdevment/CopyPaste) ![][FREE]
 * [Copia](https://geragaraza.com/apps/copia/) - すべてのコピーを保存し、複数をまとめて、または一つずつ貼り付けるクリップボードマネージャー。 [![][OSS]](https://github.com/geragarazagh/copia) ![][FREE] ![][NAT]
 * [CopyQ](https://hluk.github.io/CopyQ) - 高度な機能を備えたクリップボードマネージャー。 [![][OSS]](https://github.com/hluk/CopyQ) ![][FREE]
