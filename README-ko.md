@@ -255,6 +255,7 @@ Awesome Mac
 * [Bear Writer](http://www.bear-writer.com/) - 노트와 산문을 작성하기 위한 아름답고 유연한 쓰기 앱. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?platform=mac)
 * [Boostnote](https://boostnote.io/) - 프로그래머를 위해 제작된 노트 앱. [![][OSS]](https://github.com/BoostIO/Boostnote)
 * [Craft](https://www.craft.do/) - 노트 작성과 쓰기를 아름답게. [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
+* [Devot](https://devot.online) - 종단 간 암호화 동기화와 외부 편집기용 양방향 Markdown 폴더를 지원하는 로컬 우선 Markdown 노트 앱.
 * [Dnote](https://www.getdnote.com/) - 멀티 디바이스 동기화를 지원하는 간단한 명령줄 노트북. [![][OSS]](https://github.com/dnote/dnote) ![][FREE]
 * [EdgeEver](https://edgeever.org/) - 자체 호스팅, 멀티 디바이스 동기화, MCP 연동을 지원하는 오픈 소스 노트 및 지식 관리 워크스페이스. [![][OSS]](https://github.com/tianma-if/edgeever) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - 단 한 번의 탭으로 자신에게 이메일을 보낼 수 있는 앱. [![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
@@ -637,6 +638,7 @@ Awesome Mac
 * [lmux](https://github.com/sooftware/lmux) - libghostty 기반의 가벼운 터미널로, Claude Code와 Codex 세션을 실행하고 사이드바에 에이전트 상태를 보여줍니다. [![][OSS]](https://github.com/sooftware/lmux) ![][FREE]
 * [Localix Terminal](https://terminal.localix.ai) - 사용자와 코딩 에이전트를 위한 네이티브 터미널로, 프로젝트 세션이 떠날 때 그대로 돌아오고 옆에 브라우저와 보드가 있습니다. [![][OSS]](https://github.com/localixai/localix-terminal) ![][FREE]
 * [MyXterm](https://myxterm.org) - 탭 방식의 SSH·Telnet·시리얼 터미널, SFTP 패널, 터널, 내장 RDP·VNC 탭을 갖춘 오픈 소스 SSH 클라이언트 겸 연결 관리자. [![][OSS]](https://github.com/adramelech/MyXterm) ![][FREE]
+* [Lokyr](https://lokyr.dev) - Rust로 작성된 빠른 터미널로, 탭, 분할 창, 검색이 모두 플러그인이며 서드파티 플러그인은 Luau 샌드박스에서 실행됩니다. [![][OSS]](https://github.com/sephiroth74/lokyr) ![][FREE] ![][NAT]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - 터미널, 세션 관리자, 현재 디렉터리를 따라가는 SFTP 브라우저를 갖춘 크로스 플랫폼 SSH 클라이언트. [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - 탭, 분할 창, SFTP/SCP 파일 관리자를 갖추고 PuTTY 세션을 클릭 한 번으로 가져오는 PuTTY 호환 SSH·Telnet·시리얼 터미널. [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
 * [Tabby](https://github.com/Eugeny/tabby) - 현대적인 터미널 도구. [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
@@ -1070,6 +1072,7 @@ Awesome Mac
 
 * [AllInOneIME](https://allinoneime.com) - 텍스트 입력란에서 @improve, @translate, @question 같은 AI 명령을 사용할 수 있는 입력기로, 중국어 병음 입력도 지원합니다. ![][FREE] ![][NAT]
 * [Kawa](https://github.com/utatti/kawa) - OS X용 단축키 기반 입력 소스 전환기. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
+* [FastRevers](https://fastrevers.com) - 러시아어/영어 키보드 레이아웃 전환기로, 잘못된 레이아웃으로 입력한 단어를 다시 입력하고 레이아웃을 전환합니다. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - 물리 키보드마다 입력 소스를 지정해 두고, 입력 중인 키보드에 맞춰 자동으로 전환해 주는 오픈 소스 도구. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - 잘못된 키보드 레이아웃으로 입력한 텍스트를 고쳐주는 변환 도구. [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [Qingjian 青简](https://qingjian.app/) - Rust로 만든 크로스 플랫폼 병음 입력기로, 후보 단어 옆에 학습 중인 언어의 번역어를 표시합니다. [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
@@ -1082,6 +1085,7 @@ Awesome Mac
 
 * [Aiko](https://sindresorhus.com/aiko) - 고품질 온디바이스 전사 도구. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Amical](https://amical.ai) - 어떤 앱에서나 입력하고 사용 중인 앱에 맞게 텍스트를 다듬는 오픈 소스 AI 받아쓰기·노트 앱으로, 로컬 Whisper 또는 Parakeet 모델을 지원. [![][OSS]](https://github.com/amicalhq/amical)
+* [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 무료 오픈 소스 macOS 음성 입력 도구. 단축키를 누른 채 말하면 커서 위치에 텍스트가 입력되며, 음성은 로컬 모델로 인식하므로 계정이 필요 없고 오디오를 업로드하지 않는다. [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 단어 단위 타이밍으로 자막을 자동 생성하는 오프라인 앱. 자막 스타일, SRT/VTT 내보내기, 영상에 자막 입히기 지원. [![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
 * [Cue](https://heycue.io) - 음성 입력, 회의 내용의 텍스트 변환, 사용자가 제공한 맥락을 활용하는 지원 범위 내 에이전트 작업을 제공하는 데스크톱 AI 어시스턴트.
 * [Earshot](https://github.com/Bouliw/earshot) - 선택한 앱의 오디오를 기기에서 실시간으로 전사하고 Microsoft Teams에서는 화자 이름도 표시하는 메뉴 막대 앱. [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
@@ -1292,6 +1296,7 @@ Awesome Mac
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - macOS 메뉴 막대의 색과 모양을 바꾸는 도구. 화면에 맞춘 실시간 색상, 그라데이션, 음악 비주얼라이저, 앱별 프로필.
 * [DynamicHorizon](https://dynamichorizon.app) - 노치 영역에 미디어 제어, 알림, 시스템 표시를 추가하는 도구.
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - 메뉴 막대 아래와 Dock에 크리스마스 조명을 달고 창 위에 눈이 쌓이게 하는 도구. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
+* [Frostline](https://yorben.me/frostline/) - 모든 창 위에 눈이 쌓이고, 작은 빨간 제설차가 가끔 와서 눈을 밀어 떨어뜨리는 앱. Windows도 지원. [![][OSS]](https://github.com/Yvsleyen00941/Frostline) ![][FREE]
 * [GravityBox](https://github.com/Enzoo404/gravitybox) - Google Antigravity용 네이티브 Swift 메뉴 막대 패널 및 콘솔로, 5시간/주간 할당량 모니터링, 실시간 생성 텔레메트리 HUD, API 비용 분석, 안전한 계정 전환 및 HTTP 프록시를 지원합니다. [![][OSS]](https://github.com/Enzoo404/gravitybox) ![][FREE] ![][NAT]
 * [GravityNotch](https://adrielakak.github.io/GravityNotch/) - 노치를 macOS Tahoe에서 작동하는 시스템 HUD, 싱크 가사를 지원하는 잠금 화면 플레이어, 클립보드 기록, Claude Code 에이전트 실시간 추적을 갖춘 다이내믹 아일랜드형 허브로 바꿔준다. [![][OSS]](https://github.com/adrielakak/GravityNotch) ![][FREE] ![][NAT]
 * [HeyMate](https://getheymate.vercel.app) - 화면에 대해 음성으로 답하고 계획을 승인한 뒤 Claude Code, Codex, OpenCode 에이전트를 실행하는 MacBook 노치 AI 어시스턴트로, 미디어, 파일 선반, 캘린더 위젯도 제공합니다. [![][OSS]](https://github.com/UmarSiddiqui/heymate) ![][FREE] ![][NAT]
@@ -1412,6 +1417,7 @@ Awesome Mac
 * [Archivator](https://github.com/davidpraznik/Archivator) - 파일을 휠에 끌어다 놓아 압축하고 푸는 메뉴 바 아카이브 도구. [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [Dazzi](https://dazziapp.com/) - 문서, 채팅, 메일 안의 내용을 검색하고 출처와 함께 답하며, 같은 파일의 여러 버전을 하나로 묶어 보여주는 AI 파일 관리자.
 * [DropKeeper](https://direcat.net/dropkeeper/) - 새로 다운로드한 파일마다 만료 시간을 지정하고 만료된 파일을 휴지통으로 옮기는 오픈 소스 앱(실행 취소 지원). [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
+* [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - Windows 11 파일 탐색기처럼 동작하는 네이티브 파일 관리자. Enter로 열기, F2로 이름 바꾸기, 잘라내기와 붙여넣기, 경로를 직접 입력하는 주소 표시줄 지원. [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
 * [FileCat](https://github.com/benny-cz/FileCat) - 맞춤 설정 가능한 다중 패널, 탭, 내장 뷰어를 갖춘 오픈 소스 파일 관리자. [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
 * [FileMint](https://github.com/FileMintApp/FileMint) - Finder 우클릭 메뉴에서 템플릿으로 파일을 만드는 네이티브 확장으로, 개인 및 비상업적 이용은 무료. ![][NAT]
 * [Filewise](https://filewise.gatheon.com) - 파일 내용을 기기 안에서 읽고 알아보기 쉬운 이름과 폴더를 제안하는 파일 관리자. 변경 전에 대조표로 확인하고 되돌릴 수 있습니다. [![][OSS]](https://github.com/depthsky2016/filewise) ![][FREE]
@@ -1439,6 +1445,7 @@ Awesome Mac
 * [Aman Check](https://github.com/MidZai/aman_check) - 중고 Mac의 날짜가 기록된 정직한 상태 보고서: 잠금, 배터리, SSD, 안내형 하드웨어 테스트. [![][OSS]](https://github.com/MidZai/aman_check) ![][FREE] ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - 메뉴 막대에서 외부 디스플레이 관리: HiDPI 스케일링, DDC 밝기, 색상 및 프리셋. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [Earth Now](https://hensobo.github.io/earth-now/) - 실제 태양 위치, 도시 불빛, 위성 구름을 반영한 실시간 3D 지구를 데스크톱 배경화면으로 사용하세요. [![][OSS]](https://github.com/Hensobo/earth-now) ![][FREE]
+* [Freshen](https://freshen.gatheon.com) - 응용 프로그램 폴더의 모든 앱을 각 앱의 자체 업데이트 피드, Homebrew, GitHub, App Store에서 업데이트하고, 이전 버전을 3일간 보관해 되돌릴 수 있으며, 개발자 서명을 확인한 앱 목록도 제공합니다. [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
 * [macUSB](https://github.com/Kruszoneq/macUSB) - Apple Silicon Mac용 부팅 가능한 macOS/OS X 설치 프로그램 생성기. [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - 로컬 AI 모델로 사진과 동영상을 업스케일, 노이즈 제거, 복원하는 오픈소스 앱. [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
 * [Lucid](https://lucid-wallpaper.vercel.app) - 우주, 자연, 바다 루프 영상과 Apple Aerials를 모든 디스플레이에 보여 주는 4K 라이브 배경화면 앱. [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]

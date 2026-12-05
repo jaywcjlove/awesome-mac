@@ -5,9 +5,111 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:23:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:24:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Explorer for Mac</title>
+      <link>https://github.com/vp-k/explorer-for-mac</link>
+      <guid isPermaLink="false">60c5d6e3988599925290f2c21659a1b368daee80:Explorer for Mac</guid>
+      <pubDate>Sat, 05 Dec 2026 11:24:05 GMT</pubDate>
+      <category>유틸리티 / 파일 정리 도구</category>
+      <description>Category: 유틸리티 / 파일 정리 도구
+App: Explorer for Mac
+Description: Windows 11 파일 탐색기처럼 동작하는 네이티브 파일 관리자. Enter로 열기, F2로 이름 바꾸기, 잘라내기와 붙여넣기, 경로를 직접 입력하는 주소 표시줄 지원.
+Open Source: https://github.com/vp-k/explorer-for-mac
+Commit: Add Explorer for Mac to Finder Tools (#5490)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60c5d6e3988599925290f2c21659a1b368daee80</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: Explorer for Mac<br/>Description: Windows 11 파일 탐색기처럼 동작하는 네이티브 파일 관리자. Enter로 열기, F2로 이름 바꾸기, 잘라내기와 붙여넣기, 경로를 직접 입력하는 주소 표시줄 지원.<br/>Open Source: https://github.com/vp-k/explorer-for-mac<br/>Commit: Add Explorer for Mac to Finder Tools (#5490)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60c5d6e3988599925290f2c21659a1b368daee80]]></content:encoded>
+    </item>
+    <item>
+      <title>Freshen</title>
+      <link>https://freshen.gatheon.com</link>
+      <guid isPermaLink="false">82f96df72f91c4274f0a547b87acb6c51a708a8f:Freshen</guid>
+      <pubDate>Sat, 05 Dec 2026 09:12:08 GMT</pubDate>
+      <category>유틸리티 / 시스템 도구</category>
+      <description>Category: 유틸리티 / 시스템 도구
+App: Freshen
+Description: 응용 프로그램 폴더의 모든 앱을 각 앱의 자체 업데이트 피드, Homebrew, GitHub, App Store에서 업데이트하고, 이전 버전을 3일간 보관해 되돌릴 수 있으며, 개발자 서명을 확인한 앱 목록도 제공합니다.
+Website: https://freshen.gatheon.com
+Open Source: https://github.com/depthsky2016/freshen
+Commit: Add Freshen to General Tools (#5482)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 시스템 도구<br/>App: Freshen<br/>Description: 응용 프로그램 폴더의 모든 앱을 각 앱의 자체 업데이트 피드, Homebrew, GitHub, App Store에서 업데이트하고, 이전 버전을 3일간 보관해 되돌릴 수 있으며, 개발자 서명을 확인한 앱 목록도 제공합니다.<br/>Website: https://freshen.gatheon.com<br/>Open Source: https://github.com/depthsky2016/freshen<br/>Commit: Add Freshen to General Tools (#5482)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f]]></content:encoded>
+    </item>
+    <item>
+      <title>Lokyr</title>
+      <link>https://lokyr.dev</link>
+      <guid isPermaLink="false">75c5578ecd408c2dff6471162429e57eb8845f37:Lokyr</guid>
+      <pubDate>Sat, 05 Dec 2026 04:30:27 GMT</pubDate>
+      <category>개발 도구 / 터미널 앱</category>
+      <description>Category: 개발 도구 / 터미널 앱
+App: Lokyr
+Description: Rust로 작성된 빠른 터미널로, 탭, 분할 창, 검색이 모두 플러그인이며 서드파티 플러그인은 Luau 샌드박스에서 실행됩니다.
+Website: https://lokyr.dev
+Open Source: https://github.com/sephiroth74/lokyr
+Commit: Add Lokyr to Terminal Apps (#5467)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 터미널 앱<br/>App: Lokyr<br/>Description: Rust로 작성된 빠른 터미널로, 탭, 분할 창, 검색이 모두 플러그인이며 서드파티 플러그인은 Luau 샌드박스에서 실행됩니다.<br/>Website: https://lokyr.dev<br/>Open Source: https://github.com/sephiroth74/lokyr<br/>Commit: Add Lokyr to Terminal Apps (#5467)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37]]></content:encoded>
+    </item>
+    <item>
+      <title>Frostline</title>
+      <link>https://yorben.me/frostline/</link>
+      <guid isPermaLink="false">46bd40fa8a3868a1710adcaa24f9199723a7f632:Frostline</guid>
+      <pubDate>Sat, 05 Dec 2026 04:24:57 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Frostline
+Description: 모든 창 위에 눈이 쌓이고, 작은 빨간 제설차가 가끔 와서 눈을 밀어 떨어뜨리는 앱. Windows도 지원.
+Website: https://yorben.me/frostline/
+Open Source: https://github.com/Yvsleyen00941/Frostline
+Commit: Add Frostline to Menu Bar Tools (#5466)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Frostline<br/>Description: 모든 창 위에 눈이 쌓이고, 작은 빨간 제설차가 가끔 와서 눈을 밀어 떨어뜨리는 앱. Windows도 지원.<br/>Website: https://yorben.me/frostline/<br/>Open Source: https://github.com/Yvsleyen00941/Frostline<br/>Commit: Add Frostline to Menu Bar Tools (#5466)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632]]></content:encoded>
+    </item>
+    <item>
+      <title>Devot</title>
+      <link>https://devot.online</link>
+      <guid isPermaLink="false">b243ba4b4a7100d03600089d4a061dd5c2cd4889:Devot</guid>
+      <pubDate>Sat, 05 Dec 2026 03:51:54 GMT</pubDate>
+      <category>읽기 및 쓰기 도구 / 노트 작성</category>
+      <description>Category: 읽기 및 쓰기 도구 / 노트 작성
+App: Devot
+Description: 종단 간 암호화 동기화와 외부 편집기용 양방향 Markdown 폴더를 지원하는 로컬 우선 Markdown 노트 앱.
+Website: https://devot.online
+Commit: Add Devot to Note-taking (#5463)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b243ba4b4a7100d03600089d4a061dd5c2cd4889</description>
+      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 노트 작성<br/>App: Devot<br/>Description: 종단 간 암호화 동기화와 외부 편집기용 양방향 Markdown 폴더를 지원하는 로컬 우선 Markdown 노트 앱.<br/>Website: https://devot.online<br/>Commit: Add Devot to Note-taking (#5463)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b243ba4b4a7100d03600089d4a061dd5c2cd4889]]></content:encoded>
+    </item>
+    <item>
+      <title>Cadenza</title>
+      <link>https://dragonkingio.github.io/cadenza-site/</link>
+      <guid isPermaLink="false">593907444f3393c3f6b9e58b3d08ad2afbbc63cd:Cadenza</guid>
+      <pubDate>Sat, 05 Dec 2026 03:40:57 GMT</pubDate>
+      <category>음성 텍스트 변환 (Voice-to-Text)</category>
+      <description>Category: 음성 텍스트 변환 (Voice-to-Text)
+App: Cadenza
+Description: 무료 오픈 소스 macOS 음성 입력 도구. 단축키를 누른 채 말하면 커서 위치에 텍스트가 입력되며, 음성은 로컬 모델로 인식하므로 계정이 필요 없고 오디오를 업로드하지 않는다. [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)
+Website: https://dragonkingio.github.io/cadenza-site/
+Commit: Add Cadenza to Voice-to-Text (#5461)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd</description>
+      <content:encoded><![CDATA[Category: 음성 텍스트 변환 (Voice-to-Text)<br/>App: Cadenza<br/>Description: 무료 오픈 소스 macOS 음성 입력 도구. 단축키를 누른 채 말하면 커서 위치에 텍스트가 입력되며, 음성은 로컬 모델로 인식하므로 계정이 필요 없고 오디오를 업로드하지 않는다. [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)<br/>Website: https://dragonkingio.github.io/cadenza-site/<br/>Commit: Add Cadenza to Voice-to-Text (#5461)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd]]></content:encoded>
+    </item>
+    <item>
+      <title>FastRevers</title>
+      <link>https://fastrevers.com</link>
+      <guid isPermaLink="false">2b61b570ac928f9ca3e1a213cee2771f0a81a275:FastRevers</guid>
+      <pubDate>Sat, 05 Dec 2026 02:51:51 GMT</pubDate>
+      <category>입력기</category>
+      <description>Category: 입력기
+App: FastRevers
+Description: 러시아어/영어 키보드 레이아웃 전환기로, 잘못된 레이아웃으로 입력한 단어를 다시 입력하고 레이아웃을 전환합니다.
+Website: https://fastrevers.com
+Open Source: https://github.com/U-Said/FastRevers
+Commit: Add FastRevers to Input Methods (#5459)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275</description>
+      <content:encoded><![CDATA[Category: 입력기<br/>App: FastRevers<br/>Description: 러시아어/영어 키보드 레이아웃 전환기로, 잘못된 레이아웃으로 입력한 단어를 다시 입력하고 레이아웃을 전환합니다.<br/>Website: https://fastrevers.com<br/>Open Source: https://github.com/U-Said/FastRevers<br/>Commit: Add FastRevers to Input Methods (#5459)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275]]></content:encoded>
+    </item>
     <item>
       <title>LuxCurve</title>
       <link>https://github.com/nonml/LuxCurve</link>
@@ -636,108 +738,6 @@ Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup
 Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1</description>
       <content:encoded><![CDATA[Category: 클라우드 스토리지<br/>App: GDrive Backup Tiger<br/>Description: Google Drive를 외장 디스크나 SMB NAS에 예약·읽기 전용·버전 기록과 함께 백업하는 앱으로, 복원 무결성 검증과 전환 가능한 Mac OS X 10.4 Tiger 테마를 지원합니다.<br/>Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup<br/>Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1]]></content:encoded>
-    </item>
-    <item>
-      <title>ForceLookupAI</title>
-      <link>https://github.com/OptiGTO/ForceLookupAI</link>
-      <guid isPermaLink="false">0b0d02ed2e6e84c76b2032e53fae50f35b465d6d:ForceLookupAI</guid>
-      <pubDate>Tue, 01 Dec 2026 03:56:15 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: ForceLookupAI
-Description: Force Click 제스처를 Claude Code, Codex, Ollama, Gemini CLI 또는 커스텀 스크립트 등 로컬 AI CLI 기반의 즉시 조회 팝오버로 바꿔 주는 네이티브 메뉴 막대 앱.
-Open Source: https://github.com/OptiGTO/ForceLookupAI
-Commit: Add ForceLookupAI to AI Tools (#5296)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: ForceLookupAI<br/>Description: Force Click 제스처를 Claude Code, Codex, Ollama, Gemini CLI 또는 커스텀 스크립트 등 로컬 AI CLI 기반의 즉시 조회 팝오버로 바꿔 주는 네이티브 메뉴 막대 앱.<br/>Open Source: https://github.com/OptiGTO/ForceLookupAI<br/>Commit: Add ForceLookupAI to AI Tools (#5296)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d]]></content:encoded>
-    </item>
-    <item>
-      <title>Lydie</title>
-      <link>https://lydie.co/</link>
-      <guid isPermaLink="false">3551a2e3c2d8a8b76acbc759ea39f7f65c880b66:Lydie</guid>
-      <pubDate>Tue, 01 Dec 2026 03:47:25 GMT</pubDate>
-      <category>읽기 및 쓰기 도구 / 노트 작성</category>
-      <description>Category: 읽기 및 쓰기 도구 / 노트 작성
-App: Lydie
-Description: Markdown 파일 폴더를 그대로 편집하는, Notion 스타일 블록과 데이터베이스를 갖춘 오픈 소스 글쓰기 앱.
-Website: https://lydie.co/
-Open Source: https://github.com/lydiehq/lydie
-Commit: Add Lydie to Note-taking (#5276)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66</description>
-      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 노트 작성<br/>App: Lydie<br/>Description: Markdown 파일 폴더를 그대로 편집하는, Notion 스타일 블록과 데이터베이스를 갖춘 오픈 소스 글쓰기 앱.<br/>Website: https://lydie.co/<br/>Open Source: https://github.com/lydiehq/lydie<br/>Commit: Add Lydie to Note-taking (#5276)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66]]></content:encoded>
-    </item>
-    <item>
-      <title>Plenty</title>
-      <link>https://plenty.klar.run</link>
-      <guid isPermaLink="false">3117bdcd629ed3861efd5587237ade7eb73a67d8:Plenty</guid>
-      <pubDate>Tue, 01 Dec 2026 03:46:01 GMT</pubDate>
-      <category>유틸리티 / 정리 및 제거</category>
-      <description>Category: 유틸리티 / 정리 및 제거
-App: Plenty
-Description: 점수 대신 실제 측정값으로 디스크·메모리·CPU를 보여 주고, 정말 문제가 있는 것만 정리하는 오픈소스 정리 도구. 정리한 항목은 휴지통으로 옮겨져 기록에서 되돌릴 수 있습니다.
-Website: https://plenty.klar.run
-Open Source: https://github.com/klar-run/plenty
-Commit: Add Plenty to Cleanup and Uninstall (#5288)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 정리 및 제거<br/>App: Plenty<br/>Description: 점수 대신 실제 측정값으로 디스크·메모리·CPU를 보여 주고, 정말 문제가 있는 것만 정리하는 오픈소스 정리 도구. 정리한 항목은 휴지통으로 옮겨져 기록에서 되돌릴 수 있습니다.<br/>Website: https://plenty.klar.run<br/>Open Source: https://github.com/klar-run/plenty<br/>Commit: Add Plenty to Cleanup and Uninstall (#5288)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8]]></content:encoded>
-    </item>
-    <item>
-      <title>Whoprrr</title>
-      <link>https://whoprrr.app/?from=github</link>
-      <guid isPermaLink="false">461622809eeeb939b05d17b9522c7681cac298ca:Whoprrr</guid>
-      <pubDate>Tue, 01 Dec 2026 03:42:19 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: Whoprrr
-Description: 창 스냅, 클립보드 기록, 키·마우스 리매핑, 시스템 EQ, 가상 마이크, 디스플레이 제어를 한곳에 모으고 장비가 바뀌면 레시피로 설정을 전환하는 오픈 소스 메뉴 막대 앱.
-Website: https://whoprrr.app/?from=github
-Open Source: https://github.com/ticodb/whoprrr
-Commit: Add Whoprrr to Menu Bar Tools (#5274)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Whoprrr<br/>Description: 창 스냅, 클립보드 기록, 키·마우스 리매핑, 시스템 EQ, 가상 마이크, 디스플레이 제어를 한곳에 모으고 장비가 바뀌면 레시피로 설정을 전환하는 오픈 소스 메뉴 막대 앱.<br/>Website: https://whoprrr.app/?from=github<br/>Open Source: https://github.com/ticodb/whoprrr<br/>Commit: Add Whoprrr to Menu Bar Tools (#5274)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/461622809eeeb939b05d17b9522c7681cac298ca]]></content:encoded>
-    </item>
-    <item>
-      <title>Fresher</title>
-      <link>https://getfresher.app/</link>
-      <guid isPermaLink="false">e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e:Fresher</guid>
-      <pubDate>Tue, 01 Dec 2026 03:35:04 GMT</pubDate>
-      <category>유틸리티 / 정리 및 제거</category>
-      <description>Category: 유틸리티 / 정리 및 제거
-App: Fresher
-Description: 개발자를 위한 오픈 소스 디스크 정리 도구. 각 항목을 쉬운 말로 설명하고 위험도를 표시하며, 삭제 항목은 휴지통으로 보내고 네트워크 요청은 전혀 하지 않는다.
-Website: https://getfresher.app/
-Open Source: https://github.com/AlexSergey/fresher
-Commit: Add Fresher to Cleanup and Uninstall (#5266)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 정리 및 제거<br/>App: Fresher<br/>Description: 개발자를 위한 오픈 소스 디스크 정리 도구. 각 항목을 쉬운 말로 설명하고 위험도를 표시하며, 삭제 항목은 휴지통으로 보내고 네트워크 요청은 전혀 하지 않는다.<br/>Website: https://getfresher.app/<br/>Open Source: https://github.com/AlexSergey/fresher<br/>Commit: Add Fresher to Cleanup and Uninstall (#5266)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e]]></content:encoded>
-    </item>
-    <item>
-      <title>CleanerXcode</title>
-      <link>https://github.com/didisouzacosta/CleanerXcode</link>
-      <guid isPermaLink="false">0a28dcea69b928d47256e9362dcda8d2922d12a2:CleanerXcode</guid>
-      <pubDate>Tue, 01 Dec 2026 03:26:47 GMT</pubDate>
-      <category>개발 도구 / 개발자 유틸리티</category>
-      <description>Category: 개발 도구 / 개발자 유틸리티
-App: CleanerXcode
-Description: DerivedData, 캐시, 아카이브, 오래된 시뮬레이터와 런타임 등 Xcode가 남기는 데이터를 정리해 디스크 공간을 확보하는 오픈소스 도구입니다.
-Open Source: https://github.com/didisouzacosta/CleanerXcode
-Commit: Add CleanerXcode to Developer Utilities (#5264)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a28dcea69b928d47256e9362dcda8d2922d12a2</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: CleanerXcode<br/>Description: DerivedData, 캐시, 아카이브, 오래된 시뮬레이터와 런타임 등 Xcode가 남기는 데이터를 정리해 디스크 공간을 확보하는 오픈소스 도구입니다.<br/>Open Source: https://github.com/didisouzacosta/CleanerXcode<br/>Commit: Add CleanerXcode to Developer Utilities (#5264)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a28dcea69b928d47256e9362dcda8d2922d12a2]]></content:encoded>
-    </item>
-    <item>
-      <title>GravityBox</title>
-      <link>https://github.com/Enzoo404/gravitybox</link>
-      <guid isPermaLink="false">afd9459b91283946376e7eb76f57f4438058a313:GravityBox</guid>
-      <pubDate>Tue, 01 Dec 2026 03:16:54 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: GravityBox
-Description: Google Antigravity용 네이티브 Swift 메뉴 막대 패널 및 콘솔로, 5시간/주간 할당량 모니터링, 실시간 생성 텔레메트리 HUD, API 비용 분석, 안전한 계정 전환 및 HTTP 프록시를 지원합니다.
-Open Source: https://github.com/Enzoo404/gravitybox
-Commit: Add GravityBox to Menu Bar Tools (#5282)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: GravityBox<br/>Description: Google Antigravity용 네이티브 Swift 메뉴 막대 패널 및 콘솔로, 5시간/주간 할당량 모니터링, 실시간 생성 텔레메트리 HUD, API 비용 분석, 안전한 계정 전환 및 HTTP 프록시를 지원합니다.<br/>Open Source: https://github.com/Enzoo404/gravitybox<br/>Commit: Add GravityBox to Menu Bar Tools (#5282)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313]]></content:encoded>
     </item>
   </channel>
 </rss>
