@@ -1685,6 +1685,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Swamp Converter](https://github.com/aansonsa/swamp-converter) - Menu bar file converter: drag a file, tap a key and drop it on a wheel to convert video, audio, images and PDFs. [![][OSS]](https://github.com/aansonsa/swamp-converter) ![][FREE] ![][NAT]
 * [SwiftBar](https://github.com/swiftbar/SwiftBar/) - Powerful macOS menu bar customization tool. [![][OSS] ![][FREE]](https://github.com/swiftbar/SwiftBar/)
 * [SwitchStation Rail](https://switchstation.sssflow.com/rail) - Open-source menu bar app that shows which Claude Code, Codex or Antigravity session is waiting for you and brings its window to the front in one click. [![][OSS]](https://github.com/sssflow/switchstation-rail-mac) ![][FREE]
+* [Switchy](https://getswitchy.app/) - Menu bar app for system toggles, deployment status, two-factor authentication codes, and AI coding tool usage limits. ![][NAT]
 * [Tactile](https://tactile.masn.studio/) - Adds subtle trackpad haptic taps over clickable elements, with optional visual cues for accessibility. [![][OSS]](https://github.com/Mason363/Tactile) ![][FREE]
 * [Tarn](https://github.com/jakeantelis/Tarn) - A calm menu bar app for focused work rounds and slow breathing, with optional ambient sounds. [![][OSS]](https://github.com/jakeantelis/Tarn) ![][FREE]
 * [TextSniper](https://textsniper.app/) - Simple yet powerful OCR app in your Menu Bar. Instantly copy and paste text from anywhere. [![][APP]](https://apps.apple.com/app/id1528890965?platform=mac)
