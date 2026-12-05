@@ -1026,6 +1026,7 @@ Awesome Mac
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - 非官方的轻量级 SoundCloud macOS 应用。 [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - 轻量级 Spotify 播放器，专注于快速播放控制。 [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [Spotify](https://www.spotify.com) - 全球流行的音乐流媒体服务，提供海量音乐和个性化推荐。
+* [Spotube](https://spotube.org) - 跨平台开源音乐流媒体应用，由插件驱动，支持同步歌词和歌曲下载。 [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
 * [YesPlayMusic](https://github.com/qier222/YesPlayMusic) - 高颜值的第三方网易云音乐客户端[![][OSS]](https://github.com/qier222/YesPlayMusic) ![][FREE]
 * [波点音乐](https://bodian.kuwo.cn/) ![][FREE]
 * [酷狗音乐](http://download.kugou.com/mac.html) ![][FREE]
