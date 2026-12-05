@@ -990,6 +990,7 @@ Awesome Mac
 * [Recordia](https://sindresorhus.com/recordia) - 直接从菜单栏或使用全局键盘快捷键录制音频。 [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
 * [ScreenFlow](http://www.telestream.net/screenflow/) - 屏幕和视频编辑软件。
 * [Shotcut](https://www.shotcut.org) - 免费开源视频编辑器。 [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
+* [ShowShark](https://showshark.app/home/?ref=awesome-mac&utm_source=awesome-mac) - 媒体服务器，可将 Mac 或 NAS 上的电影、剧集和音乐，通过免费播放器应用串流到 Apple 设备。
 * [Smorza](https://smorza.app) - 菜单栏音量混合器，可为每个应用单独设置音量、静音和输出设备。 [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - 原生音乐播放器，支持同步歌词、菜单栏选歌与顶部播放器。 [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify 和 Apple music 在状态菜单栏中显示。 [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]

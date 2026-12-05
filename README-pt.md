@@ -1145,6 +1145,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ScreenFlow](https://www.telestream.net/screenflow/) - Software de gravação de tela e edição de vídeo.
 * [Shotcut](https://www.shotcut.org) - Editor de vídeo gratuito e de código aberto. [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - Transforme vídeos em imagens de storyboard com seleção inteligente de quadros, refinamento manual e exportação local em PNG/JPG. [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
+* [ShowShark](https://showshark.app/home/?ref=awesome-mac&utm_source=awesome-mac) - Servidor de mídia que transmite filmes, séries e músicas do seu Mac ou NAS para dispositivos Apple por meio de um app player gratuito.
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - Player de música nativo com letras sincronizadas e controles de reprodução na barra de menus e no notch. [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - App nativo do YouTube Music com equalizador, visualizador e letras sincronizadas. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - App não oficial e leve do SoundCloud para macOS. [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
