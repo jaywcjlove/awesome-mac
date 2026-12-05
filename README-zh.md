@@ -523,6 +523,7 @@ Awesome Mac
 * [Krita](https://krita.org/) - 一个开源的位图形编辑软件，包含一个绘画程式和照片编辑器。 [![][OSS]](https://github.com/KDE/krita) ![][FREE]
 * [macSVG](https://macsvg.org/) - 设计HTML5 SVG艺术和动画。 [![][OSS]](https://github.com/dsward2/macSVG) ![][FREE]
 * [MagicaVoxel](https://ephtracy.github.io/) - 轻量级的8位像素编辑和交互路径追踪渲染器。![][FREE]
+* [Make It Pretty](https://makeitpretty.app) - 内置本地 MCP 服务器的设计应用，AI 编程助手可直接创建和编辑设计，并导出 HTML、Tailwind 和 React 代码。 ![][FREE]
 * [MakeHuman](http://www.makehumancommunity.org) - 功能强大且免费的3D人体建模器。 ![][FREE]
 * [Monodraw](https://helftone.com/) - macOS 平台上强大的 ASCII 设计流程编辑器。 [![][APP]](https://apps.apple.com/cn/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - 专业照片后期制作工具，Google 收购后免费![][FREE]

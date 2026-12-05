@@ -779,6 +779,7 @@ Awesome Mac
 * [Krita](https://krita.org/en/) - コンセプトアーティスト、デジタルペインター、イラストレーター向けのオープンソース의 デジタルペイントソフトウェア。 [![][OSS]](https://github.com/KDE/krita) ![][FREE]
 * [macSVG](https://macsvg.org/) - HTML5 SVGアートとアニメーションのデザインツール。 [![][OSS]](https://github.com/dsward2/macSVG) ![][FREE]
 * [MagicaVoxel](https://ephtracy.github.io/) - 無料で軽量な8ビットボクセルエディターおよびインタラクティブなパストレーシングレンダラー。
+* [Make It Pretty](https://makeitpretty.app) - ローカル MCP サーバーを内蔵し、AI コーディングエージェントがデザインを作成・編集でき、HTML、Tailwind、React に書き出せるデザインアプリ。 ![][FREE]
 * [MakeHuman](http://www.makehumancommunity.org) - 強力で無料の3D人体モデラー。 ![][FREE]
 * [Monodraw](http://monodraw.helftone.com) - Mac向けに設計された強力なASCIIアートエディター。 [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - DxOによるNik Collection。

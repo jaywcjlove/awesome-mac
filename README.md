@@ -780,6 +780,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Krita](https://krita.org/en/) - Open-source digital painting software for concept artists, digital painters, and illustrators. [![][OSS]](https://github.com/KDE/krita) ![][FREE]
 * [macSVG](https://macsvg.org/) - Designing HTML5 SVG art and animation. [![][OSS]](https://github.com/dsward2/macSVG) ![][FREE]
 * [MagicaVoxel](https://ephtracy.github.io/) - Free, lightweight 8-bit voxel editor and interactive path tracing renderer.
+* [Make It Pretty](https://makeitpretty.app) - Design app with a local MCP server that lets AI coding agents create and edit designs, with export to HTML, Tailwind and React. ![][FREE]
 * [MakeHuman](https://www.makehumancommunity.org) - Powerful and free 3D human modeler. ![][FREE]
 * [Monodraw](https://monodraw.helftone.com) - Powerful ASCII art editor designed for the Mac. [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - Nik Collection by DxO.
