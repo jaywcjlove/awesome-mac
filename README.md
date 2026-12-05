@@ -481,6 +481,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DevHub](https://wangchujiang.com/DevHub/) - Feature-rich offline app for developers. ![OSS][OSS Icon] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
 * [Dash](https://kapeli.com/dash) - Awesome API documentation browser and code snippet manager. ![][FREE]
 * [Deeplink Buddy](https://deeplinkbuddy.com) - Deeplink managers, made by developer for developers.
+* [deja-vu](https://github.com/vshulcz/deja-vu) - Cross-agent local session memory & search CLI/MCP server for Claude Code, Codex, Cursor, OpenCode, and 43 coding agents on macOS (`brew install deja-vu`). [![][OSS]](https://github.com/vshulcz/deja-vu) ![][FREE]
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Mirror, control and test Android emulators and phones, iOS simulators and iPhones side by side. [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
 * [Devtop](https://github.com/islandboymv/devtop) - Process and port monitor for developers that shows every dev server, port, project, container and database, and lets you start or stop them. [![][OSS]](https://github.com/islandboymv/devtop) ![][FREE] ![][NAT]
 * [DiffMerge](https://sourcegear.com/diffmerge/) - Application to visually compare and merge files. ![][FREE]
