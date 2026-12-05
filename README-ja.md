@@ -1891,6 +1891,7 @@ Awesome Mac
 * [OpenGestures](https://github.com/01wil/OpenGestures) - トラックパッドのジェスチャーをウィンドウ、アプリ、ショートカット、スクリプトの操作に割り当てるオープンソースツール。 [![][OSS]](https://github.com/01wil/OpenGestures) ![][FREE]
 * [OpenIn](https://loshadki.app/openin4/) - Macにインストールされたアプリを管理。 [![][APP]](https://apps.apple.com/us/app/openin-4-advanced-link-handler/id1643649331?platform=mac)
 * [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) - サイドボタンの再割り当てやDPI・ポーリングレートの設定ができる、Razer Naga V2 HyperSpeed向けのオープンソースRazer Synapse代替ツール。 [![][OSS]](https://github.com/Zer0codestuff/OpenNaga) ![][FREE]
+* [Oralo](https://oralo.fun) - オンデバイスで声を追従するオープンソースのAIテレプロンプター。プレゼンや収録向けにカメラ近くに浮かぶプロンプトウィンドウを表示。 [![][OSS]](https://github.com/CH563/oralo) ![][FREE] ![][NAT]
 * [PaletteBrain](https://palettebrain.com) - ショートカットキーひとつですべてのMacアプリケーションからChatGPTのパワーにアクセス。
 * [Pie Menu](https://www.pie-menu.com) – アクティブなアプリに合わせてカスタマイズされたラジアルメニューでツールを操作。
 * [Perplexity](https://www.perplexity.ai/) - AIによる検索と発見。

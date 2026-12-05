@@ -1909,6 +1909,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OpenGestures](https://github.com/01wil/OpenGestures) - Open-source trackpad gestures mapped to window, app, shortcut, and script actions. [![][OSS]](https://github.com/01wil/OpenGestures) ![][FREE]
 * [OpenIn](https://loshadki.app/openin4/) - Take control of installed apps on your Mac [![][APP]](https://apps.apple.com/us/app/openin-4-advanced-link-handler/id1643649331?platform=mac)
 * [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) - Open-source Razer Synapse alternative for the Naga V2 HyperSpeed that remaps the side buttons and sets DPI and polling rate. [![][OSS]](https://github.com/Zer0codestuff/OpenNaga) ![][FREE]
+* [Oralo](https://oralo.fun) - Open-source AI teleprompter that follows your voice on-device, with a floating prompt window near the camera for presentations and recordings. [![][OSS]](https://github.com/CH563/oralo) ![][FREE] ![][NAT]
 * [PaletteBrain](https://palettebrain.com) - Access the power of ChatGPT across all your Mac applications with the press of a shortcut.
 * [Pie Menu](https://www.pie-menu.com) – Control your tools with a radial menu customized for your active app.
 * [Perplexity](https://www.perplexity.ai/) - Search and discovery with AI.

@@ -1788,6 +1788,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [OpenClip](https://getopenclip.app) - Barra de ação flutuante leve para macOS que transforma o texto selecionado em ações instantâneas. [![][OSS]](https://github.com/ganeshmshetty/openclip) ![][FREE]
 * [OpenIn](https://loshadki.app/openin4/) - Assuma o controle dos apps instalados no seu Mac [![][APP]](https://apps.apple.com/us/app/openin-4-advanced-link-handler/id1643649331?platform=mac)
 * [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) - Alternativa de código aberto ao Razer Synapse para o Naga V2 HyperSpeed que remapeia os botões laterais e define o DPI e a taxa de polling. [![][OSS]](https://github.com/Zer0codestuff/OpenNaga) ![][FREE]
+* [Oralo](https://oralo.fun) - Teleprompter de IA de código aberto que acompanha a sua voz no dispositivo, com uma janela flutuante perto da câmera para apresentações e gravações. [![][OSS]](https://github.com/CH563/oralo) ![][FREE] ![][NAT]
 * [PaletteBrain](https://palettebrain.com) - Acesse o poder do ChatGPT em todos os seus aplicativos Mac com o pressionar de um atalho.
 * [Pie Menu](https://www.pie-menu.com) – Controle suas ferramentas com um menu radial personalizado para o aplicativo ativo.
 * [Perplexity](https://www.perplexity.ai/) - Busca e descoberta com IA.
