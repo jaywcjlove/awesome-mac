@@ -1423,6 +1423,7 @@ Awesome Mac
 * [Vulert](https://vulert.com) - 用于监控开源依赖漏洞的服务。
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - 用于保护 USB 端口免受未授权访问的工具。 [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - 用于查看文件代码签名信息的 Finder 扩展。 ![][FREE]
+* [Wiretap](https://github.com/aixisstudio/Wiretap) - 开源网络监控与应用防火墙，将出站流量与用户在场状态关联，支持流量 DNA 漂移检测与离线 GeoIP。 [![][OSS]](https://github.com/aixisstudio/Wiretap) ![][FREE]
 
 ## 科学上网
 
