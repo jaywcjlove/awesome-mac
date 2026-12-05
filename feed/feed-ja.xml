@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:24:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:46:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MyXterm</title>
+      <link>https://myxterm.org</link>
+      <guid isPermaLink="false">2c4024de4204cf0f77417681ea18f2344cb1a8a6:MyXterm</guid>
+      <pubDate>Sat, 05 Dec 2026 11:46:21 GMT</pubDate>
+      <category>ターミナルアプリ</category>
+      <description>Category: ターミナルアプリ
+App: MyXterm
+Description: タブ式の SSH・Telnet・シリアルターミナル、SFTP パネル、トンネル、内蔵の RDP・VNC タブを備えたオープンソースの SSH クライアント兼接続マネージャー。
+Website: https://myxterm.org
+Open Source: https://github.com/adramelech/MyXterm
+Commit: Add MyXterm to Terminal Apps (#5474)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
+      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: MyXterm<br/>Description: タブ式の SSH・Telnet・シリアルターミナル、SFTP パネル、トンネル、内蔵の RDP・VNC タブを備えたオープンソースの SSH クライアント兼接続マネージャー。<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
+    </item>
     <item>
       <title>Explorer for Mac</title>
       <link>https://github.com/vp-k/explorer-for-mac</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/sssflow/switchstation-rail-mac
 Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: SwitchStation Rail<br/>Description: Claude Code、Codex、Antigravity のどのセッションが入力を待っているかをメニューバーに表示し、ワンクリックでそのウィンドウを前面に出せるオープンソースツール。<br/>Website: https://switchstation.sssflow.com/rail<br/>Open Source: https://github.com/sssflow/switchstation-rail-mac<br/>Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c]]></content:encoded>
-    </item>
-    <item>
-      <title>GDrive Backup Tiger</title>
-      <link>https://github.com/AlexanderSmyslowski/gdrive-tiger-backup</link>
-      <guid isPermaLink="false">d5bca8b033f08a4fc924a5430369c18860a85cd1:GDrive Backup Tiger</guid>
-      <pubDate>Tue, 01 Dec 2026 05:06:22 GMT</pubDate>
-      <category>クラウドストレージ</category>
-      <description>Category: クラウドストレージ
-App: GDrive Backup Tiger
-Description: Google Drive を外付けディスクや SMB NAS へスケジュール・読み取り専用・バージョン履歴付きでバックアップするアプリ。復元検証と Mac OS X 10.4 Tiger 風の外観切替に対応。
-Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup
-Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1</description>
-      <content:encoded><![CDATA[Category: クラウドストレージ<br/>App: GDrive Backup Tiger<br/>Description: Google Drive を外付けディスクや SMB NAS へスケジュール・読み取り専用・バージョン履歴付きでバックアップするアプリ。復元検証と Mac OS X 10.4 Tiger 風の外観切替に対応。<br/>Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup<br/>Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1]]></content:encoded>
     </item>
   </channel>
 </rss>

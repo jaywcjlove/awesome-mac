@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:24:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:46:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MyXterm</title>
+      <link>https://myxterm.org</link>
+      <guid isPermaLink="false">2c4024de4204cf0f77417681ea18f2344cb1a8a6:MyXterm</guid>
+      <pubDate>Sat, 05 Dec 2026 11:46:21 GMT</pubDate>
+      <category>개발 도구 / 터미널 앱</category>
+      <description>Category: 개발 도구 / 터미널 앱
+App: MyXterm
+Description: 탭 방식의 SSH·Telnet·시리얼 터미널, SFTP 패널, 터널, 내장 RDP·VNC 탭을 갖춘 오픈 소스 SSH 클라이언트 겸 연결 관리자.
+Website: https://myxterm.org
+Open Source: https://github.com/adramelech/MyXterm
+Commit: Add MyXterm to Terminal Apps (#5474)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 터미널 앱<br/>App: MyXterm<br/>Description: 탭 방식의 SSH·Telnet·시리얼 터미널, SFTP 패널, 터널, 내장 RDP·VNC 탭을 갖춘 오픈 소스 SSH 클라이언트 겸 연결 관리자.<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
+    </item>
     <item>
       <title>Explorer for Mac</title>
       <link>https://github.com/vp-k/explorer-for-mac</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/sssflow/switchstation-rail-mac
 Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: SwitchStation Rail<br/>Description: Claude Code, Codex, Antigravity 중 어떤 세션이 입력을 기다리는지 메뉴 막대에 보여주고 한 번의 클릭으로 해당 창을 앞으로 가져오는 오픈 소스 도구.<br/>Website: https://switchstation.sssflow.com/rail<br/>Open Source: https://github.com/sssflow/switchstation-rail-mac<br/>Commit: Add SwitchStation Rail to Menu Bar Tools (#5307)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/83f2fdb4551941c24573b20a65e9f870056cc18c]]></content:encoded>
-    </item>
-    <item>
-      <title>GDrive Backup Tiger</title>
-      <link>https://github.com/AlexanderSmyslowski/gdrive-tiger-backup</link>
-      <guid isPermaLink="false">d5bca8b033f08a4fc924a5430369c18860a85cd1:GDrive Backup Tiger</guid>
-      <pubDate>Tue, 01 Dec 2026 05:06:22 GMT</pubDate>
-      <category>클라우드 스토리지</category>
-      <description>Category: 클라우드 스토리지
-App: GDrive Backup Tiger
-Description: Google Drive를 외장 디스크나 SMB NAS에 예약·읽기 전용·버전 기록과 함께 백업하는 앱으로, 복원 무결성 검증과 전환 가능한 Mac OS X 10.4 Tiger 테마를 지원합니다.
-Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup
-Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1</description>
-      <content:encoded><![CDATA[Category: 클라우드 스토리지<br/>App: GDrive Backup Tiger<br/>Description: Google Drive를 외장 디스크나 SMB NAS에 예약·읽기 전용·버전 기록과 함께 백업하는 앱으로, 복원 무결성 검증과 전환 가능한 Mac OS X 10.4 Tiger 테마를 지원합니다.<br/>Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup<br/>Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1]]></content:encoded>
     </item>
   </channel>
 </rss>
