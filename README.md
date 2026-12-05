@@ -2182,6 +2182,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - GameStream client for PCs (Windows, Mac, Linux, and Steam Link). [![][OSS]](https://github.com/moonlight-stream/moonlight-qt) ![][FREE]
 * [Parsec](https://parsec.app) - Low-latency remote desktop and game streaming tool.
 * [paneshare](https://nexobe.github.io/paneshare/) - Share individual macOS windows between Macs as native windows. [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
+* [Pulse and Echo](https://github.com/wahammi4-cmd/pulse-echo) - Control a Windows PC with an NVIDIA GPU from a Mac on the same network and copy files between Finder and File Explorer. [![][OSS]](https://github.com/wahammi4-cmd/pulse-echo) ![][FREE]
 * [RealVNC](https://www.realvnc.com) - The original and best software for remote access across desktop and mobile.
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - Remote connection manager for multiple protocols. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - Yet another remote desktop software. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
