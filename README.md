@@ -590,6 +590,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [James](https://github.com/james-proxy/james) - Open-source proxy tool for checking and mapping requests with http as well as https. [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - Network monitor with a world map for visualizing network connections.
 * [mitmproxy](https://mitmproxy.org/) - Interactive intercepting HTTP proxy for penetration testers and software developers. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
+* [Netutilus](https://netutilus.com/) - Native network toolkit with ping, traceroute, MTR, DNS lookup, port scan, speed test, LAN scanner, Wi-Fi analyzer and uptime monitor. [![][APP]](https://apps.apple.com/app/id6758589382?platform=mac)
 * [Proxie](https://proxie.app) - HTTP debugging proxy.
 * [Proxyman](https://proxyman.app) - Modern and intuitive HTTP debugging proxy for macOS. ![][FREE]
 * [Rockxy](https://rockxy.io) - Open-source HTTP(S) debugging proxy for intercepting, inspecting, modifying, and replaying requests. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]

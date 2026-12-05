@@ -381,6 +381,7 @@ Awesome Mac
 * [Charles](https://www.charlesproxy.com/) - 一个代理工具，允许你查看所有的 HTTP 和 HTTPS 流量。
 * [James](https://github.com/james-proxy/james) - 用于 https 和 http 进行查询映射请求。 [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [mitmproxy](https://mitmproxy.org/) - 一款支持 HTTP(S) 的中间人代理工具，可在终端下运行，可用于抓包 [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
+* [Netutilus](https://netutilus.com/) - 原生 macOS 网络工具箱，集成 ping、traceroute、MTR、DNS 查询、端口扫描、网速测试、局域网扫描、Wi-Fi 分析和可用性监控。 [![][APP]](https://apps.apple.com/app/id6758589382?platform=mac)
 * [Paw](https://luckymarmot.com/paw) - 先进的 HTTP 客户端。
 * [Proxie](https://proxieapp.com/) - HTTP 调试客户端。 [![][APP]](https://apps.apple.com/cn/app/cellist/id897814548?platform=mac)
 * [Proxyman](https://proxyman.app) - 适用于 macOS 的现代直观 HTTP 调试代理. ![][FREE]

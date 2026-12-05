@@ -591,6 +591,7 @@ Awesome Mac
 * [James](https://github.com/james-proxy/james) - httpおよびhttpsでリクエストの確認とマッピングを行うオープンソースのプロキシツール。 [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - ネットワーク接続を世界地図で可視化するネットワークモニター。
 * [mitmproxy](https://mitmproxy.org/) - ペネトレーションテスターとソフトウェア開発者向けの対話型HTTPインターセプトプロキシ。 [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
+* [Netutilus](https://netutilus.com/) - ping、traceroute、MTR、DNSルックアップ、ポートスキャン、速度テスト、LANスキャナー、Wi-Fiアナライザー、稼働監視をまとめたネイティブのネットワークツールキット。 [![][APP]](https://apps.apple.com/app/id6758589382?platform=mac)
 * [Proxie](https://proxie.app) - HTTPデバッグプロキシ。
 * [Proxyman](https://proxyman.app) - macOS向けのモダンで直感的なHTTPデバッグプロキシ。 ![][FREE]
 * [Rockxy](https://rockxy.io) - リクエストの傍受、確認、変更、再送に対応したオープンソースのHTTP(S)デバッグプロキシ。 [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
