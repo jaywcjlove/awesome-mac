@@ -1436,6 +1436,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Bento](https://takeitapart.app/) - Learn how software works: ask anything and get a lesson whose code runs, or paste a GitHub repo to see the whole app as one picture in plain words. [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - Study helper in the notch that explains what is on your screen out loud while drawing on it. [![][OSS]](https://github.com/projects-hacks/buddy)
+* [Chronarium](https://chronarium.app/?utm_source=awesome-mac) - History timeline app that puts places, people and themes in parallel lanes on one shared timeline, so events from the same time line up.
 * [Leafy](https://leafyapp.uk/) - Look up any word on screen with ⌥A, including in PDFs and images, and save it to a searchable local library. ![][FREE]
 * [Wokabulary](https://wokabulary.com/) - Collect, practice, and organize your individual foreign language vocabulary. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
