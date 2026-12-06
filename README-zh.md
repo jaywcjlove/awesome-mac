@@ -459,6 +459,7 @@ Awesome Mac
 * [Redis Insight](https://redis.io/insight/) - Redis 官方推出的数据浏览、调试与可视化工具。 ![][FREE]
 * [RedisClient](https://github.com/UUGU/redis-client-app) - 漂亮跨平台的Redis管理软件。[![][OSS] ![][FREE]](https://github.com/UUGU/redis-client-app)
 * [RedisDesktopManager](https://redisdesktop.com/) - Redis 跨平台的 GUI 管理工具。[![][OSS]](https://github.com/uglide/RedisDesktopManager) ![][FREE]
+* [Sive Desktop](https://sive.antv.vision/) - AntV 开源的 AI 数据分析桌面工作台，支持多数据源接入、自然语言查询和图表可视化（适用于 Apple Silicon）。 [![][OSS]](https://github.com/antvis/Sive) ![][FREE]
 * [SQLPro Studio](http://www.sqlprostudio.com/) - 支持 SQL Server, Postgres, Oracle 以及 MySQL 等主流的数据库可视化管理工具.
 * [SQLight](https://aurvan.com/sqlight/) - 一个 SQLite 数据库管理器工具，非常好用。 ![][FREE]
 * [TablePlus](https://tableplus.io) - 支持 PostgreSQL，MySQL，RedShift，MariaDB... 各种数据库的高颜值客户端。 [![][OSS]](https://github.com/TablePlus/TablePlus) ![][FREE]
