@@ -1484,6 +1484,7 @@ Awesome Mac
 * [CalmMouse](https://calmmouse.malikzhang.com/) - 让妙控鼠标在你点击时不再滚动页面。 [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [CheatSheet](https://www.mediaatelier.com/CheatSheet/) - CheatSheet 是一款 Mac 上的非常实用的快捷键快速提醒工具。 ![][FREE]
 * [Cadran](https://cadranapp.com) - 在Mac桌面壁纸和屏幕保护程序上显示22种可自定义的时钟表盘。
+* [ChillDesk](https://chilldesk.app) - 在桌面图标后面呈现一座会动的手绘冬日村庄，可以拎起村民，雪花会落在打开的窗口上。
 * [Deskflow](https://github.com/deskflow/deskflow) - Deskflow 让你在 Windows、macOS 和 Linux 上共享一套鼠标和键盘控制多台电脑。[![][OSS]](https://github.com/deskflow/deskflow) ![][FREE]
 * [Crisp](https://didriksg.github.io/Crisp/) - 在菜单栏管理外接显示器：HiDPI 缩放、DDC 亮度、颜色和预设。 [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - 直接控制外接显示器的亮度、对比度和输入源。
