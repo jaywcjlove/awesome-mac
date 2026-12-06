@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:17:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:40:20 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tokenfield</title>
+      <link>https://github.com/Lysandrazyq/tokenfield</link>
+      <guid isPermaLink="false">11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e:Tokenfield</guid>
+      <pubDate>Sun, 06 Dec 2026 15:40:20 GMT</pubDate>
+      <category>개발 도구 / 개발자 유틸리티</category>
+      <description>Category: 개발 도구 / 개발자 유틸리티
+App: Tokenfield
+Description: Claude Code, Codex, Gemini CLI, Cursor, Antigravity의 실시간 진행 상태와 5시간/7일 할당량을 로컬에서 모니터링하고 GitHub 프로필용 SVG 사용량 카드를 생성하는 오픈 소스 네이티브 메뉴 막대 앱.
+Open Source: https://github.com/Lysandrazyq/tokenfield
+Commit: Add Tokenfield to Developer Utilities (#5538)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: Tokenfield<br/>Description: Claude Code, Codex, Gemini CLI, Cursor, Antigravity의 실시간 진행 상태와 5시간/7일 할당량을 로컬에서 모니터링하고 GitHub 프로필용 SVG 사용량 카드를 생성하는 오픈 소스 네이티브 메뉴 막대 앱.<br/>Open Source: https://github.com/Lysandrazyq/tokenfield<br/>Commit: Add Tokenfield to Developer Utilities (#5538)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e]]></content:encoded>
+    </item>
     <item>
       <title>PastePlus</title>
       <link>https://pasteplus.akang.store/en</link>
@@ -721,22 +735,6 @@ Open Source: https://github.com/cemozbeyy/c2d-terminal
 Commit: Add C2D Terminal to Terminal Apps (#5372)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731</description>
       <content:encoded><![CDATA[Category: 개발 도구 / 터미널 앱<br/>App: C2D Terminal<br/>Description: Claude Code를 실제 터미널에서 실행하고 에디터, 파일 탐색기, Git 패널을 나란히 쓰는 네이티브 macOS 워크스페이스.<br/>Website: https://c2dterminal.com<br/>Open Source: https://github.com/cemozbeyy/c2d-terminal<br/>Commit: Add C2D Terminal to Terminal Apps (#5372)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731]]></content:encoded>
-    </item>
-    <item>
-      <title>EasyAlias</title>
-      <link>https://easyalias.org</link>
-      <guid isPermaLink="false">4720ea7643960b6caead52cc543abc71b684b2d0:EasyAlias</guid>
-      <pubDate>Thu, 03 Dec 2026 04:14:50 GMT</pubDate>
-      <category>개발 도구 / 개발자 유틸리티</category>
-      <description>Category: 개발 도구 / 개발자 유틸리티
-App: EasyAlias
-Description: 예약 실행과 전역 단축키를 지원하는 셸 별칭 및 다단계 터미널 자동화 관리용 오픈소스 도구.
-Website: https://easyalias.org
-Open Source: https://github.com/hannesgnann-hub/easyalias
-App Store: https://apps.apple.com/app/easyalias/id6794944241
-Commit: Add EasyAlias to Developer Utilities (#5379)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4720ea7643960b6caead52cc543abc71b684b2d0</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: EasyAlias<br/>Description: 예약 실행과 전역 단축키를 지원하는 셸 별칭 및 다단계 터미널 자동화 관리용 오픈소스 도구.<br/>Website: https://easyalias.org<br/>Open Source: https://github.com/hannesgnann-hub/easyalias<br/>App Store: https://apps.apple.com/app/easyalias/id6794944241<br/>Commit: Add EasyAlias to Developer Utilities (#5379)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4720ea7643960b6caead52cc543abc71b684b2d0]]></content:encoded>
     </item>
   </channel>
 </rss>
