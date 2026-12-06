@@ -1000,6 +1000,7 @@ Awesome Mac
 * [Stremio](https://www.stremio.com/) - 用于电影、剧集、直播频道和流媒体源的媒体中心。 ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - 支持音频转换和标签编辑的音乐资料库管理工具。 [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
 * [Tuneful](https://www.tuneful.dev) - 用于从菜单栏或迷你播放器控制 Spotify 和 Apple Music 的工具。 [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
+* [Velour](https://getvelour.app) - 跟随 Spotify 和 Apple Music 的音乐可视化工具，用专辑颜色点亮屏幕边缘，并提供逐字同步歌词、桌面播放器和音乐视频壁纸。
 * [Stringed 2](http://stringed.buenosapps.com/) - 音频编辑处理工具。 [![][APP]](https://apps.apple.com/cn/app/stringed/id698710517?platform=mac)
 * [Synfig Studio](http://synfig.org) - 工业级、强大的 2D 矢量动画制作软件。[![][OSS]](https://github.com/synfig/synfig) ![][FREE]
 * [TetherCam](https://tethercam.app/) - 通过 USB 将 iPhone 用作 Mac 的纯视频摄像头，或使用 OBS 插件接收视频和手机麦克风音频。 [![][OSS]](https://github.com/Kanevry/tethercam) ![][FREE]
