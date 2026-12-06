@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:29:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:36:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Laylakqor</title>
+      <link>https://github.com/Abbos29/laylakqor</link>
+      <guid isPermaLink="false">460ef99d64735e56d96039df384cd8325f963d84:Laylakqor</guid>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Laylakqor
+Description: 让雪落在窗口上并可跟随真实天气，屏幕底部的积雪可作为专注计时器，还有鼠标划过会叮当作响的新年彩灯和雪人。
+Open Source: https://github.com/Abbos29/laylakqor
+Commit: Add Laylakqor to Menu Bar Tools (#5540)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/460ef99d64735e56d96039df384cd8325f963d84</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Laylakqor<br/>Description: 让雪落在窗口上并可跟随真实天气，屏幕底部的积雪可作为专注计时器，还有鼠标划过会叮当作响的新年彩灯和雪人。<br/>Open Source: https://github.com/Abbos29/laylakqor<br/>Commit: Add Laylakqor to Menu Bar Tools (#5540)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/460ef99d64735e56d96039df384cd8325f963d84]]></content:encoded>
+    </item>
     <item>
       <title>Bamboo Files</title>
       <link>https://github.com/TursiThePanda/bamboo-files</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/Yvsleyen00941/Veil
 Commit: Add Veil to Productivity (#5376)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: Veil<br/>Description: 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。<br/>Website: https://yorben.me/veil/<br/>Open Source: https://github.com/Yvsleyen00941/Veil<br/>Commit: Add Veil to Productivity (#5376)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112]]></content:encoded>
-    </item>
-    <item>
-      <title>Cublet</title>
-      <link>https://cublet.cc/zh/</link>
-      <guid isPermaLink="false">f620203a06178342f4234ac8c6b68390d6a84855:Cublet</guid>
-      <pubDate>Thu, 03 Dec 2026 03:03:11 GMT</pubDate>
-      <category>其它实用工具 / 清理卸载</category>
-      <description>Category: 其它实用工具 / 清理卸载
-App: Cublet
-Description: 开源 macOS 磁盘空间分析工具，支持矩形树图、跨扫描增长对比（Growth）与本机 stdio MCP 安全清理（可授权回收 Rust/Go 构建缓存）。
-Website: https://cublet.cc/zh/
-Open Source: https://github.com/Undertone0809/Cublet
-Commit: Add Cublet to Cleanup and Uninstall (#5375)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f620203a06178342f4234ac8c6b68390d6a84855</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 清理卸载<br/>App: Cublet<br/>Description: 开源 macOS 磁盘空间分析工具，支持矩形树图、跨扫描增长对比（Growth）与本机 stdio MCP 安全清理（可授权回收 Rust/Go 构建缓存）。<br/>Website: https://cublet.cc/zh/<br/>Open Source: https://github.com/Undertone0809/Cublet<br/>Commit: Add Cublet to Cleanup and Uninstall (#5375)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f620203a06178342f4234ac8c6b68390d6a84855]]></content:encoded>
     </item>
   </channel>
 </rss>
