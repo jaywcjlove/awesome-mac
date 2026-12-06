@@ -1362,6 +1362,7 @@ Awesome Mac
 * [muxbar](https://github.com/1989v/muxbar) - 메뉴 바에서 tmux 세션을 나열·연결·종료하고 실시간 미리보기를 제공하는 도구로, 뚜껑을 닫은 채로 작업하는 모드도 지원합니다. [![][OSS]](https://github.com/1989v/muxbar) ![][FREE]
 * [mysa](https://github.com/alishansnsn/mysa) - 빠른 호흡 휴식을 위한 macOS 메뉴 바 앱으로, 프로스트 화면 오버레이와 손글씨 명언을 제공합니다. [![][OSS]](https://github.com/alishansnsn/mysa) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - CPU, 메모리, 온도, 팬, 네트워크, 디스크, 전력, 배터리 상태를 실시간으로 보여주는 메뉴 막대 시스템 모니터. [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
+* [PushArrange](https://dotcomjack.com/pusharrange?ref=awesome-mac) - 포인터를 모니터 쪽으로 밀면 두 디스플레이의 배치가 그에 맞게 바뀌고 포인터도 넘어가는 메뉴 막대 앱. 설정이 필요 없습니다. ![][FREE] ![][NAT]
 * [Thaw](https://github.com/stonerl/Thaw) - 메뉴 바 항목을 숨기고 표시하는 강력한 메뉴 바 관리 도구. [![][OSS]](https://github.com/stonerl/Thaw)
 * [Tactile](https://tactile.masn.studio/) - 클릭 가능한 요소 위에 커서를 올리면 트랙패드 촉각 피드백을 주고, 선택형 시각 보조 표시도 제공합니다. [![][OSS]](https://github.com/Mason363/Tactile) ![][FREE]
 * [Tarn](https://github.com/jakeantelis/Tarn) - 집중 작업 라운드와 느린 호흡을 위한 차분한 메뉴 막대 앱으로, 환경음은 선택 사항입니다. [![][OSS]](https://github.com/jakeantelis/Tarn) ![][FREE]
