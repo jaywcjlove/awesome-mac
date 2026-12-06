@@ -508,6 +508,7 @@ Awesome Mac
 * [tapflow](https://tapflow.dev) - 팀이 이미 가진 Mac에서 iOS 시뮬레이터와 Android 에뮬레이터를 브라우저로 테스트하는 셀프 호스팅 도구. [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - XCTest 테스트를 Swift Testing으로 변환하는 도구.
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - 로컬 포워딩, 원격 포워딩 및 동적 SOCKS5 프록시를 지원하는 최신 SSH 터널 및 포트 포워딩 관리 도구. [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
+* [VerdictUI](https://vohux.com/verdictui) - SwiftUI, AppKit, 실행 중인 macOS 앱 및 헤드리스 Chrome 웹 세션을 위한 결정론적 UI 검증 엔진 및 21개 도구의 MCP 서버.
 * [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) - 여러 Xcode 버전 설치 및 전환. [![][OSS] ![][FREE]](https://github.com/RobotsAndPencils/XcodesApp)
 * [zeplin](https://www.zeplin.io/) - 디자이너와 개발자 협업 도구. ![][FREE]
 
