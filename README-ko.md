@@ -715,6 +715,7 @@ Awesome Mac
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 스타일 스크린샷 도구. ⌘C로 클립보드에 바로 복사, 캡처 후 작업 자동 실행, 마지막 영역 다시 캡처, 스크롤 캡처 지원. [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - 테이퍼드 화살표, 블러, 모자이크를 지원하며 완전히 오프라인으로 동작하는 Skitch 스타일 스크린샷 주석 도구. [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
 * [SnapApp](https://snapapp.im/) - Windows 캡처 도구처럼 쓰는 무료 화면 캡처 도구로, 캡처한 이미지를 바로 편집기에서 화살표, 도형, 텍스트, 형광펜으로 표시할 수 있습니다(흐림, 가리기, OCR은 Pro). [![App Store][app-store Icon]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![Native App][Native Icon]
+* [SnapDraw](https://snapdraw.ashsoft.us/?utm_source=awesome-mac) - 화면 일부를 맨 위에 고정해 그 위에 그리고, 이미지나 파일 경로로 복사해 코딩 에이전트에 넘기는 도구(7일 체험 후 유료).
 * [Snappy](https://beqaabu.github.io/Snappy/) - 선택 영역 조정, 창 및 전체 화면 캡처, 주석, 블러, 텍스트 복사를 지원하는 Ubuntu 스타일 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/beqaabu/Snappy) ![][FREE]
 * [Snapzy](https://snapzy.app/) - 스크린샷, 화면 녹화, 주석, 동영상 편집을 지원하는 무료 오픈 소스 네이티브 macOS 앱입니다. [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
 * [Snipaste](https://www.snipaste.com) - 단순하지만 강력한 캡처 도구. ![][FREE]
