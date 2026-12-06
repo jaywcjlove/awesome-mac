@@ -994,6 +994,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Enconvo](https://www.enconvo.com/) - AI agent that understands your screen and completes tasks across apps.
 * [Even](https://even.dev) - Desktop workspace that runs Claude Code, Codex, opencode and Grok in real terminal panes, each in its own git worktree, with a built-in browser agents drive over MCP. ![][FREE]
 * [Fazm](https://fazm.ai) - Open-source voice-controlled AI agent for apps, files, and workflows. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
+* [Features](https://getfeatures.app/?c=directory-awesome-mac) - Workspace that runs Claude Code, Codex and OpenCode with your own accounts: a lead agent per feature plans the work and starts a track in each repository it touches, each in its own Git worktree. ![][FREE] ![][NAT]
 * [Flock](https://github.com/Divagation/flock) - Terminal multiplexer for running multiple Claude Code and shell sessions in one workspace. [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - AI assistant that works across apps with model and context integration.
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - Native menu bar app that turns Force Click into an instant AI lookup popover backed by any local AI CLI such as Claude Code, Codex, Ollama, Gemini CLI, or custom scripts. [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]
