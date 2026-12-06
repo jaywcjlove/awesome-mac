@@ -1020,6 +1020,7 @@ Awesome Mac
 * [ieaseMusic](https://github.com/trazyn/ieaseMusic) - 网易云音乐第三方播放器 [![][OSS]](https://github.com/Binaryify/NeteaseCloudMusicApi) ![][FREE]
 * [Musicer](https://apps.apple.com/cn/app/musicer/6745227444?platform=mac) - 复古本地音乐播放器，支持多种格式，支持 AI 控制。
 * [Fmusic](https://github.com/wandercn/fmusic) - macOS 音乐播放器，支持多格式播放与歌词显示。
+* [Gophony](https://chengaoshen.github.io/gophony/) - 支持同步歌词、桌面歌词和十段均衡器的开源 YouTube Music 客户端，适用于 macOS、Windows 和 Linux。 [![][OSS]](https://github.com/ChengAoShen/gophony) ![][FREE]
 * [music-you](https://github.com/GuMengYu/music-you) - 一个美观简约的 Material Design 3风格的网易云音乐播放器  [![][OSS]](https://github.com/GuMengYu/music-you) ![][FREE]
 * [MySpotify](https://margbug01.github.io/MySpotify/) - 基于 Go（MyGo）原生界面的轻量非官方 Spotify 桌面客户端，支持桌面悬浮歌词、歌词翻译、MV、视频播客与刘海播放器。 [![][OSS]](https://github.com/margbug01/MySpotify) ![][FREE] ![][NAT]
 * [QQ 音乐](https://y.qq.com/download/index.html) ![][FREE]
