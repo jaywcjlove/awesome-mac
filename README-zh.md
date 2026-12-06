@@ -407,6 +407,7 @@ Awesome Mac
 * [GitUp](http://gitup.co/) - 一个简单功能强大的 Git 客户端。[![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
 * [GitKraken](https://www.gitkraken.com/) - 最流行的图形用户界面的 git 管理工具。
 * [GitOS](https://gitos.angelsaikia.com/) - 为每个仓库自动选择正确 GitHub 账号的 Git 客户端。[![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
+* [Heres](https://github.com/trenchrun/heres) - 为配合 AI 编程代理工作而设计的轻量 Git 客户端，提供 worktree 概览、代理笔记和差异评审。 [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [Hub](https://hub.github.com/) - 将 GitHub 接口和 Git 命令进行包装。[![][OSS]](https://github.com/github/hub) ![][FREE]
 * [OhMyStar](https://ohmystarapp.com/) - 最好的组织 GitHub Star 的软件。![][FREE] [![][APP]](https://apps.apple.com/cn/app/ohmystar/id1218642292?platform=mac)
 * [PullBull](https://github.com/rustycamper/pullbull) - 在菜单栏中查看 GitHub 拉取请求、议题和 Projects 看板。 [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
