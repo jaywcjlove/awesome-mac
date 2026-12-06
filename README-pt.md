@@ -1937,6 +1937,8 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Actions](https://sindresorhus.com/actions) - Oferece muitas ações úteis para o app Atalhos. ![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
 * [AI Actions](https://sindresorhus.com/ai-actions) - Ações de IA para o app Atalhos. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465250302)
+* [BrightKeys](https://monolabapps.gumroad.com/l/brightkeys) - Restaura o ajuste nativo de brilho da retroiluminação do teclado nas teclas F5 e F6 de MacBooks com Apple Silicon via remapeamento HID do macOS. [![][OSS]](https://github.com/alaska14/brightkeys) ![][FREE] ![][NAT]
+* [CleanKeys](https://monolabapps.gumroad.com/l/cleankeys) - Utilitário totalmente headless que silencia os pop-ups de volume e brilho, com suporte a monitores externos DDC/CI e escurecimento no Sidecar. [![][OSS]](https://github.com/alaska14/cleankeys) ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - Gerencie monitores externos pela barra de menus: escala HiDPI, brilho via DDC, cor e predefinições. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - Controle o brilho, o contraste e a fonte de entrada de monitores externos.
 * [Dimly](https://feuerbacher.me/projects/dimly) - Controle o brilho de configurações mistas de monitores em um único app na barra de menus. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]

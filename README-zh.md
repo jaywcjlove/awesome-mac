@@ -1491,6 +1491,8 @@ Awesome Mac
 * [CheatSheet](https://www.mediaatelier.com/CheatSheet/) - CheatSheet 是一款 Mac 上的非常实用的快捷键快速提醒工具。 ![][FREE]
 * [Cadran](https://cadranapp.com) - 在Mac桌面壁纸和屏幕保护程序上显示22种可自定义的时钟表盘。
 * [Deskflow](https://github.com/deskflow/deskflow) - Deskflow 让你在 Windows、macOS 和 Linux 上共享一套鼠标和键盘控制多台电脑。[![][OSS]](https://github.com/deskflow/deskflow) ![][FREE]
+* [BrightKeys](https://monolabapps.gumroad.com/l/brightkeys) - 借助 macOS 原生 HID 重映射，为 Apple Silicon MacBook 的 F5 和 F6 键恢复键盘背光调暗与调亮功能。 [![][OSS]](https://github.com/alaska14/brightkeys) ![][FREE] ![][NAT]
+* [CleanKeys](https://monolabapps.gumroad.com/l/cleankeys) - 完全无界面的工具，可隐藏音量和亮度 HUD 弹窗，同时支持 DDC/CI 外接显示器与 Sidecar 调暗。 [![][OSS]](https://github.com/alaska14/cleankeys) ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - 在菜单栏管理外接显示器：HiDPI 缩放、DDC 亮度、颜色和预设。 [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - 直接控制外接显示器的亮度、对比度和输入源。
 * [Dimly](https://feuerbacher.me/projects/dimly) - 从一个菜单栏应用统一控制多显示器环境下的亮度。 [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]

@@ -2087,6 +2087,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Actions](https://sindresorhus.com/actions) - Provides many useful actions for the Shortcuts app. ![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
 * [AI Actions](https://sindresorhus.com/ai-actions) - AI actions for the Shortcuts app. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465250302)
+* [BrightKeys](https://monolabapps.gumroad.com/l/brightkeys) - Restores native keyboard backlight dimming and brightening to F5 and F6 on Apple Silicon MacBooks using macOS HID remapping. [![][OSS]](https://github.com/alaska14/brightkeys) ![][FREE] ![][NAT]
+* [CleanKeys](https://monolabapps.gumroad.com/l/cleankeys) - Fully headless utility that silences volume and brightness HUD popups while supporting DDC/CI external monitor and Sidecar dimming. [![][OSS]](https://github.com/alaska14/cleankeys) ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - Manage external displays from the menu bar: HiDPI scaling, DDC brightness, color, and presets. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - Control external display brightness, contrast, and input source.
 * [Dimly](https://feuerbacher.me/projects/dimly) - Control brightness across mixed monitor setups from one menu bar app. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]

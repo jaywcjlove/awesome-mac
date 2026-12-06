@@ -2065,6 +2065,8 @@ Awesome Mac
 
 * [Actions](https://sindresorhus.com/actions) - ショートカットアプリに多くの便利なアクションを提供。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
 * [AI Actions](https://sindresorhus.com/ai-actions) - ショートカットアプリ用のAIアクション。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/ai-actions-for-shortcuts/id6465250302)
+* [BrightKeys](https://monolabapps.gumroad.com/l/brightkeys) - macOS の HID リマップにより、Apple Silicon 搭載 MacBook で F5 と F6 キーの純正キーボードバックライトの調光を復元します。 [![][OSS]](https://github.com/alaska14/brightkeys) ![][FREE] ![][NAT]
+* [CleanKeys](https://monolabapps.gumroad.com/l/cleankeys) - 完全ヘッドレスのユーティリティで、音量と輝度の HUD ポップアップを非表示にしつつ、DDC/CI 対応の外部ディスプレイや Sidecar の調光にも対応します。 [![][OSS]](https://github.com/alaska14/cleankeys) ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - メニューバーから外部ディスプレイを管理：HiDPIスケーリング、DDC輝度、色、プリセット。 [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - 外部ディスプレイの輝度、コントラスト、入力ソースを調整するツール。
 * [Dimly](https://feuerbacher.me/projects/dimly) - 1つのメニューバーアプリから複数モニターの明るさをまとめて調整するツール。 [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
