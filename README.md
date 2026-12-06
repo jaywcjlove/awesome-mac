@@ -314,6 +314,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OneNote](https://www.onenote.com/) - Note-taking app by Microsoft. ![][FREE]
 * [OutlineEdit 3](https://outlineedit.com) - Fully-featured outline editor, for everyone who loves great structured notes.
 * [Pinto Notes](https://pintonotes.com/) - Open-source notes app that ChatGPT, Claude and other AI assistants can search and edit over MCP, with each AI edit highlighted and undoable. [![][OSS]](https://github.com/pinto-notes/pinto-notes) ![][FREE] ![][NAT]
+* [Remindly](https://www.remindly.com/) - Light, fast notes with reminders and a quick-capture panel for any app, synced with iPhone and iPad; Claude and ChatGPT can search and add notes over MCP. [![][APP]](https://apps.apple.com/app/id6826950120?platform=mac) ![][NAT]
 * [Revu](https://revu.cards/) - Local-first spaced repetition app with FSRS scheduling and Anki import. [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]
 * [Saber](https://saber.adil.hanney.org/) - Cross platform stylus and text notetaking app. Supports image and pdf imports, can sync. [![][APP]](https://apps.apple.com/us/app/saber/id1671523739?platform=mac) [![][OSS]](https://github.com/adil192/saber)
 * [SideNotes](https://www.apptorium.com/sidenotes) - Quick notes on the screen side with Markdown support.
