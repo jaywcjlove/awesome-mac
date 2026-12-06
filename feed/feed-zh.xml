@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:04:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:31:51 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Fannic</title>
+      <link>https://github.com/HanryYu/Fannic</link>
+      <guid isPermaLink="false">2a69cff7a56fe9779aabdad7cfdea9ef1856629b:Fannic</guid>
+      <pubDate>Sun, 06 Dec 2026 03:31:51 GMT</pubDate>
+      <category>其它实用工具 / 系统相关工具</category>
+      <description>Category: 其它实用工具 / 系统相关工具
+App: Fannic
+Description: 解决 Mac 高负载散热不可控问题的原生风扇控制工具：自定义温度-转速曲线、随温度变色的菜单栏控制面板、定时定速及防失控 XPC 辅助服务。
+Open Source: https://github.com/HanryYu/Fannic
+Commit: Add Fannic to System Tools (#5515)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: Fannic<br/>Description: 解决 Mac 高负载散热不可控问题的原生风扇控制工具：自定义温度-转速曲线、随温度变色的菜单栏控制面板、定时定速及防失控 XPC 辅助服务。<br/>Open Source: https://github.com/HanryYu/Fannic<br/>Commit: Add Fannic to System Tools (#5515)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b]]></content:encoded>
+    </item>
     <item>
       <title>Donut Browser</title>
       <link>https://donutbrowser.com/</link>
@@ -724,20 +738,6 @@ Open Source: https://github.com/0xTaoZ/onebrain-rooms
 Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 编辑器<br/>App: OneBrain Rooms<br/>Description: 开源、本地优先的多编程代理工作区（Claude Code、Codex、Gemini），沿用本机已有 CLI 订阅，支持跨模型互审、git 追踪的共享 Markdown 记忆与按代理增量读取。<br/>Open Source: https://github.com/0xTaoZ/onebrain-rooms<br/>Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691]]></content:encoded>
-    </item>
-    <item>
-      <title>SnapApp</title>
-      <link>https://snapapp.im/</link>
-      <guid isPermaLink="false">92c4118fa3db61c0b61955736efb291efb96ea87:SnapApp</guid>
-      <pubDate>Wed, 02 Dec 2026 16:11:58 GMT</pubDate>
-      <category>设计和产品 / 截图工具</category>
-      <description>Category: 设计和产品 / 截图工具
-App: SnapApp
-Description: 仿照 Windows 截图工具的免费截图工具，截图后直接在编辑器中添加箭头、形状、文字和高亮（模糊、遮盖和文字识别属于 Pro）。
-Website: https://snapapp.im/
-Commit: Add SnapApp to Screenshot Tools (#5365)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92c4118fa3db61c0b61955736efb291efb96ea87</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 截图工具<br/>App: SnapApp<br/>Description: 仿照 Windows 截图工具的免费截图工具，截图后直接在编辑器中添加箭头、形状、文字和高亮（模糊、遮盖和文字识别属于 Pro）。<br/>Website: https://snapapp.im/<br/>Commit: Add SnapApp to Screenshot Tools (#5365)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92c4118fa3db61c0b61955736efb291efb96ea87]]></content:encoded>
     </item>
   </channel>
 </rss>
