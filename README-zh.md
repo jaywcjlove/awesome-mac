@@ -1885,6 +1885,7 @@ Awesome Mac
 * [FixTim](https://github.com/Lakr233/FixTim) - 无须重启即可修复 macOS 上的所有运行时的 bug。[![][OSS] ![][FREE]](https://github.com/Lakr233/FixTim)
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/zh/) - 通过 macFUSE 和 NTFS-3G 挂载外接 NTFS 磁盘并读写文件。 [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]
 * [Fan Curve](https://github.com/8thlyr/fan-curve) - 适用于 Apple Silicon Mac 的开源风扇曲线控制器，根据 CPU 温度调节风扇转速。 [![][OSS]](https://github.com/8thlyr/fan-curve) ![][FREE] ![][NAT]
+* [Fannic](https://github.com/HanryYu/Fannic) - 解决 Mac 高负载散热不可控问题的原生风扇控制工具：自定义温度-转速曲线、随温度变色的菜单栏控制面板、定时定速及防失控 XPC 辅助服务。 [![][OSS]](https://github.com/HanryYu/Fannic) ![][FREE] ![][NAT]
 * [FanPilot](https://github.com/zyvren/FanPilot) - Apple Silicon Mac 的风扇控制与温度监控：菜单栏温度，手动、最大、自动加速规则或自定义曲线，带安全保护的辅助进程和命令行工具。 [![][OSS]](https://github.com/zyvren/FanPilot) ![][FREE] ![][NAT]
 * [FanShift](https://github.com/KrisWonka/FanShift) - 适用于 Apple Silicon Mac 的菜单栏风扇控制工具，用一个全局快捷键在自己设定的几条温度曲线之间切换。 [![][OSS]](https://github.com/KrisWonka/FanShift) ![][FREE] ![][NAT]
 * [FixStat](https://github.com/BurakFixLab/fixstat) - 面向 Mac 维修的菜单栏监控与诊断工具：按机型命名的传感器、电池电芯数据、SSD SMART（含 USB 外接硬盘）、内核崩溃记录和引导式硬件测试。 [![][OSS]](https://github.com/BurakFixLab/fixstat) ![][FREE] ![][NAT]
