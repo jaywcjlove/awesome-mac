@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:51:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:04:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Donut Browser</title>
+      <link>https://donutbrowser.com/</link>
+      <guid isPermaLink="false">6d75991245f3b7023b6a399859431d3cb4f3fd29:Donut Browser</guid>
+      <pubDate>Sun, 06 Dec 2026 03:04:55 GMT</pubDate>
+      <category>브라우저</category>
+      <description>Category: 브라우저
+App: Donut Browser
+Description: 프로필마다 고유한 핑거프린트, 쿠키, 프록시를 갖고 계정이나 텔레메트리 없이 동작하는 안티디텍트 브라우저.
+Website: https://donutbrowser.com/
+Open Source: https://github.com/donutbrowser/donutbrowser
+Commit: Add Donut Browser (#5511)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6d75991245f3b7023b6a399859431d3cb4f3fd29</description>
+      <content:encoded><![CDATA[Category: 브라우저<br/>App: Donut Browser<br/>Description: 프로필마다 고유한 핑거프린트, 쿠키, 프록시를 갖고 계정이나 텔레메트리 없이 동작하는 안티디텍트 브라우저.<br/>Website: https://donutbrowser.com/<br/>Open Source: https://github.com/donutbrowser/donutbrowser<br/>Commit: Add Donut Browser (#5511)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6d75991245f3b7023b6a399859431d3cb4f3fd29]]></content:encoded>
+    </item>
     <item>
       <title>Hue Configurator</title>
       <link>https://github.com/syky27/hue-configurator</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/OlixIgnacious/sectr
 Commit: Add Sectr to Cleanup and Uninstall (#5361)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7345daf5a65b38c5eb2f864b5d4e1166331d8b52</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 정리 및 제거<br/>App: Sectr<br/>Description: 클릭해 들어갈 수 있는 선버스트 지도, 주간 증가량 추적, 삭제 전에 검토하는 개발·AI 잔여 파일 정리 기능을 갖춘 소스 공개 디스크 공간 분석기.<br/>Website: https://sectr.one/<br/>Open Source: https://github.com/OlixIgnacious/sectr<br/>Commit: Add Sectr to Cleanup and Uninstall (#5361)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7345daf5a65b38c5eb2f864b5d4e1166331d8b52]]></content:encoded>
-    </item>
-    <item>
-      <title>CresoEdit</title>
-      <link>https://github.com/cresohq/cresoedit</link>
-      <guid isPermaLink="false">9f600f04ce1e8819a34ab71115f28e0d7f1dabe6:CresoEdit</guid>
-      <pubDate>Wed, 02 Dec 2026 08:19:21 GMT</pubDate>
-      <category>개발 도구 / IDE / 코드 편집기</category>
-      <description>Category: 개발 도구 / IDE / 코드 편집기
-App: CresoEdit
-Description: Rust로 만든 GPU 렌더링 기반 네이티브 코드 편집기로, Git, 터미널, 코딩 에이전트 채팅을 내장합니다.
-Open Source: https://github.com/cresohq/cresoedit
-Commit: Add CresoEdit (#5346)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / IDE / 코드 편집기<br/>App: CresoEdit<br/>Description: Rust로 만든 GPU 렌더링 기반 네이티브 코드 편집기로, Git, 터미널, 코딩 에이전트 채팅을 내장합니다.<br/>Open Source: https://github.com/cresohq/cresoedit<br/>Commit: Add CresoEdit (#5346)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6]]></content:encoded>
     </item>
   </channel>
 </rss>
