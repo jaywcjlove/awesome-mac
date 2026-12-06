@@ -208,6 +208,7 @@ Awesome Mac
 * [NeatEditor](https://github.com/NeatMacApps/NeatEditor) - 快速的 macOS 原生纯文本编辑器，专注无干扰写作。 [![][OSS]](https://github.com/NeatMacApps/NeatEditor) ![][FREE] ![][NAT]
 * [Nova](https://nova.app/) - 用于编写 Web 应用，长得漂亮的编辑器，Coda2 下一代编辑器。
 * [Cate](https://cate.cero-ai.com) - 基于无限缩放画布的开源 IDE，可将编辑器、终端、浏览器和 AI 代理面板自由分布在空间化工作区中。 [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
+* [Cocobox](https://cocobox.io/) - 并排运行 Claude Code、Codex、Gemini 等编程智能体的桌面应用，每个智能体使用独立的 git worktree，并提供审批与数据库防护。 ![][FREE]
 * [CodeEdit](https://www.codeedit.app/) - 专为Mac编写的原生编辑器，轻量化且利用Mac平台的特性。 [![][OSS]](https://github.com/CodeEditApp/CodeEdit) ![][FREE]
 * [Coincide](https://coincide.dev) - 开源的原生编程代理工作区（Claude Code、Codex、Cursor、Grok Build、OpenCode、Antigravity），同一个线程可以中途切换代理。 [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
 * [CotEditor](https://coteditor.com) - 轻量级的纯文本编辑器。 [![][OSS]](https://github.com/coteditor/CotEditor/) ![][FREE]
