@@ -1649,6 +1649,7 @@ Awesome Mac
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRP의 GUI 클라이언트. 클릭 한 번으로 로컬 서비스를 인터넷에 공개. [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
 * [Parsec](https://parsec.app/) - 저지연 원격 데스크톱 및 게임 스트리밍 도구.
 * [paneshare](https://nexobe.github.io/paneshare/) - 개별 macOS 창을 다른 Mac에서 네이티브 창으로 공유합니다. [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
+* [Remio Remote Desktop](https://remio.net) - Mac, iPhone, iPad, Android, Apple TV에서 Mac, Windows PC, Linux 컴퓨터를 내 화면 크기에 맞춰 제어하는 원격 데스크톱. ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6759306575?platform=mac)
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 여러 프로토콜을 한곳에서 관리하는 원격 접속 클라이언트. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - 오픈 소스 원격 데스크톱 솔루션. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/) - 원격 지원과 화면 공유를 위한 도구. ![][FREE]
