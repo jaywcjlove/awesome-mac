@@ -865,6 +865,7 @@ Awesome Mac
 * [OmegaStar](https://github.com/itsfutsy/OmegaStar) - 쓰던 Claude Code를 브라우저, 모델, 로그인 그대로 AI 직원 팀으로 바꿔 주는 앱. 직원마다 목표가 있고, 대화로 가르친 내용은 스킬로 남는다. [![][OSS]](https://github.com/itsfutsy/OmegaStar) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - AI 어시스턴트를 Apple 앱에 연결하는 MCP 서버.
 * [Papilot](https://papilot.ai) - 컴파일된 PDF에 직접 주석을 달고, Claude Code, Codex, Cursor 같은 코딩 에이전트를 격리된 Git 워크트리에서 실행한 뒤, 조판된 전후 비교로 검토하고 병합하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
+* [PatentGrow](https://patentgrow.meloza.app) - 소스 코드에서 발명 후보를 발굴하고 선행기술을 비교하며 로컬 Ollama 또는 클라우드 LLM으로 DOCX 직무발명 기술공개서와 편집 가능한 SVG/Draw.io 특허 도면을 작성하는 로컬 우선 R&D 워크벤치로, 무료 및 유료 플랜을 제공합니다.
 * [Prevail](https://prevail.sh) - 로컬 우선 AI 라이프 OS. 생활 영역별로 원하는 모델을 실행하며 데이터는 Mac의 일반 Markdown 볼트에 저장. 서명 및 공증 완료. [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - Claude Code, Codex, Cursor, Copilot 등 70개 이상의 AI 코딩 서비스의 남은 사용량을 화면 가장자리에 고정된 링으로 표시하는 네이티브 앱. [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
 * [Quail](https://quail-ai.app) - Apple 실리콘에서 GGUF 및 MLX 모델을 실행하는 로컬 모델 서버. OpenAI 및 Anthropic 호환 API로 Claude Code, Codex 등 도구와 연결. [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
