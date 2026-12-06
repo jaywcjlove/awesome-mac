@@ -1161,6 +1161,7 @@ Awesome Mac
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - マルチデバイス出力と10バンドEQに対応したアプリ別音量コントロール。 [![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
 * [FreeTube](https://freetubeapp.io/) - プライバシーを重視して構築されたオープンソースのデスクトップYouTubeクライアント。 [![][OSS]](https://github.com/FreeTubeApp/FreeTube) ![][FREE]
+* [GenPlayer](https://genplayer.fugary.com/?lang=en) - SMB/WebDAV/Jellyfin/Emby/Plex 対応のネイティブ動画・NAS プレーヤー。二言語字幕とシャドーイング機能搭載。 [![][APP]](https://apps.apple.com/us/app/genplayer-media-nas-player/id6760933333)
 * [Gifski](https://github.com/sindresorhus/gifski-app) - 動画を高品質なGIFに変換。 ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/no/app/gifski/id1351639930?platform=mac)
 * [HandBrake](https://handbrake.fr/) - メディアをモダンな形式へ変換する動画トランスコーダー。 [![][OSS]](https://github.com/HandBrake/HandBrake) ![][FREE]
 * [Hertzwise](https://zeetabit.github.io/Hertzwise/) - Apple Music や Tidal の曲ごとに DAC のサンプルレートを自動で切り替え、ロスレスをビットパーフェクトで再生するメニューバーアプリ。デバイスごとの AutoEq ヘッドホン EQ も搭載。 [![][OSS]](https://github.com/zeetabit/Hertzwise) ![][FREE]
