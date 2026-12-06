@@ -873,6 +873,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Lap](https://github.com/julyx10/lap) - Gerenciador local de fotos para navegar e organizar bibliotecas de mídia pessoais offline. [![][OSS]](https://github.com/julyx10/lap) ![][FREE]
 * [Couleurs](https://couleursapp.com) - App simples para capturar e ajustar as cores que você vê na tela. ![][FREE]
 * [CompressO](https://github.com/codeforreal1/compressO) - Ferramenta de código aberto para comprimir vídeos e imagens em tamanhos menores. [![][OSS]](https://github.com/codeforreal1/compressO) ![][FREE]
+* [Culla](https://getculla.com/) - App de seleção de fotos (culling) que funciona direto no cartão de memória, com IA no próprio dispositivo que sinaliza fotos desfocadas e quase duplicadas, e classificações XMP que o Lightroom lê. [![][APP]](https://apps.apple.com/app/id6818320656?platform=mac)
 * [Diffusion Bee](https://diffusionbee.com/) - A maneira mais fácil de gerar arte com IA no seu computador usando Stable Diffusion. [![][OSS]](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/) ![][FREE]
 * [Eagle App](https://en.eagle.cool/) - Gerenciador de recursos para imagens, vídeos, áudios, fontes e arquivos de design.
 * [ExifCleaner](https://exifcleaner.com) - Remova metadados EXIF de imagens e vídeos arrastando e soltando. [![][OSS] ![][FREE]](https://github.com/szTheory/exifcleaner)
