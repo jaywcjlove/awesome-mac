@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:29:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:36:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Laylakqor</title>
+      <link>https://github.com/Abbos29/laylakqor</link>
+      <guid isPermaLink="false">460ef99d64735e56d96039df384cd8325f963d84:Laylakqor</guid>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Laylakqor
+Description: ウインドウの上に積もる雪を降らせ、実際の天気に合わせることもでき、画面下の雪だまりが集中タイマーになり、マウスでなでると鳴る新年のライトと雪だるまもある。
+Open Source: https://github.com/Abbos29/laylakqor
+Commit: Add Laylakqor to Menu Bar Tools (#5540)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/460ef99d64735e56d96039df384cd8325f963d84</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Laylakqor<br/>Description: ウインドウの上に積もる雪を降らせ、実際の天気に合わせることもでき、画面下の雪だまりが集中タイマーになり、マウスでなでると鳴る新年のライトと雪だるまもある。<br/>Open Source: https://github.com/Abbos29/laylakqor<br/>Commit: Add Laylakqor to Menu Bar Tools (#5540)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/460ef99d64735e56d96039df384cd8325f963d84]]></content:encoded>
+    </item>
     <item>
       <title>Bamboo Files</title>
       <link>https://github.com/TursiThePanda/bamboo-files</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/Yvsleyen00941/Veil
 Commit: Add Veil to Productivity (#5376)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Veil<br/>Description: 作業中の1つか2つのアプリだけを残し、画面全体を霜で覆う集中支援ツール。<br/>Website: https://yorben.me/veil/<br/>Open Source: https://github.com/Yvsleyen00941/Veil<br/>Commit: Add Veil to Productivity (#5376)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112]]></content:encoded>
-    </item>
-    <item>
-      <title>Sayglyph</title>
-      <link>https://github.com/DamienDrash/sayglyph</link>
-      <guid isPermaLink="false">8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a:Sayglyph</guid>
-      <pubDate>Wed, 02 Dec 2026 17:17:44 GMT</pubDate>
-      <category>音声テキスト変換</category>
-      <description>Category: 音声テキスト変換
-App: Sayglyph
-Description: 99言語に対応した無料のプッシュトゥトーク音声入力。Whisperとローカル LLM が、使用中のアプリに合った文体でフィラーや言い直しを取り除き、データは Mac から出ません。CLI と MCP サーバー付き。
-Open Source: https://github.com/DamienDrash/sayglyph
-Commit: Add Sayglyph to Voice-to-Text (#5371)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a</description>
-      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Sayglyph<br/>Description: 99言語に対応した無料のプッシュトゥトーク音声入力。Whisperとローカル LLM が、使用中のアプリに合った文体でフィラーや言い直しを取り除き、データは Mac から出ません。CLI と MCP サーバー付き。<br/>Open Source: https://github.com/DamienDrash/sayglyph<br/>Commit: Add Sayglyph to Voice-to-Text (#5371)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a]]></content:encoded>
     </item>
   </channel>
 </rss>
