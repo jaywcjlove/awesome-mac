@@ -5,733 +5,736 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 18 Nov 2026 11:22:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:40:20 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
     <item>
-      <title>Papilot</title>
-      <link>https://papilot.ai</link>
-      <guid isPermaLink="false">b6680f25ab7be0d0cd84e1ec43e4ab4e60478d64:Papilot</guid>
-      <pubDate>Wed, 18 Nov 2026 11:22:25 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Papilot
-Description: コンパイル済みの PDF に直接注釈を付け、Claude Code、Codex、Cursor などのコーディングエージェントを分離された Git ワークツリーで実行し、組版済みの前後差分でレビューしてマージできるオープンソースのデスクトップアプリ。
-Website: https://papilot.ai
-Open Source: https://github.com/PapilotAI/papilot
-Commit: Add Papilot to AI Tools (#4737)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b6680f25ab7be0d0cd84e1ec43e4ab4e60478d64</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Papilot<br/>Description: コンパイル済みの PDF に直接注釈を付け、Claude Code、Codex、Cursor などのコーディングエージェントを分離された Git ワークツリーで実行し、組版済みの前後差分でレビューしてマージできるオープンソースのデスクトップアプリ。<br/>Website: https://papilot.ai<br/>Open Source: https://github.com/PapilotAI/papilot<br/>Commit: Add Papilot to AI Tools (#4737)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b6680f25ab7be0d0cd84e1ec43e4ab4e60478d64]]></content:encoded>
-    </item>
-    <item>
-      <title>DisplayLatch</title>
-      <link>https://hitesh-sisara.github.io/DisplayLatch/</link>
-      <guid isPermaLink="false">d5c2815e3ccf1d75ee497b3e4c63461258a807af:DisplayLatch</guid>
-      <pubDate>Wed, 18 Nov 2026 11:03:03 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: DisplayLatch
-Description: スリープや再起動の後も外部ディスプレイの接続を維持し、DDC による明るさ調整、解像度の切り替え、ケーブルを抜かずにディスプレイを切断する機能を備えたツール。
-Website: https://hitesh-sisara.github.io/DisplayLatch/
-Open Source: https://github.com/Hitesh-Sisara/DisplayLatch
-Commit: Add DisplayLatch to Menu Bar Tools (#4738)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c2815e3ccf1d75ee497b3e4c63461258a807af</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: DisplayLatch<br/>Description: スリープや再起動の後も外部ディスプレイの接続を維持し、DDC による明るさ調整、解像度の切り替え、ケーブルを抜かずにディスプレイを切断する機能を備えたツール。<br/>Website: https://hitesh-sisara.github.io/DisplayLatch/<br/>Open Source: https://github.com/Hitesh-Sisara/DisplayLatch<br/>Commit: Add DisplayLatch to Menu Bar Tools (#4738)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c2815e3ccf1d75ee497b3e4c63461258a807af]]></content:encoded>
-    </item>
-    <item>
-      <title>Inkstone (砚台)</title>
-      <link>https://github.com/raistlinsha-plus/inkstone</link>
-      <guid isPermaLink="false">a6394b21790b39e22cdaa9139b6682e25b020ff5:Inkstone (砚台)</guid>
-      <pubDate>Wed, 18 Nov 2026 07:08:31 GMT</pubDate>
-      <category>読み書きツール / Markdownツール [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
-      <description>Category: 読み書きツール / Markdownツール [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
-App: Inkstone (砚台)
-Description: 選択したノートからWikiを作成し、AIの回答から原文を参照できるオープンソースのMarkdownワークスペース（Apple Silicon向けのソースプレビュー）。
-Open Source: https://github.com/raistlinsha-plus/inkstone
-Commit: Add Inkstone (砚台) to Markdown Tools (#4714)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a6394b21790b39e22cdaa9139b6682e25b020ff5</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / Markdownツール [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Inkstone (砚台)<br/>Description: 選択したノートからWikiを作成し、AIの回答から原文を参照できるオープンソースのMarkdownワークスペース（Apple Silicon向けのソースプレビュー）。<br/>Open Source: https://github.com/raistlinsha-plus/inkstone<br/>Commit: Add Inkstone (砚台) to Markdown Tools (#4714)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a6394b21790b39e22cdaa9139b6682e25b020ff5]]></content:encoded>
-    </item>
-    <item>
-      <title>Pinto Notes</title>
-      <link>https://pintonotes.com/</link>
-      <guid isPermaLink="false">373aea848d99b7d725ea12e7b3ea695904e09049:Pinto Notes</guid>
-      <pubDate>Wed, 18 Nov 2026 05:54:39 GMT</pubDate>
-      <category>読み書きツール / メモ・ノート</category>
-      <description>Category: 読み書きツール / メモ・ノート
-App: Pinto Notes
-Description: ChatGPTやClaudeなどのAIアシスタントがMCP経由で検索・編集でき、AIによる変更をハイライト表示して元に戻せるオープンソースのメモアプリ。
-Website: https://pintonotes.com/
-Open Source: https://github.com/pinto-notes/pinto-notes
-Commit: Rename Amber Notes to Pinto Notes (#3437)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/373aea848d99b7d725ea12e7b3ea695904e09049</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Pinto Notes<br/>Description: ChatGPTやClaudeなどのAIアシスタントがMCP経由で検索・編集でき、AIによる変更をハイライト表示して元に戻せるオープンソースのメモアプリ。<br/>Website: https://pintonotes.com/<br/>Open Source: https://github.com/pinto-notes/pinto-notes<br/>Commit: Rename Amber Notes to Pinto Notes (#3437)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/373aea848d99b7d725ea12e7b3ea695904e09049]]></content:encoded>
-    </item>
-    <item>
-      <title>YANA</title>
-      <link>https://github.com/veaceslavmafteiaevoluta/yana</link>
-      <guid isPermaLink="false">aaa969f621bc1c4c7603950c3293a5a1e4680a7f:YANA</guid>
-      <pubDate>Wed, 18 Nov 2026 04:53:48 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: YANA
-Description: MacBook のノッチを、メディア操作、音量・明るさ HUD、通知、メッセージ、iPhone の通話、カレンダー、天気、タイマー、ファイルシェルフを備えた Dynamic Island 風の領域に変えます。
-Open Source: https://github.com/veaceslavmafteiaevoluta/yana
-Commit: Add YANA to Menu Bar Tools (#4673)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/aaa969f621bc1c4c7603950c3293a5a1e4680a7f</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: YANA<br/>Description: MacBook のノッチを、メディア操作、音量・明るさ HUD、通知、メッセージ、iPhone の通話、カレンダー、天気、タイマー、ファイルシェルフを備えた Dynamic Island 風の領域に変えます。<br/>Open Source: https://github.com/veaceslavmafteiaevoluta/yana<br/>Commit: Add YANA to Menu Bar Tools (#4673)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/aaa969f621bc1c4c7603950c3293a5a1e4680a7f]]></content:encoded>
-    </item>
-    <item>
-      <title>NotchDeck</title>
-      <link>https://github.com/systemAdmin-ai/NotchDeck</link>
-      <guid isPermaLink="false">fade36ffe02cde22f34c7fb001e5b2d50ebed090:NotchDeck</guid>
-      <pubDate>Wed, 18 Nov 2026 02:45:30 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: NotchDeck
-Description: システム指標、メディア操作、クイックメモ、画面収録、タスクプロファイルを備えた、MacBookのノッチを中心としたコントロールセンター。
-Open Source: https://github.com/systemAdmin-ai/NotchDeck
-Commit: Add NotchDeck to Menu Bar Tools (EN/ZH/JA/KO/PT) (#4671)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fade36ffe02cde22f34c7fb001e5b2d50ebed090</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: NotchDeck<br/>Description: システム指標、メディア操作、クイックメモ、画面収録、タスクプロファイルを備えた、MacBookのノッチを中心としたコントロールセンター。<br/>Open Source: https://github.com/systemAdmin-ai/NotchDeck<br/>Commit: Add NotchDeck to Menu Bar Tools (EN/ZH/JA/KO/PT) (#4671)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fade36ffe02cde22f34c7fb001e5b2d50ebed090]]></content:encoded>
-    </item>
-    <item>
-      <title>WhisPaste</title>
-      <link>https://whispaste.de/en/</link>
-      <guid isPermaLink="false">7a4d9cdc93dc7125871f678237e16606a9d30b12:WhisPaste</guid>
-      <pubDate>Wed, 18 Nov 2026 02:21:39 GMT</pubDate>
-      <category>音声テキスト変換</category>
-      <description>Category: 音声テキスト変換
-App: WhisPaste
-Description: macOS、Windows、Linux 向けのプッシュトゥトーク音声入力ツール。Whisper または Parakeet でローカルに文字起こしし、任意のアプリのカーソル位置に貼り付けます。
-Website: https://whispaste.de/en/
-Open Source: https://github.com/whispaste/whispaste
-Commit: Add WhisPaste to Voice-to-Text (#4704)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a4d9cdc93dc7125871f678237e16606a9d30b12</description>
-      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: WhisPaste<br/>Description: macOS、Windows、Linux 向けのプッシュトゥトーク音声入力ツール。Whisper または Parakeet でローカルに文字起こしし、任意のアプリのカーソル位置に貼り付けます。<br/>Website: https://whispaste.de/en/<br/>Open Source: https://github.com/whispaste/whispaste<br/>Commit: Add WhisPaste to Voice-to-Text (#4704)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a4d9cdc93dc7125871f678237e16606a9d30b12]]></content:encoded>
-    </item>
-    <item>
-      <title>Point</title>
-      <link>https://point-site-opal.vercel.app</link>
-      <guid isPermaLink="false">362e82a374cebaebe3a30a16d7cbd615a0a7bbd1:Point</guid>
-      <pubDate>Wed, 18 Nov 2026 02:00:31 GMT</pubDate>
-      <category>音声テキスト変換</category>
-      <description>Category: 音声テキスト変換
-App: Point
-Description: 話しながら画面の一部を丸で囲むと、音声の文字起こしと注釈付きスクリーンショットを Claude Code、Cursor、任意のチャットに送れるオープンソースのプッシュ・トゥ・トーク音声入力アプリ。音声認識はオンデバイス。
-Website: https://point-site-opal.vercel.app
-Open Source: https://github.com/sksareen/point
-Commit: Add Point to Voice-to-Text (#4702)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/362e82a374cebaebe3a30a16d7cbd615a0a7bbd1</description>
-      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Point<br/>Description: 話しながら画面の一部を丸で囲むと、音声の文字起こしと注釈付きスクリーンショットを Claude Code、Cursor、任意のチャットに送れるオープンソースのプッシュ・トゥ・トーク音声入力アプリ。音声認識はオンデバイス。<br/>Website: https://point-site-opal.vercel.app<br/>Open Source: https://github.com/sksareen/point<br/>Commit: Add Point to Voice-to-Text (#4702)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/362e82a374cebaebe3a30a16d7cbd615a0a7bbd1]]></content:encoded>
-    </item>
-    <item>
-      <title>Tomoru</title>
-      <link>https://tomoru.acane.dev</link>
-      <guid isPermaLink="false">061c299f1f0559b48d98b0216c51ed1f11723448:Tomoru</guid>
-      <pubDate>Wed, 18 Nov 2026 01:50:25 GMT</pubDate>
-      <category>翻訳ツール</category>
-      <description>Category: 翻訳ツール
-App: Tomoru
-Description: 配信・アニメ・ゲーム・会議向けのリアルタイム二言語字幕＆画面内テキスト翻訳。固有名詞を守る用語集を備え、Mac 上での完全オフライン動作にもクラウドにも対応。
-Website: https://tomoru.acane.dev
-Open Source: https://github.com/ACAne0320/Tomoru
-Commit: Add Tomoru to Translation Tools (#4701)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/061c299f1f0559b48d98b0216c51ed1f11723448</description>
-      <content:encoded><![CDATA[Category: 翻訳ツール<br/>App: Tomoru<br/>Description: 配信・アニメ・ゲーム・会議向けのリアルタイム二言語字幕＆画面内テキスト翻訳。固有名詞を守る用語集を備え、Mac 上での完全オフライン動作にもクラウドにも対応。<br/>Website: https://tomoru.acane.dev<br/>Open Source: https://github.com/ACAne0320/Tomoru<br/>Commit: Add Tomoru to Translation Tools (#4701)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/061c299f1f0559b48d98b0216c51ed1f11723448]]></content:encoded>
-    </item>
-    <item>
-      <title>Velinshot</title>
-      <link>https://github.com/Jacknelson6/Velinshot</link>
-      <guid isPermaLink="false">31dfe7eb39ea2b370c95db9f4b38aeb443ee1868:Velinshot</guid>
-      <pubDate>Wed, 18 Nov 2026 01:42:00 GMT</pubDate>
-      <category>デザインとプロダクト / スクリーンショットツール</category>
-      <description>Category: デザインとプロダクト / スクリーンショットツール
-App: Velinshot
-Description: 注釈、カスタムフレーム、ローカルOCRに対応した無料のネイティブスクリーンショットエディター（Apple未公証のプレビュー版）。
-Open Source: https://github.com/Jacknelson6/Velinshot
-Commit: Add Velinshot to screenshot tools (#4700)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/31dfe7eb39ea2b370c95db9f4b38aeb443ee1868</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: Velinshot<br/>Description: 注釈、カスタムフレーム、ローカルOCRに対応した無料のネイティブスクリーンショットエディター（Apple未公証のプレビュー版）。<br/>Open Source: https://github.com/Jacknelson6/Velinshot<br/>Commit: Add Velinshot to screenshot tools (#4700)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/31dfe7eb39ea2b370c95db9f4b38aeb443ee1868]]></content:encoded>
-    </item>
-    <item>
-      <title>ClaudeTTY</title>
-      <link>https://github.com/aqilc/ClaudeTTY</link>
-      <guid isPermaLink="false">53d9229435b22fe0fc7d897eb0bd14cc5052bfc3:ClaudeTTY</guid>
-      <pubDate>Wed, 18 Nov 2026 01:33:28 GMT</pubDate>
-      <category>ターミナルアプリ</category>
-      <description>Category: ターミナルアプリ
-App: ClaudeTTY
-Description: アプリを終了しても各タブが動き続ける、大量の Claude Code を同時に実行するためのネイティブ macOS ターミナル。
-Open Source: https://github.com/aqilc/ClaudeTTY
-Commit: Add ClaudeTTY to Terminal Apps (#4698)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53d9229435b22fe0fc7d897eb0bd14cc5052bfc3</description>
-      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: ClaudeTTY<br/>Description: アプリを終了しても各タブが動き続ける、大量の Claude Code を同時に実行するためのネイティブ macOS ターミナル。<br/>Open Source: https://github.com/aqilc/ClaudeTTY<br/>Commit: Add ClaudeTTY to Terminal Apps (#4698)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53d9229435b22fe0fc7d897eb0bd14cc5052bfc3]]></content:encoded>
-    </item>
-    <item>
-      <title>Seshka</title>
-      <link>https://seshka.dev</link>
-      <guid isPermaLink="false">22d4c98159519a40ed45885e40b0c4a55f0c34fd:Seshka</guid>
-      <pubDate>Wed, 18 Nov 2026 00:52:26 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Seshka
-Description: 終了した Claude Code セッションが残した開発サーバー、ウォッチャー、ブラウザを見つけて終了させるオープンソースのメニューバーアプリ。
-Website: https://seshka.dev
-Open Source: https://github.com/jigjoy-ai/seshka
-Commit: Add Seshka to AI Tools (#4719)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/22d4c98159519a40ed45885e40b0c4a55f0c34fd</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Seshka<br/>Description: 終了した Claude Code セッションが残した開発サーバー、ウォッチャー、ブラウザを見つけて終了させるオープンソースのメニューバーアプリ。<br/>Website: https://seshka.dev<br/>Open Source: https://github.com/jigjoy-ai/seshka<br/>Commit: Add Seshka to AI Tools (#4719)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/22d4c98159519a40ed45885e40b0c4a55f0c34fd]]></content:encoded>
-    </item>
-    <item>
-      <title>Spool</title>
-      <link>https://joedesigns.com/spool</link>
-      <guid isPermaLink="false">a64e0d7db5338ecc839a664978c64a59f1899ae4:Spool</guid>
-      <pubDate>Tue, 17 Nov 2026 15:54:57 GMT</pubDate>
-      <category>コミュニケーション / メールクライアント</category>
-      <description>Category: コミュニケーション / メールクライアント
-App: Spool
-Description: キーボード操作中心のメールクライアント。Zed と同じ GPU UI フレームワーク gpui を使い Rust で書かれています。
-Website: https://joedesigns.com/spool
-Open Source: https://github.com/wes/spool
-Commit: Add Spool to Email Clients (#4695)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a64e0d7db5338ecc839a664978c64a59f1899ae4</description>
-      <content:encoded><![CDATA[Category: コミュニケーション / メールクライアント<br/>App: Spool<br/>Description: キーボード操作中心のメールクライアント。Zed と同じ GPU UI フレームワーク gpui を使い Rust で書かれています。<br/>Website: https://joedesigns.com/spool<br/>Open Source: https://github.com/wes/spool<br/>Commit: Add Spool to Email Clients (#4695)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a64e0d7db5338ecc839a664978c64a59f1899ae4]]></content:encoded>
-    </item>
-    <item>
-      <title>Escale</title>
-      <link>https://github.com/ATTILA-KRB/escale</link>
-      <guid isPermaLink="false">4ffb16803411d5490f78cc94001c7eb90c1f8382:Escale</guid>
-      <pubDate>Tue, 17 Nov 2026 14:29:02 GMT</pubDate>
-      <category>ターミナルアプリ</category>
-      <description>Category: ターミナルアプリ
-App: Escale
-Description: タブ、ターミナルの隣のSFTPブラウザ、トンネル、複数ホスト同時実行、内蔵X11サーバーを備えたネイティブSSHクライアント。
-Open Source: https://github.com/ATTILA-KRB/escale
-Commit: Add Escale to Terminal Apps (#4690)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4ffb16803411d5490f78cc94001c7eb90c1f8382</description>
-      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: Escale<br/>Description: タブ、ターミナルの隣のSFTPブラウザ、トンネル、複数ホスト同時実行、内蔵X11サーバーを備えたネイティブSSHクライアント。<br/>Open Source: https://github.com/ATTILA-KRB/escale<br/>Commit: Add Escale to Terminal Apps (#4690)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4ffb16803411d5490f78cc94001c7eb90c1f8382]]></content:encoded>
-    </item>
-    <item>
-      <title>EdgeEver</title>
-      <link>https://edgeever.org/</link>
-      <guid isPermaLink="false">a2c10f97f3be7a92694798e78c7aac5ef5b9f24c:EdgeEver</guid>
-      <pubDate>Tue, 17 Nov 2026 11:42:05 GMT</pubDate>
-      <category>読み書きツール / メモ・ノート</category>
-      <description>Category: 読み書きツール / メモ・ノート
-App: EdgeEver
-Description: セルフホスティング、マルチデバイス同期、MCP 連携に対応したオープンソースのノート・知識管理ワークスペース。
-Website: https://edgeever.org/
-Open Source: https://github.com/tianma-if/edgeever
-Commit: Add EdgeEver to Note-taking (#4680)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2c10f97f3be7a92694798e78c7aac5ef5b9f24c</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: EdgeEver<br/>Description: セルフホスティング、マルチデバイス同期、MCP 連携に対応したオープンソースのノート・知識管理ワークスペース。<br/>Website: https://edgeever.org/<br/>Open Source: https://github.com/tianma-if/edgeever<br/>Commit: Add EdgeEver to Note-taking (#4680)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2c10f97f3be7a92694798e78c7aac5ef5b9f24c]]></content:encoded>
-    </item>
-    <item>
-      <title>BitSpring</title>
-      <link>https://bitspring.app/</link>
-      <guid isPermaLink="false">395fab35347c28a9aefa65da069fe2e0a65ccd49:BitSpring</guid>
-      <pubDate>Tue, 17 Nov 2026 11:03:18 GMT</pubDate>
-      <category>オーディオ・ビデオツール</category>
-      <description>Category: オーディオ・ビデオツール
-App: BitSpring
-Description: ネイティブ DSD、曲ごとのサンプルレート切り替え（最大 768 kHz）、AutoEQ ヘッドホン EQ に対応したオープンソースのビットパーフェクト音楽プレーヤー。
-Website: https://bitspring.app/
-Open Source: https://github.com/crash2bash/bitspring
-Commit: Add BitSpring to Audio and Video Tools (#4678)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/395fab35347c28a9aefa65da069fe2e0a65ccd49</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: BitSpring<br/>Description: ネイティブ DSD、曲ごとのサンプルレート切り替え（最大 768 kHz）、AutoEQ ヘッドホン EQ に対応したオープンソースのビットパーフェクト音楽プレーヤー。<br/>Website: https://bitspring.app/<br/>Open Source: https://github.com/crash2bash/bitspring<br/>Commit: Add BitSpring to Audio and Video Tools (#4678)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/395fab35347c28a9aefa65da069fe2e0a65ccd49]]></content:encoded>
-    </item>
-    <item>
-      <title>Aris</title>
-      <link>https://arismac.app</link>
-      <guid isPermaLink="false">8f395d30de4862b40404f4161fd1db941b3a541a:Aris</guid>
-      <pubDate>Tue, 17 Nov 2026 09:17:23 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Aris
-Description: 話すか入力するだけで手持ちのAIがアプリを操作し、送信・書き込み・削除の前には必ず確認する、MacBookのノッチに常駐するオープンソースのAIエージェント。
-Website: https://arismac.app
-Open Source: https://github.com/LumenJSN/Aris
-Commit: Add Aris to AI Tools (#4689)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f395d30de4862b40404f4161fd1db941b3a541a</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Aris<br/>Description: 話すか入力するだけで手持ちのAIがアプリを操作し、送信・書き込み・削除の前には必ず確認する、MacBookのノッチに常駐するオープンソースのAIエージェント。<br/>Website: https://arismac.app<br/>Open Source: https://github.com/LumenJSN/Aris<br/>Commit: Add Aris to AI Tools (#4689)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f395d30de4862b40404f4161fd1db941b3a541a]]></content:encoded>
-    </item>
-    <item>
-      <title>Bar27</title>
-      <link>https://github.com/ATTILA-KRB/bar27</link>
-      <guid isPermaLink="false">a7c5aaf0a4fa9614fb829b06b666cdf48abe768d:Bar27</guid>
-      <pubDate>Tue, 17 Nov 2026 09:09:11 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Bar27
-Description: macOS 27向けのメニューバー管理ツール。アプリごとにアイコンを非表示にし、クリック、ホバー、ショートカットで再表示できる。
-Open Source: https://github.com/ATTILA-KRB/bar27
-Commit: Add Bar27 to Menu Bar Tools (#4688)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a7c5aaf0a4fa9614fb829b06b666cdf48abe768d</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Bar27<br/>Description: macOS 27向けのメニューバー管理ツール。アプリごとにアイコンを非表示にし、クリック、ホバー、ショートカットで再表示できる。<br/>Open Source: https://github.com/ATTILA-KRB/bar27<br/>Commit: Add Bar27 to Menu Bar Tools (#4688)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a7c5aaf0a4fa9614fb829b06b666cdf48abe768d]]></content:encoded>
-    </item>
-    <item>
-      <title>Music Router</title>
-      <link>https://github.com/drumandbytes/music-router</link>
-      <guid isPermaLink="false">c29df05e7a236389476c1d2bc1f5a332d7ee1453:Music Router</guid>
-      <pubDate>Tue, 17 Nov 2026 09:07:14 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Music Router
-Description: Music.app の自動起動を止め、メディアキーを実際に使っているアプリに振り分けます。
-Open Source: https://github.com/drumandbytes/music-router
-Commit: Add Music Router (#4687)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c29df05e7a236389476c1d2bc1f5a332d7ee1453</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Music Router<br/>Description: Music.app の自動起動を止め、メディアキーを実際に使っているアプリに振り分けます。<br/>Open Source: https://github.com/drumandbytes/music-router<br/>Commit: Add Music Router (#4687)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c29df05e7a236389476c1d2bc1f5a332d7ee1453]]></content:encoded>
-    </item>
-    <item>
-      <title>Gesher</title>
-      <link>https://github.com/EphraimElgrabli/gesher</link>
-      <guid isPermaLink="false">bbe6d1198cc5af0361e2e623306f69e25772e548:Gesher</guid>
-      <pubDate>Tue, 17 Nov 2026 08:43:12 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Gesher
-Description: AIアシスタントがAppleのメモ、リマインダー、カレンダー、連絡先、マップ、天気、フリーボードを読み書きできるオープンソースのMCPサーバーとCLI。
-Open Source: https://github.com/EphraimElgrabli/gesher
-Commit: Add Gesher to AI Tools (#4684)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bbe6d1198cc5af0361e2e623306f69e25772e548</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Gesher<br/>Description: AIアシスタントがAppleのメモ、リマインダー、カレンダー、連絡先、マップ、天気、フリーボードを読み書きできるオープンソースのMCPサーバーとCLI。<br/>Open Source: https://github.com/EphraimElgrabli/gesher<br/>Commit: Add Gesher to AI Tools (#4684)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bbe6d1198cc5af0361e2e623306f69e25772e548]]></content:encoded>
-    </item>
-    <item>
-      <title>AGASTHY</title>
-      <link>https://github.com/HMAKT99/Agasthy</link>
-      <guid isPermaLink="false">9bb60f4e4cb75da6136e96bbc4057b36574fbf30:AGASTHY</guid>
-      <pubDate>Tue, 17 Nov 2026 05:13:03 GMT</pubDate>
+      <title>Tokenfield</title>
+      <link>https://github.com/Lysandrazyq/tokenfield</link>
+      <guid isPermaLink="false">11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e:Tokenfield</guid>
+      <pubDate>Sun, 06 Dec 2026 15:40:20 GMT</pubDate>
       <category>開発ツール / 開発者ユーティリティ</category>
       <description>Category: 開発ツール / 開発者ユーティリティ
-App: AGASTHY
-Description: リポジトリ、ランタイム、パッケージ、AIコーディングエージェントを1つのナレッジグラフにまとめ、トークン使用量、影響分析、安全なディスククリーンアップを提供するオープンソースアプリ。
-Open Source: https://github.com/HMAKT99/Agasthy
-Commit: Add AGASTHY to Developer Utilities (#4683)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9bb60f4e4cb75da6136e96bbc4057b36574fbf30</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: AGASTHY<br/>Description: リポジトリ、ランタイム、パッケージ、AIコーディングエージェントを1つのナレッジグラフにまとめ、トークン使用量、影響分析、安全なディスククリーンアップを提供するオープンソースアプリ。<br/>Open Source: https://github.com/HMAKT99/Agasthy<br/>Commit: Add AGASTHY to Developer Utilities (#4683)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9bb60f4e4cb75da6136e96bbc4057b36574fbf30]]></content:encoded>
+App: Tokenfield
+Description: Claude Code、Codex、Gemini CLI、Cursor、Antigravity の進捗と 5時間/7日間クォータをローカルで監視し、GitHub 用の使用量 SVG カードも生成できるオープンソースのネイティブメニューバーアプリ。
+Open Source: https://github.com/Lysandrazyq/tokenfield
+Commit: Add Tokenfield to Developer Utilities (#5538)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: Tokenfield<br/>Description: Claude Code、Codex、Gemini CLI、Cursor、Antigravity の進捗と 5時間/7日間クォータをローカルで監視し、GitHub 用の使用量 SVG カードも生成できるオープンソースのネイティブメニューバーアプリ。<br/>Open Source: https://github.com/Lysandrazyq/tokenfield<br/>Commit: Add Tokenfield to Developer Utilities (#5538)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e]]></content:encoded>
     </item>
     <item>
-      <title>Linger</title>
-      <link>https://withlinger.com/</link>
-      <guid isPermaLink="false">605360259a1046a839dd083cde7a750e62f7ec42:Linger</guid>
-      <pubDate>Tue, 17 Nov 2026 04:49:30 GMT</pubDate>
-      <category>デザインとプロダクト / その他のツール</category>
-      <description>Category: デザインとプロダクト / その他のツール
-App: Linger
-Description: 画像、出典リンク、メモを保存し、キーワード検索とコレクションで整理できるローカルファーストのビジュアル資料ライブラリ。
-Website: https://withlinger.com/
-Commit: Add Linger to design and product tools (#4194)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/605360259a1046a839dd083cde7a750e62f7ec42</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / その他のツール<br/>App: Linger<br/>Description: 画像、出典リンク、メモを保存し、キーワード検索とコレクションで整理できるローカルファーストのビジュアル資料ライブラリ。<br/>Website: https://withlinger.com/<br/>Commit: Add Linger to design and product tools (#4194)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/605360259a1046a839dd083cde7a750e62f7ec42]]></content:encoded>
-    </item>
-    <item>
-      <title>Scrollr</title>
-      <link>https://github.com/atuuuuuuu/Scrollr</link>
-      <guid isPermaLink="false">bcb5d10383f63089cccec18a89a6413a2ee794cf:Scrollr</guid>
-      <pubDate>Mon, 16 Nov 2026 16:11:07 GMT</pubDate>
-      <category>ユーティリティ / 生産性ツール</category>
-      <description>Category: ユーティリティ / 生産性ツール
-App: Scrollr
-Description: 外付けマウスのスクロール方向だけを反転し、トラックパッドはナチュラルスクロールのまま保つオープンソースのメニューバーツール（マウスごとにオン/オフ可能）。
-Open Source: https://github.com/atuuuuuuu/Scrollr
-Commit: Add Scrollr (#4665)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bcb5d10383f63089cccec18a89a6413a2ee794cf</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Scrollr<br/>Description: 外付けマウスのスクロール方向だけを反転し、トラックパッドはナチュラルスクロールのまま保つオープンソースのメニューバーツール（マウスごとにオン/オフ可能）。<br/>Open Source: https://github.com/atuuuuuuu/Scrollr<br/>Commit: Add Scrollr (#4665)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bcb5d10383f63089cccec18a89a6413a2ee794cf]]></content:encoded>
-    </item>
-    <item>
-      <title>Convrt</title>
-      <link>https://github.com/atuuuuuuu/Convrt</link>
-      <guid isPermaLink="false">45b8e29558f1a4fb89ec659a29ddd78e9e1998a2:Convrt</guid>
-      <pubDate>Mon, 16 Nov 2026 15:29:06 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Convrt
-Description: ファイルをドラッグ中に Shift を押すと、そのファイルに合う形式とツールだけを並べたホイールが開く、オフライン動作のメニューバー用ファイル変換ツール（コマンドライン版付き）。
-Open Source: https://github.com/atuuuuuuu/Convrt
-Commit: Add Convrt (#4664)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/45b8e29558f1a4fb89ec659a29ddd78e9e1998a2</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Convrt<br/>Description: ファイルをドラッグ中に Shift を押すと、そのファイルに合う形式とツールだけを並べたホイールが開く、オフライン動作のメニューバー用ファイル変換ツール（コマンドライン版付き）。<br/>Open Source: https://github.com/atuuuuuuu/Convrt<br/>Commit: Add Convrt (#4664)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/45b8e29558f1a4fb89ec659a29ddd78e9e1998a2]]></content:encoded>
-    </item>
-    <item>
-      <title>FileMint</title>
-      <link>https://github.com/FileMintApp/FileMint</link>
-      <guid isPermaLink="false">c7df8600e135bcdf1e1abb016e9afcf9c4af02a1:FileMint</guid>
-      <pubDate>Mon, 16 Nov 2026 13:23:23 GMT</pubDate>
-      <category>ユーティリティ / Finderツール</category>
-      <description>Category: ユーティリティ / Finderツール
-App: FileMint
-Description: Finder の右クリックメニューからテンプレートを使ってファイルを作成できるネイティブ拡張機能で、個人・非商用利用は無料。
-Open Source: https://github.com/FileMintApp/FileMint
-Commit: Add FileMint to Finder tools (#4663)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c7df8600e135bcdf1e1abb016e9afcf9c4af02a1</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / Finderツール<br/>App: FileMint<br/>Description: Finder の右クリックメニューからテンプレートを使ってファイルを作成できるネイティブ拡張機能で、個人・非商用利用は無料。<br/>Open Source: https://github.com/FileMintApp/FileMint<br/>Commit: Add FileMint to Finder tools (#4663)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c7df8600e135bcdf1e1abb016e9afcf9c4af02a1]]></content:encoded>
-    </item>
-    <item>
-      <title>SoloPDF</title>
-      <link>https://solopdf.doaipm.com</link>
-      <guid isPermaLink="false">808479635011ebfef41913916922b88001cce87f:SoloPDF</guid>
-      <pubDate>Mon, 16 Nov 2026 13:10:54 GMT</pubDate>
-      <category>読み書きツール / その他</category>
-      <description>Category: 読み書きツール / その他
-App: SoloPDF
-Description: ハイライトがプレーンなMarkdownノートとして自動保存されるローカルファーストのPDFリーダー＆20種以上のオフライン文書ツールキット（オンデバイスOCR・点滅差分比較・56ツールMCP内蔵）。
-Website: https://solopdf.doaipm.com
-Open Source: https://github.com/zhitongblog/solopdf
-App Store: https://apps.apple.com/jp/app/id6787712953?platform=mac
-Commit: Add SoloPDF to Reading and Writing Tools (#4659)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/808479635011ebfef41913916922b88001cce87f</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / その他<br/>App: SoloPDF<br/>Description: ハイライトがプレーンなMarkdownノートとして自動保存されるローカルファーストのPDFリーダー＆20種以上のオフライン文書ツールキット（オンデバイスOCR・点滅差分比較・56ツールMCP内蔵）。<br/>Website: https://solopdf.doaipm.com<br/>Open Source: https://github.com/zhitongblog/solopdf<br/>App Store: https://apps.apple.com/jp/app/id6787712953?platform=mac<br/>Commit: Add SoloPDF to Reading and Writing Tools (#4659)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/808479635011ebfef41913916922b88001cce87f]]></content:encoded>
-    </item>
-    <item>
-      <title>Copia</title>
-      <link>https://geragaraza.com/apps/copia/</link>
-      <guid isPermaLink="false">e3b323ddc950da809a171be935285ea78d5415bc:Copia</guid>
-      <pubDate>Mon, 16 Nov 2026 11:56:44 GMT</pubDate>
+      <title>PastePlus</title>
+      <link>https://pasteplus.akang.store/en</link>
+      <guid isPermaLink="false">3e310ed5e92c110422a72b50f7c5243dccde36e0:PastePlus</guid>
+      <pubDate>Sun, 06 Dec 2026 15:17:39 GMT</pubDate>
       <category>ユーティリティ / クリップボードツール</category>
       <description>Category: ユーティリティ / クリップボードツール
-App: Copia
-Description: コピーしたものすべて（テキスト、リッチテキスト、リンク、カラー、画像、動画、音声、ファイル）を保存し、選んだ複数の項目を選んだ順に一度に貼り付け、ペーストキューでコピーした項目を ⌘V で一つずつ貼り付けるオープンソースのクリップボード履歴アプリ。
-Website: https://geragaraza.com/apps/copia/
-Open Source: https://github.com/geragarazagh/copia
-Commit: Add Copia to Clipboard Tools (#4645)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e3b323ddc950da809a171be935285ea78d5415bc</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / クリップボードツール<br/>App: Copia<br/>Description: コピーしたものすべて（テキスト、リッチテキスト、リンク、カラー、画像、動画、音声、ファイル）を保存し、選んだ複数の項目を選んだ順に一度に貼り付け、ペーストキューでコピーした項目を ⌘V で一つずつ貼り付けるオープンソースのクリップボード履歴アプリ。<br/>Website: https://geragaraza.com/apps/copia/<br/>Open Source: https://github.com/geragarazagh/copia<br/>Commit: Add Copia to Clipboard Tools (#4645)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e3b323ddc950da809a171be935285ea78d5415bc]]></content:encoded>
+App: PastePlus
+Description: ネイティブ Swift 6 製のクリップボード履歴（物干し・カード・カーソル追従）、スクリーンショット注釈・スクロール撮影、自動ズーム画面録画、ピン留め・コラージュ対応のローカルファーストツール（macOS / Windows 対応）。
+Website: https://pasteplus.akang.store/en
+Open Source: https://github.com/k7airos/PastePlus
+Commit: Add PastePlus to Clipboard Tools (#5534)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / クリップボードツール<br/>App: PastePlus<br/>Description: ネイティブ Swift 6 製のクリップボード履歴（物干し・カード・カーソル追従）、スクリーンショット注釈・スクロール撮影、自動ズーム画面録画、ピン留め・コラージュ対応のローカルファーストツール（macOS / Windows 対応）。<br/>Website: https://pasteplus.akang.store/en<br/>Open Source: https://github.com/k7airos/PastePlus<br/>Commit: Add PastePlus to Clipboard Tools (#5534)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0]]></content:encoded>
     </item>
     <item>
-      <title>Memozia</title>
-      <link>https://github.com/oceanix-pr/Memozia</link>
-      <guid isPermaLink="false">9ab1742def2b9fb67a00d7fc0996efb9ad2a8f33:Memozia</guid>
-      <pubDate>Mon, 16 Nov 2026 11:26:46 GMT</pubDate>
-      <category>オーディオ・ビデオツール / オーディオ録音・処理</category>
-      <description>Category: オーディオ・ビデオツール / オーディオ録音・処理
-App: Memozia
-Description: ローカル文字起こし、話者ラベル、要約、編集可能なタスクに対応するオープンソースの会議録音ツール。
-Open Source: https://github.com/oceanix-pr/Memozia
-Commit: Add Memozia to audio recording tools in four languages (#4644)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9ab1742def2b9fb67a00d7fc0996efb9ad2a8f33</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール / オーディオ録音・処理<br/>App: Memozia<br/>Description: ローカル文字起こし、話者ラベル、要約、編集可能なタスクに対応するオープンソースの会議録音ツール。<br/>Open Source: https://github.com/oceanix-pr/Memozia<br/>Commit: Add Memozia to audio recording tools in four languages (#4644)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9ab1742def2b9fb67a00d7fc0996efb9ad2a8f33]]></content:encoded>
+      <title>Laylakqor</title>
+      <link>https://github.com/Abbos29/laylakqor</link>
+      <guid isPermaLink="false">460ef99d64735e56d96039df384cd8325f963d84:Laylakqor</guid>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Laylakqor
+Description: ウインドウの上に積もる雪を降らせ、実際の天気に合わせることもでき、画面下の雪だまりが集中タイマーになり、マウスでなでると鳴る新年のライトと雪だるまもある。
+Open Source: https://github.com/Abbos29/laylakqor
+Commit: Add Laylakqor to Menu Bar Tools (#5540)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/460ef99d64735e56d96039df384cd8325f963d84</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Laylakqor<br/>Description: ウインドウの上に積もる雪を降らせ、実際の天気に合わせることもでき、画面下の雪だまりが集中タイマーになり、マウスでなでると鳴る新年のライトと雪だるまもある。<br/>Open Source: https://github.com/Abbos29/laylakqor<br/>Commit: Add Laylakqor to Menu Bar Tools (#5540)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/460ef99d64735e56d96039df384cd8325f963d84]]></content:encoded>
     </item>
     <item>
-      <title>NotificationNanny</title>
-      <link>https://chessper53.github.io/NotificationNanny/</link>
-      <guid isPermaLink="false">71e80af34561fb20ee99ee3304d0d71b3919a90d:NotificationNanny</guid>
-      <pubDate>Mon, 16 Nov 2026 10:46:56 GMT</pubDate>
-      <category>ユーティリティ / 生活の質の向上</category>
-      <description>Category: ユーティリティ / 生活の質の向上
-App: NotificationNanny
-Description: 通知バナーの位置や見た目を変え、通知センターのパネルをカスタマイズできるものに置き換えられるアプリ。
-Website: https://chessper53.github.io/NotificationNanny/
-Open Source: https://github.com/chessper53/NotificationNanny
-Commit: Add NotificationNanny to Quality of Life Improvements (#4654)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/71e80af34561fb20ee99ee3304d0d71b3919a90d</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生活の質の向上<br/>App: NotificationNanny<br/>Description: 通知バナーの位置や見た目を変え、通知センターのパネルをカスタマイズできるものに置き換えられるアプリ。<br/>Website: https://chessper53.github.io/NotificationNanny/<br/>Open Source: https://github.com/chessper53/NotificationNanny<br/>Commit: Add NotificationNanny to Quality of Life Improvements (#4654)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/71e80af34561fb20ee99ee3304d0d71b3919a90d]]></content:encoded>
+      <title>Bamboo Files</title>
+      <link>https://github.com/TursiThePanda/bamboo-files</link>
+      <guid isPermaLink="false">749e489cb329195b84351c0ee7fbdd03269f1355:Bamboo Files</guid>
+      <pubDate>Sun, 06 Dec 2026 13:29:00 GMT</pubDate>
+      <category>ユーティリティ / Finderツール</category>
+      <description>Category: ユーティリティ / Finderツール
+App: Bamboo Files
+Description: SFTP、FTP、S3 に対応した2ペインのファイルマネージャー。ネットワーク共有はスリープ後に自動で再接続し、7z と RAR を扱え、macFUSE なしで USB 接続の Android スマートフォンを開ける。個人・非商用利用は無料。
+Open Source: https://github.com/TursiThePanda/bamboo-files
+Commit: Add Bamboo Files to Finder Tools (#5533)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/749e489cb329195b84351c0ee7fbdd03269f1355</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / Finderツール<br/>App: Bamboo Files<br/>Description: SFTP、FTP、S3 に対応した2ペインのファイルマネージャー。ネットワーク共有はスリープ後に自動で再接続し、7z と RAR を扱え、macFUSE なしで USB 接続の Android スマートフォンを開ける。個人・非商用利用は無料。<br/>Open Source: https://github.com/TursiThePanda/bamboo-files<br/>Commit: Add Bamboo Files to Finder Tools (#5533)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/749e489cb329195b84351c0ee7fbdd03269f1355]]></content:encoded>
     </item>
     <item>
-      <title>Purr</title>
-      <link>https://purr.arunbrahma.com</link>
-      <guid isPermaLink="false">ed4ba7d8226a6affa3c3e0d85afce8fbdd768514:Purr</guid>
-      <pubDate>Mon, 16 Nov 2026 05:52:51 GMT</pubDate>
-      <category>音声テキスト変換</category>
-      <description>Category: 音声テキスト変換
-App: Purr
-Description: Parakeet または Whisper であらゆるアプリに文字入力できるオープンソースのオンデバイス音声入力アプリで、話者を区別した会議メモと要約にも対応。
-Website: https://purr.arunbrahma.com
-Open Source: https://github.com/iamarunbrahma/purr
-Commit: Add Purr to Voice-to-Text (#4647)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed4ba7d8226a6affa3c3e0d85afce8fbdd768514</description>
-      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Purr<br/>Description: Parakeet または Whisper であらゆるアプリに文字入力できるオープンソースのオンデバイス音声入力アプリで、話者を区別した会議メモと要約にも対応。<br/>Website: https://purr.arunbrahma.com<br/>Open Source: https://github.com/iamarunbrahma/purr<br/>Commit: Add Purr to Voice-to-Text (#4647)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed4ba7d8226a6affa3c3e0d85afce8fbdd768514]]></content:encoded>
+      <title>Blankly</title>
+      <link>https://github.com/Guf-Hub/blankly</link>
+      <guid isPermaLink="false">fc62592bbccf908b3ce94b5b3b6e200d76d9618d:Blankly</guid>
+      <pubDate>Sun, 06 Dec 2026 03:51:10 GMT</pubDate>
+      <category>ユーティリティ / Finderツール</category>
+      <description>Category: ユーティリティ / Finderツール
+App: Blankly
+Description: ショートカットまたは右クリックメニューから、開いている Finder フォルダに新規ファイルやフォルダを作成。独自テンプレートにも対応。
+Open Source: https://github.com/Guf-Hub/blankly
+Commit: Add Blankly to Finder Tools (#5517)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc62592bbccf908b3ce94b5b3b6e200d76d9618d</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / Finderツール<br/>App: Blankly<br/>Description: ショートカットまたは右クリックメニューから、開いている Finder フォルダに新規ファイルやフォルダを作成。独自テンプレートにも対応。<br/>Open Source: https://github.com/Guf-Hub/blankly<br/>Commit: Add Blankly to Finder Tools (#5517)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc62592bbccf908b3ce94b5b3b6e200d76d9618d]]></content:encoded>
     </item>
     <item>
-      <title>AInnotator</title>
-      <link>https://github.com/porco-rs/ainnotator</link>
-      <guid isPermaLink="false">71c1e4439781ec35ce01742f16fbfd7eb0d29688:AInnotator</guid>
-      <pubDate>Mon, 16 Nov 2026 01:06:31 GMT</pubDate>
+      <title>DingCode</title>
+      <link>https://dingkit.dev</link>
+      <guid isPermaLink="false">8647af4a8b8b958340bbc589c066e61d30093171:DingCode</guid>
+      <pubDate>Sun, 06 Dec 2026 03:50:48 GMT</pubDate>
       <category>デザインとプロダクト / スクリーンショットツール</category>
       <description>Category: デザインとプロダクト / スクリーンショットツール
-App: AInnotator
-Description: 番号付きのマーク、メモ、黒塗りを、それだけで内容が伝わる1枚の画像にまとめ、SSH経由でもClaude Code、Codex、ChatGPTに貼り付けられるスクリーンショット注釈ツール。
-Open Source: https://github.com/porco-rs/ainnotator
-Commit: Add AInnotator to Screenshot Tools (#4641)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/71c1e4439781ec35ce01742f16fbfd7eb0d29688</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: AInnotator<br/>Description: 番号付きのマーク、メモ、黒塗りを、それだけで内容が伝わる1枚の画像にまとめ、SSH経由でもClaude Code、Codex、ChatGPTに貼り付けられるスクリーンショット注釈ツール。<br/>Open Source: https://github.com/porco-rs/ainnotator<br/>Commit: Add AInnotator to Screenshot Tools (#4641)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/71c1e4439781ec35ce01742f16fbfd7eb0d29688]]></content:encoded>
+App: DingCode
+Description: 885 KB のネイティブ Swift/AppKit 画面ピン留め＆ゼロ依存 stdio MCP ツール。`⌥⌘A` で UI 要素をクリックするだけで座標・オンデバイス Vision OCR・DOM セレクタを Claude Code や Cursor に渡せます。
+Website: https://dingkit.dev
+Open Source: https://github.com/hoverwr-bit/DingCode
+Commit: Add DingCode to Screenshot Tools (#5518)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8647af4a8b8b958340bbc589c066e61d30093171</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: DingCode<br/>Description: 885 KB のネイティブ Swift/AppKit 画面ピン留め＆ゼロ依存 stdio MCP ツール。`⌥⌘A` で UI 要素をクリックするだけで座標・オンデバイス Vision OCR・DOM セレクタを Claude Code や Cursor に渡せます。<br/>Website: https://dingkit.dev<br/>Open Source: https://github.com/hoverwr-bit/DingCode<br/>Commit: Add DingCode to Screenshot Tools (#5518)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8647af4a8b8b958340bbc589c066e61d30093171]]></content:encoded>
     </item>
     <item>
-      <title>neatly</title>
-      <link>https://alpozaydin.github.io/neatly/</link>
-      <guid isPermaLink="false">2add6e1ca5f560f457ec571bc16a1dbe3a8ad7c1:neatly</guid>
-      <pubDate>Mon, 16 Nov 2026 00:38:22 GMT</pubDate>
-      <category>ユーティリティ / ファイル管理ツール</category>
-      <description>Category: ユーティリティ / ファイル管理ツール
-App: neatly
-Description: ダウンロード、スクリーンショット、写真を内容に合わせて自動で名前を付けるAIファイルリネームツール。Apple Intelligenceでデバイス上で動作。
-Website: https://alpozaydin.github.io/neatly/
-Open Source: https://github.com/alpozaydin/neatly
-Commit: Add neatly to File Organization Tools (#4658)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2add6e1ca5f560f457ec571bc16a1dbe3a8ad7c1</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / ファイル管理ツール<br/>App: neatly<br/>Description: ダウンロード、スクリーンショット、写真を内容に合わせて自動で名前を付けるAIファイルリネームツール。Apple Intelligenceでデバイス上で動作。<br/>Website: https://alpozaydin.github.io/neatly/<br/>Open Source: https://github.com/alpozaydin/neatly<br/>Commit: Add neatly to File Organization Tools (#4658)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2add6e1ca5f560f457ec571bc16a1dbe3a8ad7c1]]></content:encoded>
-    </item>
-    <item>
-      <title>SoundLadder</title>
-      <link>https://github.com/dirkkredinger/SoundLadder</link>
-      <guid isPermaLink="false">d2259249451bd2724cf2c5b231ce4a39f76aebc2:SoundLadder</guid>
-      <pubDate>Mon, 16 Nov 2026 00:19:29 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: SoundLadder
-Description: 優先順位リストに従ってオーディオ出力を選び、優先デバイスが未接続なら次の接続済みデバイスへ自動で切り替えるメニューバーアプリ。
-Open Source: https://github.com/dirkkredinger/SoundLadder
-Commit: Add SoundLadder to Menu Bar Tools (#4638)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2259249451bd2724cf2c5b231ce4a39f76aebc2</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: SoundLadder<br/>Description: 優先順位リストに従ってオーディオ出力を選び、優先デバイスが未接続なら次の接続済みデバイスへ自動で切り替えるメニューバーアプリ。<br/>Open Source: https://github.com/dirkkredinger/SoundLadder<br/>Commit: Add SoundLadder to Menu Bar Tools (#4638)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2259249451bd2724cf2c5b231ce4a39f76aebc2]]></content:encoded>
-    </item>
-    <item>
-      <title>Tendbar</title>
-      <link>https://github.com/DabuSoft-pl/tendbar</link>
-      <guid isPermaLink="false">1f153c73030441ef027f0e308333bfc4ff0119fa:Tendbar</guid>
-      <pubDate>Sun, 15 Nov 2026 15:23:57 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Tendbar
-Description: どの Claude Code セッションが完了したか、入力待ちか、失敗したかを表示し、該当するターミナルのタブへすぐ戻れて、各アカウントの利用上限も追跡するネイティブのメニューバーアプリ。
-Open Source: https://github.com/DabuSoft-pl/tendbar
-Commit: Add Tendbar to AI Tools (#4617)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1f153c73030441ef027f0e308333bfc4ff0119fa</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Tendbar<br/>Description: どの Claude Code セッションが完了したか、入力待ちか、失敗したかを表示し、該当するターミナルのタブへすぐ戻れて、各アカウントの利用上限も追跡するネイティブのメニューバーアプリ。<br/>Open Source: https://github.com/DabuSoft-pl/tendbar<br/>Commit: Add Tendbar to AI Tools (#4617)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1f153c73030441ef027f0e308333bfc4ff0119fa]]></content:encoded>
-    </item>
-    <item>
-      <title>kwant</title>
-      <link>https://kwant.si</link>
-      <guid isPermaLink="false">c16a70393d592630b3ee2dacb311a91c0a11fee6:kwant</guid>
-      <pubDate>Sun, 15 Nov 2026 11:15:36 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: kwant
-Description: 1つのRustバイナリで動くセルフホストのAIボットチーム。スペース、ローカルモデル、引き継ぎ、承認に対応。
-Website: https://kwant.si
-Open Source: https://github.com/alexsergivan/kwant
-Commit: Add kwant to AI Tools (#4615)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c16a70393d592630b3ee2dacb311a91c0a11fee6</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: kwant<br/>Description: 1つのRustバイナリで動くセルフホストのAIボットチーム。スペース、ローカルモデル、引き継ぎ、承認に対応。<br/>Website: https://kwant.si<br/>Open Source: https://github.com/alexsergivan/kwant<br/>Commit: Add kwant to AI Tools (#4615)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c16a70393d592630b3ee2dacb311a91c0a11fee6]]></content:encoded>
-    </item>
-    <item>
-      <title>Rewrite</title>
-      <link>https://samratduttaofficial.github.io/Rewrite/</link>
-      <guid isPermaLink="false">797f4642c101b3964178f539f2593062343a1ad8:Rewrite</guid>
-      <pubDate>Sun, 15 Nov 2026 02:46:57 GMT</pubDate>
-      <category>読み書きツール / ライティング</category>
-      <description>Category: 読み書きツール / ライティング
-App: Rewrite
-Description: 文章の書き換えと文法の修正ができ、Word・LaTeX・PDF ファイルも編集できるエディタ。
-Website: https://samratduttaofficial.github.io/Rewrite/
-Commit: Add Rewrite to Writing (#3897)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/797f4642c101b3964178f539f2593062343a1ad8</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / ライティング<br/>App: Rewrite<br/>Description: 文章の書き換えと文法の修正ができ、Word・LaTeX・PDF ファイルも編集できるエディタ。<br/>Website: https://samratduttaofficial.github.io/Rewrite/<br/>Commit: Add Rewrite to Writing (#3897)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/797f4642c101b3964178f539f2593062343a1ad8]]></content:encoded>
-    </item>
-    <item>
-      <title>Cyberdog</title>
-      <link>https://pickywawa.github.io/cyberdog/</link>
-      <guid isPermaLink="false">4a7c21969623753428e32ce980d948db678f4921:Cyberdog</guid>
-      <pubDate>Sun, 15 Nov 2026 02:39:44 GMT</pubDate>
-      <category>ターミナルアプリ</category>
-      <description>Category: ターミナルアプリ
-App: Cyberdog
-Description: ターミナルとサーバーのヘルスダッシュボードを内蔵し、FTP・S3・WebDAV にも対応した SSH/SFTP クライアント。
-Website: https://pickywawa.github.io/cyberdog/
-Open Source: https://github.com/pickywawa/cyberdog
-Commit: Add Cyberdog (#4610)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4a7c21969623753428e32ce980d948db678f4921</description>
-      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: Cyberdog<br/>Description: ターミナルとサーバーのヘルスダッシュボードを内蔵し、FTP・S3・WebDAV にも対応した SSH/SFTP クライアント。<br/>Website: https://pickywawa.github.io/cyberdog/<br/>Open Source: https://github.com/pickywawa/cyberdog<br/>Commit: Add Cyberdog (#4610)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4a7c21969623753428e32ce980d948db678f4921]]></content:encoded>
-    </item>
-    <item>
-      <title>HistCite Mac</title>
-      <link>https://github.com/yangnim21029/histcite-mac</link>
-      <guid isPermaLink="false">36aa93952ca7855154af79c3b115f19bbdbc4a19:HistCite Mac</guid>
-      <pubDate>Sun, 15 Nov 2026 02:17:08 GMT</pubDate>
-      <category>読み書きツール / その他</category>
-      <description>Category: 読み書きツール / その他
-App: HistCite Mac
-Description: Web of Scienceのエクスポートデータを計量書誌学的に分析し、引用ネットワークを可視化するオープンソースツール。
-Open Source: https://github.com/yangnim21029/histcite-mac
-Commit: Add HistCite Mac to the multilingual app lists (#4609)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/36aa93952ca7855154af79c3b115f19bbdbc4a19</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / その他<br/>App: HistCite Mac<br/>Description: Web of Scienceのエクスポートデータを計量書誌学的に分析し、引用ネットワークを可視化するオープンソースツール。<br/>Open Source: https://github.com/yangnim21029/histcite-mac<br/>Commit: Add HistCite Mac to the multilingual app lists (#4609)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/36aa93952ca7855154af79c3b115f19bbdbc4a19]]></content:encoded>
-    </item>
-    <item>
-      <title>Earshot</title>
-      <link>https://github.com/Bouliw/earshot</link>
-      <guid isPermaLink="false">0240be75bb6d3fcc5f0239e2d1c15dc647b4e925:Earshot</guid>
-      <pubDate>Sun, 15 Nov 2026 01:42:46 GMT</pubDate>
-      <category>音声テキスト変換</category>
-      <description>Category: 音声テキスト変換
-App: Earshot
-Description: 選んだアプリの音声をデバイス上でリアルタイムに文字起こしし、Microsoft Teams では話者名も表示するメニューバーアプリ。
-Open Source: https://github.com/Bouliw/earshot
-Commit: Add Earshot to Voice-to-Text (#3463)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0240be75bb6d3fcc5f0239e2d1c15dc647b4e925</description>
-      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Earshot<br/>Description: 選んだアプリの音声をデバイス上でリアルタイムに文字起こしし、Microsoft Teams では話者名も表示するメニューバーアプリ。<br/>Open Source: https://github.com/Bouliw/earshot<br/>Commit: Add Earshot to Voice-to-Text (#3463)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0240be75bb6d3fcc5f0239e2d1c15dc647b4e925]]></content:encoded>
-    </item>
-    <item>
-      <title>Louppe</title>
-      <link>https://louppe.eu/</link>
-      <guid isPermaLink="false">d4dc37cea264d8b99407925d7cafd4d70e2a8c1e:Louppe</guid>
-      <pubDate>Sun, 15 Nov 2026 01:34:50 GMT</pubDate>
-      <category>デザインとプロダクト / その他のツール</category>
-      <description>Category: デザインとプロダクト / その他のツール
-App: Louppe
-Description: JPEG、RAW、動画のフォルダをそのまま閲覧し、キーボードで残すファイルを選んでコピーできる写真・動画ビューアー兼仕分けツール。ライブラリへの読み込みは不要。
-Website: https://louppe.eu/
-Open Source: https://github.com/murlexander/louppe-media-culler
-App Store: https://apps.apple.com/app/louppe/id6820131477
-Commit: Add Louppe to Other Tools (EN/ZH/JA/KO/PT) (#4173)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4dc37cea264d8b99407925d7cafd4d70e2a8c1e</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / その他のツール<br/>App: Louppe<br/>Description: JPEG、RAW、動画のフォルダをそのまま閲覧し、キーボードで残すファイルを選んでコピーできる写真・動画ビューアー兼仕分けツール。ライブラリへの読み込みは不要。<br/>Website: https://louppe.eu/<br/>Open Source: https://github.com/murlexander/louppe-media-culler<br/>App Store: https://apps.apple.com/app/louppe/id6820131477<br/>Commit: Add Louppe to Other Tools (EN/ZH/JA/KO/PT) (#4173)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4dc37cea264d8b99407925d7cafd4d70e2a8c1e]]></content:encoded>
-    </item>
-    <item>
-      <title>Trace</title>
-      <link>https://github.com/lxyeternal/Trace</link>
-      <guid isPermaLink="false">924fdbae0e4bc4d4c7b133bc77f5c6ce13bdf59d:Trace</guid>
-      <pubDate>Sun, 15 Nov 2026 01:32:24 GMT</pubDate>
-      <category>ユーティリティ / 生産性ツール</category>
-      <description>Category: ユーティリティ / 生産性ツール
-App: Trace
-Description: アプリ、ウィンドウ、ファイル、Web ページを自動で記録する時間トラッカー。データはすべて Mac 内に保存。
-Open Source: https://github.com/lxyeternal/Trace
-Commit: Add Trace activity tracker to Productivity (EN/ZH/JA/KO/PT) (#4605)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/924fdbae0e4bc4d4c7b133bc77f5c6ce13bdf59d</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Trace<br/>Description: アプリ、ウィンドウ、ファイル、Web ページを自動で記録する時間トラッカー。データはすべて Mac 内に保存。<br/>Open Source: https://github.com/lxyeternal/Trace<br/>Commit: Add Trace activity tracker to Productivity (EN/ZH/JA/KO/PT) (#4605)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/924fdbae0e4bc4d4c7b133bc77f5c6ce13bdf59d]]></content:encoded>
-    </item>
-    <item>
-      <title>Keylane</title>
-      <link>https://github.com/Acckion/Keylane</link>
-      <guid isPermaLink="false">25c9d0b42283f582bdab97298cd8d24b18c29377:Keylane</guid>
-      <pubDate>Sun, 15 Nov 2026 01:25:28 GMT</pubDate>
-      <category>ユーティリティ / 生産性ツール</category>
-      <description>Category: ユーティリティ / 生産性ツール
-App: Keylane
-Description: アプリやファイルの検索、クリップボード履歴、システム操作に対応する macOS 26 以降向けのソース公開型キーボードランチャー。
-Open Source: https://github.com/Acckion/Keylane
-Commit: Add Keylane to the macOS app list (#4482)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/25c9d0b42283f582bdab97298cd8d24b18c29377</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Keylane<br/>Description: アプリやファイルの検索、クリップボード履歴、システム操作に対応する macOS 26 以降向けのソース公開型キーボードランチャー。<br/>Open Source: https://github.com/Acckion/Keylane<br/>Commit: Add Keylane to the macOS app list (#4482)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/25c9d0b42283f582bdab97298cd8d24b18c29377]]></content:encoded>
-    </item>
-    <item>
-      <title>MyPack</title>
-      <link>https://mypack.pages.dev</link>
-      <guid isPermaLink="false">bf0000dcc4c90a13393b5969f92cc5585c497b3e:MyPack</guid>
-      <pubDate>Sun, 15 Nov 2026 00:59:36 GMT</pubDate>
-      <category>開発ツール / ハイブリッドアプリケーション用フレームワーク</category>
-      <description>Category: 開発ツール / ハイブリッドアプリケーション用フレームワーク
-App: MyPack
-Description: ウェブサイトをmacOS、Windows、Linux向けのデスクトップアプリにパッケージする。
-Website: https://mypack.pages.dev
-Open Source: https://github.com/sinhong2011/mypack
-Commit: Add MyPack to hybrid application frameworks (#4597)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf0000dcc4c90a13393b5969f92cc5585c497b3e</description>
-      <content:encoded><![CDATA[Category: 開発ツール / ハイブリッドアプリケーション用フレームワーク<br/>App: MyPack<br/>Description: ウェブサイトをmacOS、Windows、Linux向けのデスクトップアプリにパッケージする。<br/>Website: https://mypack.pages.dev<br/>Open Source: https://github.com/sinhong2011/mypack<br/>Commit: Add MyPack to hybrid application frameworks (#4597)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf0000dcc4c90a13393b5969f92cc5585c497b3e]]></content:encoded>
-    </item>
-    <item>
-      <title>Downright</title>
-      <link>https://downright.cc/</link>
-      <guid isPermaLink="false">3574867687dd7a8a912a0f195b74d3ca024913ee:Downright</guid>
-      <pubDate>Sun, 15 Nov 2026 00:49:23 GMT</pubDate>
-      <category>読み書きツール / Markdownツール [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
-      <description>Category: 読み書きツール / Markdownツール [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)
-App: Downright
-Description: 普通のファイルをそのまま開ける、ネイティブでオープンソースのMarkdownリーダー兼エディタ。Quick LookプレビューとFinderサムネイルに対応し、他のアプリやエージェントがファイルを変更するとライブで更新。
-Website: https://downright.cc/
-Open Source: https://github.com/ezzy1630/Downright
-Commit: Add Downright to Markdown tools (#2606)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3574867687dd7a8a912a0f195b74d3ca024913ee</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / Markdownツール [![Awesome List][awesome-list Icon]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Downright<br/>Description: 普通のファイルをそのまま開ける、ネイティブでオープンソースのMarkdownリーダー兼エディタ。Quick LookプレビューとFinderサムネイルに対応し、他のアプリやエージェントがファイルを変更するとライブで更新。<br/>Website: https://downright.cc/<br/>Open Source: https://github.com/ezzy1630/Downright<br/>Commit: Add Downright to Markdown tools (#2606)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3574867687dd7a8a912a0f195b74d3ca024913ee]]></content:encoded>
-    </item>
-    <item>
-      <title>Sheer</title>
-      <link>https://github.com/AzurLiu/sheer</link>
-      <guid isPermaLink="false">f911ef56496c8db99e58db941bda38fd64da2cf3:Sheer</guid>
-      <pubDate>Sat, 14 Nov 2026 12:28:33 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Sheer
-Description: macOS 15 に macOS 26 風の透明なメニューバーをもたらし、壁紙を透かして表示します。
-Open Source: https://github.com/AzurLiu/sheer
-Commit: Add Sheer to Menu Bar Tools (#4592)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f911ef56496c8db99e58db941bda38fd64da2cf3</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Sheer<br/>Description: macOS 15 に macOS 26 風の透明なメニューバーをもたらし、壁紙を透かして表示します。<br/>Open Source: https://github.com/AzurLiu/sheer<br/>Commit: Add Sheer to Menu Bar Tools (#4592)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f911ef56496c8db99e58db941bda38fd64da2cf3]]></content:encoded>
-    </item>
-    <item>
-      <title>Vafa</title>
-      <link>https://github.com/k33ssa/vafa</link>
-      <guid isPermaLink="false">a310caf7d90984eb6d882dcb84b5fafb4b80e57a:Vafa</guid>
-      <pubDate>Sat, 14 Nov 2026 12:18:45 GMT</pubDate>
-      <category>プロキシ・VPNツール</category>
-      <description>Category: プロキシ・VPNツール
-App: Vafa
-Description: 許可された出口国の VPN が接続されるまで、選んだアプリを凍結して通信を遮断するオープンソースの VPN キルスイッチ。
-Open Source: https://github.com/k33ssa/vafa
-Commit: Add Vafa to Proxy and VPN Tools (#4590)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a310caf7d90984eb6d882dcb84b5fafb4b80e57a</description>
-      <content:encoded><![CDATA[Category: プロキシ・VPNツール<br/>App: Vafa<br/>Description: 許可された出口国の VPN が接続されるまで、選んだアプリを凍結して通信を遮断するオープンソースの VPN キルスイッチ。<br/>Open Source: https://github.com/k33ssa/vafa<br/>Commit: Add Vafa to Proxy and VPN Tools (#4590)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a310caf7d90984eb6d882dcb84b5fafb4b80e57a]]></content:encoded>
-    </item>
-    <item>
-      <title>arowser</title>
-      <link>https://github.com/HankMonster/arowser</link>
-      <guid isPermaLink="false">f770fd29882625945168dc0909e51f77c7a89967:arowser</guid>
-      <pubDate>Sat, 14 Nov 2026 11:53:54 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: arowser
-Description: コーディングエージェント向けCLIで駆動する、macOS用のエージェント・プログラマブルな枠なしWebウィンドウ。
-Open Source: https://github.com/HankMonster/arowser
-Commit: Add arowser to Developer Utilities (all four READMEs) (#4572)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f770fd29882625945168dc0909e51f77c7a89967</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: arowser<br/>Description: コーディングエージェント向けCLIで駆動する、macOS用のエージェント・プログラマブルな枠なしWebウィンドウ。<br/>Open Source: https://github.com/HankMonster/arowser<br/>Commit: Add arowser to Developer Utilities (all four READMEs) (#4572)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f770fd29882625945168dc0909e51f77c7a89967]]></content:encoded>
-    </item>
-    <item>
-      <title>BaseHalf</title>
-      <link>https://basehalf.com</link>
-      <guid isPermaLink="false">71a1aa10a557dc05db55a76c064164d2cf8c62ea:BaseHalf</guid>
-      <pubDate>Sat, 14 Nov 2026 07:00:38 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: BaseHalf
-Description: フォルダをノート、PDF、メディアのキャンバスとして開き、Claude CodeやCodexなどのAIエージェントが隣で同じファイルを扱えるオープンソースのデスクトップアプリ。
-Website: https://basehalf.com
-Open Source: https://github.com/Pointa-Labs/basehalf
-Commit: Add BaseHalf to AI Tools (EN/ZH/JA/KO) (#4578)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/71a1aa10a557dc05db55a76c064164d2cf8c62ea</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: BaseHalf<br/>Description: フォルダをノート、PDF、メディアのキャンバスとして開き、Claude CodeやCodexなどのAIエージェントが隣で同じファイルを扱えるオープンソースのデスクトップアプリ。<br/>Website: https://basehalf.com<br/>Open Source: https://github.com/Pointa-Labs/basehalf<br/>Commit: Add BaseHalf to AI Tools (EN/ZH/JA/KO) (#4578)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/71a1aa10a557dc05db55a76c064164d2cf8c62ea]]></content:encoded>
-    </item>
-    <item>
-      <title>LD Manager</title>
-      <link>https://codonic.dev/apps/ldmanager</link>
-      <guid isPermaLink="false">7403697da309ed8194a33210a0e2674d04f8e7c4:LD Manager</guid>
-      <pubDate>Sat, 14 Nov 2026 06:38:36 GMT</pubDate>
+      <title>Fannic</title>
+      <link>https://github.com/HanryYu/Fannic</link>
+      <guid isPermaLink="false">2a69cff7a56fe9779aabdad7cfdea9ef1856629b:Fannic</guid>
+      <pubDate>Sun, 06 Dec 2026 03:31:51 GMT</pubDate>
       <category>ユーティリティ / システム関連ツール</category>
       <description>Category: ユーティリティ / システム関連ツール
-App: LD Manager
-Description: すべての LaunchAgent と LaunchDaemon を表示し、ジョブが動かない理由を説明し、差分とバックアップ付きで plist を損失なく編集できるオープンソースの launchd マネージャー。
-Website: https://codonic.dev/apps/ldmanager
-Open Source: https://github.com/roeehrl/ldmanager
-Commit: Add LD Manager to System Related Tools (#4573)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7403697da309ed8194a33210a0e2674d04f8e7c4</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / システム関連ツール<br/>App: LD Manager<br/>Description: すべての LaunchAgent と LaunchDaemon を表示し、ジョブが動かない理由を説明し、差分とバックアップ付きで plist を損失なく編集できるオープンソースの launchd マネージャー。<br/>Website: https://codonic.dev/apps/ldmanager<br/>Open Source: https://github.com/roeehrl/ldmanager<br/>Commit: Add LD Manager to System Related Tools (#4573)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7403697da309ed8194a33210a0e2674d04f8e7c4]]></content:encoded>
+App: Fannic
+Description: Macの高負荷時の冷却を予測可能にするネイティブファン制御アプリ。カスタム温度カーブ、温度に応じて色が変わるメニューバーと時間指定の回転数固定、フェイルセーフなXPCヘルパーを搭載。
+Open Source: https://github.com/HanryYu/Fannic
+Commit: Add Fannic to System Tools (#5515)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / システム関連ツール<br/>App: Fannic<br/>Description: Macの高負荷時の冷却を予測可能にするネイティブファン制御アプリ。カスタム温度カーブ、温度に応じて色が変わるメニューバーと時間指定の回転数固定、フェイルセーフなXPCヘルパーを搭載。<br/>Open Source: https://github.com/HanryYu/Fannic<br/>Commit: Add Fannic to System Tools (#5515)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b]]></content:encoded>
     </item>
     <item>
-      <title>Takeline</title>
-      <link>https://github.com/Bouliw/takeline</link>
-      <guid isPermaLink="false">24819d74197eb50e8d77d149b1aa16e931183b22:Takeline</guid>
-      <pubDate>Sat, 14 Nov 2026 04:14:40 GMT</pubDate>
+      <title>Donut Browser</title>
+      <link>https://donutbrowser.com/</link>
+      <guid isPermaLink="false">6d75991245f3b7023b6a399859431d3cb4f3fd29:Donut Browser</guid>
+      <pubDate>Sun, 06 Dec 2026 03:04:55 GMT</pubDate>
+      <category>ブラウザ</category>
+      <description>Category: ブラウザ
+App: Donut Browser
+Description: プロファイルごとに独自のフィンガープリント、Cookie、プロキシを持ち、アカウント不要でテレメトリも送信しないアンチディテクトブラウザ。
+Website: https://donutbrowser.com/
+Open Source: https://github.com/donutbrowser/donutbrowser
+Commit: Add Donut Browser (#5511)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6d75991245f3b7023b6a399859431d3cb4f3fd29</description>
+      <content:encoded><![CDATA[Category: ブラウザ<br/>App: Donut Browser<br/>Description: プロファイルごとに独自のフィンガープリント、Cookie、プロキシを持ち、アカウント不要でテレメトリも送信しないアンチディテクトブラウザ。<br/>Website: https://donutbrowser.com/<br/>Open Source: https://github.com/donutbrowser/donutbrowser<br/>Commit: Add Donut Browser (#5511)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6d75991245f3b7023b6a399859431d3cb4f3fd29]]></content:encoded>
+    </item>
+    <item>
+      <title>Hue Configurator</title>
+      <link>https://github.com/syky27/hue-configurator</link>
+      <guid isPermaLink="false">3b9849553bc77b9b7bc740f270b0214f360699ed:Hue Configurator</guid>
+      <pubDate>Sun, 06 Dec 2026 02:51:15 GMT</pubDate>
+      <category>ユーティリティ / 一般ツール</category>
+      <description>Category: ユーティリティ / 一般ツール
+App: Hue Configurator
+Description: Philips Hueのホームを設定。部屋とゾーン、シーン、スイッチとモーションセンサーのプログラム、ファームウェア更新、ブリッジのバックアップを、ローカルネットワークだけで扱う。
+Open Source: https://github.com/syky27/hue-configurator
+Commit: Add Hue Configurator to General Tools (#5499)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Hue Configurator<br/>Description: Philips Hueのホームを設定。部屋とゾーン、シーン、スイッチとモーションセンサーのプログラム、ファームウェア更新、ブリッジのバックアップを、ローカルネットワークだけで扱う。<br/>Open Source: https://github.com/syky27/hue-configurator<br/>Commit: Add Hue Configurator to General Tools (#5499)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed]]></content:encoded>
+    </item>
+    <item>
+      <title>VoxCarrel</title>
+      <link>https://voxcarrel.com/</link>
+      <guid isPermaLink="false">9af1b52404779ce61a749fc3b122646bbdc9c966:VoxCarrel</guid>
+      <pubDate>Sun, 06 Dec 2026 02:48:27 GMT</pubDate>
+      <category>読み書きツール / 電子書籍</category>
+      <description>Category: 読み書きツール / 電子書籍
+App: VoxCarrel
+Description: オーディオブック、電子書籍、コミックをまとめて管理するネイティブのライブラリ管理アプリ。ファイルは通常のフォルダに保存され、Kindle、Kobo、Audible のハイライトも取り込めます。
+Website: https://voxcarrel.com/
+Open Source: https://github.com/gemglobalventures/voxcarrel
+Commit: Add VoxCarrel to Ebooks (#5496)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / 電子書籍<br/>App: VoxCarrel<br/>Description: オーディオブック、電子書籍、コミックをまとめて管理するネイティブのライブラリ管理アプリ。ファイルは通常のフォルダに保存され、Kindle、Kobo、Audible のハイライトも取り込めます。<br/>Website: https://voxcarrel.com/<br/>Open Source: https://github.com/gemglobalventures/voxcarrel<br/>Commit: Add VoxCarrel to Ebooks (#5496)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966]]></content:encoded>
+    </item>
+    <item>
+      <title>Bellcote</title>
+      <link>https://github.com/ahmetmemiguven/Bellcote</link>
+      <guid isPermaLink="false">60d8b5b97211c52381ece97b43851109f7c83816:Bellcote</guid>
+      <pubDate>Sun, 06 Dec 2026 02:37:03 GMT</pubDate>
+      <category>コミュニケーション / コラボレーションとチームツール</category>
+      <description>Category: コミュニケーション / コラボレーションとチームツール
+App: Bellcote
+Description: SwiftUIで作られた、Liquid GlassポップオーバーのWhatsApp Web向け非公式ネイティブメニューバークライアント。
+Open Source: https://github.com/ahmetmemiguven/Bellcote
+Commit: Add Bellcote (#5501)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816</description>
+      <content:encoded><![CDATA[Category: コミュニケーション / コラボレーションとチームツール<br/>App: Bellcote<br/>Description: SwiftUIで作られた、Liquid GlassポップオーバーのWhatsApp Web向け非公式ネイティブメニューバークライアント。<br/>Open Source: https://github.com/ahmetmemiguven/Bellcote<br/>Commit: Add Bellcote (#5501)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816]]></content:encoded>
+    </item>
+    <item>
+      <title>Zapret2Mac</title>
+      <link>https://github.com/ProxedService/zapret2-mac</link>
+      <guid isPermaLink="false">79cdf2bd82784030fdf75074358f571038a7eb4f:Zapret2Mac</guid>
+      <pubDate>Sun, 06 Dec 2026 02:29:51 GMT</pubDate>
+      <category>プロキシ・VPNツール</category>
+      <description>Category: プロキシ・VPNツール
+App: Zapret2Mac
+Description: プロバイダーがDPIでYouTubeやDiscordを制限している場合に、zapret2エンジンでVPNなしにアクセスを回復するメニューバーアプリ。
+Open Source: https://github.com/ProxedService/zapret2-mac
+Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f</description>
+      <content:encoded><![CDATA[Category: プロキシ・VPNツール<br/>App: Zapret2Mac<br/>Description: プロバイダーがDPIでYouTubeやDiscordを制限している場合に、zapret2エンジンでVPNなしにアクセスを回復するメニューバーアプリ。<br/>Open Source: https://github.com/ProxedService/zapret2-mac<br/>Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f]]></content:encoded>
+    </item>
+    <item>
+      <title>Spotube</title>
+      <link>https://spotube.org</link>
+      <guid isPermaLink="false">7ee1b8605db2e09c7bbe0657a658fe740517d642:Spotube</guid>
+      <pubDate>Sat, 05 Dec 2026 14:37:00 GMT</pubDate>
+      <category>オーディオ・ビデオツール</category>
+      <description>Category: オーディオ・ビデオツール
+App: Spotube
+Description: クロスプラットフォームのオープンソース音楽ストリーミングアプリ。プラグインで拡張でき、同期歌詞と曲のダウンロードに対応。
+Website: https://spotube.org
+Open Source: https://github.com/KRTirtho/spotube
+Commit: Add Spotube to Audio and Video Tools (#5494)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Spotube<br/>Description: クロスプラットフォームのオープンソース音楽ストリーミングアプリ。プラグインで拡張でき、同期歌詞と曲のダウンロードに対応。<br/>Website: https://spotube.org<br/>Open Source: https://github.com/KRTirtho/spotube<br/>Commit: Add Spotube to Audio and Video Tools (#5494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642]]></content:encoded>
+    </item>
+    <item>
+      <title>Seven</title>
+      <link>https://github.com/crismakes/Seven</link>
+      <guid isPermaLink="false">81c242e20c8b279d956066a9413ec50814aebdaa:Seven</guid>
+      <pubDate>Sat, 05 Dec 2026 14:30:57 GMT</pubDate>
+      <category>翻訳ツール</category>
+      <description>Category: 翻訳ツール
+App: Seven
+Description: スクリーンショット上の元の位置に翻訳を表示し、注釈とオンデバイスOCRにも対応するメニューバーツール。
+Open Source: https://github.com/crismakes/Seven
+Commit: Add Seven to Translation Tools (#5492)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa</description>
+      <content:encoded><![CDATA[Category: 翻訳ツール<br/>App: Seven<br/>Description: スクリーンショット上の元の位置に翻訳を表示し、注釈とオンデバイスOCRにも対応するメニューバーツール。<br/>Open Source: https://github.com/crismakes/Seven<br/>Commit: Add Seven to Translation Tools (#5492)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa]]></content:encoded>
+    </item>
+    <item>
+      <title>MyXterm</title>
+      <link>https://myxterm.org</link>
+      <guid isPermaLink="false">2c4024de4204cf0f77417681ea18f2344cb1a8a6:MyXterm</guid>
+      <pubDate>Sat, 05 Dec 2026 11:46:21 GMT</pubDate>
+      <category>ターミナルアプリ</category>
+      <description>Category: ターミナルアプリ
+App: MyXterm
+Description: タブ式の SSH・Telnet・シリアルターミナル、SFTP パネル、トンネル、内蔵の RDP・VNC タブを備えたオープンソースの SSH クライアント兼接続マネージャー。
+Website: https://myxterm.org
+Open Source: https://github.com/adramelech/MyXterm
+Commit: Add MyXterm to Terminal Apps (#5474)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
+      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: MyXterm<br/>Description: タブ式の SSH・Telnet・シリアルターミナル、SFTP パネル、トンネル、内蔵の RDP・VNC タブを備えたオープンソースの SSH クライアント兼接続マネージャー。<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
+    </item>
+    <item>
+      <title>Explorer for Mac</title>
+      <link>https://github.com/vp-k/explorer-for-mac</link>
+      <guid isPermaLink="false">60c5d6e3988599925290f2c21659a1b368daee80:Explorer for Mac</guid>
+      <pubDate>Sat, 05 Dec 2026 11:24:05 GMT</pubDate>
+      <category>ユーティリティ / Finderツール</category>
+      <description>Category: ユーティリティ / Finderツール
+App: Explorer for Mac
+Description: Windows 11 のエクスプローラーと同じ操作感のネイティブファイルマネージャー。Enter で開く、F2 で名前の変更、切り取りと貼り付け、パスを直接入力できるアドレスバーに対応。
+Open Source: https://github.com/vp-k/explorer-for-mac
+Commit: Add Explorer for Mac to Finder Tools (#5490)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60c5d6e3988599925290f2c21659a1b368daee80</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / Finderツール<br/>App: Explorer for Mac<br/>Description: Windows 11 のエクスプローラーと同じ操作感のネイティブファイルマネージャー。Enter で開く、F2 で名前の変更、切り取りと貼り付け、パスを直接入力できるアドレスバーに対応。<br/>Open Source: https://github.com/vp-k/explorer-for-mac<br/>Commit: Add Explorer for Mac to Finder Tools (#5490)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60c5d6e3988599925290f2c21659a1b368daee80]]></content:encoded>
+    </item>
+    <item>
+      <title>Freshen</title>
+      <link>https://freshen.gatheon.com</link>
+      <guid isPermaLink="false">82f96df72f91c4274f0a547b87acb6c51a708a8f:Freshen</guid>
+      <pubDate>Sat, 05 Dec 2026 09:12:08 GMT</pubDate>
+      <category>ユーティリティ / 一般ツール</category>
+      <description>Category: ユーティリティ / 一般ツール
+App: Freshen
+Description: 「アプリケーション」内のすべてのアプリを各アプリの配信元、Homebrew、GitHub、App Storeから更新。旧バージョンを3日間保持して元に戻せ、開発者署名を確認済みのアプリ一覧も付属。
+Website: https://freshen.gatheon.com
+Open Source: https://github.com/depthsky2016/freshen
+Commit: Add Freshen to General Tools (#5482)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Freshen<br/>Description: 「アプリケーション」内のすべてのアプリを各アプリの配信元、Homebrew、GitHub、App Storeから更新。旧バージョンを3日間保持して元に戻せ、開発者署名を確認済みのアプリ一覧も付属。<br/>Website: https://freshen.gatheon.com<br/>Open Source: https://github.com/depthsky2016/freshen<br/>Commit: Add Freshen to General Tools (#5482)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f]]></content:encoded>
+    </item>
+    <item>
+      <title>Lokyr</title>
+      <link>https://lokyr.dev</link>
+      <guid isPermaLink="false">75c5578ecd408c2dff6471162429e57eb8845f37:Lokyr</guid>
+      <pubDate>Sat, 05 Dec 2026 04:30:27 GMT</pubDate>
+      <category>ターミナルアプリ</category>
+      <description>Category: ターミナルアプリ
+App: Lokyr
+Description: Rust で書かれた高速ターミナル。タブ、分割ペイン、検索はすべてプラグインで、サードパーティ製プラグインは Luau のサンドボックスで動作します。
+Website: https://lokyr.dev
+Open Source: https://github.com/sephiroth74/lokyr
+Commit: Add Lokyr to Terminal Apps (#5467)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37</description>
+      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: Lokyr<br/>Description: Rust で書かれた高速ターミナル。タブ、分割ペイン、検索はすべてプラグインで、サードパーティ製プラグインは Luau のサンドボックスで動作します。<br/>Website: https://lokyr.dev<br/>Open Source: https://github.com/sephiroth74/lokyr<br/>Commit: Add Lokyr to Terminal Apps (#5467)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37]]></content:encoded>
+    </item>
+    <item>
+      <title>Frostline</title>
+      <link>https://yorben.me/frostline/</link>
+      <guid isPermaLink="false">46bd40fa8a3868a1710adcaa24f9199723a7f632:Frostline</guid>
+      <pubDate>Sat, 05 Dec 2026 04:24:57 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Frostline
+Description: すべてのウインドウの上に雪が積もり、小さな赤い除雪車がときどき来て雪を押し落とす。Windows にも対応。
+Website: https://yorben.me/frostline/
+Open Source: https://github.com/Yvsleyen00941/Frostline
+Commit: Add Frostline to Menu Bar Tools (#5466)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Frostline<br/>Description: すべてのウインドウの上に雪が積もり、小さな赤い除雪車がときどき来て雪を押し落とす。Windows にも対応。<br/>Website: https://yorben.me/frostline/<br/>Open Source: https://github.com/Yvsleyen00941/Frostline<br/>Commit: Add Frostline to Menu Bar Tools (#5466)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632]]></content:encoded>
+    </item>
+    <item>
+      <title>Devot</title>
+      <link>https://devot.online</link>
+      <guid isPermaLink="false">b243ba4b4a7100d03600089d4a061dd5c2cd4889:Devot</guid>
+      <pubDate>Sat, 05 Dec 2026 03:51:54 GMT</pubDate>
+      <category>読み書きツール / メモ・ノート</category>
+      <description>Category: 読み書きツール / メモ・ノート
+App: Devot
+Description: エンドツーエンド暗号化同期と外部エディタ向けの双方向 Markdown フォルダを備えた、ローカルファーストの Markdown ノートアプリ。
+Website: https://devot.online
+Commit: Add Devot to Note-taking (#5463)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b243ba4b4a7100d03600089d4a061dd5c2cd4889</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Devot<br/>Description: エンドツーエンド暗号化同期と外部エディタ向けの双方向 Markdown フォルダを備えた、ローカルファーストの Markdown ノートアプリ。<br/>Website: https://devot.online<br/>Commit: Add Devot to Note-taking (#5463)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b243ba4b4a7100d03600089d4a061dd5c2cd4889]]></content:encoded>
+    </item>
+    <item>
+      <title>Cadenza</title>
+      <link>https://dragonkingio.github.io/cadenza-site/</link>
+      <guid isPermaLink="false">593907444f3393c3f6b9e58b3d08ad2afbbc63cd:Cadenza</guid>
+      <pubDate>Sat, 05 Dec 2026 03:40:57 GMT</pubDate>
+      <category>音声テキスト変換</category>
+      <description>Category: 音声テキスト変換
+App: Cadenza
+Description: 無料のオープンソース macOS 音声入力ツール。ホットキーを押しながら話すと、カーソル位置にテキストが入力され、音声はローカルモデルで認識されるため、アカウント不要で音声のアップロードもない。 [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)
+Website: https://dragonkingio.github.io/cadenza-site/
+Commit: Add Cadenza to Voice-to-Text (#5461)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd</description>
+      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Cadenza<br/>Description: 無料のオープンソース macOS 音声入力ツール。ホットキーを押しながら話すと、カーソル位置にテキストが入力され、音声はローカルモデルで認識されるため、アカウント不要で音声のアップロードもない。 [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)<br/>Website: https://dragonkingio.github.io/cadenza-site/<br/>Commit: Add Cadenza to Voice-to-Text (#5461)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd]]></content:encoded>
+    </item>
+    <item>
+      <title>FastRevers</title>
+      <link>https://fastrevers.com</link>
+      <guid isPermaLink="false">2b61b570ac928f9ca3e1a213cee2771f0a81a275:FastRevers</guid>
+      <pubDate>Sat, 05 Dec 2026 02:51:51 GMT</pubDate>
+      <category>入力方法</category>
+      <description>Category: 入力方法
+App: FastRevers
+Description: ロシア語と英語のキーボード配列切り替えツール。間違った配列で入力した単語を打ち直し、配列を切り替えます。
+Website: https://fastrevers.com
+Open Source: https://github.com/U-Said/FastRevers
+Commit: Add FastRevers to Input Methods (#5459)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275</description>
+      <content:encoded><![CDATA[Category: 入力方法<br/>App: FastRevers<br/>Description: ロシア語と英語のキーボード配列切り替えツール。間違った配列で入力した単語を打ち直し、配列を切り替えます。<br/>Website: https://fastrevers.com<br/>Open Source: https://github.com/U-Said/FastRevers<br/>Commit: Add FastRevers to Input Methods (#5459)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275]]></content:encoded>
+    </item>
+    <item>
+      <title>LuxCurve</title>
+      <link>https://github.com/nonml/LuxCurve</link>
+      <guid isPermaLink="false">8fee27c4912c719dab75945ce9267ca9505be512:LuxCurve</guid>
+      <pubDate>Fri, 04 Dec 2026 17:23:15 GMT</pubDate>
+      <category>ユーティリティ / 生活の質の向上</category>
+      <description>Category: ユーティリティ / 生活の質の向上
+App: LuxCurve
+Description: 内蔵ディスプレイの自動輝度調整を、自分の好みに合わせて校正した輝度と色温度のカーブで置き換えるオープンソースのメニューバーアプリ。
+Open Source: https://github.com/nonml/LuxCurve
+Commit: Add LuxCurve to Quality of Life Improvements (#5455)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 生活の質の向上<br/>App: LuxCurve<br/>Description: 内蔵ディスプレイの自動輝度調整を、自分の好みに合わせて校正した輝度と色温度のカーブで置き換えるオープンソースのメニューバーアプリ。<br/>Open Source: https://github.com/nonml/LuxCurve<br/>Commit: Add LuxCurve to Quality of Life Improvements (#5455)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512]]></content:encoded>
+    </item>
+    <item>
+      <title>AMR</title>
+      <link>https://amraudio.app</link>
+      <guid isPermaLink="false">9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4:AMR</guid>
+      <pubDate>Fri, 04 Dec 2026 11:33:53 GMT</pubDate>
+      <category>オーディオ・ビデオツール</category>
+      <description>Category: オーディオ・ビデオツール
+App: AMR
+Description: Apple Music 向けのメニューバー常駐ロスレスオーディオサーバー。DAC サンプルレートの自動切り替え、64ビット DSD256/PCM DSP、室内 Auto-PEQ 補正、スマホ・タブレットからのリモート操作に対応。
+Website: https://amraudio.app
+Open Source: https://github.com/1orgar/amr
+Commit: Add AMR to Audio and Video Tools (#5449)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: AMR<br/>Description: Apple Music 向けのメニューバー常駐ロスレスオーディオサーバー。DAC サンプルレートの自動切り替え、64ビット DSD256/PCM DSP、室内 Auto-PEQ 補正、スマホ・タブレットからのリモート操作に対応。<br/>Website: https://amraudio.app<br/>Open Source: https://github.com/1orgar/amr<br/>Commit: Add AMR to Audio and Video Tools (#5449)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4]]></content:encoded>
+    </item>
+    <item>
+      <title>dotPen</title>
+      <link>https://dotpen.app</link>
+      <guid isPermaLink="false">4a5c6893af7353085b7f0ba1cad098942eb3b0f0:dotPen</guid>
+      <pubDate>Fri, 04 Dec 2026 11:09:00 GMT</pubDate>
+      <category>読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: 読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: dotPen
+Description: コーディングエージェントが書く計画書や仕様書のためのMarkdownリーダー。前回読んだ後に変わった箇所をマーク。
+Website: https://dotpen.app
+Open Source: https://github.com/dotbrainhq/dotpen
+Commit: Add dotPen to Markdown Tools (#5398)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4a5c6893af7353085b7f0ba1cad098942eb3b0f0</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: dotPen<br/>Description: コーディングエージェントが書く計画書や仕様書のためのMarkdownリーダー。前回読んだ後に変わった箇所をマーク。<br/>Website: https://dotpen.app<br/>Open Source: https://github.com/dotbrainhq/dotpen<br/>Commit: Add dotPen to Markdown Tools (#5398)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4a5c6893af7353085b7f0ba1cad098942eb3b0f0]]></content:encoded>
+    </item>
+    <item>
+      <title>Bento</title>
+      <link>https://takeitapart.app/</link>
+      <guid isPermaLink="false">55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5:Bento</guid>
+      <pubDate>Fri, 04 Dec 2026 11:05:40 GMT</pubDate>
+      <category>教育</category>
+      <description>Category: 教育
+App: Bento
+Description: ソフトウェアの仕組みを学べる。質問するとコードが実際に動くレッスンになり、GitHub リポジトリを貼るとアプリ全体を一枚の図とやさしい言葉で示す。
+Website: https://takeitapart.app/
+Open Source: https://github.com/lhz56/bento
+Commit: Add Bento to Education (#5395)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5</description>
+      <content:encoded><![CDATA[Category: 教育<br/>App: Bento<br/>Description: ソフトウェアの仕組みを学べる。質問するとコードが実際に動くレッスンになり、GitHub リポジトリを貼るとアプリ全体を一枚の図とやさしい言葉で示す。<br/>Website: https://takeitapart.app/<br/>Open Source: https://github.com/lhz56/bento<br/>Commit: Add Bento to Education (#5395)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5]]></content:encoded>
+    </item>
+    <item>
+      <title>EQ</title>
+      <link>https://dylenq.github.io/macos-parametric-eq/</link>
+      <guid isPermaLink="false">92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8:EQ</guid>
+      <pubDate>Fri, 04 Dec 2026 10:53:12 GMT</pubDate>
+      <category>オーディオ・ビデオツール / オーディオ録音・処理</category>
+      <description>Category: オーディオ・ビデオツール / オーディオ録音・処理
+App: EQ
+Description: AutoEq プロファイルを読み込める、オーディオドライバ不要の無料オープンソースのシステム全体向けパラメトリックイコライザー。
+Website: https://dylenq.github.io/macos-parametric-eq/
+Open Source: https://github.com/dylenq/macos-parametric-eq
+Commit: Add EQ to Audio and Video Tools (#5394)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール / オーディオ録音・処理<br/>App: EQ<br/>Description: AutoEq プロファイルを読み込める、オーディオドライバ不要の無料オープンソースのシステム全体向けパラメトリックイコライザー。<br/>Website: https://dylenq.github.io/macos-parametric-eq/<br/>Open Source: https://github.com/dylenq/macos-parametric-eq<br/>Commit: Add EQ to Audio and Video Tools (#5394)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8]]></content:encoded>
+    </item>
+    <item>
+      <title>vz</title>
+      <link>https://rayanparsa.github.io/vz/</link>
+      <guid isPermaLink="false">6e458f635531d6170c3191a2a2fd46d39f4b017e:vz</guid>
+      <pubDate>Fri, 04 Dec 2026 07:27:34 GMT</pubDate>
+      <category>開発ツール / 仮想化</category>
+      <description>Category: 開発ツール / 仮想化
+App: vz
+Description: 1つのYAMLファイルからLinux仮想マシン、スイッチ、ケーブルで構成されるラボを構築するオープンソースのコマンドラインツール。
+Website: https://rayanparsa.github.io/vz/
+Open Source: https://github.com/rayanparsa/vz
+Commit: Add vz to Virtualization (#5392)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 仮想化<br/>App: vz<br/>Description: 1つのYAMLファイルからLinux仮想マシン、スイッチ、ケーブルで構成されるラボを構築するオープンソースのコマンドラインツール。<br/>Website: https://rayanparsa.github.io/vz/<br/>Open Source: https://github.com/rayanparsa/vz<br/>Commit: Add vz to Virtualization (#5392)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e]]></content:encoded>
+    </item>
+    <item>
+      <title>Aster</title>
+      <link>https://aster.foo/</link>
+      <guid isPermaLink="false">d632b9e2b72418a3cfe42b49bffa8824094ea504:Aster</guid>
+      <pubDate>Fri, 04 Dec 2026 06:37:46 GMT</pubDate>
+      <category>ターミナルアプリ</category>
+      <description>Category: ターミナルアプリ
+App: Aster
+Description: Ghostty を使用したオープンソースの AppKit ターミナルワークスペースで、分割ペイン、ファイル閲覧、Markdown プレビューに対応。
+Website: https://aster.foo/
+Open Source: https://github.com/OpenFabrica/aster
+Commit: Add Aster to Terminal Apps (EN/ZH/JA/KO) (#3889)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d632b9e2b72418a3cfe42b49bffa8824094ea504</description>
+      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: Aster<br/>Description: Ghostty を使用したオープンソースの AppKit ターミナルワークスペースで、分割ペイン、ファイル閲覧、Markdown プレビューに対応。<br/>Website: https://aster.foo/<br/>Open Source: https://github.com/OpenFabrica/aster<br/>Commit: Add Aster to Terminal Apps (EN/ZH/JA/KO) (#3889)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d632b9e2b72418a3cfe42b49bffa8824094ea504]]></content:encoded>
+    </item>
+    <item>
+      <title>Metanoia Clean</title>
+      <link>https://github.com/juanfraguirao/metanoia-clean</link>
+      <guid isPermaLink="false">c2392edb504220046073be07b7668c6695e5631a:Metanoia Clean</guid>
+      <pubDate>Fri, 04 Dec 2026 05:52:05 GMT</pubDate>
+      <category>ユーティリティ / クリーンアップとアンインストール</category>
+      <description>Category: ユーティリティ / クリーンアップとアンインストール
+App: Metanoia Clean
+Description: ジャンク、大きなファイル、重複ファイル、アプリの残骸を掃除できる無料・オープンソースのSwiftUIクリーナー。サンバースト型のディスクマップを備え、削除はすべてゴミ箱へ移動し、保護フォルダには触れません。
+Open Source: https://github.com/juanfraguirao/metanoia-clean
+Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: Metanoia Clean<br/>Description: ジャンク、大きなファイル、重複ファイル、アプリの残骸を掃除できる無料・オープンソースのSwiftUIクリーナー。サンバースト型のディスクマップを備え、削除はすべてゴミ箱へ移動し、保護フォルダには触れません。<br/>Open Source: https://github.com/juanfraguirao/metanoia-clean<br/>Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a]]></content:encoded>
+    </item>
+    <item>
+      <title>SpaceGlance</title>
+      <link>https://github.com/DenisVisualStudio/SpaceGlance</link>
+      <guid isPermaLink="false">198f1a38e32f69e3a69d221c820a8bc1b4486a28:SpaceGlance</guid>
+      <pubDate>Fri, 04 Dec 2026 05:43:17 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: SpaceGlance
+Description: すべてのディスクの使用量と空き容量を、メニューバー（リング・バー・数値）とデスクトップウィジェットで表示し、残りが少ないと色で警告します。
+Open Source: https://github.com/DenisVisualStudio/SpaceGlance
+Commit: Add SpaceGlance (#5430)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: SpaceGlance<br/>Description: すべてのディスクの使用量と空き容量を、メニューバー（リング・バー・数値）とデスクトップウィジェットで表示し、残りが少ないと色で警告します。<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
+    </item>
+    <item>
+      <title>MicaRec</title>
+      <link>https://micalius.com/micarec/</link>
+      <guid isPermaLink="false">ed3e8c0f2a9491799facdcc2d00e247a6812c560:MicaRec</guid>
+      <pubDate>Fri, 04 Dec 2026 05:34:27 GMT</pubDate>
+      <category>データ復旧ツール</category>
+      <description>Category: データ復旧ツール
+App: MicaRec
+Description: SDカードや外付けドライブの隠しファイルを検索し、削除された録音などのファイルを復元できるツールで、スキャンとプレビューは無料、復元は有料。
+Website: https://micalius.com/micarec/
+Commit: Add MicaRec to Data Recovery Tools (#5411)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed3e8c0f2a9491799facdcc2d00e247a6812c560</description>
+      <content:encoded><![CDATA[Category: データ復旧ツール<br/>App: MicaRec<br/>Description: SDカードや外付けドライブの隠しファイルを検索し、削除された録音などのファイルを復元できるツールで、スキャンとプレビューは無料、復元は有料。<br/>Website: https://micalius.com/micarec/<br/>Commit: Add MicaRec to Data Recovery Tools (#5411)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed3e8c0f2a9491799facdcc2d00e247a6812c560]]></content:encoded>
+    </item>
+    <item>
+      <title>MacGet</title>
+      <link>https://macget.suryansh.work/</link>
+      <guid isPermaLink="false">ad270d4f879d9f87f73b687f85831e199375f850:MacGet</guid>
+      <pubDate>Fri, 04 Dec 2026 05:26:09 GMT</pubDate>
+      <category>ダウンロード管理ツール</category>
+      <description>Category: ダウンロード管理ツール
+App: MacGet
+Description: 各ホストの接続上限を学習し、中断したダウンロードを再開し、ブラウザのダウンロードを取り込み、動画と BitTorrent にも対応するネイティブのオープンソースダウンロードマネージャー。
+Website: https://macget.suryansh.work/
+Open Source: https://github.com/Suryansh-Codes2209/Macget
+Commit: Add MacGet to Download Management Tools (#5410)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad270d4f879d9f87f73b687f85831e199375f850</description>
+      <content:encoded><![CDATA[Category: ダウンロード管理ツール<br/>App: MacGet<br/>Description: 各ホストの接続上限を学習し、中断したダウンロードを再開し、ブラウザのダウンロードを取り込み、動画と BitTorrent にも対応するネイティブのオープンソースダウンロードマネージャー。<br/>Website: https://macget.suryansh.work/<br/>Open Source: https://github.com/Suryansh-Codes2209/Macget<br/>Commit: Add MacGet to Download Management Tools (#5410)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad270d4f879d9f87f73b687f85831e199375f850]]></content:encoded>
+    </item>
+    <item>
+      <title>Flow Notes</title>
+      <link>https://inchigor.com/flow-notes/</link>
+      <guid isPermaLink="false">fedf35115addc4b9239ba6fa9284ed6499104147:Flow Notes</guid>
+      <pubDate>Fri, 04 Dec 2026 05:19:41 GMT</pubDate>
+      <category>読み書きツール / メモ・ノート</category>
+      <description>Category: 読み書きツール / メモ・ノート
+App: Flow Notes
+Description: 自分とのチャットのように記録するローカルファーストのメモアプリ。macOSとAndroid間の暗号化同期は任意で利用できます。
+Website: https://inchigor.com/flow-notes/
+Open Source: https://github.com/inchigor/flow-notes
+Commit: Add Flow Notes to Note-taking (#5408)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Flow Notes<br/>Description: 自分とのチャットのように記録するローカルファーストのメモアプリ。macOSとAndroid間の暗号化同期は任意で利用できます。<br/>Website: https://inchigor.com/flow-notes/<br/>Open Source: https://github.com/inchigor/flow-notes<br/>Commit: Add Flow Notes to Note-taking (#5408)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147]]></content:encoded>
+    </item>
+    <item>
+      <title>Glim</title>
+      <link>https://github.com/glimapp/glim</link>
+      <guid isPermaLink="false">65c04b9b2658db3f5491027f73ee5beebc0f07fa:Glim</guid>
+      <pubDate>Fri, 04 Dec 2026 05:07:16 GMT</pubDate>
+      <category>読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: 読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Glim
+Description: Markdownの図表・数式、文書やデータのプレビュー、基本的なテキスト編集に対応したオープンソースのファイルビューア。
+Open Source: https://github.com/glimapp/glim
+Commit: Add Glim Markdown file viewer (#3533)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Glim<br/>Description: Markdownの図表・数式、文書やデータのプレビュー、基本的なテキスト編集に対応したオープンソースのファイルビューア。<br/>Open Source: https://github.com/glimapp/glim<br/>Commit: Add Glim Markdown file viewer (#3533)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa]]></content:encoded>
+    </item>
+    <item>
+      <title>AccordAgents</title>
+      <link>https://accordagents.com/</link>
+      <guid isPermaLink="false">811011640ef36d459f83d7aaedd631eca3e44986:AccordAgents</guid>
+      <pubDate>Fri, 04 Dec 2026 05:01:20 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: AccordAgents
+Description: Claude Code、Codex CLI、Gemini、オープンモデルが一つのプロジェクトチャットでコードの開発に協力し、ユーザーが操作を承認したり、複数のモデルが決定に署名したりできる無料のデスクトップアプリ。
+Website: https://accordagents.com/
+Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app
+Commit: Add AccordAgents to AI Tools (#5406)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: AccordAgents<br/>Description: Claude Code、Codex CLI、Gemini、オープンモデルが一つのプロジェクトチャットでコードの開発に協力し、ユーザーが操作を承認したり、複数のモデルが決定に署名したりできる無料のデスクトップアプリ。<br/>Website: https://accordagents.com/<br/>Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app<br/>Commit: Add AccordAgents to AI Tools (#5406)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986]]></content:encoded>
+    </item>
+    <item>
+      <title>StepCast</title>
+      <link>https://stepcast.meloza.app</link>
+      <guid isPermaLink="false">0a145a0e42806510b79bc1b6a485e8b82eee08d9:StepCast</guid>
+      <pubDate>Fri, 04 Dec 2026 04:55:05 GMT</pubDate>
+      <category>デザインとプロダクト / 画面録画</category>
+      <description>Category: デザインとプロダクト / 画面録画
+App: StepCast
+Description: クリック操作を自動で記録し、インタラクティブなHTMLガイド、Markdown手順書、機密情報をマスクしたスクリーンショットを生成するメニューバーアプリ。ローカル検索可能な知識庫を備え、無料・有料プランに対応。
+Website: https://stepcast.meloza.app
+Open Source: https://github.com/zhanghucheng/stepcast
+Commit: Add StepCast to Screen Recording (#5426)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / 画面録画<br/>App: StepCast<br/>Description: クリック操作を自動で記録し、インタラクティブなHTMLガイド、Markdown手順書、機密情報をマスクしたスクリーンショットを生成するメニューバーアプリ。ローカル検索可能な知識庫を備え、無料・有料プランに対応。<br/>Website: https://stepcast.meloza.app<br/>Open Source: https://github.com/zhanghucheng/stepcast<br/>Commit: Add StepCast to Screen Recording (#5426)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9]]></content:encoded>
+    </item>
+    <item>
+      <title>Stenografista</title>
+      <link>https://github.com/pantafive/stenografista</link>
+      <guid isPermaLink="false">d5dd7389805ed95d0cc669836f507ed4c273aeed:Stenografista</guid>
+      <pubDate>Fri, 04 Dec 2026 04:40:11 GMT</pubDate>
+      <category>オーディオ・ビデオツール / オーディオ録音・処理</category>
+      <description>Category: オーディオ・ビデオツール / オーディオ録音・処理
+App: Stenografista
+Description: あらゆるアプリの通話を録音し、デバイス上で文字起こし、話者の識別、要約を行う通話レコーダーで、全文検索と AI エージェント向けのローカル MCP サーバーを備える。
+Open Source: https://github.com/pantafive/stenografista
+Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール / オーディオ録音・処理<br/>App: Stenografista<br/>Description: あらゆるアプリの通話を録音し、デバイス上で文字起こし、話者の識別、要約を行う通話レコーダーで、全文検索と AI エージェント向けのローカル MCP サーバーを備える。<br/>Open Source: https://github.com/pantafive/stenografista<br/>Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed]]></content:encoded>
+    </item>
+    <item>
+      <title>Branchline</title>
+      <link>https://vladboyarinov1.github.io/branchline/</link>
+      <guid isPermaLink="false">a414ec723ce32fa722dd31e5e26c7f61b8f52668:Branchline</guid>
+      <pubDate>Fri, 04 Dec 2026 04:33:52 GMT</pubDate>
+      <category>開発ツール / バージョン管理</category>
+      <description>Category: 開発ツール / バージョン管理
+App: Branchline
+Description: 差分のレビューとプッシュ前のコミット確認ができるネイティブ Git クライアント。
+Website: https://vladboyarinov1.github.io/branchline/
+Open Source: https://github.com/vladboyarinov1/branchline
+Commit: Add Branchline to Version Control (#5420)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a414ec723ce32fa722dd31e5e26c7f61b8f52668</description>
+      <content:encoded><![CDATA[Category: 開発ツール / バージョン管理<br/>App: Branchline<br/>Description: 差分のレビューとプッシュ前のコミット確認ができるネイティブ Git クライアント。<br/>Website: https://vladboyarinov1.github.io/branchline/<br/>Open Source: https://github.com/vladboyarinov1/branchline<br/>Commit: Add Branchline to Version Control (#5420)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a414ec723ce32fa722dd31e5e26c7f61b8f52668]]></content:encoded>
+    </item>
+    <item>
+      <title>Agent Duel</title>
+      <link>https://agentduel.com</link>
+      <guid isPermaLink="false">82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8:Agent Duel</guid>
+      <pubDate>Fri, 04 Dec 2026 04:32:07 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Agent Duel
+Description: AI コーディングモデルをブラインドテストするオープンソースのデスクトップアプリ。名前を伏せた2つのモデルがプロジェクト内で同じプロンプトに並んで取り組み、良い方の結果を残せて、投票は公開リーダーボードに集計されます。
+Website: https://agentduel.com
+Open Source: https://github.com/bottomless/agent-duel
+Commit: Add Agent Duel to AI Tools (#5419)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Agent Duel<br/>Description: AI コーディングモデルをブラインドテストするオープンソースのデスクトップアプリ。名前を伏せた2つのモデルがプロジェクト内で同じプロンプトに並んで取り組み、良い方の結果を残せて、投票は公開リーダーボードに集計されます。<br/>Website: https://agentduel.com<br/>Open Source: https://github.com/bottomless/agent-duel<br/>Commit: Add Agent Duel to AI Tools (#5419)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenWick</title>
+      <link>https://openwick.netlify.app</link>
+      <guid isPermaLink="false">29c3f6048cd6ff6ce57a9ab97f63cacfc86f87d0:OpenWick</guid>
+      <pubDate>Thu, 03 Dec 2026 23:20:00 GMT</pubDate>
+      <category>ファイナンス</category>
+      <description>Category: ファイナンス
+App: OpenWick
+Description: 6つの市場の株式・指数・暗号資産・FXに対応したチャートアプリ。92種類のインジケーター、スクリーナー、アラート、トレード日誌を備え、アカウント不要でデータは Mac 内に保存。
+Website: https://openwick.netlify.app
+Open Source: https://github.com/openwickhq/OpenWick
+Commit: Add OpenWick to Finance (#5437)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/29c3f6048cd6ff6ce57a9ab97f63cacfc86f87d0</description>
+      <content:encoded><![CDATA[Category: ファイナンス<br/>App: OpenWick<br/>Description: 6つの市場の株式・指数・暗号資産・FXに対応したチャートアプリ。92種類のインジケーター、スクリーナー、アラート、トレード日誌を備え、アカウント不要でデータは Mac 内に保存。<br/>Website: https://openwick.netlify.app<br/>Open Source: https://github.com/openwickhq/OpenWick<br/>Commit: Add OpenWick to Finance (#5437)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/29c3f6048cd6ff6ce57a9ab97f63cacfc86f87d0]]></content:encoded>
+    </item>
+    <item>
+      <title>CodePad</title>
+      <link>https://github.com/Himanshu8881212/codepad</link>
+      <guid isPermaLink="false">396204ff78e2a0c59fae1beb83184854879dfb13:CodePad</guid>
+      <pubDate>Thu, 03 Dec 2026 17:26:38 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: CodePad
+Description: Xbox や PlayStation のコントローラーで Claude Code、Codex、OpenCode、Pi を操作でき、音声入力をデバイス上で処理するオープンソースのメニューバーアプリ。
+Open Source: https://github.com/Himanshu8881212/codepad
+Commit: Add CodePad to AI Tools (#5405)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/396204ff78e2a0c59fae1beb83184854879dfb13</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: CodePad<br/>Description: Xbox や PlayStation のコントローラーで Claude Code、Codex、OpenCode、Pi を操作でき、音声入力をデバイス上で処理するオープンソースのメニューバーアプリ。<br/>Open Source: https://github.com/Himanshu8881212/codepad<br/>Commit: Add CodePad to AI Tools (#5405)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/396204ff78e2a0c59fae1beb83184854879dfb13]]></content:encoded>
+    </item>
+    <item>
+      <title>Even</title>
+      <link>https://even.dev</link>
+      <guid isPermaLink="false">a2fca614c1278cd0f03813e57cc516b3325da4dd:Even</guid>
+      <pubDate>Thu, 03 Dec 2026 17:05:04 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Even
+Description: Claude Code、Codex、opencode、Grokを実際のターミナルペインで実行し、エージェントごとに独立したGit worktreeを使い、エージェントがMCP経由で操作できるブラウザを内蔵したデスクトップワークスペース。
+Website: https://even.dev
+Commit: Add Even to AI Tools (#5423)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2fca614c1278cd0f03813e57cc516b3325da4dd</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Even<br/>Description: Claude Code、Codex、opencode、Grokを実際のターミナルペインで実行し、エージェントごとに独立したGit worktreeを使い、エージェントがMCP経由で操作できるブラウザを内蔵したデスクトップワークスペース。<br/>Website: https://even.dev<br/>Commit: Add Even to AI Tools (#5423)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2fca614c1278cd0f03813e57cc516b3325da4dd]]></content:encoded>
+    </item>
+    <item>
+      <title>Keyly</title>
+      <link>https://keyly-docs.com</link>
+      <guid isPermaLink="false">c0c1bc772890d50f3d2ffd4ef495078aeafefe06:Keyly</guid>
+      <pubDate>Thu, 03 Dec 2026 11:54:44 GMT</pubDate>
       <category>ユーティリティ / 生産性ツール</category>
       <description>Category: ユーティリティ / 生産性ツール
-App: Takeline
-Description: Textreamのフォーク版。フランス語と英語の声をMac上だけで追従し、撮り直しの検出と音声コマンドに対応。
-Open Source: https://github.com/Bouliw/takeline
-Commit: Add Takeline to Productivity (#4368)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24819d74197eb50e8d77d149b1aa16e931183b22</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Takeline<br/>Description: Textreamのフォーク版。フランス語と英語の声をMac上だけで追従し、撮り直しの検出と音声コマンドに対応。<br/>Open Source: https://github.com/Bouliw/takeline<br/>Commit: Add Takeline to Productivity (#4368)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24819d74197eb50e8d77d149b1aa16e931183b22]]></content:encoded>
+App: Keyly
+Description: Caps Lock をダブルタップして、使用中のアプリのキーボードショートカットをメニューバーから読み取りすべて表示するアプリ。
+Website: https://keyly-docs.com
+Open Source: https://github.com/hoaiphongdev/keyly
+Commit: Add Keyly to Utilities &gt; Productivity (#5404)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Keyly<br/>Description: Caps Lock をダブルタップして、使用中のアプリのキーボードショートカットをメニューバーから読み取りすべて表示するアプリ。<br/>Website: https://keyly-docs.com<br/>Open Source: https://github.com/hoaiphongdev/keyly<br/>Commit: Add Keyly to Utilities &gt; Productivity (#5404)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06]]></content:encoded>
+    </item>
+    <item>
+      <title>RemoveMacAI</title>
+      <link>https://github.com/omlahore/RemoveMacAI</link>
+      <guid isPermaLink="false">44a9ceafdecd13d647a161faf87d670d7ad7c60f:RemoveMacAI</guid>
+      <pubDate>Thu, 03 Dec 2026 11:29:21 GMT</pubDate>
+      <category>ユーティリティ / システム関連ツール</category>
+      <description>Category: ユーティリティ / システム関連ツール
+App: RemoveMacAI
+Description: macOS 27でApple Intelligenceをオフにし、ダウンロード済みのモデルを削除するオープンソースのコマンドラインツール。
+Open Source: https://github.com/omlahore/RemoveMacAI
+Commit: Add RemoveMacAI to System Related Tools (EN/ZH/JA/KO) (#3125)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/44a9ceafdecd13d647a161faf87d670d7ad7c60f</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / システム関連ツール<br/>App: RemoveMacAI<br/>Description: macOS 27でApple Intelligenceをオフにし、ダウンロード済みのモデルを削除するオープンソースのコマンドラインツール。<br/>Open Source: https://github.com/omlahore/RemoveMacAI<br/>Commit: Add RemoveMacAI to System Related Tools (EN/ZH/JA/KO) (#3125)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/44a9ceafdecd13d647a161faf87d670d7ad7c60f]]></content:encoded>
+    </item>
+    <item>
+      <title>Zigzag</title>
+      <link>https://zigzagbrowser.com/</link>
+      <guid isPermaLink="false">ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f:Zigzag</guid>
+      <pubDate>Thu, 03 Dec 2026 11:11:14 GMT</pubDate>
+      <category>ブラウザ</category>
+      <description>Category: ブラウザ
+App: Zigzag
+Description: Safari と同じ WebKit を使った軽量なネイティブブラウザ。サイドバーのタブをスペースで整理でき、分割表示、Arc からの読み込み、Chrome と Firefox の拡張機能に対応。
+Website: https://zigzagbrowser.com/
+Open Source: https://github.com/ZigaoWang/zigzag
+Commit: Add Zigzag to Browsers (#5389)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f</description>
+      <content:encoded><![CDATA[Category: ブラウザ<br/>App: Zigzag<br/>Description: Safari と同じ WebKit を使った軽量なネイティブブラウザ。サイドバーのタブをスペースで整理でき、分割表示、Arc からの読み込み、Chrome と Firefox の拡張機能に対応。<br/>Website: https://zigzagbrowser.com/<br/>Open Source: https://github.com/ZigaoWang/zigzag<br/>Commit: Add Zigzag to Browsers (#5389)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f]]></content:encoded>
+    </item>
+    <item>
+      <title>Helmr</title>
+      <link>https://neelrocketbots.github.io/helmr/</link>
+      <guid isPermaLink="false">82956105dc0fce75690d788b6be067eef3459175:Helmr</guid>
+      <pubDate>Thu, 03 Dec 2026 08:14:15 GMT</pubDate>
+      <category>開発ツール / 開発者ユーティリティ</category>
+      <description>Category: 開発ツール / 開発者ユーティリティ
+App: Helmr
+Description: プライベートリポジトリ用のGitHub Actionsセルフホストランナーをセットアップ・監視・修復するオープンソースのメニューバーアプリ。
+Website: https://neelrocketbots.github.io/helmr/
+Open Source: https://github.com/neelrocketbots/helmr
+Commit: Add Helmr to Developer Utilities (#5388)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82956105dc0fce75690d788b6be067eef3459175</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: Helmr<br/>Description: プライベートリポジトリ用のGitHub Actionsセルフホストランナーをセットアップ・監視・修復するオープンソースのメニューバーアプリ。<br/>Website: https://neelrocketbots.github.io/helmr/<br/>Open Source: https://github.com/neelrocketbots/helmr<br/>Commit: Add Helmr to Developer Utilities (#5388)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82956105dc0fce75690d788b6be067eef3459175]]></content:encoded>
+    </item>
+    <item>
+      <title>VODForge</title>
+      <link>https://getvodforge.com/?ref=awesome-mac</link>
+      <guid isPermaLink="false">fdcf4b3d8ed3b5851fe17082c9979000dc014217:VODForge</guid>
+      <pubDate>Thu, 03 Dec 2026 06:45:45 GMT</pubDate>
+      <category>ダウンロード管理ツール</category>
+      <description>Category: ダウンロード管理ツール
+App: VODForge
+Description: YouTubeの動画と音声をダウンロードし、メディアライブラリを閲覧できるオープンソースツール。
+Website: https://getvodforge.com/?ref=awesome-mac
+Open Source: https://github.com/SnowfallHD/vodforge
+Commit: Add VODForge to download management tools (#5386)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fdcf4b3d8ed3b5851fe17082c9979000dc014217</description>
+      <content:encoded><![CDATA[Category: ダウンロード管理ツール<br/>App: VODForge<br/>Description: YouTubeの動画と音声をダウンロードし、メディアライブラリを閲覧できるオープンソースツール。<br/>Website: https://getvodforge.com/?ref=awesome-mac<br/>Open Source: https://github.com/SnowfallHD/vodforge<br/>Commit: Add VODForge to download management tools (#5386)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fdcf4b3d8ed3b5851fe17082c9979000dc014217]]></content:encoded>
+    </item>
+    <item>
+      <title>Tlumach</title>
+      <link>https://github.com/jlab13/tlumach</link>
+      <guid isPermaLink="false">f2aca4be23b8b77d3132a838d0c9c4aa08b99a40:Tlumach</guid>
+      <pubDate>Thu, 03 Dec 2026 04:46:47 GMT</pubDate>
+      <category>翻訳ツール</category>
+      <description>Category: 翻訳ツール
+App: Tlumach
+Description: キーボード操作中心のメニューバー翻訳ツール。任意のアプリで選択したテキストを、Google・DeepL・Apple のオンデバイス翻訳で翻訳。
+Open Source: https://github.com/jlab13/tlumach
+Commit: Add Tlumach (#5381)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40</description>
+      <content:encoded><![CDATA[Category: 翻訳ツール<br/>App: Tlumach<br/>Description: キーボード操作中心のメニューバー翻訳ツール。任意のアプリで選択したテキストを、Google・DeepL・Apple のオンデバイス翻訳で翻訳。<br/>Open Source: https://github.com/jlab13/tlumach<br/>Commit: Add Tlumach (#5381)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40]]></content:encoded>
+    </item>
+    <item>
+      <title>C2D Terminal</title>
+      <link>https://c2dterminal.com</link>
+      <guid isPermaLink="false">bdd3023e96cb52063dabf456974f187419597731:C2D Terminal</guid>
+      <pubDate>Thu, 03 Dec 2026 04:23:02 GMT</pubDate>
+      <category>ターミナルアプリ</category>
+      <description>Category: ターミナルアプリ
+App: C2D Terminal
+Description: Claude Code を本物のターミナルで実行し、エディタ、ファイルエクスプローラー、Git パネルを並べて使えるネイティブ macOS ワークスペース。
+Website: https://c2dterminal.com
+Open Source: https://github.com/cemozbeyy/c2d-terminal
+Commit: Add C2D Terminal to Terminal Apps (#5372)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731</description>
+      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: C2D Terminal<br/>Description: Claude Code を本物のターミナルで実行し、エディタ、ファイルエクスプローラー、Git パネルを並べて使えるネイティブ macOS ワークスペース。<br/>Website: https://c2dterminal.com<br/>Open Source: https://github.com/cemozbeyy/c2d-terminal<br/>Commit: Add C2D Terminal to Terminal Apps (#5372)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731]]></content:encoded>
     </item>
   </channel>
 </rss>

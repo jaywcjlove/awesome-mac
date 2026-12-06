@@ -490,7 +490,7 @@ function buildFeedXml({ items, title, description, language, feedUrl }) {
 
 // Extract website/source/App Store links from one README entry based on badge markers.
 function parseEntryMetadata(primaryUrl, rawTail) {
-  const badgeLinks = [...rawTail.matchAll(/\[(!\[[^\]]+\]\[[^\]]+\])\]\(([^)]+)\)/g)].map((match) => ({
+  const badgeLinks = [...rawTail.matchAll(/\[(!\[[^\]]*\]\[[^\]]+\])\]\(([^)]+)\)/g)].map((match) => ({
     text: match[1].trim(),
     url: match[2].trim(),
   }));
@@ -500,12 +500,12 @@ function parseEntryMetadata(primaryUrl, rawTail) {
   let appStoreUrl = '';
 
   for (const link of badgeLinks) {
-    if (link.text.includes('![Open-Source Software][OSS Icon]')) {
+    if (link.text.includes('![][OSS]')) {
       sourceUrl = link.url;
       continue;
     }
 
-    if (link.text.includes('![App Store][app-store Icon]')) {
+    if (link.text.includes('![][APP]')) {
       appStoreUrl = link.url;
     }
   }
@@ -585,8 +585,9 @@ function cleanDescription(value) {
     .split(' [![')[0]
     .split(' ![[')[0]
     .split(' ![')[0]
+    .replace(/\s+\[!\[[^\]]*\]\[[^\]]+\]\]\([^)]+\)/g, '')
     .replace(/\s+\[!\[[^\]]+\]\([^)]+\)\]\([^)]+\)/g, '')
-    .replace(/\s+!\[[^\]]+\]\[[^\]]+\]/g, '')
+    .replace(/\s+!\[[^\]]*\]\[[^\]]+\]/g, '')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
