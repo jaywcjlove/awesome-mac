@@ -1540,6 +1540,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ClipTools](https://macmost.com/cliptools) - Clipboard utility set for quick copy, paste, and text cleanup tasks. ![][FREE] [![][APP]](https://apps.apple.com/us/app/cliptools/id1619348240?platform=mac)
 * [Clipy](https://clipy-app.com/) - Clipy is a Clipboard extension app for macOS. Based on ClipMenu. [![][OSS]](https://github.com/Clipy/Clipy) ![][FREE]
 * [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - Local-first clipboard manager with encrypted LAN sync across macOS, Windows & Android, file transfer, Android notification mirroring, screenshots and OCR. [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
+* [Clivra](https://clivra.app) - Visual clipboard history with screenshots, OCR that runs on your Mac, collections and Quick Paste. ![][NAT]
 * [CoPanda](https://www.copanda.app/) - Open-source clipboard manager with a searchable local history, no account and no telemetry. [![][OSS]](https://github.com/rgdevment/CopyPaste) ![][FREE]
 * [Copia](https://geragaraza.com/apps/copia/) - Clipboard manager that keeps every copy and pastes several at once or one by one. [![][OSS]](https://github.com/geragarazagh/copia) ![][FREE] ![][NAT]
 * [CopyQ](https://hluk.github.io/CopyQ) - Clipboard Manager with Advanced Features. [![][OSS]](https://github.com/hluk/CopyQ) ![][FREE]
