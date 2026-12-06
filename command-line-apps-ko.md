@@ -136,6 +136,7 @@
 * [agentsync](https://github.com/x0c/agentsync) - 하나의 로컬 소스에서 Claude Code, Cursor, Codex 등의 규칙, Skills, MCP 설정을 동기화. [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Claude Code와 Codex CLI 계정을 수동으로 또는 한도에 가까워지면 자동으로 전환하고 각 계정의 5시간 및 주간 사용량을 표시. [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - 이름이 지정된 프로필로 Claude Code, Codex, Gemini, Antigravity CLI 계정을 전환하고 저장소별로 사용할 계정을 고정. [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
+* [ColdMemory](https://github.com/ColdStack-dev/coldstack) - 로컬 Markdown 노트와 Obsidian 볼트를 위한 무의존성 MCP 메모리 CLI. Homebrew 설치, 실시간 file:line 인용, 키 기반 의사결정 기록, Claude Code, Claude Desktop, Cursor, Codex 자동 설정을 지원. [![][OSS]](https://github.com/ColdStack-dev/coldstack) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - 터미널에서 Claude Code, Codex, OpenCode, Cursor를 나란히 실행하고 iPhone이나 Mac에서 이어서 작업하는 세션 관리자. [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple silicon의 기본 container 런타임을 위한 Docker Compose 호환 CLI. [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
 * [httpie](https://httpie.org) - 당신을 미소 짓게 할 명령줄 HTTP 클라이언트. [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]

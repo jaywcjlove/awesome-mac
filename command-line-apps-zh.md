@@ -136,6 +136,7 @@
 * [agentsync](https://github.com/x0c/agentsync) - 从单一本地配置源一键同步 Claude Code、Cursor、Codex 等 20+ 编程 Agent 的规则、Skills 与 MCP 配置。 [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - 手动或在接近用量上限时自动切换 Claude Code 和 Codex CLI 账号，并查看每个账号的 5 小时和每周用量。 [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - 用命名配置切换 Claude Code、Codex、Gemini 和 Antigravity CLI 账号，并可按仓库限定所用账号。 [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
+* [ColdMemory](https://github.com/ColdStack-dev/coldstack) - 面向本地 Markdown 笔记与 Obsidian 知识库的零依赖 MCP 记忆 CLI，支持 Homebrew 安装、实时 file:line 引用、关键决策记录，并可自动配置 Claude Code、Claude Desktop、Cursor 与 Codex。 [![][OSS]](https://github.com/ColdStack-dev/coldstack) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - 在终端分屏并排运行 Claude Code、Codex、OpenCode 与 Cursor 的会话管理器，支持从 iPhone 或 Mac 远程接力。 [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - 适用于 Apple silicon 原生 container 运行时、兼容 Docker Compose 的 CLI。 [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
 * [httpie](https://httpie.org) - HTTPie 是一个让你微笑的命令行 HTTP 客户端。 [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]
