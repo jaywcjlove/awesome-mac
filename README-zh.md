@@ -1735,6 +1735,7 @@ Awesome Mac
 * [mysa](https://github.com/alishansnsn/mysa) - 用于快速呼吸放松的 macOS 菜单栏应用，配有磨砂屏幕遮罩和手写格言。 [![][OSS]](https://github.com/alishansnsn/mysa) ![][FREE]
 * [NetFluss](https://www.ranagmbh.de/netfluss/) - 在菜单栏实时显示上下行网速和带宽占用应用的原生工具。 [![][OSS]](https://github.com/rana-gmbh/netfluss) ![][FREE] ![][NAT]
 * [Netty](https://alvaldes.github.io/netty/) - 显示互联网是否真正连通，并提供延迟、抖动、丢包和网速测试的开源菜单栏应用。 [![][OSS]](https://github.com/alvaldes/netty) ![][FREE] ![][NAT]
+* [NotchBuddy](https://notchbuddy.app) - 住在 MacBook 刘海里的桌面宠物，会对 Stripe、RevenueCat、Paddle 等的应用销售做出反应，另附日常实用小工具。 ![][NAT] [![][APP]](https://apps.apple.com/us/app/notchbuddy-notch-pet-tools/id6815382827?platform=mac)
 * [NotificationNanny](https://chessper53.github.io/NotificationNanny/) - 调整通知横幅的位置和外观，并可用可自定义的面板替换通知中心。 [![][OSS]](https://github.com/chessper53/NotificationNanny) ![][FREE] ![][NAT]
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - 一款方便的控制中心工具，集成了隐藏MacBook Pro刘海、暗模式、AirPods、快捷指令等功能的多合一菜单栏应用。 [![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
 * [Peninsula](https://github.com/Celve/Peninsula) - macOS 的灵动岛，专注于窗口切换、通知和文件存储。 [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
