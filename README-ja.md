@@ -1340,6 +1340,7 @@ Awesome Mac
 * [Larynx](https://larynx.cc) - 考えながら話せば、Larynxが書き留めます。無料で完全オフラインのプッシュトゥトーク音声入力ツール。キーを離して約0.2秒でカーソル位置に整った文章を入力し、「えー」や言い直しを取り除き、あなたの修正から語彙を学習し、音声入力を失うことはありません。CLIとMCPサーバーも付属。 [![][OSS]](https://github.com/StopBanning/larynx) ![][FREE]
 * [LocalScribe](https://github.com/maddylaneeee/ShengJi) - マイク、メディアファイル、Macのシステム音声に対応するオープンソースのローカル文字起こし・字幕編集アプリ。 [![][OSS]](https://github.com/maddylaneeee/ShengJi) ![][FREE]
 * [Lowspeak](https://github.com/sventmueller/lowspeak) - Rustで書かれたネイティブで超高速なAI音声入力ツール。fnを押しながら話すとどのアプリにも35言語で入力でき、自分のGroqキーで無料のオンライン変換、またはWhisperとParakeetによるオフライン動作に対応。 [![][OSS]](https://github.com/sventmueller/lowspeak) ![][FREE]
+* [Openbroca](https://openbroca.com) - 音声の文字起こしを整えて使用中のアプリに入力し、Typeless の辞書もインポートできる AI 音声入力ツール。
 * [OpenDictation](https://github.com/kdcokenny/OpenDictation) - ローカルとクラウドの音声テキスト変換に対応したオープンソースのディクテーションツール。 [![][OSS]](https://github.com/kdcokenny/OpenDictation) ![][FREE]
 * [OpenQuack](https://github.com/larryxiao/openquack) - プライバシー重視の音声ディクテーションツールで、ホットキーで話すとWhisperKitがローカルで文字起こしし、カーソル位置に入力します。 [![][OSS]](https://github.com/larryxiao/openquack) ![][FREE]
 * [OpenTypeless](https://github.com/tover0314-w/opentypeless) - 整形済みテキストを任意のアプリに入力できるオープンソースのAI音声入力ツール。 [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
