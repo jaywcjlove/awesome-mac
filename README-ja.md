@@ -2019,6 +2019,7 @@ Awesome Mac
 
 ### Finderツール
 
+* [Blankly](https://github.com/Guf-Hub/blankly) - ショートカットまたは右クリックメニューから、開いている Finder フォルダに新規ファイルやフォルダを作成。独自テンプレートにも対応。 [![][OSS]](https://github.com/Guf-Hub/blankly) ![][FREE] ![][NAT]
 * [Command X](https://sindresorhus.com/command-x) - Finderでファイルの切り取り＆貼り付け。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/index.html) - あらゆるアプリからファイルやフォルダに素早くアクセス。
 * [AppPorts](https://github.com/wzh4869/AppPorts) - `/Applications` の起動リンクを保ったままアプリを外部ストレージへ移せるツール。 [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]

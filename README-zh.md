@@ -1997,6 +1997,7 @@ Awesome Mac
 ### Finder
 
 * [AppPorts](https://github.com/wzh4869/AppPorts) - 一键将 `/Applications` 中的应用迁移到外部存储，并在原位置保留可启动入口的链接工具。 [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
+* [Blankly](https://github.com/Guf-Hub/blankly) - 通过快捷键或右键菜单在当前 Finder 文件夹中新建文件或文件夹，支持自定义模板。 [![][OSS]](https://github.com/Guf-Hub/blankly) ![][FREE] ![][NAT]
 * [Dazzi](https://dazziapp.com/) - AI 文件管理器，可搜索文档、聊天记录和邮件中的内容，回答附带出处，并将同一文件的多个版本堆叠在一起。
 * [DropKeeper](https://direcat.net/dropkeeper/) - 开源工具，为每个新下载的文件设置过期时间，到期后移至废纸篓，并可一键撤销。 [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - 像 Windows 11 文件资源管理器一样操作的原生文件管理器，支持 Enter 打开、F2 重命名、剪切粘贴，以及可直接输入路径的地址栏。 [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
