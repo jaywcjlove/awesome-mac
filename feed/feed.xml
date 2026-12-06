@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:36:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:17:39 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>PastePlus</title>
+      <link>https://pasteplus.akang.store/en</link>
+      <guid isPermaLink="false">3e310ed5e92c110422a72b50f7c5243dccde36e0:PastePlus</guid>
+      <pubDate>Sun, 06 Dec 2026 15:17:39 GMT</pubDate>
+      <category>Utilities / Clipboard Tools</category>
+      <description>Category: Utilities / Clipboard Tools
+App: PastePlus
+Description: Native Swift 6 clipboard history (Clothesline, Cards &amp; Follow Cursor), screenshot annotation, scrolling capture, auto-zoom screen recording, pin-to-screen, and collage — 100% local, cross-platform with Windows.
+Website: https://pasteplus.akang.store/en
+Open Source: https://github.com/k7airos/PastePlus
+Commit: Add PastePlus to Clipboard Tools (#5534)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0</description>
+      <content:encoded><![CDATA[Category: Utilities / Clipboard Tools<br/>App: PastePlus<br/>Description: Native Swift 6 clipboard history (Clothesline, Cards &amp; Follow Cursor), screenshot annotation, scrolling capture, auto-zoom screen recording, pin-to-screen, and collage — 100% local, cross-platform with Windows.<br/>Website: https://pasteplus.akang.store/en<br/>Open Source: https://github.com/k7airos/PastePlus<br/>Commit: Add PastePlus to Clipboard Tools (#5534)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0]]></content:encoded>
+    </item>
     <item>
       <title>Laylakqor</title>
       <link>https://github.com/Abbos29/laylakqor</link>
@@ -722,21 +737,6 @@ App Store: https://apps.apple.com/app/easyalias/id6794944241
 Commit: Add EasyAlias to Developer Utilities (#5379)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4720ea7643960b6caead52cc543abc71b684b2d0</description>
       <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: EasyAlias<br/>Description: Open-source manager for shell aliases and multi-step terminal automations with schedules and global hotkeys.<br/>Website: https://easyalias.org<br/>Open Source: https://github.com/hannesgnann-hub/easyalias<br/>App Store: https://apps.apple.com/app/easyalias/id6794944241<br/>Commit: Add EasyAlias to Developer Utilities (#5379)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4720ea7643960b6caead52cc543abc71b684b2d0]]></content:encoded>
-    </item>
-    <item>
-      <title>Veil</title>
-      <link>https://yorben.me/veil/</link>
-      <guid isPermaLink="false">f04f67330bc7a9b0e37e2beb34edec7e3bae6112:Veil</guid>
-      <pubDate>Thu, 03 Dec 2026 03:11:43 GMT</pubDate>
-      <category>Utilities / Productivity</category>
-      <description>Category: Utilities / Productivity
-App: Veil
-Description: Focus tool that freezes the whole screen over, except the one or two apps you&apos;re working in.
-Website: https://yorben.me/veil/
-Open Source: https://github.com/Yvsleyen00941/Veil
-Commit: Add Veil to Productivity (#5376)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112</description>
-      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Veil<br/>Description: Focus tool that freezes the whole screen over, except the one or two apps you&apos;re working in.<br/>Website: https://yorben.me/veil/<br/>Open Source: https://github.com/Yvsleyen00941/Veil<br/>Commit: Add Veil to Productivity (#5376)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f04f67330bc7a9b0e37e2beb34edec7e3bae6112]]></content:encoded>
     </item>
   </channel>
 </rss>
