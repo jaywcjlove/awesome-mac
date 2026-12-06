@@ -878,6 +878,7 @@ Awesome Mac
 
 ### 文件共享
 
+* [AnyBucket](https://anybucket.app/) - 原生 Swift 双栏 macOS 文件传输客户端，支持 SFTP（`~/.ssh/config` 与 `ProxyJump`）、FTP/FTPS、Amazon S3（R2、B2、Wasabi、MinIO）及 WebDAV。
 * [Cyberduck](https://cyberduck.io) - 免费 FTP，SFTP，S3 和 WebDAV 客户端 & OpenStack Swift Client。![][FREE]
 * [Dropshare](https://dropshare.app) - 用于分享截图、录屏和其他文件的工具。
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 通过局域网 Wi-Fi 在电脑与手机之间点对点传输文件。![][FREE]
