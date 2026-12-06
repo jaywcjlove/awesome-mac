@@ -957,6 +957,7 @@ Awesome Mac
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - 支持多种音视频格式的媒体播放器。
 * [ffWorks](https://www.ffworks.net/) - macOS的综合媒体工具。使每个人都可以使用高质量的视频编码。
 * [FreeTube](https://github.com/FreeTubeApp/FreeTube) - 一款注重隐私的开源 YouTube 应用。 [![][OSS]](https://github.com/FreeTubeApp/FreeTube) ![][FREE]
+* [GenPlayer](https://genplayer.fugary.com/) - 原生本地与 NAS 媒体播放器（支持 SMB/WebDAV/Jellyfin/Emby/Plex），支持双字幕与逐句跟读。 [![][APP]](https://apps.apple.com/app/id6760933333)
 * [Gifski](https://github.com/sindresorhus/gifski-app) - 将视频转换为高质量GIF。 ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/no/app/gifski/id1351639930?platform=mac)
 * [HandBrake](https://handbrake.fr/) - 用于将媒体转换为现代格式的视频转码工具。[![][OSS]](https://github.com/HandBrake/HandBrake) ![][FREE]
 * [Hertzwise](https://zeetabit.github.io/Hertzwise/) - 菜单栏应用，根据 Apple Music 或 Tidal 的每首曲目自动切换 DAC 采样率，实现无损比特完美播放，并提供按设备启用的 AutoEq 耳机均衡器。 [![][OSS]](https://github.com/zeetabit/Hertzwise) ![][FREE]
