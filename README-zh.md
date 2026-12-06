@@ -1941,6 +1941,7 @@ Awesome Mac
 * [Convoker](https://github.com/varie-ai/convoker) - 输入应用名称，按回车即可聚拢该应用的所有窗口。[![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [BetterSnapTool](https://folivora.ai/bettersnaptool/) - 窗口管理工具，可通过快捷键或窗口拖动快速实现分屏。  [![][APP]](https://apps.apple.com/cn/app/dashlane-password-manager/id552383089?platform=mac)
 * [Contexts](https://contexts.co/)- 多显示器环境下更高效切换应用和窗口的工具。
+* [DeskLayout](https://desklayout.app) - 在显示器断开并重新连接时保存并自动恢复应用布局，还可用一个快捷键切换整套应用布局。
 * [Dimsum](https://github.com/nshi/dimsum) - 通过淡化非活动窗口来突出当前焦点窗口的极简菜单栏小工具。 [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
 * [DockFlip](https://geezery.github.io/DockFlip/) - 一个应用集成程序坞窗口列表（含浏览器标签页）、Flip 3D 风格的 ⌘Tab 窗口切换和 Windows 式窗口贴靠。 [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
 * [Dockit](https://dockit-docs.pages.dev/) - 一款可以将任何窗口停靠到屏幕边缘的应用程序。 [![][OSS] ![][FREE]](https://github.com/XiCheng148/Dockit)
