@@ -1968,6 +1968,7 @@ Awesome Mac
 * [Divvy](http://mizage.com/divvy/) - 素晴らしいDivvy Gridシステムによる最高のウィンドウ管理。
 * [Fenestra](https://github.com/PRMotorWorks/Fenestra) - macOSでWindows 11のデスクトップを再現し、タスクバー、スタートメニュー、スナップレイアウト、Alt+Tab、クリップボード履歴を提供。 [![][OSS]](https://github.com/PRMotorWorks/Fenestra) ![][FREE] ![][NAT]
 * [Flickbar](https://flickbar.github.io/) - ウィンドウのタイトルバー上のトラックパッドジェスチャーで操作するオープンソースのウィンドウ管理ツール。 [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
+* [FullscreenKeeper](https://github.com/fratayaydn/fullscreenkeeper) - フルスクリーンのまま終了したアプリを、次に開いたときもフルスクリーンに戻す。 [![][OSS]](https://github.com/fratayaydn/fullscreenkeeper) ![][FREE] ![][NAT]
 * [Hummingbird](https://finestructure.co/hummingbird) - ウィンドウ内のどこからでも、マウスクリックなしでウィンドウを簡単に移動・リサイズ。 [![][OSS] ![][FREE]](https://github.com/finestructure/Hummingbird)
 * [HyprMac](https://hyprmac.app) - Hyprlandに着想を得たキーボード操作のタイリングウィンドウマネージャー。自動dwindleレイアウトと10個のワークスペースを備える。 [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - Dockを自動的に非表示に。

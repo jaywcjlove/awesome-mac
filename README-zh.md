@@ -1949,6 +1949,7 @@ Awesome Mac
 * [Divvy](http://mizage.com/divvy/) - 凭借其惊人的 Divvy Grid 系统，窗口管理处于最佳状态。
 * [Fenestra](https://github.com/PRMotorWorks/Fenestra) - Windows 11 风格的 macOS 桌面，提供任务栏、开始菜单、贴靠布局、Alt+Tab 和剪贴板历史。 [![][OSS]](https://github.com/PRMotorWorks/Fenestra) ![][FREE] ![][NAT]
 * [Flickbar](https://flickbar.github.io/) - 开源窗口管理工具，通过在窗口标题栏上使用触控板手势来贴靠、调整和移动窗口。 [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
+* [FullscreenKeeper](https://github.com/fratayaydn/fullscreenkeeper) - 在全屏状态下退出的应用，下次打开时自动恢复全屏。 [![][OSS]](https://github.com/fratayaydn/fullscreenkeeper) ![][FREE] ![][NAT]
 * [HyprMac](https://hyprmac.app) - 受 Hyprland 启发的键盘驱动平铺式窗口管理器，自动 dwindle 布局，支持十个工作区。 [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - 自动隐藏 Dock。
 * [JankyBorders](https://github.com/FelixKratz/JankyBorders) - 一个轻量级的 macOS 窗口边框系统。 [![][OSS]](https://github.com/FelixKratz/JankyBorders) ![][FREE]
