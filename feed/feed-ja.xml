@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:37:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:48:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>VoxCarrel</title>
+      <link>https://voxcarrel.com/</link>
+      <guid isPermaLink="false">9af1b52404779ce61a749fc3b122646bbdc9c966:VoxCarrel</guid>
+      <pubDate>Sun, 06 Dec 2026 02:48:27 GMT</pubDate>
+      <category>読み書きツール / 電子書籍</category>
+      <description>Category: 読み書きツール / 電子書籍
+App: VoxCarrel
+Description: オーディオブック、電子書籍、コミックをまとめて管理するネイティブのライブラリ管理アプリ。ファイルは通常のフォルダに保存され、Kindle、Kobo、Audible のハイライトも取り込めます。
+Website: https://voxcarrel.com/
+Open Source: https://github.com/gemglobalventures/voxcarrel
+Commit: Add VoxCarrel to Ebooks (#5496)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / 電子書籍<br/>App: VoxCarrel<br/>Description: オーディオブック、電子書籍、コミックをまとめて管理するネイティブのライブラリ管理アプリ。ファイルは通常のフォルダに保存され、Kindle、Kobo、Audible のハイライトも取り込めます。<br/>Website: https://voxcarrel.com/<br/>Open Source: https://github.com/gemglobalventures/voxcarrel<br/>Commit: Add VoxCarrel to Ebooks (#5496)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966]]></content:encoded>
+    </item>
     <item>
       <title>Bellcote</title>
       <link>https://github.com/ahmetmemiguven/Bellcote</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/Nishanshetty/feedlight
 Commit: Add Feedlight to RSS (#5343)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/286cd58d411552e613a46bf509e0b9563833a178</description>
       <content:encoded><![CDATA[Category: 読み書きツール / RSS<br/>App: Feedlight<br/>Description: ローカルAIによる要点抽出とチャット、Mac内蔵の音声による読み上げに対応したプライベートなRSSリーダー。<br/>Website: https://www.feedlight.app<br/>Open Source: https://github.com/Nishanshetty/feedlight<br/>Commit: Add Feedlight to RSS (#5343)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/286cd58d411552e613a46bf509e0b9563833a178]]></content:encoded>
-    </item>
-    <item>
-      <title>Pastille</title>
-      <link>https://getpastille.pages.dev</link>
-      <guid isPermaLink="false">994647e0aefb54ada9080e70dd451f12896d7a54:Pastille</guid>
-      <pubDate>Wed, 02 Dec 2026 03:47:11 GMT</pubDate>
-      <category>ユーティリティ / クリップボードツール</category>
-      <description>Category: ユーティリティ / クリップボードツール
-App: Pastille
-Description: Mac と GNOME 向けのオープンソースでキーボード中心のクリップボードマネージャー。画像内の文字検索とボードに対応し、履歴はディスク上で暗号化。
-Website: https://getpastille.pages.dev
-Open Source: https://github.com/getpastille/pastille
-Commit: Add Pastille to Clipboard Tools (#5329)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / クリップボードツール<br/>App: Pastille<br/>Description: Mac と GNOME 向けのオープンソースでキーボード中心のクリップボードマネージャー。画像内の文字検索とボードに対応し、履歴はディスク上で暗号化。<br/>Website: https://getpastille.pages.dev<br/>Open Source: https://github.com/getpastille/pastille<br/>Commit: Add Pastille to Clipboard Tools (#5329)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54]]></content:encoded>
     </item>
   </channel>
 </rss>
