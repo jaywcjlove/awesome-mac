@@ -1905,6 +1905,7 @@ Awesome Mac
 * [Kombucha](https://github.com/askuksov/kombucha) - 菜单栏电池充电限制工具，在设定的电量停止充电，延长电池寿命。 [![][OSS]](https://github.com/askuksov/kombucha) ![][FREE] ![][NAT]
 * [Latest](https://github.com/mangerlahn/Latest) - 一个小型实用程序应用程序，可确保您了解所使用应用程序的所有最新更新。 [![][OSS]](https://github.com/mangerlahn/Latest) ![][FREE]
 * [LD Manager](https://codonic.dev/apps/ldmanager) - 开源 launchd 管理工具，列出所有 LaunchAgent 和 LaunchDaemon，说明任务为何没有运行，并以差异对比和备份无损编辑 plist。 [![][OSS]](https://github.com/roeehrl/ldmanager) ![][FREE] ![][NAT]
+* [LidKeeper](https://dotapps.dev/en/lidkeeper/) - 合盖后让 MacBook 继续运行，Claude Code 等 AI 工具不会因睡眠被暂停，温度过高时自动睡眠防止过热。 [![][OSS]](https://github.com/hufuman/LidKeeper) ![][FREE] ![][NAT]
 * [Lockpaw](https://getlockpaw.com) - 在 AI 编程智能体运行时遮住屏幕并保持 Mac 唤醒，智能体需要你时屏幕会发光提醒。 [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]
 * [Mac Monitor](https://github.com/Ahmadjondev/MacMonitor) - 轻量级菜单栏系统监视器，显示内存、CPU、网络和磁盘，专注于内存压力。 [![][OSS]](https://github.com/Ahmadjondev/MacMonitor) ![][FREE] ![][NAT]
 * [MacFanPro](https://github.com/macfanpro/macfanpro) - 适用于 Apple Silicon Mac 的风扇控制工具，提供菜单栏应用、按温度调节的模式和命令行工具。 [![][OSS]](https://github.com/macfanpro/macfanpro) ![][FREE] ![][NAT]
