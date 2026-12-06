@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:37:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:48:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>VoxCarrel</title>
+      <link>https://voxcarrel.com/</link>
+      <guid isPermaLink="false">9af1b52404779ce61a749fc3b122646bbdc9c966:VoxCarrel</guid>
+      <pubDate>Sun, 06 Dec 2026 02:48:27 GMT</pubDate>
+      <category>电子书</category>
+      <description>Category: 电子书
+App: VoxCarrel
+Description: 原生的有声书、电子书和漫画书库管理器，文件保存在普通文件夹中，并汇集 Kindle、Kobo 和 Audible 的标注。
+Website: https://voxcarrel.com/
+Open Source: https://github.com/gemglobalventures/voxcarrel
+Commit: Add VoxCarrel to Ebooks (#5496)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966</description>
+      <content:encoded><![CDATA[Category: 电子书<br/>App: VoxCarrel<br/>Description: 原生的有声书、电子书和漫画书库管理器，文件保存在普通文件夹中，并汇集 Kindle、Kobo 和 Audible 的标注。<br/>Website: https://voxcarrel.com/<br/>Open Source: https://github.com/gemglobalventures/voxcarrel<br/>Commit: Add VoxCarrel to Ebooks (#5496)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966]]></content:encoded>
+    </item>
     <item>
       <title>Bellcote</title>
       <link>https://github.com/ahmetmemiguven/Bellcote</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/clever-mechanisms/gita
 Commit: Add gitā to Version Control (#5356)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3aa63a5286a5bd33a19d1082f57bc203550101</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: gitā<br/>Description: 免费开源的原生 macOS Git 客户端，围绕提交历史整合了 GitHub PR 评审、Vercel 部署、Git worktrees 和 AI 编程代理状态追踪。<br/>Website: https://getgita.app/<br/>Open Source: https://github.com/clever-mechanisms/gita<br/>Commit: Add gitā to Version Control (#5356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3aa63a5286a5bd33a19d1082f57bc203550101]]></content:encoded>
-    </item>
-    <item>
-      <title>CresoEdit</title>
-      <link>https://github.com/cresohq/cresoedit</link>
-      <guid isPermaLink="false">9f600f04ce1e8819a34ab71115f28e0d7f1dabe6:CresoEdit</guid>
-      <pubDate>Wed, 02 Dec 2026 08:19:21 GMT</pubDate>
-      <category>开发者工具 / 编辑器</category>
-      <description>Category: 开发者工具 / 编辑器
-App: CresoEdit
-Description: 使用 Rust 构建的原生 GPU 渲染代码编辑器，内置 Git、终端和编程智能体聊天。
-Open Source: https://github.com/cresohq/cresoedit
-Commit: Add CresoEdit (#5346)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 编辑器<br/>App: CresoEdit<br/>Description: 使用 Rust 构建的原生 GPU 渲染代码编辑器，内置 Git、终端和编程智能体聊天。<br/>Open Source: https://github.com/cresohq/cresoedit<br/>Commit: Add CresoEdit (#5346)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f600f04ce1e8819a34ab71115f28e0d7f1dabe6]]></content:encoded>
     </item>
   </channel>
 </rss>
