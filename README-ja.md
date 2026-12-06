@@ -1813,6 +1813,7 @@ Awesome Mac
 * [Plash](https://sindresorhus.com/plash) - 任意のWebサイトをデスクトップの壁紙に設定。 [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
 * [rem](https://github.com/jasonjmcghee/rem) - Macで表示したすべてをローカルに記録し、検索可能にするオープンソースのアプローチ。 [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]
 * [Rewind](https://www.rewind.ai/) - 画面と音声の履歴を記録して検索できるツール。
+* [RottenCore](https://rottencore.dressyauk.chatgpt.site/) - Tung Tung Sahur が対応するウインドウを軽く動かす有料の 3D デスクトップペット。
 * [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - Cmd-Qショートカットにグローバルな1秒の遅延を追加するOS Xアプリ。 [![][OSS] ![][FREE]](https://github.com/dteoh/SlowQuitApps)
 * [Speediness](https://sindresorhus.com/speediness) - インターネット速度を測定。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1596706466?platform=mac)
 * [SATF](https://github.com/tran-minh-khoi/SATF) - ドラッグ中のファイルを軽く振ると、カーソル下に出る円形メニューから形式変換、PDF結合、ZIP圧縮、解凍ができる。 [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]
