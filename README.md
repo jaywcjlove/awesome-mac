@@ -1767,6 +1767,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ShinyMac](https://github.com/pballada/shinyMac) - Open-source SwiftUI Mac cleaner with one-scan Smart Care, an app uninstaller that finds leftovers, Xcode cleanup, a Space Lens disk map and hidden settings. [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - Disk usage analyzer that draws your disk as a nested treemap you can zoom into, filling in live while the scan runs. [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - Open-source disk usage analyzer with sunburst and treemap views for disks and cloud storage. [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
+* [TidyLeft](https://github.com/seanay-sys/tidyleft) - Open-source cleaner that uninstalls apps with their files, finds leftovers of apps you already deleted, clears developer caches, shows disk usage and resets broken settings, moving everything to the Trash. [![Open-Source Software][OSS Icon]](https://github.com/seanay-sys/tidyleft) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Tidymint](https://tidymint.app) - Open-source disk cleaner that only moves items to the Trash and checks whether your project scripts still reference a duplicate before removing it. [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
 
 ### File Organization Tools
