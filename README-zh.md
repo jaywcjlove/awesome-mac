@@ -1123,6 +1123,7 @@ Awesome Mac
 * [Obsidian](https://obsidian.md) - 你的第二大脑 ![][FREE]
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - 用于浏览 AI 工具生成的 Markdown 规范、文档和更新日志的阅读器。 [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/cn/app/id6758722045?platform=mac)
 * [Quill](https://quill.hridya.tech) - 让 Claude Code、Codex 或 Cursor 在原处修改草稿的 Markdown 编辑器，每处修改都可保留或撤销。 [![][OSS]](https://github.com/hridaya423/quill) ![][FREE] ![][NAT]
+* [soliko](https://soliko.page/) - 一间安静的原生 macOS Markdown 写作室，无生成式 AI。让参考资料留在正文旁，直接打开本地 Markdown 文件夹或 Obsidian 仓库。 ![][NAT]
 * [Splat](https://github.com/sventmueller/splat) - 用 Rust 编写的原生 macOS Markdown 编辑器，源码和实时预览均可直接编辑。 [![][OSS]](https://github.com/sventmueller/splat) ![][FREE]
 * [Textus](https://textus.md) - 所见即所得的 Markdown 编辑器，支持公式、表格和 Mermaid，可选 AI 写作助手，支持云端与本地模型。 [![][OSS]](https://github.com/CatVinci-Studio/Textus) ![][FREE]
 * [Typeset](https://typeset.md) - 原生 macOS Markdown 阅读器，文件更新时实时重载，并支持访达快速查看。 [![][OSS]](https://github.com/deeflect/typeset) ![][FREE] ![][NAT]
