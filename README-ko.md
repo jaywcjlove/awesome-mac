@@ -1310,6 +1310,7 @@ Awesome Mac
 * [Hidden Bar](https://github.com/dwarvesf/hidden) - 메뉴 바 아이콘을 숨겨주는 초경량 도구. [![][OSS]](https://github.com/dwarvesf/hidden) ![][FREE]
 * [HideNotch](https://hidenotch.app) - 메뉴 막대를 검은색으로 칠해 MacBook 노치가 자연스럽게 섞이도록 하며, 화면 모서리를 둥글게 만들 수도 있습니다. [![][OSS]](https://github.com/niklasravnsborg/HideNotch) ![][FREE] ![][NAT]
 * [Hmunmawi](https://github.com/priyevsingh/hmunmawi) - 인디 메이커를 위한 무료 오픈 소스 커맨드 센터로, 메뉴 막대에서 성과, 주의할 점, 다음 할 일을 보여 줍니다. [![][OSS]](https://github.com/priyevsingh/hmunmawi) ![][FREE] ![][NAT]
+* [Laylakqor](https://github.com/Abbos29/laylakqor) - 창 위에 쌓이는 눈을 내리게 하고 실제 날씨를 따를 수도 있으며, 화면 아래 눈 더미가 집중 타이머가 되고 마우스로 울리는 새해 조명과 눈사람도 있는 앱. [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac) - 단축키와 자동화로 블루투스 기기를 관리하는 메뉴 막대 도구. [![][FREE]](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac)
 * [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) - 원활한 Google Drive 동기화를 위한 메뉴 바 앱. [![][OSS]](https://github.com/saihgupr/GoogleDriveSync)
 * [Itsytv](https://itsytv.app/) - 메뉴 바에서 Apple TV를 제어. [![][OSS]](https://github.com/nickustinov/itsytv-macos) ![][FREE]
