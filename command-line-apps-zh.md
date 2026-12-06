@@ -142,6 +142,7 @@
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - 快速、基于 DAG 并行的 macOS 更新编排工具，支持 Homebrew、开发工具链、编辑器扩展与桌面应用，提供 Bubble Tea 终端界面、静默 launchd 自动更新和离线回滚。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - 一个用于处理 Markdown 文件的命令行工具。下载图片、翻译文件等。 ![][OSS] ![][FREE]
+* [Mercury CLI](https://mercury-cli.ai) - 适用于 macOS、Linux 和 Windows 的开源终端 AI 编程代理，支持并行会话、隔离 git worktree 子代理、80 多家模型提供商、跨会话项目记忆、LSP 与 DAP 调试器。 [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - 在终端中检查和清理通过 USB 连接的 iPhone：存储、应用、媒体和实时系统日志查看器。无需越狱。 [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - 朗读开发者术语的正确发音 — 社区发音词典，收录 1650+ 带出处的词条（kubectl、nginx、GIF、JSON），基于 macOS say 命令。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]

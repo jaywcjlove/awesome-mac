@@ -142,6 +142,7 @@
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON 스키마 작업을 위한 CLI. 포맷팅, 린팅, 테스트, 번들링 등을 지원하며 로컬 개발 및 CI/CD 파이프라인에서 사용 가능. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Homebrew, 개발 툴체인, 에디터 확장 및 macOS 앱을 빠르게 병렬 업데이트하는 DAG 오케스트레이터. Bubble Tea TUI, 조용한 launchd 오토파일럿 및 오프라인 롤백 지원. [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - 마크다운 파일 처리를 위한 명령줄 도구. 이미지 다운로드, 파일 번역 등 지원. ![][OSS] ![][FREE]
+* [Mercury CLI](https://mercury-cli.ai) - macOS, Linux, Windows용 오픈소스 터미널 AI 코딩 에이전트. 병렬 세션, 격리된 git worktree 서브에이전트, 80개 이상의 모델 제공자, 세션 간 프로젝트 메모리, LSP 및 DAP 디버거를 지원. [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - 터미널에서 USB로 연결된 iPhone을 점검하고 정리. 저장공간, 앱, 미디어, 실시간 syslog 뷰어. 탈옥 불필요. [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - 개발자 용어의 올바른 발음을 소리 내어 읽어 주는 커뮤니티 발음 사전. 출처가 있는 1650개 이상의 항목(kubectl, nginx, GIF, JSON)을 수록하고 macOS say 명령을 활용. [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - 강력한 앱 브라우징 및 파일 보기 기능을 갖춘 iOS 시뮬레이터 관리용 터미널 UI. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
