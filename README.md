@@ -1690,6 +1690,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SoundLadder](https://github.com/dirkkredinger/SoundLadder) - Menu bar app that picks the audio output from a ranked list and falls back to the next connected device automatically. [![][OSS]](https://github.com/dirkkredinger/SoundLadder) ![][FREE] ![][NAT]
 * [Spaced](https://sindresorhus.com/spaced) - Organize your menu bar items into groups. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - Shows used and free space of every disk in the menu bar (ring, bar or numbers) and in desktop widgets, with warning colors. [![][OSS]](https://github.com/DenisVisualStudio/SpaceGlance) ![][FREE] ![][NAT]
+* [Spooltime](https://cleverfern.com/apps/spooltime) - Pull down from the Mac menu bar to set a countdown or clock-time reminder, with a click-through floating timer and Presenter Mode overtime counter. [![][APP]](https://apps.apple.com/app/id6756150484?platform=mac) ![][NAT]
 * [StableBar](https://stablebar.app) - Customizable menu bar replacement with themes, widgets, popups and AeroSpace, yabai or OmniWM workspaces. [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]
 * [Streaker](https://github.com/jamieweavis/streaker) - GitHub contribution streak tracking menubar app. [![][OSS] ![][FREE]](https://github.com/jamieweavis/streaker)
 * [Swamp Converter](https://github.com/aansonsa/swamp-converter) - Menu bar file converter: drag a file, tap a key and drop it on a wheel to convert video, audio, images and PDFs. [![][OSS]](https://github.com/aansonsa/swamp-converter) ![][FREE] ![][NAT]
@@ -2049,6 +2050,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Command X](https://sindresorhus.com/command-x) - Cut and paste files in Finder. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/index.html) - Quick access to your files and folders in every app.
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - Native file manager that works like Windows 11 File Explorer, with Enter to open, F2 to rename, real cut and paste, and an address bar you can type a path into. [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
+* [EZFolderPin](https://cleverfern.com/apps/folderpin) - Pin frequent folders to your screen edge and menu bar with hover previews, 5×10 workflow groups, and local schedule auto-switching. [![][APP]](https://apps.apple.com/app/id6796276669?platform=mac) ![][NAT]
 * [FileCat](https://github.com/benny-cz/FileCat) - Open-source file manager with configurable multi-panel layouts, tabs, and built-in viewers. [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
 * [FileMint](https://github.com/FileMintApp/FileMint) - Native Finder extension for creating files from the right-click menu with templates; free for personal and non-commercial use. ![][NAT]
 * [FileMinutes](https://www.fileminutes.com/) - Find files and take actions, all in one.
