@@ -722,6 +722,7 @@ Awesome Mac
 * [WellSnap](https://wellsnap.net/) - macOS와 Windows를 지원하는 오픈 소스 스크린샷 도구로, 화살표, 번호 콜아웃, 가려진 픽셀을 사용하지 않는 블러를 제공합니다. [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
 * [Xnip](http://xnipapp.com/) - 편리한 스크린샷 앱. ![][FREE]
 * [Shotbox](https://box.gatheon.com) - 캡처한 화면의 글자를 기기 안에서 인식해 자동으로 제목을 붙이고, 이미지 속 단어로 나중에 다시 찾을 수 있는 메뉴 막대 스크린샷 도구. 스크롤 캡처 지원. [![][OSS]](https://github.com/depthsky2016/shotbox) ![][FREE]
+* [松鼠截图 F6](https://f6.lowpower.me/) - 무료이며 로그인 없이 사용할 수 있고, 스크린샷은 Mac에만 저장되는 스크린샷 도구. ![][FREE] ![][NAT]
 
 ### 화면 녹화
 

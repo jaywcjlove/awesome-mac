@@ -869,6 +869,7 @@ Awesome Mac
 * [WellSnap](https://wellsnap.net/) - macOSとWindowsに対応した、矢印、番号付きコールアウト、隠した部分のピクセルを使わないぼかしを備えたオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
 * [Xnip](http://xnipapp.com/) - 便利なスクリーンショットアプリ。 [![][APP]](https://apps.apple.com/app/xnip-handy-screenshot-app/id1221250572?platform=mac) ![][FREE]
 * [Shotbox](https://box.gatheon.com) - 撮ったスクリーンショットの文字を端末内で認識して自動でタイトルを付け、画像内の単語で後から検索できるメニューバーのスクリーンショットツール。スクロールキャプチャにも対応。 [![][OSS]](https://github.com/depthsky2016/shotbox) ![][FREE]
+* [松鼠截图 F6](https://f6.lowpower.me/) - 無料・アカウント不要で、スクリーンショットを Mac 内にだけ保存するツール。 ![][FREE] ![][NAT]
 
 ### 画面録画
 

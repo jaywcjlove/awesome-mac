@@ -617,6 +617,7 @@ Awesome Mac
 * [图几（Tuji）](https://tuji.app/) - 截图、标注并美化。[![][APP]](https://apps.apple.com/cn/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [截图(Jietu)](http://jietu.qq.com/) - 截图附带强大的标注功能，腾讯作品。![][FREE]
 * [Shotbox](https://box.gatheon.com) - 菜单栏截图工具，截图后在本机识别图里的文字并自动起标题，之后凭图里的一个词就能搜回原图，支持滚动长截图。 [![][OSS]](https://github.com/depthsky2016/shotbox) ![][FREE]
+* [松鼠截图 F6](https://f6.lowpower.me/) - Mac 截图工具，免费、无需登录，截图只存本机。 ![][FREE] ![][NAT]
 
 ### 屏幕录制
 
