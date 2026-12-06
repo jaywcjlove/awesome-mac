@@ -890,6 +890,7 @@ Awesome Mac
 
 ## 数据恢复
 
+* [CrossDriver Data Recovery](https://fs.crossdriver.com/data-recovery/) - 以只读方式恢复 U 盘、SD 卡和移动硬盘上被删除或格式化的文件；免费扫描和预览，可免费恢复 500 MB。
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - 恢复文件系统损坏时，磁盘工具进行选择。
 * [Data Rescue](https://www.prosofteng.com/datarescue-mac-data-recovery/) - 多种情况下的全面和专业的数据恢复。
 * [MicaRec](https://micalius.com/micarec/) - 查找 SD 卡和外置驱动器上的隐藏文件，并恢复已删除的录音及其他文件，扫描和预览免费，恢复文件需付费。
