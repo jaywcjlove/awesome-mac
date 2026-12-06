@@ -1707,6 +1707,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TomatoBar](https://github.com/ivoronin/TomatoBar) - World's neatest Pomodoro timer for macOS menu bar. [![][OSS]](https://github.com/ivoronin/TomatoBar) ![][FREE]
 * [twistel](https://github.com/jonasnlt/twistel) - Menu bar file converter: drag files, hold a key and drop them on a ring menu to convert images, audio, video and documents, compress, OCR, redact or sign PDFs, fully offline. [![][OSS]](https://github.com/jonasnlt/twistel) ![][FREE] ![][NAT]
 * [TypeCue](https://typecue.app) - Types a prepared script into any app, one hotkey press per line, as real keystrokes at a human pace, for demo recordings and live presentations. [![][OSS]](https://github.com/alexpolonsky/TypeCue) ![][FREE]
+* [Untypo](https://untypo.app) - Offline menu bar typing corrector that fixes common typos when Enter is pressed, with a free tier.
 * [UTC Time](https://sindresorhus.com/utc-time) - Show the time in UTC in the menu bar or a widget. ![][FREE] [![][APP]](https://apps.apple.com/app/id1538245904?platform=mac)
 * [Usagebar](https://bullfighterstudio.com/usagebar) - Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen and DeepSeek usage limits, plus when they reset. [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [Vanilla](https://matthewpalmer.net/vanilla/) - Hide menu bar icons on your Mac. ![][FREE]
