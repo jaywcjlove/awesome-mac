@@ -1665,6 +1665,7 @@ Awesome Mac
 * [Pulse](https://github.com/emgeorrk/pulse) - CPU、メモリ、温度、ファン、ネットワーク、ディスク、電力、バッテリーの状態をリアルタイム表示するメニューバー型システムモニター。 [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
 * [Quickgif](https://quickgif.app/) - GIFを素早く見つけて共有。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) - リマインダーを表示・操作するシンプルなmacOSメニューバーアプリ。 [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
+* [Rename Desktops](https://renamedesktops.com/?from=awesome-mac) - Rename the desktops on your Mac and see your own names and colors inside Mission Control.
 * [RewriteBar](https://rewritebar.com/) - AIの支援でテキストを書くのを助けるmacOSメニューバーアプリ。
 * [Second Clock](https://sindresorhus.com/second-clock) - メニューバーに別のタイムゾーンの時計を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15 に macOS 26 風の透明なメニューバーをもたらし、壁紙を透かして表示します。 [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]

@@ -1680,6 +1680,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Pulse](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power, and battery stats. [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
 * [Quickgif](https://quickgif.app/) - Quickly Find and Share GIFs. ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) -  Simple macOS menu bar app to view and interact with reminders. [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
+* [Rename Desktops](https://renamedesktops.com/?from=awesome-mac) - Rename the desktops on your Mac and see your own names and colors inside Mission Control.
 * [RewriteBar](https://rewritebar.com/) - A macOS menu bar app that helps you write your text with the assistance of AI.
 * [Second Clock](https://sindresorhus.com/second-clock) - Show a second clock for a different time zone in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
 * [Sheer](https://github.com/AzurLiu/sheer) - Brings the macOS 26-style transparent menu bar to macOS 15, letting the wallpaper show through with a faint legibility gradient. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
