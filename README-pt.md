@@ -1885,6 +1885,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Topit](https://github.com/lihaoyun6/Topit) - Fixe qualquer janela no topo da sua tela [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](https://totalspaces.binaryage.com/) - Gerenciador de espaços de trabalho com atalhos de teclado e visão espacial.
 * [Tungsten Edge](https://tungstenedge.app) - Substituto da barra de tarefas por janela e do Dock: cada janela aberta ganha um cartão próprio com rótulo, enquanto apps de janela única ficam como ícones compactos. [![][OSS]](https://github.com/moonbai-studio/tungsten-edge) ![][FREE]
+* [Unwindow](https://geragaraza.com/apps/unwindow/) - Ocultador de janelas: um atalho, ou um clique com tecla modificadora no botão de minimizar de qualquer janela, oculta todas as janelas em todos os Spaces, inclusive tela cheia, deixando apenas a mesa. [![Open-Source Software][OSS Icon]](https://github.com/geragarazagh/unwindow) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [WinPlug](https://winplug.app/) - Barra de tarefas no estilo do Windows com pré-visualização de janelas, Alt-Tab entre janelas, ferramenta de captura e atalhos Ctrl em um só app para quem vem do Windows.
 * [yabai](https://github.com/koekeishiya/yabai) - Gerenciador de janelas em mosaico controlado pelo teclado. [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
 
