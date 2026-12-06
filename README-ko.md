@@ -1325,6 +1325,7 @@ Awesome Mac
 * [StableBar](https://stablebar.app) - 테마, 위젯, 팝업과 AeroSpace, yabai, OmniWM 워크스페이스를 지원하는 커스터마이즈 가능한 메뉴 바 대체 도구. [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15에 macOS 26 스타일의 투명한 메뉴 막대를 제공하여 배경화면이 비쳐 보이게 합니다. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
 * [SIAM.AI GPU Watch](https://github.com/siamaicorp/GPUWatch) - SSH를 통해 여러 원격 서버의 NVIDIA GPU를 모니터링하는 메뉴 막대 앱. [![][OSS]](https://github.com/siamaicorp/GPUWatch) ![][FREE] ![][NAT]
+* [SlimePulse](https://github.com/waterdolphinkiller/slimepulse) - Claude Code, Codex CLI, OpenCode, Gemini CLI, Cursor용 경량 3D 젤리 데스크톱 펫 겸 메뉴 막대 컴패니언으로 토큰 소비 시각화, 위험 명령 승인 알림, 화면 공유 시 자동 숨김을 지원합니다. [![][OSS]](https://github.com/waterdolphinkiller/slimepulse) ![][FREE]
 * [SoundLadder](https://github.com/dirkkredinger/SoundLadder) - 우선순위 목록에 따라 오디오 출력을 선택하고, 선호 기기가 연결되어 있지 않으면 다음 연결된 기기로 자동 전환하는 메뉴 막대 앱. [![][OSS]](https://github.com/dirkkredinger/SoundLadder) ![][FREE] ![][NAT]
 * [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - 모든 디스크의 사용 공간과 남은 공간을 메뉴 막대(링, 막대, 숫자)와 데스크톱 위젯에 표시하고, 공간이 부족하면 색으로 알려 줍니다. [![][OSS]](https://github.com/DenisVisualStudio/SpaceGlance) ![][FREE] ![][NAT]
 * [Stash](https://github.com/brentc22/stash) - macOS 27용 오픈 소스 메뉴 막대 아이콘 숨김 도구로, 상태 항목을 하나의 화살표 뒤로 접어 줍니다. [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]
