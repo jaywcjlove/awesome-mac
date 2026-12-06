@@ -823,6 +823,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - Capturas de tela no estilo ShareX, com ⌘C para copiar para a área de transferência, tarefas após a captura, recaptura da última região e captura com rolagem. [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - Anotação de capturas de tela no estilo Skitch, com setas afiladas, desfoque e pixelização, totalmente offline. [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
 * [Skitch](https://evernote.com/skitch/) - Aplicativo de captura de tela com recursos poderosos de anotação. ![][FREE]
+* [SnapCapture](https://rovellum.com/) - Aplicativo nativo de captura de tela para macOS com captura por rolagem, anotações em camadas, OCR no dispositivo para Excel e gravação de tela (teste de 14 dias). ![][NAT]
 * [Snappy](https://beqaabu.github.io/Snappy/) - Ferramenta de captura de tela de código aberto, no estilo Ubuntu, com seleção ajustável, captura de janela e de tela cheia, marcação, desfoque e cópia de texto. [![][OSS]](https://github.com/beqaabu/Snappy) ![][FREE]
 * [Snapzy](https://snapzy.app/) - Aplicativo nativo gratuito e de código aberto para macOS com capturas de tela, gravação de tela, anotação e edição de vídeo. [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
 * [Snip](https://snip.qq.com/) - Aplicativo para compartilhar imagens capturadas no QQ Mail. ![][FREE]
