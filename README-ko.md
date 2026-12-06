@@ -1475,6 +1475,7 @@ Awesome Mac
 * [FanPilot](https://github.com/zyvren/FanPilot) - Apple Silicon Mac용 팬 제어 및 온도 모니터. 메뉴 막대 온도 표시, 수동·최대·Auto Boost 규칙·사용자 곡선 제어, 안전 장치가 있는 헬퍼와 CLI 제공. [![][OSS]](https://github.com/zyvren/FanPilot) ![][FREE] ![][NAT]
 * [FanShift](https://github.com/KrisWonka/FanShift) - Apple Silicon Mac용 메뉴 막대 팬 제어 도구. 전역 단축키 하나로 직접 만든 온도 곡선을 전환. [![][OSS]](https://github.com/KrisWonka/FanShift) ![][FREE] ![][NAT]
 * [FixStat](https://github.com/BurakFixLab/fixstat) - Mac 수리를 위한 메뉴 막대 모니터 겸 진단 도구. 모델별 센서 이름, 배터리 셀 데이터, SSD SMART(USB 외장 드라이브 포함), 패닉 기록, 안내형 하드웨어 테스트 제공. [![][OSS]](https://github.com/BurakFixLab/fixstat) ![][FREE] ![][NAT]
+* [FleetRunner](https://vohux.com/fleetrunner) - 서명된 작업 원장, Touch ID 승인 및 15개 MCP 도구를 갖춘 AI 코딩 에이전트용 백그라운드 작업 스케줄러 겸 launchd 방화벽. ![][NAT]
 * [ftop](https://github.com/Nongfsq/ftop) - 어떤 창 크기에도 레이아웃이 맞춰지는 Apple Silicon용 플로팅 시스템 모니터로, 코어별 사용률과 주파수, GPU, 메모리 압력, 네트워크를 표시합니다. [![][OSS]](https://github.com/Nongfsq/ftop) ![][FREE] ![][NAT]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - 메뉴 막대나 단축키로 흑백 화면을 켜고 끄는 도구. [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [IconCraft](https://iconcraft.co) - 어떤 Mac 앱이든 익숙한 이름과 아이콘으로 바꿔 줍니다. 앱 자체는 변경되지 않습니다. [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
