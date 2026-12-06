@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:29:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:51:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Hue Configurator</title>
+      <link>https://github.com/syky27/hue-configurator</link>
+      <guid isPermaLink="false">3b9849553bc77b9b7bc740f270b0214f360699ed:Hue Configurator</guid>
+      <pubDate>Sun, 06 Dec 2026 02:51:15 GMT</pubDate>
+      <category>Utilitários / Ferramentas gerais</category>
+      <description>Category: Utilitários / Ferramentas gerais
+App: Hue Configurator
+Description: Configure uma casa Philips Hue: cômodos e zonas, cenas, programas de interruptores e sensores de movimento, atualizações de firmware e backups da bridge, só pela rede local.
+Open Source: https://github.com/syky27/hue-configurator
+Commit: Add Hue Configurator to General Tools (#5499)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Hue Configurator<br/>Description: Configure uma casa Philips Hue: cômodos e zonas, cenas, programas de interruptores e sensores de movimento, atualizações de firmware e backups da bridge, só pela rede local.<br/>Open Source: https://github.com/syky27/hue-configurator<br/>Commit: Add Hue Configurator to General Tools (#5499)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed]]></content:encoded>
+    </item>
     <item>
       <title>Zapret2Mac</title>
       <link>https://github.com/ProxedService/zapret2-mac</link>
@@ -724,21 +738,6 @@ Website: https://hollowbit.dev/dropexe/
 Commit: Add DropExe (#5136)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e73afbe9570c6ce03571d12afb2094582e863c2</description>
       <content:encoded><![CDATA[Category: Software para Jogos<br/>App: DropExe<br/>Description: Execute jogos e apps do Windows em Macs com Apple Silicon através do Wine, com instalação do Steam e da Epic em um clique, arrastar e soltar para qualquer .exe e um botão Make it run que testa configurações gráficas (DXMT, DXVK, D3DMetal) até o jogo abrir.<br/>Website: https://hollowbit.dev/dropexe/<br/>Commit: Add DropExe (#5136)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e73afbe9570c6ce03571d12afb2094582e863c2]]></content:encoded>
-    </item>
-    <item>
-      <title>FestiveLights</title>
-      <link>https://www.blackbox.ms/festive/en/</link>
-      <guid isPermaLink="false">b772cbd5ff6589b5a9c1890efe1580c64a4389f1:FestiveLights</guid>
-      <pubDate>Fri, 27 Nov 2026 03:36:08 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: FestiveLights
-Description: Luzes de Natal sob a barra de menus e no Dock, com neve que se acumula sobre as janelas.
-Website: https://www.blackbox.ms/festive/en/
-Open Source: https://github.com/krystofbe/festive-lights
-Commit: Add FestiveLights to Menu Bar Tools (#5105)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b772cbd5ff6589b5a9c1890efe1580c64a4389f1</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: FestiveLights<br/>Description: Luzes de Natal sob a barra de menus e no Dock, com neve que se acumula sobre as janelas.<br/>Website: https://www.blackbox.ms/festive/en/<br/>Open Source: https://github.com/krystofbe/festive-lights<br/>Commit: Add FestiveLights to Menu Bar Tools (#5105)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b772cbd5ff6589b5a9c1890efe1580c64a4389f1]]></content:encoded>
     </item>
   </channel>
 </rss>
