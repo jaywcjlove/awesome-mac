@@ -1426,6 +1426,7 @@ Awesome Mac
 
 * [Bento](https://takeitapart.app/) - ソフトウェアの仕組みを学べる。質問するとコードが実際に動くレッスンになり、GitHub リポジトリを貼るとアプリ全体を一枚の図とやさしい言葉で示す。 [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - ノッチに常駐する学習アシスタント。画面の内容を声で説明しながら、その上に書き込んで示す。 [![][OSS]](https://github.com/projects-hacks/buddy)
+* [ClassDash](https://class.clottie.com/) - Google Classroom、Canvas、Edpuzzle、学校の成績システムの課題と成績を1ページにまとめるオープンソースの学校ダッシュボード。 [![][OSS]](https://github.com/vemboy200/ClassDash) ![][FREE]
 * [Leafy](https://leafyapp.uk/) - ⌥A で PDF や画像を含む画面上の任意の単語を調べ、検索可能なローカル単語帳に保存。 ![][FREE]
 * [Wokabulary](https://wokabulary.com/) - 個人の外国語語彙を収集、練習、整理。 [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
