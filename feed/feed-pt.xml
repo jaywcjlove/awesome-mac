@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:45:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:51:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Iris</title>
+      <link>https://iris.imabhishek.fyi/</link>
+      <guid isPermaLink="false">0000e8cc8acf9c5c2df3c092030fe702f0fca901:Iris</guid>
+      <pubDate>Mon, 07 Dec 2026 13:51:41 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Escrita</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Escrita
+App: Iris
+Description: Corretor gramatical e reescritor de tom de IA local, gratuito e 100% offline para Apple Silicon (MLX), que funciona em qualquer aplicativo via atalho sem envio para a nuvem.
+Website: https://iris.imabhishek.fyi/
+Open Source: https://github.com/imaxisXD/iris
+Commit: Add Iris to Writing (#5581)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Escrita<br/>App: Iris<br/>Description: Corretor gramatical e reescritor de tom de IA local, gratuito e 100% offline para Apple Silicon (MLX), que funciona em qualquer aplicativo via atalho sem envio para a nuvem.<br/>Website: https://iris.imabhishek.fyi/<br/>Open Source: https://github.com/imaxisXD/iris<br/>Commit: Add Iris to Writing (#5581)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901]]></content:encoded>
+    </item>
     <item>
       <title>VanishCam</title>
       <link>https://github.com/Virtualriotc/Vanish-cam</link>
@@ -720,21 +735,6 @@ Open Source: https://github.com/jono-shaw/iRemote
 Commit: Add iRemote to Voice-to-Text (#5253)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eaafaa153ca5126c0a41fa72d7d10080116c5e43</description>
       <content:encoded><![CDATA[Category: Voz para Texto<br/>App: iRemote<br/>Description: App de barra de menus de código aberto que transforma o Siri Remote de primeira geração da Apple TV em microfone de ditado com pressionar para falar e trackpad, com transcrição no dispositivo via whisper.cpp.<br/>Open Source: https://github.com/jono-shaw/iRemote<br/>Commit: Add iRemote to Voice-to-Text (#5253)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eaafaa153ca5126c0a41fa72d7d10080116c5e43]]></content:encoded>
-    </item>
-    <item>
-      <title>Fileshaper</title>
-      <link>https://hollowbit.dev/fileshaper/</link>
-      <guid isPermaLink="false">c319736ac7e99210651ad1c8f01c00b19fa1d558:Fileshaper</guid>
-      <pubDate>Mon, 30 Nov 2026 05:43:52 GMT</pubDate>
-      <category>Ferramentas de Áudio e Vídeo</category>
-      <description>Category: Ferramentas de Áudio e Vídeo
-App: Fileshaper
-Description: Caixa de ferramentas offline para comprimir vídeos até um tamanho-alvo, converter fotos HEIC e juntar, dividir ou assinar PDFs.
-Website: https://hollowbit.dev/fileshaper/
-Open Source: https://github.com/hollowbit-dev/fileshaper
-Commit: Add Fileshaper (#4503)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Fileshaper<br/>Description: Caixa de ferramentas offline para comprimir vídeos até um tamanho-alvo, converter fotos HEIC e juntar, dividir ou assinar PDFs.<br/>Website: https://hollowbit.dev/fileshaper/<br/>Open Source: https://github.com/hollowbit-dev/fileshaper<br/>Commit: Add Fileshaper (#4503)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c319736ac7e99210651ad1c8f01c00b19fa1d558]]></content:encoded>
     </item>
   </channel>
 </rss>
