@@ -1302,6 +1302,7 @@ Awesome Mac
 * [Openbar](https://openbar.run) - Claude Code, Codex 등 31가지 코딩 에이전트 세션을 노치에 모아 보여 주고, 전체 명령이나 diff를 보며 도구 실행을 허용하고 질문에 답하고 답장을 보낼 수 있는 앱. 메뉴 막대 도구 모음 포함. [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
 * [Out to Sea](https://sea.cwdx.md) - 메뉴 막대 휴식 알림 앱. 휴식 시간이 되면 실시간으로 그려지는 바다가 화면을 채우고, 먼 곳을 바라보게 한 뒤 1분간 느린 호흡을 안내합니다. [![][OSS]](https://github.com/cwdx/out-to-sea) ![][FREE]
 * [Perch](https://perchapp.dev) - Claude Code, Codex, OpenCode, pi 세션을 한곳에서 다루는 키보드 중심 MacBook 노치 앱으로, 각 세션의 진행 상황을 보고 노치에서 바로 답하며 해당 창이나 터미널 패널로 바로 돌아갈 수 있다. [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
+* [Ploppo](https://ploppo.app) - 타이핑할 때 실제로 녹음한 기계식 키보드 소리를 메뉴 바에서 들려준다. ![][NAT]
 * [Polka](https://romabmstu.github.io/polka/) - 노치를 VPN 연결, 모든 브라우저의 탭 그룹, 현재 재생 중인 곡, 캘린더, 온디바이스 번역, 클립보드 기록을 모은 제어 센터로 바꿔준다. [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
 * [Relaycat](https://github.com/krutikJain/relaycat) - 여러 Claude 데스크톱 계정을 한 번의 클릭으로 전환하고 채팅을 옮겨 주며, 계정별 세션 및 주간 사용 한도를 보여 줍니다. [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
 * [Roomie](https://lesheess.github.io/small-living-things/) - 메뉴 막대에 살면서 사용자의 행동에 반응하고, 노치에서 튀어나와 눈 휴식과 산책, 취침을 챙겨 주는 한 쌍의 만화 눈. ![][FREE] ![][NAT]
