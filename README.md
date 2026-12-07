@@ -1386,6 +1386,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Chrome](https://www.google.com/chrome/) - Chrome, developed by Google ![][FREE]
 * [Chromium](https://www.chromium.org/Home) - Open-source browser project behind Google Chrome. [![][OSS] ![][FREE]](https://chromium.googlesource.com/chromium/src/)
   * [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - A lightweight approach to removing Google web service dependency. [![][OSS]](https://github.com/ungoogled-software/ungoogled-chromium) ![][FREE]
+* [Cra](https://crabrowser.app/) - Open-source native browser on Chromium that keeps Arc's way of working, with spaces, pinned tabs, Peek, Little Windows, split view and one-step Arc sidebar import. [![][OSS]](https://github.com/VictorKildahl/cra) ![][FREE]
 * [Donut Browser](https://donutbrowser.com/) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. [![][OSS]](https://github.com/donutbrowser/donutbrowser) ![][FREE]
 * [Firefox](https://www.firefox.com/) - A free and open-source web browser developed by Mozilla. [![][OSS] ![][FREE]](https://hg.mozilla.org/)
   * [LibreWolf](https://librewolf.net) - A fork of Firefox, focused on privacy, security and freedom. [![][OSS]](https://gitlab.com/librewolf-community) ![][FREE]
