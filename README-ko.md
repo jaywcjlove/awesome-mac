@@ -1110,6 +1110,7 @@ Awesome Mac
 * [Larynx](https://larynx.cc) - 생각나는 대로 말하면 Larynx가 받아 적습니다. 무료이며 완전 오프라인인 푸시투토크 받아쓰기 도구로, 키를 놓은 뒤 약 0.2초 만에 커서 위치에 깔끔한 텍스트를 입력하고, "음", "어"와 고쳐 말한 부분을 지우며, 사용자의 수정에서 단어를 학습하고, 받아쓰기를 잃어버리지 않습니다. CLI와 MCP 서버도 제공합니다. [![][OSS]](https://github.com/StopBanning/larynx) ![][FREE]
 * [LocalScribe](https://github.com/maddylaneeee/ShengJi) - 마이크, 미디어 파일, Mac 시스템 오디오를 위한 오픈 소스 로컬 전사 및 자막 편집 앱. [![][OSS]](https://github.com/maddylaneeee/ShengJi) ![][FREE]
 * [Lowspeak](https://github.com/sventmueller/lowspeak) - Rust로 작성된 네이티브 초고속 AI 받아쓰기 도구로, fn을 누른 채 말하면 35개 언어로 어느 앱에나 입력되며, 자신의 Groq 키로 무료 온라인 변환하거나 Whisper와 Parakeet로 오프라인에서 실행할 수 있습니다. [![][OSS]](https://github.com/sventmueller/lowspeak) ![][FREE]
+* [NoteOwl](https://www.noteowl.ai/) - 기기에서 실행되는 AI 음성 받아쓰기 및 노트 작성 도구. 어떤 앱에서나 무료로 깔끔한 텍스트를 받아쓰고, 모든 통화를 화자 구분, 요약, 할 일이 담긴 노트로 정리합니다. ![][NAT]
 * [OpenDictation](https://github.com/kdcokenny/OpenDictation) - 로컬 및 클라우드 음성 텍스트 변환을 지원하는 오픈 소스 받아쓰기 도구. [![][OSS]](https://github.com/kdcokenny/OpenDictation) ![][FREE]
 * [OpenQuack](https://github.com/larryxiao/openquack) - 프라이버시 중심 음성 받아쓰기 도구로, 단축키로 말하면 WhisperKit이 로컬에서 전사해 커서 위치에 입력합니다. [![][OSS]](https://github.com/larryxiao/openquack) ![][FREE]
 * [OpenTypeless](https://github.com/tover0314-w/opentypeless) - 다듬어진 텍스트를 어떤 앱에든 입력할 수 있는 오픈 소스 AI 음성 입력 도구. [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
