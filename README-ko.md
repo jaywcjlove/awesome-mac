@@ -1175,6 +1175,7 @@ Awesome Mac
 * [StockDock](https://github.com/simonsruggi/StockDock) - 메뉴 바에서 주식, ETF, 암호화폐 실시간 시세를 보여주는 도구. 포트폴리오 손익과 다중 통화를 지원하며, 개인정보 보호에 중점을 둔 계정 불필요. [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]
 * [MRRDock](https://github.com/simonsruggi/MRRDock) - Stripe, RevenueCat, Paddle, Lemon Squeezy, Polar, Dodo Payments, Gumroad의 MRR을 하나의 합계로 메뉴 바에 표시하는 도구. 다중 통화를 지원하며 API 키는 키체인에 저장되고 계정이 필요 없음. [![][OSS]](https://github.com/simonsruggi/MRRDock) ![][FREE]
 * [Moony](https://moonyfinance.com) - 계좌, 투자, 암호화폐, 부동산, 대출을 암호화된 로컬 데이터베이스에서 관리하는 개인 재무 앱. 계정과 클라우드가 필요 없고 텔레메트리도 없음. [![][OSS]](https://github.com/fiiles/Moony) ![][FREE]
+* [Trial Guard](https://nash-apps.com/trial-guard/) - 입력한 날짜를 저장하고, 설정한 알림으로 체험 갱신 전에 알려주는 수동 무료 체험 추적 도구. [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id6792602816?platform=mac)
 
 ## 암호화
 
