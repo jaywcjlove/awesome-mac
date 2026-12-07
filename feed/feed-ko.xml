@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:40:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:34:47 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Heres</title>
+      <link>https://github.com/trenchrun/heres</link>
+      <guid isPermaLink="false">162767718e2cecfb08d9421962f4170c84fdc70c:Heres</guid>
+      <pubDate>Mon, 07 Dec 2026 03:34:47 GMT</pubDate>
+      <category>개발 도구 / 버전 관리</category>
+      <description>Category: 개발 도구 / 버전 관리
+App: Heres
+Description: worktree 개요, 에이전트 노트, diff 리뷰를 갖춘, AI 코딩 에이전트와 함께 작업하기 위한 가벼운 Git 클라이언트.
+Open Source: https://github.com/trenchrun/heres
+Commit: Add Heres to Version Control (#5546)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 버전 관리<br/>App: Heres<br/>Description: worktree 개요, 에이전트 노트, diff 리뷰를 갖춘, AI 코딩 에이전트와 함께 작업하기 위한 가벼운 Git 클라이언트.<br/>Open Source: https://github.com/trenchrun/heres<br/>Commit: Add Heres to Version Control (#5546)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c]]></content:encoded>
+    </item>
     <item>
       <title>Tokenfield</title>
       <link>https://github.com/Lysandrazyq/tokenfield</link>
@@ -720,21 +734,6 @@ Open Source: https://github.com/jlab13/tlumach
 Commit: Add Tlumach (#5381)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40</description>
       <content:encoded><![CDATA[Category: 번역 도구<br/>App: Tlumach<br/>Description: 키보드 중심의 메뉴바 번역 도구로, 어떤 앱에서든 선택한 텍스트를 Google, DeepL, Apple 온디바이스 엔진으로 번역.<br/>Open Source: https://github.com/jlab13/tlumach<br/>Commit: Add Tlumach (#5381)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40]]></content:encoded>
-    </item>
-    <item>
-      <title>C2D Terminal</title>
-      <link>https://c2dterminal.com</link>
-      <guid isPermaLink="false">bdd3023e96cb52063dabf456974f187419597731:C2D Terminal</guid>
-      <pubDate>Thu, 03 Dec 2026 04:23:02 GMT</pubDate>
-      <category>개발 도구 / 터미널 앱</category>
-      <description>Category: 개발 도구 / 터미널 앱
-App: C2D Terminal
-Description: Claude Code를 실제 터미널에서 실행하고 에디터, 파일 탐색기, Git 패널을 나란히 쓰는 네이티브 macOS 워크스페이스.
-Website: https://c2dterminal.com
-Open Source: https://github.com/cemozbeyy/c2d-terminal
-Commit: Add C2D Terminal to Terminal Apps (#5372)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 터미널 앱<br/>App: C2D Terminal<br/>Description: Claude Code를 실제 터미널에서 실행하고 에디터, 파일 탐색기, Git 패널을 나란히 쓰는 네이티브 macOS 워크스페이스.<br/>Website: https://c2dterminal.com<br/>Open Source: https://github.com/cemozbeyy/c2d-terminal<br/>Commit: Add C2D Terminal to Terminal Apps (#5372)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731]]></content:encoded>
     </item>
   </channel>
 </rss>
