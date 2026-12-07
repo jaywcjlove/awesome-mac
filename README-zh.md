@@ -1214,6 +1214,7 @@ Awesome Mac
 * [Capd](https://capd.jxd.dev) - 开源捕捉和书签应用，可保存链接、文本、笔记和图片并进行全文搜索。 [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](http://www.hewbo.com/chm-reader.html) - 读 chm 文件的软件。![][FREE]
 * [Chmox](http://chmox.sourceforge.net/) - 读 chm 文件的软件。![][FREE]
+* [Docr'd](https://getdocrd.com/) - 研究文献库，可将扫描的论文重建为可搜索的文本、LaTeX 公式和真正的表格。
 * [Garnet PDF](https://garnetpdf.com/) - 开源离线 PDF 编辑器，可编辑 PDF 中的文字和图片、调整页面顺序、填写表单、签名，并涂黑敏感信息。 [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - 用于分析 Web of Science 导出数据并可视化引文网络的开源文献计量工具。 [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - 读 chm 文件的软件。[![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
