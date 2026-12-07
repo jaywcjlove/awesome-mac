@@ -1184,6 +1184,7 @@ Awesome Mac
 * [Pagekin（书童，原 AI 小说作家）](https://github.com/EthanYoQ/Pagekin) - 开源 AI 小说写作工作台，把人物、世界观、大纲、章节、审稿和修订组织在同一项目中。 [![][OSS]](https://github.com/EthanYoQ/Pagekin) ![][FREE]
 * [Drifting](https://drifting.cc/) - 开源、本地优先的长篇小说写作软件，有章节、大纲、人物和故事线，还有能读写整个项目的 AI Agent。 [![][OSS]](https://github.com/chihumyum/Drifting) ![][FREE]
 * [Meboki](https://meboki.com) - 开源语法检查工具，在 Mac 本地运行模型，可修正任意应用中的文本。 [![][OSS]](https://github.com/mebokihq/meboki) ![][NAT]
+* [Iris](https://iris.imabhishek.fyi/) - 免费、100% 离线运行的开源本地 AI 语法检查与语气改写工具，基于 Apple Silicon（MLX），通过快捷键在任意应用中一键修正文本，零云端上传。 [![][OSS]](https://github.com/imaxisXD/iris) ![][FREE]
 * [Retrotype](https://retrotype.ink/) - 有趣且极简的写作应用，带来真实打字机的手感。 ![][FREE]
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 改写文本、修正语法，并编辑 Word、LaTeX 和 PDF 文件。 ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - 一个开源的纯文本编辑器，专为写小说设计。它支持类似 Markdown 的最小语法来格式化文本。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
