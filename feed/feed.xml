@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:40:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:34:47 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Heres</title>
+      <link>https://github.com/trenchrun/heres</link>
+      <guid isPermaLink="false">162767718e2cecfb08d9421962f4170c84fdc70c:Heres</guid>
+      <pubDate>Mon, 07 Dec 2026 03:34:47 GMT</pubDate>
+      <category>Developer Tools / Version Control</category>
+      <description>Category: Developer Tools / Version Control
+App: Heres
+Description: Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews.
+Open Source: https://github.com/trenchrun/heres
+Commit: Add Heres to Version Control (#5546)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Version Control<br/>App: Heres<br/>Description: Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews.<br/>Open Source: https://github.com/trenchrun/heres<br/>Commit: Add Heres to Version Control (#5546)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c]]></content:encoded>
+    </item>
     <item>
       <title>Tokenfield</title>
       <link>https://github.com/Lysandrazyq/tokenfield</link>
@@ -720,21 +734,6 @@ Open Source: https://github.com/jlab13/tlumach
 Commit: Add Tlumach (#5381)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40</description>
       <content:encoded><![CDATA[Category: Translation Tools<br/>App: Tlumach<br/>Description: Keyboard-first menu bar translator for selected text, with Google, DeepL and on-device Apple engines.<br/>Open Source: https://github.com/jlab13/tlumach<br/>Commit: Add Tlumach (#5381)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40]]></content:encoded>
-    </item>
-    <item>
-      <title>C2D Terminal</title>
-      <link>https://c2dterminal.com</link>
-      <guid isPermaLink="false">bdd3023e96cb52063dabf456974f187419597731:C2D Terminal</guid>
-      <pubDate>Thu, 03 Dec 2026 04:23:02 GMT</pubDate>
-      <category>Terminal Apps</category>
-      <description>Category: Terminal Apps
-App: C2D Terminal
-Description: Native macOS workspace where Claude Code runs in real terminals beside an editor, file explorer and Git panel.
-Website: https://c2dterminal.com
-Open Source: https://github.com/cemozbeyy/c2d-terminal
-Commit: Add C2D Terminal to Terminal Apps (#5372)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731</description>
-      <content:encoded><![CDATA[Category: Terminal Apps<br/>App: C2D Terminal<br/>Description: Native macOS workspace where Claude Code runs in real terminals beside an editor, file explorer and Git panel.<br/>Website: https://c2dterminal.com<br/>Open Source: https://github.com/cemozbeyy/c2d-terminal<br/>Commit: Add C2D Terminal to Terminal Apps (#5372)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731]]></content:encoded>
     </item>
   </channel>
 </rss>
