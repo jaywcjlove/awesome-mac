@@ -1431,6 +1431,7 @@ Awesome Mac
 
 ## ファイナンス
 
+* [Debt-Free: Payoff Planner](https://nash-apps.com/debt-free/) - 同じ借入に対してスノーボール方式とアバランチ方式を比較し、追加返済のシミュレーションと完済予定日を表示する返済プランナー。 [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id6792603633?platform=mac)
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Windows の HTS のように韓国株・米国株を閲覧できる参照専用ツール。10段の板情報、4チャート配置、ウォッチリスト、ワークスペース保存に対応し、リアルタイム相場は自分の Kiwoom REST API キーで取得。 ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 6つの市場の株式・指数・暗号資産・FXに対応したチャートアプリ。92種類のインジケーター、スクリーナー、アラート、トレード日誌を備え、アカウント不要でデータは Mac 内に保存。 [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 小売店とレストラン向けのオフラインファーストなオープンソース POS・請求ソフトウェア。 [![][OSS]](https://github.com/Posnic/POS)
