@@ -572,6 +572,7 @@ Awesome Mac
 * [GitKraken](https://www.gitkraken.com/) - 인기 있는 Git GUI.
 * [GitOS](https://gitos.angelsaikia.com/) - 저장소마다 올바른 GitHub 계정을 자동으로 선택하는 Git 클라이언트. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
 * [GitUp](http://gitup.co/) - 단순하고 강력한 Git 클라이언트. [![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
+* [Heres](https://github.com/trenchrun/heres) - worktree 개요, 에이전트 노트, diff 리뷰를 갖춘, AI 코딩 에이전트와 함께 작업하기 위한 가벼운 Git 클라이언트. [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [PullBull](https://github.com/rustycamper/pullbull) - 메뉴 막대에서 GitHub 풀 리퀘스트, 이슈, Projects 보드를 확인. [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
 * [Sourcetree](https://www.sourcetreeapp.com/) - 무료 Git & Mercurial 클라이언트. ![][FREE]
 * [Sublime Merge](https://www.sublimemerge.com/) - Sublime Text 제작자의 Git 클라이언트.
