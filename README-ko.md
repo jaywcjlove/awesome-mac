@@ -427,6 +427,7 @@ Awesome Mac
 * [Nimbalyst](https://nimbalyst.com/) - AI 코딩 세션, 작업, 프로젝트 파일을 관리하는 시각적 워크스페이스.
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 기존 CLI 구독으로 Claude Code, Codex, Gemini가 한 공간에서 상호 리뷰하고 git 기반 Markdown 공유 메모리를 함께 쓰는 로컬 우선 오픈소스 작업 공간. [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 여러 AI 코딩 에이전트를 각각 독립된 git 워크트리에서 병렬로 실행하는 오픈소스 IDE. [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
+* [Orchestrator](https://orchestrator.inc) - 여러 AI 코딩 에이전트(Claude Code, Codex, Cursor 등)를 각각 독립된 git 워크트리에서 병렬로 실행하고, 오케스트레이터 에이전트가 작업을 나누며 보드에서 각 PR의 CI와 리뷰를 추적하는 오픈소스 앱. [![Open-Source Software][OSS Icon]](https://github.com/OrchestratorInc/agent-orchestrator) ![Freeware][Freeware Icon]
 * [Sikemux](https://sikemux.com) - 각 채팅 옆에 터미널, Git, 편집기, 브라우저 탭을 갖춘 코딩 에이전트(Claude Code, Codex, OpenCode, Pi)용 오픈소스 네이티브 작업 공간. [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode, Cursor)를 위한 오픈소스 데스크톱 앱. 여러 에이전트가 하나의 스레드를 함께 쓰고, 스레드마다 독립된 git 워크트리를 사용한다. [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
 * [Traycer](https://traycer.ai) - 22개의 코딩 에이전트와 모델 공급자를 하나의 공유 계획에서 병렬로 실행하는 오픈소스 데스크톱 앱. [![][OSS]](https://github.com/traycerai/traycer) ![][FREE]
