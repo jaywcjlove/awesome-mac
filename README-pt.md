@@ -1572,6 +1572,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - All-in-One app da barra de menus, oculta o notch do MacBook Pro, modo escuro, AirPods, Shortcuts[![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
 * [Pandan](https://sindresorhus.com/pandan) - Consciência de tempo na sua barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id1569600264?platform=mac)
 * [Peninsula](https://github.com/Celve/Peninsula) - Dynamic Peninsula para macOS, com foco em troca de janelas, notificações e armazenamento de arquivos. [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
+* [PoRaBar](https://porabar.com) - Player na barra de menus para rádio pela internet, podcasts, transmissões ao vivo do YouTube e audiolivros do Audiobookshelf, com app complementar para iPhone. [![App Store][app-store Icon]](https://apps.apple.com/app/id6761472273?platform=mac)
 * [PowerMeister](https://naden.co) - Economize energia e melhore a duração da bateria do seu MacBook.
 * [Profisor](https://github.com/yefga/Profisor) - Troque os perfis de provisionamento do Xcode do projeto atual pela barra de menus. [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - Monitor de sistema na barra de menus com estatísticas em tempo real de CPU, memória, temperatura, ventoinha, rede, disco, energia e bateria. [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
