@@ -881,6 +881,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Avatar Studio](https://github.com/keellab-dev/avatar-studio) - Open-source, 100% local Apple Silicon screen recorder and editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech editing, and AI CLI. [![][OSS]](https://github.com/keellab-dev/avatar-studio) ![][FREE]
 * [Back to Bug](https://github.com/skarpovdev/backtobug) - Menu bar replay recorder that saves recent screen activity as video for bug reports. [![][OSS]](https://github.com/skarpovdev/backtobug) ![][FREE]
 * [BetterCapture](https://jsattler.github.io/BetterCapture/) - Free and open source screen recorder with professional encoding support. [![][OSS]](https://github.com/jsattler/BetterCapture) ![][FREE]
+* [CamSwitch](https://camswitch.app/) - Screen and multicamera recorder with live camera switching, separate camera tracks, and live streaming.
 * [Capty](https://capty.app/) - Screen capture and recording tool with built-in editing and annotations.
 * [Caplo](https://github.com/icloudza/caplo) - Screen recorder and editor with automatic camera moves, cursor effects, canvas, and captions.
 * [Capso](https://github.com/lzhgus/Capso) - Open-source screenshot and screen recording tool with annotations, OCR, and webcam overlays. [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]

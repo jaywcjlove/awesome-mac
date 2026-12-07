@@ -879,6 +879,7 @@ Awesome Mac
 
 * [Back to Bug](https://github.com/skarpovdev/backtobug) - バグ報告用に直前の画面操作を動画として保存できるメニューバー常駐の録画ツール。 [![][OSS]](https://github.com/skarpovdev/backtobug) ![][FREE]
 * [BetterCapture](https://jsattler.github.io/BetterCapture/) - プロフェッショナルなエンコーディングサポートを備えた無料のオープンソーススクリーンレコーダー。 [![][OSS]](https://github.com/jsattler/BetterCapture) ![][FREE]
+* [CamSwitch](https://camswitch.app/) - カメラのライブ切り替え、カメラごとの個別録画、ライブ配信に対応した画面・マルチカメラ録画ツール。
 * [Capty](https://capty.app/) - 編集機能と注釈機能を備えた画面キャプチャ・録画ツール。
 * [Caplo](https://github.com/icloudza/caplo) - 録画後すぐに編集でき、自動カメラワーク、カーソル装飾、キャンバスや字幕に対応。
 * [CamiTune](https://github.com/Shuail135/CamiTune) - macOS 13以降に対応したシステム全体用オーディオイコライザーで、パラメトリックEQ、アプリ別オーディオ制御、AutoEQ、AU/VST3プラグイン、高度なDSP処理をサポート。[![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
