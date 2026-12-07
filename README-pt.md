@@ -1841,6 +1841,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Widget de calendário para a área de trabalho que reúne Google, iCloud, Outlook, Lembretes da Apple, Canvas e outros prazos de LMS, Todoist, Asana e Trello, com adição rápida na barra de menus. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [Velja](https://sindresorhus.com/velja) - Seletor de navegador que permite abrir links em um navegador específico ou em um aplicativo de desktop.  [![][APP]](https://apps.apple.com/app/id1607635845?platform=mac)
 * [Volant](https://usevolant.com) - Launcher privado e de código aberto para aplicativos, arquivos, cálculos, notas, histórico da área de transferência e agentes de programação. [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
+* [Vow](https://vow.byarnav.com/) - Bloqueador de internet que desliga todas as conexões de rede por um tempo definido e as mantém desligadas até o fim do cronômetro. ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - Launcher de código aberto multiplataforma com busca local rápida e extensibilidade por plugins. [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](https://xscopeapp.com/) - Conjunto de ferramentas para medir, inspecionar e testar layouts e gráficos na tela.
 * [Z](https://github.com/rupa/z) - Vá rapidamente para diretórios usados com frequência digitando parte do caminho.
