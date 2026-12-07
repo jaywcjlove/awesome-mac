@@ -977,6 +977,7 @@ Awesome Mac
 * [Lyrimuse](https://github.com/Yudaotor/lyrimuse) - 逐字同步的桌面歌词，支持 Apple Music、Spotify、QQ 音乐、网易云音乐、酷狗及浏览器里的 YouTube Music / Spotify 网页版。 [![][OSS]](https://github.com/Yudaotor/lyrimuse) ![][FREE]
 * [Mac TV](https://arunprakaash.github.io/mac-tv/) - 开源的 Apple TV 风格主屏，用于流媒体应用，支持手机遥控器和本地影片播放。 [![][OSS]](https://github.com/Arunprakaash/mac-tv) ![][FREE]
 * [MacMusicPlayer](https://github.com/samzong/macmusicplayer) - 一个干净、轻量级的常驻菜单栏的音乐播放器。 ![][OSS] ![][FREE]
+* [MemoryString](https://memorystring.app) - 几分钟内将照片和视频做成精美的幻灯片，并用 Long Story Short 从大量素材中选出最佳镜头。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6806579257?platform=mac)
 * [Metadatics](http://markvapps.com/metadatics) - 音频元数据编辑器，支持大多数常见的音频文件。[![][APP]](https://apps.apple.com/cn/app/metadatics/id554883654?platform=mac)
 * [Mp3tag](https://mp3tag.app/) - 一个功能强大且易于使用的工具，用于编辑音频文件的元数据。[![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](http://mixxx.org/) - 免费的DJ软件，给你一切你需要的表演组合，名副其实的替代 Traktor。[![][OSS]](https://github.com/mixxxdj/mixxx) ![][FREE]
