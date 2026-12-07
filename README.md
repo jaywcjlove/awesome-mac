@@ -632,6 +632,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [GitFinder](https://gitfinder.com/) - Fast and lightweight Git client for Mac with Finder integration.
 * [gitā](https://getgita.app/) - Free, open-source native macOS Git client built around repository history with GitHub PRs, Vercel deploys, worktrees, and AI coding agent tracking. [![][OSS]](https://github.com/clever-mechanisms/gita) ![][FREE]
 * [Gitfox](https://www.gitfox.app) - Commit faster, improve your code quality with superior diffs - and look good doing it. [![][APP]](https://apps.apple.com/app/gitfox/id1475511261?platform=mac)
+* [GitHalo](https://github.com/chobitsX/githalo) - Native desktop Git client built with Rust and GPUI, featuring a grouped multi-repo sync board, dedicated Git Worktree workspace, interactive rebase, 3-way conflict editor, and hunk staging. [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - The official GitHub GUI. [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
 * [GitKraken](https://www.gitkraken.com/) - The most popular Git GUI for Windows, Mac and Linux.
 * [GitOS](https://gitos.angelsaikia.com/) - Git client that automatically picks the right GitHub account for every repository. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
