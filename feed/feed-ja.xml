@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:31:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:42:47 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Openpals</title>
+      <link>https://github.com/borjasolerme/Openpals</link>
+      <guid isPermaLink="false">268efa690c89025e91626a19b8fbeb622380e545:Openpals</guid>
+      <pubDate>Mon, 07 Dec 2026 13:42:47 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Openpals
+Description: ボットごとに記憶・スキル・自動化・連携アプリを持ち、手持ちの Claude Code や Codex のプランで動く、連絡先がすべて AI ボットのセルフホスト型オープンソースチャットアプリ。
+Open Source: https://github.com/borjasolerme/Openpals
+Commit: Add Openpals to AI Tools (#5578)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Openpals<br/>Description: ボットごとに記憶・スキル・自動化・連携アプリを持ち、手持ちの Claude Code や Codex のプランで動く、連絡先がすべて AI ボットのセルフホスト型オープンソースチャットアプリ。<br/>Open Source: https://github.com/borjasolerme/Openpals<br/>Commit: Add Openpals to AI Tools (#5578)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545]]></content:encoded>
+    </item>
     <item>
       <title>GitHalo</title>
       <link>https://github.com/chobitsX/githalo</link>
@@ -721,21 +735,6 @@ Open Source: https://github.com/vladboyarinov1/branchline
 Commit: Add Branchline to Version Control (#5420)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a414ec723ce32fa722dd31e5e26c7f61b8f52668</description>
       <content:encoded><![CDATA[Category: 開発ツール / バージョン管理<br/>App: Branchline<br/>Description: 差分のレビューとプッシュ前のコミット確認ができるネイティブ Git クライアント。<br/>Website: https://vladboyarinov1.github.io/branchline/<br/>Open Source: https://github.com/vladboyarinov1/branchline<br/>Commit: Add Branchline to Version Control (#5420)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a414ec723ce32fa722dd31e5e26c7f61b8f52668]]></content:encoded>
-    </item>
-    <item>
-      <title>Agent Duel</title>
-      <link>https://agentduel.com</link>
-      <guid isPermaLink="false">82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8:Agent Duel</guid>
-      <pubDate>Fri, 04 Dec 2026 04:32:07 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Agent Duel
-Description: AI コーディングモデルをブラインドテストするオープンソースのデスクトップアプリ。名前を伏せた2つのモデルがプロジェクト内で同じプロンプトに並んで取り組み、良い方の結果を残せて、投票は公開リーダーボードに集計されます。
-Website: https://agentduel.com
-Open Source: https://github.com/bottomless/agent-duel
-Commit: Add Agent Duel to AI Tools (#5419)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Agent Duel<br/>Description: AI コーディングモデルをブラインドテストするオープンソースのデスクトップアプリ。名前を伏せた2つのモデルがプロジェクト内で同じプロンプトに並んで取り組み、良い方の結果を残せて、投票は公開リーダーボードに集計されます。<br/>Website: https://agentduel.com<br/>Open Source: https://github.com/bottomless/agent-duel<br/>Commit: Add Agent Duel to AI Tools (#5419)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8]]></content:encoded>
     </item>
   </channel>
 </rss>
