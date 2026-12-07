@@ -1617,6 +1617,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DayBar](https://wangchujiang.com/daybar/) - An application that can display the local date and reminder events in the menu bar. [![][APP]](https://apps.apple.com/app/daybar/6739052447?platform=mac)
 * [Dato](https://sindresorhus.com/dato) - A better menu bar clock with calendar, events, and time zones. [![][APP]](https://apps.apple.com/us/app/dato/id1470584107?platform=mac)
 * [Deskbridge](https://getdeskbridge.com) - Menu bar app that opens a Samsung Galaxy phone's DeX desktop in a Mac window over USB or Wi-Fi, with phone apps in their own windows, call banners and notifications.
+* [DetectRadarBar](https://detectradar.com/en/macos/) - Native menu bar app showing live exit IP, network type (DCH / RES / ISP), TUN/PAC/System Proxy routing, IPv6 leak alerts, and on-demand AI API reachability. [![][OSS]](https://github.com/harrisonwang/detect-radar) ![][FREE] ![][NAT]
 * [Dimble](https://dimble.fif7y.com) - Menu bar manager built for macOS 27's rebuilt menu bar. Hides the icons you don't need until you do. [![][OSS]](https://github.com/fif7y/dimble) ![][FREE] ![][NAT]
 * [DisplayLatch](https://hitesh-sisara.github.io/DisplayLatch/) - Keeps external monitors connected after sleep and restart, with DDC brightness, resolution and disconnect-without-unplugging controls. [![][OSS]](https://github.com/Hitesh-Sisara/DisplayLatch) ![][FREE] ![][NAT]
 * [Dozer](https://github.com/Mortennn/Dozer) - Hide MacOS menubar items. [![][OSS] ![][FREE]](https://github.com/Mortennn/Dozer)
