@@ -2136,14 +2136,13 @@ Awesome Mac
 
 ### 正版/介绍
 
-* App Shopper：[http://appshopper.com/](http://appshopper.com/)
 * MacUpdate：[https://www.macupdate.com/](https://www.macupdate.com/)
 * 少数派：[http://sspai.com/tag/Mac](http://sspai.com/tag/Mac)
 * Mac玩儿法：[http://www.waerfa.com](http://www.waerfa.com) ![][FREE]
 * 腾讯柠檬精选：[https://lemon.qq.com/lab/](https://lemon.qq.com/lab/)
 * [is Apple Silicon Ready](https://isapplesiliconready.com/) - 查找App是否为Apple silicon原生运行的网站。
 * [Buy software, once](https://buyoncesoftware.com/) - 收集买断制软件的网站。
-* [Slant](https://www.slant.co) - 用于比较软件并查看社区推荐的平台。
+* [Mac App Index](https://macappindex.com/) - 精选 Mac 应用目录，提供定价、Apple Silicon 兼容性与分类筛选。
 * [Open Alternative](https://openalternative.co/) - 发现流行软件的开源替代品。一个精心策划的最佳开源替代品集合 ，替代日常的SaaS产品。使用为您精心挑选的可靠工具节省金钱。
 
 
