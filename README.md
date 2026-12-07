@@ -301,6 +301,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MarginNote 4](https://marginnote.com/) - In-depth PDF and EPUB reading, learning, managing and note taking app.
 * [massCode](https://masscode.io/) - Open-source developer workspace for code snippets, Markdown notes and HTTP requests, stored as local Markdown files. [![][OSS]](https://github.com/massCodeIO/massCode) ![][FREE]
 * [MiaoYan](https://miaoyan.app/) - Native Markdown notes app that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and a presentation mode, also on iPhone and iPad. [![][OSS]](https://github.com/tw93/MiaoYan) ![][FREE]
+* [Mote](https://www.getmote.md/) - Floating Markdown notepad that opens above any app with a shortcut and saves each note as a plain file, with Obsidian vault support, a built-in terminal and an agent mode. ![][NAT]
 * [Notable](https://github.com/notable/notable) - The markdown-based note-taking app that doesn't suck.
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) - Note-taking app. ![][FREE]
 * [NoteGen](https://notegen.top/) - Open-source, local-first Markdown note-taking app that turns scattered records into structured notes with AI. [![][OSS]](https://github.com/codexu/note-gen) ![][FREE]

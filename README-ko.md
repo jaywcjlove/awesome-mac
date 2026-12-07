@@ -273,6 +273,7 @@ Awesome Mac
 * [MarginNote 4](https://marginnote.com/) - 심도 있는 PDF 및 EPUB 읽기, 학습 및 노트 앱.
 * [massCode](https://masscode.io/) - 코드 스니펫, 마크다운 노트, HTTP 요청을 한곳에서 관리하는 오픈 소스 개발자 워크스페이스. 데이터는 로컬 마크다운 파일로 저장. [![][OSS]](https://github.com/massCodeIO/massCode) ![][FREE]
 * [MiaoYan](https://miaoyan.app/) - 네이티브 마크다운 노트 앱. 노트는 직접 고른 폴더 안의 마크다운 파일이며, 분할 미리보기, LaTeX, Mermaid, 슬라이드 모드를 지원하고 iPhone과 iPad에서도 쓸 수 있습니다. [![][OSS]](https://github.com/tw93/MiaoYan) ![][FREE]
+* [Mote](https://www.getmote.md/) - 단축키로 어떤 앱 위에서든 여는 플로팅 마크다운 메모장. 노트는 일반 파일로 저장되며 Obsidian 보관함, 내장 터미널, 에이전트 모드를 지원합니다. ![][NAT]
 * [Notable](https://github.com/notable/notable) - 마크다운 기반의 괜찮은 노트 앱.
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) - 노트 작성 앱. ![][FREE]
 * [NoteGen](https://notegen.top/) - 흩어진 기록을 AI로 구조화된 노트로 정리하는 오픈 소스 로컬 우선 Markdown 노트 앱. [![][OSS]](https://github.com/codexu/note-gen) ![][FREE]
