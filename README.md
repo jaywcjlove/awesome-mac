@@ -897,6 +897,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Quick Recorder](https://lihaoyun6.github.io/quickrecorder/) - A lightweight and high-performance screen recorder for macOS [![][OSS]](https://github.com/lihaoyun6/QuickRecorder) ![][FREE]
 * [Recordly](https://recordly.dev/) - Open-source screen recorder and editor for polished demos, tutorials, and product videos. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - Screen recorder with a built-in editor. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
+* [ReMynd](https://remyndai.com/) - Screen and call recorder with a searchable local history you can ask questions about, an MCP server for AI agents, and free and paid plans. ![][NAT]
 * [Screen Studio](https://www.screen.studio/) - Screen recorder for polished videos with automatic motion effects.
 * [ScreenKite](https://www.screenkite.com/) - Native screen recorder and editor with auto-zoom, AI enhancements, device mockups, and teleprompter. ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - A screen recording tool for creating polished videos in minutes.

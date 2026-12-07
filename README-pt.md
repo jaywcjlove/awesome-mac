@@ -854,6 +854,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Quick Recorder](https://lihaoyun6.github.io/quickrecorder/) - Um gravador de tela leve e de alto desempenho para macOS [![][OSS]](https://github.com/lihaoyun6/QuickRecorder) ![][FREE]
 * [Recordly](https://recordly.dev/) - Gravador e editor de tela de código aberto para demonstrações, tutoriais e vídeos de produtos bem acabados. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - Gravador de tela com editor integrado. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
+* [ReMynd](https://remyndai.com/) - Gravador de tela e chamadas com histórico local pesquisável em que você pode fazer perguntas, servidor MCP para agentes de IA e planos gratuito e pago. ![][NAT]
 * [Screen Studio](https://www.screen.studio/) - Gravador de tela para vídeos bem acabados, com efeitos de movimento automáticos.
 * [ScreenKite](https://www.screenkite.com/) - Gravador e editor de tela nativo, com zoom automático, aprimoramentos com IA, mockups de dispositivos e teleprompter. ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - Uma ferramenta de gravação de tela para criar vídeos bem acabados em minutos.

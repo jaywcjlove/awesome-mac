@@ -746,6 +746,7 @@ Awesome Mac
 * [OpenScreen](https://github.com/getopenscreen/openscreen) - 제품 데모와 사용법 안내 영상을 만드는 오픈 소스 도구입니다. [![][OSS]](https://github.com/getopenscreen/openscreen) ![][FREE]
 * [Recordly](https://recordly.dev/) - 데모, 튜토리얼, 제품 영상을 위한 오픈 소스 화면 녹화 및 편집 도구입니다. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - 편집기가 내장된 화면 녹화 도구입니다. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
+* [ReMynd](https://remyndai.com/) - 화면과 통화를 녹화해 로컬에서 검색하고 질문할 수 있는 기록을 만드는 앱으로, AI 에이전트용 MCP 서버와 무료 및 유료 요금제를 제공합니다. ![][NAT]
 * [Screen Studio](https://www.screen.studio/) - 자동 모션 효과로 보기 좋은 영상을 만드는 화면 녹화 도구입니다.
 * [ScreenKite](https://www.screenkite.com/) - 자동 줌, AI 향상, 디바이스 목업, 텔레프롬프터 기능을 갖춘 네이티브 화면 녹화 및 편집 도구입니다. ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - 몇 분 만에 완성도 높은 화면 녹화 영상을 만드는 도구입니다.
