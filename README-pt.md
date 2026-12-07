@@ -1958,7 +1958,6 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Shifty](https://shifty.natethompson.io) - App para macOS na barra de menus que oferece mais controle sobre o Night Shift. [![][OSS]](https://github.com/thompsonate/Shifty)
 * [Snap](https://apps.apple.com/us/app/snap/id418073146) - Abra um app num piscar de olhos. Gerenciamento de atalhos incrivelmente fácil. ![][FREE] [![][APP]](https://apps.apple.com/app/id418073146?platform=mac)
 * [Shareful](https://sindresorhus.com/shareful) - Turbine o menu de compartilhamento do sistema com ações de copiar, salvar e abrir. ![][FREE] [![][APP]](https://apps.apple.com/app/id1522267256?platform=mac)
-* [Mouse Jiggler for Mac](https://mousejigglermac.com) - Impeça que o Mac entre em suspensão com o Mac Mouse Mover. ![][FREE] [![][APP]](https://apps.apple.com/app/id6740313656?platform=mac)
 
 ### Ferramentas Relacionadas ao Sistema
 
@@ -2003,6 +2002,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - Gestos de trackpad com três dedos para clique do meio e arrastar com o botão do meio no macOS. [![][OSS]](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) ![][FREE]
 * [Monny](https://monny.moduix.dev) - Monitor de sistema de código aberto na barra de menus, com consulta de processos e limite de carga da bateria. [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
 * [Mounty](https://mounty.app) - Ferramenta pequena para remontar volumes NTFS protegidos contra gravação no Mac OS X 10.9+ em modo de leitura e escrita. ![][FREE]
+* [Mouse Jiggler for Mac](https://mousejigglermac.com) - Mouse mover na barra de menus que mantém o Mac acordado, com agendamento por dias da semana e horário de parada. ![][FREE] [![][APP]](https://apps.apple.com/app/id6740313656?platform=mac)
 * [NitroShare](https://nitroshare.net/) - Utilitário multiplataforma para transferência de arquivos em rede. [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - NTFS gratuito e de código aberto com leitura e escrita para Mac, sem extensão de kernel. [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](https://www.titanium-software.fr/en/onyx.html) - Utilitário de manutenção do sistema para limpeza, verificação e configurações ocultas. ![][FREE]
