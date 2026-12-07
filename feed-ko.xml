@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:49:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:17:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Cra</title>
+      <link>https://crabrowser.app/</link>
+      <guid isPermaLink="false">ce3c63f042df6ffa1b7069846cf8ef62f95aa27f:Cra</guid>
+      <pubDate>Mon, 07 Dec 2026 08:17:42 GMT</pubDate>
+      <category>브라우저</category>
+      <description>Category: 브라우저
+App: Cra
+Description: 스페이스, 고정 탭, Peek, Little Windows, 분할 보기, Arc 사이드바 한 번에 가져오기를 갖추고 Arc의 사용 방식을 그대로 이어가는 Chromium 기반 오픈 소스 네이티브 브라우저.
+Website: https://crabrowser.app/
+Open Source: https://github.com/VictorKildahl/cra
+Commit: Add Cra to Browsers (#5575)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f</description>
+      <content:encoded><![CDATA[Category: 브라우저<br/>App: Cra<br/>Description: 스페이스, 고정 탭, Peek, Little Windows, 분할 보기, Arc 사이드바 한 번에 가져오기를 갖추고 Arc의 사용 방식을 그대로 이어가는 Chromium 기반 오픈 소스 네이티브 브라우저.<br/>Website: https://crabrowser.app/<br/>Open Source: https://github.com/VictorKildahl/cra<br/>Commit: Add Cra to Browsers (#5575)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f]]></content:encoded>
+    </item>
     <item>
       <title>Oya Factory (Keel)</title>
       <link>https://oyafactory.com</link>
@@ -720,21 +735,6 @@ Website: https://even.dev
 Commit: Add Even to AI Tools (#5423)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2fca614c1278cd0f03813e57cc516b3325da4dd</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: Even<br/>Description: Claude Code, Codex, opencode, Grok를 실제 터미널 창에서 실행하고 에이전트마다 별도의 Git worktree를 사용하며, 에이전트가 MCP로 조작하는 내장 브라우저를 갖춘 데스크톱 작업 공간.<br/>Website: https://even.dev<br/>Commit: Add Even to AI Tools (#5423)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2fca614c1278cd0f03813e57cc516b3325da4dd]]></content:encoded>
-    </item>
-    <item>
-      <title>Keyly</title>
-      <link>https://keyly-docs.com</link>
-      <guid isPermaLink="false">c0c1bc772890d50f3d2ffd4ef495078aeafefe06:Keyly</guid>
-      <pubDate>Thu, 03 Dec 2026 11:54:44 GMT</pubDate>
-      <category>유틸리티 / 생산성</category>
-      <description>Category: 유틸리티 / 생산성
-App: Keyly
-Description: Caps Lock을 두 번 눌러 현재 앱의 모든 키보드 단축키를 메뉴 막대에서 읽어 보여주는 앱.
-Website: https://keyly-docs.com
-Open Source: https://github.com/hoaiphongdev/keyly
-Commit: Add Keyly to Utilities &gt; Productivity (#5404)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: Keyly<br/>Description: Caps Lock을 두 번 눌러 현재 앱의 모든 키보드 단축키를 메뉴 막대에서 읽어 보여주는 앱.<br/>Website: https://keyly-docs.com<br/>Open Source: https://github.com/hoaiphongdev/keyly<br/>Commit: Add Keyly to Utilities &gt; Productivity (#5404)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06]]></content:encoded>
     </item>
   </channel>
 </rss>
