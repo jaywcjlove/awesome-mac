@@ -947,6 +947,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Resize Master](https://www.boltnev.com/resizemaster/) - Batch resize and watermark your images fast and easy.  [![][APP]](https://apps.apple.com/app/resize-master/id1025306797?platform=mac)
 * [RightFont](https://rightfontapp.com/) - Preview, sync, install and manage fonts on Mac, Dropbox or Google Drive.
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - Open-source app for local AI image generation and instruction-based image editing on Apple silicon, written in Swift and Metal. [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
+* [Skua](https://getskua.app) - Keyboard-driven photo culling: rate with 1, 2, 3, make light edits, export web-ready JPEGs, XMP sidecars for Lightroom.
 * [Snagit](https://www.techsmith.com/snagit.html) - Simple, Powerful Screen Capture Software and Screen Recorder.
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - Open-source character swap tool for videos with Seedance 2.5 or Wan 2.2 Animate, with on-device preparation on Apple silicon. [![][OSS]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![][FREE]
 * [TinyPNG4Mac](https://github.com/kyleduo/TinyPNG4Mac) - Open-source tool to compress images. [![][OSS] ![][FREE]](https://github.com/kyleduo/TinyPNG4Mac)
