@@ -1060,6 +1060,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Compartilhamento de Arquivos
 
+* [ByteByson](https://bytebyson.acgao.com/?ref=ghlists&utm_source=ghlists) - Transferências de arquivos SFTP / FTPS e gerenciador remoto de arquivos entre Macs. [![][APP]](https://apps.apple.com/us/app/bytebyson/id6817349736?platform=mac)
 * [Cyberduck](https://cyberduck.io) - Navegador gratuito para FTP, SFTP, WebDAV, S3, Backblaze B2, Azure e OpenStack Swift. ![][FREE]
 * [Dropshare](https://dropshare.app) - Ferramenta de compartilhamento de arquivos para capturas de tela, gravações de tela e outros arquivos.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - Transferência de arquivos ponto a ponto entre computadores e celulares pela rede Wi-Fi local. ![][FREE]

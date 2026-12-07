@@ -956,6 +956,7 @@ Awesome Mac
 
 ### 파일 공유
 
+* [ByteByson](https://bytebyson.acgao.com/?ref=ghlists&utm_source=ghlists) - SFTP / FTPS 파일 전송과 Mac 간 원격 파일 관리자. [![][APP]](https://apps.apple.com/us/app/bytebyson/id6817349736?platform=mac)
 * [Cyberduck](https://cyberduck.io/) - FTP, SFTP, WebDAV, S3 등을 지원하는 브라우저. [![][OSS]](https://github.com/iterate-ch/cyberduck) ![][FREE]
 * [Dropshare](https://dropshare.app) - 스크린샷, 화면 녹화, 기타 파일을 공유하는 도구.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 로컬 Wi-Fi로 컴퓨터와 휴대폰 사이에서 파일을 P2P 전송하는 도구. ![][FREE]
