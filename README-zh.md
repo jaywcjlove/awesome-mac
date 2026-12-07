@@ -242,6 +242,7 @@ Awesome Mac
 * [LiteEdit](https://arietan.github.io/lite-edit/) - 轻量级原生代码编辑器，仅1MB大小，支持语法高亮和文件树。 [![][OSS]](https://github.com/arietan/lite-edit) ![][FREE]
 * [MacVim](https://github.com/macvim-dev/macvim) - Vim for macOS. [![][OSS]](https://github.com/macvim-dev/macvim) ![][FREE]
 * [micro](https://micro-editor.github.io) - 一个现代直观的基于终端的文本编辑器。 [![][OSS]](https://github.com/ory/editor) ![][FREE]
+* [Molt Code](https://moltcode.com/) - 团队协作工作区：在共享线程里 @ 编程代理（Claude Code、Codex、Copilot、Cursor、OpenCode、Pi），代理在团队自己的电脑上用各自的登录运行，并在线程中回复完成、受阻或待审核。
 * [NetBeans IDE](https://netbeans.org/) - 免费、开源的 IDE，主要用于 Java 开发，可支持多种语言和框架。 [![][OSS]](https://github.com/apache/netbeans) ![][FREE]
 * [Qt](https://www1.qt.io/cn/) - 跨平台 C++ 图形用户界面应用程序开发框架。
 * [TextMate](https://macromates.com) - 文本编辑器软件，与 BBedit 一起并称苹果机上的 emacs 和 vim。[![][OSS]](https://github.com/textmate/textmate) ![][FREE]
