@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:51:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:41:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Rowel</title>
+      <link>https://rowel.app/</link>
+      <guid isPermaLink="false">7f458ff2992c2ab3a1900f03af2aa0c39872a630:Rowel</guid>
+      <pubDate>Mon, 07 Dec 2026 15:41:08 GMT</pubDate>
+      <category>ユーティリティ / パスワード管理</category>
+      <description>Category: ユーティリティ / パスワード管理
+App: Rowel
+Description: パスワード、パスキー、TOTP、SSH 鍵を端末内の暗号化された保管庫に保存する、ローカルファーストのパスワード・シークレットマネージャー。
+Website: https://rowel.app/
+Open Source: https://github.com/fwdai/rowel
+Commit: Update Swifty to Rowel (#5564)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / パスワード管理<br/>App: Rowel<br/>Description: パスワード、パスキー、TOTP、SSH 鍵を端末内の暗号化された保管庫に保存する、ローカルファーストのパスワード・シークレットマネージャー。<br/>Website: https://rowel.app/<br/>Open Source: https://github.com/fwdai/rowel<br/>Commit: Update Swifty to Rowel (#5564)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630]]></content:encoded>
+    </item>
     <item>
       <title>Iris</title>
       <link>https://iris.imabhishek.fyi/</link>
@@ -720,21 +735,6 @@ Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app
 Commit: Add AccordAgents to AI Tools (#5406)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: AccordAgents<br/>Description: Claude Code、Codex CLI、Gemini、オープンモデルが一つのプロジェクトチャットでコードの開発に協力し、ユーザーが操作を承認したり、複数のモデルが決定に署名したりできる無料のデスクトップアプリ。<br/>Website: https://accordagents.com/<br/>Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app<br/>Commit: Add AccordAgents to AI Tools (#5406)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986]]></content:encoded>
-    </item>
-    <item>
-      <title>StepCast</title>
-      <link>https://stepcast.meloza.app</link>
-      <guid isPermaLink="false">0a145a0e42806510b79bc1b6a485e8b82eee08d9:StepCast</guid>
-      <pubDate>Fri, 04 Dec 2026 04:55:05 GMT</pubDate>
-      <category>デザインとプロダクト / 画面録画</category>
-      <description>Category: デザインとプロダクト / 画面録画
-App: StepCast
-Description: クリック操作を自動で記録し、インタラクティブなHTMLガイド、Markdown手順書、機密情報をマスクしたスクリーンショットを生成するメニューバーアプリ。ローカル検索可能な知識庫を備え、無料・有料プランに対応。
-Website: https://stepcast.meloza.app
-Open Source: https://github.com/zhanghucheng/stepcast
-Commit: Add StepCast to Screen Recording (#5426)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / 画面録画<br/>App: StepCast<br/>Description: クリック操作を自動で記録し、インタラクティブなHTMLガイド、Markdown手順書、機密情報をマスクしたスクリーンショットを生成するメニューバーアプリ。ローカル検索可能な知識庫を備え、無料・有料プランに対応。<br/>Website: https://stepcast.meloza.app<br/>Open Source: https://github.com/zhanghucheng/stepcast<br/>Commit: Add StepCast to Screen Recording (#5426)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9]]></content:encoded>
     </item>
   </channel>
 </rss>

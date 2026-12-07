@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:51:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:41:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Rowel</title>
+      <link>https://rowel.app/</link>
+      <guid isPermaLink="false">7f458ff2992c2ab3a1900f03af2aa0c39872a630:Rowel</guid>
+      <pubDate>Mon, 07 Dec 2026 15:41:08 GMT</pubDate>
+      <category>Utilitários / Gerenciamento de Senhas</category>
+      <description>Category: Utilitários / Gerenciamento de Senhas
+App: Rowel
+Description: Gerenciador de senhas e segredos local-first, com passkeys, TOTP e chaves SSH em um cofre criptografado no dispositivo.
+Website: https://rowel.app/
+Open Source: https://github.com/fwdai/rowel
+Commit: Update Swifty to Rowel (#5564)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630</description>
+      <content:encoded><![CDATA[Category: Utilitários / Gerenciamento de Senhas<br/>App: Rowel<br/>Description: Gerenciador de senhas e segredos local-first, com passkeys, TOTP e chaves SSH em um cofre criptografado no dispositivo.<br/>Website: https://rowel.app/<br/>Open Source: https://github.com/fwdai/rowel<br/>Commit: Update Swifty to Rowel (#5564)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630]]></content:encoded>
+    </item>
     <item>
       <title>Iris</title>
       <link>https://iris.imabhishek.fyi/</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/carlostapiacl/subele
 Commit: Add Subele (#5254)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7493e98cf786d0e2d7743a9f383e257d956c62</description>
       <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Subele<br/>Description: App na barra de menus que aumenta o volume do sistema acima de 100% sem driver, usando a API de process tap do macOS 14.2 e um limitador que evita clipping.<br/>Open Source: https://github.com/carlostapiacl/subele<br/>Commit: Add Subele (#5254)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc7493e98cf786d0e2d7743a9f383e257d956c62]]></content:encoded>
-    </item>
-    <item>
-      <title>iRemote</title>
-      <link>https://github.com/jono-shaw/iRemote</link>
-      <guid isPermaLink="false">eaafaa153ca5126c0a41fa72d7d10080116c5e43:iRemote</guid>
-      <pubDate>Mon, 30 Nov 2026 08:07:12 GMT</pubDate>
-      <category>Voz para Texto</category>
-      <description>Category: Voz para Texto
-App: iRemote
-Description: App de barra de menus de código aberto que transforma o Siri Remote de primeira geração da Apple TV em microfone de ditado com pressionar para falar e trackpad, com transcrição no dispositivo via whisper.cpp.
-Open Source: https://github.com/jono-shaw/iRemote
-Commit: Add iRemote to Voice-to-Text (#5253)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eaafaa153ca5126c0a41fa72d7d10080116c5e43</description>
-      <content:encoded><![CDATA[Category: Voz para Texto<br/>App: iRemote<br/>Description: App de barra de menus de código aberto que transforma o Siri Remote de primeira geração da Apple TV em microfone de ditado com pressionar para falar e trackpad, com transcrição no dispositivo via whisper.cpp.<br/>Open Source: https://github.com/jono-shaw/iRemote<br/>Commit: Add iRemote to Voice-to-Text (#5253)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/eaafaa153ca5126c0a41fa72d7d10080116c5e43]]></content:encoded>
     </item>
   </channel>
 </rss>
