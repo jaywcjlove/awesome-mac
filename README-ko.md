@@ -1130,6 +1130,7 @@ Awesome Mac
 * [Brave](https://brave.com/) - 개인정보 보호와 속도에 중점을 둔 브라우저. [![][OSS]](https://github.com/brave/brave-browser) ![][FREE]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Chromium(Electron) 기반 오픈소스 Arc 스타일 브라우저. Spaces, 고정 탭, 폴더, 명령 바, Arc 가져오기 지원. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]
 * [Chrome](https://www.google.com/chrome/) - Google의 웹 브라우저. ![][FREE]
+* [Cra](https://crabrowser.app/) - 스페이스, 고정 탭, Peek, Little Windows, 분할 보기, Arc 사이드바 한 번에 가져오기를 갖추고 Arc의 사용 방식을 그대로 이어가는 Chromium 기반 오픈 소스 네이티브 브라우저. [![][OSS]](https://github.com/VictorKildahl/cra) ![][FREE]
 * [Donut Browser](https://donutbrowser.com/) - 프로필마다 고유한 핑거프린트, 쿠키, 프록시를 갖고 계정이나 텔레메트리 없이 동작하는 안티디텍트 브라우저. [![][OSS]](https://github.com/donutbrowser/donutbrowser) ![][FREE]
 * [Firefox](https://www.mozilla.org/firefox/) - Mozilla의 자유 오픈 소스 웹 브라우저. [![][OSS]](https://hg.mozilla.org/mozilla-central) ![][FREE]
 * [Helium](https://helium.computer/) - 광고 차단 기능을 내장한 프라이버시 중심 Chromium 브라우저. [![][OSS]](https://github.com/imputnet/helium) ![][FREE]
