@@ -675,6 +675,7 @@ Awesome Mac
 * [Krita](https://krita.org/en/) - 컨셉 아티스트와 일러스트레이터를 위한 오픈 소스 페인팅 소프트웨어. [![][OSS]](https://github.com/KDE/krita) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - 이미지 배경을 오프라인으로 일괄 제거하는 도구.
 * [Lunacy](https://icons8.com/lunacy) - 내장 에셋과 실시간 협업을 지원하는 벡터 디자인 도구. ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunacy-graphic-design-editor/id1582493835?platform=mac)
+* [Make It Pretty](https://makeitpretty.app) - AI 코딩 에이전트가 디자인을 만들고 편집할 수 있는 로컬 MCP 서버를 내장하고 HTML, Tailwind, React로 내보내는 디자인 앱. ![][FREE]
 * [MakeHuman](http://www.makehumancommunity.org) - 강력하고 무료인 3D 인간 모델러. ![][FREE]
 * [Monodraw](http://monodraw.helftone.com) - Mac용 강력한 ASCII 아트 편집기. [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Paintbrush](http://paintbrush.sourceforge.net/) - 비트맵 이미지 편집기. [![][OSS]](https://sourceforge.net/projects/paintbrush/files/) ![][FREE]
