@@ -1941,6 +1941,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Actions](https://sindresorhus.com/actions) - Oferece muitas ações úteis para o app Atalhos. ![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
 * [AI Actions](https://sindresorhus.com/ai-actions) - Ações de IA para o app Atalhos. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465250302)
+* [CloseMotion](https://closemotion.madebyminh.app/) - Animações nativas de fechamento de janelas em GPU Metal a 120Hz para macOS, com proteção para multi-abas ⌘W e consumo ocioso zero. ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - Gerencie monitores externos pela barra de menus: escala HiDPI, brilho via DDC, cor e predefinições. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - Controle o brilho, o contraste e a fonte de entrada de monitores externos.
 * [Dimly](https://feuerbacher.me/projects/dimly) - Controle o brilho de configurações mistas de monitores em um único app na barra de menus. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
