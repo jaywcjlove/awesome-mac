@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:41:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:52:39 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Pax Connect</title>
+      <link>https://paxproxy.org/</link>
+      <guid isPermaLink="false">47f0600fed40fc483690fcf7ab0305b0f371b82e:Pax Connect</guid>
+      <pubDate>Mon, 07 Dec 2026 15:52:39 GMT</pubDate>
+      <category>科学上网</category>
+      <description>Category: 科学上网
+App: Pax Connect
+Description: 基于 Pure AppKit 与 sing-box 的原生 Mac 代理客户端，支持按进程路径 TUN 分流、固定线路断线拦截、本地 AI CLI 用量分析与 59 个本地 MCP 工具。
+Website: https://paxproxy.org/
+Open Source: https://github.com/Moore-developers/pax-connect-app
+Commit: Add Pax Connect (EN &amp; ZH) (#5587)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47f0600fed40fc483690fcf7ab0305b0f371b82e</description>
+      <content:encoded><![CDATA[Category: 科学上网<br/>App: Pax Connect<br/>Description: 基于 Pure AppKit 与 sing-box 的原生 Mac 代理客户端，支持按进程路径 TUN 分流、固定线路断线拦截、本地 AI CLI 用量分析与 59 个本地 MCP 工具。<br/>Website: https://paxproxy.org/<br/>Open Source: https://github.com/Moore-developers/pax-connect-app<br/>Commit: Add Pax Connect (EN &amp; ZH) (#5587)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47f0600fed40fc483690fcf7ab0305b0f371b82e]]></content:encoded>
+    </item>
     <item>
       <title>Rowel</title>
       <link>https://rowel.app/</link>
@@ -720,21 +735,6 @@ Open Source: https://github.com/glimapp/glim
 Commit: Add Glim Markdown file viewer (#3533)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa</description>
       <content:encoded><![CDATA[Category: 阅读与写作工具 / Markdown<br/>App: Glim<br/>Description: 开源多格式文件查看器，支持 Markdown 图表与公式、文档和数据预览及基础文本编辑。<br/>Open Source: https://github.com/glimapp/glim<br/>Commit: Add Glim Markdown file viewer (#3533)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa]]></content:encoded>
-    </item>
-    <item>
-      <title>AccordAgents</title>
-      <link>https://accordagents.com/</link>
-      <guid isPermaLink="false">811011640ef36d459f83d7aaedd631eca3e44986:AccordAgents</guid>
-      <pubDate>Fri, 04 Dec 2026 05:01:20 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: AccordAgents
-Description: 免费的桌面应用，让 Claude Code、Codex CLI、Gemini 和开放模型在同一个项目聊天中协作编写代码，用户可以在聊天中审批操作，多个模型可共同签署决策。
-Website: https://accordagents.com/
-Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app
-Commit: Add AccordAgents to AI Tools (#5406)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: AccordAgents<br/>Description: 免费的桌面应用，让 Claude Code、Codex CLI、Gemini 和开放模型在同一个项目聊天中协作编写代码，用户可以在聊天中审批操作，多个模型可共同签署决策。<br/>Website: https://accordagents.com/<br/>Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app<br/>Commit: Add AccordAgents to AI Tools (#5406)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986]]></content:encoded>
     </item>
   </channel>
 </rss>
