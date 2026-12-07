@@ -735,6 +735,7 @@ Awesome Mac
 * [AppuBot](https://appubot.com) - 开源（Apache 2.0）的 AI 机器人团队，每个机器人各有分工，会互相交接任务，并在你真实的应用和文件中完成工作，使用你已有的 Claude、ChatGPT、Cursor、Grok 或 Copilot 订阅。 [![][OSS]](https://github.com/sarthakguptadev/AppuBot) ![][FREE]
 * [AQBot](https://app.aqbot.top/) - 开源桌面 AI 工作台，支持多服务商对话、智能体工作流、知识库、MCP 工具和 OpenAI 兼容 API 网关。 [![][OSS]](https://github.com/AQBot-Desktop/AQBot) ![][FREE]
 * [Aris](https://arismac.app) - 驻留在 MacBook 刘海中的开源 AI 代理，可用语音或文字让你已有的 AI 在各个应用中执行操作，发送、写入或删除前会先征求确认。 [![][OSS]](https://github.com/LumenJSN/Aris) ![][FREE]
+* [Astrolabio](https://glplabs.eu/en/astrolabio/) - 为每个项目保存一本笔记的菜单栏应用，Claude Code、Codex、Grok Build (ex Cursor) 等 AI 编程代理会在每次会话开始时自动读取并持续更新。 ![Native App][Native Icon]
 * [Atomic Agent](https://atomicagent.io/) - 本地优先的 CLI 和 TUI 编程代理，在本机完全运行开源权重模型，支持 MCP 与 56 个内置工具。 [![][OSS]](https://github.com/AtomicBot-ai/atomic-agent) ![][FREE]
 * [Atomic Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - 支持本地和云模型并集成 MCP 的开源 AI 聊天客户端。 [![][OSS]](https://github.com/AtomicBot-ai/Atomic-Chat)
 * [Atticus](https://saarthurr.github.io/atticus-mac/) - 开源语音助手，使用你的 Claude 订阅运行，做过一次的任务就会学会，支持听写、屏幕指引和后台代理。 [![][OSS]](https://github.com/SaarthurR/atticus-mac) ![][FREE]
