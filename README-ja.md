@@ -1908,6 +1908,7 @@ Awesome Mac
 * [Memo Widget](https://sindresorhus.com/memo-widget) - デスクトップ上の付箋。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6465682248?platform=mac)
 * [Metrune](https://treafree.github.io/Metrune/ja/) - タスク、AIコーディング、GitHubアクティビティ、デバイスイベント、バッジ、レポートをMacBookのノッチに集約するローカルファーストの集中ワークスペース。 ![][FREE]
 * [MindMac](https://mindmac.app/) - 複数のAIサービスを一つで使えるチャットクライアント。
+* [Mokchee](https://mokchee.com/) - 2週間のアプリ名とウィンドウタイトルを記録し、繰り返し作業と自動化候補を自分のClaudeまたはOpenAI APIキーでレポートにするツール。
 * [Mos](https://mos.caldis.me/) - Macでスムーズスクロールを提供し、マウスのスクロール方向を反転できるシンプルなツール。 [![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MacPacker](https://macpacker.app) - アーカイブファイルのプレビューと展開をサポートするアーカイブマネージャー。 [![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
 * [Magic Switch](https://magic-switch.com/) - 複数のMac間でMagic Keyboard、Mouse、Trackpadを切り替えるツール。
