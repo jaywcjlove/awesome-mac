@@ -1080,6 +1080,7 @@ Awesome Mac
 * [FinchGram](https://www.finchgram.com/) - スクリーンショットツール、WebDAVダウンロード、AIアシスタント向けのオプトインMCP接続を備えた、TDLibベースの非公式オープンソースTelegramクライアント。 [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
 * [Franz](http://meetfranz.com/) - 複数のチャットサービスを1つにまとめるメッセージングアプリ。 ![][FREE]
 * [Gitter](https://gitter.im) - 開発者とGitHubコミュニティ向けのチャットプラットフォーム。 ![][FREE]
+* [GlowInk](https://priyanshu091.github.io/GlowInk/) - プレゼン中にアプリのウィンドウ上に光る線を描けて、描画を止めると線がまとめてフェードアウトします。 [![][OSS]](https://github.com/priyanshu091/GlowInk) ![][FREE]
 * [Keybase](https://keybase.io/) - 誰でも使えるセキュアなグループ、ファイル、チャット！ [![][OSS]](https://github.com/keybase) ![][FREE]
 * [Krisp](https://krisp.ai/) - 通話中の背景ノイズをミュートするAI搭載のノイズキャンセリングアプリ。
 * [Lark](https://www.larksuite.com/en_us/) - 次世代コラボレーションスイート。チャット、会議、カレンダー、ドキュメント、メールをすべて1か所に。 ![][FREE]

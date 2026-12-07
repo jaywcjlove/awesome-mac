@@ -1083,6 +1083,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [FinchGram](https://www.finchgram.com/) - Unofficial open-source Telegram client built on TDLib, with a screenshot tool, WebDAV downloads and opt-in MCP access for AI assistants. [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
 * [Franz](https://meetfranz.com/) - Messaging app that combines multiple chat services in one place. ![][FREE]
 * [Gitter](https://gitter.im) - Chat platform for developers and GitHub communities. ![][FREE]
+* [GlowInk](https://priyanshu091.github.io/GlowInk/) - Draw glowing marks over apps during presentations and let them fade together when you pause. [![][OSS]](https://github.com/priyanshu091/GlowInk) ![][FREE]
 * [Keybase](https://keybase.io/) - Secure groups, files, and chat for everyone! [![][OSS]](https://github.com/keybase) ![][FREE]
 * [Krisp](https://krisp.ai/) - An AI-powered noise cancelling app that mutes background noise during calls.
 * [Lark](https://www.larksuite.com/en_us/) - The Next-Gen Collaboration Suite. All your chats, meetings, calendars, docs, and emails in one place. ![][FREE]
