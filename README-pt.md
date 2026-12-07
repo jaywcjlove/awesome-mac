@@ -1030,6 +1030,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Teams](https://teams.live.com/) - Reuniões online e videochamadas gratuitas
 * [Teambition](https://www.teambition.com) - Ferramenta de colaboração em equipe para tarefas, agendas, arquivos e discussões. ![][FREE]
 * [Telegram](https://desktop.telegram.org) - Aplicativo de mensagens focado em velocidade e segurança. [![][APP]](https://apps.apple.com/us/app/telegram/id747648890?platform=mac)
+* [TG AI](https://tgapp.ai) - Mensageiro gratuito compatível com Telegram para macOS com assistente de IA integrado, resumos, tradução e melhoria de fotos em um toque. [![][APP]](https://apps.apple.com/app/id6760183706?platform=mac) ![][FREE]
 * [Textual](https://github.com/Codeux-Software/Textual) - Cliente Internet Relay Chat (IRC). [![][OSS]](https://github.com/Codeux-Software/Textual)
 * [Unite](https://furnacecreek.org/unite/) - O único aplicativo nativo do GroupMe para Mac.
 * [Wavebox](https://wavebox.io) - Navegador de workspaces para organizar aplicativos web e ferramentas de equipe.
