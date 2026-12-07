@@ -1443,6 +1443,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Read-only Korean and US stock workspace in the style of Windows HTS apps, with a 10-level order book, four-chart layouts, watchlists and saved workspaces; live quotes need your own Kiwoom REST API key. ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - Charting app for stocks, indices, crypto and forex in six markets, with 92 indicators, a screener, alerts and a trade journal; no account, and your data stays on your Mac. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
+* [Paycheck Planner](https://nash-apps.com/paycheck-planner/) - Paycheck budgeting app with per-paycheck envelope allocation and forecasts with shortfall warnings. [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id6826426019?platform=mac)
 * [Posnic](https://www.posnic.com/) - Offline-first open-source POS and billing software for retail shops and restaurants. [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - Native menu bar market tracker for US, Hong Kong and China stocks, crypto, indices, ETFs and portfolio P&L. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
 * [SubManager](https://submanager.app) - Subscription tracker with renewal reminders. [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)

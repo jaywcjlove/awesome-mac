@@ -1433,6 +1433,7 @@ Awesome Mac
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Windows の HTS のように韓国株・米国株を閲覧できる参照専用ツール。10段の板情報、4チャート配置、ウォッチリスト、ワークスペース保存に対応し、リアルタイム相場は自分の Kiwoom REST API キーで取得。 ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 6つの市場の株式・指数・暗号資産・FXに対応したチャートアプリ。92種類のインジケーター、スクリーナー、アラート、トレード日誌を備え、アカウント不要でデータは Mac 内に保存。 [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
+* [Paycheck Planner](https://nash-apps.com/paycheck-planner/) - 給与ごとの封筒配分と、不足警告付きの予測を行う給与予算アプリ。 [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id6826426019?platform=mac)
 * [Posnic](https://www.posnic.com/) - 小売店とレストラン向けのオフラインファーストなオープンソース POS・請求ソフトウェア。 [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 米国株・香港株・中国株、暗号資産、指数、ETF、ポートフォリオ損益を表示するネイティブのメニューバー相場ツール。 [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
 * [SubManager](https://submanager.app) - 更新通知に対応したサブスクリプション管理ツール。 [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)
