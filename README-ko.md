@@ -706,6 +706,7 @@ Awesome Mac
 * [CleanShot X](https://cleanshot.com/) - Mac 화면 캡처를 위한 최고의 방법.
 * [CloudApp](https://www.getcloudapp.com/) - 빠른 화면 캡처 및 공유. ![][FREE]
 * [DingCode](https://dingkit.dev) - 885 KB 네이티브 Swift/AppKit 화면 핀 오버레이 및 제로 의존성 stdio MCP 도구. `⌥⌘A`로 UI 요소를 클릭해 픽셀 좌표, 온디바이스 Vision OCR, DOM 셀렉터를 Claude Code·Cursor에 바로 전달합니다. [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
+* [DS PrintScreen](https://dstudio.com.ua/en/soft/ds-printscreen/) - 화살표, 상자, 펜, 형광펜, 텍스트 주석을 지원하는 영역 스크린샷 도구. 선택 중 화면을 고정하고 썸네일을 바로 드래그할 수 있음. [![][OSS]](https://github.com/dstudiolabs/ds-printscreen) ![][FREE] ![][NAT]
 * [Glint](https://github.com/brentc22/glint) - 공유하기 전에 이메일, IBAN, 카드 번호, API 키를 기기에서 찾아 모자이크 처리하는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
 * [Lumela](https://github.com/mert-turkoglu/lumela) - 기기 내 OCR로 이메일, 카드 번호, IP 주소, API 키를 찾아 흐리게 처리하고 스크린샷을 보기 좋게 꾸며 주는 크로스 플랫폼 도구. [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - 화면 녹화, 스크롤 캡처, OCR을 지원하는 스크린샷 주석 도구. [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
@@ -824,6 +825,7 @@ Awesome Mac
 * [Cursor Voice](https://cursorvoice.app) - 커서 옆에서 동작하며 화면을 보고 OpenAI Realtime API로 앱을 제어할 수 있는 음성 어시스턴트. [![][OSS]](https://github.com/cursorvoice/cursor-voice) ![][FREE]
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - 여러 데이터베이스를 읽기 전용 보호와 감사를 갖춘 단일 접근 지점으로 통합하여 AI 에이전트에게 제공하는 오픈소스 데스크톱용 데이터베이스 MCP 게이트웨이. [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - DeepSeek Harness 기반의 데스크톱 AI 작업 공간으로, 웹사이트 작업을 위한 WebMCP 도구를 만들고 재사용할 수 있습니다. [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
+* [DS AiLimitControl](https://dstudio.com.ua/en/soft/ds-ailimitcontrol/) - Claude와 ChatGPT(Codex) 구독의 주간 및 5시간 남은 한도를 메뉴 바에 표시. 기존 Claude Code와 Codex 로그인을 사용. [![][OSS]](https://github.com/dstudiolabs/ds-ailimitcontrol) ![][FREE] ![][NAT]
 * [Enconvo](https://www.enconvo.com/ko) - 화면을 이해하고 다양한 앱에서 작업을 수행하는 AI 에이전트.
 * [Even](https://even.dev) - Claude Code, Codex, opencode, Grok를 실제 터미널 창에서 실행하고 에이전트마다 별도의 Git worktree를 사용하며, 에이전트가 MCP로 조작하는 내장 브라우저를 갖춘 데스크톱 작업 공간. ![][FREE]
 * [Fazm](https://fazm.ai) - 앱, 파일, 워크플로를 음성으로 제어할 수 있는 오픈 소스 AI 에이전트. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
@@ -1097,6 +1099,7 @@ Awesome Mac
 * [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 무료 오픈 소스 macOS 음성 입력 도구. 단축키를 누른 채 말하면 커서 위치에 텍스트가 입력되며, 음성은 로컬 모델로 인식하므로 계정이 필요 없고 오디오를 업로드하지 않는다. [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 단어 단위 타이밍으로 자막을 자동 생성하는 오프라인 앱. 자막 스타일, SRT/VTT 내보내기, 영상에 자막 입히기 지원. [![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
 * [Cue](https://heycue.io) - 음성 입력, 회의 내용의 텍스트 변환, 사용자가 제공한 맥락을 활용하는 지원 범위 내 에이전트 작업을 제공하는 데스크톱 AI 어시스턴트.
+* [DS TalkPrint](https://dstudio.com.ua/en/soft/ds-talkprint/) - ⌥ 키를 누른 채 말하고 떼면 커서 위치에 텍스트가 입력되는 받아쓰기 앱. Whisper 온디바이스 인식. [![][OSS]](https://github.com/dstudiolabs/ds-talkprint) ![][FREE] ![][NAT]
 * [Earshot](https://github.com/Bouliw/earshot) - 선택한 앱의 오디오를 기기에서 실시간으로 전사하고 Microsoft Teams에서는 화자 이름도 표시하는 메뉴 막대 앱. [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
 * [EnviousWispr](https://enviouswispr.com/) - 음성을 다듬어진 텍스트로 빠르게 바꿔 바로 붙여넣을 수 있는 온디바이스 AI 받아쓰기 도구. ![][FREE]
 * [FnKey](https://github.com/evoleinik/fnkey) - 누르고 말한 뒤 놓으면 전사 텍스트를 바로 붙여넣는 음성 입력 도구. [![][OSS]](https://github.com/evoleinik/fnkey) ![][FREE]
@@ -1309,6 +1312,7 @@ Awesome Mac
 * [Daily Wallpaper](https://itsnajam.github.io/daily-wallpaper/) - Bing 오늘의 사진을 바탕 화면과 잠금 화면 배경으로 설정하는 메뉴 막대 앱. [![][OSS]](https://github.com/itsnajam/daily-wallpaper) ![][FREE]
 * [Dimble](https://dimble.fif7y.com) - macOS 27의 새 메뉴 막대를 위해 만든 메뉴 막대 관리 도구. 필요 없는 아이콘을 필요할 때까지 숨긴다. [![][OSS]](https://github.com/fif7y/dimble) ![][FREE] ![][NAT]
 * [DisplayLatch](https://hitesh-sisara.github.io/DisplayLatch/) - 잠자기와 재시동 후에도 외부 모니터 연결을 유지하고, DDC 밝기 조절, 해상도 전환, 케이블을 뽑지 않고 디스플레이 연결을 끊는 기능을 제공하는 도구. [![][OSS]](https://github.com/Hitesh-Sisara/DisplayLatch) ![][FREE] ![][NAT]
+* [DS ByteControl](https://dstudio.com.ua/en/soft/ds-bytecontrol/) - 현재 네트워크 속도와 일별·월별 데이터 사용량을 보여 주는 메뉴 바 모니터. 휴대폰 모바일 데이터 사용 시 경고. [![][OSS]](https://github.com/dstudiolabs/ds-bytecontrol) ![][FREE] ![][NAT]
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - macOS 메뉴 막대의 색과 모양을 바꾸는 도구. 화면에 맞춘 실시간 색상, 그라데이션, 음악 비주얼라이저, 앱별 프로필.
 * [DynamicHorizon](https://dynamichorizon.app) - 노치 영역에 미디어 제어, 알림, 시스템 표시를 추가하는 도구.
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - 메뉴 막대 아래와 Dock에 크리스마스 조명을 달고 창 위에 눈이 쌓이게 하는 도구. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
@@ -1465,6 +1469,7 @@ Awesome Mac
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - 어떤 동영상이든 잠금 화면과 데스크톱용 네이티브 Aerial 배경화면으로 바꿔 시스템 설정의 전용 그룹에 추가합니다. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [Aman Check](https://github.com/MidZai/aman_check) - 중고 Mac의 날짜가 기록된 정직한 상태 보고서: 잠금, 배터리, SSD, 안내형 하드웨어 테스트. [![][OSS]](https://github.com/MidZai/aman_check) ![][FREE] ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - 메뉴 막대에서 외부 디스플레이 관리: HiDPI 스케일링, DDC 밝기, 색상 및 프리셋. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
+* [DS NotSleep](https://dstudio.com.ua/en/soft/ds-notsleep/) - 시스템 잠자기를 해제해 덮개를 닫은 MacBook이 계속 작동하게 하는 앱. 내장 디스플레이는 자동으로 꺼짐. [![][OSS]](https://github.com/dstudiolabs/ds-notsleep) ![][FREE] ![][NAT]
 * [Earth Now](https://hensobo.github.io/earth-now/) - 실제 태양 위치, 도시 불빛, 위성 구름을 반영한 실시간 3D 지구를 데스크톱 배경화면으로 사용하세요. [![][OSS]](https://github.com/Hensobo/earth-now) ![][FREE]
 * [Freshen](https://freshen.gatheon.com) - 응용 프로그램 폴더의 모든 앱을 각 앱의 자체 업데이트 피드, Homebrew, GitHub, App Store에서 업데이트하고, 이전 버전을 3일간 보관해 되돌릴 수 있으며, 개발자 서명을 확인한 앱 목록도 제공합니다. [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
 * [Hue Configurator](https://github.com/syky27/hue-configurator) - Philips Hue 집을 설정합니다: 방과 구역, 장면, 스위치와 모션 센서 프로그램, 펌웨어 업데이트, 브리지 백업을 로컬 네트워크에서만 처리합니다. [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
@@ -1643,6 +1648,7 @@ Awesome Mac
 * [Classic Game Box](https://github.com/lazyfury/classic-game-box) - libretro 코어를 사용하는 오픈 소스 레트로 게임 에뮬레이터 프런트엔드. [![][OSS] ![][FREE]](https://github.com/lazyfury/classic-game-box)
 * [Coinsole](https://github.com/anvibe/coinsole) - Mac을 게임기로 바꿔 줍니다. 직접 만든 웹 게임이나 Mac 앱을 추가하고 Xbox 또는 PlayStation 컨트롤러로 즐기세요. [![][OSS] ![][FREE]](https://github.com/anvibe/coinsole)
 * [DropExe](https://hollowbit.dev/dropexe/) - Wine을 통해 Apple Silicon에서 Windows 게임과 앱을 실행합니다. Steam과 Epic을 원클릭으로 설치하고, 아무 .exe나 끌어다 놓을 수 있으며, 'Make it run' 버튼이 게임이 실행될 때까지 그래픽 설정(DXMT, DXVK, D3DMetal)을 자동으로 시도합니다. [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/dropexe)
+* [DS WinPortSoft](https://dstudio.com.ua/en/soft/ds-winportsoft/) - Wine 기반 Windows 게임 런처. Steam 지원, 커버 아트 라이브러리, 게임별 보틀, D3DMetal·DXMT·DXVK 그래픽 선택 가능. [![][OSS]](https://github.com/dstudiolabs/ds-winportsoft) ![][FREE] ![][NAT]
 * [Highball](https://gethighball.com) - Wine을 통해 Apple Silicon에서 Windows 게임을 실행하며, 공개 호환성 데이터베이스에서 게임별로 그래픽 계층(DXMT, DXVK 또는 D3DMetal)을 선택합니다. [![][OSS] ![][FREE]](https://github.com/gauthierpiarrette/highball)
 * [OpenEmu](https://openemu.org/) - 여러 콘솔을 지원하는 레트로 게임 에뮬레이터 프런트엔드. [![][OSS]](https://github.com/OpenEmu/OpenEmu) ![][FREE]
 * [Pause Anything](https://hollowbit.dev/pause-anything/) - 키 한 번으로 컷신과 Wine으로 실행되는 Windows 게임을 포함한 게임을 일시정지합니다. 창이 얼음으로 덮이고 다시 시작하면 깨집니다. [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/pause-anything)

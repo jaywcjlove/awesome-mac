@@ -593,6 +593,7 @@ Awesome Mac
 * [capcap](https://capcap.skyrin.fun) - 原生菜单栏截图工具，支持双击 Command 截图、标注、长截图、美化、钉图和图床上传。 [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - 像专业人士一样捕捉你的 Mac 屏幕。
 * [DingCode](https://dingkit.dev) - 仅 885 KB 的原生 Swift/AppKit 屏幕定位钉与零依赖 stdio MCP 工具，按 `⌥⌘A` 点击任意界面控件即可把像素坐标、端侧 Vision OCR 与 DOM 选择器交给 Claude Code / Cursor / Codex，默认免截图省 Token。 [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
+* [DS PrintScreen](https://dstudio.com.ua/en/soft/ds-printscreen/) - 区域截图工具，提供箭头、方框、画笔、荧光笔和文字标注，选区时冻结屏幕，缩略图可直接拖拽。 [![][OSS]](https://github.com/dstudiolabs/ds-printscreen) ![][FREE] ![][NAT]
 * [Glint](https://github.com/brentc22/glint) - 开源截图工具，在分享前于本地识别并像素化邮箱、IBAN、银行卡号和 API 密钥。 [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
 * [iShot](https://www.better365.cn/) - 完全免费、功能全面的截图工具，支持贴图、滚动截图、延时截图等。 [![][APP]](https://apps.apple.com/cn/app/ishot-%E6%88%AA%E5%9B%BE-%E9%95%BF%E6%88%AA%E5%9B%BE-%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/id1485844094?platform=mac) ![][FREE]
 * [Lumela](https://github.com/mert-turkoglu/lumela) - 跨平台截图工具，通过本地 OCR 识别并模糊邮箱、银行卡号、IP 地址和 API 密钥，并美化截图。 [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
@@ -758,6 +759,7 @@ Awesome Mac
 * [Cursor Voice](https://cursorvoice.app) - 常驻光标旁的语音助手，可看屏幕并通过 OpenAI Realtime API 控制应用。 [![][OSS]](https://github.com/cursorvoice/cursor-voice) ![][FREE]
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - 开源的桌面端数据库 MCP 网关，把多种数据库聚合为一个具备只读防护且可审计的入口，供 AI Agent 访问。 [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - 基于 DeepSeek Harness 的桌面 AI 工作区，可为网站任务创建并复用 WebMCP 工具。 [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
+* [DS AiLimitControl](https://dstudio.com.ua/en/soft/ds-ailimitcontrol/) - 在菜单栏显示 Claude 与 ChatGPT（Codex）订阅的每周及 5 小时剩余额度，直接使用本机已有的 Claude Code 和 Codex 登录。 [![][OSS]](https://github.com/dstudiolabs/ds-ailimitcontrol) ![][FREE] ![][NAT]
 * [Enconvo](https://www.enconvo.com/zh-CN) - 能看懂屏幕并在各类应用中执行任务的 AI 智能体。
 * [Even](https://even.dev) - 在真实终端窗格中运行 Claude Code、Codex、opencode 和 Grok 的桌面工作区，每个代理使用独立的 Git worktree，并内置可由代理通过 MCP 操控的浏览器。 ![][FREE]
 * [Fazm](https://fazm.ai) - 一款可用语音控制应用、文件和工作流的开源 AI 代理。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
@@ -956,6 +958,7 @@ Awesome Mac
 * [Cog](http://cogx.org/) - 一个免费的开源音频播放器。[![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/cog-kode54/id1630499622?platform=mac)
 * [CutVoke](https://github.com/frankShan001/CutVoke) - 开源、本地优先的视频剪辑软件，内置 MCP 服务器，AI 智能体和你编辑同一条多轨时间线。[![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - 免费、跨平台视频编辑、颜色分级、视频效果和音频编辑软件。
+* [DS TalkPrint](https://dstudio.com.ua/en/soft/ds-talkprint/) - 按住 ⌥ 说话、松开即在光标处输入文字的语音输入工具，使用本地 Whisper 识别。 [![][OSS]](https://github.com/dstudiolabs/ds-talkprint) ![][FREE] ![][NAT]
 * [Fader](https://github.com/pantafive/fader) - 菜单栏音量混音器，支持应用级音量、一键切换输出设备和蓝牙耳机控制。[![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - 支持多设备输出和 10 段均衡器的应用级音量控制工具。[![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - 支持多种音视频格式的媒体播放器。
@@ -1699,6 +1702,7 @@ Awesome Mac
 * [Deskbridge](https://getdeskbridge.com) - 菜单栏应用，通过 USB 或 Wi-Fi 在 Mac 窗口中打开三星 Galaxy 手机的 DeX 桌面，并支持手机应用独立窗口、来电横幅和通知。
 * [Dimble](https://dimble.fif7y.com) - 为 macOS 27 全新菜单栏打造的菜单栏管理工具，隐藏不需要的图标，需要时再显示。 [![][OSS]](https://github.com/fif7y/dimble) ![][FREE] ![][NAT]
 * [DisplayLatch](https://hitesh-sisara.github.io/DisplayLatch/) - 让外接显示器在睡眠和重启后保持连接，并提供 DDC 亮度调节、分辨率切换和无需拔线即可断开显示器的功能。 [![][OSS]](https://github.com/Hitesh-Sisara/DisplayLatch) ![][FREE] ![][NAT]
+* [DS ByteControl](https://dstudio.com.ua/en/soft/ds-bytecontrol/) - 菜单栏网速与流量监控，显示当前速度及每日、每月用量，使用手机热点流量时给出提醒。 [![][OSS]](https://github.com/dstudiolabs/ds-bytecontrol) ![][FREE] ![][NAT]
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - 改变 macOS 菜单栏的颜色和形状：实时取色、渐变、音乐可视化和按应用配置。
 * [DynamicHorizon](https://dynamichorizon.app) - 为刘海区域加入媒体控制、通知和系统状态。
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - 以 MacBook 刘海为中心的控制中心，包含系统指标、媒体控制、快速笔记、屏幕录制和任务配置。 [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
@@ -1894,6 +1898,7 @@ Awesome Mac
 * [Core Tunnel](https://codinn.com/tunnel/) - 管理你的 SSH。 [![][APP]](https://apps.apple.com/cn/app/core-tunnel/id1354318707?platform=mac)
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - 将屏幕使用记录自动生成你的日程时间线，支持本地 AI 模型。 [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - 在多显示器环境中将 macOS 的 Dock 锁定在一个屏幕上。 [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
+* [DS NotSleep](https://dstudio.com.ua/en/soft/ds-notsleep/) - 通过在系统层面禁用睡眠，让 MacBook 合盖后继续工作，内置屏幕自动关闭。 [![][OSS]](https://github.com/dstudiolabs/ds-notsleep) ![][FREE] ![][NAT]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - 一款高效的 macOS 文件搜索工具，基于原生 Spotlight 引擎，支持极速搜索。[![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [FixTim](https://github.com/Lakr233/FixTim) - 无须重启即可修复 macOS 上的所有运行时的 bug。[![][OSS] ![][FREE]](https://github.com/Lakr233/FixTim)
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/zh/) - 通过 macFUSE 和 NTFS-3G 挂载外接 NTFS 磁盘并读写文件。 [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]
@@ -2054,6 +2059,7 @@ Awesome Mac
 * [Coinsole](https://github.com/anvibe/coinsole) - 把 Mac 变成游戏主机：添加自己的网页游戏或 Mac 应用，用 Xbox 或 PlayStation 手柄游玩。 [![][OSS] ![][FREE]](https://github.com/anvibe/coinsole)
 * [CrossOver](https://www.codeweavers.com/crossover) - 在 macOS 和 Linux 上运行 Windows 应用程序，使用最成熟的游戏转译层`Wine`
 * [DropExe](https://hollowbit.dev/dropexe/) - 通过 Wine 在 Apple Silicon 上运行 Windows 游戏和应用，一键安装 Steam 和 Epic，可拖入任意 .exe，“Make it run”按钮会自动尝试图形设置（DXMT、DXVK、D3DMetal）直到游戏启动。 [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/dropexe)
+* [DS WinPortSoft](https://dstudio.com.ua/en/soft/ds-winportsoft/) - 基于 Wine 的 Windows 游戏启动器，支持 Steam，带封面游戏库和独立容器，可选 D3DMetal、DXMT 或 DXVK 图形后端。 [![][OSS]](https://github.com/dstudiolabs/ds-winportsoft) ![][FREE] ![][NAT]
 * [Highball](https://gethighball.com) - 通过 Wine 在 Apple Silicon 上运行 Windows 游戏，按游戏从开放的兼容性数据库中选择图形层（DXMT、DXVK 或 D3DMetal）。 [![][OSS] ![][FREE]](https://github.com/gauthierpiarrette/highball)
 * [openEmu](http://openemu.org/) - 支持多种主机平台的复古游戏模拟器前端。[![][OSS]](https://github.com/OpenEmu/OpenEmu) ![][FREE]
 * [Pause Anything](https://hollowbit.dev/pause-anything/) - 轻按一个键即可暂停任何游戏，包括过场动画和通过 Wine 运行的 Windows 游戏。窗口会结冰，恢复时冰面碎裂。 [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/pause-anything)
