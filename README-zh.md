@@ -1872,6 +1872,7 @@ Awesome Mac
 * [ShinyMac](https://github.com/pballada/shinyMac) - 开源 SwiftUI Mac 清理工具，提供一键智能护理、可查找残留文件的应用卸载、Xcode 清理、Space Lens 磁盘图和隐藏设置。 [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - 磁盘空间分析工具，将磁盘绘制为可逐层放大的嵌套矩形树图，扫描过程中实时填充。 [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 免费开源的磁盘空间分析工具，用旭日图和矩形树图可视化磁盘与云存储占用。 [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
+* [Sseuksak](https://itchworks.net/en/sseuksak) - 菜单栏清理工具，按计划扫描缓存、日志、开发工具垃圾、旧的大文件、重复文件和应用残留，并全部移到废纸篓。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 开源磁盘清理工具，只将项目移至废纸篓，并在删除重复文件前检查项目脚本是否仍在引用它。 [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
 * [腾讯柠檬清理](https://lemon.qq.com/) - 一款免费的 Mac 系统清理软件，替代原来的 Mac 电脑管家，腾讯出品。[![][OSS] ![][FREE]](https://github.com/Tencent/lemon-cleaner)
 
