@@ -836,6 +836,7 @@ Awesome Mac
 * [BearyChat](https://bearychat.com/) - 互联网团队协作，沟通工具。
 * [Bellcote](https://github.com/ahmetmemiguven/Bellcote) - 非官方的 WhatsApp Web 原生菜单栏客户端，使用 SwiftUI 构建，采用 Liquid Glass 弹出窗口。 [![][OSS]](https://github.com/ahmetmemiguven/Bellcote) ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 可在录屏或共享时即时模糊屏幕敏感内容的工具。
+* [CursorFlow](https://apps.apple.com/app/apple-store/id6744538347?pt=127116872&ct=github-list&mt=8) - 演示与录屏辅助工具，提供光标光圈、点击波纹、聚光灯、实时放大镜和屏幕标注，无需辅助功能或输入监控权限。 ![][APP] ![][NAT]
 * [Discord](https://discordapp.com/) - 集语音、文字和社区于一体的聊天平台。
 * [Franz](http://meetfranz.com/) - 将多个聊天服务整合到一起的通讯工具。![][FREE]
 * [Ferdium](https://ferdium.org/) - 将多个 Web 应用整合到一起的消息工作区。 [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
