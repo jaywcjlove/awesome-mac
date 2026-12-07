@@ -1142,6 +1142,7 @@ Awesome Mac
 * [AFFiNE](https://affine.pro/) - 面向专业人士的下一代协作知识库，融合文档、白板和数据库，本地优先、开源且可免费使用。 [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
 * [AliYuQue](https://www.yuque.com/install/desktop) - 一款基于云的知识管理与协作平台，支持Markdown写作、流程图、代码渲染等功能，由阿里巴巴蚂蚁金服开发。 ![][FREE]
 * [Anytype](https://anytype.io/) - 本地优先的笔记与知识管理应用。 ![][FREE]
+* [ClickyDots](https://clickydots.app/?ref=awesome-mac) - 可吸附拼接成组的便签应用，每条便签都以纯 Markdown 文件保存在你选择的文件夹中。 ![][NAT]
 * [Devot](https://devot.online) - 本地优先的 Markdown 笔记应用，支持端到端加密同步，并提供双向 Markdown 文件夹供外部编辑器使用。
 * [EdgeEver](https://edgeever.org/) - 开源笔记与知识管理工作区，支持自托管、多端同步和 MCP 集成。 [![][OSS]](https://github.com/tianma-if/edgeever) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - 使用单次点击，在macOS、iOS 和 WatchOS上原生地给自己发送邮件以及更多功能。[![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
