@@ -523,6 +523,7 @@ Awesome Mac
 * [Figma](https://www.figma.com/) - 一款基于 Web 的实时协作的云设计软件。 ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 字体编辑工具。 [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - 图像编辑软件，号称 Linux 下的 PhotoShop，同时有 Mac 版本。[![][OSS]](https://www.gimp.org/source/#gimp-source-code)
+* [GraphicShelf](https://robiapps.com/apps/graphicshelf/) - 图形文件夹的可视化目录，为 PSD、AI、PDF、EPS 和 InDesign 文件生成缩略图，磁盘断开后仍可搜索。 ![][NAT] [![][APP]](https://apps.apple.com/app/graphicshelf/id6832358078?platform=mac)
 * [inklet](https://tenonedesign.com/inklet.php) - 将 Mac 上的触摸板变成绘图板。
 * [Inkscape](https://inkscape.org/zh/) - 一款开源矢量图形编辑软件，与 Illustrator、Freehand、CorelDraw、Xara X 等其他软件相似。[![][OSS]](https://launchpad.net/inkscape)
 * [ItsPaint](https://itspaintmac.com/) - 原生绘图与截图标注工具：步骤编号、马赛克、智能选取，无需账号，无遥测。 [![][OSS]](https://github.com/joshlin2201/itspaint) ![][FREE]
