@@ -285,6 +285,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Evernote](https://evernote.com/) - App de anotações famoso, disponível em muitas plataformas. ![][FREE]
 * [Flow Notes](https://inchigor.com/flow-notes/) - Notas local-first em uma conversa com você mesmo, com sincronização criptografada opcional entre macOS e Android. [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
 * [FSNotes](https://fsnot.es/) - File System Notes é um gerenciador de notas moderno, nativo para macOS e iOS. [![][OSS]](https://github.com/glushchenko/fsnotes) [![][APP]](https://apps.apple.com/gb/app/fsnotes/id1277179284?platform=mac)
+* [Gladys Whispr](https://gladys.mjesbar.dev) - Um editor de texto moderno e de código aberto que entende web design. [![][OSS]](https://github.com/mjesbar/gladys) ![][FREE]
 * [Gooba](https://goobapp.com/) - App de escrita e gerenciador de tarefas com design simples e interativo.
 * [Inkdrop](https://www.inkdrop.info/) - App de cadernos para amantes de Markdown, construído sobre o Electron.
 * [Joplin](https://joplinapp.org/) - Bloco de notas multiplataforma e de código aberto com suporte a markdown e gerenciamento de lista de tarefas. [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
