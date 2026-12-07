@@ -1050,6 +1050,7 @@ Awesome Mac
 * [Orchard](https://orchard.5km.tech/) - AIアシスタントをAppleアプリへ接続するMCPサーバー。
 * [Oya Factory (Keel)](https://oyafactory.com) - コーディングエージェントを個別の Git ブランチで実行し、変更とテスト結果を確認できるデスクトップのソフトウェアファクトリー。 [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - コンパイル済みの PDF に直接注釈を付け、Claude Code、Codex、Cursor などのコーディングエージェントを分離された Git ワークツリーで実行し、組版済みの前後差分でレビューしてマージできるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
+* [Podcast to Notion Skill](https://github.com/JinghaoZhao/podcast-to-notion-skill) - Apple Silicon 向けローカル優先のポッドキャスト話者分離・文字起こしパイプライン兼 Agent Skill（Senko CoreML + MLX Qwen3-ASR、外部 API キー不要）。Podwise 風の構造化・英中バイリンガルノートを Notion MCP で自動同期。 [![][OSS]](https://github.com/JinghaoZhao/podcast-to-notion-skill) ![][FREE]
 * [Prevail](https://prevail.sh) - ローカルファーストのAIライフOS。生活ドメインごとに任意のモデルを実行し、データはMac上のプレーンMarkdownボールトに保存。署名・公証済み。 [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - Claude Code、Codex、Cursor、Copilot など70以上のAIコーディングサービスの残り使用量を、画面端にドッキングしたリングで表示するネイティブアプリ。 [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
 * [Quail](https://quail-ai.app) - Apple シリコン上で GGUF と MLX モデルを動かすローカルモデルサーバー。OpenAI・Anthropic 互換 API で Claude Code や Codex などのツールと接続。 [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
