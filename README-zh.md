@@ -2012,6 +2012,7 @@ Awesome Mac
 * [MacPass](https://macpass.github.io/) - 密码管理器。[![][OSS]](https://github.com/mstarke/MacPass) ![][FREE]
 * [Mactokio](https://github.com/dalirnet/mactokio) - 原生 TOTP/HOTP 验证器，通过摄像头扫描二维码导入账户，密钥以 AES-256 加密保存在本地。 [![][OSS]](https://github.com/dalirnet/mactokio) ![][FREE] ![][NAT]
 * [NotchOTP](https://github.com/Photon94/NotchOTP) - 原生 TOTP 验证器，提供与刘海等宽的面板、键盘快捷键和本地钥匙串存储。 ![][FREE] ![][NAT]
+* [Rowel](https://rowel.app/) - 本地优先的密码与机密管理器，将密码、通行密钥、TOTP 和 SSH 密钥保存在设备端的加密保险库中。 [![][OSS]](https://github.com/fwdai/rowel) ![][FREE]
 * [SafeInCloud](https://www.safe-in-cloud.com/) - 多功能密码保险箱 [![][APP]](https://apps.apple.com/cn/app/password-manager-safeincloud/id883070818?platform=mac) ![][FREE]
 * [Strongbox](https://strongboxsafe.com/) - 兼容 KeePass 和 Password Safe 的密码管理器。 [![][OSS]](https://github.com/strongbox-password-safe/Strongbox) [![][APP]](https://apps.apple.com/us/app/strongbox/id1270075435?platform=mac)
 
