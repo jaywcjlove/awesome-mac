@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:45:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:51:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Iris</title>
+      <link>https://iris.imabhishek.fyi/</link>
+      <guid isPermaLink="false">0000e8cc8acf9c5c2df3c092030fe702f0fca901:Iris</guid>
+      <pubDate>Mon, 07 Dec 2026 13:51:41 GMT</pubDate>
+      <category>읽기 및 쓰기 도구 / 쓰기</category>
+      <description>Category: 읽기 및 쓰기 도구 / 쓰기
+App: Iris
+Description: Apple Silicon(MLX)에서 100% 오프라인으로 실행되는 무료 오픈 소스 로컬 AI 문법 검사 및 톤 재작성 도구. 단축키로 클라우드 전송 없이 모든 앱의 텍스트를 수정합니다.
+Website: https://iris.imabhishek.fyi/
+Open Source: https://github.com/imaxisXD/iris
+Commit: Add Iris to Writing (#5581)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901</description>
+      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 쓰기<br/>App: Iris<br/>Description: Apple Silicon(MLX)에서 100% 오프라인으로 실행되는 무료 오픈 소스 로컬 AI 문법 검사 및 톤 재작성 도구. 단축키로 클라우드 전송 없이 모든 앱의 텍스트를 수정합니다.<br/>Website: https://iris.imabhishek.fyi/<br/>Open Source: https://github.com/imaxisXD/iris<br/>Commit: Add Iris to Writing (#5581)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901]]></content:encoded>
+    </item>
     <item>
       <title>VanishCam</title>
       <link>https://github.com/Virtualriotc/Vanish-cam</link>
@@ -720,20 +735,6 @@ Open Source: https://github.com/zhanghucheng/stepcast
 Commit: Add StepCast to Screen Recording (#5426)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9</description>
       <content:encoded><![CDATA[Category: 디자인 및 제품 / 화면 녹화<br/>App: StepCast<br/>Description: 클릭 동작을 자동으로 기록해 인터랙티브 HTML 가이드, Markdown 매뉴얼, 민감 정보가 마스킹된 스크린샷으로 변환하는 메뉴 막대 앱으로, 로컬 검색 가능한 보관함과 무료 및 유료 요금제를 제공합니다.<br/>Website: https://stepcast.meloza.app<br/>Open Source: https://github.com/zhanghucheng/stepcast<br/>Commit: Add StepCast to Screen Recording (#5426)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9]]></content:encoded>
-    </item>
-    <item>
-      <title>Stenografista</title>
-      <link>https://github.com/pantafive/stenografista</link>
-      <guid isPermaLink="false">d5dd7389805ed95d0cc669836f507ed4c273aeed:Stenografista</guid>
-      <pubDate>Fri, 04 Dec 2026 04:40:11 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: Stenografista
-Description: 모든 앱의 통화를 녹음해 기기에서 전사하고 화자를 구분해 요약하며, 전체 텍스트 검색과 AI 에이전트용 로컬 MCP 서버를 제공하는 통화 녹음기.
-Open Source: https://github.com/pantafive/stenografista
-Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Stenografista<br/>Description: 모든 앱의 통화를 녹음해 기기에서 전사하고 화자를 구분해 요약하며, 전체 텍스트 검색과 AI 에이전트용 로컬 MCP 서버를 제공하는 통화 녹음기.<br/>Open Source: https://github.com/pantafive/stenografista<br/>Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed]]></content:encoded>
     </item>
   </channel>
 </rss>
