@@ -1420,6 +1420,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *(Or you could just use the Mac OS built-in dictionary)*
 
 * [DeepL](https://www.deepl.com/en/app/) - Best quality translations ![][FREE]
+* [Dranslate](https://itchworks.net/en/dranslate) - Menu bar translator that shows the translation of selected text in a small window right next to it, using Apple Translation or, optionally, Gemini. [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easydict](https://github.com/tisfeng/Easydict) - A concise dictionary and translator for looking up words and translating text. [![][OSS]](https://github.com/tisfeng/Easydict)
 * [Grammarly](https://app.grammarly.com/) - Refine your english
 * [iTranslate](https://www.itranslate.com/) - Translation app for text and web pages in multiple languages. ![][FREE]
