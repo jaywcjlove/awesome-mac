@@ -1499,6 +1499,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - Authenticate with your phone's fingerprint as a free Touch ID keyboard alternative. [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - Open-source blue team tool that runs Sigma detection rules on the macOS unified log, Windows event logs and Linux auth.log, live or on collected files, and writes a report mapped to MITRE ATT&CK. [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - Finder extension for viewing a file's code-signing information. [![][OSS]](https://github.com/objective-see/WhatsYourSign) ![][FREE]
+* [Wiretap](https://github.com/aixisstudio/Wiretap) - Open-source network monitor and application firewall that correlates outbound traffic with user presence, with traffic-DNA drift detection and offline GeoIP. [![][OSS]](https://github.com/aixisstudio/Wiretap) ![][FREE]
 
 ## Proxy and VPN Tools
 

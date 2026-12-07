@@ -1489,6 +1489,7 @@ Awesome Mac
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - スマホの指紋で認証できるオープンソースツール。 [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - macOSの統合ログ、Windowsイベントログ、Linuxのauth.log（リアルタイムまたは収集済みファイル）にSigma検知ルールを適用し、MITRE ATT&CKに対応付けたレポートを作成するオープンソースのブルーチーム向けツール。 [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - ファイルのコード署名情報を表示するFinder拡張。 [![][OSS]](https://github.com/objective-see/WhatsYourSign) ![][FREE]
+* [Wiretap](https://github.com/aixisstudio/Wiretap) - データ送信時にユーザーの在席状態を相関分析するオープンソースのネットワークモニタ/ファイアウォール。トラフィックDNAドリフト検出とオフラインGeoIP搭載。 [![][OSS]](https://github.com/aixisstudio/Wiretap) ![][FREE]
 
 ## プロキシ・VPNツール
 

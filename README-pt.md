@@ -1402,6 +1402,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - Autentique-se com a impressão digital do seu celular como alternativa gratuita ao Touch ID no teclado. [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - Ferramenta de blue team de código aberto que aplica regras de detecção Sigma ao log unificado do macOS, aos logs de eventos do Windows e ao auth.log do Linux, ao vivo ou em arquivos coletados, e gera um relatório mapeado para o MITRE ATT&CK. [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - Extensão do Finder para visualizar as informações de assinatura de código de um arquivo. [![][OSS]](https://github.com/objective-see/WhatsYourSign) ![][FREE]
+* [Wiretap](https://github.com/aixisstudio/Wiretap) - Monitor de rede e firewall de aplicacao open source que correlaciona o trafego de saida com a presenca do usuario, com deteccao de deriva de DNA de trafego e GeoIP offline. [![][OSS]](https://github.com/aixisstudio/Wiretap) ![][FREE]
 
 ## Ferramentas de Proxy e VPN
 
