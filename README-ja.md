@@ -632,6 +632,7 @@ Awesome Mac
 * [GitButler](https://gitbutler.com/) - 並列およびスタックブランチ、無制限の取り消し、エージェント統合による変更管理。 [![][OSS]](https://github.com/gitbutlerapp/gitbutler) ![][FREE]
 * [GitFinder](https://gitfinder.com/) - Finder統合を備えたMac用の高速で軽量なGitクライアント。
 * [Gitfox](https://www.gitfox.app) - 優れた差分表示で素早くコミットし、コード品質を向上。 [![][APP]](https://apps.apple.com/app/gitfox/id1475511261?platform=mac)
+* [GitHalo](https://github.com/chobitsX/githalo) - Rust と GPUI で構築されたネイティブ Git クライアント。複数リポジトリのグループ同期ボード、専用 Git Worktree ワークスペース、インタラクティブ rebase、3-way コンフリクトエディタに対応。 [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - 公式GitHub GUI。 [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
 * [GitKraken](https://www.gitkraken.com/) - Windows、Mac、Linux向けの最も人気のあるGit GUI。
 * [GitOS](https://gitos.angelsaikia.com/) - リポジトリごとに正しいGitHubアカウントを自動で選ぶGitクライアント。[![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]

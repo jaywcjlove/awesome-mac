@@ -405,6 +405,7 @@ Awesome Mac
 * [gitā](https://getgita.app/) - 免费开源的原生 macOS Git 客户端，围绕提交历史整合了 GitHub PR 评审、Vercel 部署、Git worktrees 和 AI 编程代理状态追踪。 [![][OSS]](https://github.com/clever-mechanisms/gita) ![][FREE]
 * [GitX](https://rowanj.github.io/gitx/) - [Pieter's](https://github.com/pieter/gitx)的衍生版本，维护增强生产力和团队开发变化。 [![][OSS]](https://github.com/rowanj/gitx) ![][FREE]
 * [Gitbar](https://github.com/Shikkic/gitbar) - 开源，在你的菜单栏上显示 GitHub 贡献统计。[![][OSS] ![][FREE]](https://github.com/Shikkic/gitbar)
+* [GitHalo](https://github.com/chobitsX/githalo) - 使用 Rust 和 GPUI 构建的开源原生 Git 客户端，自带多仓分组同步看板、独立 Git Worktree 工作区、交互式 rebase、三方冲突编辑器与按 hunk 暂存。 [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - 使用 GitHub 的 GUI 应用。![][FREE]
 * [GitUp](http://gitup.co/) - 一个简单功能强大的 Git 客户端。[![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
 * [GitKraken](https://www.gitkraken.com/) - 最流行的图形用户界面的 git 管理工具。

@@ -603,6 +603,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [GitButler](https://gitbutler.com/) - Gerenciamento de mudanças com branches paralelos e empilhados, desfazer ilimitado e integrações com agentes. [![][OSS]](https://github.com/gitbutlerapp/gitbutler) ![][FREE]
 * [GitFinder](https://gitfinder.com/) - Cliente Git rápido e leve para Mac com integração ao Finder.
 * [Gitfox](https://www.gitfox.app) - Faça commits mais rápido e melhore a qualidade do seu código com diffs superiores, e ainda fique bonito fazendo isso. [![][APP]](https://apps.apple.com/app/gitfox/id1475511261?platform=mac)
+* [GitHalo](https://github.com/chobitsX/githalo) - Cliente Git nativo feito em Rust e GPUI com painel agrupado de sincronização multi-repositório, espaço dedicado para Git Worktree, rebase interativo, editor de conflitos em 3 vias e staging por hunk. [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - O GUI oficial do GitHub. [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
 * [GitKraken](https://www.gitkraken.com/) - O cliente Git com GUI mais popular para Windows, Mac e Linux.
 * [GitOS](https://gitos.angelsaikia.com/) - Cliente Git que escolhe automaticamente a conta certa do GitHub para cada repositório. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
