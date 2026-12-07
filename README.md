@@ -1400,6 +1400,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Meridian](https://undermove.github.io/meridian-browser/) - Open-source Arc-style browser on Chromium with spaces, pinned tabs, a command bar, one-click Arc and Chrome import, and a built-in MCP server for AI agents. [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
 * [Microsoft Edge](https://www.microsoft.com/edge) - Microsoft Edge, based on Chromium, but built by MS ![][FREE]
 * [Min](https://minbrowser.org/) -  Fast, minimal browser that protects your privacy. [![][OSS]](https://github.com/minbrowser/min) ![][FREE]
+* [Mosaic](https://mosaicbrowser.com/) - Anti-detect browser that gives every profile its own fingerprint, proxy IP and cookies, kept on your Mac. ![][FREE]
 * [Opera](https://www.opera.com) - Experience faster, distraction-free browsing with Ad blocking, and browse privately. ![][FREE]
 * [Ora](https://github.com/the-ora/browser) - Open-source browser with spaces, tab management, and a vertical sidebar. [![][OSS]](https://github.com/the-ora/browser) ![][FREE]
 * [Orion](https://browser.kagi.com/) - Lightweight WebKit-based browser with support for Chrome and Firefox extensions. ![][FREE]
