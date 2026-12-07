@@ -1245,6 +1245,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Kawa](https://github.com/utatti/kawa) - Seletor de fonte de entrada melhor para OS X. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - Alternador de layout de teclado russo/inglês que redigita a palavra digitada no layout errado e troca o layout. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - Ferramenta de código aberto que dá a cada teclado físico sua própria fonte de entrada e troca automaticamente para ela enquanto você digita. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
+* [KeyFlag](https://github.com/kurtcz/KeyFlag) - Ferramenta de código aberto que mostra o layout de teclado atual como uma bandeira, bandeira ondulante ou brasão, e pode lembrar o layout de cada app. [![][OSS]](https://github.com/kurtcz/KeyFlag) ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - Conversor de layout de teclado para texto digitado errado. [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [Qingjian 青简](https://qingjian.app/) - Método de entrada Pinyin multiplataforma baseado em Rust que exibe traduções no idioma que você está aprendendo, junto com as palavras candidatas. [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
 * [Rocket](https://matthewpalmer.net/rocket/) - Torna a digitação de emojis mais rápida e fácil usando atalhos no estilo Slack. ![][FREE]

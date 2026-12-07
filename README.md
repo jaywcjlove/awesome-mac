@@ -1330,6 +1330,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Kawa](https://github.com/utatti/kawa) - Better input source switcher for OS X. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - Russian/English keyboard layout switcher that retypes a word typed in the wrong layout and switches the layout. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - Open-source tool that gives each physical keyboard its own input source and switches to it automatically as you type. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
+* [KeyFlag](https://github.com/kurtcz/KeyFlag) - Open-source tool that shows the current keyboard layout as a flag, waving flag or coat of arms, and can remember the layout for each app. [![][OSS]](https://github.com/kurtcz/KeyFlag) ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - Keyboard layout converter for mistyped text. [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [Qingjian 青简](https://qingjian.app/) - Rust-based cross-platform Pinyin input method that displays translations in the language you are learning alongside candidate words. [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
 * [Rocket](https://matthewpalmer.net/rocket/) - Makes typing emoji faster and easier using Slack-style shortcuts. ![][FREE]

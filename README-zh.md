@@ -1308,6 +1308,7 @@ Awesome Mac
 * [fcitx5-macos](https://github.com/fcitx-contrib/fcitx5-macos) - 小企鹅输入法 macOS版本 [![][OSS]](https://github.com/fcitx-contrib/fcitx5-macos) ![][FREE]
 * [FastRevers](https://fastrevers.com) - 俄语/英语键盘布局切换工具，自动重新输入在错误布局下键入的单词并切换布局。 [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - 为每个物理键盘分别设定输入法，并在你用该键盘打字时自动切换的开源工具。 [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
+* [KeyFlag](https://github.com/kurtcz/KeyFlag) - 用国旗、飘动的旗帜或国徽显示当前键盘布局，并可为每个应用记住所用布局的开源工具。 [![][OSS]](https://github.com/kurtcz/KeyFlag) ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - 用于纠正错误键盘布局输入文本的转换工具。 [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [RIME](http://rime.im/) - 中州韻輸入法引擎。[![][OSS]](https://github.com/rime) ![][FREE]
 * [青简 Qingjian](https://qingjian.app/) - 使用 Rust 编写的跨平台拼音输入法，在候选词旁显示正在学习语言的译词。 [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
