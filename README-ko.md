@@ -949,6 +949,7 @@ Awesome Mac
 * [Canary Mail](https://canarymail.io/) - PGP 및 AI를 지원하는 안전한 이메일 앱. ![][FREE]
 * [Foxmail](http://www.foxmail.com/) - 빠른 이메일 클라이언트. ![][FREE]
 * [Mailspring](https://getmailspring.com/) - 아름답고 빠른 오픈 소스 메일 클라이언트. [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]
+* [PlainAttach](https://robiapps.com/apps/plainattach/) - Apple Mail에서 이미지를 본문 삽입 대신 일반 첨부 파일로 보내 주는 도구. ![][NAT]
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - 즉시 결과가 나오는 로컬 전문 검색과 스크립트 및 AI 에이전트용 명령줄을 갖춘 오픈 소스 IMAP 메일 클라이언트. [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
 * [Spark](https://sparkmailapp.com/) - 스마트한 이메일 클라이언트. ![][FREE]
 * [Spool](https://joedesigns.com/spool) - 키보드 중심의 이메일 클라이언트. Zed가 사용하는 GPU UI 프레임워크 gpui 위에 Rust로 작성되었습니다. [![][OSS]](https://github.com/wes/spool) ![][FREE]
