@@ -238,6 +238,7 @@ Awesome Mac
         * [NodeJS](https://plugins.jetbrains.com/plugin/6098-nodejs) - 集成 `Node.js`，你肯定需要它，很多功能需要它。
         * [EditorConfig](https://plugins.jetbrains.com/plugin/7294-editorconfig) - 帮助开发者在不同的编辑器和 IDE 之间定义和维护一致的代码风格。
         * [Material Theme UI](https://plugins.jetbrains.com/plugin/8006-material-theme-ui) - Google 为 React 开发的主题。
+* [Kagan](https://kagan.sh) - 开源的编码智能体桌面 IDE，每个线程使用独立的 Git 工作树。 [![][OSS]](https://github.com/kagan-sh/kagan) ![][FREE] ![][NAT]
 * [LightTable](http://lighttable.com/) - 下一代代码编辑器。[![][OSS]](https://github.com/LightTable/LightTable) ![][FREE]
 * [LiteEdit](https://arietan.github.io/lite-edit/) - 轻量级原生代码编辑器，仅1MB大小，支持语法高亮和文件树。 [![][OSS]](https://github.com/arietan/lite-edit) ![][FREE]
 * [MacVim](https://github.com/macvim-dev/macvim) - Vim for macOS. [![][OSS]](https://github.com/macvim-dev/macvim) ![][FREE]
