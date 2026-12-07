@@ -2250,6 +2250,7 @@ If you come across websites offering pirated software or cracks, please post [HE
 * [Homebrew](https://brew.sh/) - The missing package manager for macOS. ![][FREE] [![][OSS]](https://github.com/Homebrew/brew/)
 * [MacPorts](https://www.macports.org/) - Package manager for installing and maintaining open-source software. ![][FREE] [![][OSS]](https://github.com/macports/)
 * [MacUpdate Desktop](https://www.macupdate.com/) - Simplifies finding, buying and installing apps for your Mac.
+* [mead](https://getmead.app/) - Native Homebrew GUI for formulae, casks, services and taps, with vulnerability scans, a menu bar update count and App Store updates. ![][FREE] [![][OSS]](https://github.com/DaKiLloTh/mead)
 * [OpenNavo](https://opennavo.com) - Open-source Homebrew GUI that installs and updates apps in one click and scans them for malware before installing. ![][FREE] [![][OSS]](https://github.com/opennavo/OpenNavo)
 
 ## Mac App Download Sites
