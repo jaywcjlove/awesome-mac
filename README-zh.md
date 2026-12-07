@@ -2021,6 +2021,7 @@ Awesome Mac
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - 像 Windows 11 文件资源管理器一样操作的原生文件管理器，支持 Enter 打开、F2 重命名、剪切粘贴，以及可直接输入路径的地址栏。 [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
 * [FileCat](https://github.com/benny-cz/FileCat) - 开源文件管理器，提供可自定义的多面板布局、标签页和内置文件查看器。 [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
 * [FileMint](https://github.com/FileMintApp/FileMint) - 原生 Finder 扩展，可通过右键菜单使用模板新建文件，个人及非商业用途免费。 ![][NAT]
+* [FileTidy](https://itchworks.net/en/filetidy) - 按类型、分辨率、大小、日期或人脸将文件和照片整理到文件夹中，并找出相似或过小的照片移到废纸篓。 [![][OSS]](https://github.com/taeStyle/FileTidy) ![][FREE] ![][NAT]
 * [Findly](https://findly.rocavence.com) - 用快捷键从屏幕任意边缘滑出的 Finder 风格文件抽屉，切换到其他应用时自动收起。 [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]
 * [Modal File Manager](https://github.com/raguay/ModalFileManager/) - 带 Vim 风格快捷键的双栏文件管理器。 [![][OSS]](https://GitHub.com/raguay/ModalFileManager) ![][FREE]
 * [neatly](https://alpozaydin.github.io/neatly/) - AI 文件重命名工具，根据内容为下载文件、截图和照片自动命名，借助 Apple Intelligence 在本地运行。 [![][OSS]](https://github.com/alpozaydin/neatly) ![][FREE] ![][NAT]
