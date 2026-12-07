@@ -2241,6 +2241,7 @@ Awesome Mac
 * [Buy software, once](https://buyoncesoftware.com/) - 一度購入すれば一生使えるソフトウェアが見つかる場所。
 * [Open Alternative](https://openalternative.co/) - 人気ソフトウェアのオープンソース代替を発見。日常のSaaS製品に最適なオープンソースの代替品を厳選したコレクション。信頼性の高いツールで費用を節約。
 * MacUpdate：[https://www.macupdate.com/](https://www.macupdate.com/)
+* [TopMac](https://topmac.app/) - カテゴリ別に閲覧でき、Homebrewのインストール数も確認できる、厳選されたmacOSアプリのディレクトリ。
 * [MacStories](https://www.macstories.net/)、[LifeHacker](http://lifehacker.com/)、[ProductHunt](https://www.producthunt.com/topics/mac)などのサイトも素晴らしいリソースです。
 
 ### 海賊版ソフトウェアダウンロードサイトのブロックリスト

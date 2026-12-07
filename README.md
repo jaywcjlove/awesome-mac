@@ -2265,6 +2265,7 @@ If you come across websites offering pirated software or cracks, please post [HE
 * [Buy software, once](https://buyoncesoftware.com/) - The place to find all the software you can buy one time, and own for a lifetime.
 * [Open Alternative](https://openalternative.co/) - Discover Open Source Alternatives to Popular Software. A curated collection of the best open source alternatives to everyday SaaS products. Save money with reliable tools hand-picked for you.
 * MacUpdate：[https://www.macupdate.com/](https://www.macupdate.com/)
+* [TopMac](https://topmac.app/) - Hand-picked directory of the best macOS apps, browsable by category with Homebrew install counts.
 * Other sites like [MacStories](https://www.macstories.net/), [LifeHacker](https://lifehacker.com/), [ProductHunt](https://www.producthunt.com/topics/mac) are great resources.
 
 ### Pirated software download site blocklist
