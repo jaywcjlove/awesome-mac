@@ -856,6 +856,7 @@ Awesome Mac
 * [Pinstill](https://pinstill.echovic.com/en/) - 選択範囲をその場で注釈し、コピー、保存、デスクトップへの貼り付けまでできるオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/echoVic/Pinstill) ![][FREE]
 * [Scap](https://wangchujiang.com/scap/) - ぼかし、モザイク、透かしに対応したスクリーンショット注釈・キャンバスツール。 [![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - スクロールキャプチャ、OCR、注釈、ピン留め、MP4 または GIF の画面録画に対応し、ネットワーク通信のコードを持たないオープンソースのメニューバー型スクリーンショットツール。 [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
+* [ShotScreen](https://shotscreen.app) - OCRとQRキャプチャに対応したスクリーンショットツール。1日5回までポップアップなしで無料、買い切りのProで無制限に。 [![App Store][app-store Icon]](https://apps.apple.com/app/id6749788656?platform=mac)
 * [Shottr](https://shottr.cc/) - スクロールキャプチャ、OCR、マークアップ機能を備えたスクリーンキャプチャアプリケーション。
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 風のスクリーンショットツール。⌘C でクリップボードへ直接コピー、キャプチャ後の自動タスク、前回の範囲の再キャプチャ、スクロールキャプチャに対応。 [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - テーパー矢印、ぼかし、モザイクに対応し、完全オフラインで動作する Skitch 風のスクリーンショット注釈ツール。 [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
