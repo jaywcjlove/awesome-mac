@@ -1913,9 +1913,9 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MacPass](https://macpass.github.io/) - Cliente KeePass de código aberto para Mac OS. [![][OSS] ![][FREE]](https://github.com/mstarke/MacPass)
 * [Mactokio](https://github.com/dalirnet/mactokio) - Autenticador TOTP/HOTP nativo que importa contas por leitura de QR code pela webcam e mantém os segredos criptografados com AES-256 no dispositivo. [![][OSS]](https://github.com/dalirnet/mactokio) ![][FREE] ![][NAT]
 * [NotchOTP](https://github.com/Photon94/NotchOTP) - Autenticador TOTP nativo com painel do tamanho do notch, atalhos de teclado e armazenamento local no Keychain. ![][FREE] ![][NAT]
+* [Rowel](https://rowel.app/) - Gerenciador de senhas e segredos local-first, com passkeys, TOTP e chaves SSH em um cofre criptografado no dispositivo. [![][OSS]](https://github.com/fwdai/rowel) ![][FREE]
 * [SafeInCloud](https://safe-in-cloud.com/en/) - Gerenciamento de senhas multiplataforma, app de baixo custo! [![][APP]](https://apps.apple.com/app/safeincloud-password-manager/id883070818?platform=mac)
 * [Strongbox](https://strongboxsafe.com/) - Gerenciador de senhas compatível com o KeePass e suporte ao Password Safe. [![][OSS]](https://github.com/strongbox-password-safe/Strongbox) [![][APP]](https://apps.apple.com/us/app/strongbox/id1270075435?platform=mac)
-* [Swifty](https://getswifty.pro/) - Gerenciador de senhas gratuito, offline-first, para macOS, Windows e Linux. [![][OSS]](https://github.com/swiftyapp/swifty) ![][FREE]
 
 ### Ferramentas do Finder
 
