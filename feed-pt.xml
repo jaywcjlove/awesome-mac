@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:34:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:04:31 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Openbar</title>
+      <link>https://openbar.run</link>
+      <guid isPermaLink="false">7e5f856c5acfa575d224fdd2f937bd25d494a46e:Openbar</guid>
+      <pubDate>Mon, 07 Dec 2026 04:04:31 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: Openbar
+Description: Lista as sessões do Claude Code, do Codex e de mais 29 agentes de programação no notch, onde você aprova chamadas de ferramentas vendo o comando ou o diff completo, responde perguntas e envia respostas. Inclui um kit de ferramentas para a barra de menus.
+Website: https://openbar.run
+Open Source: https://github.com/wrr-studio/OpenBar
+Commit: Add Openbar to Menu Bar Tools (#4316)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Openbar<br/>Description: Lista as sessões do Claude Code, do Codex e de mais 29 agentes de programação no notch, onde você aprova chamadas de ferramentas vendo o comando ou o diff completo, responde perguntas e envia respostas. Inclui um kit de ferramentas para a barra de menus.<br/>Website: https://openbar.run<br/>Open Source: https://github.com/wrr-studio/OpenBar<br/>Commit: Add Openbar to Menu Bar Tools (#4316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e]]></content:encoded>
+    </item>
     <item>
       <title>Heres</title>
       <link>https://github.com/trenchrun/heres</link>
@@ -722,21 +737,6 @@ Website: https://hollowbit.dev/pause-anything/
 Commit: Add Pause Anything (#5212)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2234bb57af5f11a2d7d482f25e19ee2aaa54cc7c</description>
       <content:encoded><![CDATA[Category: Software para Jogos<br/>App: Pause Anything<br/>Description: Pause qualquer jogo com uma tecla, incluindo cutscenes e jogos do Windows rodando pelo Wine. A janela congela e o gelo se quebra quando você retoma.<br/>Website: https://hollowbit.dev/pause-anything/<br/>Commit: Add Pause Anything (#5212)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2234bb57af5f11a2d7d482f25e19ee2aaa54cc7c]]></content:encoded>
-    </item>
-    <item>
-      <title>YummyOrange</title>
-      <link>https://yummyorange.com</link>
-      <guid isPermaLink="false">d15e40cf3dffdf89c21b91c3bb66c6bac43a421c:YummyOrange</guid>
-      <pubDate>Sun, 29 Nov 2026 05:13:48 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: YummyOrange
-Description: Roda de arquivos na barra de menus: arraste arquivos, toque em Shift, Command ou Option e solte numa pétala para converter, editar o texto de PDFs, comprimir, cortar ou salvar vídeos de links do YouTube e do Instagram.
-Website: https://yummyorange.com
-Open Source: https://github.com/furqan4545/yummyorange
-Commit: Add YummyOrange to Menu Bar Tools (#5174)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: YummyOrange<br/>Description: Roda de arquivos na barra de menus: arraste arquivos, toque em Shift, Command ou Option e solte numa pétala para converter, editar o texto de PDFs, comprimir, cortar ou salvar vídeos de links do YouTube e do Instagram.<br/>Website: https://yummyorange.com<br/>Open Source: https://github.com/furqan4545/yummyorange<br/>Commit: Add YummyOrange to Menu Bar Tools (#5174)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d15e40cf3dffdf89c21b91c3bb66c6bac43a421c]]></content:encoded>
     </item>
   </channel>
 </rss>
