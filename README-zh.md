@@ -1542,6 +1542,7 @@ Awesome Mac
 * [MessAuto](https://github.com/LeeeSe/MessAuto) - 自动提取Mac平台的短信和邮箱验证码 [![][OSS]](https://github.com/LeeeSe/MessAuto) ![][FREE]
 * [Metrune](https://treafree.github.io/Metrune/) - 本地优先的专注工作台，将任务、AI 编程、GitHub 活动、设备事件、徽章和报告汇入 MacBook 刘海。 ![][FREE]
 * [MindMac](https://mindmac.app/) - 在一个客户端中使用多种 AI 模型与服务。
+* [Mokchee](https://mokchee.com/en) - 记录两周的应用与窗口标题使用情况，用你自己的 Claude 或 OpenAI API 密钥生成重复性工作与可自动化项的报告。
 * [Mos](https://mos.caldis.me/) - 让你的鼠标滚轮丝滑如触控板。[![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MacPacker](https://macpacker.app) - 归档管理工具，支持归档文件的预览和提取。[![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
 * [Magic Switch](https://magic-switch.com/) - 在多台电脑之间切换 Magic Keyboard、Mouse 和 Trackpad。
