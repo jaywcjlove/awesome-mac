@@ -1844,6 +1844,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Pake](https://pake.run/) - Turn any website into a lightweight desktop app with its own icon, window and Dock entry.
 * [Panoply](https://github.com/anzal1/panoply) - Free file tools that run on your computer: PDF, images, video and audio, OCR, ID photos, instant file search and a disk map. [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]
 * [Phosphene](https://kagerou.glass/phosphene/) - Use any video as your macOS wallpaper on the desktop and the lock screen, picked directly from System Settings. [![][OSS]](https://github.com/kageroumado/phosphene) ![][FREE]
+* [Reefglass](https://opethlike.github.io/reefglass-aquarium/) - Offline saltwater coral reef simulator and living desktop wallpaper behind your Mac icons, with 552 fish species, 108 invertebrates, growth stages, and predation warnings. [![][OSS]](https://github.com/opethlike/reefglass-aquarium) ![][FREE]
 * [MagicWall](https://github.com/davidullo/magicwall) - Set local videos as desktop wallpapers. [![][OSS]](https://github.com/davidullo/magicwall)
 * [Plash](https://sindresorhus.com/plash) - Make any website your desktop wallpaper. [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
 * [rem](https://github.com/jasonjmcghee/rem) - An open source approach to locally record and enable searching everything you view on your Mac. [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]

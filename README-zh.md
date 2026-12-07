@@ -1599,6 +1599,7 @@ Awesome Mac
 * [Ukelele](http://scripts.sil.org/ukelele) - Unicode 键盘布局编辑器。
 * [UotanToolboxNT](https://github.com/Uotan-Dev/UotanToolboxNT) - 为玩机发烧友而生的全新现代化工具箱。 [![][OSS]](https://github.com/Uotan-Dev/UotanToolboxNT) ![][FREE]
 * [Phosphene](https://kagerou.glass/phosphene/) - 使用任意视频作为 macOS 壁纸，支持桌面和锁屏，直接在“系统设置”中选择。 [![][OSS]](https://github.com/kageroumado/phosphene) ![][FREE]
+* [Reefglass](https://opethlike.github.io/reefglass-aquarium/) - 离线海水珊瑚礁模拟器，支持设为 Mac 桌面图标后的动态壁纸，内置 552 种鱼类、108 种无脊椎动物、成长阶段和捕食提示。 [![][OSS]](https://github.com/opethlike/reefglass-aquarium) ![][FREE]
 * [MagicWall](https://github.com/davidullo/magicwall) - 将本地视频设为桌面壁纸。 [![][OSS]](https://github.com/davidullo/magicwall)
 * [Verticar](https://github.com/sarogreco/Verticar) - 通过随航（Sidecar）将 iPad 用作竖屏副显示器的开源应用。 [![][OSS]](https://github.com/sarogreco/Verticar) ![][FREE] ![][NAT]
 * [Vidwall](https://apps.apple.com/app/Vidwall/6747587746?platform=mac) - 支持将 4K 视频（MP4、MOV 格式）设置为动态壁纸。 [![][OSS]](https://github.com/jaywcjlove/vidwall) ![][FREE]
