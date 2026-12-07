@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:17:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:23:59 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sysbar</title>
+      <link>https://sysbar.atanur.dev/</link>
+      <guid isPermaLink="false">18cc5e361785dd9e51515860ecf6b9ed8260789d:Sysbar</guid>
+      <pubDate>Mon, 07 Dec 2026 08:23:59 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Sysbar
+Description: 창 전환기, 실행기, 받아쓰기, 시스템 모니터 같은 일상 도구를 노치 주변에 모아 주는 오픈 소스 앱.
+Website: https://sysbar.atanur.dev/
+Open Source: https://github.com/Atanur/sysbar
+Commit: Add Sysbar to Menu Bar Tools (#5541)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Sysbar<br/>Description: 창 전환기, 실행기, 받아쓰기, 시스템 모니터 같은 일상 도구를 노치 주변에 모아 주는 오픈 소스 앱.<br/>Website: https://sysbar.atanur.dev/<br/>Open Source: https://github.com/Atanur/sysbar<br/>Commit: Add Sysbar to Menu Bar Tools (#5541)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d]]></content:encoded>
+    </item>
     <item>
       <title>Cra</title>
       <link>https://crabrowser.app/</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/Himanshu8881212/codepad
 Commit: Add CodePad to AI Tools (#5405)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/396204ff78e2a0c59fae1beb83184854879dfb13</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: CodePad<br/>Description: Xbox 또는 PlayStation 컨트롤러로 Claude Code, Codex, OpenCode, Pi를 조작하고 음성 인식을 기기에서 처리하는 오픈소스 메뉴 막대 앱.<br/>Open Source: https://github.com/Himanshu8881212/codepad<br/>Commit: Add CodePad to AI Tools (#5405)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/396204ff78e2a0c59fae1beb83184854879dfb13]]></content:encoded>
-    </item>
-    <item>
-      <title>Even</title>
-      <link>https://even.dev</link>
-      <guid isPermaLink="false">a2fca614c1278cd0f03813e57cc516b3325da4dd:Even</guid>
-      <pubDate>Thu, 03 Dec 2026 17:05:04 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: Even
-Description: Claude Code, Codex, opencode, Grok를 실제 터미널 창에서 실행하고 에이전트마다 별도의 Git worktree를 사용하며, 에이전트가 MCP로 조작하는 내장 브라우저를 갖춘 데스크톱 작업 공간.
-Website: https://even.dev
-Commit: Add Even to AI Tools (#5423)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2fca614c1278cd0f03813e57cc516b3325da4dd</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: Even<br/>Description: Claude Code, Codex, opencode, Grok를 실제 터미널 창에서 실행하고 에이전트마다 별도의 Git worktree를 사용하며, 에이전트가 MCP로 조작하는 내장 브라우저를 갖춘 데스크톱 작업 공간.<br/>Website: https://even.dev<br/>Commit: Add Even to AI Tools (#5423)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2fca614c1278cd0f03813e57cc516b3325da4dd]]></content:encoded>
     </item>
   </channel>
 </rss>
