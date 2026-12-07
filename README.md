@@ -1012,6 +1012,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Grux](https://gruxai.com) - Menu bar assistant that reads your active window and reaches local mail, calendar, notes, and files, using your own API key or a local model. [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - Open-source CLI and MCP server that lets AI agents drive any Mac app in the background at about 178 ms per action, without taking focus or moving your pointer. [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
 * [o8](https://o8.run) - Open-source desktop app that reviews coding agents' work, sends it back until it passes, and merges it. [![][OSS]](https://github.com/o8-run/o8)
+* [Ottante](https://glplabs.eu/en/ottante/) - Menu bar app that checks the work of AI coding agents like Claude Code, Codex and Grok Build (ex Cursor) at the end of each session, comparing each project with the template it came from and flagging only what changed. ![Native App][Native Icon]
 * [Rakazo](https://rakazo.com) - Open-source app for running self-hosted AI agents with their own computers, memory, and scheduled tasks. [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
 * [Rapid-MLX](https://rapidmlx.com/) - Open-source local LLM server and Mac app for Apple Silicon, with OpenAI- and Anthropic-compatible APIs. [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
 * [RecurseChat](https://recurse.chat) - Local-first AI chat app with customizable workflows.
