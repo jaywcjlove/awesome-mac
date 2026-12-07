@@ -799,6 +799,7 @@ Awesome Mac
 * [OmegaStar](https://github.com/itsfutsy/OmegaStar) - 把你已经在用的 Claude Code，连同它的浏览器、模型和登录，变成一支 AI 员工团队，每个员工有明确的目标，用对话教它，每一课都存成 skill。 [![][OSS]](https://github.com/itsfutsy/OmegaStar) ![][FREE]
 * [Openpals](https://github.com/borjasolerme/Openpals) - 开源、可自托管的聊天应用，每个联系人都是一个 AI 机器人，各有自己的记忆、技能、自动化和已连接的应用，使用你已有的 Claude Code 或 Codex 订阅运行。 [![][OSS]](https://github.com/borjasolerme/Openpals) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - 用于连接 AI 助手与 Apple 应用的 MCP 服务。
+* [Outlier](https://outlier.host/) - 在本机离线运行开源模型的 AI 聊天和编程助手。
 * [Oya Factory (Keel)](https://oyafactory.com) - 桌面软件工厂，可让编码智能体在独立的 Git 分支上工作，并集中审查改动和测试结果。 [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - 开源桌面应用，支持直接在排好版的 PDF 上画框批注，由 Claude Code、Codex、Cursor 等编程智能体在独立 Git 工作树中改稿，并以渲染后的排版级前后对比审阅合并。 [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
 * [Prevail](https://prevail.sh) - 本地优先的 AI「人生操作系统」：按生活领域运行任意模型，数据保存在本机的纯 Markdown 库中。已签名并公证。 [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
