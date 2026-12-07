@@ -608,6 +608,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [GitOS](https://gitos.angelsaikia.com/) - Cliente Git que escolhe automaticamente a conta certa do GitHub para cada repositório. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
 * [GitUp](https://gitup.co/) - Um cliente Git simples e poderoso。[![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
 * [GitX-dev](https://rowanj.github.io/gitx/) - Fork do [cliente GUI do Git para OS X de Pieter](https://github.com/pieter/gitx). Inclui barra lateral de branches/tags e várias correções. [![][OSS]](https://github.com/rowanj/gitx) ![][FREE]
+* [Heres](https://github.com/trenchrun/heres) - Cliente Git leve para trabalhar ao lado de agentes de programação com IA, com visão geral de worktrees, notas dos agentes e revisões de diffs. [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [Hub](https://hub.github.com/) - Wrapper de linha de comando para Git que faz você ficar melhor no GitHub. [![][OSS]](https://github.com/github/hub) ![][FREE]
 * [PullBull](https://github.com/rustycamper/pullbull) - Pull requests, issues e quadros de Projects do GitHub na barra de menus. [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
 * [RelaGit](https://rela.dev/) - A solução elegante para controle de versão gráfico. Criado por desenvolvedores, para desenvolvedores. [![][OSS]](https://github.com/relagit/relagit) ![][FREE]
