@@ -1691,6 +1691,7 @@ Awesome Mac
 ### 정식 사이트
 
 * [alternativeTo](http://alternativeto.net/) - 소프트웨어 대안 검색 커뮤니티.
+* [MacSoftPark](https://macsoftpark.net/) - 개발자의 공식 다운로드로만 연결하고, 설치 파일에서 읽은 지원 칩과 필요한 macOS 버전을 보여 주는 Mac 앱 카탈로그.
 * [ProductHunt](https://www.producthunt.com/topics/mac) - 새로운 최고의 Mac 앱을 발견하는 곳.
 * [Slant](https://www.slant.co) - 소프트웨어를 비교하고 커뮤니티 추천을 살펴볼 수 있는 플랫폼.
 
