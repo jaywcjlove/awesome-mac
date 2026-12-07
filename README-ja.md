@@ -1971,6 +1971,7 @@ Awesome Mac
 * [Amethyst](http://ianyh.com/amethyst/) - タイリングウィンドウマネージャー。 [![][OSS] ![][FREE]](https://github.com/ianyh/Amethyst)
 * [Assignee](https://assignee.app) - シンプルで即座に切り替えられるアプリスイッチャー。 [![][APP]](https://apps.apple.com/app/apple-store/id1491598904?pt=120234215&ct=awesome-mac&mt=8&platform=mac)
 * [AutoWindow](https://zein.nl/autowindow/) - モニター構成と Mission Control のデスクトップごとにウィンドウ配置を復元する、オープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/Carpe-Futurum/autowindow) ![][FREE]
+* [BetterTabMac](https://github.com/manuelkuhlin/bettertabmac) - 最近使ったブラウザのタブも一覧に表示する、オープンソースの Alt+Tab ウィンドウスイッチャー。 [![][OSS]](https://github.com/manuelkuhlin/bettertabmac) ![][FREE] ![][NAT]
 * [Convoker](https://github.com/varie-ai/convoker) - アプリ名を入力してエンターキーを押すだけで、そのアプリのすべてのウィンドウを呼び出せます。 [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - マルチディスプレイ環境でアプリやウィンドウを素早く切り替えるツール。
 * [Dimsum](https://github.com/nshi/dimsum) - 非アクティブなウィンドウを暗くしてフォーカス中のウィンドウを際立たせる、ミニマルなメニューバーユーティリティ。 [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
