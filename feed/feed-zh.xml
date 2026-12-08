@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:52:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:28:13 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LoopIt</title>
+      <link>https://itchworks.net/en/loopit</link>
+      <guid isPermaLink="false">9166ce65da2493561b5c0f3492558a9c340b9bad:LoopIt</guid>
+      <pubDate>Tue, 08 Dec 2026 03:28:13 GMT</pubDate>
+      <category>其它实用工具 / 效率工具</category>
+      <description>Category: 其它实用工具 / 效率工具
+App: LoopIt
+Description: 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。
+Website: https://itchworks.net/en/loopit
+Open Source: https://github.com/taeStyle/LoopIt
+Commit: Add LoopIt (#5599)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9166ce65da2493561b5c0f3492558a9c340b9bad</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: LoopIt<br/>Description: 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。<br/>Website: https://itchworks.net/en/loopit<br/>Open Source: https://github.com/taeStyle/LoopIt<br/>Commit: Add LoopIt (#5599)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9166ce65da2493561b5c0f3492558a9c340b9bad]]></content:encoded>
+    </item>
     <item>
       <title>Pax Connect</title>
       <link>https://paxproxy.org/</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/inchigor/flow-notes
 Commit: Add Flow Notes to Note-taking (#5408)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147</description>
       <content:encoded><![CDATA[Category: 阅读与写作工具 / 笔记<br/>App: Flow Notes<br/>Description: 本地优先的笔记应用，像和自己聊天一样随手记录，可选在 macOS 与 Android 之间加密同步。<br/>Website: https://inchigor.com/flow-notes/<br/>Open Source: https://github.com/inchigor/flow-notes<br/>Commit: Add Flow Notes to Note-taking (#5408)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147]]></content:encoded>
-    </item>
-    <item>
-      <title>Glim</title>
-      <link>https://github.com/glimapp/glim</link>
-      <guid isPermaLink="false">65c04b9b2658db3f5491027f73ee5beebc0f07fa:Glim</guid>
-      <pubDate>Fri, 04 Dec 2026 05:07:16 GMT</pubDate>
-      <category>阅读与写作工具 / Markdown</category>
-      <description>Category: 阅读与写作工具 / Markdown
-App: Glim
-Description: 开源多格式文件查看器，支持 Markdown 图表与公式、文档和数据预览及基础文本编辑。
-Open Source: https://github.com/glimapp/glim
-Commit: Add Glim Markdown file viewer (#3533)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa</description>
-      <content:encoded><![CDATA[Category: 阅读与写作工具 / Markdown<br/>App: Glim<br/>Description: 开源多格式文件查看器，支持 Markdown 图表与公式、文档和数据预览及基础文本编辑。<br/>Open Source: https://github.com/glimapp/glim<br/>Commit: Add Glim Markdown file viewer (#3533)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa]]></content:encoded>
     </item>
   </channel>
 </rss>
