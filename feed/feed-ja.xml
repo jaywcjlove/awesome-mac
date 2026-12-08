@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:05:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:18:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Waygate</title>
+      <link>https://github.com/blitzederich/waygate</link>
+      <guid isPermaLink="false">4cb41a901243e5354860a6cb45f8446d0335fd92:Waygate</guid>
+      <pubDate>Tue, 08 Dec 2026 05:18:57 GMT</pubDate>
+      <category>プロキシ・VPNツール</category>
+      <description>Category: プロキシ・VPNツール
+App: Waygate
+Description: Mac を LAN ゲートウェイにして、Mac の VPN を他のデバイスと共有するアプリ。デバイスごとのルーティングとキルスイッチに対応。
+Open Source: https://github.com/blitzederich/waygate
+Commit: Add Waygate to Proxy and VPN Tools (#5624)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92</description>
+      <content:encoded><![CDATA[Category: プロキシ・VPNツール<br/>App: Waygate<br/>Description: Mac を LAN ゲートウェイにして、Mac の VPN を他のデバイスと共有するアプリ。デバイスごとのルーティングとキルスイッチに対応。<br/>Open Source: https://github.com/blitzederich/waygate<br/>Commit: Add Waygate to Proxy and VPN Tools (#5624)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92]]></content:encoded>
+    </item>
     <item>
       <title>Rime</title>
       <link>https://yorben.me/rime/</link>
@@ -721,21 +735,6 @@ Open Source: https://github.com/Suryansh-Codes2209/Macget
 Commit: Add MacGet to Download Management Tools (#5410)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad270d4f879d9f87f73b687f85831e199375f850</description>
       <content:encoded><![CDATA[Category: ダウンロード管理ツール<br/>App: MacGet<br/>Description: 各ホストの接続上限を学習し、中断したダウンロードを再開し、ブラウザのダウンロードを取り込み、動画と BitTorrent にも対応するネイティブのオープンソースダウンロードマネージャー。<br/>Website: https://macget.suryansh.work/<br/>Open Source: https://github.com/Suryansh-Codes2209/Macget<br/>Commit: Add MacGet to Download Management Tools (#5410)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad270d4f879d9f87f73b687f85831e199375f850]]></content:encoded>
-    </item>
-    <item>
-      <title>Flow Notes</title>
-      <link>https://inchigor.com/flow-notes/</link>
-      <guid isPermaLink="false">fedf35115addc4b9239ba6fa9284ed6499104147:Flow Notes</guid>
-      <pubDate>Fri, 04 Dec 2026 05:19:41 GMT</pubDate>
-      <category>読み書きツール / メモ・ノート</category>
-      <description>Category: 読み書きツール / メモ・ノート
-App: Flow Notes
-Description: 自分とのチャットのように記録するローカルファーストのメモアプリ。macOSとAndroid間の暗号化同期は任意で利用できます。
-Website: https://inchigor.com/flow-notes/
-Open Source: https://github.com/inchigor/flow-notes
-Commit: Add Flow Notes to Note-taking (#5408)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Flow Notes<br/>Description: 自分とのチャットのように記録するローカルファーストのメモアプリ。macOSとAndroid間の暗号化同期は任意で利用できます。<br/>Website: https://inchigor.com/flow-notes/<br/>Open Source: https://github.com/inchigor/flow-notes<br/>Commit: Add Flow Notes to Note-taking (#5408)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147]]></content:encoded>
     </item>
   </channel>
 </rss>
