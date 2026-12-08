@@ -1926,6 +1926,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Hook for Mac](https://hookproductivity.com/) - Link related files, emails, and notes for quick navigation.
 * [Hourmint](https://hourmint.abdur.tech) - Menu bar time tracker for freelancers with a work log, timesheets and PDF invoices. [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Hungrymark](https://zhengying.github.io/hungrymark) - Bookmark files, folders, and links for quick menu bar access.
+* [Hup](https://yorben.me/hup/) - Little study buddy that climbs onto your browser when you open TikTok, Instagram or YouTube Shorts while studying, and smashes the tab shut if you stay. Also for Windows. [![][OSS]](https://github.com/Yvsleyen00941/Hup) ![][FREE]
 * [Hyperkey](https://hyperkey.app/) - Turn Caps Lock or another modifier into a Hyper key. ![][FREE]
 * [iCMD](https://icmd.app) - Global fuzzy menu search with Vim-style navigation.
 * [JUMP](https://alvaldes.github.io/jump/) - Open-source tool that labels every clickable element so you can click, scroll and search any app from the keyboard. [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
