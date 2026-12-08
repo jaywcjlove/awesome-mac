@@ -2014,6 +2014,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [NitroShare](https://nitroshare.net/) - Utilitário multiplataforma para transferência de arquivos em rede. [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - NTFS gratuito e de código aberto com leitura e escrita para Mac, sem extensão de kernel. [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](https://www.titanium-software.fr/en/onyx.html) - Utilitário de manutenção do sistema para limpeza, verificação e configurações ocultas. ![][FREE]
+* [Possum](https://possum-app.web.app/r/github) - Protetor de tela falso que cobre todas as telas e mantém o Mac acordado por baixo, para que agentes de IA, builds e downloads continuem rodando. Um PIN traz você de volta.
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - Acesso de leitura e escrita ao NTFS no macOS Sierra.
 * [stats](https://github.com/exelban/stats) - Monitor de sistema gratuito para a barra de menus. [![][OSS]](https://github.com/exelban/stats)
 * [Sensei](https://sensei.app/) - Kit de ferramentas de desempenho para monitoramento, limpeza e diagnóstico de hardware.
