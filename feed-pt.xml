@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:50:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:52:44 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Veil</title>
+      <link>https://yorben.me/veil/</link>
+      <guid isPermaLink="false">ecb8a79bfc15eaa170d399a73eef1513b08168a8:Veil</guid>
+      <pubDate>Tue, 08 Dec 2026 05:52:44 GMT</pubDate>
+      <category>Utilitários / Produtividade</category>
+      <description>Category: Utilitários / Produtividade
+App: Veil
+Description: Ferramenta de foco que congela a tela inteira, exceto os um ou dois apps em que você está trabalhando.
+Website: https://yorben.me/veil/
+Open Source: https://github.com/Yvsleyen00941/Veil
+Commit: Add Veil to the Portuguese README (#5619)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ecb8a79bfc15eaa170d399a73eef1513b08168a8</description>
+      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: Veil<br/>Description: Ferramenta de foco que congela a tela inteira, exceto os um ou dois apps em que você está trabalhando.<br/>Website: https://yorben.me/veil/<br/>Open Source: https://github.com/Yvsleyen00941/Veil<br/>Commit: Add Veil to the Portuguese README (#5619)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ecb8a79bfc15eaa170d399a73eef1513b08168a8]]></content:encoded>
+    </item>
     <item>
       <title>Needle</title>
       <link>https://yorben.me/needle/</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/Enzoo404/gravitybox
 Commit: Add GravityBox to Menu Bar Tools (#5282)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: GravityBox<br/>Description: Painel nativo em Swift na barra de menus e console para Google Antigravity, com monitoramento de cotas 5h/semanais, HUD de telemetria em tempo real, análise de custos de API, troca segura de contas e proxy HTTP.<br/>Open Source: https://github.com/Enzoo404/gravitybox<br/>Commit: Add GravityBox to Menu Bar Tools (#5282)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/afd9459b91283946376e7eb76f57f4438058a313]]></content:encoded>
-    </item>
-    <item>
-      <title>ClickSound</title>
-      <link>https://github.com/bananapie228/click-sound</link>
-      <guid isPermaLink="false">1aeffe15d6d20955382c6293bf94720cbbf3265e:ClickSound</guid>
-      <pubDate>Tue, 01 Dec 2026 03:07:50 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: ClickSound
-Description: Toca gravações reais de switches de teclado mecânico enquanto você digita, com silêncio por app e silêncio automático durante chamadas.
-Open Source: https://github.com/bananapie228/click-sound
-Commit: Add ClickSound to Menu Bar Tools (#5281)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: ClickSound<br/>Description: Toca gravações reais de switches de teclado mecânico enquanto você digita, com silêncio por app e silêncio automático durante chamadas.<br/>Open Source: https://github.com/bananapie228/click-sound<br/>Commit: Add ClickSound to Menu Bar Tools (#5281)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e]]></content:encoded>
     </item>
   </channel>
 </rss>
