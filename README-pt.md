@@ -352,6 +352,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - Leitor RSVP de código aberto para EPUB, PDF e artigos da web, com visualização de texto completo. [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - Leitor de e-books de código aberto com interface limpa e recursos de leitura poderosos. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - Leitor de e-books com IA, busca semântica, chat e gerenciamento de anotações. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
+* [Rime](https://yorben.me/rime/) - Leitor de PDF para estudar em que só a página fica à vista: todo o resto congela sob uma camada de gelo fosco. [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
 * [Scribus](https://www.scribus.net/) - Software profissional de diagramação e publicação. [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - Editor de ebooks EPUB multiplataforma. [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - Leitor de e-books para os formatos PDF, CBZ e CBR, com busca por Texto ao Vivo. [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
