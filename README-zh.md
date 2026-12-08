@@ -782,6 +782,7 @@ Awesome Mac
 * [LingShu](https://royzhao1991.github.io/LingShu/) - 开源、主脑可替换的 macOS Agent，可交付经验证的代码、文档、幻灯片和电脑操作。 [![][OSS]](https://github.com/RoyZhao1991/LingShu) ![][FREE]
 * [LokalBot](https://www.lokalbot.com/) - 面向 macOS 的端侧会议笔记、听写、行内自动补全和可搜索工作记忆工具。 [![][OSS]](https://github.com/stevyhacker/lokalbot) ![][FREE]
 * [Loadout](https://loadout.migsilva.dev) - 查看并管理编码助手加载的内容——Claude Code 的 skills、子代理、斜杠命令、插件和 MCP 服务器，并显示真实使用次数。 [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
+* [LUCI](https://luci.memories.ai) - 面向 Apple Silicon Mac 的本地优先桌面屏幕记忆与无机器人会议纪要应用，原生支持 Ollama、Foundry Local 和 LM Studio 本地模型，并可向 Claude Code、Cursor、Codex 等 AI Agent 开放记忆接口。
 * [Lumilo](https://github.com/kotuke/lumilo) - 开源菜单栏应用，运行 Splash 或 llama.cpp 服务器，显示内存与生成速度，并从 Hugging Face 下载模型。 [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
 * [Maestro](https://runmaestro.ai) - 采用规格驱动工作流的多 AI 编码代理协作工具。 [![][OSS]](https://github.com/pedramamini/Maestro)
 * [o8](https://o8.run) - 开源桌面应用，用于审查编码代理的工作，将未通过的改动退回修改，通过后合并。 [![][OSS]](https://github.com/o8-run/o8)
