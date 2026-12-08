@@ -611,6 +611,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [GitHub Desktop](https://desktop.github.com/) - O GUI oficial do GitHub. [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
 * [GitKraken](https://www.gitkraken.com/) - O cliente Git com GUI mais popular para Windows, Mac e Linux.
 * [GitOS](https://gitos.angelsaikia.com/) - Cliente Git que escolhe automaticamente a conta certa do GitHub para cada repositório. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
+* [GitPico](https://github.com/WillSuo-Github/GitPico) - Cliente Git nativo em SwiftUI para macOS com staging por bloco/linha, rebase interativo, worktrees e recuperação local. ![][FREE] ![][NAT]
 * [GitUp](https://gitup.co/) - Um cliente Git simples e poderoso。[![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
 * [GitX-dev](https://rowanj.github.io/gitx/) - Fork do [cliente GUI do Git para OS X de Pieter](https://github.com/pieter/gitx). Inclui barra lateral de branches/tags e várias correções. [![][OSS]](https://github.com/rowanj/gitx) ![][FREE]
 * [Heres](https://github.com/trenchrun/heres) - Cliente Git leve para trabalhar ao lado de agentes de programação com IA, com visão geral de worktrees, notas dos agentes e revisões de diffs. [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
