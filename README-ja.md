@@ -1517,6 +1517,7 @@ Awesome Mac
 * [unbraid](https://unbraid.app) - アプリごとの VPN クライアント。アプリごとに出口を選んだり VPN を通さないようにしたりでき、その間も Tailscale は接続したままです。 [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
 * [Vafa](https://github.com/k33ssa/vafa) - 許可された出口国の VPN が接続されるまで、選んだアプリを凍結して通信を遮断するオープンソースの VPN キルスイッチ。 [![][OSS]](https://github.com/k33ssa/vafa) ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - 特定のドメインやサービスの通信をVPN経由から除外できるメニューバーツール。 [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
+* [Waygate](https://github.com/blitzederich/waygate) - Mac を LAN ゲートウェイにして、Mac の VPN を他のデバイスと共有するアプリ。デバイスごとのルーティングとキルスイッチに対応。 [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - 広告ブロックとサーバー切り替えに対応したVPN/プロキシサービス。 ![][FREE]
 * [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - プロバイダーがDPIでYouTubeやDiscordを制限している場合に、zapret2エンジンでVPNなしにアクセスを回復するメニューバーアプリ。 [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 * [Tailscale](https://tailscale.com/) - デバイス、サービス、ユーザーを安全につなぐメッシュVPN。 ![][FREE]
