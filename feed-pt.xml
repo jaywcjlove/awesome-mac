@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:18:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:50:34 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Needle</title>
+      <link>https://yorben.me/needle/</link>
+      <guid isPermaLink="false">f4cf042645b15367614c1e426b9c519817f4ffeb:Needle</guid>
+      <pubDate>Tue, 08 Dec 2026 05:50:34 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo</category>
+      <description>Category: Ferramentas de Áudio e Vídeo
+App: Needle
+Description: Mostra o que está tocando no canto vazio ao lado do Dock: a capa e o título na cor da capa. Funciona com Música, Spotify e qualquer app em Reproduzindo Agora.
+Website: https://yorben.me/needle/
+Open Source: https://github.com/Yvsleyen00941/Needle
+Commit: Add Needle (#5618)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Needle<br/>Description: Mostra o que está tocando no canto vazio ao lado do Dock: a capa e o título na cor da capa. Funciona com Música, Spotify e qualquer app em Reproduzindo Agora.<br/>Website: https://yorben.me/needle/<br/>Open Source: https://github.com/Yvsleyen00941/Needle<br/>Commit: Add Needle (#5618)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb]]></content:encoded>
+    </item>
     <item>
       <title>Waygate</title>
       <link>https://github.com/blitzederich/waygate</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/bananapie228/click-sound
 Commit: Add ClickSound to Menu Bar Tools (#5281)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: ClickSound<br/>Description: Toca gravações reais de switches de teclado mecânico enquanto você digita, com silêncio por app e silêncio automático durante chamadas.<br/>Open Source: https://github.com/bananapie228/click-sound<br/>Commit: Add ClickSound to Menu Bar Tools (#5281)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1aeffe15d6d20955382c6293bf94720cbbf3265e]]></content:encoded>
-    </item>
-    <item>
-      <title>SwarmHub</title>
-      <link>https://swarmhub.org</link>
-      <guid isPermaLink="false">939a1ab4c1d6dee9ad247c40f0ce25bc103b9349:SwarmHub</guid>
-      <pubDate>Tue, 01 Dec 2026 02:59:07 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: SwarmHub
-Description: App nativo de código aberto que executa Claude Code, Codex, Gemini CLI (beta) e OpenCode como bots de chat persistentes no seu Mac ou em um servidor SSH.
-Website: https://swarmhub.org
-Open Source: https://github.com/conrader/swarmhub
-Commit: Add SwarmHub to AI Tools (#5279)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: SwarmHub<br/>Description: App nativo de código aberto que executa Claude Code, Codex, Gemini CLI (beta) e OpenCode como bots de chat persistentes no seu Mac ou em um servidor SSH.<br/>Website: https://swarmhub.org<br/>Open Source: https://github.com/conrader/swarmhub<br/>Commit: Add SwarmHub to AI Tools (#5279)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349]]></content:encoded>
     </item>
   </channel>
 </rss>
