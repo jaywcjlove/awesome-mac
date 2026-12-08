@@ -1056,6 +1056,7 @@ Awesome Mac
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - 在菜单栏中为全部系统音频应用 JamesDSP 音效，包括均衡器、AutoEQ、卷积器、交叉馈送和 ViPER-DDC。 [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
 * [Local Transcriber](https://transcriber.teconomix.net) - 在菜单栏中录制通话和会议，并使用 Whisper 在设备上完成转写，支持说话人识别、通话检测以及在任意应用中听写。 [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
 * [Logic Pro X](https://www.apple.com.cn/logic-pro/) - 用于音乐创作和音频制作的专业数字音频工作站。 [![][APP]](https://apps.apple.com/cn/app/logic-pro-x/id634148309?l=zh&platform=mac)
+* [Meeting Me](https://github.com/Zonghang-FU/Meeting-Me) - 免费开源的原生 Swift Mac 会议助手，支持 Apple Silicon MLX 与 Apple Speech 本地转录、实时双语字幕、结合上下文的 AI 问答、macOS 钥匙串密钥管理与窗口保护。 [![][OSS]](https://github.com/Zonghang-FU/Meeting-Me) ![][FREE] ![][NAT]
 * [Memozia](https://github.com/oceanix-pr/Memozia) - 开源会议录音与纪要工具，支持本地转写、说话人标注、总结和可编辑待办。 [![][OSS]](https://github.com/oceanix-pr/Memozia) ![][FREE]
 * [mm2t](https://mm2t.yuzen.dev/) - 会议录音工具，将数据保存在本地并在设备上识别说话人，使用你选择的服务生成转写和摘要。 [![][OSS]](https://github.com/yuzen9622/mm2t) ![][FREE]
 * [PitchTap](https://github.com/gkudva96/pitchtap) - 开源菜单栏应用，可实时升降任意应用音频的音调，且不改变播放速度。 [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
