@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:49:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:23:06 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Notch Studio</title>
+      <link>https://dark-shaun.github.io/NotchStudio/</link>
+      <guid isPermaLink="false">7a7d7cc1d92db2d3c956051f43e52191662305af:Notch Studio</guid>
+      <pubDate>Tue, 08 Dec 2026 16:23:06 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Notch Studio
+Description: 집중 타이머, 지금 재생 중, 다음 회의, 글자 수 목표 같은 위젯을 끌어다 놓아 나만의 노치 아일랜드를 디자인하고 실제 노치에 띄우는 오픈 소스 편집기.
+Website: https://dark-shaun.github.io/NotchStudio/
+Open Source: https://github.com/Dark-Shaun/NotchStudio
+Commit: Add Notch Studio to Menu Bar Tools (#5643)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a7d7cc1d92db2d3c956051f43e52191662305af</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Notch Studio<br/>Description: 집중 타이머, 지금 재생 중, 다음 회의, 글자 수 목표 같은 위젯을 끌어다 놓아 나만의 노치 아일랜드를 디자인하고 실제 노치에 띄우는 오픈 소스 편집기.<br/>Website: https://dark-shaun.github.io/NotchStudio/<br/>Open Source: https://github.com/Dark-Shaun/NotchStudio<br/>Commit: Add Notch Studio to Menu Bar Tools (#5643)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a7d7cc1d92db2d3c956051f43e52191662305af]]></content:encoded>
+    </item>
     <item>
       <title>Dranslate</title>
       <link>https://itchworks.net/dranslate</link>
@@ -720,21 +735,6 @@ Open Source: https://github.com/nonml/LuxCurve
 Commit: Add LuxCurve to Quality of Life Improvements (#5455)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: LuxCurve<br/>Description: 내장 디스플레이의 자동 밝기 조절을 사용자 취향에 맞게 보정한 밝기 및 색온도 곡선으로 대체하는 오픈 소스 메뉴 막대 앱.<br/>Open Source: https://github.com/nonml/LuxCurve<br/>Commit: Add LuxCurve to Quality of Life Improvements (#5455)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512]]></content:encoded>
-    </item>
-    <item>
-      <title>AMR</title>
-      <link>https://amraudio.app</link>
-      <guid isPermaLink="false">9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4:AMR</guid>
-      <pubDate>Fri, 04 Dec 2026 11:33:53 GMT</pubDate>
-      <category>AI 도구 / 오디오</category>
-      <description>Category: AI 도구 / 오디오
-App: AMR
-Description: 자동 비트퍼펙트 DAC 샘플레이트 전환, 64비트 DSD256/PCM DSP, 룸 Auto-PEQ 보정 및 스마트폰·태블릿 원격 제어를 지원하는 Apple Music용 메뉴 막대 오디오 서버.
-Website: https://amraudio.app
-Open Source: https://github.com/1orgar/amr
-Commit: Add AMR to Audio and Video Tools (#5449)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4</description>
-      <content:encoded><![CDATA[Category: AI 도구 / 오디오<br/>App: AMR<br/>Description: 자동 비트퍼펙트 DAC 샘플레이트 전환, 64비트 DSD256/PCM DSP, 룸 Auto-PEQ 보정 및 스마트폰·태블릿 원격 제어를 지원하는 Apple Music용 메뉴 막대 오디오 서버.<br/>Website: https://amraudio.app<br/>Open Source: https://github.com/1orgar/amr<br/>Commit: Add AMR to Audio and Video Tools (#5449)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4]]></content:encoded>
     </item>
   </channel>
 </rss>
