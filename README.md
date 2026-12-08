@@ -2155,6 +2155,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [macUSB](https://github.com/Kruszoneq/macUSB) - A bootable macOS / OS X installer creator for Apple Silicon Macs. [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [MagicQuit](https://magicquit.com/) - Automatically quit inactive apps to reduce clutter and free resources. [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
 * [Matcha](https://github.com/jakeantelis/Matcha) - Keep your Mac awake with a visual timer, a floating badge, and detection of AI coding agents. [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
+* [MiddleClick](https://github.com/artginzburg/MiddleClick) - Menu bar app that turns a three-finger click or tap on the trackpad and Magic Mouse into a middle click. [![][OSS]](https://github.com/artginzburg/MiddleClick) ![][FREE]
 * [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - Three-finger trackpad gestures for middle-click and middle-drag on macOS. [![][OSS]](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) ![][FREE]
 * [Monny](https://monny.moduix.dev) - Open-source menu bar system monitor with process lookup and a battery charge limit. [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
 * [Mounty](https://mounty.app) - Tiny tool to re-mount write-protected NTFS volumes under Mac OS X 10.9+ in read-write mode. ![][FREE]

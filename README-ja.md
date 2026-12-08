@@ -2132,6 +2132,7 @@ Awesome Mac
 * [macUSB](https://github.com/Kruszoneq/macUSB) - Apple Silicon Mac用の起動可能なmacOS/OS Xインストーラー作成ツール。 [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [MagicQuit](https://magicquit.com/) - 非アクティブなアプリを自動終了してリソースを整理するツール。 [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
 * [Matcha](https://github.com/jakeantelis/Matcha) - 視覚的なタイマーとフローティングバッジを備え、実行中の AI コーディングエージェントを検出して Mac をスリープさせないツール。 [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
+* [MiddleClick](https://github.com/artginzburg/MiddleClick) - トラックパッドとMagic Mouseの3本指クリックまたはタップを中クリックに変えるメニューバーアプリ。 [![][OSS]](https://github.com/artginzburg/MiddleClick) ![][FREE]
 * [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - macOSでの中クリックと中ドラッグのための3本指トラックパッドジェスチャー。 [![][OSS]](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) ![][FREE]
 * [Monity](http://www.monityapp.com/) - OS X用のシステム監視ウィジェット。
 * [Monny](https://monny.moduix.dev) - プロセス検索とバッテリー充電上限の設定に対応したオープンソースのメニューバー型システムモニター。 [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
