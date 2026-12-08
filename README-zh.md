@@ -1716,6 +1716,7 @@ Awesome Mac
 * [Deskbridge](https://getdeskbridge.com) - 菜单栏应用，通过 USB 或 Wi-Fi 在 Mac 窗口中打开三星 Galaxy 手机的 DeX 桌面，并支持手机应用独立窗口、来电横幅和通知。
 * [Dimble](https://dimble.fif7y.com) - 为 macOS 27 全新菜单栏打造的菜单栏管理工具，隐藏不需要的图标，需要时再显示。 [![][OSS]](https://github.com/fif7y/dimble) ![][FREE] ![][NAT]
 * [DisplayLatch](https://hitesh-sisara.github.io/DisplayLatch/) - 让外接显示器在睡眠和重启后保持连接，并提供 DDC 亮度调节、分辨率切换和无需拔线即可断开显示器的功能。 [![][OSS]](https://github.com/Hitesh-Sisara/DisplayLatch) ![][FREE] ![][NAT]
+* [Drop Down](https://getdropdown.app) - 把菜单栏图标收进一个箭头下的小面板，面板可放在刘海或屏幕边缘，并提供菜单栏小组件。
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - 改变 macOS 菜单栏的颜色和形状：实时取色、渐变、音乐可视化和按应用配置。
 * [DynamicHorizon](https://dynamichorizon.app) - 为刘海区域加入媒体控制、通知和系统状态。
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - 以 MacBook 刘海为中心的控制中心，包含系统指标、媒体控制、快速笔记、屏幕录制和任务配置。 [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]

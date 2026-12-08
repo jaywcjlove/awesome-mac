@@ -1526,6 +1526,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dimble](https://dimble.fif7y.com) - Gerenciador da barra de menus criado para a barra de menus reconstruída do macOS 27. Oculta os ícones que você não precisa até precisar. [![][OSS]](https://github.com/fif7y/dimble) ![][FREE] ![][NAT]
 * [DisplayLatch](https://hitesh-sisara.github.io/DisplayLatch/) - Mantém monitores externos conectados após o repouso e o reinício, com controles de brilho via DDC, resolução e desconexão sem desplugar o cabo. [![][OSS]](https://github.com/Hitesh-Sisara/DisplayLatch) ![][FREE] ![][NAT]
 * [Dozer](https://github.com/Mortennn/Dozer) - Oculte itens da barra de menus do macOS. [![][OSS] ![][FREE]](https://github.com/Mortennn/Dozer)
+* [Drop Down](https://getdropdown.app) - Oculta ícones da barra de menus em um pequeno painel sob uma seta, no entalhe ou em uma borda da tela, com widgets para a barra de menus.
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - Altera a cor e o formato da barra de menus do macOS com cores ao vivo correspondentes à tela, gradientes, um visualizador de música e perfis por app.
 * [DynamicHorizon](https://dynamichorizon.app) - Adiciona controles de mídia, notificações e indicadores do sistema à área do notch.
 * [Repose](https://github.com/fikrikarim/repose) - Cronômetro de pausas na barra de menus que escurece a tela e pausa durante chamadas. [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
