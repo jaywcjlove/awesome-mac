@@ -333,6 +333,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Drifting](https://drifting.cc/) - Aplicativo de escrita de romances de código aberto e local-first, com capítulos, esboço, personagens e tramas, além de um agente de IA que pode ler e editar todo o projeto. [![][OSS]](https://github.com/chihumyum/Drifting) ![][FREE]
 * [Meboki](https://meboki.com) - Corretor gramatical de código aberto que executa um modelo local no seu Mac e corrige textos em qualquer aplicativo. [![][OSS]](https://github.com/mebokihq/meboki) ![][NAT]
 * [Iris](https://iris.imabhishek.fyi/) - Corretor gramatical e reescritor de tom de IA local, gratuito e 100% offline para Apple Silicon (MLX), que funciona em qualquer aplicativo via atalho sem envio para a nuvem. [![][OSS]](https://github.com/imaxisXD/iris) ![][FREE]
+* [Refine](https://refine.sh) - Assistente de escrita com IA offline que oferece verificação gramatical, preenchimento automático, reescrita e tradução nos seus aplicativos, com um modelo local.
 * [Retrotype](https://retrotype.ink/) - Um aplicativo de escrita divertido e minimalista que lembra uma máquina de escrever de verdade. ![][FREE]
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - Reescreve textos, corrige a gramática e edita arquivos Word, LaTeX e PDF. ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - Editor de texto simples de código aberto para escrever romances, com sintaxe mínima semelhante ao Markdown. [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![][FREE]
