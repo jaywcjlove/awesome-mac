@@ -167,6 +167,7 @@ Awesome Command Line Apps
 * [dark-mode](https://github.com/sindresorhus/dark-mode) - コマンドラインからダークモードを制御。 ![][OSS] ![][FREE]
 * [eureka](https://github.com/simeg/eureka) - ターミナルを離れることなくアイデアを入力・保存するCLIツール。 ![][OSS] ![][FREE]
 * [Fish](https://fishshell.com/) - zshに似たスマートでユーザーフレンドリーなシェル。 [![][AL]](https://github.com/fisherman/awesome-fish-shell#readme)
+* [folder-atlas](https://github.com/siftmac/mac-folder-atlas) - Mac のフォルダが削除しても安全か、削除後に再生成されるか、どう片付けるかを教えてくれるツール。 [![][OSS]](https://github.com/siftmac/mac-folder-atlas) ![][FREE]
 * [fselect](https://github.com/jhspetersson/fselect) - SQLライクなクエリでファイルを検索。 [![][OSS]](https://github.com/jhspetersson/fselect)
 * [GitHub CLI](https://github.com/cli/cli) - ghはコマンドライン上のGitHub。プルリクエスト、イシュー、その他のGitHubの概念を、gitやコードの作業をしているターミナルに持ち込む。 ![][OSS] ![][FREE]
 * [Glances](https://github.com/nicolargo/glances) - クロスプラットフォームのcursesベースシステム監視ツール。 [![][OSS] ![][FREE]](https://github.com/nicolargo/glances)

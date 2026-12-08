@@ -166,6 +166,7 @@ A curated list of useful command line apps
 * [dark-mode](https://github.com/sindresorhus/dark-mode) - Control dark mode from the command-line. ![][OSS] ![][FREE]
 * [eureka](https://github.com/simeg/eureka) - CLI tool to input and store your ideas without leaving the terminal. ![][OSS] ![][FREE]
 * [Fish](https://fishshell.com/) - Smart and user-friendly shell, which is similar with zsh. [![][AL]](https://github.com/fisherman/awesome-fish-shell#readme)
+* [folder-atlas](https://github.com/siftmac/mac-folder-atlas) - Tells you whether a Mac folder is safe to delete, whether it comes back and how to clear it. [![][OSS]](https://github.com/siftmac/mac-folder-atlas) ![][FREE]
 * [fselect](https://github.com/jhspetersson/fselect) - Find files with SQL-like queries. [![][OSS]](https://github.com/jhspetersson/fselect)
 * [GitHub CLI](https://github.com/cli/cli) - gh is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. ![][OSS] ![][FREE]
 * [Glances](https://github.com/nicolargo/glances) - Glances is a cross-platform curses-based system monitoring tool. [![][OSS] ![][FREE]](https://github.com/nicolargo/glances)
