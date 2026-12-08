@@ -1822,6 +1822,7 @@ Awesome Mac
 * [CurrentKey](https://currentkey.com) - 为空间添加自定义名称和图标，并统计各应用使用时长。 [![][APP]](https://apps.apple.com/cn/app/currentkey/id1456226992?mt=12)
 * [Desktop Control](https://desktopctl.com/) - 面向 AI 代理的本地桌面控制 CLI，可通过屏幕、鼠标和键盘操作任意应用。 [![][OSS]](https://github.com/yaroshevych/desktopctl) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - 开源的链接选择器，打开链接时可选择使用哪个浏览器、浏览器配置文件或 Zen 空间。 [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
+* [LinkSet](https://apps.apple.com/cn/app/id6757075244?platform=mac) - 收藏链接、一秒打开：iPhone、iPad 与 Mac 通用的链接管理器，分享扩展一键存，AI 自动分类，下次一点即开，基础功能免费、可选 Premium 升级。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/id6757075244?platform=mac) ![][NAT]
 * [LinkUnbound](https://www.linkunbound.app/) - 开源的浏览器选择器，打开链接时可选择使用哪个浏览器或浏览器配置文件，并可按网站或来源应用设置规则。 [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Timing](https://timingapp.com/) - 自动记录时间并提供效率分析与工时统计。
 * [Textream](https://textream.fka.dev) - 免费提词器，具有实时单词跟踪和语音激活滚动功能。[![][OSS]](https://github.com/f/textream) ![][FREE]
