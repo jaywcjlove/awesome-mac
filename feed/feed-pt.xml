@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:05:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:18:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Waygate</title>
+      <link>https://github.com/blitzederich/waygate</link>
+      <guid isPermaLink="false">4cb41a901243e5354860a6cb45f8446d0335fd92:Waygate</guid>
+      <pubDate>Tue, 08 Dec 2026 05:18:57 GMT</pubDate>
+      <category>Ferramentas de Proxy e VPN</category>
+      <description>Category: Ferramentas de Proxy e VPN
+App: Waygate
+Description: Transforma o Mac em um gateway de rede local que compartilha sua VPN com outros dispositivos, com roteamento por dispositivo e kill switch.
+Open Source: https://github.com/blitzederich/waygate
+Commit: Add Waygate to Proxy and VPN Tools (#5624)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Proxy e VPN<br/>App: Waygate<br/>Description: Transforma o Mac em um gateway de rede local que compartilha sua VPN com outros dispositivos, com roteamento por dispositivo e kill switch.<br/>Open Source: https://github.com/blitzederich/waygate<br/>Commit: Add Waygate to Proxy and VPN Tools (#5624)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92]]></content:encoded>
+    </item>
     <item>
       <title>Rime</title>
       <link>https://yorben.me/rime/</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/conrader/swarmhub
 Commit: Add SwarmHub to AI Tools (#5279)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: SwarmHub<br/>Description: App nativo de código aberto que executa Claude Code, Codex, Gemini CLI (beta) e OpenCode como bots de chat persistentes no seu Mac ou em um servidor SSH.<br/>Website: https://swarmhub.org<br/>Open Source: https://github.com/conrader/swarmhub<br/>Commit: Add SwarmHub to AI Tools (#5279)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/939a1ab4c1d6dee9ad247c40f0ce25bc103b9349]]></content:encoded>
-    </item>
-    <item>
-      <title>Clipshaper</title>
-      <link>https://hollowbit.dev/clipshaper/</link>
-      <guid isPermaLink="false">08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd:Clipshaper</guid>
-      <pubDate>Tue, 01 Dec 2026 02:45:57 GMT</pubDate>
-      <category>Ferramentas de Áudio e Vídeo</category>
-      <description>Category: Ferramentas de Áudio e Vídeo
-App: Clipshaper
-Description: Criador de clipes gratuito e offline que transforma vídeos longos em clipes verticais curtos com legendas e sem marca-d’água.
-Website: https://hollowbit.dev/clipshaper/
-Open Source: https://github.com/hollowbit-dev/clipshaper
-Commit: Add Clipshaper (#5232)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Clipshaper<br/>Description: Criador de clipes gratuito e offline que transforma vídeos longos em clipes verticais curtos com legendas e sem marca-d’água.<br/>Website: https://hollowbit.dev/clipshaper/<br/>Open Source: https://github.com/hollowbit-dev/clipshaper<br/>Commit: Add Clipshaper (#5232)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/08eb0f8b9bdfcfca5267f4345cc69fa4eaa918dd]]></content:encoded>
     </item>
   </channel>
 </rss>
