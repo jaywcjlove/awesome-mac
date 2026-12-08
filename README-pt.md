@@ -1427,6 +1427,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tunnelbear](https://www.tunnelbear.com) - Serviço de VPN simples para navegação segura e troca de localização. ![][FREE]
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - Interface gráfica gratuita e de código aberto para OpenVPN no OS X. ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - App na barra de menus para direcionar domínios e serviços específicos para fora da sua VPN. [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
+* [Waygate](https://github.com/blitzederich/waygate) - Transforma o Mac em um gateway de rede local que compartilha sua VPN com outros dispositivos, com roteamento por dispositivo e kill switch. [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - Serviço de VPN e proxy com bloqueio de anúncios e troca flexível de servidores. ![][FREE]
 * [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - App na barra de menus que restaura o YouTube e o Discord quando o provedor os filtra com DPI, usando o motor zapret2 sem VPN. [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 * [Tailscale](https://tailscale.com/) - VPN em malha para conectar dispositivos, serviços e usuários com segurança. ![][FREE]
