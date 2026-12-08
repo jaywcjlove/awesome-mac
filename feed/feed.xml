@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:40:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:49:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Dranslate</title>
+      <link>https://itchworks.net/en/dranslate</link>
+      <guid isPermaLink="false">7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f:Dranslate</guid>
+      <pubDate>Tue, 08 Dec 2026 15:49:55 GMT</pubDate>
+      <category>Translation Tools</category>
+      <description>Category: Translation Tools
+App: Dranslate
+Description: Menu bar translator that shows the translation of selected text in a small window right next to it, using Apple Translation or, optionally, Gemini.
+Website: https://itchworks.net/en/dranslate
+Open Source: https://github.com/taeStyle/Dranslate
+Commit: Add Dranslate (#5596)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f</description>
+      <content:encoded><![CDATA[Category: Translation Tools<br/>App: Dranslate<br/>Description: Menu bar translator that shows the translation of selected text in a small window right next to it, using Apple Translation or, optionally, Gemini.<br/>Website: https://itchworks.net/en/dranslate<br/>Open Source: https://github.com/taeStyle/Dranslate<br/>Commit: Add Dranslate (#5596)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f]]></content:encoded>
+    </item>
     <item>
       <title>Sseuksak</title>
       <link>https://itchworks.net/en/sseuksak</link>
@@ -720,21 +735,6 @@ Website: https://dragonkingio.github.io/cadenza-site/
 Commit: Add Cadenza to Voice-to-Text (#5461)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd</description>
       <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: Cadenza<br/>Description: Free open-source voice input for macOS: hold a hotkey, speak, and text is typed at your cursor, transcribed on-device with local speech models and no account or telemetry. [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)<br/>Website: https://dragonkingio.github.io/cadenza-site/<br/>Commit: Add Cadenza to Voice-to-Text (#5461)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd]]></content:encoded>
-    </item>
-    <item>
-      <title>FastRevers</title>
-      <link>https://fastrevers.com</link>
-      <guid isPermaLink="false">2b61b570ac928f9ca3e1a213cee2771f0a81a275:FastRevers</guid>
-      <pubDate>Sat, 05 Dec 2026 02:51:51 GMT</pubDate>
-      <category>Input Methods</category>
-      <description>Category: Input Methods
-App: FastRevers
-Description: Russian/English keyboard layout switcher that retypes a word typed in the wrong layout and switches the layout.
-Website: https://fastrevers.com
-Open Source: https://github.com/U-Said/FastRevers
-Commit: Add FastRevers to Input Methods (#5459)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275</description>
-      <content:encoded><![CDATA[Category: Input Methods<br/>App: FastRevers<br/>Description: Russian/English keyboard layout switcher that retypes a word typed in the wrong layout and switches the layout.<br/>Website: https://fastrevers.com<br/>Open Source: https://github.com/U-Said/FastRevers<br/>Commit: Add FastRevers to Input Methods (#5459)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275]]></content:encoded>
     </item>
   </channel>
 </rss>

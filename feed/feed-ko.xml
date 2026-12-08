@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:40:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:49:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Dranslate</title>
+      <link>https://itchworks.net/dranslate</link>
+      <guid isPermaLink="false">7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f:Dranslate</guid>
+      <pubDate>Tue, 08 Dec 2026 15:49:55 GMT</pubDate>
+      <category>번역 도구</category>
+      <description>Category: 번역 도구
+App: Dranslate
+Description: 선택한 글의 번역을 바로 옆 작은 창에 보여 주는 메뉴 바 번역 도구로, Apple 번역을 쓰고 Gemini는 선택해서 사용.
+Website: https://itchworks.net/dranslate
+Open Source: https://github.com/taeStyle/Dranslate
+Commit: Add Dranslate (#5596)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f</description>
+      <content:encoded><![CDATA[Category: 번역 도구<br/>App: Dranslate<br/>Description: 선택한 글의 번역을 바로 옆 작은 창에 보여 주는 메뉴 바 번역 도구로, Apple 번역을 쓰고 Gemini는 선택해서 사용.<br/>Website: https://itchworks.net/dranslate<br/>Open Source: https://github.com/taeStyle/Dranslate<br/>Commit: Add Dranslate (#5596)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f]]></content:encoded>
+    </item>
     <item>
       <title>Sseuksak</title>
       <link>https://itchworks.net/sseuksak</link>
@@ -720,21 +735,6 @@ Open Source: https://github.com/1orgar/amr
 Commit: Add AMR to Audio and Video Tools (#5449)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4</description>
       <content:encoded><![CDATA[Category: AI 도구 / 오디오<br/>App: AMR<br/>Description: 자동 비트퍼펙트 DAC 샘플레이트 전환, 64비트 DSD256/PCM DSP, 룸 Auto-PEQ 보정 및 스마트폰·태블릿 원격 제어를 지원하는 Apple Music용 메뉴 막대 오디오 서버.<br/>Website: https://amraudio.app<br/>Open Source: https://github.com/1orgar/amr<br/>Commit: Add AMR to Audio and Video Tools (#5449)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4]]></content:encoded>
-    </item>
-    <item>
-      <title>dotPen</title>
-      <link>https://dotpen.app</link>
-      <guid isPermaLink="false">4a5c6893af7353085b7f0ba1cad098942eb3b0f0:dotPen</guid>
-      <pubDate>Fri, 04 Dec 2026 11:09:00 GMT</pubDate>
-      <category>읽기 및 쓰기 도구 / 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
-      <description>Category: 읽기 및 쓰기 도구 / 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
-App: dotPen
-Description: 코딩 에이전트가 쓰는 계획서와 명세서를 위한 마크다운 리더. 마지막으로 읽은 뒤 바뀐 부분을 표시.
-Website: https://dotpen.app
-Open Source: https://github.com/dotbrainhq/dotpen
-Commit: Add dotPen to Markdown Tools (#5398)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4a5c6893af7353085b7f0ba1cad098942eb3b0f0</description>
-      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: dotPen<br/>Description: 코딩 에이전트가 쓰는 계획서와 명세서를 위한 마크다운 리더. 마지막으로 읽은 뒤 바뀐 부분을 표시.<br/>Website: https://dotpen.app<br/>Open Source: https://github.com/dotbrainhq/dotpen<br/>Commit: Add dotPen to Markdown Tools (#5398)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4a5c6893af7353085b7f0ba1cad098942eb3b0f0]]></content:encoded>
     </item>
   </channel>
 </rss>
