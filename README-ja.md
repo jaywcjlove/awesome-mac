@@ -871,6 +871,7 @@ Awesome Mac
 * [Snip](http://snip.qq.com/) - QQ Mailでキャプチャ画像を共有するアプリケーション。 ![][FREE]
 * [Snipaste](https://www.snipaste.com) - シンプルだが強力なスニッピングツール。 ![][FREE]
 * [Teampaper Snap](http://teampaper.me/snap/) - スクリーンショットに語らせよう。 ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
+* [Tori](https://toritheapp.com/ja/) - スクリーンショットの注釈、ピン留め、検索できるクリップボード履歴をひとつにしたオフラインツール。 ![][NAT]
 * [Tuji](https://tuji.app/) - スクリーンショットを撮り、注釈を付け、美しくする。 [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - 注釈、カスタムフレーム、ローカルOCRに対応した無料のネイティブスクリーンショットエディター（Apple未公証のプレビュー版）。 [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - macOSとWindowsに対応した、矢印、番号付きコールアウト、隠した部分のピクセルを使わないぼかしを備えたオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]

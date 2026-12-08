@@ -833,6 +833,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Snip](https://snip.qq.com/) - Aplicativo para compartilhar imagens capturadas no QQ Mail. ![][FREE]
 * [Snipaste](https://www.snipaste.com) - Ferramenta de captura simples, mas poderosa. ![][FREE]
 * [Teampaper Snap](https://teampaper.me/) - Deixe suas capturas de tela falarem por si. ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
+* [Tori](https://toritheapp.com/pt/) - Ferramenta offline que reúne anotação de capturas de tela, imagens fixadas e histórico pesquisável da área de transferência. ![][NAT]
 * [Tuji](https://tuji.app/) - Tire uma captura de tela, anote e embeleze. [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Xnip](https://xnipapp.com/) - App prático para captura de tela. [![][APP]](https://apps.apple.com/app/xnip-handy-screenshot-app/id1221250572?platform=mac) ![][FREE]
 
