@@ -1089,6 +1089,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Ardour](https://ardour.org/) - Software de áudio multiplataforma para gravação e edição multipista. [![][OSS]](https://github.com/Ardour/ardour)
 * [Audacity](https://www.audacityteam.org/) - Software de áudio gratuito, de código aberto e multiplataforma para gravação e edição multipista. [![][OSS] ![][FREE]](https://github.com/audacity/audacity)
 * [Audio Hijack](https://www.rogueamoeba.com/audiohijack/) - Grave o áudio de qualquer aplicativo, incluindo chamadas VoIP do Skype, transmissões da web no Safari e muito mais.
+* [AudioAnchor](https://github.com/wata/AudioAnchor) - App na barra de menus que mantém a saída de som no dispositivo que você escolher, como seus AirPods, e a traz de volta quando o macOS a muda. [![][OSS]](https://github.com/wata/AudioAnchor) ![][FREE] ![][NAT]
 * [AudioSync](https://github.com/yassersutojoyo/audiosync) - Reproduza o áudio do seu Mac no AirPlay, Google Cast e alto-falantes locais ao mesmo tempo, sincronizado. [![][OSS]](https://github.com/yassersutojoyo/audiosync) ![][FREE]
 * [BeMyEars](https://www.bemyears.cn/) - Ferramenta de legendas ao vivo com transcrição no dispositivo e suporte a vários idiomas. ![][FREE]
 * [BitSpring](https://bitspring.app/) - Player de música bit-perfect de código aberto com DSD nativo, taxa de amostragem por faixa até 768 kHz e EQ de fones AutoEQ. [![][OSS]](https://github.com/crash2bash/bitspring) ![][FREE]
