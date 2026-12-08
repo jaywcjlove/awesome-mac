@@ -145,6 +145,7 @@
 * [Mercury CLI](https://mercury-cli.ai) - macOS, Linux, Windows용 오픈소스 터미널 AI 코딩 에이전트. 병렬 세션, 격리된 git worktree 서브에이전트, 80개 이상의 모델 제공자, 세션 간 프로젝트 메모리, LSP 및 DAP 디버거를 지원. [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - 터미널에서 USB로 연결된 iPhone을 점검하고 정리. 저장공간, 앱, 미디어, 실시간 syslog 뷰어. 탈옥 불필요. [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - 개발자 용어의 올바른 발음을 소리 내어 읽어 주는 커뮤니티 발음 사전. 출처가 있는 1650개 이상의 항목(kubectl, nginx, GIF, JSON)을 수록하고 macOS say 명령을 활용. [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
+* [shipvet](https://bradley0710.github.io/shipvet/) - 의존성 없는 로컬 우선 AI 코드·MCP 보안 점검 CLI 및 서버로, 7개 생태계 패키지 환각·시크릿 유출·BiDi 프롬프트 인젝션·IaC 결함·Claude/Codex 컨텍스트 토큰 예산을 오프라인으로 검사. [![][OSS]](https://github.com/bradley0710/shipvet) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - 강력한 앱 브라우징 및 파일 보기 기능을 갖춘 iOS 시뮬레이터 관리용 터미널 UI. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 남은 사용량을 확인하고 재로그인 없이 Claude Code, Codex, Cursor, Kimi Code, OpenCode 계정을 전환. [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
 
