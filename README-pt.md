@@ -317,6 +317,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [QOwnNotes](https://www.qownnotes.org/) - Bloco de notas de código aberto com suporte a Markdown e gerenciador de lista de tarefas. [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
 * [Quick Note](https://quicknoteapp.com) - Notas adesivas coloridas na barra de menus. [![][APP]](https://apps.apple.com/in/app/quick-note-in-the-menu/id1472935217?platform=mac)
 * [Quiver](https://happenapps.com/#quiver) - Combine texto, código, Markdown e LaTeX em uma única nota com visualização ao vivo.
+* [Tisty](https://www.tisty.app/) - Espaço de trabalho local-first e de código aberto para notas, documentos e tarefas em Markdown puro, com sincronização criptografada opcional e servidor MCP local. [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://docs.vnote.fun) - Aplicativo de anotações em Markdown de código aberto, com editor refinado. [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
 * [Zettel](https://github.com/AlexW00/Zettel) - Aplicativo de anotações minimalista e sem distrações, com Markdown e organização por hashtags. [![][OSS]](https://github.com/AlexW00/Zettel) [![][APP]](https://apps.apple.com/app/zettel-quick-notes/id6748525244?platform=mac)
 
@@ -352,6 +353,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - Leitor RSVP de código aberto para EPUB, PDF e artigos da web, com visualização de texto completo. [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - Leitor de e-books de código aberto com interface limpa e recursos de leitura poderosos. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - Leitor de e-books com IA, busca semântica, chat e gerenciamento de anotações. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
+* [Rime](https://yorben.me/rime/) - Leitor de PDF para estudar em que só a página fica à vista: todo o resto congela sob uma camada de gelo fosco. [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
 * [Scribus](https://www.scribus.net/) - Software profissional de diagramação e publicação. [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - Editor de ebooks EPUB multiplataforma. [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - Leitor de e-books para os formatos PDF, CBZ e CBR, com busca por Texto ao Vivo. [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
@@ -1132,6 +1134,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Muxie](https://muxie.duhnnie.com) - Scrobbler do Last.fm para Apple Music, Spotify Desktop, iPod Classic, dispositivos Rockbox e alguns outros. ![][FREE]
 * [Natron](https://natrongithub.github.io/) - Software de composição baseado em nós e de código aberto. [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - Cliente nativo do SoundCloud com reprodução contínua sem pausas, fila com arrastar e soltar, Chromecast e um player de vinil em tela cheia. [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
+* [Needle](https://yorben.me/needle/) - Mostra o que está tocando no canto vazio ao lado do Dock: a capa e o título na cor da capa. Funciona com Música, Spotify e qualquer app em Reproduzindo Agora. [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NotchMuse](https://notchmuse.com/) - Letras sincronizadas de código aberto para Spotify, Apple Music, NetEase Cloud Music, QQ Music e Soda Music na barra de menus, ao lado do notch ou acima do Dock. [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
 * [Nuclear](https://nuclearplayer.com/) - Player de música em streaming que encontra música gratuita para você. [![][OSS]](https://github.com/nukeop/nuclear) ![][FREE]
 * [OpenSpatial](https://github.com/dortanes/openspatial) - Áudio espacial de código aberto para qualquer fone de ouvido, reproduzindo cada app como surround 7.1 com rastreamento de cabeça. [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
@@ -1427,6 +1430,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tunnelbear](https://www.tunnelbear.com) - Serviço de VPN simples para navegação segura e troca de localização. ![][FREE]
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - Interface gráfica gratuita e de código aberto para OpenVPN no OS X. ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - App na barra de menus para direcionar domínios e serviços específicos para fora da sua VPN. [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
+* [Waygate](https://github.com/blitzederich/waygate) - Transforma o Mac em um gateway de rede local que compartilha sua VPN com outros dispositivos, com roteamento por dispositivo e kill switch. [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - Serviço de VPN e proxy com bloqueio de anúncios e troca flexível de servidores. ![][FREE]
 * [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - App na barra de menus que restaura o YouTube e o Discord quando o provedor os filtra com DPI, usando o motor zapret2 sem VPN. [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 * [Tailscale](https://tailscale.com/) - VPN em malha para conectar dispositivos, serviços e usuários com segurança. ![][FREE]
@@ -1839,6 +1843,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Trello](https://trello.com) - Uma ferramenta de colaboração que organiza seus projetos em quadros Kanban.![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
 * [Ukelele](https://software.sil.org/ukelele/) - Editor de layout de teclado Unicode.
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Widget de calendário para a área de trabalho que reúne Google, iCloud, Outlook, Lembretes da Apple, Canvas e outros prazos de LMS, Todoist, Asana e Trello, com adição rápida na barra de menus. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
+* [Veil](https://yorben.me/veil/) - Ferramenta de foco que congela a tela inteira, exceto os um ou dois apps em que você está trabalhando. [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Velja](https://sindresorhus.com/velja) - Seletor de navegador que permite abrir links em um navegador específico ou em um aplicativo de desktop.  [![][APP]](https://apps.apple.com/app/id1607635845?platform=mac)
 * [Volant](https://usevolant.com) - Launcher privado e de código aberto para aplicativos, arquivos, cálculos, notas, histórico da área de transferência e agentes de programação. [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - Launcher de código aberto multiplataforma com busca local rápida e extensibilidade por plugins. [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]

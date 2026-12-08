@@ -321,6 +321,7 @@ Awesome Mac
 * [QOwnNotes](http://www.qownnotes.org/) - Markdownサポートとタスク管理機能を備えたオープンソースメモアプリ。 [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
 * [Quick Note](https://quicknoteapp.com) - メニューバーのカラフルな付箋。 [![][APP]](https://apps.apple.com/in/app/quick-note-in-the-menu/id1472935217?platform=mac)
 * [Quiver](http://happenapps.com/#quiver) - テキスト、コード、Markdown、LaTeXをライブプレビュー付きで1つのノートに統合。
+* [Tisty](https://www.tisty.app/) - プレーンなMarkdownのメモ、ドキュメント、タスクを扱うローカルファーストのオープンソースワークスペース。任意の暗号化同期とローカルMCPサーバーに対応。 [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://app.vnote.fun/) - 洗練されたエディタを備えたオープンソースのMarkdownノートアプリ。 [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
 * [Zettel](https://github.com/AlexW00/Zettel) - Markdownとハッシュタグ整理に対応した、ミニマルで集中しやすいメモアプリ。 [![][OSS]](https://github.com/AlexW00/Zettel) [![][APP]](https://apps.apple.com/app/zettel-quick-notes/id6748525244?platform=mac)
 
@@ -356,6 +357,7 @@ Awesome Mac
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - EPUB、PDF、ウェブ記事に対応し、全文表示も備えたオープンソースのRSVP速読リーダー。 [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - すっきりしたUIと豊富な読書機能を備えたオープンソースの電子書籍リーダー。 [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - セマンティック検索、AIチャット、ノート管理に対応した電子書籍リーダー。 [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
+* [Rime](https://yorben.me/rime/) - ページだけが残る学習向けの PDF リーダー。周りのすべてがすりガラスのような霜で覆われる。 [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
 * [Scribus](https://www.scribus.net/) - プロフェッショナルなレイアウト・出版ソフトウェア。 [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - マルチプラットフォームEPUB電子書籍エディタ。 [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - PDF、CBZ、CBRフォーマットに対応し、Live Text検索機能を備えた電子書籍リーダー。 [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
@@ -1202,6 +1204,7 @@ Awesome Mac
 * [MySpotify](https://margbug01.github.io/MySpotify/en.html) - Go（MyGo）で構築された軽量な非公式ネイティブ Spotify デスクトップクライアント。フローティングデスクトップ歌詞、同期歌詞補完、MV、ビデオポッドキャスト、ノッチプレーヤーに対応。 [![][OSS]](https://github.com/margbug01/MySpotify) ![][FREE] ![][NAT]
 * [Natron](https://natrongithub.github.io/) - オープンソースのノードベース合成ツール。 [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - ギャップレス再生、ドラッグ＆ドロップで並べ替えられるキュー、Chromecast、フルスクリーンのレコードプレーヤーを備えたネイティブ SoundCloud クライアント。 [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
+* [Needle](https://yorben.me/needle/) - Dock の横の空いた隅に再生中の曲を表示する。ジャケットと、ジャケットの色で書かれた曲名。ミュージック、Spotify など「再生中」に出るすべてのアプリに対応。 [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NotchMuse](https://notchmuse.com/) - Spotify、Apple Music、NetEase Cloud Music、QQ Music、Soda Music の同期歌詞をメニューバー、ノッチの横、Dock の上に表示するオープンソースの歌詞ツール。 [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
 * [Nuclear](https://nuclearplayer.com/) - 無料の音楽を見つけてくれるストリーミング音楽プレイヤー。 [![][OSS]](https://github.com/nukeop/nuclear) ![][FREE]
 * [OpenSpatial](https://github.com/dortanes/openspatial) - あらゆるアプリの音をヘッドトラッキング付きの 7.1 サラウンドで再生する、ヘッドホン向けのオープンソース空間オーディオ。 [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
@@ -1516,6 +1519,7 @@ Awesome Mac
 * [unbraid](https://unbraid.app) - アプリごとの VPN クライアント。アプリごとに出口を選んだり VPN を通さないようにしたりでき、その間も Tailscale は接続したままです。 [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
 * [Vafa](https://github.com/k33ssa/vafa) - 許可された出口国の VPN が接続されるまで、選んだアプリを凍結して通信を遮断するオープンソースの VPN キルスイッチ。 [![][OSS]](https://github.com/k33ssa/vafa) ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - 特定のドメインやサービスの通信をVPN経由から除外できるメニューバーツール。 [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
+* [Waygate](https://github.com/blitzederich/waygate) - Mac を LAN ゲートウェイにして、Mac の VPN を他のデバイスと共有するアプリ。デバイスごとのルーティングとキルスイッチに対応。 [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - 広告ブロックとサーバー切り替えに対応したVPN/プロキシサービス。 ![][FREE]
 * [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - プロバイダーがDPIでYouTubeやDiscordを制限している場合に、zapret2エンジンでVPNなしにアクセスを回復するメニューバーアプリ。 [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 * [Tailscale](https://tailscale.com/) - デバイス、サービス、ユーザーを安全につなぐメッシュVPN。 ![][FREE]
@@ -1867,6 +1871,7 @@ Awesome Mac
 * [1440 Minutes Left Today](https://1440app.com/) - メニューバーで今日の残り分数を確認できるツール。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/1440/id1483764819?platform=mac)
 * [ActivityWatch](https://activitywatch.net/) - クロスプラットフォーム、拡張可能、プライバシー重視の時間追跡ツール。 [![][OSS]](https://github.com/ActivityWatch/activitywatch) ![][FREE]
 * [Alfred](https://www.alfredapp.com/) - 検索、起動、操作自動化をまとめたランチャー。 [![][AL]](https://github.com/learn-anything/alfred-workflows#readme)
+* [LoopIt](https://itchworks.net/en/loopit) - キーボードとマウスの操作を一度記録して好きなだけ繰り返し再生するツールで、F8で記録、F9で再生。 [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
 * [Rustcast](https://rustcast.app) - モード切り替え、素早いアプリ起動、ファイル検索、クリップボード履歴管理などをまとめたワークフローツール。 [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
 * [Better Launchpad](https://github.com/rewhex/better-launchpad) - 高速検索に対応したカスタマイズ可能なランチャー。
 * [Better Wacom](https://github.com/myyccccc/Better-Wacom) - Wacom Intuos Pro M（2025、PTK-670）用に、アプリごとの ExpressKey、長押しアクション、複数モードのダイヤルを設定できるツール。公式ドライバと併用する。 [![][OSS]](https://github.com/myyccccc/Better-Wacom) ![][FREE] ![][NAT]

@@ -988,6 +988,7 @@ Awesome Mac
 * [MuseScore](https://musescore.org/) - 免费的作曲与乐谱软件。[![][OSS]](https://github.com/musescore/MuseScore) ![][FREE]
 * [Natron](https://natron.fr/) - 开源节点式视频合成工具。[![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - 原生 SoundCloud 客户端，支持无缝播放、可拖放调整的播放队列、Chromecast 投放和全屏黑胶唱片播放器。 [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
+* [Needle](https://yorben.me/needle/) - 在程序坞旁边的空角落里显示正在播放的内容：专辑封面，以及用封面颜色显示的标题。支持音乐、Spotify 以及“正在播放”中的任何应用。 [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NotchMuse](https://notchmuse.com/zh/) - 开源同步歌词工具，可在菜单栏、刘海旁或 Dock 上方显示 Spotify、Apple Music、网易云音乐、QQ 音乐和汽水音乐的歌词。 [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
 * [Omniplayer](https://okaapps.com/product/1470926410#) - Mac上最好的媒体播放器，支持几乎所有格式。 [![][APP]](https://apps.apple.com/app/id1470926410?pt=119209922&ct=newhomepage)
 * [OpenSpatial](https://github.com/dortanes/openspatial) - 开源空间音频工具，让任意耳机以带头部追踪的 7.1 环绕声播放所有应用的声音。 [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
@@ -1056,6 +1057,7 @@ Awesome Mac
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - 在菜单栏中为全部系统音频应用 JamesDSP 音效，包括均衡器、AutoEQ、卷积器、交叉馈送和 ViPER-DDC。 [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
 * [Local Transcriber](https://transcriber.teconomix.net) - 在菜单栏中录制通话和会议，并使用 Whisper 在设备上完成转写，支持说话人识别、通话检测以及在任意应用中听写。 [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
 * [Logic Pro X](https://www.apple.com.cn/logic-pro/) - 用于音乐创作和音频制作的专业数字音频工作站。 [![][APP]](https://apps.apple.com/cn/app/logic-pro-x/id634148309?l=zh&platform=mac)
+* [Meeting Me](https://github.com/Zonghang-FU/Meeting-Me) - 免费开源的原生 Swift Mac 会议助手，支持 Apple Silicon MLX 与 Apple Speech 本地转录、实时双语字幕、结合上下文的 AI 问答、macOS 钥匙串密钥管理与窗口保护。 [![][OSS]](https://github.com/Zonghang-FU/Meeting-Me) ![][FREE] ![][NAT]
 * [Memozia](https://github.com/oceanix-pr/Memozia) - 开源会议录音与纪要工具，支持本地转写、说话人标注、总结和可编辑待办。 [![][OSS]](https://github.com/oceanix-pr/Memozia) ![][FREE]
 * [mm2t](https://mm2t.yuzen.dev/) - 会议录音工具，将数据保存在本地并在设备上识别说话人，使用你选择的服务生成转写和摘要。 [![][OSS]](https://github.com/yuzen9622/mm2t) ![][FREE]
 * [PitchTap](https://github.com/gkudva96/pitchtap) - 开源菜单栏应用，可实时升降任意应用音频的音调，且不改变播放速度。 [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
@@ -1173,6 +1175,7 @@ Awesome Mac
 * [Quiver](http://happenapps.com/#quiver) - 程序猿的笔记本。
 * [Revu](https://revu.cards/) - 本地优先的间隔重复学习应用，支持 FSRS 排程和 Anki 导入。 [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]
 * [Stik](https://github.com/0xMassi/stik_app) - 支持全局快捷键和 AI 语义搜索的快速 Markdown 笔记应用。 [![][OSS]](https://github.com/0xMassi/stik_app) ![][FREE]
+* [Tisty](https://www.tisty.app/) - 本地优先的开源工作区，用于纯 Markdown 笔记、文档和任务，支持可选加密同步和本地 MCP 服务器。 [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://docs.vnote.fun) - 带优秀编辑体验的开源 Markdown 笔记应用。 [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
 * [Zettel](https://github.com/AlexW00/Zettel) - 极简无干扰笔记应用，支持 Markdown 和标签整理。 [![][OSS]](https://github.com/AlexW00/Zettel) [![][APP]](https://apps.apple.com/app/zettel-quick-notes/id6748525244?platform=mac)
 * [为知笔记](http://www.wiz.cn/download.html) - 支持 Markdown，搜集整理图片链接导入文档。![][FREE]
@@ -1204,6 +1207,7 @@ Awesome Mac
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - 开源 RSVP 快速阅读器，支持 EPUB、PDF 和网页文章，并提供全文视图。 [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://readest.com) - 开源电子书阅读器，界面清爽并提供丰富阅读工具。 [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - 一款支持语义搜索、AI 问答和笔记管理的电子书阅读器。[![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
+* [Rime](https://yorben.me/rime/) - 专为学习设计的 PDF 阅读器，只留下页面，周围的一切都会冻结成一层磨砂冰霜。 [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
 * [Scribus](https://www.scribus.net/) - 开源电子杂志制作软件。 [![][OSS]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - 多平台 EPUB 编辑器。 [![][OSS]](https://github.com/Sigil-Ebook/Sigil) ![][FREE]
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - 支持PDF、CBZ和CBR格式的电子书阅读器，带有Live Text搜索功能。 [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
@@ -1272,6 +1276,7 @@ Awesome Mac
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - 原生下载工具，磁力链接、种子、HTTP 文件与 YouTube、B 站、抖音、小红书视频在同一窗口下载，支持接管浏览器下载和边下边播。 [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
 * [Swads](https://swads.app/) - 群晖 Download Station 客户端，现代、原生、凭直觉再设计。
 * [TBD](https://tbd.yt/) - 基于 yt-dlp 的开源 YouTube 视频和音频下载工具，也可在同一 Wi-Fi 下用手机操控。 [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
+* [Torravia](https://torravia.com/) - 基于 libtorrent 的原生开源 macOS BitTorrent 客户端，支持集成搜索、下载队列、RSS 规则、种子制作与可选浏览器控制。 [![][OSS]](https://github.com/Torravia/Torravia) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - 免费的 BitTorrent 客户端 [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
 * [VODForge](https://getvodforge.com/?ref=awesome-mac) - 开源 YouTube 视频和音频下载工具，提供可浏览的媒体库。 [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
 * [XGetter](https://xgetter.com/) - 用于从主流网站下载音视频的媒体下载器。 ![][FREE]
@@ -1474,6 +1479,7 @@ Awesome Mac
 * [unbraid](https://unbraid.app) - 按应用分流的 VPN 客户端。每个应用可以走自己的出口或绕过 VPN，同时 Tailscale 保持连接。 [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
 * [Vafa](https://github.com/k33ssa/vafa) - 开源的 VPN 断网保护工具，在连接到允许国家出口的 VPN 之前冻结所选应用并阻止其联网。 [![][OSS]](https://github.com/k33ssa/vafa) ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - 可按域名和服务将流量绕过 VPN 路由的菜单栏工具。 [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
+* [Waygate](https://github.com/blitzederich/waygate) - 将 Mac 变成局域网网关，把 Mac 上的 VPN 共享给其他设备，支持按设备分流和 Kill Switch。 [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - 提供广告拦截和节点切换的 VPN 与代理服务。 ![][FREE]
 * [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - 菜单栏工具，基于 zapret2 引擎，在运营商用 DPI 限制 YouTube 和 Discord 时恢复访问，无需 VPN。 [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 
@@ -1815,6 +1821,7 @@ Awesome Mac
 
 ### 效率工具
 
+* [LoopIt](https://itchworks.net/en/loopit) - 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。 [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
 * [Table Habit](https://github.com/FriesI23/mhabit) – 带成长曲线和离线优先同步的习惯追踪器。![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream 的分支版本，完全在 Mac 本地跟随你的法语和英语语音，支持重拍检测和语音命令。 [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
 * [Rustcast](https://rustcast.app) - 集模式切换、快速启动、文件搜索和剪贴板历史于一体的工作流工具。 [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
