@@ -1034,6 +1034,7 @@ Awesome Mac
 * [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - GoogleのGemma AI（26B-A4B MoE）を自分のデバイス上でプライバシーを守りながら実行できる、低スペックの8 GB MシリーズMacにも対応したChatGPT風のネイティブMacアプリ。 [![][OSS]](https://github.com/drumih/turbo-fieldfare) ![][FREE] ![][NAT]
 * [Usage4Claude](https://github.com/f-is-h/Usage4Claude) - Claudeの各種使用量上限をリアルタイムに監視できるツール。 [![][OSS]](https://github.com/f-is-h/Usage4Claude) ![][FREE]
 * [Usagebar](https://bullfighterstudio.com/usagebar) - Claude Code、Codex、Cursor、Kimi Code、z.ai、Qwen、DeepSeekの使用量の上限とリセット時刻をメニューバーに表示するツール。 [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
+* [VelCode](https://huanvel.com/download/) - Apple Silicon・Intel Mac（および Windows・Android リモートアプリ）対応の AI コーディングワークスペース。Claude Code・OpenAI Codex CLI・Gemini CLI を1つのウィンドウに統合し、Git ワークツリー、差分レビュー、Skills/MCP の一元管理に対応。自身の API キー、公式 CLI ログイン、または Huanvel アカウントで利用可能。 ![][FREE]
 * [Jan](https://jan.ai/) - コンピューター上で完全にオフラインで動作するChatGPTのオープンソース代替。 [![][OSS] ![][FREE]](https://github.com/menloresearch/jan)
 * [JoeBro](https://joebro.pages.dev) - コーディングエージェント（Claude Code、Codex、OpenCode）向けのネイティブSwiftUIワークスペース。ファイルを横に開いたまま、MCPによる共有メモリ、夜間タスク、ローカルまたはAPIモデルに対応。 [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - ネイティブの Metal カーネルと Neural Engine で動く Apple シリコン向けのオープンソース LLM 推論エンジンで、OpenAI・Anthropic 互換 API とワンコマンドで起動するローカルのコーディングエージェントを備える。 [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
