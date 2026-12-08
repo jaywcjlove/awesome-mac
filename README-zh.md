@@ -1273,6 +1273,7 @@ Awesome Mac
 * [MacGet](https://macget.suryansh.work/) - 原生开源下载管理器，可学习每个主机的连接上限，支持断点续传、接管浏览器下载，并支持视频和 BitTorrent。 [![][OSS]](https://github.com/Suryansh-Codes2209/Macget) ![][FREE] ![][NAT]
 * [Motrix](https://motrix.app/) - 支持 HTTP、FTP、BT、磁力链等协议的下载管理器。 [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - 具备优化传输引擎的轻量下载管理器。![][FREE]
+* [PostShelf](https://postshelf.app/) - 将 Instagram 帖子和 Reels 保存到可搜索的本地媒体库。 ![][NAT]
 * [Prism](https://prismdl.site/) - 多连接并行下载、可接管浏览器下载并保存视频的开源下载管理器。 [![][OSS]](https://github.com/FortoGraphy/prism-download-manager) ![][FREE]
 * [qBittorrent](https://www.qbittorrent.org/) - 一个替代 μTorrent 的开源软件。 [![][OSS]](https://github.com/qbittorrent/qBittorrent) ![][FREE]
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - 原生下载工具，磁力链接、种子、HTTP 文件与 YouTube、B 站、抖音、小红书视频在同一窗口下载，支持接管浏览器下载和边下边播。 [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
