@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:50:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:54:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TaBear</title>
+      <link>https://www.tabear.app/</link>
+      <guid isPermaLink="false">062e9aa5edf29fefe1a36194541e886c72e36dd3:TaBear</guid>
+      <pubDate>Tue, 08 Dec 2026 06:54:57 GMT</pubDate>
+      <category>Utilitários / Produtividade</category>
+      <description>Category: Utilitários / Produtividade
+App: TaBear
+Description: Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link.
+Website: https://www.tabear.app/
+Open Source: https://github.com/rgdevment/LinkUnbound
+Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3</description>
+      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: TaBear<br/>Description: Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link.<br/>Website: https://www.tabear.app/<br/>Open Source: https://github.com/rgdevment/LinkUnbound<br/>Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3]]></content:encoded>
+    </item>
     <item>
       <title>Tisty</title>
       <link>https://www.tisty.app/</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/klar-run/plenty
 Commit: Add Plenty to Cleanup and Uninstall (#5288)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8</description>
       <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Plenty<br/>Description: Limpador de código aberto que mede disco, memória e CPU com números reais em vez de uma pontuação, corrige só o que realmente está errado e move o que limpa para o Lixo, para você restaurar pelo Histórico.<br/>Website: https://plenty.klar.run<br/>Open Source: https://github.com/klar-run/plenty<br/>Commit: Add Plenty to Cleanup and Uninstall (#5288)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3117bdcd629ed3861efd5587237ade7eb73a67d8]]></content:encoded>
-    </item>
-    <item>
-      <title>Fresher</title>
-      <link>https://getfresher.app/</link>
-      <guid isPermaLink="false">e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e:Fresher</guid>
-      <pubDate>Tue, 01 Dec 2026 03:35:04 GMT</pubDate>
-      <category>Utilitários / Limpeza e desinstalação</category>
-      <description>Category: Utilitários / Limpeza e desinstalação
-App: Fresher
-Description: Limpador de disco de código aberto para desenvolvedores que explica cada categoria em linguagem simples com um nível de risco, move o que é removido para o Lixo e não faz nenhuma requisição de rede.
-Website: https://getfresher.app/
-Open Source: https://github.com/AlexSergey/fresher
-Commit: Add Fresher to Cleanup and Uninstall (#5266)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e</description>
-      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Fresher<br/>Description: Limpador de disco de código aberto para desenvolvedores que explica cada categoria em linguagem simples com um nível de risco, move o que é removido para o Lixo e não faz nenhuma requisição de rede.<br/>Website: https://getfresher.app/<br/>Open Source: https://github.com/AlexSergey/fresher<br/>Commit: Add Fresher to Cleanup and Uninstall (#5266)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1480c1d15e91f2ae6cb2b326b3b9ff7bbfc881e]]></content:encoded>
     </item>
   </channel>
 </rss>

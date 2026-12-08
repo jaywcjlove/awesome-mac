@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:50:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:54:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TaBear</title>
+      <link>https://www.tabear.app/</link>
+      <guid isPermaLink="false">062e9aa5edf29fefe1a36194541e886c72e36dd3:TaBear</guid>
+      <pubDate>Tue, 08 Dec 2026 06:54:57 GMT</pubDate>
+      <category>유틸리티 / 생산성</category>
+      <description>Category: 유틸리티 / 생산성
+App: TaBear
+Description: 사이트나 링크를 보낸 앱별 규칙으로 각 링크를 열 브라우저나 브라우저 프로필을 고르는 오픈 소스 브라우저 선택기.
+Website: https://www.tabear.app/
+Open Source: https://github.com/rgdevment/LinkUnbound
+Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: TaBear<br/>Description: 사이트나 링크를 보낸 앱별 규칙으로 각 링크를 열 브라우저나 브라우저 프로필을 고르는 오픈 소스 브라우저 선택기.<br/>Website: https://www.tabear.app/<br/>Open Source: https://github.com/rgdevment/LinkUnbound<br/>Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3]]></content:encoded>
+    </item>
     <item>
       <title>Tisty</title>
       <link>https://www.tisty.app/</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/juanfraguirao/metanoia-clean
 Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 정리 및 제거<br/>App: Metanoia Clean<br/>Description: 정크, 대용량 파일, 중복 파일, 앱 잔여물을 정리하는 무료 오픈 소스 SwiftUI 클리너로, 선버스트 디스크 맵을 제공하며 모든 항목을 휴지통으로 옮기고 보호된 폴더는 건드리지 않음.<br/>Open Source: https://github.com/juanfraguirao/metanoia-clean<br/>Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a]]></content:encoded>
-    </item>
-    <item>
-      <title>SpaceGlance</title>
-      <link>https://github.com/DenisVisualStudio/SpaceGlance</link>
-      <guid isPermaLink="false">198f1a38e32f69e3a69d221c820a8bc1b4486a28:SpaceGlance</guid>
-      <pubDate>Fri, 04 Dec 2026 05:43:17 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: SpaceGlance
-Description: 모든 디스크의 사용 공간과 남은 공간을 메뉴 막대(링, 막대, 숫자)와 데스크톱 위젯에 표시하고, 공간이 부족하면 색으로 알려 줍니다.
-Open Source: https://github.com/DenisVisualStudio/SpaceGlance
-Commit: Add SpaceGlance (#5430)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: SpaceGlance<br/>Description: 모든 디스크의 사용 공간과 남은 공간을 메뉴 막대(링, 막대, 숫자)와 데스크톱 위젯에 표시하고, 공간이 부족하면 색으로 알려 줍니다.<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
     </item>
   </channel>
 </rss>
