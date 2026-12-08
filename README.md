@@ -2150,6 +2150,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [FixStat](https://github.com/BurakFixLab/fixstat) - Menu bar monitor and diagnostics for Mac repair: per-model sensor names, battery cell data, SSD SMART including USB drives, panic history and guided hardware tests. [![][OSS]](https://github.com/BurakFixLab/fixstat) ![][FREE] ![][NAT]
 * [ftop](https://github.com/Nongfsq/ftop) - Floating system monitor for Apple Silicon that adapts its layout to any window size, showing per-core usage and frequency, GPU, memory pressure, and network. [![][OSS]](https://github.com/Nongfsq/ftop) ![][FREE] ![][NAT]
 * [gfxCardStatus](https://gfx.io/) - Monitor graphics card usage and battery impact. ![][FREE]
+* [Gklets](https://monsterminister.github.io/gklets/) - Open-source tool that shows the output of shell commands and pictures on the desktop, a lightweight successor to GeekTool. [![][OSS]](https://github.com/monsterminister/gklets) ![][FREE] ![][NAT]
 * [GrandPerspective](https://grandperspectiv.sourceforge.net) - Visualize disk usage with tree maps. [![][OSS]](https://git.code.sf.net/p/grandperspectiv/source) [![][FREE]](https://sourceforge.net/projects/grandperspectiv/files/grandperspective/) [![][APP]](https://apps.apple.com/us/app/grandperspective/id1111570163?platform=mac)
 * [Gray](https://github.com/zenangst/Gray) - Per-app light/dark mode switcher. ![][FREE] [![][OSS]](https://github.com/zenangst/Gray)
 * [HandShaker](https://www.smartisan.com/apps/handshaker) - Manage Android phone content on Mac. ![][FREE]
