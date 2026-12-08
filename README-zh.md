@@ -1175,6 +1175,7 @@ Awesome Mac
 * [Quiver](http://happenapps.com/#quiver) - 程序猿的笔记本。
 * [Revu](https://revu.cards/) - 本地优先的间隔重复学习应用，支持 FSRS 排程和 Anki 导入。 [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]
 * [Stik](https://github.com/0xMassi/stik_app) - 支持全局快捷键和 AI 语义搜索的快速 Markdown 笔记应用。 [![][OSS]](https://github.com/0xMassi/stik_app) ![][FREE]
+* [Tisty](https://www.tisty.app/) - 本地优先的开源工作区，用于纯 Markdown 笔记、文档和任务，支持可选加密同步和本地 MCP 服务器。 [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://docs.vnote.fun) - 带优秀编辑体验的开源 Markdown 笔记应用。 [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
 * [Zettel](https://github.com/AlexW00/Zettel) - 极简无干扰笔记应用，支持 Markdown 和标签整理。 [![][OSS]](https://github.com/AlexW00/Zettel) [![][APP]](https://apps.apple.com/app/zettel-quick-notes/id6748525244?platform=mac)
 * [为知笔记](http://www.wiz.cn/download.html) - 支持 Markdown，搜集整理图片链接导入文档。![][FREE]
