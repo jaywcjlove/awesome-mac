@@ -1422,6 +1422,7 @@ Awesome Mac
 *（またはMac OS内蔵の辞書を使用することもできます）*
 
 * [DeepL](https://www.deepl.com/en/app/) - 最高品質の翻訳 ![][FREE]
+* [Dranslate](https://itchworks.net/en/dranslate) - 選択したテキストの翻訳をすぐ横の小さなウィンドウに表示するメニューバー翻訳ツールで、Apple翻訳を使い、Geminiも選択可能。 [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easydict](https://github.com/tisfeng/Easydict) - 単語検索とテキスト翻訳のための簡潔な辞書・翻訳ツール。 [![][OSS]](https://github.com/tisfeng/Easydict)
 * [Grammarly](https://app.grammarly.com/) - 英語を洗練させる
 * [iTranslate](http://www.itranslate.com/) - テキストやWebページを多言語に翻訳できるアプリ。 ![][FREE]
