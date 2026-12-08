@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:55:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:59:50 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AudioAnchor</title>
+      <link>https://github.com/wata/AudioAnchor</link>
+      <guid isPermaLink="false">72791c758f302ade3eb8f86e4d2f25bb29507901:AudioAnchor</guid>
+      <pubDate>Tue, 08 Dec 2026 09:59:50 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo</category>
+      <description>Category: Ferramentas de Áudio e Vídeo
+App: AudioAnchor
+Description: App na barra de menus que mantém a saída de som no dispositivo que você escolher, como seus AirPods, e a traz de volta quando o macOS a muda.
+Open Source: https://github.com/wata/AudioAnchor
+Commit: Add AudioAnchor to Audio and Video Tools (EN/ZH/JA/KO/PT) (#4180)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/72791c758f302ade3eb8f86e4d2f25bb29507901</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: AudioAnchor<br/>Description: App na barra de menus que mantém a saída de som no dispositivo que você escolher, como seus AirPods, e a traz de volta quando o macOS a muda.<br/>Open Source: https://github.com/wata/AudioAnchor<br/>Commit: Add AudioAnchor to Audio and Video Tools (EN/ZH/JA/KO/PT) (#4180)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/72791c758f302ade3eb8f86e4d2f25bb29507901]]></content:encoded>
+    </item>
     <item>
       <title>GitPico</title>
       <link>https://github.com/WillSuo-Github/GitPico</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup
 Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1</description>
       <content:encoded><![CDATA[Category: Armazenamento em Nuvem<br/>App: GDrive Backup Tiger<br/>Description: Backups agendados, somente leitura e com histórico de versões do Google Drive para disco externo ou NAS SMB, com restauração verificada e visual alternável estilo Mac OS X 10.4 Tiger.<br/>Open Source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup<br/>Commit: Add GDrive Backup Tiger to Cloud Storage (#5299)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5bca8b033f08a4fc924a5430369c18860a85cd1]]></content:encoded>
-    </item>
-    <item>
-      <title>ForceLookupAI</title>
-      <link>https://github.com/OptiGTO/ForceLookupAI</link>
-      <guid isPermaLink="false">0b0d02ed2e6e84c76b2032e53fae50f35b465d6d:ForceLookupAI</guid>
-      <pubDate>Tue, 01 Dec 2026 03:56:15 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: ForceLookupAI
-Description: App nativo na barra de menus que transforma o Force Click em um popover de consulta com IA usando qualquer CLI local como Claude Code, Codex, Ollama, Gemini CLI ou scripts personalizados.
-Open Source: https://github.com/OptiGTO/ForceLookupAI
-Commit: Add ForceLookupAI to AI Tools (#5296)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: ForceLookupAI<br/>Description: App nativo na barra de menus que transforma o Force Click em um popover de consulta com IA usando qualquer CLI local como Claude Code, Codex, Ollama, Gemini CLI ou scripts personalizados.<br/>Open Source: https://github.com/OptiGTO/ForceLookupAI<br/>Commit: Add ForceLookupAI to AI Tools (#5296)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d]]></content:encoded>
     </item>
   </channel>
 </rss>
