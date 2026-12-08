@@ -1670,6 +1670,7 @@ Awesome Mac
 * [Notchly](https://notchly.xyz) - AIコーディングエージェント通知に対応した、macOS向けの軽量なDynamic Island。 [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - MacBookのノッチを、音楽・ファイル・クリップボード・カレンダー・メモ・ツールをまとめたライブアクティビティとコマンドセンターに変えるアプリ。 [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - SSH経由でリモートのNVIDIA GPUサーバーを監視するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
+* [OfficeSquats](https://officesquats.app) - スケジュールに合わせて画面を覆い、Mac のカメラとデバイス上の姿勢推定でスクワットを数えるメニューバーアプリで、映像はアップロードされない。 [![][APP]](https://apps.apple.com/app/id6808981079?platform=mac)
 * [One Thing](https://sindresorhus.com/one-thing) - メニューバーに1つのタスクや目標を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1604176982?platform=mac)
 * [One Switch](https://fireball.studio/oneswitch) - Macのメニューバーにさまざまなスイッチを追加するメニューバーアプリ。
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - オールインワンのメニューバーアプリ。MacBook Proのノッチ非表示、ダークモード、AirPods、ショートカットなど[![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
