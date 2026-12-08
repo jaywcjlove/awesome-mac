@@ -1921,6 +1921,7 @@ Awesome Mac
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Dayslats](https://github.com/stefankommm/dayslats) - 开源的桌面倒计时小组件，显示距离每个截止日期还剩多少天，以及等待已经过去了多少。 [![][OSS]](https://github.com/stefankommm/dayslats) ![][FREE] ![][NAT]
+* [Hup](https://yorben.me/hup/) - 学习小伙伴：学习时打开 TikTok、Instagram 或 YouTube Shorts，他会爬到浏览器上提醒你回去学习；如果继续刷，他就用小锤子把标签页砸碎关掉。也支持 Windows。 [![][OSS]](https://github.com/Yvsleyen00941/Hup) ![][FREE]
 
 ### 清理卸载
 
