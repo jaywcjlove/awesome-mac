@@ -1442,6 +1442,7 @@ Awesome Mac
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - 用于扫描和移除恶意软件的安全工具。 ![][FREE]
 * [OffSight](https://storiinnovations.github.io/OffSight/) - 软件实现的摄像头快门，在你批准实时视频之前，会议应用只能看到“摄像头已关闭”画面。 [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - 用于监控麦克风和摄像头访问的工具。 ![][FREE]
+* [PermiSight](https://www.permisight.com/) - 通过只读扫描列出本机上可识别的 AI 应用、编辑器扩展和本地模型文件。 ![][FREE]
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - 通用 Ransomware 检测。
 * [Santa](https://northpole.security/) - 二进制与文件访问授权系统。 [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - 用通俗易懂的语言检查 Mac 安全设置，并列出 Wi-Fi 上的设备。 ![][FREE]
