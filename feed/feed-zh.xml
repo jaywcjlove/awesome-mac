@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:54:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:07:52 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Qubit</title>
+      <link>https://usequbit.app</link>
+      <guid isPermaLink="false">47afaf5735bd4cca5c580a2c07f0023a45f13536:Qubit</guid>
+      <pubDate>Tue, 08 Dec 2026 07:07:52 GMT</pubDate>
+      <category>开发者工具 / 开发者实用工具</category>
+      <description>Category: 开发者工具 / 开发者实用工具
+App: Qubit
+Description: 开源原生 Kubernetes 与 SSH 应用：浏览所有集群资源、查看实时日志、进入容器执行命令，并管理 SSH 主机、密钥、SFTP 和端口转发。
+Website: https://usequbit.app
+Open Source: https://github.com/loopyreviews/qubit
+Commit: Add Qubit to Developer Utilities (#5631)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: Qubit<br/>Description: 开源原生 Kubernetes 与 SSH 应用：浏览所有集群资源、查看实时日志、进入容器执行命令，并管理 SSH 主机、密钥、SFTP 和端口转发。<br/>Website: https://usequbit.app<br/>Open Source: https://github.com/loopyreviews/qubit<br/>Commit: Add Qubit to Developer Utilities (#5631)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536]]></content:encoded>
+    </item>
     <item>
       <title>TaBear</title>
       <link>https://www.tabear.app/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/lhz56/bento
 Commit: Add Bento to Education (#5395)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5</description>
       <content:encoded><![CDATA[Category: 教育<br/>App: Bento<br/>Description: 学习软件是如何运作的：提问即可得到代码能直接运行的课程，或粘贴 GitHub 仓库，用一张图和通俗的语言看懂整个应用。<br/>Website: https://takeitapart.app/<br/>Open Source: https://github.com/lhz56/bento<br/>Commit: Add Bento to Education (#5395)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5]]></content:encoded>
-    </item>
-    <item>
-      <title>EQ</title>
-      <link>https://dylenq.github.io/macos-parametric-eq/</link>
-      <guid isPermaLink="false">92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8:EQ</guid>
-      <pubDate>Fri, 04 Dec 2026 10:53:12 GMT</pubDate>
-      <category>音频和视频 / 音频录制与编辑</category>
-      <description>Category: 音频和视频 / 音频录制与编辑
-App: EQ
-Description: 免费开源的系统级参数均衡器，可导入 AutoEq 配置，无需安装音频驱动。
-Website: https://dylenq.github.io/macos-parametric-eq/
-Open Source: https://github.com/dylenq/macos-parametric-eq
-Commit: Add EQ to Audio and Video Tools (#5394)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8</description>
-      <content:encoded><![CDATA[Category: 音频和视频 / 音频录制与编辑<br/>App: EQ<br/>Description: 免费开源的系统级参数均衡器，可导入 AutoEq 配置，无需安装音频驱动。<br/>Website: https://dylenq.github.io/macos-parametric-eq/<br/>Open Source: https://github.com/dylenq/macos-parametric-eq<br/>Commit: Add EQ to Audio and Video Tools (#5394)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8]]></content:encoded>
     </item>
   </channel>
 </rss>
