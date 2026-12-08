@@ -889,6 +889,7 @@ Awesome Mac
 * [Dropshare](https://dropshare.app) - 用于分享截图、录屏和其他文件的工具。
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 通过局域网 Wi-Fi 在电脑与手机之间点对点传输文件。![][FREE]
 * [Flow](http://fivedetails.com/flow/) - 支持简单的 FTP + SFTP 客户端。
+* [LocalDrop](https://localdrop.dev/) - 在同一 Wi-Fi 下于 Mac、Windows、iPhone 和 Android 之间传输文件，可直接从访达的共享菜单发送。 [![][APP]](https://apps.apple.com/app/id6763626704?platform=mac) ![][FREE]
 * [LocalSend](https://localsend.org/) - 跨平台的文件传输工具，界面简洁[![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - 独立的 macOS 菜单栏应用，可与兼容的 Android 设备进行双向 Google Quick Share 传输，并提供 USB MTP、Finder 共享、二维码工具及实验性的 Windows 互操作支持。 ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) -适用于 macOS 的非官方 Google Nearby Share/Quick Share 应用。 [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
