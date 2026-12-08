@@ -507,6 +507,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PPRows](https://github.com/jkpang/PPRows) - Aplicativo para calcular quantas linhas de código você escreve. ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
 * [ProcessSpy](https://process-spy.app/) - Um monitor de processos limpo e poderoso.
 * [PushMate](https://pushmate.app) - Resolve problemas comuns de notificações push no macOS.
+* [Qubit](https://usequbit.app) - App nativo de código aberto para Kubernetes e SSH: navegue por todos os recursos do cluster, acompanhe logs, execute comandos em contêineres e gerencie hosts SSH, chaves, SFTP e encaminhamento de portas. [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - Uma ferramenta indispensável para desenvolvedores web, para um desenvolvimento responsivo mais rápido. [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
 * [Runner](https://github.com/yicheng47/runner) - Espaço de trabalho de código aberto em que agentes de programação de CLI, como Claude Code, Codex, Copilot CLI e pi, trabalham juntos em uma tarefa como uma equipe, cada um em seu próprio terminal real. [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - Conjunto de scripts de shell (para bash e zsh) que melhora sua interação com o git. ![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
