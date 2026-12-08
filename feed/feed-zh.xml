@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:41:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:50:34 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Needle</title>
+      <link>https://yorben.me/needle/</link>
+      <guid isPermaLink="false">f4cf042645b15367614c1e426b9c519817f4ffeb:Needle</guid>
+      <pubDate>Tue, 08 Dec 2026 05:50:34 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: Needle
+Description: 在程序坞旁边的空角落里显示正在播放的内容：专辑封面，以及用封面颜色显示的标题。支持音乐、Spotify 以及“正在播放”中的任何应用。
+Website: https://yorben.me/needle/
+Open Source: https://github.com/Yvsleyen00941/Needle
+Commit: Add Needle (#5618)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Needle<br/>Description: 在程序坞旁边的空角落里显示正在播放的内容：专辑封面，以及用封面颜色显示的标题。支持音乐、Spotify 以及“正在播放”中的任何应用。<br/>Website: https://yorben.me/needle/<br/>Open Source: https://github.com/Yvsleyen00941/Needle<br/>Commit: Add Needle (#5618)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb]]></content:encoded>
+    </item>
     <item>
       <title>Torravia</title>
       <link>https://torravia.com/</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/OpenFabrica/aster
 Commit: Add Aster to Terminal Apps (EN/ZH/JA/KO) (#3889)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d632b9e2b72418a3cfe42b49bffa8824094ea504</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: Aster<br/>Description: 基于 Ghostty 的开源 AppKit 终端工作区，支持分屏、文件浏览和 Markdown 预览。<br/>Website: https://aster.foo/<br/>Open Source: https://github.com/OpenFabrica/aster<br/>Commit: Add Aster to Terminal Apps (EN/ZH/JA/KO) (#3889)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d632b9e2b72418a3cfe42b49bffa8824094ea504]]></content:encoded>
-    </item>
-    <item>
-      <title>Metanoia Clean</title>
-      <link>https://github.com/juanfraguirao/metanoia-clean</link>
-      <guid isPermaLink="false">c2392edb504220046073be07b7668c6695e5631a:Metanoia Clean</guid>
-      <pubDate>Fri, 04 Dec 2026 05:52:05 GMT</pubDate>
-      <category>其它实用工具 / 清理卸载</category>
-      <description>Category: 其它实用工具 / 清理卸载
-App: Metanoia Clean
-Description: 免费开源的 SwiftUI 清理工具，可清理垃圾、大文件、重复文件和应用残留，带有旭日图磁盘地图，所有删除都先移到废纸篓，且从不触碰受保护的文件夹。
-Open Source: https://github.com/juanfraguirao/metanoia-clean
-Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 清理卸载<br/>App: Metanoia Clean<br/>Description: 免费开源的 SwiftUI 清理工具，可清理垃圾、大文件、重复文件和应用残留，带有旭日图磁盘地图，所有删除都先移到废纸篓，且从不触碰受保护的文件夹。<br/>Open Source: https://github.com/juanfraguirao/metanoia-clean<br/>Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a]]></content:encoded>
     </item>
   </channel>
 </rss>
