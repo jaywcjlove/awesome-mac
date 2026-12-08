@@ -551,6 +551,7 @@ Awesome Mac
 * [Rockxy](https://rockxy.io) - 요청 가로채기, 검사, 수정, 재전송을 지원하는 오픈 소스 HTTP(S) 디버깅 프록시입니다. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - 네트워크 트래픽 모니터링 앱. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - 실시간 트래픽 캡처와 PCAP/PCAPNG 파일의 로컬 분석을 지원하는 오픈 소스 세션 중심 네트워크 인텔리전스 도구. [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
+* [Voltrus Tools](https://voltrus.id/voltrus-tools/) - Modbus, MQTT, OPC UA, BACnet, S7, EtherNet/IP, DNP3, CAN 등 산업용 프로토콜을 위한 클라이언트 겸 시뮬레이터로, 실시간 트렌드를 제공합니다. [![][OSS]](https://github.com/VoltrusID/voltrus-explorers) [![][APP]](https://apps.apple.com/app/id6827042077?platform=mac) ![][NAT]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - 네이티브 오픈소스 Wi-Fi 분석기 및 네트워크 진단 앱으로, 실시간 스펙트럼 스캔, 채널 혼잡 시각화, BLE 기기 추적을 지원합니다. [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - 네트워크 프로토콜 분석기. [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
 * [Apidog](https://www.apidog.com/) - 올인원 API 디자인 및 테스트 환경.

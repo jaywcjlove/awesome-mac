@@ -603,6 +603,7 @@ Awesome Mac
 * [Rockxy](https://rockxy.io) - リクエストの傍受、確認、変更、再送に対応したオープンソースのHTTP(S)デバッグプロキシ。 [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - ネットワークトラフィックを快適に監視するアプリケーション。 [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - ライブトラフィックのキャプチャとPCAP/PCAPNGファイルのローカル分析に対応した、オープンソースのセッション中心型ネットワークインテリジェンスツール。 [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
+* [Voltrus Tools](https://voltrus.id/voltrus-tools/) - Modbus、MQTT、OPC UA、BACnet、S7、EtherNet/IP、DNP3、CANなどの産業用プロトコルに対応し、リアルタイムのトレンド表示を備えたクライアント兼シミュレーター。 [![][OSS]](https://github.com/VoltrusID/voltrus-explorers) [![][APP]](https://apps.apple.com/app/id6827042077?platform=mac) ![][NAT]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - ネイティブなオープンソースWi-Fiアナライザーおよびネットワーク診断アプリ。リアルタイムスペクトラムスキャン、チャネル混雑の可視化、BLEデバイストラッキングに対応。 [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - 世界で最も有名で広く使われているネットワークプロトコルアナライザー。 [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
 * [Apidog](https://www.apidog.com/) - API設計、ドキュメント、デバッグ、モック、テストのためのオールインワンワークスペース。
