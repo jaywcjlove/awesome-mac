@@ -356,6 +356,7 @@ Awesome Mac
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - EPUB、PDF、ウェブ記事に対応し、全文表示も備えたオープンソースのRSVP速読リーダー。 [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - すっきりしたUIと豊富な読書機能を備えたオープンソースの電子書籍リーダー。 [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - セマンティック検索、AIチャット、ノート管理に対応した電子書籍リーダー。 [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
+* [Rime](https://yorben.me/rime/) - ページだけが残る学習向けの PDF リーダー。周りのすべてがすりガラスのような霜で覆われる。 [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
 * [Scribus](https://www.scribus.net/) - プロフェッショナルなレイアウト・出版ソフトウェア。 [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - マルチプラットフォームEPUB電子書籍エディタ。 [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - PDF、CBZ、CBRフォーマットに対応し、Live Text検索機能を備えた電子書籍リーダー。 [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)

@@ -1204,6 +1204,7 @@ Awesome Mac
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - 开源 RSVP 快速阅读器，支持 EPUB、PDF 和网页文章，并提供全文视图。 [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://readest.com) - 开源电子书阅读器，界面清爽并提供丰富阅读工具。 [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - 一款支持语义搜索、AI 问答和笔记管理的电子书阅读器。[![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
+* [Rime](https://yorben.me/rime/) - 专为学习设计的 PDF 阅读器，只留下页面，周围的一切都会冻结成一层磨砂冰霜。 [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
 * [Scribus](https://www.scribus.net/) - 开源电子杂志制作软件。 [![][OSS]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - 多平台 EPUB 编辑器。 [![][OSS]](https://github.com/Sigil-Ebook/Sigil) ![][FREE]
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - 支持PDF、CBZ和CBR格式的电子书阅读器，带有Live Text搜索功能。 [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
