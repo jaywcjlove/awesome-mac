@@ -640,6 +640,7 @@ Awesome Mac
 * [GitHub Desktop](https://desktop.github.com/) - 公式GitHub GUI。 [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
 * [GitKraken](https://www.gitkraken.com/) - Windows、Mac、Linux向けの最も人気のあるGit GUI。
 * [GitOS](https://gitos.angelsaikia.com/) - リポジトリごとに正しいGitHubアカウントを自動で選ぶGitクライアント。[![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
+* [GitPico](https://github.com/WillSuo-Github/GitPico) - SwiftUI で構築されたネイティブ macOS Git クライアント。ハンク/行単位のステージング、インタラクティブリベース、Worktree、ローカル変更の復元に対応。 [![][OSS]](https://github.com/WillSuo-Github/GitPico) ![][FREE] ![][NAT]
 * [GitUp](http://gitup.co/) - シンプルで強力なGitクライアント。[![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
 * [GitX-dev](https://rowanj.github.io/gitx/) - [Pieter](https://github.com/pieter/gitx)のOS X用Git GUIのフォーク。ブランチ/タグサイドバーと各種修正を含む。 [![][OSS]](https://github.com/rowanj/gitx) ![][FREE]
 * [Heres](https://github.com/trenchrun/heres) - worktreeの概要、エージェントのノート、差分レビューを備えた、AIコーディングエージェントと共に作業するための軽量なGitクライアント。 [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
