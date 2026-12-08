@@ -1375,6 +1375,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Presspeech](https://github.com/rcourtman/presspeech) - Native push-to-talk local dictation app for Apple Silicon Macs using Parakeet TDT v3 (CoreML/ANE). [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - Open-source on-device dictation that types into any app with Parakeet or Whisper, plus meeting notes with speaker labels and summaries. [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
 * [Sayglyph](https://github.com/DamienDrash/sayglyph) - Free push-to-talk dictation in 99 languages: Whisper and a local LLM remove fillers and self-corrections in the tone of the app you are in, nothing leaves your Mac; with CLI and MCP server. [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
+* [Silu](https://silu.pro/en/) - Voice dictation and live meeting captions with English–Chinese translation, plus suggested answers for mock interviews drawn from your own CV and notes.
 * [Spokenly](https://spokenly.app/) - Voice-to-text with 100+ languages, offline mode, and AI-powered formatting.
 * [Tambourine](https://tambourinevoice.com/) - Open-source, customizable AI voice dictation that works in any app. [![][OSS]](https://github.com/kstonekuan/tambourine-voice/) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - Open-source on-device dictation that runs NVIDIA Parakeet models on the Neural Engine and types at the cursor in any app. [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
