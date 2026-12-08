@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:50:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:50:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tisty</title>
+      <link>https://www.tisty.app/</link>
+      <guid isPermaLink="false">99e83a1cd420caf03914828021aa394eabc69bac:Tisty</guid>
+      <pubDate>Tue, 08 Dec 2026 06:50:22 GMT</pubDate>
+      <category>읽기 및 쓰기 도구 / 노트 작성</category>
+      <description>Category: 읽기 및 쓰기 도구 / 노트 작성
+App: Tisty
+Description: 일반 Markdown 메모, 문서, 작업을 위한 로컬 우선 오픈 소스 워크스페이스. 선택적 암호화 동기화와 로컬 MCP 서버 지원.
+Website: https://www.tisty.app/
+Open Source: https://github.com/rgdevment/Tisty
+Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac</description>
+      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 노트 작성<br/>App: Tisty<br/>Description: 일반 Markdown 메모, 문서, 작업을 위한 로컬 우선 오픈 소스 워크스페이스. 선택적 암호화 동기화와 로컬 MCP 서버 지원.<br/>Website: https://www.tisty.app/<br/>Open Source: https://github.com/rgdevment/Tisty<br/>Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac]]></content:encoded>
+    </item>
     <item>
       <title>Needle</title>
       <link>https://yorben.me/needle/</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/DenisVisualStudio/SpaceGlance
 Commit: Add SpaceGlance (#5430)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: SpaceGlance<br/>Description: 모든 디스크의 사용 공간과 남은 공간을 메뉴 막대(링, 막대, 숫자)와 데스크톱 위젯에 표시하고, 공간이 부족하면 색으로 알려 줍니다.<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
-    </item>
-    <item>
-      <title>MicaRec</title>
-      <link>https://micalius.com/micarec/</link>
-      <guid isPermaLink="false">ed3e8c0f2a9491799facdcc2d00e247a6812c560:MicaRec</guid>
-      <pubDate>Fri, 04 Dec 2026 05:34:27 GMT</pubDate>
-      <category>데이터 복구 도구</category>
-      <description>Category: 데이터 복구 도구
-App: MicaRec
-Description: SD 카드와 외장 드라이브에서 숨김 파일을 찾고 삭제된 녹음 등 파일을 복구하는 도구로, 스캔과 미리 보기는 무료이며 복구는 유료입니다.
-Website: https://micalius.com/micarec/
-Commit: Add MicaRec to Data Recovery Tools (#5411)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed3e8c0f2a9491799facdcc2d00e247a6812c560</description>
-      <content:encoded><![CDATA[Category: 데이터 복구 도구<br/>App: MicaRec<br/>Description: SD 카드와 외장 드라이브에서 숨김 파일을 찾고 삭제된 녹음 등 파일을 복구하는 도구로, 스캔과 미리 보기는 무료이며 복구는 유료입니다.<br/>Website: https://micalius.com/micarec/<br/>Commit: Add MicaRec to Data Recovery Tools (#5411)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed3e8c0f2a9491799facdcc2d00e247a6812c560]]></content:encoded>
     </item>
   </channel>
 </rss>
