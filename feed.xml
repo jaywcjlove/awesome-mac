@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:59:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:40:54 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sseuksak</title>
+      <link>https://itchworks.net/en/sseuksak</link>
+      <guid isPermaLink="false">8306b9b9447d9f7ccb695a6fbc01d6ceb4f54607:Sseuksak</guid>
+      <pubDate>Tue, 08 Dec 2026 15:40:54 GMT</pubDate>
+      <category>Utilities / Cleanup and Uninstall</category>
+      <description>Category: Utilities / Cleanup and Uninstall
+App: Sseuksak
+Description: Menu bar cleaner that scans on a schedule for caches, logs, developer junk, old big files, duplicates and app leftovers, and moves everything to the Trash.
+Website: https://itchworks.net/en/sseuksak
+Open Source: https://github.com/taeStyle/Sseuksak
+Commit: Add Sseuksak (#5594)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8306b9b9447d9f7ccb695a6fbc01d6ceb4f54607</description>
+      <content:encoded><![CDATA[Category: Utilities / Cleanup and Uninstall<br/>App: Sseuksak<br/>Description: Menu bar cleaner that scans on a schedule for caches, logs, developer junk, old big files, duplicates and app leftovers, and moves everything to the Trash.<br/>Website: https://itchworks.net/en/sseuksak<br/>Open Source: https://github.com/taeStyle/Sseuksak<br/>Commit: Add Sseuksak (#5594)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8306b9b9447d9f7ccb695a6fbc01d6ceb4f54607]]></content:encoded>
+    </item>
     <item>
       <title>AudioAnchor</title>
       <link>https://github.com/wata/AudioAnchor</link>
@@ -720,20 +735,6 @@ Open Source: https://github.com/U-Said/FastRevers
 Commit: Add FastRevers to Input Methods (#5459)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275</description>
       <content:encoded><![CDATA[Category: Input Methods<br/>App: FastRevers<br/>Description: Russian/English keyboard layout switcher that retypes a word typed in the wrong layout and switches the layout.<br/>Website: https://fastrevers.com<br/>Open Source: https://github.com/U-Said/FastRevers<br/>Commit: Add FastRevers to Input Methods (#5459)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275]]></content:encoded>
-    </item>
-    <item>
-      <title>LuxCurve</title>
-      <link>https://github.com/nonml/LuxCurve</link>
-      <guid isPermaLink="false">8fee27c4912c719dab75945ce9267ca9505be512:LuxCurve</guid>
-      <pubDate>Fri, 04 Dec 2026 17:23:15 GMT</pubDate>
-      <category>Utilities / Quality of Life Improvements</category>
-      <description>Category: Utilities / Quality of Life Improvements
-App: LuxCurve
-Description: Open-source menu bar app that replaces automatic brightness on the built-in display with a brightness and warmth curve calibrated to your own preferences.
-Open Source: https://github.com/nonml/LuxCurve
-Commit: Add LuxCurve to Quality of Life Improvements (#5455)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512</description>
-      <content:encoded><![CDATA[Category: Utilities / Quality of Life Improvements<br/>App: LuxCurve<br/>Description: Open-source menu bar app that replaces automatic brightness on the built-in display with a brightness and warmth curve calibrated to your own preferences.<br/>Open Source: https://github.com/nonml/LuxCurve<br/>Commit: Add LuxCurve to Quality of Life Improvements (#5455)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512]]></content:encoded>
     </item>
   </channel>
 </rss>
