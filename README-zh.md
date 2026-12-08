@@ -206,6 +206,7 @@ Awesome Mac
 * [BBEdit](http://www.barebones.com/products/bbedit/) - 强大的文件编辑器，用于编辑文件，文本文件及程序源代码。
 * [Neovim](https://github.com/neovim/neovim) - 专注于可扩展性和可用性的 Vim 分支。 [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [NeatEditor](https://github.com/NeatMacApps/NeatEditor) - 快速的 macOS 原生纯文本编辑器，专注无干扰写作。 [![][OSS]](https://github.com/NeatMacApps/NeatEditor) ![][FREE] ![][NAT]
+* [notePad++++](https://notepad-plus-plus-mac.com/en/) - 支持列编辑、正则搜索和 Markdown 实时预览的原生 macOS 文本编辑器。 [![][APP]](https://apps.apple.com/cn/app/id6759166160?mt=12&l=en-GB)
 * [Nova](https://nova.app/) - 用于编写 Web 应用，长得漂亮的编辑器，Coda2 下一代编辑器。
 * [Cate](https://cate.cero-ai.com) - 基于无限缩放画布的开源 IDE，可将编辑器、终端、浏览器和 AI 代理面板自由分布在空间化工作区中。 [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
 * [CodeEdit](https://www.codeedit.app/) - 专为Mac编写的原生编辑器，轻量化且利用Mac平台的特性。 [![][OSS]](https://github.com/CodeEditApp/CodeEdit) ![][FREE]
