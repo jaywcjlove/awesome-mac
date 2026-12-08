@@ -870,6 +870,7 @@ Awesome Mac
 ### Email
 
 * [Airmail](http://airmailapp.com) - 快速的邮件客户端支持 Mac 和 iPhone。
+* [FlatInbox](https://flatinbox.com/download) - 使用自有域名的企业邮箱，团队共用收件箱，可从菜单栏在任意应用上方以面板打开。 ![][FREE]
 * [Foxmail](http://www.foxmail.com/mac/) - 快速的邮件客户端。![][FREE]
 * [网易邮箱大师](http://mail.163.com/dashi/) - 全平台的邮箱管理客户端，网易邮箱大师电脑版。 ![][FREE]
 * [MailTags](https://smallcubed.com/) - 管理和组织邮件，日程和标签进行分类邮件。
