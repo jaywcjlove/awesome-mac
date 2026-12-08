@@ -2158,7 +2158,7 @@ Awesome Mac
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Time Machineのバックアップが終わるとバックアップディスクを取り出し、定期バックアップの時刻になると再びマウントするメニューバーアプリ。 [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
 * [Tuxera NTFS](http://www.tuxera.com/products/tuxera-ntfs-for-mac/) - MacでNTFSフォーマットのドライブとの完全な読み書き互換性。
 * [WattMate](https://wattmateapp.com) - どのアプリやAIコーディングエージェントがMacBookのバッテリーを消耗しているかを、メニューバーから実際のワット数と、アプリを終了すると取り戻せる分数で確認できます。 [![][APP]](https://apps.apple.com/app/id6803641012)
-* [WheelClick](https://wheelclick.app) - トラックパッドとMagic Mouseで中クリックを使えるようにするツール。3本指クリックとタップは永久無料。 [![App Store][app-store Icon]](https://apps.apple.com/us/app/wheelclick-middle-click/id6793554096?platform=mac)
+* [WheelClick](https://wheelclick.app) - トラックパッドとMagic Mouseに中クリックを追加するメニューバーアプリ。3本指クリックとタップは無料。 [![][APP]](https://apps.apple.com/us/app/wheelclick-middle-click/id6793554096?platform=mac)
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - iPhoneを接続した際にiTunesが起動するのを防止。
 
 ## ゲームソフトウェア
