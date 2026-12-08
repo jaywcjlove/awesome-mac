@@ -892,6 +892,7 @@ Awesome Mac
 * [LocalSend](https://localsend.org/) - 跨平台的文件传输工具，界面简洁[![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - 独立的 macOS 菜单栏应用，可与兼容的 Android 设备进行双向 Google Quick Share 传输，并提供 USB MTP、Finder 共享、二维码工具及实验性的 Windows 互操作支持。 ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) -适用于 macOS 的非官方 Google Nearby Share/Quick Share 应用。 [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
+* [Plugged](https://mac.iktu.cn/plugged/) - 原生沙盒化的 macOS 安卓 USB MTP 文件传输工具，支持 4GB+ 大文件断点续传与增量相册导入，无需驱动和后台助手。 [![][APP]](https://apps.apple.com/app/id6809127752) ![][NAT]
 * [Rclone UI](https://rcloneui.com/) - Rclone 和 s3 的图形用户界面。 [![][APP]](https://apps.apple.com/app/rclone-ui/id6756127598?platform=mac) [![][OSS]](https://github.com/rclone-ui/rclone-ui) ![][FREE]
 * [Transmit](https://panic.com/transmit/) - 一个 FTP 客户端，支持 FTP + SFTP + S3。
 * [Yummy FTP](http://www.yummysoftware.com) - 专业快速，可靠的 FTP 客户端。
