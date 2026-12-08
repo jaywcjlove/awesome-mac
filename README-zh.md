@@ -1274,6 +1274,7 @@ Awesome Mac
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - 原生下载工具，磁力链接、种子、HTTP 文件与 YouTube、B 站、抖音、小红书视频在同一窗口下载，支持接管浏览器下载和边下边播。 [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
 * [Swads](https://swads.app/) - 群晖 Download Station 客户端，现代、原生、凭直觉再设计。
 * [TBD](https://tbd.yt/) - 基于 yt-dlp 的开源 YouTube 视频和音频下载工具，也可在同一 Wi-Fi 下用手机操控。 [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
+* [Torravia](https://torravia.com/) - 基于 libtorrent 的原生开源 macOS BitTorrent 客户端，支持集成搜索、下载队列、RSS 规则、种子制作与可选浏览器控制。 [![][OSS]](https://github.com/Torravia/Torravia) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - 免费的 BitTorrent 客户端 [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
 * [VODForge](https://getvodforge.com/?ref=awesome-mac) - 开源 YouTube 视频和音频下载工具，提供可浏览的媒体库。 [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
 * [XGetter](https://xgetter.com/) - 用于从主流网站下载音视频的媒体下载器。 ![][FREE]
