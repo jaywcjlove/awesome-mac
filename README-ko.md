@@ -1300,6 +1300,7 @@ Awesome Mac
 * [Lafz Prompter](https://lafz.waqasrana.space/) - MacBook 노치 아래에 표시되는 프롬프터. 화면 공유에서 숨길 수 있고, 말하는 속도에 맞춰 스크롤되며, 우르두어를 나스탈리크체로 표시합니다. [![][OSS]](https://github.com/ranawaqas-ai/lafz-prompter) ![][FREE] ![][NAT]
 * [Mac Monitor](https://github.com/Ahmadjondev/MacMonitor) - 메모리 압력에 초점을 맞춘 RAM, CPU, 네트워크, 디스크용 경량 메뉴 막대 모니터. [![][OSS]](https://github.com/Ahmadjondev/MacMonitor) ![][FREE] ![][NAT]
 * [MacFanPro](https://github.com/macfanpro/macfanpro) - Apple Silicon Mac용 팬 제어 도구. 메뉴 막대 앱, 온도 기반 프로필, CLI를 제공. [![][OSS]](https://github.com/macfanpro/macfanpro) ![][FREE] ![][NAT]
+* [MenuDart](https://studiojin.dev/ko/menudart/) - 노치나 붐비는 메뉴 막대에 가려진 앱 메뉴와 메뉴 막대 아이콘을 포인터 옆 팝업으로 여는 앱. ![][NAT]
 * [Nook](https://github.com/siliconile/Nook) - 브라우저를 포함한 모든 플레이어의 재생 컨트롤, 볼륨·밝기 HUD, 집중 타이머, 미리 알림, 할 일, Markdown 메모, 파일 선반을 노치에 담은 오픈 소스 앱. [![][OSS]](https://github.com/siliconile/Nook) ![][FREE] ![][NAT]
 * [Openbar](https://openbar.run) - Claude Code, Codex 등 31가지 코딩 에이전트 세션을 노치에 모아 보여 주고, 전체 명령이나 diff를 보며 도구 실행을 허용하고 질문에 답하고 답장을 보낼 수 있는 앱. 메뉴 막대 도구 모음 포함. [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
 * [Out to Sea](https://sea.cwdx.md) - 메뉴 막대 휴식 알림 앱. 휴식 시간이 되면 실시간으로 그려지는 바다가 화면을 채우고, 먼 곳을 바라보게 한 뒤 1분간 느린 호흡을 안내합니다. [![][OSS]](https://github.com/cwdx/out-to-sea) ![][FREE]
