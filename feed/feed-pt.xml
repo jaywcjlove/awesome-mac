@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:07:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:55:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>GitPico</title>
+      <link>https://github.com/WillSuo-Github/GitPico</link>
+      <guid isPermaLink="false">55245e16452879c8c9873ff049e4e8f583953bfb:GitPico</guid>
+      <pubDate>Tue, 08 Dec 2026 09:55:29 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Controle de Versão</category>
+      <description>Category: Ferramentas para Desenvolvedores / Controle de Versão
+App: GitPico
+Description: Cliente Git nativo em SwiftUI para macOS com staging por bloco/linha, rebase interativo, worktrees e recuperação local.
+Open Source: https://github.com/WillSuo-Github/GitPico
+Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: GitPico<br/>Description: Cliente Git nativo em SwiftUI para macOS com staging por bloco/linha, rebase interativo, worktrees e recuperação local.<br/>Open Source: https://github.com/WillSuo-Github/GitPico<br/>Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb]]></content:encoded>
+    </item>
     <item>
       <title>Qubit</title>
       <link>https://usequbit.app</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/OptiGTO/ForceLookupAI
 Commit: Add ForceLookupAI to AI Tools (#5296)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: ForceLookupAI<br/>Description: App nativo na barra de menus que transforma o Force Click em um popover de consulta com IA usando qualquer CLI local como Claude Code, Codex, Ollama, Gemini CLI ou scripts personalizados.<br/>Open Source: https://github.com/OptiGTO/ForceLookupAI<br/>Commit: Add ForceLookupAI to AI Tools (#5296)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b0d02ed2e6e84c76b2032e53fae50f35b465d6d]]></content:encoded>
-    </item>
-    <item>
-      <title>Lydie</title>
-      <link>https://lydie.co/</link>
-      <guid isPermaLink="false">3551a2e3c2d8a8b76acbc759ea39f7f65c880b66:Lydie</guid>
-      <pubDate>Tue, 01 Dec 2026 03:47:25 GMT</pubDate>
-      <category>Ferramentas de Leitura e Escrita / Anotações</category>
-      <description>Category: Ferramentas de Leitura e Escrita / Anotações
-App: Lydie
-Description: Aplicativo de escrita de código aberto para uma pasta de arquivos Markdown, com blocos e bancos de dados no estilo do Notion.
-Website: https://lydie.co/
-Open Source: https://github.com/lydiehq/lydie
-Commit: Add Lydie to Note-taking (#5276)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Anotações<br/>App: Lydie<br/>Description: Aplicativo de escrita de código aberto para uma pasta de arquivos Markdown, com blocos e bancos de dados no estilo do Notion.<br/>Website: https://lydie.co/<br/>Open Source: https://github.com/lydiehq/lydie<br/>Commit: Add Lydie to Note-taking (#5276)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3551a2e3c2d8a8b76acbc759ea39f7f65c880b66]]></content:encoded>
     </item>
   </channel>
 </rss>
