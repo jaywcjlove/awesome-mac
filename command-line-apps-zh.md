@@ -145,6 +145,7 @@
 * [Mercury CLI](https://mercury-cli.ai) - 适用于 macOS、Linux 和 Windows 的开源终端 AI 编程代理，支持并行会话、隔离 git worktree 子代理、80 多家模型提供商、跨会话项目记忆、LSP 与 DAP 调试器。 [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - 在终端中检查和清理通过 USB 连接的 iPhone：存储、应用、媒体和实时系统日志查看器。无需越狱。 [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - 朗读开发者术语的正确发音 — 社区发音词典，收录 1650+ 带出处的词条（kubectl、nginx、GIF、JSON），基于 macOS say 命令。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
+* [shipvet](https://bradley0710.github.io/shipvet/) - 零依赖本地优先的 AI 代码与 MCP 安全扫描 CLI，离线检测 7 大生态依赖幻觉投毒、硬编码密钥、BiDi 提示词注入、IaC 缺陷以及 Claude/Codex 上下文 Token 预算。 [![][OSS]](https://github.com/bradley0710/shipvet) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 查询剩余额度并一键切换 Claude Code、Codex、Cursor、Kimi Code 与 OpenCode 多账号，无需重复登录。 [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
 
