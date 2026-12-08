@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:18:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:55:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>GitPico</title>
+      <link>https://github.com/WillSuo-Github/GitPico</link>
+      <guid isPermaLink="false">55245e16452879c8c9873ff049e4e8f583953bfb:GitPico</guid>
+      <pubDate>Tue, 08 Dec 2026 09:55:29 GMT</pubDate>
+      <category>개발 도구 / 버전 관리</category>
+      <description>Category: 개발 도구 / 버전 관리
+App: GitPico
+Description: SwiftUI로 제작된 네이티브 macOS Git 클라이언트. 헝크/라인 단위 스테이징, 인터랙티브 리베이스, Worktree, 로컬 변경 복구를 지원합니다.
+Open Source: https://github.com/WillSuo-Github/GitPico
+Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 버전 관리<br/>App: GitPico<br/>Description: SwiftUI로 제작된 네이티브 macOS Git 클라이언트. 헝크/라인 단위 스테이징, 인터랙티브 리베이스, Worktree, 로컬 변경 복구를 지원합니다.<br/>Open Source: https://github.com/WillSuo-Github/GitPico<br/>Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb]]></content:encoded>
+    </item>
     <item>
       <title>Plainsay</title>
       <link>https://plainsay.app/</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/dylenq/macos-parametric-eq
 Commit: Add EQ to Audio and Video Tools (#5394)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8</description>
       <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: EQ<br/>Description: AutoEq 프로필을 불러올 수 있고 오디오 드라이버가 필요 없는 무료 오픈 소스 시스템 전체 파라메트릭 이퀄라이저.<br/>Website: https://dylenq.github.io/macos-parametric-eq/<br/>Open Source: https://github.com/dylenq/macos-parametric-eq<br/>Commit: Add EQ to Audio and Video Tools (#5394)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8]]></content:encoded>
-    </item>
-    <item>
-      <title>vz</title>
-      <link>https://rayanparsa.github.io/vz/</link>
-      <guid isPermaLink="false">6e458f635531d6170c3191a2a2fd46d39f4b017e:vz</guid>
-      <pubDate>Fri, 04 Dec 2026 07:27:34 GMT</pubDate>
-      <category>개발 도구 / 가상화</category>
-      <description>Category: 개발 도구 / 가상화
-App: vz
-Description: 하나의 YAML 파일로 Linux 가상 머신, 스위치, 케이블로 구성된 랩을 만드는 오픈소스 명령줄 도구.
-Website: https://rayanparsa.github.io/vz/
-Open Source: https://github.com/rayanparsa/vz
-Commit: Add vz to Virtualization (#5392)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 가상화<br/>App: vz<br/>Description: 하나의 YAML 파일로 Linux 가상 머신, 스위치, 케이블로 구성된 랩을 만드는 오픈소스 명령줄 도구.<br/>Website: https://rayanparsa.github.io/vz/<br/>Open Source: https://github.com/rayanparsa/vz<br/>Commit: Add vz to Virtualization (#5392)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e]]></content:encoded>
     </item>
   </channel>
 </rss>
