@@ -240,6 +240,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OnlyOffice](https://www.onlyoffice.com/) - Office suite with document, spreadsheet, and presentation editors. [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages](https://apps.apple.com/app/pages/id361309726?platform=mac) - Documents that stand apart. ![][FREE] [![][APP]](https://apps.apple.com/app/pages/id361309726?platform=mac)
 * [SoftMaker Office](https://www.softmaker.com/en/softmaker-office) - A complete office suite that aims for full compatibility with Microsoft Office documents.
+* [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - Cue desk for PowerPoint and PDF at live events: fullscreen slides on the projector and Presenter View on the speaker's display. [![][OSS]](https://github.com/srdjankotarlic/stagedeck) ![][FREE]
 * [WPS](https://www.wps.com/mac) - Is a cross-platform office software suite. ![][FREE]
 
 ### Markdown Tools [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)

@@ -240,6 +240,7 @@ Awesome Mac
 * [OnlyOffice](https://www.onlyoffice.com/) - 文書、スプレッドシート、プレゼンテーション編集を備えたオフィススイート。 [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages](https://apps.apple.com/app/pages/id361309726?platform=mac) - 際立つ文書を作成。 ![][FREE] [![][APP]](https://apps.apple.com/app/pages/id361309726?platform=mac)
 * [SoftMaker Office](https://www.softmaker.com/en/softmaker-office) - Microsoft Officeドキュメントとの完全な互換性を目指した総合オフィススイート。
+* [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - ライブイベント向けの PowerPoint と PDF のキューデスク。プロジェクターに全画面スライド、講演者用ディスプレイに発表者ビューを表示。 [![][OSS]](https://github.com/srdjankotarlic/stagedeck) ![][FREE]
 * [WPS](https://www.wps.com/mac) - クロスプラットフォームのオフィスソフトウェアスイート。 ![][FREE]
 
 ### Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
