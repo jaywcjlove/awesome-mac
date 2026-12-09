@@ -1492,6 +1492,7 @@ Awesome Mac
 * [OffSight](https://storiinnovations.github.io/OffSight/) - ライブ映像を許可するまで会議アプリに「カメラオフ」画像を表示する、ソフトウェア製のカメラシャッター。 [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - マイクとWebカメラのアクセスを監視するツール。 [![][OSS]](https://github.com/objective-see/OverSight) ![][FREE]
 * [ParetoSecurity](https://paretosecurity.com/) - Macの基本的なセキュリティ衛生を自動的に監査するメニューバーアプリ。 [![][OSS]](https://github.com/ParetoSecurity/pareto-mac)
+* [Parole](https://parole.sh) - Claude Code、Codex、Cursor などの AI コーディングエージェントから本物の API キーを遠ざけるツール。.env には偽のキーだけを置き、ローカルプロキシが許可したホストにだけ本物のキーを付け、危険な操作には Touch ID を求める。 [![][OSS]](https://github.com/singularityguild/parole)
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - Little Snitch風の世界地図表示、ルール管理、DNS over HTTPS、pfベースのブロックに対応したオープンソースのアプリケーションファイアウォール（テレメトリなし）。 [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - 汎用ランサムウェア検出。 [![][OSS]](https://github.com/objective-see/RansomWhere)
 * [Santa](https://northpole.security/) - バイナリとファイルアクセスを制御する認可システム。 [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
