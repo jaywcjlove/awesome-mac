@@ -749,6 +749,7 @@ Awesome Mac
 * [Claude God](https://claudegod.app) - 用于监控 Claude 用量、成本和会话统计的工具。 [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
 * [Claude Usage](https://github.com/Bread-bang/claude-usage) - 用于 Claude Code 的菜单栏应用，在状态行中分窗格显示上下文，会话与每周用量始终可见。无需运行 usage、context 等命令即可查看。 [![][OSS]](https://github.com/Bread-bang/claude-usage) ![][FREE]
 * [Claude Usage Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) - 通过实时计数器跟踪 Claude 用量的工具。 [![][OSS]](https://github.com/theDanButuc/Claude-Usage-Monitor) ![][FREE]
+* [Claude Usage Widget](https://github.com/botikadar/claude-usage-widget) - 悬浮置顶卡片，显示 Claude 套餐用量（会话与每周限额、重置时间、预计续费日期），支持多个 Claude Code 账户。 [![][OSS]](https://github.com/botikadar/claude-usage-widget) ![][FREE] ![][NAT]
 * [Claudoscope](https://github.com/cordwainersmith/claudoscope) - 用于浏览和分析 Claude Code 会话的工具。 [![][OSS]](https://github.com/cordwainersmith/claudoscope) ![][FREE]
 * [ClawdHome](https://clawdhome.app/) - 用一个控制台管理多个相互隔离的 OpenClaw 网关实例。 [![][OSS]](https://github.com/ThinkInAIXYZ/clawdhome) ![][NAT]
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - 适用于 Claude Code 的菜单栏代码块选择器和会话浏览器。 [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
