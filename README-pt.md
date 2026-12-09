@@ -383,6 +383,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Chmox](https://chmox.sourceforge.net/) - Leia documentos CHM no seu Mac. ![][FREE]
 * [Highlights](https://highlightsapp.net) - O leitor de PDF para pesquisa no Mac, iPad e iPhone. ![][FREE]
 * [Lemma](https://github.com/fus3r/lemma) - Leitor de PDF para livros e artigos de matemática que transforma referências a teoremas e equações em links, recolhe demonstrações e verifica as derivações que você escreve. [![][OSS]](https://github.com/fus3r/lemma) ![][FREE]
+* [ModernTex](https://purplelink.llc/moderntex/?utm_source=awesome-mac&utm_content=moderntex-awesome-mac-261208) - Editor LaTeX nativo com pré-visualização de PDF sincronizada, erros de compilação em linguagem simples e verificações antes da submissão. ![][NAT]
 * [OffPDF](https://offpdf.com/) - Caixa de ferramentas de PDF offline e de código aberto para Macs com chip Apple silicon, que mescla, divide, converte, comprime e aplica OCR em arquivos localmente. [![][OSS]](https://github.com/McanKul/offpdf) ![][FREE]
 * [PDF Auditor](https://pura-vida.in/apps/pdf-auditor/?utm_source=github&utm_medium=awesome-mac) - Ferramenta de inspeção de PDF para analisar metadados, estrutura e riscos de segurança. [![][APP]](https://apps.apple.com/app/apple-store/id6738956506?pt=127483661&ct=GitHub&mt=8&platform=mac)
 * [PDF Expert](https://pdfexpert.com/) - Leia, anote e edite PDFs, altere textos e imagens.
