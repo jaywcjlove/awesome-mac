@@ -193,6 +193,7 @@ Awesome Mac
 * [Aurora Editor](https://auroraeditor.com/) - macOS용 경량 코드 편집기 (IDE). [![][OSS]](https://github.com/AuroraEditor/AuroraEditor)
 * [Bootstrap Studio](https://bootstrapstudio.io/) - Bootstrap 프레임워크를 사용하여 반응형 웹사이트를 제작할 수 있는 강력한 데스크톱 앱.
 * [LiteEdit](https://arietan.github.io/lite-edit/) - 1MB 미만의 경량 네이티브 코드 편집기, 구문 강조와 파일 트리 제공. [![][OSS]](https://github.com/arietan/lite-edit) ![][FREE]
+* [MacPad](https://github.com/nks-hub/nks-macpad) - 초안 복구와 고정 메모를 지원하는 탭 방식 네이티브 텍스트 편집기, 현재는 소스에서 빌드해야 함. [![][OSS]](https://github.com/nks-hub/nks-macpad) ![][FREE]
 * [Nova](https://nova.app/) - Panic에서 만든 아름답고 빠르고 유연한 네이티브 Mac 코드 편집기.
 * [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - 단순하고 집중을 방해하지 않는 메모장. ![][FREE] [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
 * [Sublime Text](http://www.sublimetext.com/3) - 빠른 인터페이스와 플러그인 생태계를 갖춘 텍스트 편집기. [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)

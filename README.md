@@ -214,6 +214,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Lapce](https://lapce.dev/) - Lightning-fast and powerful code editor. [![][OSS]](https://github.com/lapce/lapce) ![][FREE]
 * [LightTable](https://lighttable.com/) - The next generation code editor. [![][OSS]](https://github.com/LightTable/LightTable) ![][FREE]
 * [LiteEdit](https://arietan.github.io/lite-edit/) - Fast, native macOS code editor under 1 MB — Swift and AppKit, no Electron. [![][OSS]](https://github.com/arietan/lite-edit) ![][FREE]
+* [MacPad](https://github.com/nks-hub/nks-macpad) - Native tabbed text editor with draft recovery and pinned notes, currently built from source. [![][OSS]](https://github.com/nks-hub/nks-macpad) ![][FREE]
 * [MacVim](https://github.com/macvim-dev/macvim) - the text editor Vim - for macOS. [![][OSS]](https://github.com/macvim-dev/macvim) ![][FREE]
 * [micro](https://micro-editor.github.io) - Modern and intuitive terminal-based text editor. [![][OSS]](https://github.com/ory/editor) ![][FREE]
 * [Neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability. [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
