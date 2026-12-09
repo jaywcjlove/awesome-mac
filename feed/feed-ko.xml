@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:23:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:53:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Resonant</title>
+      <link>https://www.onresonant.com</link>
+      <guid isPermaLink="false">a07d8fe10eb46840847ecbca9729afbbce7942dc:Resonant</guid>
+      <pubDate>Wed, 09 Dec 2026 02:53:26 GMT</pubDate>
+      <category>음성 텍스트 변환 (Voice-to-Text)</category>
+      <description>Category: 음성 텍스트 변환 (Voice-to-Text)
+App: Resonant
+Description: 11개 도구로 구성된 MCP 서버를 내장한 Mac용 무료 오픈 소스 로컬 음성 받아쓰기 및 봇 없는 회의 전사 앱.
+Website: https://www.onresonant.com
+Open Source: https://github.com/tohmsc/resonant-community
+Commit: Add Resonant to Voice-to-Text (#5659)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a07d8fe10eb46840847ecbca9729afbbce7942dc</description>
+      <content:encoded><![CDATA[Category: 음성 텍스트 변환 (Voice-to-Text)<br/>App: Resonant<br/>Description: 11개 도구로 구성된 MCP 서버를 내장한 Mac용 무료 오픈 소스 로컬 음성 받아쓰기 및 봇 없는 회의 전사 앱.<br/>Website: https://www.onresonant.com<br/>Open Source: https://github.com/tohmsc/resonant-community<br/>Commit: Add Resonant to Voice-to-Text (#5659)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a07d8fe10eb46840847ecbca9729afbbce7942dc]]></content:encoded>
+    </item>
     <item>
       <title>Notch Studio</title>
       <link>https://dark-shaun.github.io/NotchStudio/</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/U-Said/FastRevers
 Commit: Add FastRevers to Input Methods (#5459)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275</description>
       <content:encoded><![CDATA[Category: 입력기<br/>App: FastRevers<br/>Description: 러시아어/영어 키보드 레이아웃 전환기로, 잘못된 레이아웃으로 입력한 단어를 다시 입력하고 레이아웃을 전환합니다.<br/>Website: https://fastrevers.com<br/>Open Source: https://github.com/U-Said/FastRevers<br/>Commit: Add FastRevers to Input Methods (#5459)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275]]></content:encoded>
-    </item>
-    <item>
-      <title>LuxCurve</title>
-      <link>https://github.com/nonml/LuxCurve</link>
-      <guid isPermaLink="false">8fee27c4912c719dab75945ce9267ca9505be512:LuxCurve</guid>
-      <pubDate>Fri, 04 Dec 2026 17:23:15 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: LuxCurve
-Description: 내장 디스플레이의 자동 밝기 조절을 사용자 취향에 맞게 보정한 밝기 및 색온도 곡선으로 대체하는 오픈 소스 메뉴 막대 앱.
-Open Source: https://github.com/nonml/LuxCurve
-Commit: Add LuxCurve to Quality of Life Improvements (#5455)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: LuxCurve<br/>Description: 내장 디스플레이의 자동 밝기 조절을 사용자 취향에 맞게 보정한 밝기 및 색온도 곡선으로 대체하는 오픈 소스 메뉴 막대 앱.<br/>Open Source: https://github.com/nonml/LuxCurve<br/>Commit: Add LuxCurve to Quality of Life Improvements (#5455)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512]]></content:encoded>
     </item>
   </channel>
 </rss>
