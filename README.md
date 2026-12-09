@@ -1147,6 +1147,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - Independent macOS menu-bar app for two-way Google Quick Share transfers with compatible Android devices, plus USB MTP, Finder sharing, QR tools, and experimental Windows interoperability. ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - An unofficial Google Nearby Share/Quick Share app for macOS. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Rclone UI](https://rcloneui.com/) - The GUI for Rclone & S3. [![][APP]](https://apps.apple.com/app/rclone-ui/id6756127598?platform=mac) [![][OSS]](https://github.com/rclone-ui/rclone-ui) ![][FREE]
+* [Sidekick](https://sidekickapp.in/) - Pairs an Android phone with a Mac over local Wi-Fi for file transfer, screen mirroring, and clipboard sharing. [![][OSS]](https://github.com/chetanpujari5105/sidekick) ![][FREE]
 * [Transmit](https://panic.com/transmit/) - Highly flexible and intuitive FTP client, supports SFTP, S3 and iDisk/WebDAV.
 
 ## Data Recovery Tools
