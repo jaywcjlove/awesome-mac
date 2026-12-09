@@ -218,6 +218,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [micro](https://micro-editor.github.io) - Modern and intuitive terminal-based text editor. [![][OSS]](https://github.com/ory/editor) ![][FREE]
 * [Neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability. [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [NeatEditor](https://github.com/NeatMacApps/NeatEditor) - Fast, native macOS plain-text editor for distraction-free writing. [![][OSS]](https://github.com/NeatMacApps/NeatEditor) ![][FREE] ![][NAT]
+* [notePad++++](https://notepad-plus-plus-mac.com/) - Notepad++-style text editor with tabs, column mode, regex search, and Markdown, HTML, JSON, YAML, and XML tools. The open-source Tauri edition supports macOS development builds; the App Store edition is distributed separately. [![][OSS]](https://github.com/stevetalkai/notepad4plus) [![][APP]](https://apps.apple.com/app/id6759166160?platform=mac)
 * [Nova](https://nova.app/) - The beautiful, fast, flexible, native Mac code editor from Panic.
 * [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - Simple distraction-free notepad. ![][FREE] [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
 * [Sublime Text](https://www.sublimetext.com/3) - Text editor with a fast interface and plugin ecosystem. For more plugins, check [Sublime Text Plugins](editor-plugin-zh.md#sublime-text-plugin). [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)
