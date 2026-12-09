@@ -1443,6 +1443,7 @@ Awesome Mac
 * [Murus](https://www.murusfirewall.com/) - 强大、灵活且易于理解使用的防火墙，官方提供多种不同的APP以提供不同功能的组合。最基础的免费版本`Murus Lite`是纯粹基于传入端口的防火墙，跟基于应用程序的macOS原生防火墙形成有效互补。![][FREE]
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - 开源应用防火墙，提供类似 Little Snitch 的世界地图、规则管理、DNS over HTTPS 和基于 pf 的拦截，并且无遥测。 [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - 用于扫描和移除恶意软件的安全工具。 ![][FREE]
+* [Outbound Veil](https://purplelink.llc/outbound-veil/?utm_source=awesome-mac&utm_content=outbound-veil-awesome-mac-261208) - 在任意应用中检查你输入的内容是否包含个人信息，并在发送前显示提示标记，所有检查都在 Mac 本地完成。 ![][NAT]
 * [OffSight](https://storiinnovations.github.io/OffSight/) - 软件实现的摄像头快门，在你批准实时视频之前，会议应用只能看到“摄像头已关闭”画面。 [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - 用于监控麦克风和摄像头访问的工具。 ![][FREE]
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - 通用 Ransomware 检测。

@@ -1485,6 +1485,7 @@ Awesome Mac
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Touch ID、Apple Watch、またはパスワードで任意のmacOSアプリをロックし、全モニターにぼかしオーバーレイを表示するツール。 [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - マルウェアを検出・除去するセキュリティツール。 ![][FREE]
 * [Mana Security](https://github.com/manasecurity/mana-security-app) - 個人向けの脆弱性管理アプリ。 [![][OSS]](https://github.com/manasecurity/mana-security-app)
+* [Outbound Veil](https://purplelink.llc/outbound-veil/?utm_source=awesome-mac&utm_content=outbound-veil-awesome-mac-261208) - 任意のアプリで入力した内容に個人情報が含まれていないかを送信前に確認してバッジで知らせる、Mac上だけで動作するツール。 ![][NAT]
 * [Vulert](https://vulert.com) - オープンソース依存関係の脆弱性を監視するサービス。
 * [OffSight](https://storiinnovations.github.io/OffSight/) - ライブ映像を許可するまで会議アプリに「カメラオフ」画像を表示する、ソフトウェア製のカメラシャッター。 [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - マイクとWebカメラのアクセスを監視するツール。 [![][OSS]](https://github.com/objective-see/OverSight) ![][FREE]
