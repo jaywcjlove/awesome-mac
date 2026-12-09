@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:48:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:57:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Autark</title>
+      <link>https://openautark.com/</link>
+      <guid isPermaLink="false">0a42542680a5bd8939d873c3a012b0ddf69cd8eb:Autark</guid>
+      <pubDate>Wed, 09 Dec 2026 04:57:15 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: Autark
+Description: App de desktop de código aberto em que um agente gerente monta uma equipe de agentes de IA que passam tarefas entre si e trabalham por agendamento, usando o plano Claude ou ChatGPT que você já tem.
+Website: https://openautark.com/
+Open Source: https://github.com/teydra/OpenAutark
+Commit: Add Autark to AI Tools (#5691)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a42542680a5bd8939d873c3a012b0ddf69cd8eb</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Autark<br/>Description: App de desktop de código aberto em que um agente gerente monta uma equipe de agentes de IA que passam tarefas entre si e trabalham por agendamento, usando o plano Claude ou ChatGPT que você já tem.<br/>Website: https://openautark.com/<br/>Open Source: https://github.com/teydra/OpenAutark<br/>Commit: Add Autark to AI Tools (#5691)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a42542680a5bd8939d873c3a012b0ddf69cd8eb]]></content:encoded>
+    </item>
     <item>
       <title>Deck</title>
       <link>https://deckclip.app/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/Nishanshetty/feedlight
 Commit: Add Feedlight to RSS (#5343)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/286cd58d411552e613a46bf509e0b9563833a178</description>
       <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / RSS<br/>App: Feedlight<br/>Description: Leitor de RSS privado, com pontos-chave e chat por IA local, e leitura em voz alta com as vozes nativas do Mac.<br/>Website: https://www.feedlight.app<br/>Open Source: https://github.com/Nishanshetty/feedlight<br/>Commit: Add Feedlight to RSS (#5343)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/286cd58d411552e613a46bf509e0b9563833a178]]></content:encoded>
-    </item>
-    <item>
-      <title>Pastille</title>
-      <link>https://getpastille.pages.dev</link>
-      <guid isPermaLink="false">994647e0aefb54ada9080e70dd451f12896d7a54:Pastille</guid>
-      <pubDate>Wed, 02 Dec 2026 03:47:11 GMT</pubDate>
-      <category>Utilitários / Ferramentas de Área de Transferência</category>
-      <description>Category: Utilitários / Ferramentas de Área de Transferência
-App: Pastille
-Description: Gerenciador de área de transferência de código aberto e focado no teclado, para Mac e GNOME, com busca de texto dentro de imagens, quadros e histórico criptografado no disco.
-Website: https://getpastille.pages.dev
-Open Source: https://github.com/getpastille/pastille
-Commit: Add Pastille to Clipboard Tools (#5329)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Área de Transferência<br/>App: Pastille<br/>Description: Gerenciador de área de transferência de código aberto e focado no teclado, para Mac e GNOME, com busca de texto dentro de imagens, quadros e histórico criptografado no disco.<br/>Website: https://getpastille.pages.dev<br/>Open Source: https://github.com/getpastille/pastille<br/>Commit: Add Pastille to Clipboard Tools (#5329)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54]]></content:encoded>
     </item>
   </channel>
 </rss>
