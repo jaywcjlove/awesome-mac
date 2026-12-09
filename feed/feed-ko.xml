@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:22:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:33:33 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DetectRadarBar</title>
+      <link>https://detectradar.com/en/macos/</link>
+      <guid isPermaLink="false">1c44c113e5eabc46b85a2c6822b645d8726afeea:DetectRadarBar</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:33 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: DetectRadarBar
+Description: 현재 출구 IP 및 네트워크 유형(DCH / RES / ISP), TUN/PAC/시스템 프록시 경로, IPv6 유출 경고 및 온디맨드 AI API 연결 상태를 메뉴 막대에 표시하는 네이티브 앱.
+Website: https://detectradar.com/en/macos/
+Open Source: https://github.com/harrisonwang/detect-radar
+Commit: Add DetectRadarBar to Menu Bar Tools (#5569)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: DetectRadarBar<br/>Description: 현재 출구 IP 및 네트워크 유형(DCH / RES / ISP), TUN/PAC/시스템 프록시 경로, IPv6 유출 경고 및 온디맨드 AI API 연결 상태를 메뉴 막대에 표시하는 네이티브 앱.<br/>Website: https://detectradar.com/en/macos/<br/>Open Source: https://github.com/harrisonwang/detect-radar<br/>Commit: Add DetectRadarBar to Menu Bar Tools (#5569)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea]]></content:encoded>
+    </item>
     <item>
       <title>Kaeso</title>
       <link>https://kaeso.app/mac</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/KRTirtho/spotube
 Commit: Add Spotube to Audio and Video Tools (#5494)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642</description>
       <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Spotube<br/>Description: 플러그인으로 동작하는 크로스 플랫폼 오픈 소스 음악 스트리밍 앱으로, 동기화된 가사와 트랙 다운로드를 지원합니다.<br/>Website: https://spotube.org<br/>Open Source: https://github.com/KRTirtho/spotube<br/>Commit: Add Spotube to Audio and Video Tools (#5494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642]]></content:encoded>
-    </item>
-    <item>
-      <title>Seven</title>
-      <link>https://github.com/crismakes/Seven</link>
-      <guid isPermaLink="false">81c242e20c8b279d956066a9413ec50814aebdaa:Seven</guid>
-      <pubDate>Sat, 05 Dec 2026 14:30:57 GMT</pubDate>
-      <category>번역 도구</category>
-      <description>Category: 번역 도구
-App: Seven
-Description: 스크린샷에서 원문 위치에 번역을 표시하고 주석과 온디바이스 OCR을 지원하는 메뉴 막대 도구.
-Open Source: https://github.com/crismakes/Seven
-Commit: Add Seven to Translation Tools (#5492)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa</description>
-      <content:encoded><![CDATA[Category: 번역 도구<br/>App: Seven<br/>Description: 스크린샷에서 원문 위치에 번역을 표시하고 주석과 온디바이스 OCR을 지원하는 메뉴 막대 도구.<br/>Open Source: https://github.com/crismakes/Seven<br/>Commit: Add Seven to Translation Tools (#5492)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa]]></content:encoded>
     </item>
   </channel>
 </rss>
