@@ -799,7 +799,7 @@ Awesome Mac
 * [Orchard](https://orchard.5km.tech/) - 用于连接 AI 助手与 Apple 应用的 MCP 服务。
 * [Oya Factory (Keel)](https://oyafactory.com) - 桌面软件工厂，可让编码智能体在独立的 Git 分支上工作，并集中审查改动和测试结果。 [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - 开源桌面应用，支持直接在排好版的 PDF 上画框批注，由 Claude Code、Codex、Cursor 等编程智能体在独立 Git 工作树中改稿，并以渲染后的排版级前后对比审阅合并。 [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
-* [Podcast to Notion Skill](https://github.com/JinghaoZhao/podcast-to-notion-skill) - 面向 Apple Silicon 的本地优先播客说话人分离与转录工具及 Agent Skill（Senko CoreML + MLX Qwen3-ASR，零外部 API Key），支持小宇宙/Apple Podcasts/RSS/Spotify/YouTube 与 Podwise 风格中英双语 Notion MCP 同步。 [![][OSS]](https://github.com/JinghaoZhao/podcast-to-notion-skill) ![][FREE]
+* [Podcast Agent Skill](https://github.com/JinghaoZhao/podcast-agent-skill) - 跨平台本地优先播客 AI Agent Skill 与 CLI（支持 15+ 国内外平台、Apple Silicon MLX/CoreML + faster-whisper 零 Key 转写、9 语种双语与跨集问答），一键导出至 Obsidian、Notion MCP、Readwise、Logseq、Anki、SRT 等 11 种格式。 [![][OSS]](https://github.com/JinghaoZhao/podcast-agent-skill) ![][FREE]
 * [Prevail](https://prevail.sh) - 本地优先的 AI「人生操作系统」：按生活领域运行任意模型，数据保存在本机的纯 Markdown 库中。已签名并公证。 [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - 原生应用，以停靠在屏幕边缘的圆环显示 Claude Code、Codex、Cursor、Copilot 等 70 多个 AI 编程服务的剩余额度。 [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
 * [Quail](https://quail-ai.app) - 在 Apple 芯片上运行 GGUF 与 MLX 模型的本地模型服务器，提供 OpenAI 和 Anthropic 兼容 API，可连接 Claude Code、Codex 等工具。 [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
