@@ -1507,6 +1507,7 @@ Awesome Mac
 * [Uptick](https://chengffei.github.io/uptick/) - App Store, Sparkle, Electron 업데이트 피드, Homebrew에서 업데이트를 찾고 설치 전에 다운로드를 검증하는 오픈소스 앱 업데이터. [![][OSS] ![][FREE]](https://github.com/chengffei/uptick)
 * [Verticar](https://github.com/sarogreco/Verticar) - Sidecar를 통해 iPad를 세로 방향 보조 디스플레이로 사용하는 오픈 소스 앱. [![][OSS]](https://github.com/sarogreco/Verticar) ![][FREE] ![][NAT]
 * [WaifuX](https://jipika.github.io/WaifuX) - 배경화면, 동적 배경, 애니메이션 영상을 한곳에서 즐길 수 있는 오픈 소스 ACG 앱입니다. [![][OSS]](https://github.com/jipika/WaifuX) ![][FREE]
+* [Weatherling](https://www.weatherling.app/) - 창과 상호작용하는 비, 눈, 낙엽, 햇빛 효과를 데스크톱에 더하는 날씨 애니메이션 앱. [![App Store][app-store Icon]](https://apps.apple.com/app/id6813641198)
 * [Yado](https://yado.house/) - Mac에서 iPhone을 관리하는 네이티브 앱. 중복 사진, 큰 동영상, 쓰지 않는 앱 정리와 홈 화면 정리, 파일 전송, Mac 백업을 지원. ![][NAT]
 * [Fan Curve](https://github.com/8thlyr/fan-curve) - CPU 온도에 따라 팬 속도를 조절하는 Apple Silicon Mac용 오픈 소스 팬 곡선 컨트롤러. [![][OSS]](https://github.com/8thlyr/fan-curve) ![][FREE] ![][NAT]
 * [Fannic](https://github.com/HanryYu/Fannic) - 예측 가능한 Mac 냉각을 위한 네이티브 팬 제어 앱. 사용자 지정 온도 곡선, 온도에 따라 반응하는 메뉴 막대와 시간 제한 속도 고정, 안전 복구 XPC 헬퍼 제공. [![][OSS]](https://github.com/HanryYu/Fannic) ![][FREE] ![][NAT]
