@@ -876,6 +876,7 @@ Awesome Mac
 
 * [Airmail](http://airmailapp.com) - 快速的邮件客户端支持 Mac 和 iPhone。
 * [Foxmail](http://www.foxmail.com/mac/) - 快速的邮件客户端。![][FREE]
+* [Premail](https://www.premail.pro/) - 适用于 Gmail、Outlook 和 iCloud 的 AI 邮件过滤助手，可与现有邮件客户端配合使用。 ![Freeware][Freeware Icon]
 * [网易邮箱大师](http://mail.163.com/dashi/) - 全平台的邮箱管理客户端，网易邮箱大师电脑版。 ![][FREE]
 * [MailTags](https://smallcubed.com/) - 管理和组织邮件，日程和标签进行分类邮件。
 * [Nylas Mail](https://nylas.com/nylas-mail/) - 免费邮件客户端。  [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]

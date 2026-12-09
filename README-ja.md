@@ -1125,6 +1125,7 @@ Awesome Mac
 * [Nylas Mail](https://nylas.com/nylas-mail/) - モダンなWebテクノロジーで構築された拡張可能なデスクトップメールアプリ。 [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
 * [Polymail](https://polymail.io/) - シンプルで美しく、パワフルなメールクライアント。 ![][FREE]
 * [Postbox](https://www.postbox-inc.com) - パワフルでシンプル、美しいメールクライアント。ライセンスの購入が必要。
+* [Premail](https://www.premail.pro/) - Gmail、Outlook、iCloudに対応し、普段のメールクライアントと併用できるAIメールフィルタリングツール。 ![Freeware][Freeware Icon]
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - ローカル全文検索ですぐに結果が出て、スクリプトやAIエージェント向けのコマンドラインも備えたオープンソースのIMAPメールクライアント。 [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
 * [Spark](https://sparkmailapp.com/) - 高速メールクライアント。Mac OSとiOSの両方に対応。![][FREE]
 * [Spool](https://joedesigns.com/spool) - キーボード操作中心のメールクライアント。Zed と同じ GPU UI フレームワーク gpui を使い Rust で書かれています。 [![][OSS]](https://github.com/wes/spool) ![][FREE]
