@@ -2018,6 +2018,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Amethyst](https://ianyh.com/amethyst/) - Tiling window manager. [![][OSS] ![][FREE]](https://github.com/ianyh/Amethyst)
 * [Assignee](https://assignee.app) - Simple, instant app switcher.
 * [AutoWindow](https://zein.nl/autowindow/) - Open-source menu bar app that restores window layouts per monitor setup and per Mission Control desktop. [![][OSS]](https://github.com/Carpe-Futurum/autowindow) ![][FREE]
+* [CommandH](https://github.com/MattSenter/commandh) - Menu bar app that lets Cmd+H hide the last visible app to reveal the desktop. [![Open-Source Software][OSS Icon]](https://github.com/MattSenter/commandh) ![Freeware][Freeware Icon]
 * [Convoker](https://github.com/varie-ai/convoker) - Type an app name, press Enter, all its windows come to you. [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - App switcher for faster window and app switching across multiple screens.
 * [Dimsum](https://github.com/nshi/dimsum) - Minimalist menu bar app that dims inactive windows to highlight the focused one. [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]

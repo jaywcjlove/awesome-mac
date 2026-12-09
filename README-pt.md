@@ -1867,6 +1867,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Amethyst](https://ianyh.com/amethyst/) - Gerenciador de janelas em mosaico. [![][OSS] ![][FREE]](https://github.com/ianyh/Amethyst)
 * [Assignee](https://assignee.app) - Alternador de aplicativos simples e instantâneo.
 * [AutoWindow](https://zein.nl/autowindow/) - App de código aberto na barra de menus que restaura a disposição das janelas por conjunto de monitores e por mesa do Mission Control. [![][OSS]](https://github.com/Carpe-Futurum/autowindow) ![][FREE]
+* [CommandH](https://github.com/MattSenter/commandh) - App da barra de menus que faz o Cmd+H ocultar o último app visível para revelar a área de trabalho. [![Open-Source Software][OSS Icon]](https://github.com/MattSenter/commandh) ![Freeware][Freeware Icon]
 * [Convoker](https://github.com/varie-ai/convoker) - Digite o nome de um app, pressione Enter e todas as suas janelas aparecem para você. [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - Alternador de apps para trocar de janela e de app com mais rapidez em vários monitores.
 * [Dimsum](https://github.com/nshi/dimsum) - App minimalista na barra de menus que escurece as janelas inativas para destacar a janela em foco. [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
