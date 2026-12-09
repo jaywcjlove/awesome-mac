@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:22:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:15:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>字游 Zyo</title>
+      <link>https://github.com/owenuone/Zyo</link>
+      <guid isPermaLink="false">b958a007898f22f3050178ba6a32211ca7c19794:字游 Zyo</guid>
+      <pubDate>Wed, 09 Dec 2026 10:15:21 GMT</pubDate>
+      <category>输入法</category>
+      <description>Category: 输入法
+App: 字游 Zyo
+Description: 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。
+Open Source: https://github.com/owenuone/Zyo
+Commit: Add Zyo (字游) input method (#5695)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794</description>
+      <content:encoded><![CDATA[Category: 输入法<br/>App: 字游 Zyo<br/>Description: 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。<br/>Open Source: https://github.com/owenuone/Zyo<br/>Commit: Add Zyo (字游) input method (#5695)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794]]></content:encoded>
+    </item>
     <item>
       <title>Kaeso</title>
       <link>https://kaeso.app/mac</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/gemglobalventures/voxcarrel
 Commit: Add VoxCarrel to Ebooks (#5496)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966</description>
       <content:encoded><![CDATA[Category: 电子书<br/>App: VoxCarrel<br/>Description: 原生的有声书、电子书和漫画书库管理器，文件保存在普通文件夹中，并汇集 Kindle、Kobo 和 Audible 的标注。<br/>Website: https://voxcarrel.com/<br/>Open Source: https://github.com/gemglobalventures/voxcarrel<br/>Commit: Add VoxCarrel to Ebooks (#5496)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966]]></content:encoded>
-    </item>
-    <item>
-      <title>Bellcote</title>
-      <link>https://github.com/ahmetmemiguven/Bellcote</link>
-      <guid isPermaLink="false">60d8b5b97211c52381ece97b43851109f7c83816:Bellcote</guid>
-      <pubDate>Sun, 06 Dec 2026 02:37:03 GMT</pubDate>
-      <category>通信</category>
-      <description>Category: 通信
-App: Bellcote
-Description: 非官方的 WhatsApp Web 原生菜单栏客户端，使用 SwiftUI 构建，采用 Liquid Glass 弹出窗口。
-Open Source: https://github.com/ahmetmemiguven/Bellcote
-Commit: Add Bellcote (#5501)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816</description>
-      <content:encoded><![CDATA[Category: 通信<br/>App: Bellcote<br/>Description: 非官方的 WhatsApp Web 原生菜单栏客户端，使用 SwiftUI 构建，采用 Liquid Glass 弹出窗口。<br/>Open Source: https://github.com/ahmetmemiguven/Bellcote<br/>Commit: Add Bellcote (#5501)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816]]></content:encoded>
     </item>
   </channel>
 </rss>
