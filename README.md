@@ -288,6 +288,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Email Me](https://emailmeapp.net/) - Email yourself and much more with just one tap, native on macOS, iOS and WatchOS. [![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - Infamous note-taking app, available on many platforms. ![][FREE]
 * [Flow Notes](https://inchigor.com/flow-notes/) - Local-first notes in a chat with yourself, with optional encrypted sync between macOS and Android. [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
+* [Flowie](https://flowie.org/) - Open-source, keyboard-first outliner with backlinks, live mirrors and natively rendered LaTeX math. [![][OSS]](https://github.com/wesleyel/flowie) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6835913837?platform=mac)
 * [FSNotes](https://fsnot.es/) - File System Notes is a modern notes manager, native on macOS and iOS. [![][OSS]](https://github.com/glushchenko/fsnotes) [![][APP]](https://apps.apple.com/gb/app/fsnotes/id1277179284?platform=mac)
 * [Gooba](https://goobapp.com/) - Writing app and task manager with a simple and interactive design.
 * [Inkdrop](https://www.inkdrop.info/) - Notebook app for Markdown lovers built on top of Electron.

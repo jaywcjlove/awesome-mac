@@ -261,6 +261,7 @@ Awesome Mac
 * [Email Me](https://emailmeapp.net/) - 단 한 번의 탭으로 자신에게 이메일을 보낼 수 있는 앱. [![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - 다양한 플랫폼에서 사용 가능한 유명 노트 앱. ![][FREE]
 * [Flow Notes](https://inchigor.com/flow-notes/) - 나와의 채팅처럼 기록하는 로컬 우선 노트 앱으로, macOS와 Android 간 선택적 암호화 동기화를 지원합니다. [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
+* [Flowie](https://flowie.org/) - 양방향 링크, 실시간 미러, 네이티브 LaTeX 수식 렌더링을 지원하는 키보드 중심의 오픈 소스 아웃라이너. [![][OSS]](https://github.com/wesleyel/flowie) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6835913837?platform=mac)
 * [FSNotes](https://fsnot.es/) - macOS 및 iOS 네이티브 현대적 노트 관리자. [![][OSS]](https://github.com/glushchenko/fsnotes) [![][APP]](https://apps.apple.com/gb/app/fsnotes/id1277179284?platform=mac)
 * [Gooba](https://goobapp.com/) - 간단하고 대화형 디자인의 쓰기 앱 및 작업 관리자.
 * [Inkdrop](https://www.inkdrop.info/) - Electron 기반의 마크다운 애호가를 위한 노트북 앱.

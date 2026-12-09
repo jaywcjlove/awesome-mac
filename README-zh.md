@@ -1162,6 +1162,7 @@ Awesome Mac
 * [Email Me](https://emailmeapp.net/) - 使用单次点击，在macOS、iOS 和 WatchOS上原生地给自己发送邮件以及更多功能。[![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - 笔记本应用程序。 ![][FREE]
 * [Flow Notes](https://inchigor.com/flow-notes/) - 本地优先的笔记应用，像和自己聊天一样随手记录，可选在 macOS 与 Android 之间加密同步。 [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
+* [Flowie](https://flowie.org/) - 开源、键盘优先的大纲笔记应用，支持双向链接、实时镜像和原生渲染的 LaTeX 数学公式。 [![][OSS]](https://github.com/wesleyel/flowie) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6835913837?platform=mac)
 * [Inkdrop](https://www.inkdrop.info/) - Markdown 爱好者的笔记本应用程序。
 * [Knopo](https://github.com/alkalim/Knopo) - 原生 macOS 本地优先大纲笔记应用，以纯 Markdown 文件存储笔记。 [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - 以本地数据为核心的 AI 知识工作空间，把零散资料连成知识，再转化为内容与作品。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
