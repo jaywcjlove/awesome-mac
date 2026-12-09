@@ -1225,6 +1225,7 @@ Awesome Mac
 
 ### 其他
 
+* [Bracemark](https://bracemark.com) - 端到端加密书签管理器的开源 Safari 扩展，可将链接保存到列表和标签中，并在你的 Mac 上加密后再同步到网页版、iOS 和 Android 应用。 [![][OSS]](https://github.com/stxapps/bracemark-monorepo) [![][APP]](https://apps.apple.com/app/id6814343506?platform=mac)
 * [Capd](https://capd.jxd.dev) - 开源捕捉和书签应用，可保存链接、文本、笔记和图片并进行全文搜索。 [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](http://www.hewbo.com/chm-reader.html) - 读 chm 文件的软件。![][FREE]
 * [Chmox](http://chmox.sourceforge.net/) - 读 chm 文件的软件。![][FREE]

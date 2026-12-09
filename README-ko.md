@@ -356,6 +356,7 @@ Awesome Mac
 
 * [SwifDoo PDF](https://www.swifdoo.com/) - PDF 편집, 압축 및 암호 보호 도구.
 * [bindPDF](https://github.com/vishaltelangre/bindPDF) - 여러 PDF 파일을 하나로 결합. [![][OSS]](https://github.com/vishaltelangre/bindPDF) ![][FREE]
+* [Bracemark](https://bracemark.com) - 링크를 목록과 태그로 저장하고 Mac에서 암호화한 뒤 웹, iOS, Android 앱과 동기화하는 종단간 암호화 북마크 관리자의 오픈소스 Safari 확장 프로그램. [![][OSS]](https://github.com/stxapps/bracemark-monorepo) [![][APP]](https://apps.apple.com/app/id6814343506?platform=mac)
 * [Capd](https://capd.jxd.dev) - 링크, 텍스트, 메모, 이미지를 저장하고 전체 텍스트를 검색할 수 있는 오픈소스 캡처 및 북마크 앱. [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](http://www.hewbo.com/chm-reader.html) - .chm 문서를 읽기 위한 리더. ![][FREE]
 * [Chmox](http://chmox.sourceforge.net/) - .chm 문서를 읽기 위한 리더. ![][FREE]
