@@ -1552,6 +1552,7 @@ Awesome Mac
 * [BetterMouse](https://better-mouse.com) - 서드파티 마우스의 스크롤, 가속, 버튼, 제스처를 조정하는 도구.
 * [BetterTouchTool](https://folivora.ai/) - 트랙패드, 마우스, 키보드의 제스처와 동작을 세밀하게 설정하는 도구.
 * [Brink](https://brinknotch.site) - 화면 가장자리에 노치를 표시해 마우스를 올리는 것만으로 Notion 페이지와 작업에 접근하는 도구. [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
+* [Burly](https://www.burly.click/) - 원형 메뉴나 키보드 단축키로 선택한 브라우저 프로필에서 링크를 여는 브라우저 선택 도구. ![Freeware][Freeware Icon]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - 클릭할 때마다 페이지가 스크롤되는 Magic Mouse 동작을 막아주는 도구. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [CurrentKey](https://currentkey.com) - Spaces에 사용자 지정 이름과 아이콘을 붙이고 앱 사용 시간을 추적하는 도구. [![][APP]](https://apps.apple.com/us/app/currentkey/id1456226992?mt=12)
 * [Ferrocast](https://ferrocast.app) - Rust로 만든 빠른 키보드 런처. 클립보드 기록, 스니펫, 창 관리, 275가지 로컬 파일 변환을 제공합니다. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
