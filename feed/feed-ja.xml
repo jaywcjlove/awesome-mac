@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:57:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:14:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Miolo</title>
+      <link>https://miolo.migsilva.dev</link>
+      <guid isPermaLink="false">d516110e0d53ed3946b0f08ec92f0c0334d44264:Miolo</guid>
+      <pubDate>Wed, 09 Dec 2026 06:14:11 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Miolo
+Description: それぞれが仕事の一部を担当し、実行前に確認を取り、学んだことを一つの記憶で共有する個人向けAIエージェントのオープンソースアプリ。
+Website: https://miolo.migsilva.dev
+Open Source: https://github.com/migsilva89/miolo
+Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Miolo<br/>Description: それぞれが仕事の一部を担当し、実行前に確認を取り、学んだことを一つの記憶で共有する個人向けAIエージェントのオープンソースアプリ。<br/>Website: https://miolo.migsilva.dev<br/>Open Source: https://github.com/migsilva89/miolo<br/>Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264]]></content:encoded>
+    </item>
     <item>
       <title>Autark</title>
       <link>https://openautark.com/</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/adramelech/MyXterm
 Commit: Add MyXterm to Terminal Apps (#5474)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
       <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: MyXterm<br/>Description: タブ式の SSH・Telnet・シリアルターミナル、SFTP パネル、トンネル、内蔵の RDP・VNC タブを備えたオープンソースの SSH クライアント兼接続マネージャー。<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
-    </item>
-    <item>
-      <title>Explorer for Mac</title>
-      <link>https://github.com/vp-k/explorer-for-mac</link>
-      <guid isPermaLink="false">60c5d6e3988599925290f2c21659a1b368daee80:Explorer for Mac</guid>
-      <pubDate>Sat, 05 Dec 2026 11:24:05 GMT</pubDate>
-      <category>ユーティリティ / Finderツール</category>
-      <description>Category: ユーティリティ / Finderツール
-App: Explorer for Mac
-Description: Windows 11 のエクスプローラーと同じ操作感のネイティブファイルマネージャー。Enter で開く、F2 で名前の変更、切り取りと貼り付け、パスを直接入力できるアドレスバーに対応。
-Open Source: https://github.com/vp-k/explorer-for-mac
-Commit: Add Explorer for Mac to Finder Tools (#5490)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60c5d6e3988599925290f2c21659a1b368daee80</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / Finderツール<br/>App: Explorer for Mac<br/>Description: Windows 11 のエクスプローラーと同じ操作感のネイティブファイルマネージャー。Enter で開く、F2 で名前の変更、切り取りと貼り付け、パスを直接入力できるアドレスバーに対応。<br/>Open Source: https://github.com/vp-k/explorer-for-mac<br/>Commit: Add Explorer for Mac to Finder Tools (#5490)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60c5d6e3988599925290f2c21659a1b368daee80]]></content:encoded>
     </item>
   </channel>
 </rss>
