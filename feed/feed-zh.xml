@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:38:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:48:37 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Deck</title>
+      <link>https://deckclip.app/</link>
+      <guid isPermaLink="false">5e2fddd0ee0750292b49adaba31c3647c767a5f8:Deck</guid>
+      <pubDate>Wed, 09 Dec 2026 04:48:37 GMT</pubDate>
+      <category>其它实用工具 / 剪贴板工具</category>
+      <description>Category: 其它实用工具 / 剪贴板工具
+App: Deck
+Description: 剪贴板管理工具，支持搜索本地历史记录、识别图片中的文字（OCR），以及将多个项目加入队列后依次粘贴。
+Website: https://deckclip.app/
+Commit: Add Deck to Clipboard Tools (#5681)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 剪贴板工具<br/>App: Deck<br/>Description: 剪贴板管理工具，支持搜索本地历史记录、识别图片中的文字（OCR），以及将多个项目加入队列后依次粘贴。<br/>Website: https://deckclip.app/<br/>Commit: Add Deck to Clipboard Tools (#5681)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8]]></content:encoded>
+    </item>
     <item>
       <title>Mirrorcord</title>
       <link>https://az-13.github.io/mirrorcord/</link>
@@ -721,21 +735,6 @@ Open Source: https://github.com/crismakes/Seven
 Commit: Add Seven to Translation Tools (#5492)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa</description>
       <content:encoded><![CDATA[Category: 翻译工具<br/>App: Seven<br/>Description: 可在截图原位显示译文的菜单栏工具，支持截图标注和本机 OCR。<br/>Open Source: https://github.com/crismakes/Seven<br/>Commit: Add Seven to Translation Tools (#5492)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa]]></content:encoded>
-    </item>
-    <item>
-      <title>MyXterm</title>
-      <link>https://myxterm.org</link>
-      <guid isPermaLink="false">2c4024de4204cf0f77417681ea18f2344cb1a8a6:MyXterm</guid>
-      <pubDate>Sat, 05 Dec 2026 11:46:21 GMT</pubDate>
-      <category>开发者工具 / 命令行应用</category>
-      <description>Category: 开发者工具 / 命令行应用
-App: MyXterm
-Description: 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。
-Website: https://myxterm.org
-Open Source: https://github.com/adramelech/MyXterm
-Commit: Add MyXterm to Terminal Apps (#5474)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: MyXterm<br/>Description: 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
     </item>
   </channel>
 </rss>

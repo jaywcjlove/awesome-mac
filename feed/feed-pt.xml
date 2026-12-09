@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:35:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:48:37 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Deck</title>
+      <link>https://deckclip.app/</link>
+      <guid isPermaLink="false">5e2fddd0ee0750292b49adaba31c3647c767a5f8:Deck</guid>
+      <pubDate>Wed, 09 Dec 2026 04:48:37 GMT</pubDate>
+      <category>Utilitários / Ferramentas de Área de Transferência</category>
+      <description>Category: Utilitários / Ferramentas de Área de Transferência
+App: Deck
+Description: Gerenciador de área de transferência com busca no histórico local, reconhecimento de texto em imagens (OCR) e fila para colar vários itens em sequência.
+Website: https://deckclip.app/
+Commit: Add Deck to Clipboard Tools (#5681)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Área de Transferência<br/>App: Deck<br/>Description: Gerenciador de área de transferência com busca no histórico local, reconhecimento de texto em imagens (OCR) e fila para colar vários itens em sequência.<br/>Website: https://deckclip.app/<br/>Commit: Add Deck to Clipboard Tools (#5681)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8]]></content:encoded>
+    </item>
     <item>
       <title>tailmux</title>
       <link>https://github.com/GrowlyX/tailmux</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/getpastille/pastille
 Commit: Add Pastille to Clipboard Tools (#5329)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Área de Transferência<br/>App: Pastille<br/>Description: Gerenciador de área de transferência de código aberto e focado no teclado, para Mac e GNOME, com busca de texto dentro de imagens, quadros e histórico criptografado no disco.<br/>Website: https://getpastille.pages.dev<br/>Open Source: https://github.com/getpastille/pastille<br/>Commit: Add Pastille to Clipboard Tools (#5329)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/994647e0aefb54ada9080e70dd451f12896d7a54]]></content:encoded>
-    </item>
-    <item>
-      <title>Rota</title>
-      <link>https://github.com/psardana/rota</link>
-      <guid isPermaLink="false">a98a42e87be6361bb234ec286d132502bae8c3bd:Rota</guid>
-      <pubDate>Tue, 01 Dec 2026 13:53:22 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: Rota
-Description: Controlador de acesso de código aberto, com app na barra de menus, que diz a agentes de programação como Claude Code e Codex quando podem usar a CPU, a memória e a GPU do Mac, e move o trabalho deles para fora do tempo que você reservou.
-Open Source: https://github.com/psardana/rota
-Commit: Add Rota to AI Tools (#5311)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Rota<br/>Description: Controlador de acesso de código aberto, com app na barra de menus, que diz a agentes de programação como Claude Code e Codex quando podem usar a CPU, a memória e a GPU do Mac, e move o trabalho deles para fora do tempo que você reservou.<br/>Open Source: https://github.com/psardana/rota<br/>Commit: Add Rota to AI Tools (#5311)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd]]></content:encoded>
     </item>
   </channel>
 </rss>
