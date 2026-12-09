@@ -1713,6 +1713,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - ⚙️ All-in-One menu bar app, hide 💻MacBook Pro's notch, dark mode, AirPods, Shortcuts[![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
 * [Pandan](https://sindresorhus.com/pandan) - Time awareness in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id1569600264?platform=mac)
 * [Peninsula](https://github.com/Celve/Peninsula) - Dynamic Peninsula for macOS, focusing on window switching, notifications, and file storage. [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
+* [Posturelia](https://posturelia.com) - Menu bar app with a 3D flower in the corner of the screen that mirrors your sitting posture via webcam, fully offline. [![][APP]](https://apps.apple.com/app/id6836713783?platform=mac)
 * [PowerMeister](https://naden.co) - Conserve energy and improve Battery-Life on your MacBook.
 * [Profisor](https://github.com/yefga/Profisor) - Switch Xcode provisioning profiles for the current project from the menu bar. [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power, and battery stats. [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]

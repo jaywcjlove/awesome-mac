@@ -1694,6 +1694,7 @@ Awesome Mac
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - オールインワンのメニューバーアプリ。MacBook Proのノッチ非表示、ダークモード、AirPods、ショートカットなど[![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
 * [Pandan](https://sindresorhus.com/pandan) - メニューバーでの時間認識。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1569600264?platform=mac)
 * [Peninsula](https://github.com/Celve/Peninsula) - ウィンドウ切り替え、通知、ファイルストレージに焦点を当てたmacOS用ダイナミックペニンシュラ。 [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
+* [Posturelia](https://posturelia.com) - 画面の隅の3Dの花がWebカメラで座り姿勢を映し出すメニューバーアプリ。完全オフラインで動作。 [![][APP]](https://apps.apple.com/app/id6836713783?platform=mac)
 * [PowerMeister](https://naden.co) - MacBookのエネルギーを節約し、バッテリー寿命を改善。
 * [Profisor](https://github.com/yefga/Profisor) - メニューバーから現在のプロジェクトの Xcode プロビジョニングプロファイルを切り替え。 [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - CPU、メモリ、温度、ファン、ネットワーク、ディスク、電力、バッテリーの状態をリアルタイム表示するメニューバー型システムモニター。 [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
