@@ -775,6 +775,7 @@ Awesome Mac
 * [GroAsk](https://groask.com) - 可将选中文本发送给 AI 助手和命令行 Agent 的菜单栏启动器。
 * [Grux](https://gruxai.com) - 可读取当前活动窗口，并访问本地邮件、日历、备忘录和文件的菜单栏助手，支持自带 API 密钥或本地模型。 [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - 开源的 CLI 和 MCP 服务器，让 AI Agent 在后台操作任意 Mac 应用，每个动作约 178 毫秒，不抢焦点，也不移动你的鼠标指针。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
+* [Lenscrib](https://purplelink.llc/lenscrib/?utm_source=awesome-mac&utm_content=lenscrib-awesome-mac-261208) - 使用在 Mac 本地运行的视觉模型为图库照片生成标题、描述和关键词，并按 Adobe Stock、Shutterstock 等图库的要求整理关键词。 ![][NAT]
 * [Jan](https://jan.ai/) - 开源的 ChatGPT 替代方案，可完全离线在你的电脑上运行。 [![][OSS] ![][FREE]](https://github.com/menloresearch/jan)
 * [JoeBro](https://joebro.pages.dev) - 面向编码智能体（Claude Code、Codex、OpenCode）的原生 SwiftUI 工作区，文件在旁边打开，支持通过 MCP 共享记忆、夜间任务，以及本地或 API 模型。 [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - 开源的 Apple 芯片大语言模型推理引擎，基于原生 Metal 内核与神经网络引擎，提供 OpenAI 和 Anthropic 兼容 API，并可一条命令启动本地编码智能体。 [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
