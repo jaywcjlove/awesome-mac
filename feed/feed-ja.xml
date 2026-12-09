@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:22:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:13:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MLX Stack</title>
+      <link>https://github.com/mukhanov/mlx-stack</link>
+      <guid isPermaLink="false">3f7b029794dbc2a0d84934f705010eb4a3d59211:MLX Stack</guid>
+      <pubDate>Wed, 09 Dec 2026 04:13:27 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: MLX Stack
+Description: MLX と llama.cpp のモデルをメモリ予算に合わせてロードし、コーディングエージェント向けにローカルの OpenAI/Anthropic 互換 API、設定のバックアップと復元、ライブ監視を提供するネイティブメニューバーアプリ。
+Open Source: https://github.com/mukhanov/mlx-stack
+Commit: Add MLX Stack to AI Tools (#5127)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: MLX Stack<br/>Description: MLX と llama.cpp のモデルをメモリ予算に合わせてロードし、コーディングエージェント向けにローカルの OpenAI/Anthropic 互換 API、設定のバックアップと復元、ライブ監視を提供するネイティブメニューバーアプリ。<br/>Open Source: https://github.com/mukhanov/mlx-stack<br/>Commit: Add MLX Stack to AI Tools (#5127)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211]]></content:encoded>
+    </item>
     <item>
       <title>Doan</title>
       <link>https://doan.design</link>
@@ -722,20 +736,6 @@ Website: https://devot.online
 Commit: Add Devot to Note-taking (#5463)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b243ba4b4a7100d03600089d4a061dd5c2cd4889</description>
       <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Devot<br/>Description: エンドツーエンド暗号化同期と外部エディタ向けの双方向 Markdown フォルダを備えた、ローカルファーストの Markdown ノートアプリ。<br/>Website: https://devot.online<br/>Commit: Add Devot to Note-taking (#5463)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b243ba4b4a7100d03600089d4a061dd5c2cd4889]]></content:encoded>
-    </item>
-    <item>
-      <title>Cadenza</title>
-      <link>https://dragonkingio.github.io/cadenza-site/</link>
-      <guid isPermaLink="false">593907444f3393c3f6b9e58b3d08ad2afbbc63cd:Cadenza</guid>
-      <pubDate>Sat, 05 Dec 2026 03:40:57 GMT</pubDate>
-      <category>音声テキスト変換</category>
-      <description>Category: 音声テキスト変換
-App: Cadenza
-Description: 無料のオープンソース macOS 音声入力ツール。ホットキーを押しながら話すと、カーソル位置にテキストが入力され、音声はローカルモデルで認識されるため、アカウント不要で音声のアップロードもない。 [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)
-Website: https://dragonkingio.github.io/cadenza-site/
-Commit: Add Cadenza to Voice-to-Text (#5461)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd</description>
-      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Cadenza<br/>Description: 無料のオープンソース macOS 音声入力ツール。ホットキーを押しながら話すと、カーソル位置にテキストが入力され、音声はローカルモデルで認識されるため、アカウント不要で音声のアップロードもない。 [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)<br/>Website: https://dragonkingio.github.io/cadenza-site/<br/>Commit: Add Cadenza to Voice-to-Text (#5461)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd]]></content:encoded>
     </item>
   </channel>
 </rss>
