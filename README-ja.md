@@ -2230,6 +2230,7 @@ Awesome Mac
 * [Folderglass](https://dev.adityarajsingh.com/folderglass/) - フォルダ用の Quick Look 拡張。サブフォルダを含む実サイズ、ファイル種別の内訳、最大・最新のファイル、Git のブランチと変更状況を表示し、README をその場でレンダリング。zip の中身と Markdown のプレビューにも対応。 [![][OSS]](https://github.com/justadityaraj/folderglass) ![][FREE] ![][NAT]
 * [markdown-quicklook](https://github.com/ruspg/markdown-quicklook) - レンダリング済み Markdown を表示する Quick Look プラグイン。 [![][OSS]](https://github.com/ruspg/markdown-quicklook) ![][FREE]
 * [MD QuickLook](https://github.com/armamut/md-quicklook) - シンタックスハイライト、数式、Mermaid 図に対応した、Web エンジンを使わないネイティブな Markdown 用 Quick Look 拡張機能。 [![][OSS]](https://github.com/armamut/md-quicklook) ![][FREE]
+* [RAF Preview](https://apps.apple.com/app/id6761335653?platform=mac) - macOS 13～15でFujifilm RAFファイルのQuick Lookサムネイルとプレビューを表示し、フィルムレシピとEXIFも確認できる。 [![App Store][app-store Icon]](https://apps.apple.com/app/id6761335653?platform=mac)
 * [Torrent Preview](https://github.com/sveinbjornpalsson/torrentpreview/) - `.torrent` の中身とメタデータを確認できる Quick Look 拡張。 [![][OSS]](https://github.com/sveinbjornpalsson/torrentpreview/) ![][FREE]
 * [quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) - 開発者に便利な[クイックルック](https://en.wikipedia.org/wiki/Quick_Look)プラグインのリスト
 * [Syntax Highlight](https://github.com/sbarex/SourceCodeSyntaxHighlight) - ソースコードファイルをハイライト表示するクイックルック拡張機能。 - ![][FREE] ![][OSS]
