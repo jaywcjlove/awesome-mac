@@ -665,6 +665,7 @@ Awesome Mac
 * [Couleurs](http://couleursapp.com) - 简单的屏幕取色应用程序。 ![][FREE]
 * [Eagle App](https://cn.eagle.cool/) - 用于管理图片、视频、音频、字体和设计素材的资源库工具。
 * [Featherview](https://featherview.mynetx.net) - 开源的键盘驱动图片查看器，可快速浏览整个文件夹的图片，并支持批量转换。 [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
+* [FrameFerret](https://frameferret.acgao.com/?ref=ghlists&utm_source=ghlists) - 通过 Wi-Fi 从兼容的 Sony 相机导入照片和视频，无需取出存储卡。 [![][APP]](https://apps.apple.com/us/app/frameferret/id6817836485?platform=mac)
 * [Frank DeLoupe](http://jumpzero.com/frank/) - 支持 Retina 的屏幕拾色器。
 * [Image2icon](http://www.img2icnsapp.com) - 将你的图片转换成图标。![][FREE]
 * [ImageAlpha](https://pngmini.com/) - 压缩 PNG 图片，去掉无效的透明。[![][OSS]](https://github.com/pornel/ImageAlpha) ![][FREE]
