@@ -1654,6 +1654,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Dozer](https://github.com/Mortennn/Dozer) - Hide MacOS menubar items. [![][OSS] ![][FREE]](https://github.com/Mortennn/Dozer)
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - Changes the color and shape of the macOS menu bar with live screen-matched colors, gradients, a music visualizer and per-app profiles.
 * [DynamicHorizon](https://dynamichorizon.app) - Adds media controls, notifications, and system indicators to the notch area.
+* [ErDock](https://erdock.app) - A second Dock above the macOS Dock with 85 live widgets for calendar, weather, markets, system stats and AI usage, plus profiles and custom styles. ![][NAT]
 * [Repose](https://github.com/fikrikarim/repose) - Menu bar break timer that dims your screen and pauses during calls. [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - Christmas lights under the menu bar and on the Dock, with snow that settles on your windows. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Fishing Funds](https://ff.1zilc.top) - Display real-time trends of Chinese funds in the menubar. [![][OSS]](https://github.com/1zilc/fishing-funds) ![][FREE]
