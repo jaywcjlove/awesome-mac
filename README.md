@@ -949,6 +949,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - Image viewer and editor for cropping, resizing, annotating, and converting between PNG, JPG, WebP, and HEIC. ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - Batch convert, compress, resize and rename images into web-ready JPEG, PNG, WebP and AVIF, with responsive widths and presets. Nothing is uploaded. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [Preset Brewery](https://www.presetbrewery.com) - Tool to convert Lightroom presets to Adobe Camera Raw.
+* [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - Open-source offline face and license plate blurring app with selective unblur, batch export, and automatic EXIF/GPS removal. [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 * [qView](https://interversehq.com/qview/) - qView is an image viewer designed with minimalism and usability in mind. [![][OSS] ![][FREE]](https://github.com/jurplel/qView)
 * [Resize Master](https://www.boltnev.com/resizemaster/) - Batch resize and watermark your images fast and easy.  [![][APP]](https://apps.apple.com/app/resize-master/id1025306797?platform=mac)
 * [RightFont](https://rightfontapp.com/) - Preview, sync, install and manage fonts on Mac, Dropbox or Google Drive.

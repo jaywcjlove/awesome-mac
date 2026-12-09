@@ -787,6 +787,7 @@ Awesome Mac
 * [PicGo](https://github.com/Molunerfinn/PicGo) - 이미지 호스팅 업로드 도구. [![][OSS]](https://github.com/Molunerfinn/PicGo)
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 자르기, 크기 조정, 주석, PNG·JPG·WebP·HEIC 변환을 지원하는 이미지 뷰어 겸 편집기. ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - 이미지를 일괄 변환·압축·크기 조정·이름 변경하여 웹용 JPEG, PNG, WebP, AVIF로 내보내는 도구. 반응형 너비와 프리셋을 지원하며 아무것도 업로드하지 않습니다. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
+* [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - 선택적 블러 해제, 일괄 내보내기, EXIF/GPS 자동 제거를 지원하는 오픈 소스 오프라인 얼굴·번호판 블러 앱. [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 * [RightFont](http://rightfontapp.com/) - 글꼴 관리 및 동기화 앱.
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - Swift와 Metal로 작성된 Apple 실리콘용 로컬 AI 이미지 생성 및 지시 기반 이미지 편집 오픈 소스 앱. [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - Seedance 2.5 또는 Wan 2.2 Animate로 영상 속 캐릭터를 교체하고 Apple 실리콘에서 전처리를 수행하는 오픈 소스 도구. [![][OSS]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![][FREE]

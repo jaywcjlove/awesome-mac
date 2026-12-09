@@ -681,6 +681,7 @@ Awesome Mac
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 图片查看与编辑工具，支持裁剪、缩放、标注以及 PNG、JPG、WebP、HEIC 格式转换。![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - 批量转换、压缩、缩放和重命名图片，输出适合网页的 JPEG、PNG、WebP 和 AVIF，支持响应式宽度和预设，不会上传任何文件。 [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [Preset Brewery](https://www.presetbrewery.com) - 将Lightroom预设转换为Adobe Camera Raw的工具。
+* [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - 开源的本地离线人脸与车牌打码应用，支持单点取消打码、批量导出以及自动清除 EXIF/GPS 信息。 [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 * [PicGo](https://github.com/Molunerfinn/PicGo) - 支持常用 cdn 的图床工具。[![][OSS]](https://github.com/Molunerfinn/PicGo)
 * [Lap](https://github.com/julyx10/lap) - 一款用于离线浏览与整理个人照片媒体库的本地照片管理工具。 [![][OSS]](https://github.com/julyx10/lap) ![][FREE]
 * [Fotohaus](https://github.com/aelnagish/Fotohaus) - 开源照片管理工具，直接整理现有文件夹，支持本地人脸识别、搜索和无损编辑。 [![][OSS]](https://github.com/aelnagish/Fotohaus) ![][FREE]
