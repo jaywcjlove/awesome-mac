@@ -1364,6 +1364,7 @@ Awesome Mac
 * [Point](https://point-site-opal.vercel.app) - 話しながら画面の一部を丸で囲むと、音声の文字起こしと注釈付きスクリーンショットを Claude Code、Cursor、任意のチャットに送れるオープンソースのプッシュ・トゥ・トーク音声入力アプリ。音声認識はオンデバイス。 [![][OSS]](https://github.com/sksareen/point) ![][FREE] ![][NAT]
 * [Presspeech](https://github.com/rcourtman/presspeech) - Parakeet TDT v3（CoreML/ANE）を使用した、Apple Silicon Mac 用のネイティブなプッシュ・トゥ・トーク対応ローカル音声入力アプリ。 [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - Parakeet または Whisper であらゆるアプリに文字入力できるオープンソースのオンデバイス音声入力アプリで、話者を区別した会議メモと要約にも対応。 [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
+* [Resonant](https://www.onresonant.com) - 11個のツールを備えたMCPサーバー内蔵の、無料オープンソースなMac向けローカル音声入力・ボット不要の会議文字起こしアプリ。 [![][OSS]](https://github.com/tohmsc/resonant-community) ![][FREE] ![][NAT]
 * [Sayglyph](https://github.com/DamienDrash/sayglyph) - 99言語に対応した無料のプッシュトゥトーク音声入力。Whisperとローカル LLM が、使用中のアプリに合った文体でフィラーや言い直しを取り除き、データは Mac から出ません。CLI と MCP サーバー付き。 [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
 * [Spokenly](https://spokenly.app/) - 100以上の言語、オフラインモード、AI搭載のフォーマットを備えた音声テキスト変換。
 * [Tambourine](https://tambourinevoice.com/) - あらゆるアプリで動作するオープンソースのカスタマイズ可能なAI音声ディクテーション。 [![][OSS]](https://github.com/kstonekuan/tambourine-voice/) ![][FREE]
