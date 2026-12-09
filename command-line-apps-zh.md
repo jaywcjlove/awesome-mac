@@ -171,6 +171,7 @@
 * [ngrrram](https://github.com/wintermute-cell/ngrrram) - 一个帮助你提高打字速度并学习新布局的 TUI 工具，附赠一只免费的小猫。[![][OSS] ![][FREE]](https://github.com/wintermute-cell/ngrrram)
 * [Mole](https://github.com/tw93/Mole) - 从终端清理、卸载、分析、优化并监控你的 Mac。 [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [ndm](https://720kb.github.io/ndm/) - 查看本地[NPM](http://npmjs.org/)安装的包客户端软件。摆脱命令方便安装、查看、卸载软件。[![][OSS]](https://github.com/720kb/ndm) ![][FREE]
+* [nfd2nfc](https://github.com/elgar328/nfd2nfc) - 监控指定文件夹，在后台将 NFD 文件名转换为 NFC 的工具（提供 TUI 和 CLI）。 [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
 * [OpenRecall](https://github.com/openrecall/openrecall) - 使用 OpenRecall，您可以轻松访问您的数字历史，增强您的记忆和生产力，同时不影响您的隐私。 [![][OSS]](https://github.com/openrecall/openrecall) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - 终端磁盘清理工具，扫描可再生的构建产物、缓存和 Xcode DerivedData，只删除你在交互式清单中勾选的内容。 [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - 跨平台网络监控 TUI，支持进程识别和深度包检测。 [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]

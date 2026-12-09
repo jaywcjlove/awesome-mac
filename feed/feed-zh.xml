@@ -5,9 +5,610 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:40:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:33:33 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DetectRadarBar</title>
+      <link>https://detectradar.com/macos/</link>
+      <guid isPermaLink="false">1c44c113e5eabc46b85a2c6822b645d8726afeea:DetectRadarBar</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:33 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: DetectRadarBar
+Description: 原生菜单栏网络出口伴侣，实时显示出口 IP 与网络类型（DCH / RES / ISP）、TUN/PAC/系统代理状态、IPv6 泄露提醒及按需 AI 接口连通性。
+Website: https://detectradar.com/macos/
+Open Source: https://github.com/harrisonwang/detect-radar
+Commit: Add DetectRadarBar to Menu Bar Tools (#5569)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: DetectRadarBar<br/>Description: 原生菜单栏网络出口伴侣，实时显示出口 IP 与网络类型（DCH / RES / ISP）、TUN/PAC/系统代理状态、IPv6 泄露提醒及按需 AI 接口连通性。<br/>Website: https://detectradar.com/macos/<br/>Open Source: https://github.com/harrisonwang/detect-radar<br/>Commit: Add DetectRadarBar to Menu Bar Tools (#5569)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea]]></content:encoded>
+    </item>
+    <item>
+      <title>字游 Zyo</title>
+      <link>https://github.com/owenuone/Zyo</link>
+      <guid isPermaLink="false">b958a007898f22f3050178ba6a32211ca7c19794:字游 Zyo</guid>
+      <pubDate>Wed, 09 Dec 2026 10:15:21 GMT</pubDate>
+      <category>输入法</category>
+      <description>Category: 输入法
+App: 字游 Zyo
+Description: 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。
+Open Source: https://github.com/owenuone/Zyo
+Commit: Add Zyo (字游) input method (#5695)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794</description>
+      <content:encoded><![CDATA[Category: 输入法<br/>App: 字游 Zyo<br/>Description: 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。<br/>Open Source: https://github.com/owenuone/Zyo<br/>Commit: Add Zyo (字游) input method (#5695)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794]]></content:encoded>
+    </item>
+    <item>
+      <title>Kaeso</title>
+      <link>https://kaeso.app/mac</link>
+      <guid isPermaLink="false">14be9d0e6e8862e045dd00eeb5c0827c73efeae5:Kaeso</guid>
+      <pubDate>Wed, 09 Dec 2026 07:22:32 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: Kaeso
+Description: 用于切换自托管的 Kaeso AI 网关并查看用量和请求日志的原生控制台。
+Website: https://kaeso.app/mac
+Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop
+Commit: Add Kaeso for Mac to AI Tools (#5637)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: Kaeso<br/>Description: 用于切换自托管的 Kaeso AI 网关并查看用量和请求日志的原生控制台。<br/>Website: https://kaeso.app/mac<br/>Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop<br/>Commit: Add Kaeso for Mac to AI Tools (#5637)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5]]></content:encoded>
+    </item>
+    <item>
+      <title>Miolo</title>
+      <link>https://miolo.migsilva.dev</link>
+      <guid isPermaLink="false">d516110e0d53ed3946b0f08ec92f0c0334d44264:Miolo</guid>
+      <pubDate>Wed, 09 Dec 2026 06:14:11 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: Miolo
+Description: 开源个人 AI 智能体应用，每个机器人负责你工作的一部分，行动前先征求你的同意，并把学到的内容存入同一份记忆。
+Website: https://miolo.migsilva.dev
+Open Source: https://github.com/migsilva89/miolo
+Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: Miolo<br/>Description: 开源个人 AI 智能体应用，每个机器人负责你工作的一部分，行动前先征求你的同意，并把学到的内容存入同一份记忆。<br/>Website: https://miolo.migsilva.dev<br/>Open Source: https://github.com/migsilva89/miolo<br/>Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264]]></content:encoded>
+    </item>
+    <item>
+      <title>Autark</title>
+      <link>https://openautark.com/</link>
+      <guid isPermaLink="false">0a42542680a5bd8939d873c3a012b0ddf69cd8eb:Autark</guid>
+      <pubDate>Wed, 09 Dec 2026 04:57:15 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: Autark
+Description: 开源桌面应用，由管理者智能体组建 AI 智能体团队，成员之间互相派发任务并按计划工作，使用你现有的 Claude 或 ChatGPT 订阅。
+Website: https://openautark.com/
+Open Source: https://github.com/teydra/OpenAutark
+Commit: Add Autark to AI Tools (#5691)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a42542680a5bd8939d873c3a012b0ddf69cd8eb</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: Autark<br/>Description: 开源桌面应用，由管理者智能体组建 AI 智能体团队，成员之间互相派发任务并按计划工作，使用你现有的 Claude 或 ChatGPT 订阅。<br/>Website: https://openautark.com/<br/>Open Source: https://github.com/teydra/OpenAutark<br/>Commit: Add Autark to AI Tools (#5691)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a42542680a5bd8939d873c3a012b0ddf69cd8eb]]></content:encoded>
+    </item>
+    <item>
+      <title>Deck</title>
+      <link>https://deckclip.app/</link>
+      <guid isPermaLink="false">5e2fddd0ee0750292b49adaba31c3647c767a5f8:Deck</guid>
+      <pubDate>Wed, 09 Dec 2026 04:48:37 GMT</pubDate>
+      <category>其它实用工具 / 剪贴板工具</category>
+      <description>Category: 其它实用工具 / 剪贴板工具
+App: Deck
+Description: 剪贴板管理工具，支持搜索本地历史记录、识别图片中的文字（OCR），以及将多个项目加入队列后依次粘贴。
+Website: https://deckclip.app/
+Commit: Add Deck to Clipboard Tools (#5681)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 剪贴板工具<br/>App: Deck<br/>Description: 剪贴板管理工具，支持搜索本地历史记录、识别图片中的文字（OCR），以及将多个项目加入队列后依次粘贴。<br/>Website: https://deckclip.app/<br/>Commit: Add Deck to Clipboard Tools (#5681)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8]]></content:encoded>
+    </item>
+    <item>
+      <title>Mirrorcord</title>
+      <link>https://az-13.github.io/mirrorcord/</link>
+      <guid isPermaLink="false">ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27:Mirrorcord</guid>
+      <pubDate>Wed, 09 Dec 2026 04:38:53 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: Mirrorcord
+Description: 开源应用，在窗口中查看并控制通过 USB 连接的 iPhone，适用于无法使用 iPhone 镜像的 Mac。
+Website: https://az-13.github.io/mirrorcord/
+Open Source: https://github.com/az-13/mirrorcord
+Commit: Add Mirrorcord to General Tools (#5678)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Mirrorcord<br/>Description: 开源应用，在窗口中查看并控制通过 USB 连接的 iPhone，适用于无法使用 iPhone 镜像的 Mac。<br/>Website: https://az-13.github.io/mirrorcord/<br/>Open Source: https://github.com/az-13/mirrorcord<br/>Commit: Add Mirrorcord to General Tools (#5678)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27]]></content:encoded>
+    </item>
+    <item>
+      <title>tailmux</title>
+      <link>https://github.com/GrowlyX/tailmux</link>
+      <guid isPermaLink="false">2872e4f1355af020c1ab44390e606d3534a3302f:tailmux</guid>
+      <pubDate>Wed, 09 Dec 2026 04:35:53 GMT</pubDate>
+      <category>科学上网</category>
+      <description>Category: 科学上网
+App: tailmux
+Description: 同时连接多个 Tailscale tailnet，并把每个连接发往对应的 tailnet，带菜单栏应用。
+Open Source: https://github.com/GrowlyX/tailmux
+Commit: Add tailmux to Proxy and VPN Tools (#5677)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2872e4f1355af020c1ab44390e606d3534a3302f</description>
+      <content:encoded><![CDATA[Category: 科学上网<br/>App: tailmux<br/>Description: 同时连接多个 Tailscale tailnet，并把每个连接发往对应的 tailnet，带菜单栏应用。<br/>Open Source: https://github.com/GrowlyX/tailmux<br/>Commit: Add tailmux to Proxy and VPN Tools (#5677)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2872e4f1355af020c1ab44390e606d3534a3302f]]></content:encoded>
+    </item>
+    <item>
+      <title>MLX Stack</title>
+      <link>https://github.com/mukhanov/mlx-stack</link>
+      <guid isPermaLink="false">3f7b029794dbc2a0d84934f705010eb4a3d59211:MLX Stack</guid>
+      <pubDate>Wed, 09 Dec 2026 04:13:27 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: MLX Stack
+Description: 原生菜单栏应用：按内存预算加载 MLX 与 llama.cpp 模型，为编程智能体提供本机 OpenAI/Anthropic 兼容 API、配置备份与恢复及实时监控。
+Open Source: https://github.com/mukhanov/mlx-stack
+Commit: Add MLX Stack to AI Tools (#5127)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: MLX Stack<br/>Description: 原生菜单栏应用：按内存预算加载 MLX 与 llama.cpp 模型，为编程智能体提供本机 OpenAI/Anthropic 兼容 API、配置备份与恢复及实时监控。<br/>Open Source: https://github.com/mukhanov/mlx-stack<br/>Commit: Add MLX Stack to AI Tools (#5127)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211]]></content:encoded>
+    </item>
+    <item>
+      <title>Doan</title>
+      <link>https://doan.design</link>
+      <guid isPermaLink="false">ebd1d9a73e12e02e54e36706f2e929b6667ee4d0:Doan</guid>
+      <pubDate>Wed, 09 Dec 2026 03:22:24 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: Doan
+Description: 开源应用和 CLI，让 Claude Code、Codex 等编程代理在你的代码仓库中以 HTML 画布绘制设计稿，你可以指向画框和元素与代理讨论。
+Website: https://doan.design
+Open Source: https://github.com/SinhyeokKang/doan-design
+Commit: Add Doan (#5675)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ebd1d9a73e12e02e54e36706f2e929b6667ee4d0</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: Doan<br/>Description: 开源应用和 CLI，让 Claude Code、Codex 等编程代理在你的代码仓库中以 HTML 画布绘制设计稿，你可以指向画框和元素与代理讨论。<br/>Website: https://doan.design<br/>Open Source: https://github.com/SinhyeokKang/doan-design<br/>Commit: Add Doan (#5675)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ebd1d9a73e12e02e54e36706f2e929b6667ee4d0]]></content:encoded>
+    </item>
+    <item>
+      <title>Resonant</title>
+      <link>https://www.onresonant.com</link>
+      <guid isPermaLink="false">a07d8fe10eb46840847ecbca9729afbbce7942dc:Resonant</guid>
+      <pubDate>Wed, 09 Dec 2026 02:53:26 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: Resonant
+Description: 免费开源的本地语音听写与无机器人会议记录 Mac 应用，内置包含 11 个工具的 MCP 服务器。
+Website: https://www.onresonant.com
+Open Source: https://github.com/tohmsc/resonant-community
+Commit: Add Resonant to Voice-to-Text (#5659)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a07d8fe10eb46840847ecbca9729afbbce7942dc</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Resonant<br/>Description: 免费开源的本地语音听写与无机器人会议记录 Mac 应用，内置包含 11 个工具的 MCP 服务器。<br/>Website: https://www.onresonant.com<br/>Open Source: https://github.com/tohmsc/resonant-community<br/>Commit: Add Resonant to Voice-to-Text (#5659)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a07d8fe10eb46840847ecbca9729afbbce7942dc]]></content:encoded>
+    </item>
+    <item>
+      <title>Notch Studio</title>
+      <link>https://dark-shaun.github.io/NotchStudio/</link>
+      <guid isPermaLink="false">7a7d7cc1d92db2d3c956051f43e52191662305af:Notch Studio</guid>
+      <pubDate>Tue, 08 Dec 2026 16:23:06 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Notch Studio
+Description: 开源刘海岛设计工具，可拖入专注计时器、正在播放、下一场会议和字数目标等小组件，并发布到真实的刘海中。
+Website: https://dark-shaun.github.io/NotchStudio/
+Open Source: https://github.com/Dark-Shaun/NotchStudio
+Commit: Add Notch Studio to Menu Bar Tools (#5643)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a7d7cc1d92db2d3c956051f43e52191662305af</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Notch Studio<br/>Description: 开源刘海岛设计工具，可拖入专注计时器、正在播放、下一场会议和字数目标等小组件，并发布到真实的刘海中。<br/>Website: https://dark-shaun.github.io/NotchStudio/<br/>Open Source: https://github.com/Dark-Shaun/NotchStudio<br/>Commit: Add Notch Studio to Menu Bar Tools (#5643)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a7d7cc1d92db2d3c956051f43e52191662305af]]></content:encoded>
+    </item>
+    <item>
+      <title>Dranslate</title>
+      <link>https://itchworks.net/en/dranslate</link>
+      <guid isPermaLink="false">7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f:Dranslate</guid>
+      <pubDate>Tue, 08 Dec 2026 15:49:55 GMT</pubDate>
+      <category>翻译工具</category>
+      <description>Category: 翻译工具
+App: Dranslate
+Description: 菜单栏翻译工具，在所选文字旁边的小窗口中显示译文，使用 Apple 翻译，也可选用 Gemini。
+Website: https://itchworks.net/en/dranslate
+Open Source: https://github.com/taeStyle/Dranslate
+Commit: Add Dranslate (#5596)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f</description>
+      <content:encoded><![CDATA[Category: 翻译工具<br/>App: Dranslate<br/>Description: 菜单栏翻译工具，在所选文字旁边的小窗口中显示译文，使用 Apple 翻译，也可选用 Gemini。<br/>Website: https://itchworks.net/en/dranslate<br/>Open Source: https://github.com/taeStyle/Dranslate<br/>Commit: Add Dranslate (#5596)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f]]></content:encoded>
+    </item>
+    <item>
+      <title>Sseuksak</title>
+      <link>https://itchworks.net/en/sseuksak</link>
+      <guid isPermaLink="false">8306b9b9447d9f7ccb695a6fbc01d6ceb4f54607:Sseuksak</guid>
+      <pubDate>Tue, 08 Dec 2026 15:40:54 GMT</pubDate>
+      <category>其它实用工具 / 清理卸载</category>
+      <description>Category: 其它实用工具 / 清理卸载
+App: Sseuksak
+Description: 菜单栏清理工具，按计划扫描缓存、日志、开发工具垃圾、旧的大文件、重复文件和应用残留，并全部移到废纸篓。
+Website: https://itchworks.net/en/sseuksak
+Open Source: https://github.com/taeStyle/Sseuksak
+Commit: Add Sseuksak (#5594)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8306b9b9447d9f7ccb695a6fbc01d6ceb4f54607</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 清理卸载<br/>App: Sseuksak<br/>Description: 菜单栏清理工具，按计划扫描缓存、日志、开发工具垃圾、旧的大文件、重复文件和应用残留，并全部移到废纸篓。<br/>Website: https://itchworks.net/en/sseuksak<br/>Open Source: https://github.com/taeStyle/Sseuksak<br/>Commit: Add Sseuksak (#5594)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8306b9b9447d9f7ccb695a6fbc01d6ceb4f54607]]></content:encoded>
+    </item>
+    <item>
+      <title>AudioAnchor</title>
+      <link>https://github.com/wata/AudioAnchor</link>
+      <guid isPermaLink="false">72791c758f302ade3eb8f86e4d2f25bb29507901:AudioAnchor</guid>
+      <pubDate>Tue, 08 Dec 2026 09:59:50 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: AudioAnchor
+Description: 将声音输出固定在你选择的设备（如 AirPods）上，macOS 切换后自动切回的菜单栏工具。
+Open Source: https://github.com/wata/AudioAnchor
+Commit: Add AudioAnchor to Audio and Video Tools (EN/ZH/JA/KO/PT) (#4180)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/72791c758f302ade3eb8f86e4d2f25bb29507901</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: AudioAnchor<br/>Description: 将声音输出固定在你选择的设备（如 AirPods）上，macOS 切换后自动切回的菜单栏工具。<br/>Open Source: https://github.com/wata/AudioAnchor<br/>Commit: Add AudioAnchor to Audio and Video Tools (EN/ZH/JA/KO/PT) (#4180)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/72791c758f302ade3eb8f86e4d2f25bb29507901]]></content:encoded>
+    </item>
+    <item>
+      <title>GitPico</title>
+      <link>https://github.com/WillSuo-Github/GitPico</link>
+      <guid isPermaLink="false">55245e16452879c8c9873ff049e4e8f583953bfb:GitPico</guid>
+      <pubDate>Tue, 08 Dec 2026 09:55:29 GMT</pubDate>
+      <category>开发者工具 / 版本控制 GUI</category>
+      <description>Category: 开发者工具 / 版本控制 GUI
+App: GitPico
+Description: 基于 SwiftUI 开发的原生 macOS Git 客户端，支持块/行级暂存、交互式 Rebase、Worktree 与本地变更恢复。
+Open Source: https://github.com/WillSuo-Github/GitPico
+Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: GitPico<br/>Description: 基于 SwiftUI 开发的原生 macOS Git 客户端，支持块/行级暂存、交互式 Rebase、Worktree 与本地变更恢复。<br/>Open Source: https://github.com/WillSuo-Github/GitPico<br/>Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb]]></content:encoded>
+    </item>
+    <item>
+      <title>Plainsay</title>
+      <link>https://plainsay.app/</link>
+      <guid isPermaLink="false">0b07525333c8fe017ce6b91b55ba771eaf2a35ec:Plainsay</guid>
+      <pubDate>Tue, 08 Dec 2026 07:18:36 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: Plainsay
+Description: 开源的按住说话听写工具，使用 Whisper 或 Parakeet 在本地转写，并将文本粘贴到光标处。
+Website: https://plainsay.app/
+Commit: Add Plainsay to Voice-to-Text (EN/ZH/JA/KO) (#2628)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b07525333c8fe017ce6b91b55ba771eaf2a35ec</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Plainsay<br/>Description: 开源的按住说话听写工具，使用 Whisper 或 Parakeet 在本地转写，并将文本粘贴到光标处。<br/>Website: https://plainsay.app/<br/>Commit: Add Plainsay to Voice-to-Text (EN/ZH/JA/KO) (#2628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b07525333c8fe017ce6b91b55ba771eaf2a35ec]]></content:encoded>
+    </item>
+    <item>
+      <title>Qubit</title>
+      <link>https://usequbit.app</link>
+      <guid isPermaLink="false">47afaf5735bd4cca5c580a2c07f0023a45f13536:Qubit</guid>
+      <pubDate>Tue, 08 Dec 2026 07:07:52 GMT</pubDate>
+      <category>开发者工具 / 开发者实用工具</category>
+      <description>Category: 开发者工具 / 开发者实用工具
+App: Qubit
+Description: 开源原生 Kubernetes 与 SSH 应用：浏览所有集群资源、查看实时日志、进入容器执行命令，并管理 SSH 主机、密钥、SFTP 和端口转发。
+Website: https://usequbit.app
+Open Source: https://github.com/loopyreviews/qubit
+Commit: Add Qubit to Developer Utilities (#5631)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: Qubit<br/>Description: 开源原生 Kubernetes 与 SSH 应用：浏览所有集群资源、查看实时日志、进入容器执行命令，并管理 SSH 主机、密钥、SFTP 和端口转发。<br/>Website: https://usequbit.app<br/>Open Source: https://github.com/loopyreviews/qubit<br/>Commit: Add Qubit to Developer Utilities (#5631)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536]]></content:encoded>
+    </item>
+    <item>
+      <title>TaBear</title>
+      <link>https://www.tabear.app/</link>
+      <guid isPermaLink="false">062e9aa5edf29fefe1a36194541e886c72e36dd3:TaBear</guid>
+      <pubDate>Tue, 08 Dec 2026 06:54:57 GMT</pubDate>
+      <category>其它实用工具 / 效率工具</category>
+      <description>Category: 其它实用工具 / 效率工具
+App: TaBear
+Description: 开源的浏览器选择器，打开链接时可选择使用哪个浏览器或浏览器配置文件，并可按网站或来源应用设置规则。
+Website: https://www.tabear.app/
+Open Source: https://github.com/rgdevment/LinkUnbound
+Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: TaBear<br/>Description: 开源的浏览器选择器，打开链接时可选择使用哪个浏览器或浏览器配置文件，并可按网站或来源应用设置规则。<br/>Website: https://www.tabear.app/<br/>Open Source: https://github.com/rgdevment/LinkUnbound<br/>Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3]]></content:encoded>
+    </item>
+    <item>
+      <title>Tisty</title>
+      <link>https://www.tisty.app/</link>
+      <guid isPermaLink="false">99e83a1cd420caf03914828021aa394eabc69bac:Tisty</guid>
+      <pubDate>Tue, 08 Dec 2026 06:50:22 GMT</pubDate>
+      <category>阅读与写作工具 / 笔记</category>
+      <description>Category: 阅读与写作工具 / 笔记
+App: Tisty
+Description: 本地优先的开源工作区，用于纯 Markdown 笔记、文档和任务，支持可选加密同步和本地 MCP 服务器。
+Website: https://www.tisty.app/
+Open Source: https://github.com/rgdevment/Tisty
+Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac</description>
+      <content:encoded><![CDATA[Category: 阅读与写作工具 / 笔记<br/>App: Tisty<br/>Description: 本地优先的开源工作区，用于纯 Markdown 笔记、文档和任务，支持可选加密同步和本地 MCP 服务器。<br/>Website: https://www.tisty.app/<br/>Open Source: https://github.com/rgdevment/Tisty<br/>Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac]]></content:encoded>
+    </item>
+    <item>
+      <title>Needle</title>
+      <link>https://yorben.me/needle/</link>
+      <guid isPermaLink="false">f4cf042645b15367614c1e426b9c519817f4ffeb:Needle</guid>
+      <pubDate>Tue, 08 Dec 2026 05:50:34 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: Needle
+Description: 在程序坞旁边的空角落里显示正在播放的内容：专辑封面，以及用封面颜色显示的标题。支持音乐、Spotify 以及“正在播放”中的任何应用。
+Website: https://yorben.me/needle/
+Open Source: https://github.com/Yvsleyen00941/Needle
+Commit: Add Needle (#5618)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Needle<br/>Description: 在程序坞旁边的空角落里显示正在播放的内容：专辑封面，以及用封面颜色显示的标题。支持音乐、Spotify 以及“正在播放”中的任何应用。<br/>Website: https://yorben.me/needle/<br/>Open Source: https://github.com/Yvsleyen00941/Needle<br/>Commit: Add Needle (#5618)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb]]></content:encoded>
+    </item>
+    <item>
+      <title>Torravia</title>
+      <link>https://torravia.com/</link>
+      <guid isPermaLink="false">281389ddf5cbaacd9f2f44405e6cddb727ce11b8:Torravia</guid>
+      <pubDate>Tue, 08 Dec 2026 05:41:20 GMT</pubDate>
+      <category>下载工具</category>
+      <description>Category: 下载工具
+App: Torravia
+Description: 基于 libtorrent 的原生开源 macOS BitTorrent 客户端，支持集成搜索、下载队列、RSS 规则、种子制作与可选浏览器控制。
+Website: https://torravia.com/
+Open Source: https://github.com/Torravia/Torravia
+Commit: Add Torravia to Download Management Tools (#5625)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/281389ddf5cbaacd9f2f44405e6cddb727ce11b8</description>
+      <content:encoded><![CDATA[Category: 下载工具<br/>App: Torravia<br/>Description: 基于 libtorrent 的原生开源 macOS BitTorrent 客户端，支持集成搜索、下载队列、RSS 规则、种子制作与可选浏览器控制。<br/>Website: https://torravia.com/<br/>Open Source: https://github.com/Torravia/Torravia<br/>Commit: Add Torravia to Download Management Tools (#5625)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/281389ddf5cbaacd9f2f44405e6cddb727ce11b8]]></content:encoded>
+    </item>
+    <item>
+      <title>Waygate</title>
+      <link>https://github.com/blitzederich/waygate</link>
+      <guid isPermaLink="false">4cb41a901243e5354860a6cb45f8446d0335fd92:Waygate</guid>
+      <pubDate>Tue, 08 Dec 2026 05:18:57 GMT</pubDate>
+      <category>科学上网</category>
+      <description>Category: 科学上网
+App: Waygate
+Description: 将 Mac 变成局域网网关，把 Mac 上的 VPN 共享给其他设备，支持按设备分流和 Kill Switch。
+Open Source: https://github.com/blitzederich/waygate
+Commit: Add Waygate to Proxy and VPN Tools (#5624)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92</description>
+      <content:encoded><![CDATA[Category: 科学上网<br/>App: Waygate<br/>Description: 将 Mac 变成局域网网关，把 Mac 上的 VPN 共享给其他设备，支持按设备分流和 Kill Switch。<br/>Open Source: https://github.com/blitzederich/waygate<br/>Commit: Add Waygate to Proxy and VPN Tools (#5624)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92]]></content:encoded>
+    </item>
+    <item>
+      <title>Meeting Me</title>
+      <link>https://github.com/Zonghang-FU/Meeting-Me</link>
+      <guid isPermaLink="false">b097b516edf9e5c625b57882254386f1fb097b4b:Meeting Me</guid>
+      <pubDate>Tue, 08 Dec 2026 04:49:32 GMT</pubDate>
+      <category>音频和视频 / 音频录制与编辑</category>
+      <description>Category: 音频和视频 / 音频录制与编辑
+App: Meeting Me
+Description: 免费开源的原生 Swift Mac 会议助手，支持 Apple Silicon MLX 与 Apple Speech 本地转录、实时双语字幕、结合上下文的 AI 问答、macOS 钥匙串密钥管理与窗口保护。
+Open Source: https://github.com/Zonghang-FU/Meeting-Me
+Commit: Add Meeting Me to Audio Record and Process (#5622)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b097b516edf9e5c625b57882254386f1fb097b4b</description>
+      <content:encoded><![CDATA[Category: 音频和视频 / 音频录制与编辑<br/>App: Meeting Me<br/>Description: 免费开源的原生 Swift Mac 会议助手，支持 Apple Silicon MLX 与 Apple Speech 本地转录、实时双语字幕、结合上下文的 AI 问答、macOS 钥匙串密钥管理与窗口保护。<br/>Open Source: https://github.com/Zonghang-FU/Meeting-Me<br/>Commit: Add Meeting Me to Audio Record and Process (#5622)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b097b516edf9e5c625b57882254386f1fb097b4b]]></content:encoded>
+    </item>
+    <item>
+      <title>Rime</title>
+      <link>https://yorben.me/rime/</link>
+      <guid isPermaLink="false">1a1af594f1182a6ce0416c321353320a68d1a7e4:Rime</guid>
+      <pubDate>Tue, 08 Dec 2026 04:05:05 GMT</pubDate>
+      <category>电子书</category>
+      <description>Category: 电子书
+App: Rime
+Description: 专为学习设计的 PDF 阅读器，只留下页面，周围的一切都会冻结成一层磨砂冰霜。
+Website: https://yorben.me/rime/
+Open Source: https://github.com/Yvsleyen00941/Rime
+Commit: Add Rime (#5616)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1a1af594f1182a6ce0416c321353320a68d1a7e4</description>
+      <content:encoded><![CDATA[Category: 电子书<br/>App: Rime<br/>Description: 专为学习设计的 PDF 阅读器，只留下页面，周围的一切都会冻结成一层磨砂冰霜。<br/>Website: https://yorben.me/rime/<br/>Open Source: https://github.com/Yvsleyen00941/Rime<br/>Commit: Add Rime (#5616)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1a1af594f1182a6ce0416c321353320a68d1a7e4]]></content:encoded>
+    </item>
+    <item>
+      <title>LoopIt</title>
+      <link>https://itchworks.net/en/loopit</link>
+      <guid isPermaLink="false">9166ce65da2493561b5c0f3492558a9c340b9bad:LoopIt</guid>
+      <pubDate>Tue, 08 Dec 2026 03:28:13 GMT</pubDate>
+      <category>其它实用工具 / 效率工具</category>
+      <description>Category: 其它实用工具 / 效率工具
+App: LoopIt
+Description: 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。
+Website: https://itchworks.net/en/loopit
+Open Source: https://github.com/taeStyle/LoopIt
+Commit: Add LoopIt (#5599)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9166ce65da2493561b5c0f3492558a9c340b9bad</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: LoopIt<br/>Description: 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。<br/>Website: https://itchworks.net/en/loopit<br/>Open Source: https://github.com/taeStyle/LoopIt<br/>Commit: Add LoopIt (#5599)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9166ce65da2493561b5c0f3492558a9c340b9bad]]></content:encoded>
+    </item>
+    <item>
+      <title>Pax Connect</title>
+      <link>https://paxproxy.org/</link>
+      <guid isPermaLink="false">47f0600fed40fc483690fcf7ab0305b0f371b82e:Pax Connect</guid>
+      <pubDate>Mon, 07 Dec 2026 15:52:39 GMT</pubDate>
+      <category>科学上网</category>
+      <description>Category: 科学上网
+App: Pax Connect
+Description: 基于 Pure AppKit 与 sing-box 的原生 Mac 代理客户端，支持按进程路径 TUN 分流、固定线路断线拦截、本地 AI CLI 用量分析与 59 个本地 MCP 工具。
+Website: https://paxproxy.org/
+Open Source: https://github.com/Moore-developers/pax-connect-app
+Commit: Add Pax Connect (EN &amp; ZH) (#5587)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47f0600fed40fc483690fcf7ab0305b0f371b82e</description>
+      <content:encoded><![CDATA[Category: 科学上网<br/>App: Pax Connect<br/>Description: 基于 Pure AppKit 与 sing-box 的原生 Mac 代理客户端，支持按进程路径 TUN 分流、固定线路断线拦截、本地 AI CLI 用量分析与 59 个本地 MCP 工具。<br/>Website: https://paxproxy.org/<br/>Open Source: https://github.com/Moore-developers/pax-connect-app<br/>Commit: Add Pax Connect (EN &amp; ZH) (#5587)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47f0600fed40fc483690fcf7ab0305b0f371b82e]]></content:encoded>
+    </item>
+    <item>
+      <title>Rowel</title>
+      <link>https://rowel.app/</link>
+      <guid isPermaLink="false">7f458ff2992c2ab3a1900f03af2aa0c39872a630:Rowel</guid>
+      <pubDate>Mon, 07 Dec 2026 15:41:08 GMT</pubDate>
+      <category>其它实用工具 / 密码管理</category>
+      <description>Category: 其它实用工具 / 密码管理
+App: Rowel
+Description: 本地优先的密码与机密管理器，将密码、通行密钥、TOTP 和 SSH 密钥保存在设备端的加密保险库中。
+Website: https://rowel.app/
+Open Source: https://github.com/fwdai/rowel
+Commit: Update Swifty to Rowel (#5564)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 密码管理<br/>App: Rowel<br/>Description: 本地优先的密码与机密管理器，将密码、通行密钥、TOTP 和 SSH 密钥保存在设备端的加密保险库中。<br/>Website: https://rowel.app/<br/>Open Source: https://github.com/fwdai/rowel<br/>Commit: Update Swifty to Rowel (#5564)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630]]></content:encoded>
+    </item>
+    <item>
+      <title>Iris</title>
+      <link>https://iris.imabhishek.fyi/</link>
+      <guid isPermaLink="false">0000e8cc8acf9c5c2df3c092030fe702f0fca901:Iris</guid>
+      <pubDate>Mon, 07 Dec 2026 13:51:41 GMT</pubDate>
+      <category>阅读与写作工具 / 写作</category>
+      <description>Category: 阅读与写作工具 / 写作
+App: Iris
+Description: 免费、100% 离线运行的开源本地 AI 语法检查与语气改写工具，基于 Apple Silicon（MLX），通过快捷键在任意应用中一键修正文本，零云端上传。
+Website: https://iris.imabhishek.fyi/
+Open Source: https://github.com/imaxisXD/iris
+Commit: Add Iris to Writing (#5581)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901</description>
+      <content:encoded><![CDATA[Category: 阅读与写作工具 / 写作<br/>App: Iris<br/>Description: 免费、100% 离线运行的开源本地 AI 语法检查与语气改写工具，基于 Apple Silicon（MLX），通过快捷键在任意应用中一键修正文本，零云端上传。<br/>Website: https://iris.imabhishek.fyi/<br/>Open Source: https://github.com/imaxisXD/iris<br/>Commit: Add Iris to Writing (#5581)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901]]></content:encoded>
+    </item>
+    <item>
+      <title>VanishCam</title>
+      <link>https://github.com/Virtualriotc/Vanish-cam</link>
+      <guid isPermaLink="false">3bee3f9aeba2351d5c3c01f9854e55dde6660b15:VanishCam</guid>
+      <pubDate>Mon, 07 Dec 2026 13:45:47 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: VanishCam
+Description: 离线虚拟摄像头工具，在 Zoom、Teams 或 Google Meet 中比出剪刀手、合十或挥手手势即可化作 3D 烟雾消失，并支持自动退出会议。
+Open Source: https://github.com/Virtualriotc/Vanish-cam
+Commit: Add VanishCam (#5579)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: VanishCam<br/>Description: 离线虚拟摄像头工具，在 Zoom、Teams 或 Google Meet 中比出剪刀手、合十或挥手手势即可化作 3D 烟雾消失，并支持自动退出会议。<br/>Open Source: https://github.com/Virtualriotc/Vanish-cam<br/>Commit: Add VanishCam (#5579)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15]]></content:encoded>
+    </item>
+    <item>
+      <title>Openpals</title>
+      <link>https://github.com/borjasolerme/Openpals</link>
+      <guid isPermaLink="false">268efa690c89025e91626a19b8fbeb622380e545:Openpals</guid>
+      <pubDate>Mon, 07 Dec 2026 13:42:47 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: Openpals
+Description: 开源、可自托管的聊天应用，每个联系人都是一个 AI 机器人，各有自己的记忆、技能、自动化和已连接的应用，使用你已有的 Claude Code 或 Codex 订阅运行。
+Open Source: https://github.com/borjasolerme/Openpals
+Commit: Add Openpals to AI Tools (#5578)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: Openpals<br/>Description: 开源、可自托管的聊天应用，每个联系人都是一个 AI 机器人，各有自己的记忆、技能、自动化和已连接的应用，使用你已有的 Claude Code 或 Codex 订阅运行。<br/>Open Source: https://github.com/borjasolerme/Openpals<br/>Commit: Add Openpals to AI Tools (#5578)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545]]></content:encoded>
+    </item>
+    <item>
+      <title>GitHalo</title>
+      <link>https://github.com/chobitsX/githalo</link>
+      <guid isPermaLink="false">1ab9db69926a9832e648ba8e6f257d8a6d0a4eda:GitHalo</guid>
+      <pubDate>Mon, 07 Dec 2026 13:31:36 GMT</pubDate>
+      <category>开发者工具 / 版本控制 GUI</category>
+      <description>Category: 开发者工具 / 版本控制 GUI
+App: GitHalo
+Description: 使用 Rust 和 GPUI 构建的开源原生 Git 客户端，自带多仓分组同步看板、独立 Git Worktree 工作区、交互式 rebase、三方冲突编辑器与按 hunk 暂存。
+Open Source: https://github.com/chobitsX/githalo
+Commit: Add GitHalo to Version Control (#5570)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1ab9db69926a9832e648ba8e6f257d8a6d0a4eda</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: GitHalo<br/>Description: 使用 Rust 和 GPUI 构建的开源原生 Git 客户端，自带多仓分组同步看板、独立 Git Worktree 工作区、交互式 rebase、三方冲突编辑器与按 hunk 暂存。<br/>Open Source: https://github.com/chobitsX/githalo<br/>Commit: Add GitHalo to Version Control (#5570)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1ab9db69926a9832e648ba8e6f257d8a6d0a4eda]]></content:encoded>
+    </item>
+    <item>
+      <title>Glowbar</title>
+      <link>https://kombuchelada.github.io/glowbar/</link>
+      <guid isPermaLink="false">9b471feeb96a323824931a1c9f6de921c35ae28a:Glowbar</guid>
+      <pubDate>Mon, 07 Dec 2026 10:15:29 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Glowbar
+Description: 开源菜单栏应用，用于控制 GIGABYTE AORUS FO 系列显示器的 RGB LED 灯条，支持命令行和 Home Assistant。
+Website: https://kombuchelada.github.io/glowbar/
+Open Source: https://github.com/Kombuchelada/glowbar
+Commit: Add Glowbar to Menu Bar Tools (#5562)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9b471feeb96a323824931a1c9f6de921c35ae28a</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Glowbar<br/>Description: 开源菜单栏应用，用于控制 GIGABYTE AORUS FO 系列显示器的 RGB LED 灯条，支持命令行和 Home Assistant。<br/>Website: https://kombuchelada.github.io/glowbar/<br/>Open Source: https://github.com/Kombuchelada/glowbar<br/>Commit: Add Glowbar to Menu Bar Tools (#5562)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9b471feeb96a323824931a1c9f6de921c35ae28a]]></content:encoded>
+    </item>
+    <item>
+      <title>Sysbar</title>
+      <link>https://sysbar.atanur.dev/</link>
+      <guid isPermaLink="false">18cc5e361785dd9e51515860ecf6b9ed8260789d:Sysbar</guid>
+      <pubDate>Mon, 07 Dec 2026 08:23:59 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Sysbar
+Description: 开源应用，把窗口切换、启动器、听写和系统监视器等日常工具放到刘海四周。
+Website: https://sysbar.atanur.dev/
+Open Source: https://github.com/Atanur/sysbar
+Commit: Add Sysbar to Menu Bar Tools (#5541)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Sysbar<br/>Description: 开源应用，把窗口切换、启动器、听写和系统监视器等日常工具放到刘海四周。<br/>Website: https://sysbar.atanur.dev/<br/>Open Source: https://github.com/Atanur/sysbar<br/>Commit: Add Sysbar to Menu Bar Tools (#5541)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d]]></content:encoded>
+    </item>
+    <item>
+      <title>Cra</title>
+      <link>https://crabrowser.app/</link>
+      <guid isPermaLink="false">ce3c63f042df6ffa1b7069846cf8ef62f95aa27f:Cra</guid>
+      <pubDate>Mon, 07 Dec 2026 08:17:42 GMT</pubDate>
+      <category>浏览器</category>
+      <description>Category: 浏览器
+App: Cra
+Description: 基于 Chromium 的开源原生浏览器，延续 Arc 的使用方式，支持空间、固定标签页、Peek、Little Windows、分屏视图，并可一键导入 Arc 侧边栏。
+Website: https://crabrowser.app/
+Open Source: https://github.com/VictorKildahl/cra
+Commit: Add Cra to Browsers (#5575)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f</description>
+      <content:encoded><![CDATA[Category: 浏览器<br/>App: Cra<br/>Description: 基于 Chromium 的开源原生浏览器，延续 Arc 的使用方式，支持空间、固定标签页、Peek、Little Windows、分屏视图，并可一键导入 Arc 侧边栏。<br/>Website: https://crabrowser.app/<br/>Open Source: https://github.com/VictorKildahl/cra<br/>Commit: Add Cra to Browsers (#5575)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f]]></content:encoded>
+    </item>
+    <item>
+      <title>Oya Factory (Keel)</title>
+      <link>https://oyafactory.com</link>
+      <guid isPermaLink="false">60b248543b15530a3028c6ac23ee7a83d42016ed:Oya Factory (Keel)</guid>
+      <pubDate>Mon, 07 Dec 2026 06:49:19 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: Oya Factory (Keel)
+Description: 桌面软件工厂，可让编码智能体在独立的 Git 分支上工作，并集中审查改动和测试结果。
+Website: https://oyafactory.com
+Open Source: https://github.com/OyadotAI/keel
+Commit: Add Oya Factory to AI tools (#5558)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60b248543b15530a3028c6ac23ee7a83d42016ed</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: Oya Factory (Keel)<br/>Description: 桌面软件工厂，可让编码智能体在独立的 Git 分支上工作，并集中审查改动和测试结果。<br/>Website: https://oyafactory.com<br/>Open Source: https://github.com/OyadotAI/keel<br/>Commit: Add Oya Factory to AI tools (#5558)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60b248543b15530a3028c6ac23ee7a83d42016ed]]></content:encoded>
+    </item>
+    <item>
+      <title>Kagan</title>
+      <link>https://kagan.sh</link>
+      <guid isPermaLink="false">873ae6cd374e4e0b1a09da86dadcccb7f6034fc6:Kagan</guid>
+      <pubDate>Mon, 07 Dec 2026 06:22:39 GMT</pubDate>
+      <category>开发者工具 / 编辑器</category>
+      <description>Category: 开发者工具 / 编辑器
+App: Kagan
+Description: 开源的编码智能体桌面 IDE，每个线程使用独立的 Git 工作树。
+Website: https://kagan.sh
+Open Source: https://github.com/kagan-sh/kagan
+Commit: Add Kagan to IDEs (#5556)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/873ae6cd374e4e0b1a09da86dadcccb7f6034fc6</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 编辑器<br/>App: Kagan<br/>Description: 开源的编码智能体桌面 IDE，每个线程使用独立的 Git 工作树。<br/>Website: https://kagan.sh<br/>Open Source: https://github.com/kagan-sh/kagan<br/>Commit: Add Kagan to IDEs (#5556)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/873ae6cd374e4e0b1a09da86dadcccb7f6034fc6]]></content:encoded>
+    </item>
+    <item>
+      <title>Bartu</title>
+      <link>https://github.com/bvrtu/bartu</link>
+      <guid isPermaLink="false">d34bfde5ce959cd15e38d2a278733a8418fee3fc:Bartu</guid>
+      <pubDate>Mon, 07 Dec 2026 05:49:04 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Bartu
+Description: 开源的刘海动态岛，集中显示 macOS 和 iPhone 通知、正在播放、实时活动、文件暂存架、剪贴板历史以及编程代理的状态卡片。
+Open Source: https://github.com/bvrtu/bartu
+Commit: Add Bartu to Menu Bar Tools (#5550)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d34bfde5ce959cd15e38d2a278733a8418fee3fc</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Bartu<br/>Description: 开源的刘海动态岛，集中显示 macOS 和 iPhone 通知、正在播放、实时活动、文件暂存架、剪贴板历史以及编程代理的状态卡片。<br/>Open Source: https://github.com/bvrtu/bartu<br/>Commit: Add Bartu to Menu Bar Tools (#5550)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d34bfde5ce959cd15e38d2a278733a8418fee3fc]]></content:encoded>
+    </item>
+    <item>
+      <title>Gophony</title>
+      <link>https://chengaoshen.github.io/gophony/</link>
+      <guid isPermaLink="false">8140d2652c56738d77d4344d3149ac1e6e90fb98:Gophony</guid>
+      <pubDate>Mon, 07 Dec 2026 04:28:08 GMT</pubDate>
+      <category>音频和视频 / 流媒体音乐播放器</category>
+      <description>Category: 音频和视频 / 流媒体音乐播放器
+App: Gophony
+Description: 支持同步歌词、桌面歌词和十段均衡器的开源 YouTube Music 客户端，适用于 macOS、Windows 和 Linux。
+Website: https://chengaoshen.github.io/gophony/
+Open Source: https://github.com/ChengAoShen/gophony
+Commit: Add Gophony to Audio and Video Tools (#5551)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8140d2652c56738d77d4344d3149ac1e6e90fb98</description>
+      <content:encoded><![CDATA[Category: 音频和视频 / 流媒体音乐播放器<br/>App: Gophony<br/>Description: 支持同步歌词、桌面歌词和十段均衡器的开源 YouTube Music 客户端，适用于 macOS、Windows 和 Linux。<br/>Website: https://chengaoshen.github.io/gophony/<br/>Open Source: https://github.com/ChengAoShen/gophony<br/>Commit: Add Gophony to Audio and Video Tools (#5551)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8140d2652c56738d77d4344d3149ac1e6e90fb98]]></content:encoded>
+    </item>
+    <item>
+      <title>Openbar</title>
+      <link>https://openbar.run</link>
+      <guid isPermaLink="false">7e5f856c5acfa575d224fdd2f937bd25d494a46e:Openbar</guid>
+      <pubDate>Mon, 07 Dec 2026 04:04:31 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Openbar
+Description: 在刘海中列出 Claude Code、Codex 等 31 种编程代理的会话，可查看完整命令或差异后批准工具调用、回答问题并发送回复，另附菜单栏工具集。
+Website: https://openbar.run
+Open Source: https://github.com/wrr-studio/OpenBar
+Commit: Add Openbar to Menu Bar Tools (#4316)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Openbar<br/>Description: 在刘海中列出 Claude Code、Codex 等 31 种编程代理的会话，可查看完整命令或差异后批准工具调用、回答问题并发送回复，另附菜单栏工具集。<br/>Website: https://openbar.run<br/>Open Source: https://github.com/wrr-studio/OpenBar<br/>Commit: Add Openbar to Menu Bar Tools (#4316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e]]></content:encoded>
+    </item>
+    <item>
+      <title>Heres</title>
+      <link>https://github.com/trenchrun/heres</link>
+      <guid isPermaLink="false">162767718e2cecfb08d9421962f4170c84fdc70c:Heres</guid>
+      <pubDate>Mon, 07 Dec 2026 03:34:47 GMT</pubDate>
+      <category>开发者工具 / 版本控制 GUI</category>
+      <description>Category: 开发者工具 / 版本控制 GUI
+App: Heres
+Description: 为配合 AI 编程代理工作而设计的轻量 Git 客户端，提供 worktree 概览、代理笔记和差异评审。
+Open Source: https://github.com/trenchrun/heres
+Commit: Add Heres to Version Control (#5546)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: Heres<br/>Description: 为配合 AI 编程代理工作而设计的轻量 Git 客户端，提供 worktree 概览、代理笔记和差异评审。<br/>Open Source: https://github.com/trenchrun/heres<br/>Commit: Add Heres to Version Control (#5546)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c]]></content:encoded>
+    </item>
     <item>
       <title>Tokenfield</title>
       <link>https://github.com/Lysandrazyq/tokenfield</link>
@@ -136,605 +737,6 @@ Open Source: https://github.com/syky27/hue-configurator
 Commit: Add Hue Configurator to General Tools (#5499)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Hue Configurator<br/>Description: 设置 Philips Hue 家居：房间和区域、场景、开关和人体感应器程序、固件更新以及网桥备份，只通过本地网络。<br/>Open Source: https://github.com/syky27/hue-configurator<br/>Commit: Add Hue Configurator to General Tools (#5499)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed]]></content:encoded>
-    </item>
-    <item>
-      <title>VoxCarrel</title>
-      <link>https://voxcarrel.com/</link>
-      <guid isPermaLink="false">9af1b52404779ce61a749fc3b122646bbdc9c966:VoxCarrel</guid>
-      <pubDate>Sun, 06 Dec 2026 02:48:27 GMT</pubDate>
-      <category>电子书</category>
-      <description>Category: 电子书
-App: VoxCarrel
-Description: 原生的有声书、电子书和漫画书库管理器，文件保存在普通文件夹中，并汇集 Kindle、Kobo 和 Audible 的标注。
-Website: https://voxcarrel.com/
-Open Source: https://github.com/gemglobalventures/voxcarrel
-Commit: Add VoxCarrel to Ebooks (#5496)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966</description>
-      <content:encoded><![CDATA[Category: 电子书<br/>App: VoxCarrel<br/>Description: 原生的有声书、电子书和漫画书库管理器，文件保存在普通文件夹中，并汇集 Kindle、Kobo 和 Audible 的标注。<br/>Website: https://voxcarrel.com/<br/>Open Source: https://github.com/gemglobalventures/voxcarrel<br/>Commit: Add VoxCarrel to Ebooks (#5496)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966]]></content:encoded>
-    </item>
-    <item>
-      <title>Bellcote</title>
-      <link>https://github.com/ahmetmemiguven/Bellcote</link>
-      <guid isPermaLink="false">60d8b5b97211c52381ece97b43851109f7c83816:Bellcote</guid>
-      <pubDate>Sun, 06 Dec 2026 02:37:03 GMT</pubDate>
-      <category>通信</category>
-      <description>Category: 通信
-App: Bellcote
-Description: 非官方的 WhatsApp Web 原生菜单栏客户端，使用 SwiftUI 构建，采用 Liquid Glass 弹出窗口。
-Open Source: https://github.com/ahmetmemiguven/Bellcote
-Commit: Add Bellcote (#5501)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816</description>
-      <content:encoded><![CDATA[Category: 通信<br/>App: Bellcote<br/>Description: 非官方的 WhatsApp Web 原生菜单栏客户端，使用 SwiftUI 构建，采用 Liquid Glass 弹出窗口。<br/>Open Source: https://github.com/ahmetmemiguven/Bellcote<br/>Commit: Add Bellcote (#5501)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816]]></content:encoded>
-    </item>
-    <item>
-      <title>Zapret2Mac</title>
-      <link>https://github.com/ProxedService/zapret2-mac</link>
-      <guid isPermaLink="false">79cdf2bd82784030fdf75074358f571038a7eb4f:Zapret2Mac</guid>
-      <pubDate>Sun, 06 Dec 2026 02:29:51 GMT</pubDate>
-      <category>科学上网</category>
-      <description>Category: 科学上网
-App: Zapret2Mac
-Description: 菜单栏工具，基于 zapret2 引擎，在运营商用 DPI 限制 YouTube 和 Discord 时恢复访问，无需 VPN。
-Open Source: https://github.com/ProxedService/zapret2-mac
-Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f</description>
-      <content:encoded><![CDATA[Category: 科学上网<br/>App: Zapret2Mac<br/>Description: 菜单栏工具，基于 zapret2 引擎，在运营商用 DPI 限制 YouTube 和 Discord 时恢复访问，无需 VPN。<br/>Open Source: https://github.com/ProxedService/zapret2-mac<br/>Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f]]></content:encoded>
-    </item>
-    <item>
-      <title>Spotube</title>
-      <link>https://spotube.org</link>
-      <guid isPermaLink="false">7ee1b8605db2e09c7bbe0657a658fe740517d642:Spotube</guid>
-      <pubDate>Sat, 05 Dec 2026 14:37:00 GMT</pubDate>
-      <category>音频和视频 / 流媒体音乐播放器</category>
-      <description>Category: 音频和视频 / 流媒体音乐播放器
-App: Spotube
-Description: 跨平台开源音乐流媒体应用，由插件驱动，支持同步歌词和歌曲下载。
-Website: https://spotube.org
-Open Source: https://github.com/KRTirtho/spotube
-Commit: Add Spotube to Audio and Video Tools (#5494)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642</description>
-      <content:encoded><![CDATA[Category: 音频和视频 / 流媒体音乐播放器<br/>App: Spotube<br/>Description: 跨平台开源音乐流媒体应用，由插件驱动，支持同步歌词和歌曲下载。<br/>Website: https://spotube.org<br/>Open Source: https://github.com/KRTirtho/spotube<br/>Commit: Add Spotube to Audio and Video Tools (#5494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642]]></content:encoded>
-    </item>
-    <item>
-      <title>Seven</title>
-      <link>https://github.com/crismakes/Seven</link>
-      <guid isPermaLink="false">81c242e20c8b279d956066a9413ec50814aebdaa:Seven</guid>
-      <pubDate>Sat, 05 Dec 2026 14:30:57 GMT</pubDate>
-      <category>翻译工具</category>
-      <description>Category: 翻译工具
-App: Seven
-Description: 可在截图原位显示译文的菜单栏工具，支持截图标注和本机 OCR。
-Open Source: https://github.com/crismakes/Seven
-Commit: Add Seven to Translation Tools (#5492)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa</description>
-      <content:encoded><![CDATA[Category: 翻译工具<br/>App: Seven<br/>Description: 可在截图原位显示译文的菜单栏工具，支持截图标注和本机 OCR。<br/>Open Source: https://github.com/crismakes/Seven<br/>Commit: Add Seven to Translation Tools (#5492)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/81c242e20c8b279d956066a9413ec50814aebdaa]]></content:encoded>
-    </item>
-    <item>
-      <title>MyXterm</title>
-      <link>https://myxterm.org</link>
-      <guid isPermaLink="false">2c4024de4204cf0f77417681ea18f2344cb1a8a6:MyXterm</guid>
-      <pubDate>Sat, 05 Dec 2026 11:46:21 GMT</pubDate>
-      <category>开发者工具 / 命令行应用</category>
-      <description>Category: 开发者工具 / 命令行应用
-App: MyXterm
-Description: 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。
-Website: https://myxterm.org
-Open Source: https://github.com/adramelech/MyXterm
-Commit: Add MyXterm to Terminal Apps (#5474)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: MyXterm<br/>Description: 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
-    </item>
-    <item>
-      <title>Explorer for Mac</title>
-      <link>https://github.com/vp-k/explorer-for-mac</link>
-      <guid isPermaLink="false">60c5d6e3988599925290f2c21659a1b368daee80:Explorer for Mac</guid>
-      <pubDate>Sat, 05 Dec 2026 11:24:05 GMT</pubDate>
-      <category>其它实用工具 / Finder</category>
-      <description>Category: 其它实用工具 / Finder
-App: Explorer for Mac
-Description: 像 Windows 11 文件资源管理器一样操作的原生文件管理器，支持 Enter 打开、F2 重命名、剪切粘贴，以及可直接输入路径的地址栏。
-Open Source: https://github.com/vp-k/explorer-for-mac
-Commit: Add Explorer for Mac to Finder Tools (#5490)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60c5d6e3988599925290f2c21659a1b368daee80</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / Finder<br/>App: Explorer for Mac<br/>Description: 像 Windows 11 文件资源管理器一样操作的原生文件管理器，支持 Enter 打开、F2 重命名、剪切粘贴，以及可直接输入路径的地址栏。<br/>Open Source: https://github.com/vp-k/explorer-for-mac<br/>Commit: Add Explorer for Mac to Finder Tools (#5490)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60c5d6e3988599925290f2c21659a1b368daee80]]></content:encoded>
-    </item>
-    <item>
-      <title>Freshen</title>
-      <link>https://freshen.gatheon.com</link>
-      <guid isPermaLink="false">82f96df72f91c4274f0a547b87acb6c51a708a8f:Freshen</guid>
-      <pubDate>Sat, 05 Dec 2026 09:12:08 GMT</pubDate>
-      <category>其它实用工具 / 系统相关工具</category>
-      <description>Category: 其它实用工具 / 系统相关工具
-App: Freshen
-Description: 更新「应用程序」里所有 App，新版本取自各 App 自己的更新源、Homebrew、GitHub 或 App Store，旧版本保留 3 天可还原，还带一份核对过开发者签名的 App 目录。
-Website: https://freshen.gatheon.com
-Open Source: https://github.com/depthsky2016/freshen
-Commit: Add Freshen to General Tools (#5482)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: Freshen<br/>Description: 更新「应用程序」里所有 App，新版本取自各 App 自己的更新源、Homebrew、GitHub 或 App Store，旧版本保留 3 天可还原，还带一份核对过开发者签名的 App 目录。<br/>Website: https://freshen.gatheon.com<br/>Open Source: https://github.com/depthsky2016/freshen<br/>Commit: Add Freshen to General Tools (#5482)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f]]></content:encoded>
-    </item>
-    <item>
-      <title>Lokyr</title>
-      <link>https://lokyr.dev</link>
-      <guid isPermaLink="false">75c5578ecd408c2dff6471162429e57eb8845f37:Lokyr</guid>
-      <pubDate>Sat, 05 Dec 2026 04:30:27 GMT</pubDate>
-      <category>开发者工具 / 命令行应用</category>
-      <description>Category: 开发者工具 / 命令行应用
-App: Lokyr
-Description: 使用 Rust 编写的快速终端，标签页、分屏和搜索都是插件，第三方插件在 Luau 沙盒中运行。
-Website: https://lokyr.dev
-Open Source: https://github.com/sephiroth74/lokyr
-Commit: Add Lokyr to Terminal Apps (#5467)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: Lokyr<br/>Description: 使用 Rust 编写的快速终端，标签页、分屏和搜索都是插件，第三方插件在 Luau 沙盒中运行。<br/>Website: https://lokyr.dev<br/>Open Source: https://github.com/sephiroth74/lokyr<br/>Commit: Add Lokyr to Terminal Apps (#5467)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37]]></content:encoded>
-    </item>
-    <item>
-      <title>Frostline</title>
-      <link>https://yorben.me/frostline/</link>
-      <guid isPermaLink="false">46bd40fa8a3868a1710adcaa24f9199723a7f632:Frostline</guid>
-      <pubDate>Sat, 05 Dec 2026 04:24:57 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: Frostline
-Description: 让雪堆积在每个窗口的顶部，一辆红色的小铲雪车会不时过来把雪推下去，也支持 Windows。
-Website: https://yorben.me/frostline/
-Open Source: https://github.com/Yvsleyen00941/Frostline
-Commit: Add Frostline to Menu Bar Tools (#5466)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Frostline<br/>Description: 让雪堆积在每个窗口的顶部，一辆红色的小铲雪车会不时过来把雪推下去，也支持 Windows。<br/>Website: https://yorben.me/frostline/<br/>Open Source: https://github.com/Yvsleyen00941/Frostline<br/>Commit: Add Frostline to Menu Bar Tools (#5466)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632]]></content:encoded>
-    </item>
-    <item>
-      <title>Devot</title>
-      <link>https://devot.online</link>
-      <guid isPermaLink="false">b243ba4b4a7100d03600089d4a061dd5c2cd4889:Devot</guid>
-      <pubDate>Sat, 05 Dec 2026 03:51:54 GMT</pubDate>
-      <category>阅读与写作工具 / 笔记</category>
-      <description>Category: 阅读与写作工具 / 笔记
-App: Devot
-Description: 本地优先的 Markdown 笔记应用，支持端到端加密同步，并提供双向 Markdown 文件夹供外部编辑器使用。
-Website: https://devot.online
-Commit: Add Devot to Note-taking (#5463)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b243ba4b4a7100d03600089d4a061dd5c2cd4889</description>
-      <content:encoded><![CDATA[Category: 阅读与写作工具 / 笔记<br/>App: Devot<br/>Description: 本地优先的 Markdown 笔记应用，支持端到端加密同步，并提供双向 Markdown 文件夹供外部编辑器使用。<br/>Website: https://devot.online<br/>Commit: Add Devot to Note-taking (#5463)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b243ba4b4a7100d03600089d4a061dd5c2cd4889]]></content:encoded>
-    </item>
-    <item>
-      <title>Cadenza</title>
-      <link>https://dragonkingio.github.io/cadenza-site/</link>
-      <guid isPermaLink="false">593907444f3393c3f6b9e58b3d08ad2afbbc63cd:Cadenza</guid>
-      <pubDate>Sat, 05 Dec 2026 03:40:57 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: Cadenza
-Description: 免费开源的 macOS 语音输入工具：按住快捷键说话，松开即在光标处输入文字，语音在本地模型上识别，无需账号，也不会上传音频。 [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)
-Website: https://dragonkingio.github.io/cadenza-site/
-Commit: Add Cadenza to Voice-to-Text (#5461)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Cadenza<br/>Description: 免费开源的 macOS 语音输入工具：按住快捷键说话，松开即在光标处输入文字，语音在本地模型上识别，无需账号，也不会上传音频。 [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice)<br/>Website: https://dragonkingio.github.io/cadenza-site/<br/>Commit: Add Cadenza to Voice-to-Text (#5461)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/593907444f3393c3f6b9e58b3d08ad2afbbc63cd]]></content:encoded>
-    </item>
-    <item>
-      <title>FastRevers</title>
-      <link>https://fastrevers.com</link>
-      <guid isPermaLink="false">2b61b570ac928f9ca3e1a213cee2771f0a81a275:FastRevers</guid>
-      <pubDate>Sat, 05 Dec 2026 02:51:51 GMT</pubDate>
-      <category>输入法</category>
-      <description>Category: 输入法
-App: FastRevers
-Description: 俄语/英语键盘布局切换工具，自动重新输入在错误布局下键入的单词并切换布局。
-Website: https://fastrevers.com
-Open Source: https://github.com/U-Said/FastRevers
-Commit: Add FastRevers to Input Methods (#5459)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275</description>
-      <content:encoded><![CDATA[Category: 输入法<br/>App: FastRevers<br/>Description: 俄语/英语键盘布局切换工具，自动重新输入在错误布局下键入的单词并切换布局。<br/>Website: https://fastrevers.com<br/>Open Source: https://github.com/U-Said/FastRevers<br/>Commit: Add FastRevers to Input Methods (#5459)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275]]></content:encoded>
-    </item>
-    <item>
-      <title>LuxCurve</title>
-      <link>https://github.com/nonml/LuxCurve</link>
-      <guid isPermaLink="false">8fee27c4912c719dab75945ce9267ca9505be512:LuxCurve</guid>
-      <pubDate>Fri, 04 Dec 2026 17:23:15 GMT</pubDate>
-      <category>其它实用工具</category>
-      <description>Category: 其它实用工具
-App: LuxCurve
-Description: 开源菜单栏应用，用按个人偏好校准的亮度与色温曲线取代内置显示屏的自动亮度调节。
-Open Source: https://github.com/nonml/LuxCurve
-Commit: Add LuxCurve to Quality of Life Improvements (#5455)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512</description>
-      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: LuxCurve<br/>Description: 开源菜单栏应用，用按个人偏好校准的亮度与色温曲线取代内置显示屏的自动亮度调节。<br/>Open Source: https://github.com/nonml/LuxCurve<br/>Commit: Add LuxCurve to Quality of Life Improvements (#5455)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512]]></content:encoded>
-    </item>
-    <item>
-      <title>AMR</title>
-      <link>https://amraudio.app</link>
-      <guid isPermaLink="false">9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4:AMR</guid>
-      <pubDate>Fri, 04 Dec 2026 11:33:53 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: AMR
-Description: 面向 Apple Music 的菜单栏无损音频服务端，支持自动切换 DAC 采样率（最高 192 kHz）、64 位 DSD256/PCM DSP、房间 Auto-PEQ 校准，以及手机与平板远程控制。
-Website: https://amraudio.app
-Open Source: https://github.com/1orgar/amr
-Commit: Add AMR to Audio and Video Tools (#5449)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: AMR<br/>Description: 面向 Apple Music 的菜单栏无损音频服务端，支持自动切换 DAC 采样率（最高 192 kHz）、64 位 DSD256/PCM DSP、房间 Auto-PEQ 校准，以及手机与平板远程控制。<br/>Website: https://amraudio.app<br/>Open Source: https://github.com/1orgar/amr<br/>Commit: Add AMR to Audio and Video Tools (#5449)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c0361193bd4f07b02b7eb84b8e5e1334ccd25e4]]></content:encoded>
-    </item>
-    <item>
-      <title>dotPen</title>
-      <link>https://dotpen.app</link>
-      <guid isPermaLink="false">4a5c6893af7353085b7f0ba1cad098942eb3b0f0:dotPen</guid>
-      <pubDate>Fri, 04 Dec 2026 11:09:00 GMT</pubDate>
-      <category>阅读与写作工具 / Markdown</category>
-      <description>Category: 阅读与写作工具 / Markdown
-App: dotPen
-Description: 为编程代理写的计划和规格文档打造的 Markdown 阅读器，会标出你上次阅读后文件里改动的内容。
-Website: https://dotpen.app
-Open Source: https://github.com/dotbrainhq/dotpen
-Commit: Add dotPen to Markdown Tools (#5398)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4a5c6893af7353085b7f0ba1cad098942eb3b0f0</description>
-      <content:encoded><![CDATA[Category: 阅读与写作工具 / Markdown<br/>App: dotPen<br/>Description: 为编程代理写的计划和规格文档打造的 Markdown 阅读器，会标出你上次阅读后文件里改动的内容。<br/>Website: https://dotpen.app<br/>Open Source: https://github.com/dotbrainhq/dotpen<br/>Commit: Add dotPen to Markdown Tools (#5398)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4a5c6893af7353085b7f0ba1cad098942eb3b0f0]]></content:encoded>
-    </item>
-    <item>
-      <title>Bento</title>
-      <link>https://takeitapart.app/</link>
-      <guid isPermaLink="false">55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5:Bento</guid>
-      <pubDate>Fri, 04 Dec 2026 11:05:40 GMT</pubDate>
-      <category>教育</category>
-      <description>Category: 教育
-App: Bento
-Description: 学习软件是如何运作的：提问即可得到代码能直接运行的课程，或粘贴 GitHub 仓库，用一张图和通俗的语言看懂整个应用。
-Website: https://takeitapart.app/
-Open Source: https://github.com/lhz56/bento
-Commit: Add Bento to Education (#5395)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5</description>
-      <content:encoded><![CDATA[Category: 教育<br/>App: Bento<br/>Description: 学习软件是如何运作的：提问即可得到代码能直接运行的课程，或粘贴 GitHub 仓库，用一张图和通俗的语言看懂整个应用。<br/>Website: https://takeitapart.app/<br/>Open Source: https://github.com/lhz56/bento<br/>Commit: Add Bento to Education (#5395)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55d8cfbf4f21daa2b30f2a8e1b90175efc03b1f5]]></content:encoded>
-    </item>
-    <item>
-      <title>EQ</title>
-      <link>https://dylenq.github.io/macos-parametric-eq/</link>
-      <guid isPermaLink="false">92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8:EQ</guid>
-      <pubDate>Fri, 04 Dec 2026 10:53:12 GMT</pubDate>
-      <category>音频和视频 / 音频录制与编辑</category>
-      <description>Category: 音频和视频 / 音频录制与编辑
-App: EQ
-Description: 免费开源的系统级参数均衡器，可导入 AutoEq 配置，无需安装音频驱动。
-Website: https://dylenq.github.io/macos-parametric-eq/
-Open Source: https://github.com/dylenq/macos-parametric-eq
-Commit: Add EQ to Audio and Video Tools (#5394)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8</description>
-      <content:encoded><![CDATA[Category: 音频和视频 / 音频录制与编辑<br/>App: EQ<br/>Description: 免费开源的系统级参数均衡器，可导入 AutoEq 配置，无需安装音频驱动。<br/>Website: https://dylenq.github.io/macos-parametric-eq/<br/>Open Source: https://github.com/dylenq/macos-parametric-eq<br/>Commit: Add EQ to Audio and Video Tools (#5394)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/92baeb2bd95ac5c61f1ea1e64c3c8e10493effe8]]></content:encoded>
-    </item>
-    <item>
-      <title>vz</title>
-      <link>https://rayanparsa.github.io/vz/</link>
-      <guid isPermaLink="false">6e458f635531d6170c3191a2a2fd46d39f4b017e:vz</guid>
-      <pubDate>Fri, 04 Dec 2026 07:27:34 GMT</pubDate>
-      <category>虚拟机</category>
-      <description>Category: 虚拟机
-App: vz
-Description: 开源命令行工具，用一个 YAML 文件创建由 Linux 虚拟机、交换机和网线组成的实验环境。
-Website: https://rayanparsa.github.io/vz/
-Open Source: https://github.com/rayanparsa/vz
-Commit: Add vz to Virtualization (#5392)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e</description>
-      <content:encoded><![CDATA[Category: 虚拟机<br/>App: vz<br/>Description: 开源命令行工具，用一个 YAML 文件创建由 Linux 虚拟机、交换机和网线组成的实验环境。<br/>Website: https://rayanparsa.github.io/vz/<br/>Open Source: https://github.com/rayanparsa/vz<br/>Commit: Add vz to Virtualization (#5392)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e]]></content:encoded>
-    </item>
-    <item>
-      <title>Aster</title>
-      <link>https://aster.foo/</link>
-      <guid isPermaLink="false">d632b9e2b72418a3cfe42b49bffa8824094ea504:Aster</guid>
-      <pubDate>Fri, 04 Dec 2026 06:37:46 GMT</pubDate>
-      <category>开发者工具 / 命令行应用</category>
-      <description>Category: 开发者工具 / 命令行应用
-App: Aster
-Description: 基于 Ghostty 的开源 AppKit 终端工作区，支持分屏、文件浏览和 Markdown 预览。
-Website: https://aster.foo/
-Open Source: https://github.com/OpenFabrica/aster
-Commit: Add Aster to Terminal Apps (EN/ZH/JA/KO) (#3889)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d632b9e2b72418a3cfe42b49bffa8824094ea504</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: Aster<br/>Description: 基于 Ghostty 的开源 AppKit 终端工作区，支持分屏、文件浏览和 Markdown 预览。<br/>Website: https://aster.foo/<br/>Open Source: https://github.com/OpenFabrica/aster<br/>Commit: Add Aster to Terminal Apps (EN/ZH/JA/KO) (#3889)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d632b9e2b72418a3cfe42b49bffa8824094ea504]]></content:encoded>
-    </item>
-    <item>
-      <title>Metanoia Clean</title>
-      <link>https://github.com/juanfraguirao/metanoia-clean</link>
-      <guid isPermaLink="false">c2392edb504220046073be07b7668c6695e5631a:Metanoia Clean</guid>
-      <pubDate>Fri, 04 Dec 2026 05:52:05 GMT</pubDate>
-      <category>其它实用工具 / 清理卸载</category>
-      <description>Category: 其它实用工具 / 清理卸载
-App: Metanoia Clean
-Description: 免费开源的 SwiftUI 清理工具，可清理垃圾、大文件、重复文件和应用残留，带有旭日图磁盘地图，所有删除都先移到废纸篓，且从不触碰受保护的文件夹。
-Open Source: https://github.com/juanfraguirao/metanoia-clean
-Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 清理卸载<br/>App: Metanoia Clean<br/>Description: 免费开源的 SwiftUI 清理工具，可清理垃圾、大文件、重复文件和应用残留，带有旭日图磁盘地图，所有删除都先移到废纸篓，且从不触碰受保护的文件夹。<br/>Open Source: https://github.com/juanfraguirao/metanoia-clean<br/>Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a]]></content:encoded>
-    </item>
-    <item>
-      <title>SpaceGlance</title>
-      <link>https://github.com/DenisVisualStudio/SpaceGlance</link>
-      <guid isPermaLink="false">198f1a38e32f69e3a69d221c820a8bc1b4486a28:SpaceGlance</guid>
-      <pubDate>Fri, 04 Dec 2026 05:43:17 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: SpaceGlance
-Description: 在菜单栏（圆环、条形或数字）和桌面小组件里显示每块磁盘的已用和剩余空间，空间不足时变色提醒。
-Open Source: https://github.com/DenisVisualStudio/SpaceGlance
-Commit: Add SpaceGlance (#5430)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: SpaceGlance<br/>Description: 在菜单栏（圆环、条形或数字）和桌面小组件里显示每块磁盘的已用和剩余空间，空间不足时变色提醒。<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
-    </item>
-    <item>
-      <title>MicaRec</title>
-      <link>https://micalius.com/micarec/</link>
-      <guid isPermaLink="false">ed3e8c0f2a9491799facdcc2d00e247a6812c560:MicaRec</guid>
-      <pubDate>Fri, 04 Dec 2026 05:34:27 GMT</pubDate>
-      <category>数据恢复</category>
-      <description>Category: 数据恢复
-App: MicaRec
-Description: 查找 SD 卡和外置驱动器上的隐藏文件，并恢复已删除的录音及其他文件，扫描和预览免费，恢复文件需付费。
-Website: https://micalius.com/micarec/
-Commit: Add MicaRec to Data Recovery Tools (#5411)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed3e8c0f2a9491799facdcc2d00e247a6812c560</description>
-      <content:encoded><![CDATA[Category: 数据恢复<br/>App: MicaRec<br/>Description: 查找 SD 卡和外置驱动器上的隐藏文件，并恢复已删除的录音及其他文件，扫描和预览免费，恢复文件需付费。<br/>Website: https://micalius.com/micarec/<br/>Commit: Add MicaRec to Data Recovery Tools (#5411)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed3e8c0f2a9491799facdcc2d00e247a6812c560]]></content:encoded>
-    </item>
-    <item>
-      <title>MacGet</title>
-      <link>https://macget.suryansh.work/</link>
-      <guid isPermaLink="false">ad270d4f879d9f87f73b687f85831e199375f850:MacGet</guid>
-      <pubDate>Fri, 04 Dec 2026 05:26:09 GMT</pubDate>
-      <category>下载工具</category>
-      <description>Category: 下载工具
-App: MacGet
-Description: 原生开源下载管理器，可学习每个主机的连接上限，支持断点续传、接管浏览器下载，并支持视频和 BitTorrent。
-Website: https://macget.suryansh.work/
-Open Source: https://github.com/Suryansh-Codes2209/Macget
-Commit: Add MacGet to Download Management Tools (#5410)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad270d4f879d9f87f73b687f85831e199375f850</description>
-      <content:encoded><![CDATA[Category: 下载工具<br/>App: MacGet<br/>Description: 原生开源下载管理器，可学习每个主机的连接上限，支持断点续传、接管浏览器下载，并支持视频和 BitTorrent。<br/>Website: https://macget.suryansh.work/<br/>Open Source: https://github.com/Suryansh-Codes2209/Macget<br/>Commit: Add MacGet to Download Management Tools (#5410)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad270d4f879d9f87f73b687f85831e199375f850]]></content:encoded>
-    </item>
-    <item>
-      <title>Flow Notes</title>
-      <link>https://inchigor.com/flow-notes/</link>
-      <guid isPermaLink="false">fedf35115addc4b9239ba6fa9284ed6499104147:Flow Notes</guid>
-      <pubDate>Fri, 04 Dec 2026 05:19:41 GMT</pubDate>
-      <category>阅读与写作工具 / 笔记</category>
-      <description>Category: 阅读与写作工具 / 笔记
-App: Flow Notes
-Description: 本地优先的笔记应用，像和自己聊天一样随手记录，可选在 macOS 与 Android 之间加密同步。
-Website: https://inchigor.com/flow-notes/
-Open Source: https://github.com/inchigor/flow-notes
-Commit: Add Flow Notes to Note-taking (#5408)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147</description>
-      <content:encoded><![CDATA[Category: 阅读与写作工具 / 笔记<br/>App: Flow Notes<br/>Description: 本地优先的笔记应用，像和自己聊天一样随手记录，可选在 macOS 与 Android 之间加密同步。<br/>Website: https://inchigor.com/flow-notes/<br/>Open Source: https://github.com/inchigor/flow-notes<br/>Commit: Add Flow Notes to Note-taking (#5408)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147]]></content:encoded>
-    </item>
-    <item>
-      <title>Glim</title>
-      <link>https://github.com/glimapp/glim</link>
-      <guid isPermaLink="false">65c04b9b2658db3f5491027f73ee5beebc0f07fa:Glim</guid>
-      <pubDate>Fri, 04 Dec 2026 05:07:16 GMT</pubDate>
-      <category>阅读与写作工具 / Markdown</category>
-      <description>Category: 阅读与写作工具 / Markdown
-App: Glim
-Description: 开源多格式文件查看器，支持 Markdown 图表与公式、文档和数据预览及基础文本编辑。
-Open Source: https://github.com/glimapp/glim
-Commit: Add Glim Markdown file viewer (#3533)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa</description>
-      <content:encoded><![CDATA[Category: 阅读与写作工具 / Markdown<br/>App: Glim<br/>Description: 开源多格式文件查看器，支持 Markdown 图表与公式、文档和数据预览及基础文本编辑。<br/>Open Source: https://github.com/glimapp/glim<br/>Commit: Add Glim Markdown file viewer (#3533)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65c04b9b2658db3f5491027f73ee5beebc0f07fa]]></content:encoded>
-    </item>
-    <item>
-      <title>AccordAgents</title>
-      <link>https://accordagents.com/</link>
-      <guid isPermaLink="false">811011640ef36d459f83d7aaedd631eca3e44986:AccordAgents</guid>
-      <pubDate>Fri, 04 Dec 2026 05:01:20 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: AccordAgents
-Description: 免费的桌面应用，让 Claude Code、Codex CLI、Gemini 和开放模型在同一个项目聊天中协作编写代码，用户可以在聊天中审批操作，多个模型可共同签署决策。
-Website: https://accordagents.com/
-Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app
-Commit: Add AccordAgents to AI Tools (#5406)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: AccordAgents<br/>Description: 免费的桌面应用，让 Claude Code、Codex CLI、Gemini 和开放模型在同一个项目聊天中协作编写代码，用户可以在聊天中审批操作，多个模型可共同签署决策。<br/>Website: https://accordagents.com/<br/>Open Source: https://github.com/juliakrivchikova/AccordAgents-desktop-app<br/>Commit: Add AccordAgents to AI Tools (#5406)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/811011640ef36d459f83d7aaedd631eca3e44986]]></content:encoded>
-    </item>
-    <item>
-      <title>StepCast</title>
-      <link>https://stepcast.meloza.app</link>
-      <guid isPermaLink="false">0a145a0e42806510b79bc1b6a485e8b82eee08d9:StepCast</guid>
-      <pubDate>Fri, 04 Dec 2026 04:55:05 GMT</pubDate>
-      <category>设计和产品 / 屏幕录制</category>
-      <description>Category: 设计和产品 / 屏幕录制
-App: StepCast
-Description: 菜单栏操作步骤录制工具，可将点击自动转化为交互式 HTML 指南、Markdown 教程与敏感信息打码截图，内置本地可搜索知识库并提供免费及付费方案。
-Website: https://stepcast.meloza.app
-Open Source: https://github.com/zhanghucheng/stepcast
-Commit: Add StepCast to Screen Recording (#5426)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 屏幕录制<br/>App: StepCast<br/>Description: 菜单栏操作步骤录制工具，可将点击自动转化为交互式 HTML 指南、Markdown 教程与敏感信息打码截图，内置本地可搜索知识库并提供免费及付费方案。<br/>Website: https://stepcast.meloza.app<br/>Open Source: https://github.com/zhanghucheng/stepcast<br/>Commit: Add StepCast to Screen Recording (#5426)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9]]></content:encoded>
-    </item>
-    <item>
-      <title>Stenografista</title>
-      <link>https://github.com/pantafive/stenografista</link>
-      <guid isPermaLink="false">d5dd7389805ed95d0cc669836f507ed4c273aeed:Stenografista</guid>
-      <pubDate>Fri, 04 Dec 2026 04:40:11 GMT</pubDate>
-      <category>音频和视频 / 音频录制与编辑</category>
-      <description>Category: 音频和视频 / 音频录制与编辑
-App: Stenografista
-Description: 通话录音工具，在设备上对任意应用中的通话进行转写、区分说话人并生成摘要，支持全文搜索，并提供供 AI 智能体使用的本地 MCP 服务器。
-Open Source: https://github.com/pantafive/stenografista
-Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed</description>
-      <content:encoded><![CDATA[Category: 音频和视频 / 音频录制与编辑<br/>App: Stenografista<br/>Description: 通话录音工具，在设备上对任意应用中的通话进行转写、区分说话人并生成摘要，支持全文搜索，并提供供 AI 智能体使用的本地 MCP 服务器。<br/>Open Source: https://github.com/pantafive/stenografista<br/>Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed]]></content:encoded>
-    </item>
-    <item>
-      <title>Branchline</title>
-      <link>https://vladboyarinov1.github.io/branchline/</link>
-      <guid isPermaLink="false">a414ec723ce32fa722dd31e5e26c7f61b8f52668:Branchline</guid>
-      <pubDate>Fri, 04 Dec 2026 04:33:52 GMT</pubDate>
-      <category>开发者工具 / 版本控制 GUI</category>
-      <description>Category: 开发者工具 / 版本控制 GUI
-App: Branchline
-Description: 用于审阅文件差异和预览待推送提交的原生 Git 客户端。
-Website: https://vladboyarinov1.github.io/branchline/
-Open Source: https://github.com/vladboyarinov1/branchline
-Commit: Add Branchline to Version Control (#5420)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a414ec723ce32fa722dd31e5e26c7f61b8f52668</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: Branchline<br/>Description: 用于审阅文件差异和预览待推送提交的原生 Git 客户端。<br/>Website: https://vladboyarinov1.github.io/branchline/<br/>Open Source: https://github.com/vladboyarinov1/branchline<br/>Commit: Add Branchline to Version Control (#5420)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a414ec723ce32fa722dd31e5e26c7f61b8f52668]]></content:encoded>
-    </item>
-    <item>
-      <title>Agent Duel</title>
-      <link>https://agentduel.com</link>
-      <guid isPermaLink="false">82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8:Agent Duel</guid>
-      <pubDate>Fri, 04 Dec 2026 04:32:07 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Agent Duel
-Description: 盲测 AI 编码模型的开源桌面应用。两个匿名模型在你的项目中针对同一提示并排工作，你保留更好的结果，投票汇总为公开排行榜。
-Website: https://agentduel.com
-Open Source: https://github.com/bottomless/agent-duel
-Commit: Add Agent Duel to AI Tools (#5419)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Agent Duel<br/>Description: 盲测 AI 编码模型的开源桌面应用。两个匿名模型在你的项目中针对同一提示并排工作，你保留更好的结果，投票汇总为公开排行榜。<br/>Website: https://agentduel.com<br/>Open Source: https://github.com/bottomless/agent-duel<br/>Commit: Add Agent Duel to AI Tools (#5419)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenWick</title>
-      <link>https://openwick.netlify.app</link>
-      <guid isPermaLink="false">29c3f6048cd6ff6ce57a9ab97f63cacfc86f87d0:OpenWick</guid>
-      <pubDate>Thu, 03 Dec 2026 23:20:00 GMT</pubDate>
-      <category>金融</category>
-      <description>Category: 金融
-App: OpenWick
-Description: 覆盖六大市场的股票、指数、加密货币和外汇看盘软件，内置 92 个指标、选股器、价格提醒和交易日志；无需账户，数据只保存在你的 Mac 上。
-Website: https://openwick.netlify.app
-Open Source: https://github.com/openwickhq/OpenWick
-Commit: Add OpenWick to Finance (#5437)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/29c3f6048cd6ff6ce57a9ab97f63cacfc86f87d0</description>
-      <content:encoded><![CDATA[Category: 金融<br/>App: OpenWick<br/>Description: 覆盖六大市场的股票、指数、加密货币和外汇看盘软件，内置 92 个指标、选股器、价格提醒和交易日志；无需账户，数据只保存在你的 Mac 上。<br/>Website: https://openwick.netlify.app<br/>Open Source: https://github.com/openwickhq/OpenWick<br/>Commit: Add OpenWick to Finance (#5437)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/29c3f6048cd6ff6ce57a9ab97f63cacfc86f87d0]]></content:encoded>
-    </item>
-    <item>
-      <title>CodePad</title>
-      <link>https://github.com/Himanshu8881212/codepad</link>
-      <guid isPermaLink="false">396204ff78e2a0c59fae1beb83184854879dfb13:CodePad</guid>
-      <pubDate>Thu, 03 Dec 2026 17:26:38 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: CodePad
-Description: 开源菜单栏应用，用 Xbox 或 PlayStation 手柄操控 Claude Code、Codex、OpenCode 和 Pi，语音转文字在本地完成。
-Open Source: https://github.com/Himanshu8881212/codepad
-Commit: Add CodePad to AI Tools (#5405)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/396204ff78e2a0c59fae1beb83184854879dfb13</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: CodePad<br/>Description: 开源菜单栏应用，用 Xbox 或 PlayStation 手柄操控 Claude Code、Codex、OpenCode 和 Pi，语音转文字在本地完成。<br/>Open Source: https://github.com/Himanshu8881212/codepad<br/>Commit: Add CodePad to AI Tools (#5405)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/396204ff78e2a0c59fae1beb83184854879dfb13]]></content:encoded>
-    </item>
-    <item>
-      <title>Even</title>
-      <link>https://even.dev</link>
-      <guid isPermaLink="false">a2fca614c1278cd0f03813e57cc516b3325da4dd:Even</guid>
-      <pubDate>Thu, 03 Dec 2026 17:05:04 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Even
-Description: 在真实终端窗格中运行 Claude Code、Codex、opencode 和 Grok 的桌面工作区，每个代理使用独立的 Git worktree，并内置可由代理通过 MCP 操控的浏览器。
-Website: https://even.dev
-Commit: Add Even to AI Tools (#5423)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2fca614c1278cd0f03813e57cc516b3325da4dd</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Even<br/>Description: 在真实终端窗格中运行 Claude Code、Codex、opencode 和 Grok 的桌面工作区，每个代理使用独立的 Git worktree，并内置可由代理通过 MCP 操控的浏览器。<br/>Website: https://even.dev<br/>Commit: Add Even to AI Tools (#5423)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a2fca614c1278cd0f03813e57cc516b3325da4dd]]></content:encoded>
-    </item>
-    <item>
-      <title>Keyly</title>
-      <link>https://keyly-docs.com</link>
-      <guid isPermaLink="false">c0c1bc772890d50f3d2ffd4ef495078aeafefe06:Keyly</guid>
-      <pubDate>Thu, 03 Dec 2026 11:54:44 GMT</pubDate>
-      <category>其它实用工具</category>
-      <description>Category: 其它实用工具
-App: Keyly
-Description: 双击 Caps Lock 即可查看当前应用的全部键盘快捷键，直接从菜单栏读取。
-Website: https://keyly-docs.com
-Open Source: https://github.com/hoaiphongdev/keyly
-Commit: Add Keyly to Utilities &gt; Productivity (#5404)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06</description>
-      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Keyly<br/>Description: 双击 Caps Lock 即可查看当前应用的全部键盘快捷键，直接从菜单栏读取。<br/>Website: https://keyly-docs.com<br/>Open Source: https://github.com/hoaiphongdev/keyly<br/>Commit: Add Keyly to Utilities &gt; Productivity (#5404)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06]]></content:encoded>
-    </item>
-    <item>
-      <title>RemoveMacAI</title>
-      <link>https://github.com/omlahore/RemoveMacAI</link>
-      <guid isPermaLink="false">44a9ceafdecd13d647a161faf87d670d7ad7c60f:RemoveMacAI</guid>
-      <pubDate>Thu, 03 Dec 2026 11:29:21 GMT</pubDate>
-      <category>其它实用工具 / 系统相关工具</category>
-      <description>Category: 其它实用工具 / 系统相关工具
-App: RemoveMacAI
-Description: 在 macOS 27 上关闭 Apple Intelligence 并删除已下载模型的开源命令行工具。
-Open Source: https://github.com/omlahore/RemoveMacAI
-Commit: Add RemoveMacAI to System Related Tools (EN/ZH/JA/KO) (#3125)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/44a9ceafdecd13d647a161faf87d670d7ad7c60f</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: RemoveMacAI<br/>Description: 在 macOS 27 上关闭 Apple Intelligence 并删除已下载模型的开源命令行工具。<br/>Open Source: https://github.com/omlahore/RemoveMacAI<br/>Commit: Add RemoveMacAI to System Related Tools (EN/ZH/JA/KO) (#3125)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/44a9ceafdecd13d647a161faf87d670d7ad7c60f]]></content:encoded>
-    </item>
-    <item>
-      <title>Zigzag</title>
-      <link>https://zigzagbrowser.com/</link>
-      <guid isPermaLink="false">ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f:Zigzag</guid>
-      <pubDate>Thu, 03 Dec 2026 11:11:14 GMT</pubDate>
-      <category>浏览器</category>
-      <description>Category: 浏览器
-App: Zigzag
-Description: 基于 Safari 同款 WebKit 内核的轻量原生浏览器，支持侧边栏标签页与空间分组、分屏浏览、从 Arc 一键导入，并可安装 Chrome 与 Firefox 扩展。
-Website: https://zigzagbrowser.com/
-Open Source: https://github.com/ZigaoWang/zigzag
-Commit: Add Zigzag to Browsers (#5389)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f</description>
-      <content:encoded><![CDATA[Category: 浏览器<br/>App: Zigzag<br/>Description: 基于 Safari 同款 WebKit 内核的轻量原生浏览器，支持侧边栏标签页与空间分组、分屏浏览、从 Arc 一键导入，并可安装 Chrome 与 Firefox 扩展。<br/>Website: https://zigzagbrowser.com/<br/>Open Source: https://github.com/ZigaoWang/zigzag<br/>Commit: Add Zigzag to Browsers (#5389)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f]]></content:encoded>
-    </item>
-    <item>
-      <title>Helmr</title>
-      <link>https://neelrocketbots.github.io/helmr/</link>
-      <guid isPermaLink="false">82956105dc0fce75690d788b6be067eef3459175:Helmr</guid>
-      <pubDate>Thu, 03 Dec 2026 08:14:15 GMT</pubDate>
-      <category>开发者工具 / 开发者实用工具</category>
-      <description>Category: 开发者工具 / 开发者实用工具
-App: Helmr
-Description: 开源菜单栏应用，为你的私有仓库设置、监控并修复 GitHub Actions 自托管运行器。
-Website: https://neelrocketbots.github.io/helmr/
-Open Source: https://github.com/neelrocketbots/helmr
-Commit: Add Helmr to Developer Utilities (#5388)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82956105dc0fce75690d788b6be067eef3459175</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: Helmr<br/>Description: 开源菜单栏应用，为你的私有仓库设置、监控并修复 GitHub Actions 自托管运行器。<br/>Website: https://neelrocketbots.github.io/helmr/<br/>Open Source: https://github.com/neelrocketbots/helmr<br/>Commit: Add Helmr to Developer Utilities (#5388)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82956105dc0fce75690d788b6be067eef3459175]]></content:encoded>
-    </item>
-    <item>
-      <title>VODForge</title>
-      <link>https://getvodforge.com/?ref=awesome-mac</link>
-      <guid isPermaLink="false">fdcf4b3d8ed3b5851fe17082c9979000dc014217:VODForge</guid>
-      <pubDate>Thu, 03 Dec 2026 06:45:45 GMT</pubDate>
-      <category>下载工具</category>
-      <description>Category: 下载工具
-App: VODForge
-Description: 开源 YouTube 视频和音频下载工具，提供可浏览的媒体库。
-Website: https://getvodforge.com/?ref=awesome-mac
-Open Source: https://github.com/SnowfallHD/vodforge
-Commit: Add VODForge to download management tools (#5386)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fdcf4b3d8ed3b5851fe17082c9979000dc014217</description>
-      <content:encoded><![CDATA[Category: 下载工具<br/>App: VODForge<br/>Description: 开源 YouTube 视频和音频下载工具，提供可浏览的媒体库。<br/>Website: https://getvodforge.com/?ref=awesome-mac<br/>Open Source: https://github.com/SnowfallHD/vodforge<br/>Commit: Add VODForge to download management tools (#5386)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fdcf4b3d8ed3b5851fe17082c9979000dc014217]]></content:encoded>
-    </item>
-    <item>
-      <title>Tlumach</title>
-      <link>https://github.com/jlab13/tlumach</link>
-      <guid isPermaLink="false">f2aca4be23b8b77d3132a838d0c9c4aa08b99a40:Tlumach</guid>
-      <pubDate>Thu, 03 Dec 2026 04:46:47 GMT</pubDate>
-      <category>翻译工具</category>
-      <description>Category: 翻译工具
-App: Tlumach
-Description: 键盘优先的菜单栏翻译工具，可翻译任意应用中选中的文本，支持 Google、DeepL 和 Apple 端侧离线翻译。
-Open Source: https://github.com/jlab13/tlumach
-Commit: Add Tlumach (#5381)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40</description>
-      <content:encoded><![CDATA[Category: 翻译工具<br/>App: Tlumach<br/>Description: 键盘优先的菜单栏翻译工具，可翻译任意应用中选中的文本，支持 Google、DeepL 和 Apple 端侧离线翻译。<br/>Open Source: https://github.com/jlab13/tlumach<br/>Commit: Add Tlumach (#5381)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f2aca4be23b8b77d3132a838d0c9c4aa08b99a40]]></content:encoded>
-    </item>
-    <item>
-      <title>C2D Terminal</title>
-      <link>https://c2dterminal.com</link>
-      <guid isPermaLink="false">bdd3023e96cb52063dabf456974f187419597731:C2D Terminal</guid>
-      <pubDate>Thu, 03 Dec 2026 04:23:02 GMT</pubDate>
-      <category>开发者工具 / 命令行应用</category>
-      <description>Category: 开发者工具 / 命令行应用
-App: C2D Terminal
-Description: 原生 macOS 工作区，Claude Code 在真实终端中运行，旁边是编辑器、文件浏览器和 Git 面板。
-Website: https://c2dterminal.com
-Open Source: https://github.com/cemozbeyy/c2d-terminal
-Commit: Add C2D Terminal to Terminal Apps (#5372)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: C2D Terminal<br/>Description: 原生 macOS 工作区，Claude Code 在真实终端中运行，旁边是编辑器、文件浏览器和 Git 面板。<br/>Website: https://c2dterminal.com<br/>Open Source: https://github.com/cemozbeyy/c2d-terminal<br/>Commit: Add C2D Terminal to Terminal Apps (#5372)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731]]></content:encoded>
     </item>
   </channel>
 </rss>
