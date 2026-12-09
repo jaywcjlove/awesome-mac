@@ -2049,6 +2049,7 @@ Awesome Mac
 * [neatly](https://alpozaydin.github.io/neatly/) - AI 文件重命名工具，根据内容为下载文件、截图和照片自动命名，借助 Apple Intelligence 在本地运行。 [![][OSS]](https://github.com/alpozaydin/neatly) ![][FREE] ![][NAT]
 * [FinderRight](https://github.com/funny-dog/FinderRight) - 为 Finder 右键菜单增加新建文件、打开终端、复制路径和剪切粘贴的开源扩展。 [![][OSS]](https://github.com/funny-dog/FinderRight) ![][FREE]
 * [fman](https://fman.io) - 先进的双窗口文件管理器，拥有很多特性。
+* [Née](https://purplelink.llc/nee/?utm_source=awesome-mac&utm_content=nee-awesome-mac-261208) - 在访达中拖动文件时按住 Option 键，会弹出一圈适用于这些文件的操作（转换或缩小图片、识别图片中的文字等），结果保存在原文件旁边。 ![][NAT]
 * [ForkLift](http://binarynights.com/forklift/) - 先进的双窗口文件管理器和文件传输客户端。
 * [FlowVision](https://flowvision.app) - 瀑布流式图像与视频查看器。 [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lokii](https://lokii.huangy.top) - 基于 Rust 与 AppKit 的原生 macOS 极速即时文件搜索工具，带来 Everything 级的检索体验。 [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]

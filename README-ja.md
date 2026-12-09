@@ -2070,6 +2070,7 @@ Awesome Mac
 * [FlowVision](https://github.com/netdcy/FlowVision) - macOS向けのウォーターフォールスタイル画像ビューアー。 [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lokii](https://lokii.huangy.top) - Everything のような高速な検索体験を提供する、Rust と AppKit で構築されたネイティブ macOS 向け即時ファイル検索ツール。 [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
 * [fman](https://fman.io) - Sublime Textの機能を統合した初のデュアルペインファイルマネージャー。
+* [Née](https://purplelink.llc/nee/?utm_source=awesome-mac&utm_content=nee-awesome-mac-261208) - Finderでファイルをドラッグ中にOptionキーを押すと、そのファイルに合う操作（画像の変換や縮小、画像内の文字の読み取りなど）がリング状に表示され、結果は元のファイルの隣に保存される。 ![][NAT]
 * [ForkLift](http://binarynights.com/forklift/) - macOS向けの最も先進的なデュアルペインファイルマネージャー＆ファイル転送クライアント。
 * [Path Finder](http://www.cocoatech.com/pathfinder/) - ファイル管理アプリ。
 * [PC Mode](https://github.com/getguruhat/PCMode) - Windowsの操作感をMacに持ち込む無料アプリ。Deleteキーで Finder から削除、⌘X と ⌘V でファイルを切り取り・移動、⌘Tab でウィンドウごとに切り替え。 [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
