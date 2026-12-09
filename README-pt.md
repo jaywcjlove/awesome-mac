@@ -1251,6 +1251,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ## Métodos de Entrada
 
 * [AllInOneIME](https://allinoneime.com) - Método de entrada que adiciona comandos de IA como @improve, @translate e @question a qualquer campo de texto, com entrada pinyin integrada. ![][FREE] ![][NAT]
+* [Comoji](https://www.comoji.io/) - Autocompletar de emojis no estilo Slack e Discord, GIFs e figurinhas em campos de texto de qualquer app. ![Freeware][Freeware Icon]
 * [Kawa](https://github.com/utatti/kawa) - Seletor de fonte de entrada melhor para OS X. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - Alternador de layout de teclado russo/inglês que redigita a palavra digitada no layout errado e troca o layout. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - Ferramenta de código aberto que dá a cada teclado físico sua própria fonte de entrada e troca automaticamente para ela enquanto você digita. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
