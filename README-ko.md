@@ -1397,6 +1397,7 @@ Awesome Mac
 * [Thaw](https://github.com/stonerl/Thaw) - 메뉴 바 항목을 숨기고 표시하는 강력한 메뉴 바 관리 도구. [![][OSS]](https://github.com/stonerl/Thaw)
 * [Tactile](https://tactile.masn.studio/) - 클릭 가능한 요소 위에 커서를 올리면 트랙패드 촉각 피드백을 주고, 선택형 시각 보조 표시도 제공합니다. [![][OSS]](https://github.com/Mason363/Tactile) ![][FREE]
 * [Tarn](https://github.com/jakeantelis/Tarn) - 집중 작업 라운드와 느린 호흡을 위한 차분한 메뉴 막대 앱으로, 환경음은 선택 사항입니다. [![][OSS]](https://github.com/jakeantelis/Tarn) ![][FREE]
+* [Thrum](https://nazaroff.studio/thrum) - MacBook 트랙패드에 햅틱 피드백을 더합니다. 스크롤할 때의 틱, 핀치할 때의 걸림, 데스크탑 전환 스와이프가 끝날 때의 진동, 포인터가 화면 가장자리에 닿을 때의 노크. [![][OSS]](https://github.com/aonetimeusername/thrum) ![][FREE] ![][NAT]
 * [TocaPad](https://github.com/getguruhat/tocapad-macos) - 트랙패드 가장자리를 밀어 음량과 밝기를 조절하고, 모서리를 두 번 탭해 단축키를 실행하는 도구. [![][OSS]](https://github.com/getguruhat/tocapad-macos) ![][FREE] ![][NAT]
 * [Today](https://sindresorhus.com/today) - 메뉴 막대에서 오늘 일정과 캘린더 이벤트를 확인하는 도구. ![][FREE] [![][APP]](https://apps.apple.com/app/id6443714928?platform=mac)
 * [Topnotchers](https://github.com/joey-david/topnotchers) - MacBook 노치에 Claude Code와 Codex 세션을 움직이는 마스코트로 보여 주고, 질문과 권한 요청에 노치에서 바로 답할 수 있습니다. [![][OSS]](https://github.com/joey-david/topnotchers) ![][FREE] ![][NAT]
