@@ -1429,6 +1429,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Shimo](https://www.shimovpn.com/) - Cliente VPN para Mac.
 * [SpechtLite](https://github.com/zhuhaow/SpechtLite) - Aplicativo de proxy baseado em regras para macOS.  [![][OSS]](https://github.com/shadowsocks) ![][FREE]
 * [Surge](https://nssurge.com/) - Ferramenta para desenvolvedores web e utilitário de proxy para iOS 9.
+* [tailmux](https://github.com/GrowlyX/tailmux) - Fique em várias tailnets do Tailscale ao mesmo tempo, com app na barra de menus; cada conexão vai para a tailnet a que pertence. [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
 * [tinc](https://www.tinc-vpn.org) - Software de VPN em malha segura. [![][OSS]](https://github.com/gsliepen/tinc) ![][FREE]
 * [TrustTunnel](https://trusttunnel.org/) - Um protocolo VPN moderno e de código aberto, desenvolvido originalmente pela AdGuard VPN. [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
 * [Tunnelbear](https://www.tunnelbear.com) - Serviço de VPN simples para navegação segura e troca de localização. ![][FREE]
