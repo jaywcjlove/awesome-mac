@@ -1856,6 +1856,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OpenDisplay](https://opendisplay.app) - Use a spare iPhone or iPad as a second display for your Mac, wired (USB) or over WiFi, with touch input. [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
 * [Pake](https://pake.run/) - Turn any website into a lightweight desktop app with its own icon, window and Dock entry.
 * [Panoply](https://github.com/anzal1/panoply) - Free file tools that run on your computer: PDF, images, video and audio, OCR, ID photos, instant file search and a disk map. [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]
+* [Perfect Memory](https://www.perfectmemory.ai) - Searchable history of your screen and meetings, recorded and transcribed on your Mac. ![][NAT]
 * [Phosphene](https://kagerou.glass/phosphene/) - Use any video as your macOS wallpaper on the desktop and the lock screen, picked directly from System Settings. [![][OSS]](https://github.com/kageroumado/phosphene) ![][FREE]
 * [MagicWall](https://github.com/davidullo/magicwall) - Set local videos as desktop wallpapers. [![][OSS]](https://github.com/davidullo/magicwall)
 * [Plash](https://sindresorhus.com/plash) - Make any website your desktop wallpaper. [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
