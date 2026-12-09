@@ -769,6 +769,7 @@ Awesome Mac
 * [Flock](https://github.com/Divagation/flock) - 可在同一工作区并行运行多个 Claude Code 与 Shell 会话的终端多路复用工具。 [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - 可在各类应用中调用模型和上下文的 AI 助手。
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - 将 Force Click 手势转换为即时 AI 查询弹窗的原生菜单栏应用，支持接入 Claude Code、Codex、Ollama、Gemini CLI 或自定义脚本等本地 AI CLI。 [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]
+* [Forziere](https://glplabs.eu/en/forziere/) - 菜单栏应用，找出项目和 AI 聊天中以明文存放的 API 密钥，将其移入 macOS 钥匙串，并在不向 Claude Code、Codex、Grok Build (ex Cursor) 或 Antigravity 显示的情况下提供给项目使用。 ![Native App][Native Icon]
 * [Frink](https://frink.dev) - 桌面优先的开源（MIT）应用，可在你已经在用的各家 AI 编程服务商上运行并行智能体，以及由定时调度、Webhook 或 Linear、Sentry 等工具的事件触发的多步骤自定义工作流。 [![][OSS]](https://github.com/benord-labs/frink) ![][FREE]
 * [Gemini Collector](https://github.com/FirenzeLor/gemini-collector) - 将 Google Gemini 对话、附件与 AI 生成媒体以 JSON 格式备份到本地。 [![][OSS]](https://github.com/FirenzeLor/gemini-collector) ![][FREE]
 * [Gesher](https://github.com/EphraimElgrabli/gesher) - 开源 MCP 服务与命令行工具，让 AI 助手读取和编辑 Apple 备忘录、提醒事项、日历、通讯录、地图、天气和无边记。 [![][OSS]](https://github.com/EphraimElgrabli/gesher) ![][FREE]
