@@ -1550,6 +1550,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Ice](https://github.com/jordanbaird/Ice) - Gerenciador da barra de menus para ocultar ícones e organizar layouts. [![][OSS]](https://github.com/jordanbaird/Ice) ![][FREE]
 * [ILoveNotch](https://github.com/niyamvora/ILoveNotch) - Transforma o notch do MacBook em uma bandeja para mídia, arquivos, calendário, lembretes, notas e timers. [![][OSS]](https://github.com/niyamvora/ILoveNotch) ![][FREE] ![][NAT]
 * [InputBattery](https://github.com/dirkkredinger/InputBattery) - Mostra o nível de bateria de teclados, mouses e headsets Bluetooth e dos AirPods na barra de menus e em um widget, com aviso antes que a bateria acabe. [![][OSS]](https://github.com/dirkkredinger/InputBattery) ![][FREE] ![][NAT]
+* [isoboard](https://isoboard.app/) - Capture uma região da tela e cole-a como tabelas, texto formatado e imagens editáveis, usando um modelo de OCR local. ![][FREE]
 * [Itsycal](https://www.mowglii.com/itsycal/) - Calendário minúsculo para a barra de menus do seu Mac. [![][OSS] ![][FREE]](https://github.com/sfsam/itsycal)
 * [Itsyhome](https://itsyhome.app) - Controle sua casa inteligente HomeKit e Home Assistant pela barra de menus. [![][OSS]](https://github.com/nickustinov/itsyhome-macos) [![][APP]](https://apps.apple.com/app/itsyhome/id6758070650?platform=mac)
 * [Itsytv](https://itsytv.app/) - Controle sua Apple TV pela barra de menus. [![][OSS] ![][FREE]](https://github.com/nickustinov/itsytv-macos)

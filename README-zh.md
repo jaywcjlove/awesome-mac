@@ -1751,6 +1751,7 @@ Awesome Mac
 * [iGlance](https://github.com/Moneypulation/iGlance) - 状态栏的系统监视器。 [![][OSS]](https://github.com/Moneypulation/iGlance) [![][FREE]](https://github.com/Moneypulation/iGlance)
 * [ILoveNotch](https://github.com/niyamvora/ILoveNotch) - 将 MacBook 刘海变成一个放置媒体、文件、日历、提醒事项、笔记和计时器的托盘。 [![][OSS]](https://github.com/niyamvora/ILoveNotch) ![][FREE] ![][NAT]
 * [InputBattery](https://github.com/dirkkredinger/InputBattery) - 在菜单栏和桌面小组件中显示蓝牙键盘、鼠标、耳机和 AirPods 的电量，并在电量耗尽前发出提醒。 [![][OSS]](https://github.com/dirkkredinger/InputBattery) ![][FREE] ![][NAT]
+* [isoboard](https://isoboard.app/) - 截取屏幕区域，并以可编辑的表格、带格式文本和图片粘贴，使用本地 OCR 模型。 ![][FREE]
 * [Itsycal](https://www.mowglii.com/itsycal/) - 一款简洁实用的开源日历工具。[![][OSS]](https://github.com/sfsam/itsycal) ![][FREE]
 * [Itsyhome](https://itsyhome.app) - 从菜单栏控制 HomeKit 和 Home Assistant 智能家居。 [![][OSS]](https://github.com/nickustinov/itsyhome-macos) [![][APP]](https://apps.apple.com/app/itsyhome/id6758070650?platform=mac)
 * [Itsytv](https://itsytv.app/) - 从菜单栏控制 Apple TV。[![][OSS]](https://github.com/nickustinov/itsytv-macos) ![][FREE]
