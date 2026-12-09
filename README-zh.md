@@ -1229,6 +1229,7 @@ Awesome Mac
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - 用于分析 Web of Science 导出数据并可视化引文网络的开源文献计量工具。 [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - 读 chm 文件的软件。[![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
 * [Lemma](https://github.com/fus3r/lemma) - 面向数学教材和论文的 PDF 阅读器，可将定理和公式引用变为链接、折叠证明，并检查你写下的推导。 [![][OSS]](https://github.com/fus3r/lemma) ![][FREE]
+* [ModernPaper](https://purplelink.llc/modernpaper/?utm_source=awesome-mac&utm_content=modernpaper-awesome-mac-261208) - 原生 PDF 阅读与编辑工具，支持朗读、批注、填写表单、页面工具和涂黑，全部在 Mac 本地完成，无需账户。 ![][NAT]
 * [OffPDF](https://offpdf.com/) - 一款适用于搭载 Apple 芯片的 Mac 电脑的开源离线 PDF 工具箱，可在本地合并、拆分、转换和压缩文件，并进行 OCR。 [![][OSS]](https://github.com/McanKul/offpdf) ![][FREE]
 * [PDF Archiver](https://github.com/JulianKahnert/PDF-Archiver) - 一个用于标记和归档任务的好工具。[![][OSS]](https://github.com/JulianKahnert/PDF-Archiver) [![][APP]](https://apps.apple.com/cn/app/pdf-archiver/id1433801905?platform=mac)
 * [PDF Auditor](https://pura-vida.in/apps/pdf-auditor/?utm_source=github&utm_medium=awesome-mac) - 用于分析元数据、结构和安全风险的 PDF 检查工具。 [![][APP]](https://apps.apple.com/app/apple-store/id6738956506?pt=127483661&ct=GitHub&mt=8&platform=mac)
