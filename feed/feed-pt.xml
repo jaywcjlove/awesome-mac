@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:13:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:35:53 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>tailmux</title>
+      <link>https://github.com/GrowlyX/tailmux</link>
+      <guid isPermaLink="false">2872e4f1355af020c1ab44390e606d3534a3302f:tailmux</guid>
+      <pubDate>Wed, 09 Dec 2026 04:35:53 GMT</pubDate>
+      <category>Ferramentas de Proxy e VPN</category>
+      <description>Category: Ferramentas de Proxy e VPN
+App: tailmux
+Description: Fique em várias tailnets do Tailscale ao mesmo tempo, com app na barra de menus; cada conexão vai para a tailnet a que pertence.
+Open Source: https://github.com/GrowlyX/tailmux
+Commit: Add tailmux to Proxy and VPN Tools (#5677)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2872e4f1355af020c1ab44390e606d3534a3302f</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Proxy e VPN<br/>App: tailmux<br/>Description: Fique em várias tailnets do Tailscale ao mesmo tempo, com app na barra de menus; cada conexão vai para a tailnet a que pertence.<br/>Open Source: https://github.com/GrowlyX/tailmux<br/>Commit: Add tailmux to Proxy and VPN Tools (#5677)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2872e4f1355af020c1ab44390e606d3534a3302f]]></content:encoded>
+    </item>
     <item>
       <title>MLX Stack</title>
       <link>https://github.com/mukhanov/mlx-stack</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/psardana/rota
 Commit: Add Rota to AI Tools (#5311)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Rota<br/>Description: Controlador de acesso de código aberto, com app na barra de menus, que diz a agentes de programação como Claude Code e Codex quando podem usar a CPU, a memória e a GPU do Mac, e move o trabalho deles para fora do tempo que você reservou.<br/>Open Source: https://github.com/psardana/rota<br/>Commit: Add Rota to AI Tools (#5311)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a98a42e87be6361bb234ec286d132502bae8c3bd]]></content:encoded>
-    </item>
-    <item>
-      <title>Hmunmawi</title>
-      <link>https://github.com/priyevsingh/hmunmawi</link>
-      <guid isPermaLink="false">2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6:Hmunmawi</guid>
-      <pubDate>Tue, 01 Dec 2026 13:03:49 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Hmunmawi
-Description: Centro de comando gratuito e de código aberto para criadores independentes: o que você conquistou, o que observar e o que fazer em seguida, a partir da barra de menus.
-Open Source: https://github.com/priyevsingh/hmunmawi
-Commit: Add Hmunmawi to Menu Bar Tools (#5309)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Hmunmawi<br/>Description: Centro de comando gratuito e de código aberto para criadores independentes: o que você conquistou, o que observar e o que fazer em seguida, a partir da barra de menus.<br/>Open Source: https://github.com/priyevsingh/hmunmawi<br/>Commit: Add Hmunmawi to Menu Bar Tools (#5309)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f45e2499ba3b15e4a1cb9fdc1e231e7542741b6]]></content:encoded>
     </item>
   </channel>
 </rss>
