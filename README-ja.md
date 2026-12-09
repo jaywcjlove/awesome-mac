@@ -829,6 +829,7 @@ Awesome Mac
 * [Justinmind](http://www.justinmind.com) - Webおよびモバイルアプリのプロトタイピングプラットフォーム。
 * [Kite](https://kiteapp.co/) - Mac & iOS向けの強力なアニメーションおよびプロトタイピングアプリケーション。
 * [Lighten](https://lighten-test.xmind.net) - 思考の明確化、生産性の向上、ブレインストーミング、コンセプトの可視化に最適な方法。
+* [Maprism](https://www.maprism.work/) - マインドマップとアウトラインを作成し、タスクボードやガントチャートで計画を管理。 [![][APP]](https://apps.apple.com/app/id6833010537?platform=mac)
 * [Marvel](https://marvelapp.com/) - シンプルなデザイン、プロトタイピング、コラボレーション。![][FREE]
 * [MindNode](https://mindnode.com/) - シンプルさと使いやすさを重視したマインドマッピングソフトウェア。
 * [MockFlow](https://www.mockflow.com) - Webデザインとユーザビリティテスト用のオンラインプロトタイピングスイート。

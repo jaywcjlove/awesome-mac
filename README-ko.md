@@ -698,6 +698,7 @@ Awesome Mac
 * [ExcalidrawZ](https://excalidrawz.chocoford.com/) - 로컬 파일 관리와 iCloud 동기화를 지원하는 오픈 소스 네이티브 Excalidraw 클라이언트. [![][OSS]](https://github.com/chocoford/ExcalidrawZ) ![][FREE] [![][APP]](https://apps.apple.com/app/excalidrawz/id6636493997?platform=mac)
 * [Flinto](https://www.flinto.com/) - 상호작용 가능한 프로토타입 제작.
 * [Framer](http://framerjs.com/) - 상호작용 프로토타이핑 도구.
+* [Maprism](https://www.maprism.work/) - 마인드맵과 아웃라인을 만들고 작업 보드와 간트 차트로 계획을 관리하는 도구. [![][APP]](https://apps.apple.com/app/id6833010537?platform=mac)
 * [MindNode](https://mindnode.com/) - 직관적인 마인드맵 소프트웨어.
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle) - 다이어그램 및 그래픽 디자인.
 * [Origami Studio](http://origami.design/) - 현대적인 인터페이스 디자인 도구 (Facebook 제작).
