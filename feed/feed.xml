@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:22:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:15:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Zyo 字游</title>
+      <link>https://github.com/owenuone/Zyo</link>
+      <guid isPermaLink="false">b958a007898f22f3050178ba6a32211ca7c19794:Zyo 字游</guid>
+      <pubDate>Wed, 09 Dec 2026 10:15:21 GMT</pubDate>
+      <category>Input Methods</category>
+      <description>Category: Input Methods
+App: Zyo 字游
+Description: Chinese input method (Pinyin / Shuangpin / Wubi) that shows a live translation of the highlighted candidate and can commit it directly, using offline Apple Translation.
+Open Source: https://github.com/owenuone/Zyo
+Commit: Add Zyo (字游) input method (#5695)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794</description>
+      <content:encoded><![CDATA[Category: Input Methods<br/>App: Zyo 字游<br/>Description: Chinese input method (Pinyin / Shuangpin / Wubi) that shows a live translation of the highlighted candidate and can commit it directly, using offline Apple Translation.<br/>Open Source: https://github.com/owenuone/Zyo<br/>Commit: Add Zyo (字游) input method (#5695)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794]]></content:encoded>
+    </item>
     <item>
       <title>Kaeso</title>
       <link>https://kaeso.app/mac</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/gemglobalventures/voxcarrel
 Commit: Add VoxCarrel to Ebooks (#5496)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966</description>
       <content:encoded><![CDATA[Category: Reading and Writing Tools / Ebooks<br/>App: VoxCarrel<br/>Description: Native library manager for audiobooks, ebooks and comics that keeps files in ordinary folders and collects Kindle, Kobo and Audible highlights.<br/>Website: https://voxcarrel.com/<br/>Open Source: https://github.com/gemglobalventures/voxcarrel<br/>Commit: Add VoxCarrel to Ebooks (#5496)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966]]></content:encoded>
-    </item>
-    <item>
-      <title>Bellcote</title>
-      <link>https://github.com/ahmetmemiguven/Bellcote</link>
-      <guid isPermaLink="false">60d8b5b97211c52381ece97b43851109f7c83816:Bellcote</guid>
-      <pubDate>Sun, 06 Dec 2026 02:37:03 GMT</pubDate>
-      <category>Communication / Collaboration and Team Tools</category>
-      <description>Category: Communication / Collaboration and Team Tools
-App: Bellcote
-Description: Unofficial native menu bar client for WhatsApp Web, built in SwiftUI with a Liquid Glass popover.
-Open Source: https://github.com/ahmetmemiguven/Bellcote
-Commit: Add Bellcote (#5501)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816</description>
-      <content:encoded><![CDATA[Category: Communication / Collaboration and Team Tools<br/>App: Bellcote<br/>Description: Unofficial native menu bar client for WhatsApp Web, built in SwiftUI with a Liquid Glass popover.<br/>Open Source: https://github.com/ahmetmemiguven/Bellcote<br/>Commit: Add Bellcote (#5501)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816]]></content:encoded>
     </item>
   </channel>
 </rss>
