@@ -398,6 +398,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tad](https://www.tadviewer.com) - Aplicativo para visualizar e analisar dados tabulares, como arquivos CSV. [![][OSS]](https://github.com/antonycourtney/tad) ![][FREE]
 * [texifier](https://www.texifier.com/) - Ótimo editor de LaTeX para Mac, com atualização automática do PDF e autocompletar de comandos LaTeX.
 * [UPDF](https://updf.com/) - Editor de PDF gratuito para ler, anotar e editar PDFs. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
+* [Vitae](https://purplelink.llc/vitae/) - App para acadêmicos no Mac que acompanha artigos, submissões, bolsas, ensino e serviço e monta um CV a partir desse registro, com assinatura Plus paga opcional. ![][FREE]
 * [Zotero](https://www.zotero.org/) - Ferramenta gratuita para coletar, organizar, anotar, citar e compartilhar pesquisas. [![OSS][OSS Icon]](https://github.com/zotero/zotero/) ![][FREE]
 * [Collate](https://collate.one/get-started) - Ferramenta gratuita para coletar, resumir e consultar PDFs com IA. Tudo offline e gratuito. [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac) ![][FREE]
 * [PDFsail](https://pdfsail.com/) - Ferramenta completa para PDF, para editar, converter, mesclar, comprimir e fazer OCR.
