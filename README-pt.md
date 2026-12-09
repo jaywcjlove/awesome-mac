@@ -245,6 +245,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
 * [Archimedes](https://furnacecreek.org/archimedes/) - Editor de Markdown nativo para macOS voltado à escrita matemática, com suporte a LaTeX em linha.
+* [Constly](https://constly.com) - Editor de Markdown WYSIWYG que renderiza enquanto você digita e nunca reescreve o Markdown que você não alterou.
 * [Downright](https://downright.cc/) - Leitor e editor de Markdown nativo e de código aberto para arquivos comuns, com pré-visualizações do Quick Look, miniaturas no Finder e recarregamento ao vivo quando outro app ou agente altera o arquivo. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Edmund](https://github.com/I7T5/Edmund) - Editor de Markdown minimalista e nativo para macOS, com pré-visualização ao vivo; funciona com seus arquivos existentes, sem cofre. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE] ![][NAT]
 * [EME](https://github.com/egoist/eme) - Editor de Markdown de código aberto com interface semelhante à do Chrome. ![][OSS]
