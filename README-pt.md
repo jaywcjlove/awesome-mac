@@ -663,6 +663,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Chrome MySQL Admin](https://github.com/yoichiro/chrome_mysql_admin) - Poderoso app para Chrome que gerencia seu MySQL. [![][OSS] ![][FREE]](https://github.com/yoichiro/chrome_mysql_admin)
 * [Core Data Editor](https://github.com/ChristianKienle/Core-Data-Editor) - Core Data Editor permite visualizar, editar e analisar facilmente os dados de aplicativos. [![][OSS]](https://github.com/luin/medis) ![][FREE]
 * [Dataflare](https://dataflare.app) - Cliente de banco de dados simples com suporte a Postgres, MySQL, DuckDB, libSQL, Cloudflare D1 e outros.
+* [Datapuddle](https://datapuddle.app) - Cliente SQL nativo com DuckDB integrado que consulta arquivos Parquet, CSV, JSON, DuckDB e geoespaciais diretamente, com perfis de colunas e planos de consulta visuais. ![][APP] ![][NAT]
 * [DB Browser for SQLite](https://sqlitebrowser.org/) - Página oficial do DB Browser for SQLite. [![][OSS]](https://github.com/sqlitebrowser/sqlitebrowser) ![][FREE]
 * [DBeaver](https://dbeaver.io/) - Cliente SQL universal.
 * [DBine](https://dbine.com) - Gerenciador de banco de dados de código aberto para mais de 130 bancos SQL e NoSQL e serviços em nuvem, com notebooks, comparação de esquema e dados e um servidor MCP. [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
