@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:14:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:33:33 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DetectRadarBar</title>
+      <link>https://detectradar.com/en/macos/</link>
+      <guid isPermaLink="false">1c44c113e5eabc46b85a2c6822b645d8726afeea:DetectRadarBar</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:33 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: DetectRadarBar
+Description: App nativo da barra de menus que exibe o IP de saída atual, tipo de rede (DCH / RES / ISP), rota TUN/PAC/Proxy do Sistema, alertas de vazamento IPv6 e conectividade de APIs de IA sob demanda.
+Website: https://detectradar.com/en/macos/
+Open Source: https://github.com/harrisonwang/detect-radar
+Commit: Add DetectRadarBar to Menu Bar Tools (#5569)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: DetectRadarBar<br/>Description: App nativo da barra de menus que exibe o IP de saída atual, tipo de rede (DCH / RES / ISP), rota TUN/PAC/Proxy do Sistema, alertas de vazamento IPv6 e conectividade de APIs de IA sob demanda.<br/>Website: https://detectradar.com/en/macos/<br/>Open Source: https://github.com/harrisonwang/detect-radar<br/>Commit: Add DetectRadarBar to Menu Bar Tools (#5569)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea]]></content:encoded>
+    </item>
     <item>
       <title>Miolo</title>
       <link>https://miolo.migsilva.dev</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/0xTaoZ/onebrain-rooms
 Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691</description>
       <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / IDEs<br/>App: OneBrain Rooms<br/>Description: Espaço de trabalho local-first e de código aberto para agentes de programação (Claude Code, Codex, Gemini) com revisão cruzada entre modelos, memória compartilhada em Markdown versionada em git e leitura incremental por agente nas assinaturas CLI existentes.<br/>Open Source: https://github.com/0xTaoZ/onebrain-rooms<br/>Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691]]></content:encoded>
-    </item>
-    <item>
-      <title>Sectr</title>
-      <link>https://sectr.one/</link>
-      <guid isPermaLink="false">7345daf5a65b38c5eb2f864b5d4e1166331d8b52:Sectr</guid>
-      <pubDate>Wed, 02 Dec 2026 13:16:04 GMT</pubDate>
-      <category>Utilitários / Limpeza e desinstalação</category>
-      <description>Category: Utilitários / Limpeza e desinstalação
-App: Sectr
-Description: Analisador de espaço em disco com código-fonte disponível, com mapa sunburst clicável, acompanhamento do crescimento semana a semana e um limpador com revisão prévia para sobras de ferramentas de desenvolvimento e IA.
-Website: https://sectr.one/
-Open Source: https://github.com/OlixIgnacious/sectr
-Commit: Add Sectr to Cleanup and Uninstall (#5361)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7345daf5a65b38c5eb2f864b5d4e1166331d8b52</description>
-      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Sectr<br/>Description: Analisador de espaço em disco com código-fonte disponível, com mapa sunburst clicável, acompanhamento do crescimento semana a semana e um limpador com revisão prévia para sobras de ferramentas de desenvolvimento e IA.<br/>Website: https://sectr.one/<br/>Open Source: https://github.com/OlixIgnacious/sectr<br/>Commit: Add Sectr to Cleanup and Uninstall (#5361)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7345daf5a65b38c5eb2f864b5d4e1166331d8b52]]></content:encoded>
     </item>
   </channel>
 </rss>
