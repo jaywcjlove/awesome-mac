@@ -1846,6 +1846,7 @@ Awesome Mac
 ### 效率工具
 
 * [LoopIt](https://itchworks.net/en/loopit) - 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。 [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
+* [Pine Shortcut](https://pineshortcut.com) - 适用于 Mac 和 Windows 的文本扩展工具，输入 /thanks 这样的短代码即可插入整段文字，支持填空字段、按职业分类的模板和同步。有免费版。
 * [Table Habit](https://github.com/FriesI23/mhabit) – 带成长曲线和离线优先同步的习惯追踪器。![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream 的分支版本，完全在 Mac 本地跟随你的法语和英语语音，支持重拍检测和语音命令。 [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
 * [Rustcast](https://rustcast.app) - 集模式切换、快速启动、文件搜索和剪贴板历史于一体的工作流工具。 [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
