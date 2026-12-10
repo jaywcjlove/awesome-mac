@@ -346,6 +346,7 @@ Awesome Mac
 * [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) - 用于管理本地 SSH 密钥和 Git 身份的原生 macOS 应用。 [![][OSS]](https://github.com/Stmol/ssh-keys-manager-macos-app) ![][FREE] ![][NAT]
 * [Starcat](https://starcat.ink/) - 原生、本地优先的 GitHub Stars 管理器，将收藏的仓库转化为可搜索、AI 辅助的知识库。 [![][OSS]](https://github.com/starcat-app/Starcat) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/starcat-for-github/id6788809803?mt=12)
 * [StarUML](http://staruml.io) - 强大的软件建模软件。
+* [Streambench](https://streambench.app) - 适用于 Kafka、Redpanda 和 NATS JetStream 的本地 macOS 图形界面：浏览主题、实时查看消息、检查消费者延迟，并管理 JetStream 流和 KV 存储桶。
 * [Swiftify](https://objectivec2swift.com/#/xcode-extension/) - Xcode ＆ Finder 扩展 Objective-C 转 Swift 代码转换器
 * [Switzy](https://github.com/yefga/Switzy) - 用于切换 Git 身份并管理 SSH 密钥的开源工具。 [![][OSS]](https://github.com/yefga/Switzy) ![][FREE]
 * [SYM](https://github.com/zqqf16/SYM) - 一个图形化的崩溃日志解析工具。 [![][OSS] ![][FREE]](https://github.com/zqqf16/SYM)

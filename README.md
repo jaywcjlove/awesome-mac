@@ -554,6 +554,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) - Native macOS app for managing local SSH keys and Git identities. [![][OSS]](https://github.com/Stmol/ssh-keys-manager-macos-app) ![][FREE] ![][NAT]
 * [Starcat](https://starcat.ink/) - Native, local-first GitHub Stars manager that turns saved repositories into a searchable, AI-assisted knowledge base. [![][OSS]](https://github.com/starcat-app/Starcat) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/starcat-for-github/id6788809803?mt=12)
 * [StarUML](https://staruml.io) - Powerful UML app.
+* [Streambench](https://streambench.app) - Local macOS GUI for Kafka, Redpanda and NATS JetStream: browse topics, tail messages, inspect consumer lag and manage JetStream streams and KV buckets.
 * [Swiftify](https://objectivec2swift.com/#/xcode-extension/) - Objective-C to Swift code converter and Xcode & Finder extensions.
 * [SwiftPlantUML](https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension) - Generate and view class diagrams from Xcode for Swift code. [![][OSS]](https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension) ![][FREE]
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - Free and open-source app for hosts management & switching. [![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
