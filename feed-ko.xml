@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:33:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:11:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>GeeTree</title>
+      <link>https://geetree.app/</link>
+      <guid isPermaLink="false">318eb5adf06b7a201507d6807519487cf21ddfe1:GeeTree</guid>
+      <pubDate>Thu, 10 Dec 2026 02:11:57 GMT</pubDate>
+      <category>개발 도구 / 버전 관리</category>
+      <description>Category: 개발 도구 / 버전 관리
+App: GeeTree
+Description: 매우 큰 저장소를 위한 전문 Git 클라이언트. Rust로 작성되었으며 GPU로 렌더링됩니다.
+Website: https://geetree.app/
+Commit: Add GeeTree (#3912)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 버전 관리<br/>App: GeeTree<br/>Description: 매우 큰 저장소를 위한 전문 Git 클라이언트. Rust로 작성되었으며 GPU로 렌더링됩니다.<br/>Website: https://geetree.app/<br/>Commit: Add GeeTree (#3912)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1]]></content:encoded>
+    </item>
     <item>
       <title>DetectRadarBar</title>
       <link>https://detectradar.com/en/macos/</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/ProxedService/zapret2-mac
 Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f</description>
       <content:encoded><![CDATA[Category: 프록시 및 VPN 도구<br/>App: Zapret2Mac<br/>Description: 통신사가 DPI로 YouTube와 Discord를 제한할 때 zapret2 엔진으로 VPN 없이 접속을 복구하는 메뉴 막대 앱.<br/>Open Source: https://github.com/ProxedService/zapret2-mac<br/>Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f]]></content:encoded>
-    </item>
-    <item>
-      <title>Spotube</title>
-      <link>https://spotube.org</link>
-      <guid isPermaLink="false">7ee1b8605db2e09c7bbe0657a658fe740517d642:Spotube</guid>
-      <pubDate>Sat, 05 Dec 2026 14:37:00 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: Spotube
-Description: 플러그인으로 동작하는 크로스 플랫폼 오픈 소스 음악 스트리밍 앱으로, 동기화된 가사와 트랙 다운로드를 지원합니다.
-Website: https://spotube.org
-Open Source: https://github.com/KRTirtho/spotube
-Commit: Add Spotube to Audio and Video Tools (#5494)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Spotube<br/>Description: 플러그인으로 동작하는 크로스 플랫폼 오픈 소스 음악 스트리밍 앱으로, 동기화된 가사와 트랙 다운로드를 지원합니다.<br/>Website: https://spotube.org<br/>Open Source: https://github.com/KRTirtho/spotube<br/>Commit: Add Spotube to Audio and Video Tools (#5494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ee1b8605db2e09c7bbe0657a658fe740517d642]]></content:encoded>
     </item>
   </channel>
 </rss>
