@@ -1232,6 +1232,7 @@ Awesome Mac
 * [MusicBrainz Picard](https://picard.musicbrainz.org/) - Pythonで書かれたクロスプラットフォームの音楽タグ付けツール。 [![][OSS]](https://github.com/metabrainz/picard) ![][FREE]
 * [MyMedia](https://github.com/photangralenphie/MyMedia) - ローカルの映画やテレビ番組ライブラリを表示・視聴。 [![][OSS]](https://github.com/photangralenphie/MyMedia) ![][FREE]
 * [Playback](https://mafintosh.github.io/playback/) - 実験的なビデオプレイヤー。 ![][FREE] [![][OSS]](https://github.com/mafintosh/playback)
+* [Plays](https://github.com/velocityzen/Plays) - 複数のファイルをそれぞれのブロックに並べて同時に再生できる、オープンソースの動画・音声プレイヤー。 [![][OSS]](https://github.com/velocityzen/Plays) ![][FREE]
 * [Plug](https://plugformac.com) - Hype Machineの音楽を発見して聴く。 [![][OSS]](https://github.com/wulkano/Plug) ![][FREE] [![][APP]](https://apps.apple.com/app/id1514182074?platform=mac)
 * [Petrichor](https://github.com/kushalpandya/Petrichor) - 多形式対応、歌詞表示、プレイリスト、キュー管理を備えたオフライン音楽プレイヤー。 [![][OSS]](https://github.com/kushalpandya/Petrichor) ![][FREE]
 * [Popcorn Time](https://popcorn-time.site/) - トレント映画を探して視聴できるストリーミングツール。 [![][OSS]](https://github.com/popcorn-official/popcorn-desktop) ![][FREE]
