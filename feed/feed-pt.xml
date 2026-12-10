@@ -5,9 +5,125 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:14:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:18:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>YUI</title>
+      <link>https://github.com/yw0nam/YUI</link>
+      <guid isPermaLink="false">e1dc06018a7337f1fb70ac18f03cc3527ca9a19a:YUI</guid>
+      <pubDate>Thu, 10 Dec 2026 12:18:05 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: YUI
+Description: App de desktop em que um personagem VRM vive na sua tela como o corpo do agente de IA que você já usa (OpenClaw, Hermes Agent ou qualquer modelo compatível com a OpenAI), conversando com a própria voz.
+Open Source: https://github.com/yw0nam/YUI
+Commit: Add YUI to AI Tools (#5732)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dc06018a7337f1fb70ac18f03cc3527ca9a19a</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: YUI<br/>Description: App de desktop em que um personagem VRM vive na sua tela como o corpo do agente de IA que você já usa (OpenClaw, Hermes Agent ou qualquer modelo compatível com a OpenAI), conversando com a própria voz.<br/>Open Source: https://github.com/yw0nam/YUI<br/>Commit: Add YUI to AI Tools (#5732)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dc06018a7337f1fb70ac18f03cc3527ca9a19a]]></content:encoded>
+    </item>
+    <item>
+      <title>Clickless</title>
+      <link>https://github.com/smresponsibilities/clickless</link>
+      <guid isPermaLink="false">ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6:Clickless</guid>
+      <pubDate>Thu, 10 Dec 2026 09:46:08 GMT</pubDate>
+      <category>Utilitários / Produtividade</category>
+      <description>Category: Utilitários / Produtividade
+App: Clickless
+Description: Controle do ponteiro pelo teclado com grades de alvos na tela e movimento no estilo Vim (suporte experimental ao macOS).
+Open Source: https://github.com/smresponsibilities/clickless
+Commit: Add clickless to Productivity  (#5728)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6</description>
+      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: Clickless<br/>Description: Controle do ponteiro pelo teclado com grades de alvos na tela e movimento no estilo Vim (suporte experimental ao macOS).<br/>Open Source: https://github.com/smresponsibilities/clickless<br/>Commit: Add clickless to Productivity  (#5728)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6]]></content:encoded>
+    </item>
+    <item>
+      <title>baton</title>
+      <link>https://baton.kurnaz.dev</link>
+      <guid isPermaLink="false">2fe10d5042b678ebd6e2b9159731f405689b1c4c:baton</guid>
+      <pubDate>Thu, 10 Dec 2026 06:57:13 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores</category>
+      <description>Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores
+App: baton
+Description: App de barra de menus e CLI que move o Claude Code e o Claude Desktop para outra das suas assinaturas do Claude quando a atual atinge o limite de uso.
+Website: https://baton.kurnaz.dev
+Open Source: https://github.com/DogukanK/baton
+Commit: Add baton to Developer Utilities (#5722)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: baton<br/>Description: App de barra de menus e CLI que move o Claude Code e o Claude Desktop para outra das suas assinaturas do Claude quando a atual atinge o limite de uso.<br/>Website: https://baton.kurnaz.dev<br/>Open Source: https://github.com/DogukanK/baton<br/>Commit: Add baton to Developer Utilities (#5722)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c]]></content:encoded>
+    </item>
+    <item>
+      <title>Velvane</title>
+      <link>https://github.com/aonetimeusername/velvane</link>
+      <guid isPermaLink="false">55505a893a810defa085cfd45bc5ecb54cadc016:Velvane</guid>
+      <pubDate>Thu, 10 Dec 2026 06:49:38 GMT</pubDate>
+      <category>Utilitários / Ferramentas gerais</category>
+      <description>Category: Utilitários / Ferramentas gerais
+App: Velvane
+Description: Papel de parede animado, uma ilha no notch para música e arquivos, e relógios, textos e imagens na mesa.
+Open Source: https://github.com/aonetimeusername/velvane
+Commit: Add Velvane to General Tools (#5721)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Velvane<br/>Description: Papel de parede animado, uma ilha no notch para música e arquivos, e relógios, textos e imagens na mesa.<br/>Open Source: https://github.com/aonetimeusername/velvane<br/>Commit: Add Velvane to General Tools (#5721)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016]]></content:encoded>
+    </item>
+    <item>
+      <title>Timbre</title>
+      <link>https://nazaroff.studio/timbre</link>
+      <guid isPermaLink="false">203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da:Timbre</guid>
+      <pubDate>Thu, 10 Dec 2026 06:44:37 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio</category>
+      <description>Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio
+App: Timbre
+Description: App da barra de menus que ajusta tudo o que o Mac reproduz separadamente para os alto-falantes internos, fones de ouvido e alto-falantes externos.
+Website: https://nazaroff.studio/timbre
+Open Source: https://github.com/aonetimeusername/timbre
+Commit: Add Timbre to Audio Record and Process (#5720)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio<br/>App: Timbre<br/>Description: App da barra de menus que ajusta tudo o que o Mac reproduz separadamente para os alto-falantes internos, fones de ouvido e alto-falantes externos.<br/>Website: https://nazaroff.studio/timbre<br/>Open Source: https://github.com/aonetimeusername/timbre<br/>Commit: Add Timbre to Audio Record and Process (#5720)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da]]></content:encoded>
+    </item>
+    <item>
+      <title>Thrum</title>
+      <link>https://nazaroff.studio/thrum</link>
+      <guid isPermaLink="false">5f34f70731c89c1673d2db036d22749040048e65:Thrum</guid>
+      <pubDate>Thu, 10 Dec 2026 06:37:42 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: Thrum
+Description: Feedback háptico para o trackpad do MacBook: um tique ao rolar, um ressalto ao fazer o gesto de pinça, uma batida quando o deslize entre mesas termina e um toque quando o ponteiro chega à borda da tela.
+Website: https://nazaroff.studio/thrum
+Open Source: https://github.com/aonetimeusername/thrum
+Commit: Add Thrum to Menu Bar Tools (#5719)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Thrum<br/>Description: Feedback háptico para o trackpad do MacBook: um tique ao rolar, um ressalto ao fazer o gesto de pinça, uma batida quando o deslize entre mesas termina e um toque quando o ponteiro chega à borda da tela.<br/>Website: https://nazaroff.studio/thrum<br/>Open Source: https://github.com/aonetimeusername/thrum<br/>Commit: Add Thrum to Menu Bar Tools (#5719)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65]]></content:encoded>
+    </item>
+    <item>
+      <title>GeeTree</title>
+      <link>https://geetree.app/</link>
+      <guid isPermaLink="false">318eb5adf06b7a201507d6807519487cf21ddfe1:GeeTree</guid>
+      <pubDate>Thu, 10 Dec 2026 02:11:57 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Controle de Versão</category>
+      <description>Category: Ferramentas para Desenvolvedores / Controle de Versão
+App: GeeTree
+Description: Cliente Git profissional para repositórios muito grandes, escrito em Rust e renderizado na GPU.
+Website: https://geetree.app/
+Commit: Add GeeTree (#3912)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: GeeTree<br/>Description: Cliente Git profissional para repositórios muito grandes, escrito em Rust e renderizado na GPU.<br/>Website: https://geetree.app/<br/>Commit: Add GeeTree (#3912)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1]]></content:encoded>
+    </item>
+    <item>
+      <title>DetectRadarBar</title>
+      <link>https://detectradar.com/en/macos/</link>
+      <guid isPermaLink="false">1c44c113e5eabc46b85a2c6822b645d8726afeea:DetectRadarBar</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:33 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: DetectRadarBar
+Description: App nativo da barra de menus que exibe o IP de saída atual, tipo de rede (DCH / RES / ISP), rota TUN/PAC/Proxy do Sistema, alertas de vazamento IPv6 e conectividade de APIs de IA sob demanda.
+Website: https://detectradar.com/en/macos/
+Open Source: https://github.com/harrisonwang/detect-radar
+Commit: Add DetectRadarBar to Menu Bar Tools (#5569)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: DetectRadarBar<br/>Description: App nativo da barra de menus que exibe o IP de saída atual, tipo de rede (DCH / RES / ISP), rota TUN/PAC/Proxy do Sistema, alertas de vazamento IPv6 e conectividade de APIs de IA sob demanda.<br/>Website: https://detectradar.com/en/macos/<br/>Open Source: https://github.com/harrisonwang/detect-radar<br/>Commit: Add DetectRadarBar to Menu Bar Tools (#5569)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea]]></content:encoded>
+    </item>
     <item>
       <title>Miolo</title>
       <link>https://miolo.migsilva.dev</link>
@@ -619,124 +735,6 @@ Open Source: https://github.com/bottomless/agent-duel
 Commit: Add Agent Duel to AI Tools (#5419)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Agent Duel<br/>Description: App de desktop de código aberto para testes cegos de modelos de IA para programação. Dois modelos ocultos trabalham lado a lado no mesmo prompt no seu projeto, você fica com o melhor resultado e os votos formam um ranking público.<br/>Website: https://agentduel.com<br/>Open Source: https://github.com/bottomless/agent-duel<br/>Commit: Add Agent Duel to AI Tools (#5419)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82d8b42fd8da7b4f43c704b1a6bbfd2fd4d52ee8]]></content:encoded>
-    </item>
-    <item>
-      <title>Keyly</title>
-      <link>https://keyly-docs.com</link>
-      <guid isPermaLink="false">c0c1bc772890d50f3d2ffd4ef495078aeafefe06:Keyly</guid>
-      <pubDate>Thu, 03 Dec 2026 11:54:44 GMT</pubDate>
-      <category>Utilitários / Produtividade</category>
-      <description>Category: Utilitários / Produtividade
-App: Keyly
-Description: Toque duas vezes no Caps Lock para ver todos os atalhos de teclado do app ativo, lidos direto da barra de menus.
-Website: https://keyly-docs.com
-Open Source: https://github.com/hoaiphongdev/keyly
-Commit: Add Keyly to Utilities &gt; Productivity (#5404)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06</description>
-      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: Keyly<br/>Description: Toque duas vezes no Caps Lock para ver todos os atalhos de teclado do app ativo, lidos direto da barra de menus.<br/>Website: https://keyly-docs.com<br/>Open Source: https://github.com/hoaiphongdev/keyly<br/>Commit: Add Keyly to Utilities &gt; Productivity (#5404)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06]]></content:encoded>
-    </item>
-    <item>
-      <title>Zigzag</title>
-      <link>https://zigzagbrowser.com/</link>
-      <guid isPermaLink="false">ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f:Zigzag</guid>
-      <pubDate>Thu, 03 Dec 2026 11:11:14 GMT</pubDate>
-      <category>Navegadores</category>
-      <description>Category: Navegadores
-App: Zigzag
-Description: Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox.
-Website: https://zigzagbrowser.com/
-Open Source: https://github.com/ZigaoWang/zigzag
-Commit: Add Zigzag to Browsers (#5389)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f</description>
-      <content:encoded><![CDATA[Category: Navegadores<br/>App: Zigzag<br/>Description: Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox.<br/>Website: https://zigzagbrowser.com/<br/>Open Source: https://github.com/ZigaoWang/zigzag<br/>Commit: Add Zigzag to Browsers (#5389)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f]]></content:encoded>
-    </item>
-    <item>
-      <title>Helmr</title>
-      <link>https://neelrocketbots.github.io/helmr/</link>
-      <guid isPermaLink="false">82956105dc0fce75690d788b6be067eef3459175:Helmr</guid>
-      <pubDate>Thu, 03 Dec 2026 08:14:15 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores</category>
-      <description>Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores
-App: Helmr
-Description: App de barra de menus de código aberto que configura, supervisiona e repara runners auto-hospedados do GitHub Actions para seus repositórios privados.
-Website: https://neelrocketbots.github.io/helmr/
-Open Source: https://github.com/neelrocketbots/helmr
-Commit: Add Helmr to Developer Utilities (#5388)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82956105dc0fce75690d788b6be067eef3459175</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: Helmr<br/>Description: App de barra de menus de código aberto que configura, supervisiona e repara runners auto-hospedados do GitHub Actions para seus repositórios privados.<br/>Website: https://neelrocketbots.github.io/helmr/<br/>Open Source: https://github.com/neelrocketbots/helmr<br/>Commit: Add Helmr to Developer Utilities (#5388)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82956105dc0fce75690d788b6be067eef3459175]]></content:encoded>
-    </item>
-    <item>
-      <title>C2D Terminal</title>
-      <link>https://c2dterminal.com</link>
-      <guid isPermaLink="false">bdd3023e96cb52063dabf456974f187419597731:C2D Terminal</guid>
-      <pubDate>Thu, 03 Dec 2026 04:23:02 GMT</pubDate>
-      <category>Aplicativos de Terminal</category>
-      <description>Category: Aplicativos de Terminal
-App: C2D Terminal
-Description: Espaço de trabalho nativo do macOS onde o Claude Code roda em terminais reais, ao lado de um editor, um explorador de arquivos e um painel Git.
-Website: https://c2dterminal.com
-Open Source: https://github.com/cemozbeyy/c2d-terminal
-Commit: Add C2D Terminal to Terminal Apps (#5372)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731</description>
-      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: C2D Terminal<br/>Description: Espaço de trabalho nativo do macOS onde o Claude Code roda em terminais reais, ao lado de um editor, um explorador de arquivos e um painel Git.<br/>Website: https://c2dterminal.com<br/>Open Source: https://github.com/cemozbeyy/c2d-terminal<br/>Commit: Add C2D Terminal to Terminal Apps (#5372)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdd3023e96cb52063dabf456974f187419597731]]></content:encoded>
-    </item>
-    <item>
-      <title>Sayglyph</title>
-      <link>https://github.com/DamienDrash/sayglyph</link>
-      <guid isPermaLink="false">8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a:Sayglyph</guid>
-      <pubDate>Wed, 02 Dec 2026 17:17:44 GMT</pubDate>
-      <category>Voz para Texto</category>
-      <description>Category: Voz para Texto
-App: Sayglyph
-Description: Ditado gratuito com pressionar para falar em 99 idiomas: Whisper e um LLM local removem hesitações e autocorreções no tom do app em uso, e nada sai do seu Mac; com CLI e servidor MCP.
-Open Source: https://github.com/DamienDrash/sayglyph
-Commit: Add Sayglyph to Voice-to-Text (#5371)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a</description>
-      <content:encoded><![CDATA[Category: Voz para Texto<br/>App: Sayglyph<br/>Description: Ditado gratuito com pressionar para falar em 99 idiomas: Whisper e um LLM local removem hesitações e autocorreções no tom do app em uso, e nada sai do seu Mac; com CLI e servidor MCP.<br/>Open Source: https://github.com/DamienDrash/sayglyph<br/>Commit: Add Sayglyph to Voice-to-Text (#5371)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a]]></content:encoded>
-    </item>
-    <item>
-      <title>Tarn</title>
-      <link>https://tarnbrowser.com/</link>
-      <guid isPermaLink="false">09f48988f5fcd30c77c805e13fbdd65ce7c72fce:Tarn</guid>
-      <pubDate>Wed, 02 Dec 2026 16:59:24 GMT</pubDate>
-      <category>Navegadores</category>
-      <description>Category: Navegadores
-App: Tarn
-Description: Navegador de código aberto com abas verticais, espaços baseados em perfis, Split View e bloqueio de anúncios e rastreadores integrado, usando o WebKit do sistema, com Chromium opcional por aba.
-Website: https://tarnbrowser.com/
-Open Source: https://github.com/Quavon-dev/tarn-browser
-Commit: Add Tarn to Browsers (#5370)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce</description>
-      <content:encoded><![CDATA[Category: Navegadores<br/>App: Tarn<br/>Description: Navegador de código aberto com abas verticais, espaços baseados em perfis, Split View e bloqueio de anúncios e rastreadores integrado, usando o WebKit do sistema, com Chromium opcional por aba.<br/>Website: https://tarnbrowser.com/<br/>Open Source: https://github.com/Quavon-dev/tarn-browser<br/>Commit: Add Tarn to Browsers (#5370)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce]]></content:encoded>
-    </item>
-    <item>
-      <title>OneBrain Rooms</title>
-      <link>https://github.com/0xTaoZ/onebrain-rooms</link>
-      <guid isPermaLink="false">d1e3018f199b37a3a74c6033a15131d2f1003691:OneBrain Rooms</guid>
-      <pubDate>Wed, 02 Dec 2026 16:21:55 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / IDEs</category>
-      <description>Category: Ferramentas para Desenvolvedores / IDEs
-App: OneBrain Rooms
-Description: Espaço de trabalho local-first e de código aberto para agentes de programação (Claude Code, Codex, Gemini) com revisão cruzada entre modelos, memória compartilhada em Markdown versionada em git e leitura incremental por agente nas assinaturas CLI existentes.
-Open Source: https://github.com/0xTaoZ/onebrain-rooms
-Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / IDEs<br/>App: OneBrain Rooms<br/>Description: Espaço de trabalho local-first e de código aberto para agentes de programação (Claude Code, Codex, Gemini) com revisão cruzada entre modelos, memória compartilhada em Markdown versionada em git e leitura incremental por agente nas assinaturas CLI existentes.<br/>Open Source: https://github.com/0xTaoZ/onebrain-rooms<br/>Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691]]></content:encoded>
-    </item>
-    <item>
-      <title>Sectr</title>
-      <link>https://sectr.one/</link>
-      <guid isPermaLink="false">7345daf5a65b38c5eb2f864b5d4e1166331d8b52:Sectr</guid>
-      <pubDate>Wed, 02 Dec 2026 13:16:04 GMT</pubDate>
-      <category>Utilitários / Limpeza e desinstalação</category>
-      <description>Category: Utilitários / Limpeza e desinstalação
-App: Sectr
-Description: Analisador de espaço em disco com código-fonte disponível, com mapa sunburst clicável, acompanhamento do crescimento semana a semana e um limpador com revisão prévia para sobras de ferramentas de desenvolvimento e IA.
-Website: https://sectr.one/
-Open Source: https://github.com/OlixIgnacious/sectr
-Commit: Add Sectr to Cleanup and Uninstall (#5361)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7345daf5a65b38c5eb2f864b5d4e1166331d8b52</description>
-      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Sectr<br/>Description: Analisador de espaço em disco com código-fonte disponível, com mapa sunburst clicável, acompanhamento do crescimento semana a semana e um limpador com revisão prévia para sobras de ferramentas de desenvolvimento e IA.<br/>Website: https://sectr.one/<br/>Open Source: https://github.com/OlixIgnacious/sectr<br/>Commit: Add Sectr to Cleanup and Uninstall (#5361)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7345daf5a65b38c5eb2f864b5d4e1166331d8b52]]></content:encoded>
     </item>
   </channel>
 </rss>
