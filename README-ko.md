@@ -1712,6 +1712,7 @@ Awesome Mac
 ## QuickLook 플러그인
 
 * [CSV Quick Look](https://github.com/adamorad/csv-quick-look) - 가상 스크롤, 정렬, 필터, 다크 모드를 지원하는 CSV/TSV용 Quick Look 확장. [![][OSS]](https://github.com/adamorad/csv-quick-look) ![][FREE]
+* [DBML Viewer for Mac](https://macdbmlviewer.com) - Finder에서 DBML 파일을 ER 다이어그램으로 미리 보는 Quick Look 확장. ![][NAT]
 * [QLMarkdown](https://github.com/sbarex/QLMarkdown) - 마크다운 파일을 위한 Quick Look 도구. [![][OSS]](https://github.com/sbarex/QLMarkdown) ![][FREE]
 * [FluxMarkdown](https://github.com/xykong/flux-markdown) - Markdown, Mermaid, KaTeX 등을 미리 보는 Quick Look 확장. [![][OSS]](https://github.com/xykong/flux-markdown) ![][FREE]
 * [Folderglass](https://dev.adityarajsingh.com/folderglass/) - 폴더용 Quick Look 확장. 하위 폴더를 포함한 실제 크기, 파일 유형 비율, 가장 큰 파일과 최신 파일, Git 브랜치와 변경 상태를 보여 주고 README를 바로 렌더링. zip 내용과 Markdown 미리보기도 지원. [![][OSS]](https://github.com/justadityaraj/folderglass) ![][FREE] ![][NAT]
