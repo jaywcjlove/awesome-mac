@@ -422,6 +422,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Deco IDE](https://www.decoide.org) - The best IDE for building React Native apps. [![][OSS]](https://github.com/decosoftware/deco-ide) ![][FREE]
 * [Eclipse](https://www.eclipse.org) - Popular open-source IDE for Java with plugin support for many languages. ![OSS][OSS Icon] ![][FREE]
 * [Espresso](https://espressoapp.com/) - The web editor for Mac is back. For people who make delightful, innovative and fast websites.
+* [Features](https://getfeatures.app/?c=directory-awesome-mac) - Native workspace for coding agents (Claude Code, Codex, OpenCode): a lead agent per feature starts a track in each repository it touches, each in its own Git worktree. ![][NAT]
 * [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) - Open-source Rust IDE with a built-in SQL client, whose operations are MCP tools for the AI agent you bring. [![][OSS]](https://github.com/DamienDrash/ferris-idea) ![][FREE]
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - Native IDE for AI coding agents, giving each agent a sandboxed clone of your repository plus a shared symbol and call-graph index, with diff review before merge. [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
 * [Friday](https://www.tryfridaywork.com) - Free, open-source app that runs Claude Code, Codex, Cursor and other coding agents as one team, with a shared task board, a git worktree per agent, diff review with line notes, and a hand-off when one hits its usage limit. [![][OSS]](https://github.com/splashxmoon/friday-code) ![][FREE]
@@ -993,7 +994,6 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Enconvo](https://www.enconvo.com/) - AI agent that understands your screen and completes tasks across apps.
 * [Even](https://even.dev) - Desktop workspace that runs Claude Code, Codex, opencode and Grok in real terminal panes, each in its own git worktree, with a built-in browser agents drive over MCP. ![][FREE]
 * [Fazm](https://fazm.ai) - Open-source voice-controlled AI agent for apps, files, and workflows. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
-* [Features](https://getfeatures.app/?c=directory-awesome-mac) - Workspace that runs Claude Code, Codex and OpenCode with your own accounts: a lead agent per feature plans the work and starts a track in each repository it touches, each in its own Git worktree. ![][FREE] ![][NAT]
 * [Flock](https://github.com/Divagation/flock) - Terminal multiplexer for running multiple Claude Code and shell sessions in one workspace. [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - AI assistant that works across apps with model and context integration.
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - Native menu bar app that turns Force Click into an instant AI lookup popover backed by any local AI CLI such as Claude Code, Codex, Ollama, Gemini CLI, or custom scripts. [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]

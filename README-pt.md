@@ -412,6 +412,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Deco IDE](https://www.decoide.org) - A melhor IDE para criar apps em React Native. [![][OSS]](https://github.com/decosoftware/deco-ide) ![][FREE]
 * [Eclipse](https://www.eclipse.org) - IDE de código aberto popular para Java, com suporte a plugins para muitas linguagens. ![OSS][OSS Icon] ![][FREE]
 * [Espresso](https://espressoapp.com/) - O editor web para Mac voltou. Para quem cria sites encantadores, inovadores e rápidos.
+* [Features](https://getfeatures.app/?c=directory-awesome-mac) - Espaço de trabalho nativo para agentes de programação (Claude Code, Codex, OpenCode): um agente líder por funcionalidade inicia uma trilha em cada repositório envolvido, cada uma em sua própria worktree do Git. ![][NAT]
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - IDE nativa para agentes de programação com IA, dando a cada agente um clone isolado do seu repositório, além de um índice compartilhado de símbolos e grafo de chamadas, com revisão de diferenças antes do merge. [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
 * [BeagleEditor](https://github.com/beaglesoftware/editor) - Um editor "beagleful" com recursos como realce de sintaxe, plugins e... - um pouco feio, mas funciona
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox/) - Gerencie as ferramentas JetBrains instaladas, baixe novas e abra projetos recentes. ![][FREE]
@@ -948,7 +949,6 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Desktop Control](https://github.com/yaroshevych/desktopctl) - CLI acelerada por GPU para agentes de IA controlarem qualquer app do macOS por meio de tela, mouse e teclado.
 * [Enconvo](https://www.enconvo.com/) - Agente de IA que entende sua tela e conclui tarefas em vários apps.
 * [Fazm](https://fazm.ai) - Agente de IA de código aberto controlado por voz para apps, arquivos e fluxos de trabalho. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
-* [Features](https://getfeatures.app/?c=directory-awesome-mac) - Espaço de trabalho que executa Claude Code, Codex e OpenCode com suas próprias contas: um agente líder por funcionalidade planeja o trabalho e inicia uma trilha em cada repositório que ela envolve, cada uma em seu próprio Git worktree. ![][FREE] ![][NAT]
 * [Flock](https://github.com/Divagation/flock) - Multiplexador de terminal para executar várias sessões do Claude Code e de shell em um único workspace. [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - Assistente de IA que funciona entre apps, com integração de modelo e contexto.
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - App nativo na barra de menus que transforma o Force Click em um popover de consulta com IA usando qualquer CLI local como Claude Code, Codex, Ollama, Gemini CLI ou scripts personalizados. [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]
