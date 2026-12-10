@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:11:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:37:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Thrum</title>
+      <link>https://nazaroff.studio/thrum</link>
+      <guid isPermaLink="false">5f34f70731c89c1673d2db036d22749040048e65:Thrum</guid>
+      <pubDate>Thu, 10 Dec 2026 06:37:42 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Thrum
+Description: 为 MacBook 触控板加入触感反馈：滚动时有轻微的咔哒感，捏合缩放时有段落感，切换桌面的轻扫到位时有一下震动，指针碰到屏幕边缘时有一下敲击感。
+Website: https://nazaroff.studio/thrum
+Open Source: https://github.com/aonetimeusername/thrum
+Commit: Add Thrum to Menu Bar Tools (#5719)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Thrum<br/>Description: 为 MacBook 触控板加入触感反馈：滚动时有轻微的咔哒感，捏合缩放时有段落感，切换桌面的轻扫到位时有一下震动，指针碰到屏幕边缘时有一下敲击感。<br/>Website: https://nazaroff.studio/thrum<br/>Open Source: https://github.com/aonetimeusername/thrum<br/>Commit: Add Thrum to Menu Bar Tools (#5719)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65]]></content:encoded>
+    </item>
     <item>
       <title>GeeTree</title>
       <link>https://geetree.app/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/HanryYu/Fannic
 Commit: Add Fannic to System Tools (#5515)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: Fannic<br/>Description: 解决 Mac 高负载散热不可控问题的原生风扇控制工具：自定义温度-转速曲线、随温度变色的菜单栏控制面板、定时定速及防失控 XPC 辅助服务。<br/>Open Source: https://github.com/HanryYu/Fannic<br/>Commit: Add Fannic to System Tools (#5515)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b]]></content:encoded>
-    </item>
-    <item>
-      <title>Donut Browser</title>
-      <link>https://donutbrowser.com/</link>
-      <guid isPermaLink="false">6d75991245f3b7023b6a399859431d3cb4f3fd29:Donut Browser</guid>
-      <pubDate>Sun, 06 Dec 2026 03:04:55 GMT</pubDate>
-      <category>浏览器</category>
-      <description>Category: 浏览器
-App: Donut Browser
-Description: 反检测浏览器，每个配置文件都有独立的指纹、Cookie 和代理，无需账号，不收集遥测数据。
-Website: https://donutbrowser.com/
-Open Source: https://github.com/donutbrowser/donutbrowser
-Commit: Add Donut Browser (#5511)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6d75991245f3b7023b6a399859431d3cb4f3fd29</description>
-      <content:encoded><![CDATA[Category: 浏览器<br/>App: Donut Browser<br/>Description: 反检测浏览器，每个配置文件都有独立的指纹、Cookie 和代理，无需账号，不收集遥测数据。<br/>Website: https://donutbrowser.com/<br/>Open Source: https://github.com/donutbrowser/donutbrowser<br/>Commit: Add Donut Browser (#5511)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6d75991245f3b7023b6a399859431d3cb4f3fd29]]></content:encoded>
     </item>
   </channel>
 </rss>
