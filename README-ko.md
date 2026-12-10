@@ -977,6 +977,7 @@ Awesome Mac
 
 ## 데이터 복구 도구
 
+* [Card Lifeboat](https://cardlifeboat.com/) - SD 카드와 USB 메모리의 사진과 파일을 읽기 전용으로 복구. 파일마다 미리 보기와 등급이 표시되며 스캔과 미리 보기는 무료.
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - 전문가용 데이터 복구 도구.
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - 가장 진보된 Mac 수리 및 복구 도구.
 * [Disk Drill](https://www.cleverfiles.com/) - 무료 데이터 복구 도구. ![][FREE]
