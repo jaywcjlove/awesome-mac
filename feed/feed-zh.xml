@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:44:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:49:38 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Velvane</title>
+      <link>https://github.com/aonetimeusername/velvane</link>
+      <guid isPermaLink="false">55505a893a810defa085cfd45bc5ecb54cadc016:Velvane</guid>
+      <pubDate>Thu, 10 Dec 2026 06:49:38 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: Velvane
+Description: 动态壁纸、用于音乐和文件的刘海岛，以及放在桌面上的时钟、文字和图片。
+Open Source: https://github.com/aonetimeusername/velvane
+Commit: Add Velvane to General Tools (#5721)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Velvane<br/>Description: 动态壁纸、用于音乐和文件的刘海岛，以及放在桌面上的时钟、文字和图片。<br/>Open Source: https://github.com/aonetimeusername/velvane<br/>Commit: Add Velvane to General Tools (#5721)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016]]></content:encoded>
+    </item>
     <item>
       <title>Timbre</title>
       <link>https://nazaroff.studio/timbre</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/Guf-Hub/blankly
 Commit: Add Blankly to Finder Tools (#5517)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc62592bbccf908b3ce94b5b3b6e200d76d9618d</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / Finder<br/>App: Blankly<br/>Description: 通过快捷键或右键菜单在当前 Finder 文件夹中新建文件或文件夹，支持自定义模板。<br/>Open Source: https://github.com/Guf-Hub/blankly<br/>Commit: Add Blankly to Finder Tools (#5517)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc62592bbccf908b3ce94b5b3b6e200d76d9618d]]></content:encoded>
-    </item>
-    <item>
-      <title>DingCode</title>
-      <link>https://dingkit.dev</link>
-      <guid isPermaLink="false">8647af4a8b8b958340bbc589c066e61d30093171:DingCode</guid>
-      <pubDate>Sun, 06 Dec 2026 03:50:48 GMT</pubDate>
-      <category>设计和产品 / 截图工具</category>
-      <description>Category: 设计和产品 / 截图工具
-App: DingCode
-Description: 仅 885 KB 的原生 Swift/AppKit 屏幕定位钉与零依赖 stdio MCP 工具，按 `⌥⌘A` 点击任意界面控件即可把像素坐标、端侧 Vision OCR 与 DOM 选择器交给 Claude Code / Cursor / Codex，默认免截图省 Token。
-Website: https://dingkit.dev
-Open Source: https://github.com/hoverwr-bit/DingCode
-Commit: Add DingCode to Screenshot Tools (#5518)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8647af4a8b8b958340bbc589c066e61d30093171</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 截图工具<br/>App: DingCode<br/>Description: 仅 885 KB 的原生 Swift/AppKit 屏幕定位钉与零依赖 stdio MCP 工具，按 `⌥⌘A` 点击任意界面控件即可把像素坐标、端侧 Vision OCR 与 DOM 选择器交给 Claude Code / Cursor / Codex，默认免截图省 Token。<br/>Website: https://dingkit.dev<br/>Open Source: https://github.com/hoverwr-bit/DingCode<br/>Commit: Add DingCode to Screenshot Tools (#5518)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8647af4a8b8b958340bbc589c066e61d30093171]]></content:encoded>
     </item>
   </channel>
 </rss>
