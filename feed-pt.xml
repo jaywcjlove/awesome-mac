@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:57:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:46:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Clickless</title>
+      <link>https://github.com/smresponsibilities/clickless</link>
+      <guid isPermaLink="false">ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6:Clickless</guid>
+      <pubDate>Thu, 10 Dec 2026 09:46:08 GMT</pubDate>
+      <category>Utilitários / Produtividade</category>
+      <description>Category: Utilitários / Produtividade
+App: Clickless
+Description: Controle do ponteiro pelo teclado com grades de alvos na tela e movimento no estilo Vim (suporte experimental ao macOS).
+Open Source: https://github.com/smresponsibilities/clickless
+Commit: Add clickless to Productivity  (#5728)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6</description>
+      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: Clickless<br/>Description: Controle do ponteiro pelo teclado com grades de alvos na tela e movimento no estilo Vim (suporte experimental ao macOS).<br/>Open Source: https://github.com/smresponsibilities/clickless<br/>Commit: Add clickless to Productivity  (#5728)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6]]></content:encoded>
+    </item>
     <item>
       <title>baton</title>
       <link>https://baton.kurnaz.dev</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/hoaiphongdev/keyly
 Commit: Add Keyly to Utilities &gt; Productivity (#5404)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06</description>
       <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: Keyly<br/>Description: Toque duas vezes no Caps Lock para ver todos os atalhos de teclado do app ativo, lidos direto da barra de menus.<br/>Website: https://keyly-docs.com<br/>Open Source: https://github.com/hoaiphongdev/keyly<br/>Commit: Add Keyly to Utilities &gt; Productivity (#5404)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0c1bc772890d50f3d2ffd4ef495078aeafefe06]]></content:encoded>
-    </item>
-    <item>
-      <title>Zigzag</title>
-      <link>https://zigzagbrowser.com/</link>
-      <guid isPermaLink="false">ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f:Zigzag</guid>
-      <pubDate>Thu, 03 Dec 2026 11:11:14 GMT</pubDate>
-      <category>Navegadores</category>
-      <description>Category: Navegadores
-App: Zigzag
-Description: Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox.
-Website: https://zigzagbrowser.com/
-Open Source: https://github.com/ZigaoWang/zigzag
-Commit: Add Zigzag to Browsers (#5389)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f</description>
-      <content:encoded><![CDATA[Category: Navegadores<br/>App: Zigzag<br/>Description: Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox.<br/>Website: https://zigzagbrowser.com/<br/>Open Source: https://github.com/ZigaoWang/zigzag<br/>Commit: Add Zigzag to Browsers (#5389)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed21a012fbe8442a7f18f6ff1f30e086ff5c8d8f]]></content:encoded>
     </item>
   </channel>
 </rss>
