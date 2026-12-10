@@ -1551,6 +1551,7 @@ Awesome Mac
 * [Swivel](https://github.com/jonathanlotan/Swivel) - 파일을 드래그하는 중 키를 누르고 휠에 놓으면 변환, 자르기, 압축, 메타데이터 제거, 공유를 할 수 있는 완전 오프라인 도구. [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
 * [Terento](https://terento.app) - Garmin 시계와 Edge 자전거 컴퓨터에 무료 지도를 설치합니다. [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Time Machine 백업이 끝나면 백업 디스크를 추출하고, 예약된 백업 시간이 되면 다시 마운트하는 메뉴 바 앱. [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
+* [tm-exclusions](https://qveys.github.io/tm-exclusions/) - 캐시, node_modules, 가상환경, 빌드 산출물 등 재생성 가능한 개발 파일을 Time Machine 백업에서 제외하고, 드라이런과 보고서 모드를 제공하는 도구. [![][OSS]](https://github.com/qveys/tm-exclusions) ![][FREE]
 
 ### 할 일 목록 (To-Do Lists)
 
