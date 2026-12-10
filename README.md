@@ -218,6 +218,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [micro](https://micro-editor.github.io) - Modern and intuitive terminal-based text editor. [![][OSS]](https://github.com/ory/editor) ![][FREE]
 * [Neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability. [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [NeatEditor](https://github.com/NeatMacApps/NeatEditor) - Fast, native macOS plain-text editor for distraction-free writing. [![][OSS]](https://github.com/NeatMacApps/NeatEditor) ![][FREE] ![][NAT]
+* [notePad++++](https://notepad-plus-plus-mac.com/en/) - Native macOS text editor with column editing, regular-expression search, and live Markdown preview. [![][APP]](https://apps.apple.com/cn/app/id6759166160?mt=12&l=en-GB)
 * [Nova](https://nova.app/) - The beautiful, fast, flexible, native Mac code editor from Panic.
 * [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - Simple distraction-free notepad. ![][FREE] [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
 * [Sublime Text](https://www.sublimetext.com/3) - Text editor with a fast interface and plugin ecosystem. For more plugins, check [Sublime Text Plugins](editor-plugin-zh.md#sublime-text-plugin). [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)
