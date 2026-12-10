@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:37:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:44:37 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Timbre</title>
+      <link>https://nazaroff.studio/timbre</link>
+      <guid isPermaLink="false">203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da:Timbre</guid>
+      <pubDate>Thu, 10 Dec 2026 06:44:37 GMT</pubDate>
+      <category>オーディオ・ビデオツール / オーディオ録音・処理</category>
+      <description>Category: オーディオ・ビデオツール / オーディオ録音・処理
+App: Timbre
+Description: Macで再生されるすべての音を、内蔵スピーカー、ヘッドホン、外部スピーカーごとに調整するメニューバーアプリ。
+Website: https://nazaroff.studio/timbre
+Open Source: https://github.com/aonetimeusername/timbre
+Commit: Add Timbre to Audio Record and Process (#5720)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール / オーディオ録音・処理<br/>App: Timbre<br/>Description: Macで再生されるすべての音を、内蔵スピーカー、ヘッドホン、外部スピーカーごとに調整するメニューバーアプリ。<br/>Website: https://nazaroff.studio/timbre<br/>Open Source: https://github.com/aonetimeusername/timbre<br/>Commit: Add Timbre to Audio Record and Process (#5720)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da]]></content:encoded>
+    </item>
     <item>
       <title>Thrum</title>
       <link>https://nazaroff.studio/thrum</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/gemglobalventures/voxcarrel
 Commit: Add VoxCarrel to Ebooks (#5496)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966</description>
       <content:encoded><![CDATA[Category: 読み書きツール / 電子書籍<br/>App: VoxCarrel<br/>Description: オーディオブック、電子書籍、コミックをまとめて管理するネイティブのライブラリ管理アプリ。ファイルは通常のフォルダに保存され、Kindle、Kobo、Audible のハイライトも取り込めます。<br/>Website: https://voxcarrel.com/<br/>Open Source: https://github.com/gemglobalventures/voxcarrel<br/>Commit: Add VoxCarrel to Ebooks (#5496)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9af1b52404779ce61a749fc3b122646bbdc9c966]]></content:encoded>
-    </item>
-    <item>
-      <title>Bellcote</title>
-      <link>https://github.com/ahmetmemiguven/Bellcote</link>
-      <guid isPermaLink="false">60d8b5b97211c52381ece97b43851109f7c83816:Bellcote</guid>
-      <pubDate>Sun, 06 Dec 2026 02:37:03 GMT</pubDate>
-      <category>コミュニケーション / コラボレーションとチームツール</category>
-      <description>Category: コミュニケーション / コラボレーションとチームツール
-App: Bellcote
-Description: SwiftUIで作られた、Liquid GlassポップオーバーのWhatsApp Web向け非公式ネイティブメニューバークライアント。
-Open Source: https://github.com/ahmetmemiguven/Bellcote
-Commit: Add Bellcote (#5501)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816</description>
-      <content:encoded><![CDATA[Category: コミュニケーション / コラボレーションとチームツール<br/>App: Bellcote<br/>Description: SwiftUIで作られた、Liquid GlassポップオーバーのWhatsApp Web向け非公式ネイティブメニューバークライアント。<br/>Open Source: https://github.com/ahmetmemiguven/Bellcote<br/>Commit: Add Bellcote (#5501)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60d8b5b97211c52381ece97b43851109f7c83816]]></content:encoded>
     </item>
   </channel>
 </rss>

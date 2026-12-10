@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:37:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:44:37 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Timbre</title>
+      <link>https://nazaroff.studio/timbre</link>
+      <guid isPermaLink="false">203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da:Timbre</guid>
+      <pubDate>Thu, 10 Dec 2026 06:44:37 GMT</pubDate>
+      <category>Audio and Video Tools / Audio Record and Process</category>
+      <description>Category: Audio and Video Tools / Audio Record and Process
+App: Timbre
+Description: Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers.
+Website: https://nazaroff.studio/timbre
+Open Source: https://github.com/aonetimeusername/timbre
+Commit: Add Timbre to Audio Record and Process (#5720)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da</description>
+      <content:encoded><![CDATA[Category: Audio and Video Tools / Audio Record and Process<br/>App: Timbre<br/>Description: Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers.<br/>Website: https://nazaroff.studio/timbre<br/>Open Source: https://github.com/aonetimeusername/timbre<br/>Commit: Add Timbre to Audio Record and Process (#5720)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da]]></content:encoded>
+    </item>
     <item>
       <title>Thrum</title>
       <link>https://nazaroff.studio/thrum</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/hoverwr-bit/DingCode
 Commit: Add DingCode to Screenshot Tools (#5518)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8647af4a8b8b958340bbc589c066e61d30093171</description>
       <content:encoded><![CDATA[Category: Design and Product / Screenshot Tools<br/>App: DingCode<br/>Description: 885 KB native Swift/AppKit screen-pin overlay and zero-dependency stdio MCP server that hands Claude Code, Cursor, and Codex exact UI coordinates, on-device Vision OCR, and DOM selectors without wasting tokens on full-screen PNGs.<br/>Website: https://dingkit.dev<br/>Open Source: https://github.com/hoverwr-bit/DingCode<br/>Commit: Add DingCode to Screenshot Tools (#5518)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8647af4a8b8b958340bbc589c066e61d30093171]]></content:encoded>
-    </item>
-    <item>
-      <title>Fannic</title>
-      <link>https://github.com/HanryYu/Fannic</link>
-      <guid isPermaLink="false">2a69cff7a56fe9779aabdad7cfdea9ef1856629b:Fannic</guid>
-      <pubDate>Sun, 06 Dec 2026 03:31:51 GMT</pubDate>
-      <category>Utilities / System Related Tools</category>
-      <description>Category: Utilities / System Related Tools
-App: Fannic
-Description: Native macOS fan controller for predictable Mac cooling: custom temperature curves, thermal-aware menu bar with timed speed overrides, and a fail-safe XPC helper.
-Open Source: https://github.com/HanryYu/Fannic
-Commit: Add Fannic to System Tools (#5515)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b</description>
-      <content:encoded><![CDATA[Category: Utilities / System Related Tools<br/>App: Fannic<br/>Description: Native macOS fan controller for predictable Mac cooling: custom temperature curves, thermal-aware menu bar with timed speed overrides, and a fail-safe XPC helper.<br/>Open Source: https://github.com/HanryYu/Fannic<br/>Commit: Add Fannic to System Tools (#5515)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b]]></content:encoded>
     </item>
   </channel>
 </rss>
