@@ -1511,6 +1511,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ParetoSecurity](https://paretosecurity.com/) - A MenuBar app to automatically audit your Mac for basic security hygiene. [![][OSS]](https://github.com/ParetoSecurity/pareto-mac)
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - Open-source application firewall with a Little Snitch-style world map, rule manager, DNS over HTTPS, and pf-based blocking, with no telemetry. [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - Generic Ransomware Detection. [![][OSS]](https://github.com/objective-see/RansomWhere)
+* [Safe Lock](https://github.com/Vjex/SafeLock) - Locks your Mac when someone else opens your Slack or when you walk away, using on-device face checks. [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
 * [Santa](https://northpole.security/) - Binary and file access authorization system. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Plain-language Mac security-settings check with a Wi-Fi device list. ![][FREE]
 * [stronghold](https://github.com/alichtman/stronghold) - Easily configure MacOS security settings from the terminal. [![][OSS]](https://github.com/alichtman/stronghold) ![][FREE]
