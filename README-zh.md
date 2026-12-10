@@ -1642,6 +1642,7 @@ Awesome Mac
 
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - 轻量的原生剪贴板管理工具，支持图片 OCR 和书签。 [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - 最简洁的剪贴板管理器。 ![][FREE]
+* [Clip 4 Breakfast](https://clip4breakfast.app) - 键盘优先的剪贴板历史工具，支持搜索、命名的 Keepers、有序的 Paste Stack 和带边框的截图。 ![][NAT]
 * [ClipMenu](http://www.clipmenu.com) - 一个剪贴板操作的管理器。[![][OSS]](https://github.com/naotaka/ClipMenu) ![][FREE]
 * [Clippy](https://github.com/yarasaa/Clippy) - 智能剪贴板管理器，支持内容感知预览、AI 转换、内置截图编辑器和文件格式转换器。 [![][OSS]](https://github.com/yarasaa/Clippy) ![][FREE]
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - 免费的剪贴板历史管理工具，支持搜索、固定，并用 ⌘⇧V 恢复文本、链接、图片和文件，数据仅存储在本地。 [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]
