@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:11:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:37:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Thrum</title>
+      <link>https://nazaroff.studio/thrum</link>
+      <guid isPermaLink="false">5f34f70731c89c1673d2db036d22749040048e65:Thrum</guid>
+      <pubDate>Thu, 10 Dec 2026 06:37:42 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: Thrum
+Description: Feedback háptico para o trackpad do MacBook: um tique ao rolar, um ressalto ao fazer o gesto de pinça, uma batida quando o deslize entre mesas termina e um toque quando o ponteiro chega à borda da tela.
+Website: https://nazaroff.studio/thrum
+Open Source: https://github.com/aonetimeusername/thrum
+Commit: Add Thrum to Menu Bar Tools (#5719)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Thrum<br/>Description: Feedback háptico para o trackpad do MacBook: um tique ao rolar, um ressalto ao fazer o gesto de pinça, uma batida quando o deslize entre mesas termina e um toque quando o ponteiro chega à borda da tela.<br/>Website: https://nazaroff.studio/thrum<br/>Open Source: https://github.com/aonetimeusername/thrum<br/>Commit: Add Thrum to Menu Bar Tools (#5719)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65]]></content:encoded>
+    </item>
     <item>
       <title>GeeTree</title>
       <link>https://geetree.app/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/DamienDrash/sayglyph
 Commit: Add Sayglyph to Voice-to-Text (#5371)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a</description>
       <content:encoded><![CDATA[Category: Voz para Texto<br/>App: Sayglyph<br/>Description: Ditado gratuito com pressionar para falar em 99 idiomas: Whisper e um LLM local removem hesitações e autocorreções no tom do app em uso, e nada sai do seu Mac; com CLI e servidor MCP.<br/>Open Source: https://github.com/DamienDrash/sayglyph<br/>Commit: Add Sayglyph to Voice-to-Text (#5371)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8f1b2e4d8b19e8099fc3180cfe2f03a3379fec9a]]></content:encoded>
-    </item>
-    <item>
-      <title>Tarn</title>
-      <link>https://tarnbrowser.com/</link>
-      <guid isPermaLink="false">09f48988f5fcd30c77c805e13fbdd65ce7c72fce:Tarn</guid>
-      <pubDate>Wed, 02 Dec 2026 16:59:24 GMT</pubDate>
-      <category>Navegadores</category>
-      <description>Category: Navegadores
-App: Tarn
-Description: Navegador de código aberto com abas verticais, espaços baseados em perfis, Split View e bloqueio de anúncios e rastreadores integrado, usando o WebKit do sistema, com Chromium opcional por aba.
-Website: https://tarnbrowser.com/
-Open Source: https://github.com/Quavon-dev/tarn-browser
-Commit: Add Tarn to Browsers (#5370)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce</description>
-      <content:encoded><![CDATA[Category: Navegadores<br/>App: Tarn<br/>Description: Navegador de código aberto com abas verticais, espaços baseados em perfis, Split View e bloqueio de anúncios e rastreadores integrado, usando o WebKit do sistema, com Chromium opcional por aba.<br/>Website: https://tarnbrowser.com/<br/>Open Source: https://github.com/Quavon-dev/tarn-browser<br/>Commit: Add Tarn to Browsers (#5370)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce]]></content:encoded>
     </item>
   </channel>
 </rss>
