@@ -1169,6 +1169,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Audio Hijack](https://www.rogueamoeba.com/audiohijack/) - Record any application's audio, including VoIP calls from Skype, web streams from Safari, and much more.
 * [AudioAnchor](https://github.com/wata/AudioAnchor) - Menu bar app that keeps your sound output on the device you choose, like your AirPods, and switches it back when macOS moves it. [![][OSS]](https://github.com/wata/AudioAnchor) ![][FREE] ![][NAT]
 * [AudioSync](https://github.com/yassersutojoyo/audiosync) - Play your Mac's audio on AirPlay, Google Cast and local speakers at once, in sync. [![][OSS]](https://github.com/yassersutojoyo/audiosync) ![][FREE]
+* [Azzurro](https://azzurro.blue/) - Open-source desktop controller for BluOS audio players (Bluesound, NAD, and PSB). [![][OSS]](https://github.com/jzbz/azzurro) ![][FREE]
 * [BeMyEars](https://www.bemyears.cn/) - Live captioning tool with on-device transcription and multilingual support. ![][FREE]
 * [BitSpring](https://bitspring.app/) - Open-source bit-perfect music player with native DSD, per-track sample rates up to 768 kHz and AutoEQ headphone EQ. [![][OSS]](https://github.com/crash2bash/bitspring) ![][FREE]
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - Freemium, open-source virtual output/input audio driver for recording/routing internal audio. [![][OSS]](https://github.com/ExistentialAudio/BlackHole) [![][FREE]](https://github.com/ExistentialAudio/BlackHole)
@@ -1221,6 +1222,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [NotchMuse](https://notchmuse.com/) - Open-source synced lyrics for Spotify, Apple Music, NetEase Cloud Music, QQ Music and Soda Music in the menu bar, beside the notch, or above the Dock. [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
 * [Nuclear](https://nuclearplayer.com/) -  Streaming music player that finds free music for you. [![][OSS]](https://github.com/nukeop/nuclear) ![][FREE]
 * [OpenSpatial](https://github.com/dortanes/openspatial) - Open-source spatial audio for any headphones, playing every app as 7.1 surround with head tracking. [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
+* [Patina](https://patina.video/) - Media player powered by mpv with built-in Jellyfin and YouTube clients. [![][OSS]](https://github.com/jzbz/patina) ![][FREE]
 * [Perian](https://perian.org/#download) - (**No longer under active development**) ~~Let QuickTime play all the common formats of free plug-ins~~. [![][OSS]](https://github.com/MaddTheSane/perian)
 * [MusicBrainz Picard](https://picard.musicbrainz.org/) -  Cross-platform music tagger written in Python. [![][OSS]](https://github.com/metabrainz/picard) ![][FREE]
 * [MyMedia](https://github.com/photangralenphie/MyMedia) - Display and watch your local movie and TV show library. [![][OSS]](https://github.com/photangralenphie/MyMedia) ![][FREE]
@@ -1483,6 +1485,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Cryptomator](https://cryptomator.org/) -  Multi-platform transparent client-side encryption of your files in the cloud. [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - Open-source file encryption tool. [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [rPGP](https://rpgp.app/) - OpenPGP certificate and key manager built on Sequoia PGP with smartcard support. [![][OSS]](https://github.com/jzbz/rpgp) ![][FREE]
 
 ## Security Tools
 
