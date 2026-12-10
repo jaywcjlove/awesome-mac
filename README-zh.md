@@ -1872,6 +1872,7 @@ Awesome Mac
 * [Ferrocast](https://ferrocast.app) - 用 Rust 编写的快速键盘启动器，内置剪贴板历史、文本片段、窗口管理和 275 种本地文件转换。 [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
+* [Work Address TimeTracker](https://address.work/en/download/) - 在菜单栏记录客户项目工时，并分享分别显示人工工时与编程代理活动的报告。 ![][FREE]
 
 ### 清理卸载
 
