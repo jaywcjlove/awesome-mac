@@ -936,6 +936,7 @@ Awesome Mac
 * [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) - 将一整个文件夹的口播素材自动粗剪成 Final Cut Pro 项目，在本机用 Whisper 转写，并由本地或云端 AI 模型选择剪辑点。 [![][OSS]](https://github.com/Bouliw/fcpxml-roughcut) ![][FREE]
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - 将视频拼成分镜图，支持智能选帧、手动微调和本地 PNG/JPG 导出。 [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
 * [Subele](https://github.com/carlostapiacl/subele) - 菜单栏应用，无需安装驱动即可将系统音量提升到 100% 以上，基于 macOS 14.2 的 process tap API，并用限幅器避免削波。 [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
+* [Superframes](https://www.superframes.io/) - AI 视频编辑器，带多轨时间线、字幕、屏幕录制，并可将长视频剪成短视频。用一句话描述需求，它就会完成剪辑。 [![][APP]](https://apps.apple.com/us/app/superframes-ai-video-editor/id6784451245)
 * [VoiceInk](https://github.com/Beingpax/VoiceInk) - 实时语音转文字工具。 [![][OSS]](https://github.com/Beingpax/VoiceInk)
 * [Voltip](https://voltip.firlab.app/zh/) - 开源的按住说话语音输入工具，支持本地或云端识别和 AI 润色，也可以把配对的 Android 手机当作麦克风。 [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
 * [VoxFlow](https://github.com/xingbofeng/VoxFlow) - 开源语音输入工作台，支持本地与云端 ASR、OCR、历史记录和编码助手流程。 [![][OSS]](https://github.com/xingbofeng/VoxFlow) ![][FREE]

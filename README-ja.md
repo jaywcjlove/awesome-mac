@@ -1254,6 +1254,7 @@ Awesome Mac
 * [Stremio](https://www.stremio.com/) - 映画、テレビ、ライブ配信、各種ストリーミングソースをまとめて扱うメディアセンター。 ![][FREE]
 * [Stringed 2](http://stringed.buenosapps.com/) - ユーザーがお気に入りの曲の演奏を学ぶのを助けるために設計された音楽練習ソフトウェア。
 * [Subele](https://github.com/carlostapiacl/subele) - ドライバ不要でシステム音量を100%以上に上げるメニューバーアプリ。macOS 14.2 の process tap API を使い、リミッターでクリッピングを防ぐ。 [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
+* [Superframes](https://www.superframes.io/) - マルチトラックのタイムライン、字幕、画面収録を備えた AI 動画エディター。長い動画をショート動画に切り出すこともできます。指示を書くだけで編集します。 [![][APP]](https://apps.apple.com/us/app/superframes-ai-video-editor/id6784451245)
 * [Synfig Studio](http://synfig.org) - 無料のオープンソース2Dアニメーションソフトウェア。 [![][OSS]](https://github.com/synfig/synfig) ![][FREE]
 * [TetherCam](https://tethercam.app/) - iPhoneをUSB接続でMacの映像専用カメラとして使うか、OBSプラグインで映像とiPhoneのマイク音声を受信するツール。 [![][OSS]](https://github.com/Kanevry/tethercam) ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - 音声変換とタグ編集に対応した音楽ライブラリ管理ツール。 [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)

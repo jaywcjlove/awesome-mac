@@ -1179,6 +1179,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Stremio](https://www.stremio.com/) - Central de mídia para filmes, séries, canais ao vivo e fontes de streaming. ![][FREE]
 * [Stringed 2](https://apps.apple.com/us/app/stringed-2/id698710517) - Software para prática musical criado para ajudar a aprender a tocar suas músicas favoritas.
 * [Subele](https://github.com/carlostapiacl/subele) - App na barra de menus que aumenta o volume do sistema acima de 100% sem driver, usando a API de process tap do macOS 14.2 e um limitador que evita clipping. [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
+* [Superframes](https://www.superframes.io/) - Editor de vídeo com IA, com linha do tempo multipista, legendas, gravador de tela e um Clipper que transforma vídeos longos em Shorts. Descreva o que quer e ele edita o vídeo. [![][APP]](https://apps.apple.com/us/app/superframes-ai-video-editor/id6784451245)
 * [Synfig Studio](https://synfig.org) - Synfig Studio é um software de animação 2D gratuito e de código aberto. [![][OSS]](https://github.com/synfig/synfig) ![][FREE]
 * [TetherCam](https://tethercam.app/) - Use um iPhone como câmera USB no Mac, apenas para vídeo, ou use o plugin do OBS para vídeo e o áudio do microfone do celular. [![][OSS]](https://github.com/Kanevry/tethercam) ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - Gerenciador de biblioteca musical com conversão de áudio e edição de tags. [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
