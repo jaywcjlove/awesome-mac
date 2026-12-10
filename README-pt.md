@@ -1777,6 +1777,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [CalmMouse](https://calmmouse.malikzhang.com/) - Impede que o Magic Mouse role a página toda vez que você clicar. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [Cerebro](https://cerebroapp.com/) - Potencializador de produtividade de código aberto com um cérebro. [![][OSS]](https://github.com/cerebroapp/cerebro) ![][FREE]
 * [Choosy](https://www.choosyosx.com) - Interface, API de URL e conjunto de extensão para navegador para gerenciar regras de onde e como abrir links.
+* [Clickless](https://github.com/smresponsibilities/clickless) - Controle do ponteiro pelo teclado com grades de alvos na tela e movimento no estilo Vim (suporte experimental ao macOS). [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
 * [CurrentKey](https://currentkey.com) - Adicione nomes e ícones personalizados aos Spaces e acompanhe o tempo de uso dos apps. [![][APP]](https://apps.apple.com/us/app/currentkey/id1456226992?mt=12)
 * [CursorSense](https://www.plentycom.jp/en/cursorsense/index.html) - Driver de mouse e trackpad que permite ajustar a curva de aceleração e muito mais.
 * [Day Progress](https://sindresorhus.com/day-progress) - Tempo restante do dia na sua barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450280202?platform=mac)
