@@ -860,6 +860,7 @@ Awesome Mac
 * [o8](https://o8.run) - 코딩 에이전트의 작업을 리뷰하고, 통과할 때까지 되돌려 보낸 뒤 병합하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/o8-run/o8)
 * [Rakazo](https://rakazo.com) - 에이전트마다 전용 컴퓨터, 메모리, 예약 작업을 갖춘 셀프호스팅 AI 에이전트용 오픈 소스 앱. [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
 * [Rapid-MLX](https://rapidmlx.com/) - Apple Silicon용 오픈 소스 로컬 LLM 서버 및 Mac 앱으로, OpenAI와 Anthropic 호환 API를 제공합니다. [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
+* [Raven](https://github.com/EverMind-AI/Raven) - Claude Code, Codex 등 다른 AI 에이전트를 관리하고 조율하며 작업의 각 단계를 가장 알맞은 에이전트에 맡기는 오픈 소스 에이전트. [![Open-Source Software][OSS Icon]](https://github.com/EverMind-AI/Raven) ![Freeware][Freeware Icon]
 * [RecurseChat](https://recurse.chat) - 사용자화 가능한 로컬 우선 AI 채팅 앱.
 * [Relay](https://github.com/ahmetcankacar54/relay) - Claude 앱을 여러 계정 간에 전환하고, 모든 계정에서 Claude Code 기록을 유지하며, 각 계정의 5시간·주간 한도를 표시. [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
 * [Rota](https://github.com/psardana/rota) - Claude Code, Codex 같은 코딩 에이전트에게 Mac의 CPU, 메모리, GPU를 언제 써도 되는지 알려 주고, 사용자가 비워 둔 시간을 피해 작업을 옮겨 주는 메뉴 막대 앱이 포함된 오픈 소스 게이트키퍼. [![][OSS]](https://github.com/psardana/rota) ![][FREE] ![][NAT]
