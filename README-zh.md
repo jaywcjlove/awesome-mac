@@ -1368,6 +1368,7 @@ Awesome Mac
 * [Safari](http://www.apple.com/cn/safari/) - Mac 预装自带浏览器。![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)
 * [Stedding](https://stedding.dev/) - 基于 Chromium 的开源 Arc 风格浏览器，支持 Spaces、垂直标签页、置顶文件夹、命令栏和 Arc 导入。[![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 理解上下文、支持网页对话与任务自动化的 AI 原生浏览器。![][FREE]
+* [TabGecko](https://tabgecko.com/) - 支持 Chromium 和 Firefox 双内核的反检测浏览器，提供独立配置文件、指纹与代理隔离、RPA 工作流及 364 个 MCP 工具，提供免费版和付费方案。
 * [Tarn](https://tarnbrowser.com/) - 开源浏览器，提供垂直标签页、基于配置文件的空间、分屏视图以及内置广告和跟踪器拦截，使用系统 WebKit，可按标签页选用 Chromium。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium/) - ungoogled-chromium 移除了 Google 专有组件加强了隐私控制使其更加透明 [![][OSS]](https://github.com/ungoogled-software/ungoogled-chromium/) ![][FREE]
 * [Vivaldi](https://vivaldi.com/) - Opera 开发商出品新的浏览器。![][FREE]
