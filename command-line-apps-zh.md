@@ -142,6 +142,7 @@
 
 ## 开发者工具
 
+* [12happy](https://github.com/12happyhq/12happy-cli) - 开源命令行工具，同时从三个地点检查一个 URL，并显示每个地点的 HTTP 状态码、响应时间和 SSL 证书剩余天数。 [![][OSS]](https://github.com/12happyhq/12happy-cli) ![][FREE]
 * [agentsync](https://github.com/x0c/agentsync) - 从单一本地配置源一键同步 Claude Code、Cursor、Codex 等 20+ 编程 Agent 的规则、Skills 与 MCP 配置。 [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - 手动或在接近用量上限时自动切换 Claude Code 和 Codex CLI 账号，并查看每个账号的 5 小时和每周用量。 [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - 用命名配置切换 Claude Code、Codex、Gemini 和 Antigravity CLI 账号，并可按仓库限定所用账号。 [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]

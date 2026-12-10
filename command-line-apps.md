@@ -140,6 +140,7 @@ A curated list of useful command line apps
 
 ## Developer
 
+* [12happy](https://github.com/12happyhq/12happy-cli) - Open-source CLI that checks a URL from three locations at once and prints each one's HTTP status, response time and SSL days left. [![][OSS]](https://github.com/12happyhq/12happy-cli) ![][FREE]
 * [agentsync](https://github.com/x0c/agentsync) - Sync Claude Code, Cursor, and Codex rules, skills, and MCP configs from one local source of truth. [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Switch Claude Code and Codex CLI accounts by hand or automatically near a limit, and see each account's 5-hour and weekly usage. [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - Switch Claude Code, Codex, Gemini and Antigravity CLI accounts with named profiles and per-repository account guards. [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]

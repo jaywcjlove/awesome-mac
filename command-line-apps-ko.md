@@ -142,6 +142,7 @@
 
 ## 개발자 도구
 
+* [12happy](https://github.com/12happyhq/12happy-cli) - 세 곳의 위치에서 동시에 URL을 확인하고 위치별 HTTP 상태, 응답 시간, SSL 인증서 남은 일수를 표시하는 오픈 소스 CLI. [![][OSS]](https://github.com/12happyhq/12happy-cli) ![][FREE]
 * [agentsync](https://github.com/x0c/agentsync) - 하나의 로컬 소스에서 Claude Code, Cursor, Codex 등의 규칙, Skills, MCP 설정을 동기화. [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Claude Code와 Codex CLI 계정을 수동으로 또는 한도에 가까워지면 자동으로 전환하고 각 계정의 5시간 및 주간 사용량을 표시. [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - 이름이 지정된 프로필로 Claude Code, Codex, Gemini, Antigravity CLI 계정을 전환하고 저장소별로 사용할 계정을 고정. [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
