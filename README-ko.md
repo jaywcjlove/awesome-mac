@@ -1129,6 +1129,7 @@ Awesome Mac
 * [EnviousWispr](https://enviouswispr.com/) - 음성을 다듬어진 텍스트로 빠르게 바꿔 바로 붙여넣을 수 있는 온디바이스 AI 받아쓰기 도구. ![][FREE]
 * [FnKey](https://github.com/evoleinik/fnkey) - 누르고 말한 뒤 놓으면 전사 텍스트를 바로 붙여넣는 음성 입력 도구. [![][OSS]](https://github.com/evoleinik/fnkey) ![][FREE]
 * [Google AI Edge Eloquent](https://developers.google.com/edge/eloquent) - Google의 무료 온디바이스 AI 받아쓰기·음성 편집 도구로, 어떤 앱에서나 사용할 수 있으며 현재는 영어만 지원합니다. ![][FREE]
+* [Halopen](https://halopen.com) - 누르고 있는 동안 녹음하는 메뉴 바 받아쓰기 도구. 말한 내용을 어떤 앱이든 커서 위치에 입력하며, 기기 내에서 처리하는 프라이버시 모드를 제공.
 * [inlaut](https://inlaut.de) - 독일어와 영어를 지원하는 완전 로컬 푸시투토크 받아쓰기 도구로, 기기에서 Parakeet 모델을 실행해 커서 위치에 입력합니다. [![][OSS]](https://github.com/tobymarks/inlaut) ![][FREE]
 * [iRemote](https://github.com/jono-shaw/iRemote) - 1세대 Apple TV Siri Remote를 푸시투토크 받아쓰기 마이크와 트랙패드로 바꿔 주는 오픈 소스 메뉴 막대 앱. 받아쓰기는 whisper.cpp로 기기에서 처리합니다. [![][OSS]](https://github.com/jono-shaw/iRemote) ![][FREE] ![][NAT]
 * [Larynx](https://larynx.cc) - 생각나는 대로 말하면 Larynx가 받아 적습니다. 무료이며 완전 오프라인인 푸시투토크 받아쓰기 도구로, 키를 놓은 뒤 약 0.2초 만에 커서 위치에 깔끔한 텍스트를 입력하고, "음", "어"와 고쳐 말한 부분을 지우며, 사용자의 수정에서 단어를 학습하고, 받아쓰기를 잃어버리지 않습니다. CLI와 MCP 서버도 제공합니다. [![][OSS]](https://github.com/StopBanning/larynx) ![][FREE]
