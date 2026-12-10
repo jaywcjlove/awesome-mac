@@ -978,6 +978,7 @@ Awesome Mac
 * [EnviousWispr](https://enviouswispr.com/) - 本地 AI 语音转文本工具，可将语音快速整理成可直接粘贴的文本。 ![][FREE]
 * [Carol](https://github.com/AnaghSharma/Carol) - 为 macOS 提供最小化和美丽的歌词应用程序。[![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
 * [Cog](http://cogx.org/) - 一个免费的开源音频播放器。[![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/cog-kode54/id1630499622?platform=mac)
+* [Crisp Video](https://crispvideo.app/) - 离线修复视频并放大到 4K，带时间线编辑器。
 * [CutVoke](https://github.com/frankShan001/CutVoke) - 开源、本地优先的视频剪辑软件，内置 MCP 服务器，AI 智能体和你编辑同一条多轨时间线。[![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - 免费、跨平台视频编辑、颜色分级、视频效果和音频编辑软件。
 * [Fader](https://github.com/pantafive/fader) - 菜单栏音量混音器，支持应用级音量、一键切换输出设备和蓝牙耳机控制。[![][OSS]](https://github.com/pantafive/fader) ![][FREE]
