@@ -1567,6 +1567,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CleanClip](https://cleanclip.cc) - The cleanest Clipboard Manager on macOS, ever! ![][FREE]
 * [Clipbara](https://github.com/mobrava/Clipbara) - Free Paste-like clipboard manager with pinboards, Quick Look previews, and one-click copying. [![][OSS]](https://github.com/mobrava/Clipbara) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/clipbara/id6803537696?platform=mac)
 * [Clipboard](https://getclipboard.app/) - Easy-to-use terminal clipboard manager for all platforms. [![][OSS]](https://github.com/Slackadays/Clipboard) ![][FREE]
+* [ClipBolt](https://tryclipbolt.com) - Native clipboard manager with searchable history for text, images, and files, plus collections for items you want to reuse (macOS 26+ on Apple silicon). ![][NAT]
 * [ClipMenu](https://www.clipmenu.com) - Clipboard manager for Mac OS X. [![][OSS]](https://github.com/naotaka/ClipMenu) ![][FREE]
 * [Clippy](https://github.com/yarasaa/Clippy) - Smart clipboard manager with content-aware previews, AI transformations, a built-in screenshot editor, and file converter. [![][OSS]](https://github.com/yarasaa/Clippy) ![][FREE]
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - Free clipboard history manager with search, pins and ⌘⇧V restore for text, links, images and files, stored locally. [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]

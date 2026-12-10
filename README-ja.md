@@ -1552,6 +1552,7 @@ Awesome Mac
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - 画像OCRとブックマークに対応した軽量なネイティブクリップボードマネージャー。 [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - macOS史上最もクリーンなクリップボードマネージャー！ ![][FREE]
 * [Clipboard](https://getclipboard.app/) - すべてのプラットフォーム対応の使いやすいターミナルクリップボードマネージャー。 [![][OSS]](https://github.com/Slackadays/Clipboard) ![][FREE]
+* [ClipBolt](https://tryclipbolt.com) - テキスト、画像、ファイルの履歴を検索でき、再利用したい項目をコレクションにまとめられるネイティブのクリップボードマネージャー（macOS 26以降、Appleシリコン）。 ![][NAT]
 * [ClipMenu](http://www.clipmenu.com) - Mac OS X用クリップボードマネージャー。 [![][OSS]](https://github.com/naotaka/ClipMenu) ![][FREE]
 * [Clippy](https://github.com/yarasaa/Clippy) - コンテンツ認識プレビュー、AI変換、内蔵スクリーンショットエディター、ファイルコンバーターを備えたスマートなクリップボードマネージャー。 [![][OSS]](https://github.com/yarasaa/Clippy) ![][FREE]
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - 検索、ピン留め、⌘⇧V での復元に対応した無料のクリップボード履歴ツール。テキスト、リンク、画像、ファイルをローカルに保存。 [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]
