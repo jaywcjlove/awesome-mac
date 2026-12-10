@@ -3,6 +3,15 @@
   <br>
   <br>
 
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - 完全由 GPU 渲染的专业 Git 客户端。</a><br/>
+  <a href="https://geetree.app">专为超大型代码仓库打造：数百万条提交记录一秒打开，搜索即时响应，并提供 JetBrains 级别的差异对比与合并功能。免费使用。</a>
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>

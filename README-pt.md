@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - O cliente Git profissional, renderizado inteiramente na GPU.</a><br/>
+  <a href="https://geetree.app">Feito para repositórios enormes: abra milhões de commits em um segundo, pesquise instantaneamente e conte com comparação de diferenças e mesclagem no nível do JetBrains. Grátis.</a>
+  <br/><br/>
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
