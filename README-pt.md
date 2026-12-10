@@ -657,6 +657,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Bancos de dados
 
+* [1bench](https://1bench.dev) - Cliente desktop para Postgres, Redis, ClickHouse, MongoDB e cerca de duas dezenas de outros bancos de dados.
 * [Apache Directory Studio](https://directory.apache.org/studio/) - Cliente LDAP e navegador para Active Directory. [![][OSS]](https://directory.apache.org/sources.html) ![][FREE]
 * [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - Um gerenciador de desktop para Redis mais rápido, melhor e mais estável.[![][OSS]](https://directory.apache.org/sources.html)![][FREE]
 * [Base 2](https://menial.co.uk/base/) - Aplicativo para criar, projetar, editar e navegar em arquivos de banco de dados SQLite 3.
