@@ -2242,6 +2242,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [AnyDesk](https://anydesk.com) - Provides remote access across multiple machines.
 * [ClawTank](https://github.com/HMAKT99/ClawTank) - Open-source RDP server for connecting to a Mac from standard Remote Desktop clients like Windows App and mstsc. [![][OSS]](https://github.com/HMAKT99/ClawTank) ![][FREE]
+* [DualMac](https://dualmac.app) - Remote desktop client to control a Mac from iPad, iPhone, or Android over macOS Screen Sharing (LAN, Tailscale, or SSH) with no account or relay, plus an optional free Mac menu bar Companion for H.264 streaming, shared clipboard, and file transfer.
 * [Glass](https://glassdesk.dev) - Low-latency remote desktop for Mac and Linux that you view from any browser, with nothing to install on the viewing device. [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - Tiny menu-bar launcher for remote Macs, Tailscale discovery, Screen Sharing, and SSH. [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - Open-source remote desktop and remote support tool with end-to-end encrypted sessions. [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]

@@ -2068,6 +2068,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [AnyDesk](https://anydesk.com) - Oferece acesso remoto em várias máquinas.
 * [ClawTank](https://github.com/HMAKT99/ClawTank) - Servidor RDP de código aberto para conectar a um Mac a partir de clientes de Área de Trabalho Remota padrão, como o Windows App e o mstsc. [![][OSS]](https://github.com/HMAKT99/ClawTank) ![][FREE]
+* [DualMac](https://dualmac.app) - Cliente de área de trabalho remota para controlar um Mac pelo iPad, iPhone ou Android via Compartilhamento de Tela do macOS (LAN, Tailscale ou SSH), sem conta nem servidor de retransmissão, com o app gratuito opcional DualMac Companion para Mac com streaming H.264, área de transferência compartilhada e transferência de arquivos.
 * [Glass](https://glassdesk.dev) - Área de trabalho remota de baixa latência para Mac e Linux, que você acessa de qualquer navegador, sem precisar instalar nada no dispositivo de visualização. [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - Iniciador da barra de menus para Macs remotos, descoberta de Tailscale, Compartilhamento de Tela e SSH. [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - Ferramenta de área de trabalho remota e suporte remoto de código aberto, com sessões criptografadas de ponta a ponta. [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
