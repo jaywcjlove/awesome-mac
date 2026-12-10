@@ -793,6 +793,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Vectornator: Design Software](https://www.vectornator.io/) - O Software de Ilustração Mais Intuitivo e Preciso da Galáxia. [![][APP]](https://apps.apple.com/us/app/vectornator-design-software/id1219074514?platform=mac)
 * [Vectr](https://vectr.com/) - Editor gráfico gratuito usado para criar gráficos vetoriais de forma fácil e intuitiva. ![][FREE]
 * [Nugget](https://github.com/cartesiancs/nugget-app) - Software de edição de vídeo projetado para efeitos de movimento e versatilidade. [![OSS][OSS Icon]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
+* [LiorUI](https://github.com/blue-idea/liorui) - Gerador de UI com IA executado localmente no macOS: descreva uma tela, clique em um elemento para ir ao código e exporte um projeto independente. ![][FREE]
 * [Lunacy](https://icons8.com/lunacy) - Ferramenta de design vetorial com recursos integrados e colaboração em tempo real. ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunacy-graphic-design-editor/id1582493835?platform=mac)
 
 ### Ferramentas de Prototipagem e Mapas Mentais

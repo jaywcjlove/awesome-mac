@@ -566,6 +566,7 @@ Awesome Mac
 * [Tayasui Sketches](http://www.tayasui.com/sketches/) - 专业的绘图软件。
 * [Vectornator: Design Software](https://www.vectornator.io/) - Galaxy中最直观、最精确的插图软件。 [![][APP]](https://apps.apple.com/us/app/vectornator-design-software/id1219074514?platform=mac)
 * [Vectr](https://vectr.com/) - 免费图形编辑器。这是一个简单而强大的 Web 和桌面跨平台工具，把你的设计变成现实。![][FREE]
+* [LiorUI](https://github.com/blue-idea/liorui) - 在 macOS 本地运行的 AI 界面生成器：描述需求即可生成 React / Next.js 界面，点选元素直达源码，产物可导出为独立工程。 ![][FREE]
 * [Lunacy](https://icons8.com/lunacy) - 内置素材并支持实时协作的矢量设计工具。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunacy-graphic-design-editor/id1582493835?platform=mac)
 
 ### 原型流程

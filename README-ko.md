@@ -689,6 +689,7 @@ Awesome Mac
 * [ItsPaint](https://itspaintmac.com/) - 네이티브 페인트 및 스크린샷 마크업. 단계 배지, 픽셀화, 인스턴트 알파. 계정과 텔레메트리 없음. [![][OSS]](https://github.com/joshlin2201/itspaint) ![][FREE]
 * [Krita](https://krita.org/en/) - 컨셉 아티스트와 일러스트레이터를 위한 오픈 소스 페인팅 소프트웨어. [![][OSS]](https://github.com/KDE/krita) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - 이미지 배경을 오프라인으로 일괄 제거하는 도구.
+* [LiorUI](https://github.com/blue-idea/liorui) - macOS에서 로컬로 동작하는 AI UI 생성기. 요구사항으로 React / Next.js 화면을 생성하고, 요소를 클릭하면 소스로 이동하며, 독립 프로젝트로 내보낼 수 있다. ![][FREE]
 * [Lunacy](https://icons8.com/lunacy) - 내장 에셋과 실시간 협업을 지원하는 벡터 디자인 도구. ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunacy-graphic-design-editor/id1582493835?platform=mac)
 * [MakeHuman](http://www.makehumancommunity.org) - 강력하고 무료인 3D 인간 모델러. ![][FREE]
 * [Monodraw](http://monodraw.helftone.com) - Mac용 강력한 ASCII 아트 편집기. [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
