@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:33:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:11:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>GeeTree</title>
+      <link>https://geetree.app/</link>
+      <guid isPermaLink="false">318eb5adf06b7a201507d6807519487cf21ddfe1:GeeTree</guid>
+      <pubDate>Thu, 10 Dec 2026 02:11:57 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Controle de Versão</category>
+      <description>Category: Ferramentas para Desenvolvedores / Controle de Versão
+App: GeeTree
+Description: Cliente Git profissional para repositórios muito grandes, escrito em Rust e renderizado na GPU.
+Website: https://geetree.app/
+Commit: Add GeeTree (#3912)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: GeeTree<br/>Description: Cliente Git profissional para repositórios muito grandes, escrito em Rust e renderizado na GPU.<br/>Website: https://geetree.app/<br/>Commit: Add GeeTree (#3912)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1]]></content:encoded>
+    </item>
     <item>
       <title>DetectRadarBar</title>
       <link>https://detectradar.com/en/macos/</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/Quavon-dev/tarn-browser
 Commit: Add Tarn to Browsers (#5370)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce</description>
       <content:encoded><![CDATA[Category: Navegadores<br/>App: Tarn<br/>Description: Navegador de código aberto com abas verticais, espaços baseados em perfis, Split View e bloqueio de anúncios e rastreadores integrado, usando o WebKit do sistema, com Chromium opcional por aba.<br/>Website: https://tarnbrowser.com/<br/>Open Source: https://github.com/Quavon-dev/tarn-browser<br/>Commit: Add Tarn to Browsers (#5370)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09f48988f5fcd30c77c805e13fbdd65ce7c72fce]]></content:encoded>
-    </item>
-    <item>
-      <title>OneBrain Rooms</title>
-      <link>https://github.com/0xTaoZ/onebrain-rooms</link>
-      <guid isPermaLink="false">d1e3018f199b37a3a74c6033a15131d2f1003691:OneBrain Rooms</guid>
-      <pubDate>Wed, 02 Dec 2026 16:21:55 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / IDEs</category>
-      <description>Category: Ferramentas para Desenvolvedores / IDEs
-App: OneBrain Rooms
-Description: Espaço de trabalho local-first e de código aberto para agentes de programação (Claude Code, Codex, Gemini) com revisão cruzada entre modelos, memória compartilhada em Markdown versionada em git e leitura incremental por agente nas assinaturas CLI existentes.
-Open Source: https://github.com/0xTaoZ/onebrain-rooms
-Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / IDEs<br/>App: OneBrain Rooms<br/>Description: Espaço de trabalho local-first e de código aberto para agentes de programação (Claude Code, Codex, Gemini) com revisão cruzada entre modelos, memória compartilhada em Markdown versionada em git e leitura incremental por agente nas assinaturas CLI existentes.<br/>Open Source: https://github.com/0xTaoZ/onebrain-rooms<br/>Commit: Add OneBrain Rooms to Developer Tools / IDEs (#5369)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d1e3018f199b37a3a74c6033a15131d2f1003691]]></content:encoded>
     </item>
   </channel>
 </rss>
