@@ -1077,6 +1077,7 @@ Awesome Mac
 * [Stelix](https://getstelix.com) - Mac 实时音轨分离：将任意应用正在播放的音频实时分离为人声、鼓、贝斯和其他，可调节每个声部的音量或单独收听，全部在本机运行。 [![][OSS]](https://github.com/stelix-app/stelix) ![][FREE]
 * [Stenografista](https://github.com/pantafive/stenografista) - 通话录音工具，在设备上对任意应用中的通话进行转写、区分说话人并生成摘要，支持全文搜索，并提供供 AI 智能体使用的本地 MCP 服务器。 [![][OSS]](https://github.com/pantafive/stenografista) ![][FREE]
 * [SystemEQ for Mac](https://denzam.github.io/SystemEQ-for-Mac/) - 免费开源的全局参数均衡器，支持 AutoEQ 预设、听力校准和实时可视化。 [![][OSS]](https://github.com/denzam/SystemEQ-for-Mac) ![][FREE]
+* [Timbre](https://nazaroff.studio/timbre) - 菜单栏应用，对 Mac 播放的所有声音分别针对内置扬声器、耳机和外接音箱进行调校。 [![][OSS]](https://github.com/aonetimeusername/timbre) ![][FREE] ![][NAT]
 * [Tingo](https://github.com/tancheng33/tingo) - 开源的本地会议纪要工具，能录下任意线上会议，在设备上转写并区分说话人，再用你选的大模型生成每条都能点回原话的纪要。 [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
 * [Utter](https://github.com/h3x-levi/Utter) - 基于 whisper.cpp 与 Metal 的完全本地语音听写与会议转录工具。 [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]
 * [Vauta](https://vauta.vercel.app/) - 开源的会议记录应用，在设备上转写任意通话并区分说话人，再用 Apple Intelligence 或你自己的本地模型服务器生成带引用的会议纪要。 [![][OSS]](https://github.com/MaquinaTech/Vauta) ![][FREE]
