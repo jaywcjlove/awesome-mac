@@ -142,6 +142,7 @@ Awesome Command Line Apps
 
 ## 開発者向け
 
+* [12happy](https://github.com/12happyhq/12happy-cli) - 3 つの拠点から同時に URL をチェックし、拠点ごとの HTTP ステータス、応答時間、SSL 証明書の残り日数を表示するオープンソース CLI。 [![][OSS]](https://github.com/12happyhq/12happy-cli) ![][FREE]
 * [agentsync](https://github.com/x0c/agentsync) - 単一のローカル設定ソースから Claude Code、Cursor、Codex などのルール・Skills・MCP 設定を同期。 [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Claude CodeとCodex CLIのアカウントを手動で、または上限が近づいたときに自動で切り替え、各アカウントの5時間と週ごとの使用量を表示。 [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - 名前付きプロファイルでClaude Code、Codex、Gemini、Antigravity CLIのアカウントを切り替え、リポジトリごとに使うアカウントを固定。 [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
