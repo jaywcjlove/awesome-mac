@@ -1431,6 +1431,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ClashX Guide](https://clashx.tech) - Guias e ferramentas de solução de problemas para o ClashX. ![][FREE]
 * [Cloudflare WARP](https://1.1.1.1/) - Serviço de rede seguro que roteia o tráfego pela Cloudflare. ![][FREE]
 * [DashVPN](https://getdashvpn.com/) - Cliente de proxy com roteamento inteligente e suporte a VLESS, Shadowsocks e assinaturas HTTPS. ![][FREE] [![][APP]](https://apps.apple.com/us/app/dash-vpn-for-outline-vless/id6758860923?platform=mac)
+* [HacBox](https://github.com/hacrubin/HacBox) - Cliente de proxy multiplataforma baseado em sing-box para macOS, Windows e Android, com suporte a VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, importação Clash/Mihomo YAML, roteamento TUN por aplicativo e sincronização WebDAV AES-256. [![][OSS]](https://github.com/hacrubin/HacBox) ![][FREE]
 * [Hiddify](https://github.com/hiddify/hiddify-app) - Cliente de proxy multiplataforma para gerenciar assinaturas e vários protocolos de proxy. [![][OSS]](https://github.com/hiddify/hiddify-app) ![][FREE]
 * [Jumper VPN](https://jumpervpn.com/) - Cliente VPN para Mac e outras plataformas, seguro e rápido.
 * [Lantern](https://getlantern.org) - Aplicativo gratuito que oferece acesso rápido, confiável e seguro à internet aberta. [![][OSS] ![][FREE]](https://github.com/getlantern/lantern)
