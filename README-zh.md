@@ -270,6 +270,7 @@ Awesome Mac
 
 * [AGASTHY](https://github.com/HMAKT99/Agasthy) - 开源应用，将代码仓库、运行时、软件包和 AI 编程代理整合到一张知识图谱中，并提供 Token 用量统计、影响分析和安全的磁盘清理。 [![][OSS]](https://github.com/HMAKT99/Agasthy) ![][FREE]
 * [Agent Monitor](https://github.com/paveler/agent-monitor) - 开源桌面小组件和菜单栏应用，显示哪些 Claude Code 和 Codex 会话正在等你处理，点击即可打开对应会话，并跟踪用量限额。 [![][OSS]](https://github.com/paveler/agent-monitor) ![][FREE] ![][NAT]
+* [Appling](https://appling.app) - 用 Claude Code 和 Codex 构建的应用的启动器，一键启动每个应用，显示其实际端口，并可回到构建它的会话。 ![][NAT]
 * [AXe](https://github.com/cameroncooke/AXe) - 一个通过辅助功能 API 和 HID 自动化与 iOS 模拟器交互的命令行工具。 [![][OSS]](https://github.com/cameroncooke/AXe) ![][FREE]
 * [BetterRename](http://www.publicspace.net/BetterRename/) - 一款强大的批量重命名工具，可以通过搜索功能改名。[![][APP]](https://apps.apple.com/cn/app/better-rename-11/id1501308038?platform=mac)
 * [Beyond Compare](http://www.scootersoftware.com/download.php) - 对比两个文件夹或者文件，并将差异以颜色标示。
