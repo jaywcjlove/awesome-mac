@@ -1858,6 +1858,7 @@ Awesome Mac
 * [Ultra TabSaver](https://github.com/Swift-open-source/UltraTabSaver) - Safari用のオープンソースタブマネージャー。 [![][OSS] ![][FREE]](https://github.com/Swift-open-source/UltraTabSaver)
 * [Upscayl](https://github.com/upscayl/upscayl) - 無料でオープンソースのAI画像アップスケーリングツール。 [![][OSS]](https://github.com/upscayl/upscayl) ![][FREE]
 * [Uptick](https://chengffei.github.io/uptick/) - App Store、Sparkle、Electron の更新フィード、Homebrew から更新を探し、インストール前にダウンロードを検証するオープンソースのアップデーター。 [![][OSS] ![][FREE]](https://github.com/chengffei/uptick)
+* [Velvane](https://github.com/aonetimeusername/velvane) - ライブ壁紙、音楽とファイルのためのノッチアイランド、そしてデスクトップに置ける時計・テキスト・画像。 [![][OSS]](https://github.com/aonetimeusername/velvane) ![][FREE] ![][NAT]
 * [Verticar](https://github.com/sarogreco/Verticar) - Sidecar経由でiPadを縦向きのセカンドディスプレイとして利用できるオープンソースアプリ。 [![][OSS]](https://github.com/sarogreco/Verticar) ![][FREE] ![][NAT]
 * [Vidwall](https://apps.apple.com/app/Vidwall/6747587746?platform=mac) - MP4/MOV動画をシステム壁紙やロック画面のアニメーションとして簡単にインポート。 [![][OSS]](https://github.com/jaywcjlove/vidwall) ![][FREE]
 * [WaifuX](https://jipika.github.io/WaifuX) - 壁紙、動く背景、アニメ動画をまとめて楽しめるオープンソースのACGアプリ。 [![][OSS]](https://github.com/jipika/WaifuX) ![][FREE]
