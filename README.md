@@ -1636,7 +1636,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Ice](https://github.com/jordanbaird/Ice) - Menu bar manager for hiding icons and organizing layouts. [![][OSS]](https://github.com/jordanbaird/Ice) ![][FREE]
 * [ILoveNotch](https://github.com/niyamvora/ILoveNotch) - Turns the MacBook notch into a tray for media, files, calendar, reminders, notes, and timers. [![][OSS]](https://github.com/niyamvora/ILoveNotch) ![][FREE] ![][NAT]
 * [InputBattery](https://github.com/dirkkredinger/InputBattery) - Battery levels of Bluetooth keyboards, mice, headsets and AirPods in the menu bar and a desktop widget, with a warning before they run empty. [![][OSS]](https://github.com/dirkkredinger/InputBattery) ![][FREE] ![][NAT]
-* [Isola](https://github.com/ptdsx8sw6f-ux/Isola) - Source-available app that turns the MacBook notch into a Dynamic Island for now playing, volume and brightness overlays, a file shelf and widgets. ![][FREE] ![][NAT]
+* [Isola](https://github.com/petanikajj/Isola) - Source-available app that turns the MacBook notch into a Dynamic Island for now playing, volume and brightness overlays, a file shelf and widgets. ![][FREE] ![][NAT]
 * [Itsycal](https://www.mowglii.com/itsycal/) - Tiny calendar for your Mac's menu bar. [![][OSS] ![][FREE]](https://github.com/sfsam/itsycal)
 * [Itsyhome](https://itsyhome.app) - Control your HomeKit and Home Assistant smart home from the menu bar. [![][OSS]](https://github.com/nickustinov/itsyhome-macos) [![][APP]](https://apps.apple.com/app/itsyhome/id6758070650?platform=mac)
 * [Itsytv](https://itsytv.app/) - Control your Apple TV from the menu bar. [![][OSS] ![][FREE]](https://github.com/nickustinov/itsytv-macos)

@@ -1621,7 +1621,7 @@ Awesome Mac
 * [Ice](https://github.com/jordanbaird/Ice) - メニューバーアイコンを非表示・整理できる管理ツール。 [![][OSS]](https://github.com/jordanbaird/Ice) ![][FREE]
 * [ILoveNotch](https://github.com/niyamvora/ILoveNotch) - MacBook のノッチを、メディア、ファイル、カレンダー、リマインダー、メモ、タイマーのためのトレイに変えます。 [![][OSS]](https://github.com/niyamvora/ILoveNotch) ![][FREE] ![][NAT]
 * [InputBattery](https://github.com/dirkkredinger/InputBattery) - Bluetoothキーボード、マウス、ヘッドセット、AirPodsのバッテリー残量をメニューバーとデスクトップウィジェットに表示し、電池切れの前に警告するアプリ。 [![][OSS]](https://github.com/dirkkredinger/InputBattery) ![][FREE] ![][NAT]
-* [Isola](https://github.com/ptdsx8sw6f-ux/Isola) - MacBook のノッチを、再生中の曲、音量・明るさの表示、ファイルシェルフ、ウィジェットのための Dynamic Island に変える、ソースコード公開のアプリ。 ![][FREE] ![][NAT]
+* [Isola](https://github.com/petanikajj/Isola) - MacBook のノッチを、再生中の曲、音量・明るさの表示、ファイルシェルフ、ウィジェットのための Dynamic Island に変える、ソースコード公開のアプリ。 ![][FREE] ![][NAT]
 * [Itsycal](https://www.mowglii.com/itsycal/) - Macのメニューバー用の小さなカレンダー。 [![][OSS] ![][FREE]](https://github.com/sfsam/itsycal)
 * [Itsyhome](https://itsyhome.app) - メニューバーからHomeKitおよびHome Assistantスマートホームを操作。 [![][OSS]](https://github.com/nickustinov/itsyhome-macos) [![][APP]](https://apps.apple.com/app/itsyhome/id6758070650?platform=mac)
 * [Itsytv](https://itsytv.app/) - メニューバーからApple TVを操作できるツール。 [![][OSS] ![][FREE]](https://github.com/nickustinov/itsytv-macos)
