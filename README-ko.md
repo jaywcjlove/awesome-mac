@@ -1421,6 +1421,7 @@ Awesome Mac
 * [Usagebar](https://bullfighterstudio.com/usagebar) - Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen, DeepSeek의 사용량 한도와 초기화 시간을 메뉴 바에 표시하는 도구. [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [Vorssaint](https://vorssaint.com) - 앱별 음량, 시스템 모니터링, 창 제어, 클립보드 기록, 절전 방지, 앱 정리를 한곳에 모은 오픈 소스 메뉴 막대 도구 모음. [![][OSS]](https://github.com/vorssaint/vorssaint-utils) ![][FREE] ![][NAT]
 * [Vortex](https://vortex-notch.web.app) - 집중 타이머, 클립보드 기록, 새 빌드를 자동으로 받아 두는 파일 선반, OCR로 화면에서 바로 만드는 할 일, Claude Code가 값을 보지 않고 쓰는 키를 한곳에 모은 MacBook 노치 앱. [![][OSS]](https://github.com/OrtexIsArtem/vortex) ![][FREE] ![][NAT]
+* [VolMix](https://apps.apple.com/app/volmix-per-app-volume/id6806717830) - 메뉴 막대에서 앱별 음량 조절과 음소거를 지원하는 네이티브 macOS 믹서. ![][NAT] [![][APP]](https://apps.apple.com/app/volmix-per-app-volume/id6806717830)
 * [WandelBar](https://github.com/alexiosus/WandelBar) - 블러, 색조, 그림자, 텍스처, 프리셋 및 Space별 설정으로 메뉴 막대 배경을 사용자화합니다. [![][OSS]](https://github.com/alexiosus/WandelBar) ![][FREE] ![][NAT]
 * [WattMate](https://wattmateapp.com) - 어떤 앱과 AI 코딩 에이전트가 MacBook 배터리를 소모하는지 메뉴 막대에서 바로 확인합니다. 실제 와트 수와 앱을 종료하면 되찾는 시간(분)을 보여줍니다. [![][APP]](https://apps.apple.com/app/id6803641012)
 * [Whoprrr](https://whoprrr.app/?from=github) - 창 스냅, 클립보드 기록, 키·마우스 리매핑, 시스템 EQ, 가상 마이크, 디스플레이 제어를 한곳에 모으고 장비가 바뀌면 레시피로 설정을 전환하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/ticodb/whoprrr) ![][NAT]
