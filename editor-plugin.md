@@ -3,6 +3,15 @@
   <br>
   <br>
 
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - The professional Git client, rendered entirely on the GPU.</a><br/>
+  <a href="https://geetree.app">Built for huge repositories: millions of commits open in a second, instant search, JetBrains-grade diff and merge. Free.</a>
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -49,6 +58,7 @@
 
 <p style="display: inline_block">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -172,7 +182,7 @@ Editors Plugin
 ## Vim Plugin
 
 * [WebVim](https://github.com/krampstudio/webvim) - Vim-based distribution targeting JavaScript and Web development
-* [Neovim](https://neovim.io/) - Vim-fork focused on extensibility and agility. [![Open-Source Software][OSS Icon]](https://github.com/neovim/neovim) ![Freeware][Freeware Icon]
+* [Neovim](https://neovim.io/) - Vim-fork focused on extensibility and agility. [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [ivim](https://github.com/kepbod/ivim) - An easy & highly customizable vim configuration.
 * [7th-vim](https://github.com/dofy/7th-vim) - Lightweight & Customizable Vim configuration options.
 
@@ -180,9 +190,9 @@ Editors Plugin
 
 * [TabNine](https://tabnine.com) - Code autocompletion based on deep learning for all major IDEs / Text Editors for a variety of programming languages and syntax extensions (like JSX)
 
-[OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg
-[Freeware Icon]: https://jaywcjlove.github.io/sb/ico/min-free.svg
-[app-store Icon]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg
+[OSS]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software"
+[FREE]: https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware"
+[APP]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software"
 
 <!--idoc:config:
 title: Editors Plugin Sharing Recommendation -
