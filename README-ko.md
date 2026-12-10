@@ -1137,6 +1137,7 @@ Awesome Mac
 * [TypeWhisper](https://www.typewhisper.com) - 전역 단축키를 지원하는 로컬 Whisper 기반 음성 텍스트 변환 도구입니다. [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
 * [Voltip](https://voltip.firlab.app/) - 로컬 또는 클라우드 음성 인식과 AI 다듬기를 지원하고, 페어링한 Android 휴대폰을 마이크로도 쓸 수 있는 오픈 소스 푸시투토크 받아쓰기 도구. [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
 * [VoxFlow](https://github.com/xingbofeng/VoxFlow) - 로컬/클라우드 ASR, OCR, 기록, 코딩 에이전트 워크플로를 지원하는 오픈 소스 음성 입력 워크스페이스. [![][OSS]](https://github.com/xingbofeng/VoxFlow) ![][FREE]
+* [Voxtext Studio](https://www.vision-structure.com/voxtext/en/) - 오디오와 동영상을 타임스탬프와 함께 받아쓰고 원래 장면을 재생해 확인하며, SRT/VTT 자막이나 투명 PNG 자막 이미지로 내보낼 수 있는 앱. [![][APP]](https://apps.apple.com/app/voxtext-studio-transcription/id6797013678?platform=mac)
 * [VoxtMini](https://actnow.dev/voxtmini) - 로컬 모델로 동작하는 음성 입력 앱으로, 어떤 앱에서든 받아쓰기·번역·다시 쓰기를 할 수 있고 영어·중국어·일본어를 지원합니다. [![][OSS]](https://github.com/hehehai/VoxtMini) ![][FREE]
 * [Wavo](https://github.com/vladkens/wavo-app) - Mac을 느려지게 하지 않는 받아쓰기 도구로, Neural Engine에서 실행되고 음성을 클라우드로 보내지 않으며, 말한 내용을 지금 입력 중인 곳 어디에든 입력합니다. [![][OSS]](https://github.com/vladkens/wavo-app) ![][FREE] ![][NAT]
 * [WhisPaste](https://whispaste.de/en/) - macOS, Windows, Linux용 푸시투톡 받아쓰기 도구로, Whisper 또는 Parakeet로 기기에서 전사하고 어떤 앱이든 커서 위치에 텍스트를 붙여 넣습니다. [![][OSS]](https://github.com/whispaste/whispaste) ![][FREE]
