@@ -1044,6 +1044,7 @@ Awesome Mac
 * [OpenSpatial](https://github.com/dortanes/openspatial) - 모든 앱의 소리를 헤드 트래킹이 적용된 7.1 서라운드로 재생하는 헤드폰용 오픈 소스 공간 음향 도구. [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
 * [Petrichor](https://github.com/kushalpandya/Petrichor) - 다양한 포맷, 가사, 재생목록, 큐 관리를 지원하는 오프라인 음악 플레이어. [![][OSS]](https://github.com/kushalpandya/Petrichor) ![][FREE]
 * [PitchTap](https://github.com/gkudva96/pitchtap) - 템포를 바꾸지 않고 모든 앱 오디오의 키를 실시간으로 바꾸는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
+* [Recapino](https://recapino.app/) - Meet, Zoom, Teams, Slack, Webex, WhatsApp에서 통화가 시작되면 자동으로 녹음하고(실행 취소 가능, 봇 없음), 10개 언어를 기기에서 받아쓰며, 사용 중인 AI(Claude Code, Codex 또는 무료 로컬 모델)가 요약을 작성하는 네이티브 통화 녹음 앱. ![][NAT]
 * [Popcorn Time](https://popcorn-time.site/) - 토렌트 영화를 찾아보고 감상할 수 있는 스트리밍 도구. [![][OSS]](https://github.com/popcorn-official/popcorn-desktop) ![][FREE]
 * [Radif](https://www.yuvrajangadsingh.com/radif) - Tauri로 만든 비공식 오픈 소스 YouTube Music 클라이언트로, 동기화된 가사와 비디오 모드를 지원하며 YouTube Music Premium이 필요합니다. [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) - 무대 조명, 레이저, MilkDrop 프리셋으로 Mac에서 재생 중인 음악의 비트에 맞춰 움직이는 페스티벌 라이트 쇼. [![][OSS]](https://github.com/jedbrnth-eng/rave-live) ![][FREE]
