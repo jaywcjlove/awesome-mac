@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:18:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:50:23 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacPad</title>
+      <link>https://github.com/nks-hub/nks-macpad</link>
+      <guid isPermaLink="false">c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5:MacPad</guid>
+      <pubDate>Thu, 10 Dec 2026 13:50:23 GMT</pubDate>
+      <category>읽기 및 쓰기 도구 / 텍스트 편집기</category>
+      <description>Category: 읽기 및 쓰기 도구 / 텍스트 편집기
+App: MacPad
+Description: 초안 복구와 고정 메모를 지원하는 탭 방식 네이티브 텍스트 편집기, 현재는 소스에서 빌드해야 함.
+Open Source: https://github.com/nks-hub/nks-macpad
+Commit: Add MacPad to text editors (#5726)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5</description>
+      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 텍스트 편집기<br/>App: MacPad<br/>Description: 초안 복구와 고정 메모를 지원하는 탭 방식 네이티브 텍스트 편집기, 현재는 소스에서 빌드해야 함.<br/>Open Source: https://github.com/nks-hub/nks-macpad<br/>Commit: Add MacPad to text editors (#5726)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5]]></content:encoded>
+    </item>
     <item>
       <title>YUI</title>
       <link>https://github.com/yw0nam/YUI</link>
@@ -722,20 +736,6 @@ Open Source: https://github.com/TursiThePanda/bamboo-files
 Commit: Add Bamboo Files to Finder Tools (#5533)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/749e489cb329195b84351c0ee7fbdd03269f1355</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: Bamboo Files<br/>Description: SFTP, FTP, S3를 지원하는 듀얼 패널 파일 관리자로, 네트워크 공유는 잠자기 후 자동으로 다시 연결되고 7z와 RAR 압축을 다루며 macFUSE 없이 USB로 Android 휴대폰을 열 수 있음. 개인 및 비상업적 이용은 무료.<br/>Open Source: https://github.com/TursiThePanda/bamboo-files<br/>Commit: Add Bamboo Files to Finder Tools (#5533)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/749e489cb329195b84351c0ee7fbdd03269f1355]]></content:encoded>
-    </item>
-    <item>
-      <title>Blankly</title>
-      <link>https://github.com/Guf-Hub/blankly</link>
-      <guid isPermaLink="false">fc62592bbccf908b3ce94b5b3b6e200d76d9618d:Blankly</guid>
-      <pubDate>Sun, 06 Dec 2026 03:51:10 GMT</pubDate>
-      <category>유틸리티 / 파일 정리 도구</category>
-      <description>Category: 유틸리티 / 파일 정리 도구
-App: Blankly
-Description: 단축키나 우클릭 메뉴로 열려 있는 Finder 폴더에 새 파일이나 폴더를 만들고, 사용자 템플릿도 지원.
-Open Source: https://github.com/Guf-Hub/blankly
-Commit: Add Blankly to Finder Tools (#5517)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc62592bbccf908b3ce94b5b3b6e200d76d9618d</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: Blankly<br/>Description: 단축키나 우클릭 메뉴로 열려 있는 Finder 폴더에 새 파일이나 폴더를 만들고, 사용자 템플릿도 지원.<br/>Open Source: https://github.com/Guf-Hub/blankly<br/>Commit: Add Blankly to Finder Tools (#5517)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc62592bbccf908b3ce94b5b3b6e200d76d9618d]]></content:encoded>
     </item>
   </channel>
 </rss>
