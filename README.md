@@ -2261,6 +2261,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Parsec](https://parsec.app) - Low-latency remote desktop and game streaming tool.
 * [paneshare](https://nexobe.github.io/paneshare/) - Share individual macOS windows between Macs as native windows. [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
 * [RealVNC](https://www.realvnc.com) - The original and best software for remote access across desktop and mobile.
+* [Remio Remote Desktop](https://remio.net) - Remote desktop to control a Mac, Windows PC or Linux computer from a Mac, iPhone, iPad, Android or Apple TV, with a display sized to your screen. ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6759306575?platform=mac)
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - Remote connection manager for multiple protocols. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - Yet another remote desktop software. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [Steam Link](https://apps.apple.com/us/app/steam-link/id1246969117?platform=mac) - The Steam Link app allows you to play your Steam games across all your computers. ![][FREE]

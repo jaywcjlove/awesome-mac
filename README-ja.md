@@ -2231,6 +2231,7 @@ Awesome Mac
 * [Parsec](https://parsec.app) - 低遅延のリモートデスクトップ兼ゲームストリーミングツール。
 * [paneshare](https://nexobe.github.io/paneshare/) - 個々の macOS ウィンドウを、別の Mac 上のネイティブウィンドウとして共有します。 [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
 * [RealVNC](https://www.realvnc.com) - デスクトップとモバイルのリモートアクセスのためのオリジナルかつ最高のソフトウェア。
+* [Remio Remote Desktop](https://remio.net) - 手元の画面に合わせたサイズで、Mac、iPhone、iPad、Android、Apple TVからMac、Windows PC、Linuxコンピューターを操作できるリモートデスクトップ。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6759306575?platform=mac)
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 複数プロトコルの接続をまとめて管理できるリモート接続クライアント。 ![][FREE]
 * [RustDesk](https://rustdesk.com/) - もう一つのリモートデスクトップソフトウェア。 [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [Steam Link](https://apps.apple.com/us/app/steam-link/id1246969117?platform=mac) - Steam Linkアプリを使えば、すべてのコンピューターでSteamゲームをプレイ可能。 ![][FREE]
