@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:55:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:18:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>YUI</title>
+      <link>https://github.com/yw0nam/YUI</link>
+      <guid isPermaLink="false">e1dc06018a7337f1fb70ac18f03cc3527ca9a19a:YUI</guid>
+      <pubDate>Thu, 10 Dec 2026 12:18:05 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: YUI
+Description: 桌面应用，VRM 角色住在你的屏幕上，作为你已在运行的 AI 智能体（OpenClaw、Hermes Agent 或任何 OpenAI 兼容模型）的身体，用她自己的声音与你对话。
+Open Source: https://github.com/yw0nam/YUI
+Commit: Add YUI to AI Tools (#5732)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dc06018a7337f1fb70ac18f03cc3527ca9a19a</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: YUI<br/>Description: 桌面应用，VRM 角色住在你的屏幕上，作为你已在运行的 AI 智能体（OpenClaw、Hermes Agent 或任何 OpenAI 兼容模型）的身体，用她自己的声音与你对话。<br/>Open Source: https://github.com/yw0nam/YUI<br/>Commit: Add YUI to AI Tools (#5732)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dc06018a7337f1fb70ac18f03cc3527ca9a19a]]></content:encoded>
+    </item>
     <item>
       <title>Activity Switchboard</title>
       <link>https://github.com/hugocomunica/activity-switchboard</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/Lysandrazyq/tokenfield
 Commit: Add Tokenfield to Developer Utilities (#5538)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: Tokenfield<br/>Description: 开源原生菜单栏工具，本地监控 Claude Code、Codex、Gemini CLI、Cursor 和 Antigravity 的实时进度与 5h/7d 额度，并支持本地生成 GitHub 主页 Token 统计卡片。<br/>Open Source: https://github.com/Lysandrazyq/tokenfield<br/>Commit: Add Tokenfield to Developer Utilities (#5538)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e]]></content:encoded>
-    </item>
-    <item>
-      <title>PastePlus</title>
-      <link>https://pasteplus.akang.store</link>
-      <guid isPermaLink="false">3e310ed5e92c110422a72b50f7c5243dccde36e0:PastePlus</guid>
-      <pubDate>Sun, 06 Dec 2026 15:17:39 GMT</pubDate>
-      <category>其它实用工具 / 剪贴板工具</category>
-      <description>Category: 其它实用工具 / 剪贴板工具
-App: PastePlus
-Description: 原生 Swift 6 剪贴板历史（晾衣架 / 卡片栏 / 跟随光标）、截图标注与长截图、自动运镜录屏、屏幕钉图与拼图工具，100% 本地存储，双端原生支持 macOS 与 Windows。
-Website: https://pasteplus.akang.store
-Open Source: https://github.com/k7airos/PastePlus
-Commit: Add PastePlus to Clipboard Tools (#5534)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 剪贴板工具<br/>App: PastePlus<br/>Description: 原生 Swift 6 剪贴板历史（晾衣架 / 卡片栏 / 跟随光标）、截图标注与长截图、自动运镜录屏、屏幕钉图与拼图工具，100% 本地存储，双端原生支持 macOS 与 Windows。<br/>Website: https://pasteplus.akang.store<br/>Open Source: https://github.com/k7airos/PastePlus<br/>Commit: Add PastePlus to Clipboard Tools (#5534)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0]]></content:encoded>
     </item>
   </channel>
 </rss>
