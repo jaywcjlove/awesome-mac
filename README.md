@@ -1460,6 +1460,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tlumach](https://github.com/jlab13/tlumach) - Keyboard-first menu bar translator for selected text, with Google, DeepL and on-device Apple engines. [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
 * [Tomoru](https://tomoru.acane.dev) - Live bilingual subtitles for streams, anime, games, and meetings, plus instant screen text translation — works offline on your Mac or in the cloud, with glossaries that keep character names right. [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
 * [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - Open-source menu bar translator that replaces the selected text in any app, in your own writing style, via Claude, ChatGPT or Grok. [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
+* [TranslateHUD](https://translatehud.com/en/) - Native menu bar translator for selected text and screen captures that preserves table grids, deskews tilted text on-device, reads QR codes, and works with BYOK APIs or local Ollama. [![][OSS]](https://github.com/jisi71/TranslateHUD) ![][FREE] ![][NAT]
 * [Translatium](https://translatium.app) - Translation app for words, phrases, and images in 100+ languages. [![][OSS]](https://github.com/webcatalog/translatium-desktop) [![][APP]](https://apps.apple.com/us/app/translatium-translator/id6541750489?platform=mac)
 
 ## Education
