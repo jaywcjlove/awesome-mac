@@ -1871,6 +1871,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Hue Configurator](https://github.com/syky27/hue-configurator) - Set up a Philips Hue home: rooms and zones, scenes, switch and motion sensor programs, firmware updates and bridge backups, over the local network only. [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
 * [Latest](https://github.com/mangerlahn/Latest) - A tiny app that checks if all your apps from any source are up to date. [![][OSS] ![][FREE]](https://github.com/mangerlahn/Latest)
 * [Liftoff](https://github.com/firstfu/Liftoff) - Open-source Launchpad replacement with live window previews, window-title search, and one-click folder organizing. [![][OSS]](https://github.com/firstfu/Liftoff) ![][FREE]
+* [Liftout](https://aretebase.com/mixedbag/liftout) - Turn the sites you use most into Mac apps, each with its own window, icon and logins.
 * [LocalSR](https://herrei.github.io/localsr/) - Open-source app for upscaling, denoising and restoring photos and videos with local AI models. [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
 * [Lucid](https://lucid-wallpaper.vercel.app) - Live 4K wallpapers with moving space, nature and ocean loops on every display, plus Apple Aerials. [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]
 * [Lungo](https://sindresorhus.com/lungo) - Prevent your Mac from going to sleep. [![][APP]](https://apps.apple.com/us/app/lungo/id1263070803?platform=mac)
