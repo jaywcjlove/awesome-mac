@@ -1405,6 +1405,7 @@ Awesome Mac
 * [Tomoru](https://tomoru.acane.dev) - 为直播、生肉番剧、游戏和会议提供实时双语字幕与截屏文字翻译，支持按应用收音、专名词表防听错，可在 Mac 本地完全离线运行或使用云端。 [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
 * [Translate Tab](http://translate-tab.com/) - 菜单栏翻译插件，封装了谷歌翻译，支持自动识别语言。
 * [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - 开源菜单栏翻译工具，借助 Claude、ChatGPT 或 Grok 就地替换任意应用中选中的文本，并可套用你自己的写作风格。 [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
+* [TranslateHUD](https://translatehud.com/) - 原生菜单栏划词与截图翻译工具，支持保留表格行列、本机倾斜校正、浮窗改原文重译与二维码识别，支持免费额度、自带 API 或本地 Ollama。 [![][OSS]](https://github.com/jisi71/TranslateHUD) ![][FREE] ![][NAT]
 * [Translatium](https://translatium.app) - 支持 100 多种语言文字与图片翻译的应用。 [![][OSS]](https://github.com/webcatalog/translatium-desktop) [![][APP]](https://apps.apple.com/us/app/translatium-translator/id6541750489?platform=mac)
 * [辞海词典](http://cidian.dict.cn/mac.html) - 学单词、背单词、辞海词典。![][FREE]
 * [有道翻译](http://cidian.youdao.com/multi.html) - 有道词典桌面版。![][FREE]
