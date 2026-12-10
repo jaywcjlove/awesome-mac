@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:50:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:14:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Plays</title>
+      <link>https://github.com/velocityzen/Plays</link>
+      <guid isPermaLink="false">ba19a2330b037fef1652a00f33578bb2c662eccf:Plays</guid>
+      <pubDate>Thu, 10 Dec 2026 20:14:19 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: Plays
+Description: 开源的视频和音频播放器，可同时并排播放多个文件，每个文件各占一个区块。[![][OSS]](https://github.com/velocityzen/Plays)
+Open Source: https://github.com/velocityzen/Plays
+Commit: Add Plays to Audio and Video Tools (#5768)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Plays<br/>Description: 开源的视频和音频播放器，可同时并排播放多个文件，每个文件各占一个区块。[![][OSS]](https://github.com/velocityzen/Plays)<br/>Open Source: https://github.com/velocityzen/Plays<br/>Commit: Add Plays to Audio and Video Tools (#5768)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf]]></content:encoded>
+    </item>
     <item>
       <title>MacPad</title>
       <link>https://github.com/nks-hub/nks-macpad</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/wrr-studio/OpenBar
 Commit: Add Openbar to Menu Bar Tools (#4316)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Openbar<br/>Description: 在刘海中列出 Claude Code、Codex 等 31 种编程代理的会话，可查看完整命令或差异后批准工具调用、回答问题并发送回复，另附菜单栏工具集。<br/>Website: https://openbar.run<br/>Open Source: https://github.com/wrr-studio/OpenBar<br/>Commit: Add Openbar to Menu Bar Tools (#4316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e]]></content:encoded>
-    </item>
-    <item>
-      <title>Heres</title>
-      <link>https://github.com/trenchrun/heres</link>
-      <guid isPermaLink="false">162767718e2cecfb08d9421962f4170c84fdc70c:Heres</guid>
-      <pubDate>Mon, 07 Dec 2026 03:34:47 GMT</pubDate>
-      <category>开发者工具 / 版本控制 GUI</category>
-      <description>Category: 开发者工具 / 版本控制 GUI
-App: Heres
-Description: 为配合 AI 编程代理工作而设计的轻量 Git 客户端，提供 worktree 概览、代理笔记和差异评审。
-Open Source: https://github.com/trenchrun/heres
-Commit: Add Heres to Version Control (#5546)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: Heres<br/>Description: 为配合 AI 编程代理工作而设计的轻量 Git 客户端，提供 worktree 概览、代理笔记和差异评审。<br/>Open Source: https://github.com/trenchrun/heres<br/>Commit: Add Heres to Version Control (#5546)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c]]></content:encoded>
     </item>
   </channel>
 </rss>

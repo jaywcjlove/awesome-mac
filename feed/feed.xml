@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:50:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:14:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Plays</title>
+      <link>https://github.com/velocityzen/Plays</link>
+      <guid isPermaLink="false">ba19a2330b037fef1652a00f33578bb2c662eccf:Plays</guid>
+      <pubDate>Thu, 10 Dec 2026 20:14:19 GMT</pubDate>
+      <category>Audio and Video Tools</category>
+      <description>Category: Audio and Video Tools
+App: Plays
+Description: Open-source video and audio player that plays many files at once, side by side, each in a block of its own.
+Open Source: https://github.com/velocityzen/Plays
+Commit: Add Plays to Audio and Video Tools (#5768)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf</description>
+      <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: Plays<br/>Description: Open-source video and audio player that plays many files at once, side by side, each in a block of its own.<br/>Open Source: https://github.com/velocityzen/Plays<br/>Commit: Add Plays to Audio and Video Tools (#5768)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf]]></content:encoded>
+    </item>
     <item>
       <title>MacPad</title>
       <link>https://github.com/nks-hub/nks-macpad</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/wrr-studio/OpenBar
 Commit: Add Openbar to Menu Bar Tools (#4316)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Openbar<br/>Description: Lists Claude Code, Codex and 29 more coding agent sessions in the notch, where you allow tool calls with the full command or diff in view, answer questions and send replies. Comes with a menu bar toolkit.<br/>Website: https://openbar.run<br/>Open Source: https://github.com/wrr-studio/OpenBar<br/>Commit: Add Openbar to Menu Bar Tools (#4316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e]]></content:encoded>
-    </item>
-    <item>
-      <title>Heres</title>
-      <link>https://github.com/trenchrun/heres</link>
-      <guid isPermaLink="false">162767718e2cecfb08d9421962f4170c84fdc70c:Heres</guid>
-      <pubDate>Mon, 07 Dec 2026 03:34:47 GMT</pubDate>
-      <category>Developer Tools / Version Control</category>
-      <description>Category: Developer Tools / Version Control
-App: Heres
-Description: Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews.
-Open Source: https://github.com/trenchrun/heres
-Commit: Add Heres to Version Control (#5546)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c</description>
-      <content:encoded><![CDATA[Category: Developer Tools / Version Control<br/>App: Heres<br/>Description: Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews.<br/>Open Source: https://github.com/trenchrun/heres<br/>Commit: Add Heres to Version Control (#5546)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c]]></content:encoded>
     </item>
   </channel>
 </rss>
