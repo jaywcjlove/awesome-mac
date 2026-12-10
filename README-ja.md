@@ -1191,6 +1191,7 @@ Awesome Mac
 * [Kodi](https://kodi.tv/) - 動画、音楽、画像などを扱えるオープンソースのメディアセンター。 [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - アプリ別音量ミキサーとブラウザ・デスクトッププレーヤー対応のユニバーサルメディアキー（F7/F8/F9）コントローラーを備えた軽量メニューバーアプリ。 [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
 * [LMMS](https://lmms.io) - 音楽制作向けのオープンソースDAW。 [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
+* [Loopea](https://useloopea.com) - BPMとキーのプレビューに対応し、DAWへ直接ドラッグできる無料のロイヤリティフリーサンプルブラウザ。 ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - ffmpegを使用した素早くロスレスなビデオ・オーディオトリミングのためのクロスプラットフォームツール。 [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - 単語ごとのグロー演出に対応した同期歌詞プレーヤー。 [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
 * [LyricsX](https://github.com/ddddxxx/LyricsX) - iTunes、Spotify、Vox用の歌詞表示。 [![][OSS]](https://github.com/ddddxxx/LyricsX) ![][FREE]

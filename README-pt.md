@@ -1120,6 +1120,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Kaset](https://github.com/sozercan/kaset) - Cliente nativo do YouTube Music para macOS. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [Kodi](https://kodi.tv/) - Central de mídia de código aberto para vídeos, músicas, imagens e muito mais. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LMMS](https://lmms.io) - Estação de trabalho de áudio digital de código aberto para produção musical. [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
+* [Loopea](https://useloopea.com) - Navegador gratuito de samples livres de royalties, com pré-visualização de BPM e tonalidade e arraste para a DAW. ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - Ferramenta multiplataforma para cortar vídeo e áudio de forma rápida e sem perda, usando ffmpeg. [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - Player de letras sincronizadas com efeitos de brilho palavra por palavra. [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
 * [LyricsX](https://github.com/ddddxxx/LyricsX) - Letras para iTunes, Spotify e Vox. [![][OSS]](https://github.com/ddddxxx/LyricsX) ![][FREE]
