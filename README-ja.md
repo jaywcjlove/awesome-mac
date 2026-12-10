@@ -1101,6 +1101,7 @@ Awesome Mac
 * [Muzzle](https://muzzleapp.com/) - 画面共有中に恥ずかしい通知を非表示にするシンプルなMacアプリ。
 * [Presentify](https://presentify.compzets.com/) - 通話中に画面上に描画したり、カーソルをハイライトしたりできるMacアプリ。 ![][APP]
 * [Rambox](http://rambox.pro/) - 一般的なWebアプリケーションを1つにまとめたメッセージングおよびメールアプリ。 [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
+* [ScreenAct](https://screenact.app/) - Zoom、Teams、Meetで1つのステージを共有し、共有を止めずにショートカットでステージ上のウインドウを切り替えられます。 [![][APP]](https://apps.apple.com/app/id6838643023) ![][NAT]
 * [Signal Desktop](https://signal.org/download/) - 高速、シンプル、セキュア。ポケットに収まるプライバシー。 [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/downloads/mac) - チームコラボレーションとコミュニケーションのための優れたツール。 ![][FREE]
 * [Teams](https://teams.live.com/) - 無料のオンライン会議とビデオ通話

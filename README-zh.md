@@ -858,6 +858,7 @@ Awesome Mac
 * [Mattermost](https://mattermost.com/download/) - 开源团队协作平台。 [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
 * [QQ](http://im.qq.com/macqq/index.shtml) - QQ for Mac App。![][FREE]
 * [Rambox](http://rambox.pro/) - 消息和电子邮件应用程序，将常见的Web应用程序组合成一个程序。 [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
+* [ScreenAct](https://screenact.app/) - 在 Zoom、Teams 或 Meet 中共享一个舞台，用快捷键切换舞台上的窗口，无需停止共享。 [![][APP]](https://apps.apple.com/app/id6838643023) ![][NAT]
 * [Signal](https://signal.org/) - 畅所欲言来尝试一种别样的通讯体验吧。Signal 不仅提供各种常见的功能，还尤为注重隐私安全。![][FREE]
 * [Slack](https://slack.com/) - 团队协作，沟通工具。
 * [Teams](https://teams.live.com/) - 免费在线会议和视频通话。
