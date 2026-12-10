@@ -1343,6 +1343,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 *(Ou você pode simplesmente usar o dicionário integrado do Mac OS)*
 
 * [DeepL](https://www.deepl.com/en/app/) - Traduções de melhor qualidade ![][FREE]
+* [Easy Write](https://www.onekapisch.com/products/easy-write/) - Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - Um dicionário e tradutor conciso para consultar palavras e traduzir textos. [![][OSS]](https://github.com/tisfeng/Easydict)
 * [Grammarly](https://app.grammarly.com/) - Aprimore seu inglês
 * [iTranslate](https://www.itranslate.com/) - Aplicativo de tradução de textos e páginas web em vários idiomas. ![][FREE]
