@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:49:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:57:13 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>baton</title>
+      <link>https://baton.kurnaz.dev</link>
+      <guid isPermaLink="false">2fe10d5042b678ebd6e2b9159731f405689b1c4c:baton</guid>
+      <pubDate>Thu, 10 Dec 2026 06:57:13 GMT</pubDate>
+      <category>Developer Tools / Developer Utilities</category>
+      <description>Category: Developer Tools / Developer Utilities
+App: baton
+Description: Menu bar app and CLI that moves Claude Code and Claude Desktop to another of your Claude subscriptions when the one you&apos;re on hits its usage limit.
+Website: https://baton.kurnaz.dev
+Open Source: https://github.com/DogukanK/baton
+Commit: Add baton to Developer Utilities (#5722)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: baton<br/>Description: Menu bar app and CLI that moves Claude Code and Claude Desktop to another of your Claude subscriptions when the one you&apos;re on hits its usage limit.<br/>Website: https://baton.kurnaz.dev<br/>Open Source: https://github.com/DogukanK/baton<br/>Commit: Add baton to Developer Utilities (#5722)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c]]></content:encoded>
+    </item>
     <item>
       <title>Velvane</title>
       <link>https://github.com/aonetimeusername/velvane</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/TursiThePanda/bamboo-files
 Commit: Add Bamboo Files to Finder Tools (#5533)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/749e489cb329195b84351c0ee7fbdd03269f1355</description>
       <content:encoded><![CDATA[Category: Utilities / Finder Tools<br/>App: Bamboo Files<br/>Description: Dual-pane file manager with SFTP, FTP and S3, network shares that reconnect after sleep, 7z and RAR archives, and Android phones over USB without macFUSE; free for personal and non-commercial use.<br/>Open Source: https://github.com/TursiThePanda/bamboo-files<br/>Commit: Add Bamboo Files to Finder Tools (#5533)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/749e489cb329195b84351c0ee7fbdd03269f1355]]></content:encoded>
-    </item>
-    <item>
-      <title>Blankly</title>
-      <link>https://github.com/Guf-Hub/blankly</link>
-      <guid isPermaLink="false">fc62592bbccf908b3ce94b5b3b6e200d76d9618d:Blankly</guid>
-      <pubDate>Sun, 06 Dec 2026 03:51:10 GMT</pubDate>
-      <category>Utilities / Finder Tools</category>
-      <description>Category: Utilities / Finder Tools
-App: Blankly
-Description: Create a new file or folder in the open Finder folder from a hotkey or the right-click menu, with your own templates.
-Open Source: https://github.com/Guf-Hub/blankly
-Commit: Add Blankly to Finder Tools (#5517)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc62592bbccf908b3ce94b5b3b6e200d76d9618d</description>
-      <content:encoded><![CDATA[Category: Utilities / Finder Tools<br/>App: Blankly<br/>Description: Create a new file or folder in the open Finder folder from a hotkey or the right-click menu, with your own templates.<br/>Open Source: https://github.com/Guf-Hub/blankly<br/>Commit: Add Blankly to Finder Tools (#5517)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fc62592bbccf908b3ce94b5b3b6e200d76d9618d]]></content:encoded>
     </item>
   </channel>
 </rss>
