@@ -413,6 +413,7 @@ Awesome Mac
 * [Eclipse](http://www.eclipse.org/) - 인기 있는 오픈 소스 IDE, 주로 Java로 작성됨. [![][OSS]](http://git.eclipse.org/c/) ![][FREE]
 * [Emacs](http://www.gnu.org/software/emacs/) - 확장 가능하고 사용자 정의 가능한 텍스트 편집기. ![][OSS] ![][FREE]
 * [Espresso](http://espressoapp.com/) - 웹 개발용 IDE.
+* [Features](https://getfeatures.app/?c=directory-awesome-mac) - 코딩 에이전트(Claude Code, Codex, OpenCode)를 위한 네이티브 작업 공간. 기능마다 리드 에이전트가 관련된 각 저장소에서 트랙을 시작하며, 각 트랙은 자체 Git worktree에서 작업합니다. ![][NAT]
 * [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) - SQL 클라이언트를 내장한 오픈 소스 Rust IDE로, 그 기능을 사용자가 가져온 AI 에이전트용 MCP 도구로 제공합니다. [![][OSS]](https://github.com/DamienDrash/ferris-idea) ![][FREE]
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - AI 코딩 에이전트를 위한 네이티브 IDE로, 각 에이전트에 저장소의 샌드박스 클론과 공유 심볼·호출 그래프 인덱스를 제공하며 병합 전에 diff를 검토할 수 있습니다. [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
 * [Friday](https://www.tryfridaywork.com) - Claude Code, Codex, Cursor 등 코딩 에이전트를 하나의 팀으로 실행하는 무료 오픈 소스 앱으로, 공유 작업 보드, 에이전트별 git worktree, 줄 단위 메모가 있는 diff 검토를 제공하며 사용 한도에 도달하면 다른 에이전트에게 작업을 넘깁니다. [![][OSS]](https://github.com/splashxmoon/friday-code) ![][FREE]

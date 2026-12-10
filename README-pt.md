@@ -423,6 +423,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Deco IDE](https://www.decoide.org) - A melhor IDE para criar apps em React Native. [![][OSS]](https://github.com/decosoftware/deco-ide) ![][FREE]
 * [Eclipse](https://www.eclipse.org) - IDE de código aberto popular para Java, com suporte a plugins para muitas linguagens. ![OSS][OSS Icon] ![][FREE]
 * [Espresso](https://espressoapp.com/) - O editor web para Mac voltou. Para quem cria sites encantadores, inovadores e rápidos.
+* [Features](https://getfeatures.app/?c=directory-awesome-mac) - Espaço de trabalho nativo para agentes de programação (Claude Code, Codex, OpenCode): um agente líder por funcionalidade inicia uma trilha em cada repositório envolvido, cada uma em sua própria worktree do Git. ![][NAT]
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - IDE nativa para agentes de programação com IA, dando a cada agente um clone isolado do seu repositório, além de um índice compartilhado de símbolos e grafo de chamadas, com revisão de diferenças antes do merge. [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
 * [BeagleEditor](https://github.com/beaglesoftware/editor) - Um editor "beagleful" com recursos como realce de sintaxe, plugins e... - um pouco feio, mas funciona
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox/) - Gerencie as ferramentas JetBrains instaladas, baixe novas e abra projetos recentes. ![][FREE]
