@@ -1082,6 +1082,7 @@ Awesome Mac
 * [Carbon](https://carbon.alexandrejoly.me) - 无需机器人或云端，在设备上转写会议并将每场会议保存为 Markdown 文件的菜单栏应用。 [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
 * [Digisensus Recorder](https://digisensus.com/call-recorder-mac/) - 通话录音与无机器人 AI 会议纪要工具，可录制 Zoom、Meet、Teams、FaceTime、WhatsApp 和电话通话。 [![][OSS]](https://github.com/Digisensus/digisensus-recorder) ![][FREE]
 * [Earpiece](https://github.com/AllanLotta/earpiece) - 菜单栏通话助手，在设备上转写通话，识别向你提出的问题，并在通话进行中于刘海区域显示建议回答，使用你的 Claude 订阅。 [![][OSS]](https://github.com/AllanLotta/earpiece) ![][FREE]
+* [echo99](https://www.echo99.app/) - 注重隐私的通话录音工具，支持端侧转写、说话人标签和本地 AI 摘要。 ![][FREE]
 * [EQ](https://dylenq.github.io/macos-parametric-eq/) - 免费开源的系统级参数均衡器，可导入 AutoEq 配置，无需安装音频驱动。 [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
 * [GarageBand](https://www.apple.com.cn/mac/garageband/) - 用于录音和音乐制作的数字音频工作站。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/garageband/id682658836?l=zh&ls=1&platform=mac)
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - 在菜单栏中为全部系统音频应用 JamesDSP 音效，包括均衡器、AutoEQ、卷积器、交叉馈送和 ViPER-DDC。 [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
