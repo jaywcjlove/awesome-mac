@@ -1721,6 +1721,7 @@ Awesome Mac
 * [RewriteBar](https://rewritebar.com/) - AIの支援でテキストを書くのを助けるmacOSメニューバーアプリ。
 * [Second Clock](https://sindresorhus.com/second-clock) - メニューバーに別のタイムゾーンの時計を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15 に macOS 26 風の透明なメニューバーをもたらし、壁紙を透かして表示します。 [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
+* [ShinyStudy Pomodoro](https://github.com/matis-tbc/shinystudy-pomodoro) - 常に最前面に表示されるポモドーロウィジェット。メニューバーにカウントダウンを表示し、集中の進み具合に合わせて色違いのポケモンが変わる。 [![][OSS]](https://github.com/matis-tbc/shinystudy-pomodoro) ![][FREE]
 * [SIAM.AI GPU Watch](https://github.com/siamaicorp/GPUWatch) - SSH 経由で複数のリモートサーバー上の NVIDIA GPU を監視するメニューバーアプリ。 [![][OSS]](https://github.com/siamaicorp/GPUWatch) ![][FREE] ![][NAT]
 * [Stash](https://github.com/brentc22/stash) - macOS 27 向けのオープンソースのメニューバーアイコン非表示ツールで、ステータス項目を1つの矢印の後ろにまとめます。 [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]
 * [Thaw](https://github.com/stonerl/Thaw) - メニューバーアイテムの表示・非表示のための強力なメニューバー管理ツール。 [![][OSS]](https://github.com/stonerl/Thaw)

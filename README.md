@@ -1741,6 +1741,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [RewriteBar](https://rewritebar.com/) - A macOS menu bar app that helps you write your text with the assistance of AI.
 * [Second Clock](https://sindresorhus.com/second-clock) - Show a second clock for a different time zone in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
 * [Sheer](https://github.com/AzurLiu/sheer) - Brings the macOS 26-style transparent menu bar to macOS 15, letting the wallpaper show through with a faint legibility gradient. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
+* [ShinyStudy Pomodoro](https://github.com/matis-tbc/shinystudy-pomodoro) - Always-on-top Pomodoro widget with a menu bar countdown and a shiny Pokemon that changes as your focus session goes. [![][OSS]](https://github.com/matis-tbc/shinystudy-pomodoro) ![][FREE]
 * [SIAM.AI GPU Watch](https://github.com/siamaicorp/GPUWatch) - Menu bar app for monitoring NVIDIA GPUs across remote servers over SSH. [![][OSS]](https://github.com/siamaicorp/GPUWatch) ![][FREE] ![][NAT]
 * [Stash](https://github.com/brentc22/stash) - Open-source menu bar icon hider for macOS 27 that collapses status items behind a single arrow. [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]
 * [Thaw](https://github.com/stonerl/Thaw) - A powerful menu bar management tool for hiding and showing menu bar items. [![][OSS]](https://github.com/stonerl/Thaw)
