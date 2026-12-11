@@ -1520,6 +1520,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [LuLu](https://objective-see.com/products/lulu.html) - LuLu is the free macOS firewall that aims to block unauthorized (outgoing) network traffic. [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - Malware scanner and removal tool. ![][FREE]
 * [Mana Security](https://github.com/manasecurity/mana-security-app) - vulnerability management app for individuals. [![][OSS]](https://github.com/manasecurity/mana-security-app)
+* [Outbound Veil](https://purplelink.llc/outbound-veil/?utm_source=awesome-mac&utm_content=outbound-veil-awesome-mac-261208) - Checks what you type, in any app, for personal information and shows a badge before you send, with all checking done on the Mac. ![][NAT]
 * [Vulert](https://vulert.com) - Dependency vulnerability monitoring service for open-source packages.
 * [OffSight](https://storiinnovations.github.io/OffSight/) - A software camera shutter that shows meeting apps a "Camera off" picture until you approve live video. [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - Tool for monitoring microphone and webcam access. [![][OSS]](https://github.com/objective-see/OverSight) ![][FREE]
