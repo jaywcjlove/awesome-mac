@@ -1635,6 +1635,7 @@ Awesome Mac
 * [TripleClick](https://github.com/wilu222/tripleclick) - 开源菜单栏工具，用三指点按触控板触发鼠标中键点击，并支持中键拖动。 [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
 * [uebersicht](https://github.com/felixhageloh/uebersicht) - 充分利用桌面空间的插件工具 [![][OSS]](https://github.com/felixhageloh/uebersicht) ![][FREE]
 * [Upscayl](https://github.com/upscayl/upscayl) - 免费开源的图像AI超分工具。 [![][OSS]](https://github.com/upscayl/upscayl) ![][FREE]
+* [Upsharp](https://kayabyte.dev/mac/upsharp/) - 本地运行的 AI 图像放大工具，可将照片、扫描件和动漫图像放大至 8 倍，无需上传。
 * [TradingView](https://www.tradingview.com/desktop/) - TradingView 是一个社交媒体网络、分析平台的应用程序，适用于交易员和投资者，支持原生多显示器。
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 支持多种常见格式的压缩与解压工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [Ukelele](http://scripts.sil.org/ukelele) - Unicode 键盘布局编辑器。

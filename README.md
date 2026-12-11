@@ -1903,6 +1903,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Terento](https://terento.app) - Install free maps on Garmin watches and Edge bike computers. [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
 * [Ultra TabSaver](https://github.com/Swift-open-source/UltraTabSaver) - The Open Source Tab Manager for Safari [![][OSS] ![][FREE]](https://github.com/Swift-open-source/UltraTabSaver)
 * [Upscayl](https://github.com/upscayl/upscayl) - Free and open-source AI image upscaling tool. [![][OSS]](https://github.com/upscayl/upscayl) ![][FREE]
+* [Upsharp](https://kayabyte.dev/mac/upsharp/) - On-device AI image upscaler that enlarges photos, scans and anime art up to 8x without uploading them.
 * [Uptick](https://chengffei.github.io/uptick/) - Open-source app updater that finds updates from the App Store, Sparkle, Electron feeds and Homebrew, and verifies each download before installing. [![][OSS] ![][FREE]](https://github.com/chengffei/uptick)
 * [Velvane](https://github.com/aonetimeusername/velvane) - Live wallpaper, a notch island for music and files, and clocks, text and pictures on the desktop. [![][OSS]](https://github.com/aonetimeusername/velvane) ![][FREE] ![][NAT]
 * [Verticar](https://github.com/sarogreco/Verticar) - Open-source app for using an iPad as a portrait second display over Sidecar. [![][OSS]](https://github.com/sarogreco/Verticar) ![][FREE] ![][NAT]
