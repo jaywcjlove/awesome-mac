@@ -1115,6 +1115,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Carol](https://github.com/AnaghSharma/Carol) - Um aplicativo de letras minimalista e bonito para macOS. [![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - Criador de clipes gratuito e offline que transforma vídeos longos em clipes verticais curtos com legendas e sem marca-d’água. [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](https://cogx.org/) - Player de áudio gratuito e de código aberto. [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
+* [Cuts Studio](https://brennocastro.com/cuts) - Editor de vídeo em que a transcrição é a timeline: apague uma palavra para cortá-la, com transcrição Whisper no próprio Mac e corte automático de silêncios, vícios de linguagem e regravações. [![][APP]](https://apps.apple.com/app/id6765960971?platform=mac)
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - Software gratuito e multiplataforma para edição de vídeo, correção de cor, efeitos de vídeo e edição de áudio.
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - Player de mídia com amplo suporte a formatos de áudio e vídeo.
 * [Fader](https://github.com/pantafive/fader) - Mixer de volume na barra de menus com volume por aplicativo, troca de saída com um clique e controle de fones Bluetooth. [![][OSS]](https://github.com/pantafive/fader) ![][FREE]
