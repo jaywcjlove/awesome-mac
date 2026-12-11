@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:18:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:23:18 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>PzzaCode</title>
+      <link>https://code.pzza.works</link>
+      <guid isPermaLink="false">552ee864f2dbff870924aa03e2e77b3ed5320cef:PzzaCode</guid>
+      <pubDate>Fri, 11 Dec 2026 05:23:18 GMT</pubDate>
+      <category>开发者工具 / 命令行应用</category>
+      <description>Category: 开发者工具 / 命令行应用
+App: PzzaCode
+Description: 开源网格终端管理器，在基于 tmux 的窗格中运行 shell 和编程智能体 CLI，支持 git worktree 任务、差异审查以及通过 SSH 连接的远程设备。
+Website: https://code.pzza.works
+Open Source: https://github.com/pzzaworks/pzza-code
+Commit: Add PzzaCode to Terminal Apps (#5764)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: PzzaCode<br/>Description: 开源网格终端管理器，在基于 tmux 的窗格中运行 shell 和编程智能体 CLI，支持 git worktree 任务、差异审查以及通过 SSH 连接的远程设备。<br/>Website: https://code.pzza.works<br/>Open Source: https://github.com/pzzaworks/pzza-code<br/>Commit: Add PzzaCode to Terminal Apps (#5764)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef]]></content:encoded>
+    </item>
     <item>
       <title>MSnip（麦截）</title>
       <link>https://msnip.online/</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/kagan-sh/kagan
 Commit: Add Kagan to IDEs (#5556)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/873ae6cd374e4e0b1a09da86dadcccb7f6034fc6</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 编辑器<br/>App: Kagan<br/>Description: 开源的编码智能体桌面 IDE，每个线程使用独立的 Git 工作树。<br/>Website: https://kagan.sh<br/>Open Source: https://github.com/kagan-sh/kagan<br/>Commit: Add Kagan to IDEs (#5556)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/873ae6cd374e4e0b1a09da86dadcccb7f6034fc6]]></content:encoded>
-    </item>
-    <item>
-      <title>Bartu</title>
-      <link>https://github.com/bvrtu/bartu</link>
-      <guid isPermaLink="false">d34bfde5ce959cd15e38d2a278733a8418fee3fc:Bartu</guid>
-      <pubDate>Mon, 07 Dec 2026 05:49:04 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: Bartu
-Description: 开源的刘海动态岛，集中显示 macOS 和 iPhone 通知、正在播放、实时活动、文件暂存架、剪贴板历史以及编程代理的状态卡片。
-Open Source: https://github.com/bvrtu/bartu
-Commit: Add Bartu to Menu Bar Tools (#5550)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d34bfde5ce959cd15e38d2a278733a8418fee3fc</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Bartu<br/>Description: 开源的刘海动态岛，集中显示 macOS 和 iPhone 通知、正在播放、实时活动、文件暂存架、剪贴板历史以及编程代理的状态卡片。<br/>Open Source: https://github.com/bvrtu/bartu<br/>Commit: Add Bartu to Menu Bar Tools (#5550)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d34bfde5ce959cd15e38d2a278733a8418fee3fc]]></content:encoded>
     </item>
   </channel>
 </rss>
