@@ -1871,6 +1871,7 @@ Awesome Mac
 * [Speediness](https://sindresorhus.com/speediness) - インターネット速度を測定。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1596706466?platform=mac)
 * [SATF](https://github.com/tran-minh-khoi/SATF) - ドラッグ中のファイルを軽く振ると、カーソル下に出る円形メニューから形式変換、PDF結合、ZIP圧縮、解凍ができる。 [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]
 * [Swivel](https://github.com/jonathanlotan/Swivel) - ファイルをドラッグ中にキーを押してホイールにドロップするだけで、変換・切り抜き・圧縮・メタデータ削除・共有ができる完全オフラインのツール。 [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
+* [Tempus Agit](https://github.com/cmccomb/tempus-agit) - 時刻を表す数字の形で、波の散乱や熱伝導、管内の流れをシミュレーションする全画面時計。 [![][OSS]](https://github.com/cmccomb/tempus-agit) ![][FREE]
 * [Terento](https://terento.app) - Garmin の腕時計と Edge サイクルコンピューターに無料の地図をインストール。 [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
 * [Ultra TabSaver](https://github.com/Swift-open-source/UltraTabSaver) - Safari用のオープンソースタブマネージャー。 [![][OSS] ![][FREE]](https://github.com/Swift-open-source/UltraTabSaver)
 * [Upscayl](https://github.com/upscayl/upscayl) - 無料でオープンソースのAI画像アップスケーリングツール。 [![][OSS]](https://github.com/upscayl/upscayl) ![][FREE]

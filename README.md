@@ -1897,6 +1897,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Speediness](https://sindresorhus.com/speediness) - Check your internet speed. ![][FREE] [![][APP]](https://apps.apple.com/app/id1596706466?platform=mac)
 * [SATF](https://github.com/tran-minh-khoi/SATF) - Shake a file while dragging it to convert, merge into a PDF, zip, or extract it from a radial menu under your cursor. [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]
 * [Swivel](https://github.com/jonathanlotan/Swivel) - Tap a key mid-drag and drop files on a wheel to convert, crop, compress, strip metadata or share them, fully offline. [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
+* [Tempus Agit](https://github.com/cmccomb/tempus-agit) - A full-screen clock whose digits scatter waves, conduct heat, and channel fluid flow. [![][OSS]](https://github.com/cmccomb/tempus-agit) ![][FREE]
 * [Terento](https://terento.app) - Install free maps on Garmin watches and Edge bike computers. [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
 * [Ultra TabSaver](https://github.com/Swift-open-source/UltraTabSaver) - The Open Source Tab Manager for Safari [![][OSS] ![][FREE]](https://github.com/Swift-open-source/UltraTabSaver)
 * [Upscayl](https://github.com/upscayl/upscayl) - Free and open-source AI image upscaling tool. [![][OSS]](https://github.com/upscayl/upscayl) ![][FREE]

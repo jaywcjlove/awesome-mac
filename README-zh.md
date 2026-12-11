@@ -1626,6 +1626,7 @@ Awesome Mac
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - 带可定制工具栏和 AI 扩展的文本效率工具。 [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
 * [SATF](https://github.com/tran-minh-khoi/SATF) - 拖动文件时轻轻一晃，即可在光标下弹出的环形菜单中转换格式、合并为 PDF、压缩或解压。 [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]
 * [Swivel](https://github.com/jonathanlotan/Swivel) - 拖动文件时按一下按键，把它们放到转盘上即可转换、裁剪、压缩、去除元数据或分享，完全离线。 [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
+* [Tempus Agit](https://github.com/cmccomb/tempus-agit) - 一款全屏时钟，以时间数字的形状模拟波的散射、热传导和管道中的流体流动。 [![][OSS]](https://github.com/cmccomb/tempus-agit) ![][FREE]
 * [Terento](https://terento.app) - 为 Garmin 手表和 Edge 自行车码表安装免费地图。 [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
 * [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) - 开源工具，将文件夹和压缩包重新打包为更小的 7z 文件，按文件类型选择压缩方法，并在保留结果前逐一校验每个文件。 [![][OSS]](https://github.com/Camponotus-vagus/Squeeze7z) ![][FREE] ![][NAT]
 * [The Unarchiver](https://theunarchiver.com/) - 解压许多不同种类的归档压缩文件。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/the-unarchiver/id425424353?platform=mac)
