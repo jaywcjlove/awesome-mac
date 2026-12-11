@@ -504,6 +504,7 @@ Awesome Mac
 * [kitty](https://github.com/kovidgoyal/kitty) - A cross-platform, fast, feature full, GPU based terminal emulator. [![][OSS]](https://github.com/kovidgoyal/kitty) ![][FREE]
 * [lmux](https://github.com/sooftware/lmux) - 基于 libghostty 构建的轻量终端，用于运行 Claude Code 和 Codex 会话，并在侧边栏显示 agent 状态。 [![][OSS]](https://github.com/sooftware/lmux) ![][FREE]
 * [Localix Terminal](https://terminal.localix.ai) - 为你和你的编程 agent 打造的原生终端，项目会话会按你离开时的样子恢复，旁边还有浏览器和看板。 [![][OSS]](https://github.com/localixai/localix-terminal) ![][FREE]
+* [Muxius](https://muxius.com) - 原生 Swift 开发的 macOS tmux 与 SSH ControlMaster 终端工作台，将常驻终端与工程任务绑定，支持 AI CLI 生命周期钩子与可选端到端加密 iOS/Android 移动伴侣。 ![][FREE] ![][NAT]
 * [MyXterm](https://myxterm.org) - 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。 [![][OSS]](https://github.com/adramelech/MyXterm) ![][FREE]
 * [Lokyr](https://lokyr.dev) - 使用 Rust 编写的快速终端，标签页、分屏和搜索都是插件，第三方插件在 Luau 沙盒中运行。 [![][OSS]](https://github.com/sephiroth74/lokyr) ![][FREE] ![][NAT]
 * [PzzaCode](https://code.pzza.works) - 开源网格终端管理器，在基于 tmux 的窗格中运行 shell 和编程智能体 CLI，支持 git worktree 任务、差异审查以及通过 SSH 连接的远程设备。 [![][OSS]](https://github.com/pzzaworks/pzza-code) ![][FREE]

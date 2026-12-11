@@ -763,6 +763,7 @@ Awesome Mac
 * [KubeSwitch](https://www.kubeswitch.com/) - macOSでKubernetesのコンテキストとネームスペースを最速で切り替える方法。 ![][FREE]
 * [lmux](https://github.com/sooftware/lmux) - libghostty 上に構築された軽量ターミナル。Claude Code と Codex のセッションを実行し、サイドバーにエージェントの状態を表示します。 [![][OSS]](https://github.com/sooftware/lmux) ![][FREE]
 * [Localix Terminal](https://terminal.localix.ai) - あなたとコーディングエージェントのためのネイティブターミナル。プロジェクトのセッションは離れたときの状態のまま戻り、横にブラウザとボードがあります。 [![][OSS]](https://github.com/localixai/localix-terminal) ![][FREE]
+* [Muxius](https://muxius.com) - タスクに常駐ターミナルを紐づけるネイティブ Swift 製 macOS tmux・SSH ControlMaster コックピット。AI CLI ライフサイクルフックと任意利用の E2EE iOS/Android コンパニオンを搭載。 ![][FREE] ![][NAT]
 * [MyXterm](https://myxterm.org) - タブ式の SSH・Telnet・シリアルターミナル、SFTP パネル、トンネル、内蔵の RDP・VNC タブを備えたオープンソースの SSH クライアント兼接続マネージャー。 [![][OSS]](https://github.com/adramelech/MyXterm) ![][FREE]
 * [Lokyr](https://lokyr.dev) - Rust で書かれた高速ターミナル。タブ、分割ペイン、検索はすべてプラグインで、サードパーティ製プラグインは Luau のサンドボックスで動作します。 [![][OSS]](https://github.com/sephiroth74/lokyr) ![][FREE] ![][NAT]
 * [PzzaCode](https://code.pzza.works) - シェルとコーディングエージェントの CLI を tmux ベースのタイルで実行し、git worktree タスク、差分レビュー、SSH 経由のリモートデバイスに対応するオープンソースのグリッド型ターミナルマネージャー。 [![][OSS]](https://github.com/pzzaworks/pzza-code) ![][FREE]
