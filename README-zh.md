@@ -1992,6 +1992,7 @@ Awesome Mac
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - 在 Mac OS X 中完全读写、修改、访问 Windows NTFS 硬盘、U 盘等外接设备的文件。
 * [Raycast](https://raycast.com) - 集启动、扩展、片段、笔记和 AI 于一体的命令工具。
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - 开源启动器，支持 Raycast 兼容扩展、语音工作流、文本转语音、记忆与 AI 动作。 [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
+* [Slashtype](https://slashtype.co) - 文本扩展工具，在任意应用中输入 /关键词 即可从云端片段库输入完整文本，并在你的每台 Mac 上同步。 ![][NAT]
 * [SleepWatcher](https://www.bernhard-baehr.de/) - 可以在MacBook合盖和开盖时执行自定义脚本，比如开关蓝牙等。可以通过`homebrew`安装。[![][OSS]](https://www.bernhard-baehr.de/) ![][FREE]
 * [SwiftQuit](https://swiftquit.com/) - 关闭窗口时自动退出 macOS 应用程序。![][FREE] [![][OSS]](https://github.com/onebadidea/swiftquit)
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - 用于在 Mac 与 Android 设备之间浏览和传输文件的开源 MTP 管理工具。 [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]

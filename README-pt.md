@@ -1850,6 +1850,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Raycast](https://raycast.com?via=ae02) - Launcher e paleta de comandos com extensões, snippets, notas e IA.
 * [Rebind](https://rebind.moduix.dev) - Ferramenta de código aberto para remapear teclas, botões do mouse e gestos do trackpad para atalhos e ações do sistema. [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Launcher de código aberto com extensões compatíveis com o Raycast, fluxos de trabalho por voz, conversão de texto em fala, memória e ações de IA. [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
+* [Slashtype](https://slashtype.co) - Expansor de texto: digite uma /palavra-chave em qualquer aplicativo e ele digita o snippet da sua biblioteca na nuvem, em todos os seus Macs. ![][NAT]
 * [Rustcast](https://rustcast.app) - Launcher de fluxos de trabalho para modos, acesso rápido a aplicativos, busca de arquivos, histórico da área de transferência e muito mais. [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
 * [RescueTime](https://www.rescuetime.com/) - Acompanhe o uso do tempo e receba relatórios de produtividade.
 * [SuperCorners](https://supercorners.vercel.app/) - Transforme os Cantos Ativos em gatilhos personalizados de fluxo de trabalho. [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
