@@ -554,6 +554,7 @@ Awesome Mac
 
 ### 네트워크 분석
 
+* [ANT – Advanced Network Toolkit](https://www.anttoolkit.com) - 하나 이상의 Mac 네트워크 어댑터에 서로 다른 서브넷의 VLAN과 IP 주소를 1초 만에 모두 설정하고 네트워크 프로필로 저장하는 앱. Wi-Fi 스캔, LAN 스캔, ping, traceroute 등의 도구도 앱과 메뉴 막대에서 제공. ![][NAT]
 * [Charles](https://www.charlesproxy.com/) - HTTP 프록시/모니터.
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - 네트워크 연결 시각화 도구.
 * [mitmproxy](https://mitmproxy.org/) - 인터랙티브 가로채기 HTTP 프록시. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
