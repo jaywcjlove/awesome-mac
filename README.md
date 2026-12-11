@@ -2274,6 +2274,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 > [![][AL]](https://github.com/sindresorhus/quick-look-plugins#readme)
 
 * [CSV Quick Look](https://github.com/adamorad/csv-quick-look) - Quick Look extension for CSV and TSV files with virtual scrolling, sorting, filtering, and dark mode. [![][OSS]](https://github.com/adamorad/csv-quick-look) ![][FREE]
+* [DBML Viewer for Mac](https://macdbmlviewer.com) - Quick Look extension that previews DBML files as ER diagrams in Finder. ![][NAT]
 * [QLMarkdown](https://github.com/sbarex/QLMarkdown) - Quick Look extension for Markdown files. - ![][FREE] ![][OSS]
 * [FluxMarkdown](https://github.com/xykong/flux-markdown) - Quick Look extension for Markdown previews with Mermaid, KaTeX, GFM, TOC, and charts. [![][OSS]](https://github.com/xykong/flux-markdown) ![][FREE]
 * [Folderglass](https://dev.adityarajsingh.com/folderglass/) - Quick Look extension for folders: real size including subfolders, file-type breakdown, largest and newest files, git branch and status, and the README rendered inline. Also previews zip contents and Markdown. [![][OSS]](https://github.com/justadityaraj/folderglass) ![][FREE] ![][NAT]
