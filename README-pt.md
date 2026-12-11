@@ -240,6 +240,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Escritório
 
+* [Gridhand](https://kayabyte.dev/mac/gridhand/) - Ferramenta em lote que mescla, divide, compara, limpa e converte muitos arquivos Excel e CSV de uma vez, com prévia antes de gravar qualquer coisa. [![][APP]](https://apps.apple.com/app/gridhand-merge-split-sheets/id6829538096)
 * [Kantor](https://kantor.paparanai.id) - Suíte de escritório nativa (Sheets, Docs, Slides) que abre e salva arquivos do Excel, Word e PowerPoint. [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - Crie apresentações impressionantes. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - Software de escritório gratuito e de código aberto, usado e testado diariamente por uma grande comunidade. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]

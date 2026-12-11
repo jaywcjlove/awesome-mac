@@ -215,6 +215,7 @@ Awesome Mac
 
 ### 오피스
 
+* [Gridhand](https://kayabyte.dev/mac/gridhand/) - 여러 Excel 및 CSV 파일을 한 번에 병합, 분할, 비교, 정리, 변환하는 일괄 처리 도구로, 쓰기 전에 미리 보기를 보여 줌. [![][APP]](https://apps.apple.com/app/gridhand-merge-split-sheets/id6829538096)
 * [Kantor](https://kantor.paparanai.id) - Excel, Word, PowerPoint 파일을 열고 저장하는 네이티브 오피스 스위트(Sheets, Docs, Slides). [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 멋진 프레젠테이션 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - 대규모 커뮤니티에서 매일 사용하고 테스트하는 무료 오픈 소스 오피스 소프트웨어. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]

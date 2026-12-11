@@ -241,6 +241,7 @@ Awesome Mac
 
 ### オフィス
 
+* [Gridhand](https://kayabyte.dev/mac/gridhand/) - 多数の Excel や CSV ファイルをまとめて結合、分割、比較、クリーンアップ、変換するバッチツールで、書き込む前にプレビューを表示する。 [![][APP]](https://apps.apple.com/app/gridhand-merge-split-sheets/id6829538096)
 * [Kantor](https://kantor.paparanai.id) - Excel、Word、PowerPointのファイルを開いて保存できるネイティブのオフィススイート（Sheets、Docs、Slides）。 [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 美しいプレゼンテーションを作成。 ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - 大規模なコミュニティで日々使用・テストされている無料のオープンソースオフィスソフトウェア。 [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
