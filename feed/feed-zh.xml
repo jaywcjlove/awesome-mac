@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:51:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:12:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Paste It!</title>
+      <link>https://paste-it.app</link>
+      <guid isPermaLink="false">e9929a3590967051943d00bb3ae1fe397d93c015:Paste It!</guid>
+      <pubDate>Fri, 11 Dec 2026 09:12:27 GMT</pubDate>
+      <category>其它实用工具 / 剪贴板工具</category>
+      <description>Category: 其它实用工具 / 剪贴板工具
+App: Paste It!
+Description: 本地优先的原生剪贴板管理工具，支持视觉卡片、Apple Vision 截图 OCR 检索、自定义文件夹、顺序粘贴队列与可选的只读本地 MCP 服务。
+Website: https://paste-it.app
+Open Source: https://github.com/yipeng-git/paste-it
+Commit: Add Paste It! to Clipboard Tools (#5785)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e9929a3590967051943d00bb3ae1fe397d93c015</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 剪贴板工具<br/>App: Paste It!<br/>Description: 本地优先的原生剪贴板管理工具，支持视觉卡片、Apple Vision 截图 OCR 检索、自定义文件夹、顺序粘贴队列与可选的只读本地 MCP 服务。<br/>Website: https://paste-it.app<br/>Open Source: https://github.com/yipeng-git/paste-it<br/>Commit: Add Paste It! to Clipboard Tools (#5785)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e9929a3590967051943d00bb3ae1fe397d93c015]]></content:encoded>
+    </item>
     <item>
       <title>DIYPets</title>
       <link>https://github.com/smresponsibilities/diypets</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/Atanur/sysbar
 Commit: Add Sysbar to Menu Bar Tools (#5541)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Sysbar<br/>Description: 开源应用，把窗口切换、启动器、听写和系统监视器等日常工具放到刘海四周。<br/>Website: https://sysbar.atanur.dev/<br/>Open Source: https://github.com/Atanur/sysbar<br/>Commit: Add Sysbar to Menu Bar Tools (#5541)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d]]></content:encoded>
-    </item>
-    <item>
-      <title>Cra</title>
-      <link>https://crabrowser.app/</link>
-      <guid isPermaLink="false">ce3c63f042df6ffa1b7069846cf8ef62f95aa27f:Cra</guid>
-      <pubDate>Mon, 07 Dec 2026 08:17:42 GMT</pubDate>
-      <category>浏览器</category>
-      <description>Category: 浏览器
-App: Cra
-Description: 基于 Chromium 的开源原生浏览器，延续 Arc 的使用方式，支持空间、固定标签页、Peek、Little Windows、分屏视图，并可一键导入 Arc 侧边栏。
-Website: https://crabrowser.app/
-Open Source: https://github.com/VictorKildahl/cra
-Commit: Add Cra to Browsers (#5575)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f</description>
-      <content:encoded><![CDATA[Category: 浏览器<br/>App: Cra<br/>Description: 基于 Chromium 的开源原生浏览器，延续 Arc 的使用方式，支持空间、固定标签页、Peek、Little Windows、分屏视图，并可一键导入 Arc 侧边栏。<br/>Website: https://crabrowser.app/<br/>Open Source: https://github.com/VictorKildahl/cra<br/>Commit: Add Cra to Browsers (#5575)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f]]></content:encoded>
     </item>
   </channel>
 </rss>

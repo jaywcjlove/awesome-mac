@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:51:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:12:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Paste It!</title>
+      <link>https://paste-it.app</link>
+      <guid isPermaLink="false">e9929a3590967051943d00bb3ae1fe397d93c015:Paste It!</guid>
+      <pubDate>Fri, 11 Dec 2026 09:12:27 GMT</pubDate>
+      <category>Utilities / Clipboard Tools</category>
+      <description>Category: Utilities / Clipboard Tools
+App: Paste It!
+Description: Local-first native clipboard manager with visual cards, Apple Vision screenshot OCR search, custom folders, Paste Stack, and an optional read-only local MCP server.
+Website: https://paste-it.app
+Open Source: https://github.com/yipeng-git/paste-it
+Commit: Add Paste It! to Clipboard Tools (#5785)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e9929a3590967051943d00bb3ae1fe397d93c015</description>
+      <content:encoded><![CDATA[Category: Utilities / Clipboard Tools<br/>App: Paste It!<br/>Description: Local-first native clipboard manager with visual cards, Apple Vision screenshot OCR search, custom folders, Paste Stack, and an optional read-only local MCP server.<br/>Website: https://paste-it.app<br/>Open Source: https://github.com/yipeng-git/paste-it<br/>Commit: Add Paste It! to Clipboard Tools (#5785)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e9929a3590967051943d00bb3ae1fe397d93c015]]></content:encoded>
+    </item>
     <item>
       <title>DIYPets</title>
       <link>https://github.com/smresponsibilities/diypets</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/Atanur/sysbar
 Commit: Add Sysbar to Menu Bar Tools (#5541)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Sysbar<br/>Description: Open-source app that puts everyday tools around the notch, from a window switcher and launcher to dictation and a system monitor.<br/>Website: https://sysbar.atanur.dev/<br/>Open Source: https://github.com/Atanur/sysbar<br/>Commit: Add Sysbar to Menu Bar Tools (#5541)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d]]></content:encoded>
-    </item>
-    <item>
-      <title>Cra</title>
-      <link>https://crabrowser.app/</link>
-      <guid isPermaLink="false">ce3c63f042df6ffa1b7069846cf8ef62f95aa27f:Cra</guid>
-      <pubDate>Mon, 07 Dec 2026 08:17:42 GMT</pubDate>
-      <category>Browsers</category>
-      <description>Category: Browsers
-App: Cra
-Description: Open-source native browser on Chromium that keeps Arc&apos;s way of working, with spaces, pinned tabs, Peek, Little Windows, split view and one-step Arc sidebar import.
-Website: https://crabrowser.app/
-Open Source: https://github.com/VictorKildahl/cra
-Commit: Add Cra to Browsers (#5575)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f</description>
-      <content:encoded><![CDATA[Category: Browsers<br/>App: Cra<br/>Description: Open-source native browser on Chromium that keeps Arc&apos;s way of working, with spaces, pinned tabs, Peek, Little Windows, split view and one-step Arc sidebar import.<br/>Website: https://crabrowser.app/<br/>Open Source: https://github.com/VictorKildahl/cra<br/>Commit: Add Cra to Browsers (#5575)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f]]></content:encoded>
     </item>
   </channel>
 </rss>
