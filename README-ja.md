@@ -1767,6 +1767,7 @@ Awesome Mac
 * [Burrow](https://github.com/khan-umirzakoff/Mole-GUI) - Mole クリーナーの無料オープンソースのネイティブアプリ。キャッシュの削除、アプリと削除済みアプリの残りファイルのアンインストール、ディスク使用量の可視化、システム状態の監視を、すべて Mole の安全チェックを通して行う。 [![][OSS]](https://github.com/khan-umirzakoff/Mole-GUI) ![][FREE] ![][NAT]
 * [Cleaner](https://ciromaciel.click/tools/cleaner) - 削除前にすべての項目を表示し、ルールを1つの公開ファイルにまとめ、削除したものを7日間隔離して元に戻せるオープンソースのクリーナー。 [![][OSS]](https://github.com/ciro-maciel/cleaner) ![][FREE] ![][NAT]
 * [CleanMyMac](https://macpaw.com/cleanmymac) - 大量のジャンクファイルやマルウェアを削除し、Macをより高速かつ整理整頓。 [![][APP]](https://apps.apple.com/us/app/cleanmymac/id1339170533?platform=mac)
+* [Legroom](https://purplelink.llc/legroom/?utm_source=awesome-mac&utm_content=legroom-awesome-mac-261208) - メニューバーに空きディスク容量を表示し、ディスクが埋まる前に警告して、プレビュー後に選んだフォルダや開発キャッシュを整理するツール。 ![][NAT]
 * [Mac Clean](https://github.com/iliyami/MacClean) - 無料のオープンソースなクリーンアップ、最適化、マルウェアスキャンツール。 [![][OSS]](https://github.com/iliyami/MacClean) ![][FREE]
 * [Cleaner One](https://apps.apple.com/app/apple-store/id1133028347?pt=444218&ct=GitHub&mt=8&platform=mac) - ディスククリーニングとMacの最適化。 ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1133028347?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [Cleaner for Xcode](https://github.com/waylybaye/XcodeCleaner-SwiftUI) - 不要なXcodeファイルを削除。 [![][OSS]](https://github.com/waylybaye/XcodeCleaner-SwiftUI) ![][FREE]
