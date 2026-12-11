@@ -1666,6 +1666,7 @@ Awesome Mac
 * [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) - シームレスなGoogle Drive同期のためのメニューバーアプリ。 [![][OSS]](https://github.com/saihgupr/GoogleDriveSync)
 * [GravityBox](https://github.com/Enzoo404/gravitybox) - Google Antigravity 向けのネイティブ Swift メニューバーパネル＆コンソール。5時間/週間クォータ監視、リアルタイム生成テレメトリ HUD、API コスト分析、安全なアカウント切り替え、HTTP プロキシに対応。 [![][OSS]](https://github.com/Enzoo404/gravitybox) ![][FREE] ![][NAT]
 * [GravityNotch](https://adrielakak.github.io/GravityNotch/) - ノッチを、macOS Tahoe対応のシステムHUD・同期歌詞付きロック画面プレーヤー・クリップボード履歴・Claude Codeエージェントのリアルタイム追跡を備えたDynamic Island風ハブに変える。 [![][OSS]](https://github.com/adrielakak/GravityNotch) ![][FREE] ![][NAT]
+* [Gzyms](https://gzyms.dev) - 開発者向けのステータスバー。通知を1件ずつバナーで表示し、キー操作で開く、閉じる、スヌーズができる。 [![][OSS]](https://github.com/zalewskigrzegorz/gzyms) ![][FREE] ![][NAT]
 * [Folder Peek](https://sindresorhus.com/folder-peek) - メニューバーからドキュメント、ファイル、フォルダ、アプリに素早くアクセス。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1615988943?platform=mac)
 * [HeyMate](https://getheymate.vercel.app) - 画面について音声で答え、承認した計画に沿って Claude Code、Codex、OpenCode のエージェントを動かす、MacBook のノッチに常駐する AI アシスタントで、メディア、ファイルシェルフ、カレンダーも備えます。 [![][OSS]](https://github.com/UmarSiddiqui/heymate) ![][FREE] ![][NAT]
 * [Hidden](https://github.com/dwarvesf/hidden) - メニューバーアイコンの非表示を支援する超軽量macOSユーティリティ。 [![][OSS]](https://github.com/dwarvesf/hidden) ![][FREE]
