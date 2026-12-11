@@ -1227,6 +1227,7 @@ Awesome Mac
 * [Needle](https://yorben.me/needle/) - Dock の横の空いた隅に再生中の曲を表示する。ジャケットと、ジャケットの色で書かれた曲名。ミュージック、Spotify など「再生中」に出るすべてのアプリに対応。 [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NotchMuse](https://notchmuse.com/) - Spotify、Apple Music、NetEase Cloud Music、QQ Music、Soda Music の同期歌詞をメニューバー、ノッチの横、Dock の上に表示するオープンソースの歌詞ツール。 [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
 * [Nuclear](https://nuclearplayer.com/) - 無料の音楽を見つけてくれるストリーミング音楽プレイヤー。 [![][OSS]](https://github.com/nukeop/nuclear) ![][FREE]
+* [OpenCaptions](https://opencaptions.app) - 動画に単語ごとのアニメーション字幕を付けるオープンソースアプリ。文字起こしは端末上で行い、何もアップロードしない。iPhone と iPad にも対応。 [![][OSS]](https://github.com/leogaudin/opencaptions) ![][FREE] [![][APP]](https://apps.apple.com/app/id6820548922?platform=mac)
 * [OpenSpatial](https://github.com/dortanes/openspatial) - あらゆるアプリの音をヘッドトラッキング付きの 7.1 サラウンドで再生する、ヘッドホン向けのオープンソース空間オーディオ。 [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
 * [Perian](http://perian.org/#download) - （**開発終了**）~~QuickTimeであらゆる一般的な形式を無料プラグインで再生~~。 [![][OSS]](https://github.com/MaddTheSane/perian)
 * [MusicBrainz Picard](https://picard.musicbrainz.org/) - Pythonで書かれたクロスプラットフォームの音楽タグ付けツール。 [![][OSS]](https://github.com/metabrainz/picard) ![][FREE]
