@@ -1484,6 +1484,7 @@ Awesome Mac
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - Windows 11 파일 탐색기처럼 동작하는 네이티브 파일 관리자. Enter로 열기, F2로 이름 바꾸기, 잘라내기와 붙여넣기, 경로를 직접 입력하는 주소 표시줄 지원. [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
 * [FileCat](https://github.com/benny-cz/FileCat) - 맞춤 설정 가능한 다중 패널, 탭, 내장 뷰어를 갖춘 오픈 소스 파일 관리자. [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
 * [FileMint](https://github.com/FileMintApp/FileMint) - Finder 우클릭 메뉴에서 템플릿으로 파일을 만드는 네이티브 확장으로, 개인 및 비상업적 이용은 무료. ![][NAT]
+* [FileSpot](https://getfilespot.com/en/) - 매일 갱신되는 로컬 인덱스로 NAS와 SMB 서버 공유의 파일 이름을 몇 초 만에 검색하고 서버가 오프라인일 때도 쓸 수 있는 파일 이름 검색 도구(네트워크 공유는 유료 Pro 필요). [![][APP]](https://apps.apple.com/app/id6836949364?platform=mac)
 * [Filewise](https://filewise.gatheon.com) - 파일 내용을 기기 안에서 읽고 알아보기 쉬운 이름과 폴더를 제안하는 파일 관리자. 변경 전에 대조표로 확인하고 되돌릴 수 있습니다. [![][OSS]](https://github.com/depthsky2016/filewise) ![][FREE]
 * [FinderRight](https://github.com/funny-dog/FinderRight) - Finder 우클릭 메뉴에 새 파일 만들기, 터미널 열기, 경로 복사, 잘라내기/붙여넣기를 추가하는 오픈소스 확장. [![][OSS]](https://github.com/funny-dog/FinderRight) ![][FREE]
 * [Findly](https://findly.rocavence.com) - 단축키로 화면 가장자리에서 꺼내고 다른 앱으로 전환하면 자동으로 숨는 Finder 스타일 파일 서랍. [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]

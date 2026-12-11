@@ -2118,6 +2118,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [FileCat](https://github.com/benny-cz/FileCat) - Open-source file manager with configurable multi-panel layouts, tabs, and built-in viewers. [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
 * [FileMint](https://github.com/FileMintApp/FileMint) - Native Finder extension for creating files from the right-click menu with templates; free for personal and non-commercial use. ![][NAT]
 * [FileMinutes](https://www.fileminutes.com/) - Find files and take actions, all in one.
+* [FileSpot](https://getfilespot.com/en/) - File name search for NAS and SMB server shares that keeps a local index refreshed daily, so searches take seconds and work while the server is offline; network shares need the paid Pro plan. [![][APP]](https://apps.apple.com/app/id6836949364?platform=mac)
 * [FinderFix](https://synappser.github.io/apps/finderfix/) - Finally, a lasting solution for Finder windows size and position. ![][FREE].
 * [FinderRight](https://github.com/funny-dog/FinderRight) - Open-source Finder extension that adds new file, open in terminal, copy path, and cut & paste to the right-click menu. [![][OSS]](https://github.com/funny-dog/FinderRight) ![][FREE]
 * [Findly](https://findly.rocavence.com) - Finder-style file drawer that slides in from any screen edge with a hotkey and slides away when you switch apps. [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]
