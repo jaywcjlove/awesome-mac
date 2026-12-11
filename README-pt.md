@@ -1904,6 +1904,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - Gerenciador de janelas em mosaico que funciona de imediato, sem arquivo de configuração, com um app de Ajustes nativo e que se atualiza pelo próprio app. ![][FREE]
 * [Loop](https://github.com/MrKai77/Loop) - Gerenciamento de janelas com elegância. ![][FREE] [![][OSS]](https://github.com/MrKai77/Loop)
 * [LumaRing](https://github.com/potatoQi/LumaRing) - Menu radial para alternar entre apps, janelas e abas do navegador. [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
+* [Mac Taskbar](https://mac-taskbar.com) - Barra de tarefas nativa estilo Windows para macOS com menu Iniciar, alternador de janelas Option–Tab, pré-visualizações ao vivo, calendário, controles de volume e mídia, temas Liquid Glass e suporte a múltiplos monitores. ![][NAT]
 * [MacsyZones](https://macsyzones.com/) - Organize suas janelas com facilidade e aumente sua produtividade. [![][OSS]](https://github.com/rohanrhu/MacsyZones) ![][FREE]
 * [Lasso](https://thelasso.app) - Gerenciador de janelas intuitivo e fácil de usar, baseado em grade.
 * [Magnet](https://magnet.crowdcafe.com/) - Gerenciador de janelas que mantém seu espaço de trabalho organizado. [![][APP]](https://apps.apple.com/us/app/id441258766?platform=mac)

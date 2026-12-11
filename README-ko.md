@@ -1659,6 +1659,7 @@ Awesome Mac
 * [HyprMac](https://hyprmac.app) - Hyprland에서 영감을 받은 키보드 중심 타일링 창 관리자로, 자동 dwindle 레이아웃과 10개의 워크스페이스를 제공합니다. [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - 설정 파일 없이 바로 쓸 수 있고, 네이티브 설정 앱을 갖추고, 앱 안에서 스스로 업데이트하는 타일링 창 관리자. ![][FREE]
 * [LumaRing](https://github.com/potatoQi/LumaRing) - 원형 메뉴로 앱, 창, 브라우저 탭을 전환하는 도구. [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
+* [Mac Taskbar](https://mac-taskbar.com) - 시작 메뉴, Option–Tab 창 전환기, 실시간 창 미리보기, 캘린더, 볼륨 및 미디어 제어, Liquid Glass 테마, 멀티 모니터를 지원하는 네이티브 macOS용 Windows 스타일 작업 표시줄. ![][NAT]
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - 화면 가장자리를 포인터 기반 빠른 작업 공간으로 확장하는 도구. [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
 * [mFix](https://github.com/Zingzy/mFix) - 키보드와 드래그 창 스냅, 스냅 레이아웃, 실시간 미리보기가 있는 Cmd+Tab 창 전환기, Dock 창 미리보기를 갖춘 오픈 소스 창 관리자. [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
 * [Moom](http://manytricks.com/moom/) - 창 이동, 크기 조절, 배치 저장을 쉽게 해주는 도구.

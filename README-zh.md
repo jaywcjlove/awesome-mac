@@ -2022,6 +2022,7 @@ Awesome Mac
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - 平铺式窗口管理器，开箱即用、无需配置文件，带原生设置应用，并支持应用内自动更新。 ![][FREE]
 * [Loop](https://github.com/MrKai77/Loop) - 一个优雅的窗口管理器，美观且强大  [![][OSS]](https://github.com/MrKai77/Loop) ![][FREE]
 * [LumaRing](https://github.com/potatoQi/LumaRing) - 通过环形菜单切换应用、窗口和浏览器标签页。 [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
+* [Mac Taskbar](https://mac-taskbar.com) - 原生 macOS 类 Windows 任务栏，支持开始菜单、Option–Tab 窗口切换器、实时窗口预览、日历日程、音量与媒体控制、Liquid Glass 主题及多显示器。 ![][NAT]
 * [MacsyZones](https://macsyzones.com/) - 轻松整理窗口，提升你的工作效率。 [![][OSS]](https://github.com/rohanrhu/MacsyZones) ![][FREE]
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - 将屏幕边缘扩展为可用鼠标触发的快捷操作区。 [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
 * [mFix](https://github.com/Zingzy/mFix) - 开源窗口管理器，支持快捷键与拖拽贴靠、贴靠布局、带实时预览的 Cmd+Tab 窗口切换器，以及 Dock 窗口预览。 [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
