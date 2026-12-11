@@ -905,6 +905,7 @@ Awesome Mac
 
 ### 文件共享
 
+* [ByteByson](https://bytebyson.acgao.com/?ref=ghlists&utm_source=ghlists) - SFTP / FTPS 文件传输，以及 Mac 之间的远程文件管理器。 [![][APP]](https://apps.apple.com/us/app/bytebyson/id6817349736?platform=mac)
 * [Cyberduck](https://cyberduck.io) - 免费 FTP，SFTP，S3 和 WebDAV 客户端 & OpenStack Swift Client。![][FREE]
 * [Dropshare](https://dropshare.app) - 用于分享截图、录屏和其他文件的工具。
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 通过局域网 Wi-Fi 在电脑与手机之间点对点传输文件。![][FREE]

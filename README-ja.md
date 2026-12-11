@@ -1150,6 +1150,7 @@ Awesome Mac
 
 ### ファイル共有
 
+* [ByteByson](https://bytebyson.acgao.com/?ref=ghlists&utm_source=ghlists) - SFTP / FTPS ファイル転送と、Mac 間のリモートファイルマネージャ。 [![][APP]](https://apps.apple.com/us/app/bytebyson/id6817349736?platform=mac)
 * [Cyberduck](https://cyberduck.io) - 無料のFTP、SFTP、WebDAV、S3、Backblaze B2、AzureおよびOpenStack Swiftブラウザ。 ![][FREE]
 * [Dropshare](https://dropshare.app) - スクリーンショット、画面録画、その他のファイルを共有するツール。
 * [FileShipper](https://getapps.cafe/app/fileshipper) - ローカルWi-Fi経由でパソコンとスマートフォンの間でファイルをピアツーピア転送。 ![][FREE]
