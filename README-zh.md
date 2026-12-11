@@ -922,6 +922,7 @@ Awesome Mac
 * [Data Rescue](https://www.prosofteng.com/datarescue-mac-data-recovery/) - 多种情况下的全面和专业的数据恢复。
 * [MicaRec](https://micalius.com/micarec/) - 查找 SD 卡和外置驱动器上的隐藏文件，并恢复已删除的录音及其他文件，扫描和预览免费，恢复文件需付费。
 * [R-Studio for Mac](http://www.r-studio.com/data_recovery_macintosh/) - 用于恢复损坏、删除或格式化磁盘数据的工具。
+* [SyncWatcher](https://studiojin.dev/syncwatcher/) - 支持校验和验证与定时备份的相机 SD 卡及文件夹自动备份工具。 [![][OSS]](https://github.com/studiojin-dev/SyncWatcher) ![][FREE]
 
 ## 音频和视频
 

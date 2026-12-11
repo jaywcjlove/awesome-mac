@@ -1172,6 +1172,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MicaRec](https://micalius.com/micarec/) - Find hidden files and recover deleted recordings and other files from SD cards and external drives, with free scanning and preview before paid recovery.
 * [R-Studio for Mac](https://www.r-studio.com/data_recovery_macintosh/) - Data recovery tool for damaged, deleted, or formatted disks.
 * [SuperDuper!](https://shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - Painless fully bootable disk backups.
+* [SyncWatcher](https://studiojin.dev/syncwatcher/) - Automatic backup for camera SD cards and watched folders with checksum verification and scheduled backups. [![][OSS]](https://github.com/studiojin-dev/SyncWatcher) ![][FREE] [![][APP]](https://apps.apple.com/app/id6761585332?platform=mac)
 * [Disk Drill](https://www.cleverfiles.com/) - Free data recovery tool. Also has a PRO version.
 
 ## Audio and Video Tools

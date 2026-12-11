@@ -997,6 +997,7 @@ Awesome Mac
 * [MicaRec](https://micalius.com/micarec/) - SD 카드와 외장 드라이브에서 숨김 파일을 찾고 삭제된 녹음 등 파일을 복구하는 도구로, 스캔과 미리 보기는 무료이며 복구는 유료입니다.
 * [R-Studio for Mac](http://www.r-studio.com/data_recovery_macintosh/) - 손상되었거나 삭제되었거나 포맷된 디스크 데이터를 복구하는 도구.
 * [SuperDuper!](https://shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - 부팅 가능한 디스크 백업 도구.
+* [SyncWatcher](https://studiojin.dev/syncwatcher/) - 카메라 SD카드와 감시 폴더를 체크섬 검증과 예약 백업으로 자동 백업하는 앱. [![][OSS]](https://github.com/studiojin-dev/SyncWatcher) ![][FREE]
 
 ## 오디오 및 비디오 도구
 
