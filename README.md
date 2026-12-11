@@ -2052,6 +2052,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [HyprMac](https://hyprmac.app) - Keyboard-driven tiling window manager inspired by Hyprland, with automatic dwindle layout and ten workspaces. [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - Hides the Dock, Automatically.
 * [JankyBorders](https://github.com/FelixKratz/JankyBorders) - A lightweight window border system for macOS. [![][OSS]](https://github.com/FelixKratz/JankyBorders) ![][FREE]
+* [KanKan](https://getkankan.pages.dev) - Split each screen into custom zones, Shift-drag windows into them, and bring back a whole multi-monitor workspace with one preset.
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - Tiling window manager that works out of the box with no config file, has a native Settings app, and updates itself from inside the app. ![][FREE]
 * [Loop](https://github.com/MrKai77/Loop) - Window management made elegant. ![][FREE] [![][OSS]](https://github.com/MrKai77/Loop)
 * [LumaRing](https://github.com/potatoQi/LumaRing) - Radial menu for switching apps, windows, and browser tabs. [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
