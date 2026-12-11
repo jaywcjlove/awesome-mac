@@ -264,6 +264,7 @@ Awesome Mac
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - 選択したノートからWikiを作成し、AIの回答から原文を参照できるオープンソースのMarkdownワークスペース（Apple Silicon向けのソースプレビュー）。 [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
 * [JustMD](https://justmd.nuta.life/) - ローカルファイルを直接編集し、編集中の行以外の構文記号を隠すオープンソースのMarkdownエディタ。 [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
 * [MacDown](https://macdown.uranusjr.com/) - ライブプレビューおよびHTML/PDF出力に対応した、macOS向けのオープンソースMarkdownエディタ。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
+* [Mardo](https://mardo.app/) - ネイティブ Core Text 製の Markdown ビューア兼 Finder Quick Look 拡張機能。AI 編集のライブリロード、Timewarp 履歴表示、数式、Mermaid 図、オプションの編集機能に対応。 ![][FREE] ![][NAT]
 * [Marked 2](http://marked2app.com/) - すべてのライターのための洗練された強力なツールセットを備えたMarkdownプレビュー。
 * [MarkText](https://github.com/marktext/marktext) - macOS、Windows、Linuxで動作する次世代Markdownエディタ。 [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - macOS向けのMarkdownビューア兼エディタ、AI支援編集機能付き。 ![][FREE]
