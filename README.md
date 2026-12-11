@@ -1167,6 +1167,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ## Data Recovery Tools
 
+* [CrossDriver Data Recovery](https://fs.crossdriver.com/en/data-recovery/) - Read-only recovery of deleted and formatted files from USB drives, SD cards and external drives; free scan and preview, 500 MB of free recovery.
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - Comprehensive and professional data recovery tool for most cases.
 * [DiskWarrior](https://www.alsoft.com/DiskWarrior/) - The world’s most advanced repair and recovery tool for Mac.
 * [MicaRec](https://micalius.com/micarec/) - Find hidden files and recover deleted recordings and other files from SD cards and external drives, with free scanning and preview before paid recovery.

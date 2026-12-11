@@ -991,6 +991,7 @@ Awesome Mac
 
 ## 데이터 복구 도구
 
+* [CrossDriver Data Recovery](https://fs.crossdriver.com/ko/data-recovery/) - USB 드라이브, SD 카드, 외장 드라이브에서 삭제되거나 포맷된 파일을 읽기 전용으로 복구하며, 스캔과 미리보기는 무료이고 500 MB까지 무료로 복구 가능.
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - 전문가용 데이터 복구 도구.
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - 가장 진보된 Mac 수리 및 복구 도구.
 * [Disk Drill](https://www.cleverfiles.com/) - 무료 데이터 복구 도구. ![][FREE]
