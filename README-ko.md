@@ -1508,6 +1508,8 @@ Awesome Mac
 
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - 어떤 동영상이든 잠금 화면과 데스크톱용 네이티브 Aerial 배경화면으로 바꿔 시스템 설정의 전용 그룹에 추가합니다. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [Aman Check](https://github.com/MidZai/aman_check) - 중고 Mac의 날짜가 기록된 정직한 상태 보고서: 잠금, 배터리, SSD, 안내형 하드웨어 테스트. [![][OSS]](https://github.com/MidZai/aman_check) ![][FREE] ![][NAT]
+* [BrightKeys](https://monolabapps.gumroad.com/l/brightkeys) - macOS HID 리매핑으로 Apple Silicon MacBook에서 F5와 F6 키의 순정 키보드 백라이트 조절 기능을 복원합니다. [![][OSS]](https://github.com/alaska14/brightkeys) ![][FREE] ![][NAT]
+* [CleanKeys](https://monolabapps.gumroad.com/l/cleankeys) - 완전 헤드리스 유틸리티로 볼륨과 밝기 HUD 팝업을 숨기면서 DDC/CI 외장 모니터와 Sidecar 밝기 조절도 지원합니다. [![][OSS]](https://github.com/alaska14/cleankeys) ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - 메뉴 막대에서 외부 디스플레이 관리: HiDPI 스케일링, DDC 밝기, 색상 및 프리셋. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [Earth Now](https://hensobo.github.io/earth-now/) - 실제 태양 위치, 도시 불빛, 위성 구름을 반영한 실시간 3D 지구를 데스크톱 배경화면으로 사용하세요. [![][OSS]](https://github.com/Hensobo/earth-now) ![][FREE]
 * [Freshen](https://freshen.gatheon.com) - 응용 프로그램 폴더의 모든 앱을 각 앱의 자체 업데이트 피드, Homebrew, GitHub, App Store에서 업데이트하고, 이전 버전을 3일간 보관해 되돌릴 수 있으며, 개발자 서명을 확인한 앱 목록도 제공합니다. [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
