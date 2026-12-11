@@ -576,7 +576,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Análise de Rede
 
-* [ANT – Advanced Network Toolkit](https://www.anttoolkit.com) - Configura em um segundo todas as VLANs e endereços IP de sub-redes diferentes em um ou mais adaptadores do Mac, salvos como perfis de rede, além de varredura de Wi-Fi, varredura de LAN, ping, traceroute e mais em um só aplicativo e na barra de menus. ![][NAT]
+* [ANT – Advanced Network Toolkit](https://www.anttoolkit.com) - Kit de ferramentas de rede que configura VLANs e endereços IP de sub-redes diferentes em um ou mais adaptadores com um clique e os salva como perfis de rede, com varredura de Wi-Fi e LAN, ping e traceroute.
 * [Charles](https://www.charlesproxy.com/) - Proxy/monitor HTTP para visualizar o tráfego HTTP e HTTPS.
 * [James](https://github.com/james-proxy/james) - Ferramenta de proxy de código aberto para verificar e mapear requisições tanto em http quanto em https. [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - Monitor de rede com mapa-múndi para visualizar conexões de rede.
