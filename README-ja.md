@@ -915,6 +915,7 @@ Awesome Mac
 * [Recordly](https://recordly.dev/) - デモ、チュートリアル、プロダクト動画向けのオープンソース画面録画・編集ツール。 [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - 内蔵エディター付きの画面録画ツール。 [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - 自動モーション効果で見栄えのする動画を作れる画面録画ツール。
+* [screen2gif](https://github.com/bubble-wu/screen2gif) - 画面録画をGIFに変換するオープンソースのメニューバーアプリとCLI。変化したフレームだけを残し、停止部分を短縮し、自動で切り抜く。スムーズモード（ベータ）はカーソルを追ってズームする。 [![][OSS]](https://github.com/bubble-wu/screen2gif) ![][FREE]
 * [ScreenKite](https://www.screenkite.com/) - 自動ズーム、AI機能強化、デバイスモックアップ、テレプロンプターを備えたネイティブ画面録画・編集ツール。 ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - 数分で洗練された画面録画動画を作れるツール。
 * [Screenize](https://syi0808.github.io/screenize/) - 自動ズーム、カーソル効果、タイムライン編集に対応したオープンソース画面録画ツール。 [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]
