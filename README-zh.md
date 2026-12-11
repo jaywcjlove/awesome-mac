@@ -1444,6 +1444,7 @@ Awesome Mac
 * [StockDock](https://github.com/simonsruggi/StockDock) - 菜单栏股票/ETF/加密货币实时行情工具，支持投资组合盈亏、多币种，注重隐私无需账户。 [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]
 * [MRRDock](https://github.com/simonsruggi/MRRDock) - 菜单栏 MRR 汇总工具，把 Stripe、RevenueCat、Paddle、Lemon Squeezy、Polar、Dodo Payments 和 Gumroad 的月度经常性收入合并为一个数字，支持多币种，API 密钥保存在钥匙串中，无需账户。 [![][OSS]](https://github.com/simonsruggi/MRRDock) ![][FREE]
 * [Moony](https://moonyfinance.com) - 个人财务应用，在本地加密数据库中管理账户、投资、加密货币、房产和贷款，无需账户，无云端，无遥测。 [![][OSS]](https://github.com/fiiles/Moony) ![][FREE]
+* [Balanced](https://kayabyte.dev/mac/balanced/) - 将银行和信用卡对账单、结算报告和发票转换为经过核对的 CSV 和会计文件，全程在 Mac 本地处理，不上传任何内容。
 
 ## 安全工具
 

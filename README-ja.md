@@ -1483,6 +1483,7 @@ Awesome Mac
 * [StockDock](https://github.com/simonsruggi/StockDock) - メニューバーで株・ETF・暗号資産のリアルタイム相場を表示するツール。ポートフォリオ損益と多通貨に対応し、プライバシー重視でアカウント不要。 [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]
 * [MRRDock](https://github.com/simonsruggi/MRRDock) - Stripe、RevenueCat、Paddle、Lemon Squeezy、Polar、Dodo Payments、Gumroad の MRR を1つの合計にまとめてメニューバーに表示するツール。多通貨対応、APIキーはキーチェーンに保存され、アカウント不要。 [![][OSS]](https://github.com/simonsruggi/MRRDock) ![][FREE]
 * [Moony](https://moonyfinance.com) - 口座、投資、暗号資産、不動産、ローンを暗号化されたローカルデータベースで管理する個人資産管理アプリ。アカウント不要、クラウド不要、テレメトリーなし。 [![][OSS]](https://github.com/fiiles/Moony) ![][FREE]
+* [Balanced](https://kayabyte.dev/mac/balanced/) - 銀行やカードの明細書、入金レポート、請求書を、検算済みの CSV や会計ソフト用ファイルに変換するアプリ。処理はすべて Mac 上で行い、何もアップロードしない。
 
 ## 暗号化
 
