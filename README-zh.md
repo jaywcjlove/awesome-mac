@@ -1576,6 +1576,7 @@ Awesome Mac
 * [Lungo](https://sindresorhus.com/lungo) - 防止Mac进入睡眠状态。 [![][APP]](https://apps.apple.com/cn/app/lungo/id1263070803?platform=mac)
 * [LuxCurve](https://github.com/nonml/LuxCurve) - 开源菜单栏应用，用按个人偏好校准的亮度与色温曲线取代内置显示屏的自动亮度调节。 [![][OSS]](https://github.com/nonml/LuxCurve) ![][FREE] ![][NAT]
 * [LaunchNext](https://github.com/RoversX/LaunchNext) - 经典 Launchpad 体验，重现旧版 macOS。 [![][OSS]](https://github.com/RoversX/LaunchNext) ![][FREE]
+* [Mac Virtual Display](https://ramterstudio.com/mac-virtual-display/zh/) - 创建与 Galaxy Z Fold、Galaxy Tab 或 iPad 屏幕完全匹配的 120Hz HiDPI 虚拟显示器，让设备无黑边地用作 Mac 显示器。 ![][FREE] ![][NAT]
 * [macUSB](https://github.com/Kruszoneq/macUSB) - 为 Apple Silicon Mac 创建可启动 macOS/OS X 安装器的工具。 [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [Memo](http://memo-app.net/) - 给你的便笺加个密。![][FREE] [![][APP]](https://apps.apple.com/app/id1212409035?platform=mac)
 * [MessAuto](https://github.com/LeeeSe/MessAuto) - 自动提取Mac平台的短信和邮箱验证码 [![][OSS]](https://github.com/LeeeSe/MessAuto) ![][FREE]
