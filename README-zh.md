@@ -1970,6 +1970,7 @@ Awesome Mac
 * [Lockpaw](https://getlockpaw.com) - 在 AI 编程智能体运行时遮住屏幕并保持 Mac 唤醒，智能体需要你时屏幕会发光提醒。 [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]
 * [Mac Monitor](https://github.com/Ahmadjondev/MacMonitor) - 轻量级菜单栏系统监视器，显示内存、CPU、网络和磁盘，专注于内存压力。 [![][OSS]](https://github.com/Ahmadjondev/MacMonitor) ![][FREE] ![][NAT]
 * [MacFanPro](https://github.com/macfanpro/macfanpro) - 适用于 Apple Silicon Mac 的风扇控制工具，提供菜单栏应用、按温度调节的模式和命令行工具。 [![][OSS]](https://github.com/macfanpro/macfanpro) ![][FREE] ![][NAT]
+* [macpow](https://github.com/k06a/macpow) - 无需 sudo 即可实时查看 Apple Silicon 硬件功耗、温度和各进程能耗的终端监控工具。 [![][OSS]](https://github.com/k06a/macpow) ![][FREE]
 * [MaCursor](https://github.com/writronic/MaCursor) - macOS自定义光标主题工具。 [![][OSS]](https://github.com/writronic/MaCursor) ![][FREE]
 * [MagicQuit](https://magicquit.com/) - 自动退出不活跃应用以减少占用和桌面杂乱。 [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
 * [Matcha](https://github.com/jakeantelis/Matcha) - 保持 Mac 唤醒，提供可视化计时器和悬浮徽标，并可检测正在运行的 AI 编程智能体。 [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
