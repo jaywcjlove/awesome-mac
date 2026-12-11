@@ -980,6 +980,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ## AI Tools
 
 * [AccordAgents](https://accordagents.com/) - Free desktop app where Claude Code, Codex CLI, Gemini, and open models work together on your code in one project chat with in-chat approvals and multi-model signed decisions. [![][OSS]](https://github.com/juliakrivchikova/AccordAgents-desktop-app) ![][FREE]
+* [AEON](https://www.brokengearindustries.com/aeon) - AI workspace that runs on your computer, with answers from your own files, agents with memory and local models. ![][FREE]
 * [Agent Duel](https://agentduel.com) - Open-source desktop app for blind tests of coding models. Two hidden models work side by side on the same prompt in your project, you keep the better result, and the votes build a public leaderboard. [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - Open-source desktop app for coordinating autonomous AI coding agents through team messaging, task boards, and code review. [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - Local-first TUI for inspecting AI coding agent sessions, costs, tokens, latency, tool failures, health, and diffs. [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
