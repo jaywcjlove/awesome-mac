@@ -265,7 +265,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - Open-source Markdown workspace with a wiki built from selected notes and AI answers that cite original passages (source preview for Apple Silicon). [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
 * [JustMD](https://justmd.nuta.life/) - Open-source Markdown editor for local files that hides syntax outside the line being edited. [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
 * [MacDown](https://macdown.uranusjr.com/) - Open source Markdown editor for macOS with live preview and HTML/PDF export. [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
-* [Mardo](https://mardo.app/) - Native Core Text Markdown viewer and Finder Quick Look extension with live AI reload, Timewarp diff history, native math, Mermaid, and optional editing. ![][FREE] ![][NAT]
+* [Mardo](https://mardo.app/) - Native Core Text Markdown viewer and Finder Quick Look extension (no WebView) that launches faster than NSTextView, opens 50 GiB files in ~45 MiB RAM, follows live AI saves with Timewarp diffs, and connects over local MCP. ![][FREE] ![][NAT]
 * [Marked 2](https://marked2app.com/) - This is the Markdown preview with an elegant and powerful set of tools for all writers.
 * [MarkText](https://github.com/marktext/marktext) - Next generation markdown editor, running on platforms of MacOS Windows and Linux. [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - Markdown viewer and editor for macOS with AI-assisted editing. ![][FREE]
