@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:23:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:17:44 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Verre</title>
+      <link>https://github.com/EveningStudy/verre</link>
+      <guid isPermaLink="false">d4208ed3b9bac7f180749b289dc440ad72f89acf:Verre</guid>
+      <pubDate>Fri, 11 Dec 2026 06:17:44 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: Verre
+Description: Cliente leve (~14 MB) de código aberto em Rust para executar Claude Code, Codex e mais de 20 CLIs de agentes de programação em uma janela sem injeção de prompts, com logs JSON brutos e aprovações remotas via Tailscale.
+Open Source: https://github.com/EveningStudy/verre
+Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Verre<br/>Description: Cliente leve (~14 MB) de código aberto em Rust para executar Claude Code, Codex e mais de 20 CLIs de agentes de programação em uma janela sem injeção de prompts, com logs JSON brutos e aprovações remotas via Tailscale.<br/>Open Source: https://github.com/EveningStudy/verre<br/>Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf]]></content:encoded>
+    </item>
     <item>
       <title>PzzaCode</title>
       <link>https://code.pzza.works</link>
@@ -721,21 +735,6 @@ Open Source: https://github.com/DenisVisualStudio/SpaceGlance
 Commit: Add SpaceGlance (#5430)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: SpaceGlance<br/>Description: Mostra o espaço usado e livre de cada disco na barra de menus (anel, barra ou números) e em widgets da área de trabalho, com cores de alerta.<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
-    </item>
-    <item>
-      <title>Flow Notes</title>
-      <link>https://inchigor.com/flow-notes/</link>
-      <guid isPermaLink="false">fedf35115addc4b9239ba6fa9284ed6499104147:Flow Notes</guid>
-      <pubDate>Fri, 04 Dec 2026 05:19:41 GMT</pubDate>
-      <category>Ferramentas de Leitura e Escrita / Anotações</category>
-      <description>Category: Ferramentas de Leitura e Escrita / Anotações
-App: Flow Notes
-Description: Notas local-first em uma conversa com você mesmo, com sincronização criptografada opcional entre macOS e Android.
-Website: https://inchigor.com/flow-notes/
-Open Source: https://github.com/inchigor/flow-notes
-Commit: Add Flow Notes to Note-taking (#5408)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Anotações<br/>App: Flow Notes<br/>Description: Notas local-first em uma conversa com você mesmo, com sincronização criptografada opcional entre macOS e Android.<br/>Website: https://inchigor.com/flow-notes/<br/>Open Source: https://github.com/inchigor/flow-notes<br/>Commit: Add Flow Notes to Note-taking (#5408)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fedf35115addc4b9239ba6fa9284ed6499104147]]></content:encoded>
     </item>
   </channel>
 </rss>
