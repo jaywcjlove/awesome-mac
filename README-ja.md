@@ -1369,6 +1369,7 @@ Awesome Mac
 * [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 無料のオープンソース macOS 音声入力ツール。ホットキーを押しながら話すと、カーソル位置にテキストが入力され、音声はローカルモデルで認識されるため、アカウント不要で音声のアップロードもない。 [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
 * [Cue](https://heycue.io) - 音声入力、会議の文字起こし、ユーザーが提供するコンテキストを用いた対応範囲内のエージェントタスクに対応するデスクトップ AI アシスタント。
+* [DictaZero](https://dictazero.mykkai.com/ja/) - Swift/C++ 製のオープンソース無料 AI 音声入力アプリ。121 ms の超低遅延、BYOK サブスク不要のクラウド認識・AI 推敲、886 MB のオフライン SenseVoice エンジンを搭載。 [![][OSS]](https://github.com/nasadunadu/TypeZero) ![][FREE] ![][NAT]
 * [Earshot](https://github.com/Bouliw/earshot) - 選んだアプリの音声をデバイス上でリアルタイムに文字起こしし、Microsoft Teams では話者名も表示するメニューバーアプリ。 [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
 * [EnviousWispr](https://enviouswispr.com/) - 音声を整えたテキストにすばやく変換して貼り付けられるオンデバイスAIディクテーションツール。 ![][FREE]
 * [FnKey](https://github.com/evoleinik/fnkey) - 押して話し、離すと文字起こしをそのまま貼り付ける音声入力ツール。 [![][OSS]](https://github.com/evoleinik/fnkey) ![][FREE]
