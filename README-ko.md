@@ -1379,6 +1379,7 @@ Awesome Mac
 * [Repose](https://github.com/fikrikarim/repose) - 휴식 시간이 되면 화면을 어둡게 하고 통화 중에는 자동으로 멈추는 메뉴 바 휴식 타이머. [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
 * [Dimly](https://feuerbacher.me/projects/dimly) - 하나의 메뉴 막대 앱에서 여러 모니터의 밝기를 함께 제어하는 도구. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 * [RamDock](https://github.com/simonsruggi/RamDock) - 부하에 따라 색이 바뀌는 가벼운 메뉴 바 RAM·CPU 모니터. 프로세스 목록에서 자원을 많이 쓰는 프로세스를 종료하거나 강제 종료할 수 있음. [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
+* [Ramter's Vital](https://ramterstudio.com/codex-vitals/ko/) - 메뉴 바에 모든 Codex, Claude, Gemini 계정의 5시간 및 주간 남은 사용량을 보여주는 도구. [![][OSS]](https://github.com/Joowonoil/Ramters-Vital) ![][FREE] ![][NAT]
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - 디스플레이별 밝기, 색온도, 대비를 조절하고 프리셋, 일정, DDC/CI 모니터 제어를 지원하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - 색상 필터, 밝기, 라이트/다크 모드를 일정에 따라 조절하고 밤에는 화면을 짙은 빨간색으로 바꾸는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [StableBar](https://stablebar.app) - 테마, 위젯, 팝업과 AeroSpace, yabai, OmniWM 워크스페이스를 지원하는 커스터마이즈 가능한 메뉴 바 대체 도구. [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]

@@ -1739,6 +1739,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Profisor](https://github.com/yefga/Profisor) - Switch Xcode provisioning profiles for the current project from the menu bar. [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power, and battery stats. [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
 * [Quickgif](https://quickgif.app/) - Quickly Find and Share GIFs. ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
+* [Ramter's Vital](https://ramterstudio.com/codex-vitals/) - Shows the 5-hour and weekly usage left on every Codex, Claude and Gemini account in the menu bar. [![][OSS]](https://github.com/Joowonoil/Ramters-Vital) ![][FREE] ![][NAT]
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) -  Simple macOS menu bar app to view and interact with reminders. [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
 * [RewriteBar](https://rewritebar.com/) - A macOS menu bar app that helps you write your text with the assistance of AI.
 * [Second Clock](https://sindresorhus.com/second-clock) - Show a second clock for a different time zone in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
