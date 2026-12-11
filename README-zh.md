@@ -863,6 +863,7 @@ Awesome Mac
 * [Ferdium](https://ferdium.org/) - 将多个 Web 应用整合到一起的消息工作区。 [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
 * [FinchGram](https://www.finchgram.com/) - 基于 TDLib 的非官方开源 Telegram 客户端，内置截图工具、WebDAV 下载，并可选择开启供 AI 助手使用的 MCP 接入。 [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
 * [Gitter](https://gitter.im) - 面向开发者和 GitHub 社区的聊天平台。 ![][FREE]
+* [GlowInk](https://priyanshu091.github.io/GlowInk/) - 演示时可以在应用窗口上绘制发光标记，停笔后标记会一起淡出。 [![][OSS]](https://github.com/priyanshu091/GlowInk) ![][FREE]
 * [Keybase](https://keybase.io/) - 一个安全的消息应用程序! [![][OSS]](https://github.com/keybase) ![][FREE]
 * [Maipo脉搏](http://weiboformac.sinaapp.com/) - 微博第三方 Mac 应用。![][FREE] [![][APP]](https://apps.apple.com/cn/app/weibox/id789066512?platform=mac)
 * [Mastodon](https://mastodon.social/) - 一个自由开源的去中心化的分布式微博客社交网络。[![][FREE]](https://joinmastodon.org/zh/apps) [![][OSS]](https://github.com/tootsuite/mastodon)

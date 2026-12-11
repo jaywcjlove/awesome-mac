@@ -957,6 +957,7 @@ Awesome Mac
 * [FinchGram](https://www.finchgram.com/) - 스크린샷 도구, WebDAV 다운로드, AI 어시스턴트용 선택형 MCP 연결을 갖춘 TDLib 기반 비공식 오픈 소스 Telegram 클라이언트. [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
 * [Franz](http://meetfranz.com/) - 여러 채팅 서비스를 한곳에 모아 쓰는 메시징 앱. ![][FREE]
 * [Gitter](https://gitter.im) - 개발자와 GitHub 커뮤니티를 위한 채팅 플랫폼. ![][FREE]
+* [GlowInk](https://priyanshu091.github.io/GlowInk/) - 발표 중 앱 창 위에 빛나는 표시를 그리고, 그리기를 멈추면 표시가 함께 사라지는 도구. [![][OSS]](https://github.com/priyanshu091/GlowInk) ![][FREE]
 * [Lark](https://www.larksuite.com/en_us/) - 올인원 협업 스위트. ![][FREE]
 * [Mattermost](https://mattermost.com/) - 오픈 소스 팀 협업 플랫폼. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
 * [Signal](https://signal.org/download/) - 빠르고 단순하며 안전한 메시징 앱. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
