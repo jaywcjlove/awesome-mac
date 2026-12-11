@@ -1863,6 +1863,7 @@ Awesome Mac
 
 ### 效率工具
 
+* [MortisBox](https://emperorduck88.github.io/MortisBox/) - 仅 ~4MB 的纯本地离线桌面工具箱，集截图贴图、原生 OCR、高刷录屏与多轨剪辑、剪贴板历史、备忘录与日程提醒于一体。 [![][OSS]](https://github.com/emperorduck88/MortisBox) ![][FREE]
 * [LoopIt](https://itchworks.net/en/loopit) - 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。 [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
 * [Table Habit](https://github.com/FriesI23/mhabit) – 带成长曲线和离线优先同步的习惯追踪器。![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream 的分支版本，完全在 Mac 本地跟随你的法语和英语语音，支持重拍检测和语音命令。 [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
