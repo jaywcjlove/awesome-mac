@@ -1572,6 +1572,7 @@ Awesome Mac
 * [Liftoff](https://github.com/firstfu/Liftoff) - 开源的 Launchpad 替代品，支持窗口实时预览、窗口标题搜索和一键整理文件夹。 [![][OSS]](https://github.com/firstfu/Liftoff) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - 开源应用，使用本地 AI 模型对照片和视频进行超分、降噪和修复。 [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
 * [Lucid](https://lucid-wallpaper.vercel.app) - 在每块显示器上播放太空、自然与海洋循环视频及 Apple Aerials 的 4K 动态壁纸。 [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]
+* [LumiMax](https://ramterstudio.com/lumimax/zh/) - 将 MacBook Pro XDR 显示屏亮度提升到超出常规上限、最高 1600 nit 的菜单栏应用。 [![][APP]](https://apps.apple.com/app/id6758426477) ![][NAT]
 * [Lunar](https://lunar.fyi/) - 外接显示器亮度/对比度调节工具，从此告别物理按键。[![][OSS]](https://github.com/alin23/Lunar) ![][FREE]
 * [Lungo](https://sindresorhus.com/lungo) - 防止Mac进入睡眠状态。 [![][APP]](https://apps.apple.com/cn/app/lungo/id1263070803?platform=mac)
 * [LuxCurve](https://github.com/nonml/LuxCurve) - 开源菜单栏应用，用按个人偏好校准的亮度与色温曲线取代内置显示屏的自动亮度调节。 [![][OSS]](https://github.com/nonml/LuxCurve) ![][FREE] ![][NAT]
