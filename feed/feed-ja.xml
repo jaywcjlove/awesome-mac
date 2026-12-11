@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:24:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:54:36 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>NKS WebDev Console</title>
+      <link>https://github.com/nks-hub/webdev-console</link>
+      <guid isPermaLink="false">4338bbb7cba17cc76d8184f8b817ce3e51219fad:NKS WebDev Console</guid>
+      <pubDate>Fri, 11 Dec 2026 13:54:36 GMT</pubDate>
+      <category>開発ツール / 開発者ユーティリティ</category>
+      <description>Category: 開発ツール / 開発者ユーティリティ
+App: NKS WebDev Console
+Description: Apache、サイトごとのPHPバージョン、データベース、ローカルHTTPSを備えたローカルWeb開発環境。
+Open Source: https://github.com/nks-hub/webdev-console
+Commit: Add NKS WebDev Console to Developer Utilities (#5788)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4338bbb7cba17cc76d8184f8b817ce3e51219fad</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: NKS WebDev Console<br/>Description: Apache、サイトごとのPHPバージョン、データベース、ローカルHTTPSを備えたローカルWeb開発環境。<br/>Open Source: https://github.com/nks-hub/webdev-console<br/>Commit: Add NKS WebDev Console to Developer Utilities (#5788)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4338bbb7cba17cc76d8184f8b817ce3e51219fad]]></content:encoded>
+    </item>
     <item>
       <title>Tako</title>
       <link>https://takocore.com</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/OyadotAI/keel
 Commit: Add Oya Factory to AI tools (#5558)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60b248543b15530a3028c6ac23ee7a83d42016ed</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: Oya Factory (Keel)<br/>Description: コーディングエージェントを個別の Git ブランチで実行し、変更とテスト結果を確認できるデスクトップのソフトウェアファクトリー。<br/>Website: https://oyafactory.com<br/>Open Source: https://github.com/OyadotAI/keel<br/>Commit: Add Oya Factory to AI tools (#5558)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60b248543b15530a3028c6ac23ee7a83d42016ed]]></content:encoded>
-    </item>
-    <item>
-      <title>Kagan</title>
-      <link>https://kagan.sh</link>
-      <guid isPermaLink="false">873ae6cd374e4e0b1a09da86dadcccb7f6034fc6:Kagan</guid>
-      <pubDate>Mon, 07 Dec 2026 06:22:39 GMT</pubDate>
-      <category>開発ツール / IDE</category>
-      <description>Category: 開発ツール / IDE
-App: Kagan
-Description: コーディングエージェント向けのオープンソースデスクトップ IDE。スレッドごとに独立した Git ワークツリーを使用します。
-Website: https://kagan.sh
-Open Source: https://github.com/kagan-sh/kagan
-Commit: Add Kagan to IDEs (#5556)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/873ae6cd374e4e0b1a09da86dadcccb7f6034fc6</description>
-      <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: Kagan<br/>Description: コーディングエージェント向けのオープンソースデスクトップ IDE。スレッドごとに独立した Git ワークツリーを使用します。<br/>Website: https://kagan.sh<br/>Open Source: https://github.com/kagan-sh/kagan<br/>Commit: Add Kagan to IDEs (#5556)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/873ae6cd374e4e0b1a09da86dadcccb7f6034fc6]]></content:encoded>
     </item>
   </channel>
 </rss>
