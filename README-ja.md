@@ -497,6 +497,7 @@ Awesome Mac
 * [DevHub](https://wangchujiang.com/DevHub/) - 開発者向けの多機能オフラインアプリ。 ![OSS][OSS Icon] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
 * [Dash](https://kapeli.com/dash) - 素晴らしいAPIドキュメントブラウザ兼コードスニペット管理ツール。 ![][FREE]
 * [Deeplink Buddy](https://deeplinkbuddy.com) - 開発者による開発者のためのディープリンク管理ツール。
+* [DevDock](https://github.com/Osama-Yusuf/devdock) - Mac で動いている開発サーバーが、どのプロジェクトとターミナルセッションのものかを表示する開発サーバー・ポートモニター。 [![][OSS]](https://github.com/Osama-Yusuf/devdock) ![][FREE]
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Android エミュレーターと端末、iOS シミュレーターと iPhone を並べてミラーリング・操作・テストできるツール。 [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
 * [Devtop](https://github.com/islandboymv/devtop) - 開発者向けのプロセス・ポートモニター。開発サーバー、ポート、プロジェクト、コンテナ、データベースを一覧表示し、起動や停止ができます。 [![][OSS]](https://github.com/islandboymv/devtop) ![][FREE] ![][NAT]
 * [DiffMerge](http://sourcegear.com/diffmerge/) - ファイルの視覚的な比較とマージを行うアプリケーション。 ![][FREE]
