@@ -1608,6 +1608,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PowerMeister](https://naden.co) - Economize energia e melhore a duração da bateria do seu MacBook.
 * [Profisor](https://github.com/yefga/Profisor) - Troque os perfis de provisionamento do Xcode do projeto atual pela barra de menus. [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - Monitor de sistema na barra de menus com estatísticas em tempo real de CPU, memória, temperatura, ventoinha, rede, disco, energia e bateria. [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
+* [PushArrange](https://dotcomjack.com/pusharrange?ref=awesome-mac) - Empurre o ponteiro em direção ao monitor e as duas telas se reorganizam para combinar, e o ponteiro passa para o outro lado. Sem configuração. ![][FREE] ![][NAT]
 * [Quickgif](https://quickgif.app/) - Encontre e compartilhe GIFs rapidamente. ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) - App simples para macOS na barra de menus para ver e interagir com lembretes. [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
 * [RewriteBar](https://rewritebar.com/) - Um app para macOS na barra de menus que ajuda você a escrever seu texto com a ajuda de IA.
