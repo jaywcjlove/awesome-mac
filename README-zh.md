@@ -254,6 +254,7 @@ Awesome Mac
 * [micro](https://micro-editor.github.io) - 一个现代直观的基于终端的文本编辑器。 [![][OSS]](https://github.com/ory/editor) ![][FREE]
 * [NetBeans IDE](https://netbeans.org/) - 免费、开源的 IDE，主要用于 Java 开发，可支持多种语言和框架。 [![][OSS]](https://github.com/apache/netbeans) ![][FREE]
 * [Qt](https://www1.qt.io/cn/) - 跨平台 C++ 图形用户界面应用程序开发框架。
+* [Textida](https://github.com/nks-hub/textida) - 面向大文件的文本编辑器，提供十六进制、Markdown 和结构化数据视图。 [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
 * [TextMate](https://macromates.com) - 文本编辑器软件，与 BBedit 一起并称苹果机上的 emacs 和 vim。[![][OSS]](https://github.com/textmate/textmate) ![][FREE]
 * [Tincta](https://codingfriends.github.io/Tincta/) - 一个免费的文本编辑器。![][FREE] [![][OSS]](https://github.com/CodingFriends/Tincta) [![][APP]](https://apps.apple.com/cn/app/tincta/id448340648?platform=mac)
 * [Umbra](https://umbraeditor.com/) - 内置编程智能体和调试功能的原生 macOS 代码编辑器。 [![][OSS]](https://github.com/alex-cova/Penumbra) ![][FREE]
