@@ -827,6 +827,7 @@ Awesome Mac
 * [BotArk](https://qybaihe.github.io/botark/) - Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, Hermes를 하나로 통합하는 오픈 소스(MIT) 데스크톱 워크스페이스. 멀티 에이전트 협업 룸, 계정별 프록시 격리, 승인 기반 로컬 MCP 지원. [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - OpenAI 공식 데스크톱 앱.
 * [Claude](https://claude.ai/download) - Anthropic의 공식 데스크톱 앱.
+* [Claude Desktop Twins](https://github.com/dakiquang/claude-desktop-twins) - Claude 계정마다 별도의 Mac 앱을 만들어 주는 오픈소스 CLI. 업무용과 개인용 계정에 동시에 로그인한 채로 쓰고, Dock 아이콘과 알림도 계정별로 나뉜다. [![][OSS]](https://github.com/dakiquang/claude-desktop-twins) ![][FREE]
 * [Claude God](https://claudegod.app) - Claude 사용량, 비용, 세션 통계를 모니터링하는 도구. [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
 * [Claude Usage](https://github.com/Bread-bang/claude-usage) - Claude Code용 메뉴 막대 앱. 상태 줄에 페인별 컨텍스트를 표시하고, 세션·주간 사용량도 항상 확인 가능. usage·context 명령을 실행할 필요 없음. [![][OSS]](https://github.com/Bread-bang/claude-usage) ![][FREE]
 * [Claude Usage Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) - 실시간 카운터로 Claude 사용량을 추적하는 도구. [![][OSS]](https://github.com/theDanButuc/Claude-Usage-Monitor) ![][FREE]
