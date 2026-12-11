@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:13:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:18:31 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MSnip</title>
+      <link>https://msnip.online/?lang=en</link>
+      <guid isPermaLink="false">7aa30941927da15493749b943b7fbf03994c5c42:MSnip</guid>
+      <pubDate>Fri, 11 Dec 2026 03:18:31 GMT</pubDate>
+      <category>Design and Product / Screenshot Tools</category>
+      <description>Category: Design and Product / Screenshot Tools
+App: MSnip
+Description: ~3 MB native Swift menu bar tool for screenshots, pinning, two-way scrolling capture, MP4/GIF recording, offline OCR, and in-place or selection translation.
+Website: https://msnip.online/?lang=en
+Commit: Add MSnip to Screenshot Tools (#5761)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42</description>
+      <content:encoded><![CDATA[Category: Design and Product / Screenshot Tools<br/>App: MSnip<br/>Description: ~3 MB native Swift menu bar tool for screenshots, pinning, two-way scrolling capture, MP4/GIF recording, offline OCR, and in-place or selection translation.<br/>Website: https://msnip.online/?lang=en<br/>Commit: Add MSnip to Screenshot Tools (#5761)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42]]></content:encoded>
+    </item>
     <item>
       <title>OpenCaptions</title>
       <link>https://opencaptions.app</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/bvrtu/bartu
 Commit: Add Bartu to Menu Bar Tools (#5550)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d34bfde5ce959cd15e38d2a278733a8418fee3fc</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Bartu<br/>Description: Open-source Dynamic Island for the notch with your macOS and iPhone notifications, Now Playing, live activities, a file shelf, clipboard history and status cards for coding agents.<br/>Open Source: https://github.com/bvrtu/bartu<br/>Commit: Add Bartu to Menu Bar Tools (#5550)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d34bfde5ce959cd15e38d2a278733a8418fee3fc]]></content:encoded>
-    </item>
-    <item>
-      <title>Gophony</title>
-      <link>https://chengaoshen.github.io/gophony/</link>
-      <guid isPermaLink="false">8140d2652c56738d77d4344d3149ac1e6e90fb98:Gophony</guid>
-      <pubDate>Mon, 07 Dec 2026 04:28:08 GMT</pubDate>
-      <category>Audio and Video Tools</category>
-      <description>Category: Audio and Video Tools
-App: Gophony
-Description: Open-source YouTube Music client for macOS, Windows and Linux with synced lyrics, desktop lyrics and a 10-band equalizer.
-Website: https://chengaoshen.github.io/gophony/
-Open Source: https://github.com/ChengAoShen/gophony
-Commit: Add Gophony to Audio and Video Tools (#5551)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8140d2652c56738d77d4344d3149ac1e6e90fb98</description>
-      <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: Gophony<br/>Description: Open-source YouTube Music client for macOS, Windows and Linux with synced lyrics, desktop lyrics and a 10-band equalizer.<br/>Website: https://chengaoshen.github.io/gophony/<br/>Open Source: https://github.com/ChengAoShen/gophony<br/>Commit: Add Gophony to Audio and Video Tools (#5551)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8140d2652c56738d77d4344d3149ac1e6e90fb98]]></content:encoded>
     </item>
   </channel>
 </rss>
