@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:13:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:18:31 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MSnip</title>
+      <link>https://msnip.online/?lang=en</link>
+      <guid isPermaLink="false">7aa30941927da15493749b943b7fbf03994c5c42:MSnip</guid>
+      <pubDate>Fri, 11 Dec 2026 03:18:31 GMT</pubDate>
+      <category>디자인 및 제품 / 스크린샷 도구</category>
+      <description>Category: 디자인 및 제품 / 스크린샷 도구
+App: MSnip
+Description: 스크린샷, 주석, 핀 고정, 양방향 스크롤 캡처, MP4/GIF 녹화, 오프라인 OCR, 인플레이스 및 선택 번역을 담은 약 3 MB의 네이티브 Swift 메뉴 막대 도구.
+Website: https://msnip.online/?lang=en
+Commit: Add MSnip to Screenshot Tools (#5761)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42</description>
+      <content:encoded><![CDATA[Category: 디자인 및 제품 / 스크린샷 도구<br/>App: MSnip<br/>Description: 스크린샷, 주석, 핀 고정, 양방향 스크롤 캡처, MP4/GIF 녹화, 오프라인 OCR, 인플레이스 및 선택 번역을 담은 약 3 MB의 네이티브 Swift 메뉴 막대 도구.<br/>Website: https://msnip.online/?lang=en<br/>Commit: Add MSnip to Screenshot Tools (#5761)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42]]></content:encoded>
+    </item>
     <item>
       <title>OpenCaptions</title>
       <link>https://opencaptions.app</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/Lysandrazyq/tokenfield
 Commit: Add Tokenfield to Developer Utilities (#5538)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e</description>
       <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: Tokenfield<br/>Description: Claude Code, Codex, Gemini CLI, Cursor, Antigravity의 실시간 진행 상태와 5시간/7일 할당량을 로컬에서 모니터링하고 GitHub 프로필용 SVG 사용량 카드를 생성하는 오픈 소스 네이티브 메뉴 막대 앱.<br/>Open Source: https://github.com/Lysandrazyq/tokenfield<br/>Commit: Add Tokenfield to Developer Utilities (#5538)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11d76fa6b16af61d42a2a8839f1fb01fb60bfc5e]]></content:encoded>
-    </item>
-    <item>
-      <title>PastePlus</title>
-      <link>https://pasteplus.akang.store/en</link>
-      <guid isPermaLink="false">3e310ed5e92c110422a72b50f7c5243dccde36e0:PastePlus</guid>
-      <pubDate>Sun, 06 Dec 2026 15:17:39 GMT</pubDate>
-      <category>유틸리티 / 클립보드 도구</category>
-      <description>Category: 유틸리티 / 클립보드 도구
-App: PastePlus
-Description: 네이티브 Swift 6 기반 클립보드 기록(빨래줄·카드·커서 추적), 스크린샷 주석 및 스크롤 캡처, 자동 줌 화면 녹화, 화면 고정 및 콜라주를 지원하는 로컬 우선 도구(macOS / Windows 지원).
-Website: https://pasteplus.akang.store/en
-Open Source: https://github.com/k7airos/PastePlus
-Commit: Add PastePlus to Clipboard Tools (#5534)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 클립보드 도구<br/>App: PastePlus<br/>Description: 네이티브 Swift 6 기반 클립보드 기록(빨래줄·카드·커서 추적), 스크린샷 주석 및 스크롤 캡처, 자동 줌 화면 녹화, 화면 고정 및 콜라주를 지원하는 로컬 우선 도구(macOS / Windows 지원).<br/>Website: https://pasteplus.akang.store/en<br/>Open Source: https://github.com/k7airos/PastePlus<br/>Commit: Add PastePlus to Clipboard Tools (#5534)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0]]></content:encoded>
     </item>
   </channel>
 </rss>
