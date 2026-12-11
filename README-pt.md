@@ -1093,6 +1093,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Ferramentas de Recuperação de Dados
 
+* [AlbumRescue](https://kayabyte.dev/mac/albumrescue/) - Ferramenta somente leitura que abre bibliotecas do Fotos em discos externos, Macs antigos e backups do Time Machine e exporta álbuns para pastas com os arquivos originais e arquivos XMP.
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - Ferramenta completa e profissional de recuperação de dados para a maioria dos casos.
 * [DiskWarrior](https://www.alsoft.com/DiskWarrior/) - A ferramenta de reparo e recuperação mais avançada do mundo para Mac.
 * [R-Studio for Mac](https://www.r-studio.com/data_recovery_macintosh/) - Ferramenta de recuperação de dados para discos danificados, apagados ou formatados.

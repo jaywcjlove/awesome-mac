@@ -1163,6 +1163,7 @@ Awesome Mac
 
 ## データ復旧ツール
 
+* [AlbumRescue](https://kayabyte.dev/mac/albumrescue/) - 外付けドライブや古い Mac、Time Machine バックアップにある写真ライブラリを読み取り専用で開き、アルバムをオリジナルファイルと XMP サイドカー付きのフォルダとして書き出すツール。
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - ほとんどのケースに対応する包括的でプロフェッショナルなデータ復旧ツール。
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - Mac用の世界で最も高度な修復・復旧ツール。
 * [MicaRec](https://micalius.com/micarec/) - SDカードや外付けドライブの隠しファイルを検索し、削除された録音などのファイルを復元できるツールで、スキャンとプレビューは無料、復元は有料。

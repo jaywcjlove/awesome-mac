@@ -920,6 +920,7 @@ Awesome Mac
 ## 数据恢复
 
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - 恢复文件系统损坏时，磁盘工具进行选择。
+* [AlbumRescue](https://kayabyte.dev/mac/albumrescue/) - 只读工具，可打开外置驱动器、旧 Mac 和 Time Machine 备份中的照片图库，并将相簿连同原始文件和 XMP 附属文件导出为文件夹。
 * [Data Rescue](https://www.prosofteng.com/datarescue-mac-data-recovery/) - 多种情况下的全面和专业的数据恢复。
 * [MicaRec](https://micalius.com/micarec/) - 查找 SD 卡和外置驱动器上的隐藏文件，并恢复已删除的录音及其他文件，扫描和预览免费，恢复文件需付费。
 * [R-Studio for Mac](http://www.r-studio.com/data_recovery_macintosh/) - 用于恢复损坏、删除或格式化磁盘数据的工具。
