@@ -2125,6 +2125,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SaneClick](https://saneclick.com) - Finder extension that adds right-click actions for file tasks, conversion, and developer tools. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [FlowVision](https://github.com/netdcy/FlowVision) - RWaterfall-style Image Viewer for macOS. [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lokii](https://lokii.huangy.top) - Ultra-fast, lightweight native macOS instant file search tool like Everything for Mac. [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
+* [Cihai](http://www.jianqingteng.com/qingtengfang/app/cihai) - Local filename search with its own index: results in milliseconds, filter by type, modified time, size and folder from the sidebar. No account, no background connection. [![][OSS]](https://github.com/GinKingteng/cihai-search) ![][FREE]
 * [fman](https://fman.io) - The first dual-pane file manager to integrate features from Sublime Text.
 * [ForkLift](https://binarynights.com/forklift/) - The most advanced dual pane file manager and file transfer client for macOS.
 * [Path Finder](https://www.cocoatech.com/) - File management app.
