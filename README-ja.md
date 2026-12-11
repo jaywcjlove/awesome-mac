@@ -1120,6 +1120,7 @@ Awesome Mac
 * [Teams](https://teams.live.com/) - 無料のオンライン会議とビデオ通話
 * [Teambition](https://www.teambition.com) - タスク、予定、ファイル、ディスカッションをまとめて扱えるチームコラボレーションツール。 ![][FREE]
 * [Telegram](https://desktop.telegram.org) - 速度とセキュリティに重点を置いたメッセージングアプリ。 [![][APP]](https://apps.apple.com/us/app/telegram/id747648890?platform=mac)
+* [TG AI](https://tgapp.ai) - AIチャットアシスタント、要約、翻訳、ワンタップ写真補正を内蔵した無料のTelegram互換macOSメッセンジャー。 [![][APP]](https://apps.apple.com/app/id6760183706?platform=mac) ![][FREE]
 * [Textual](https://github.com/Codeux-Software/Textual) - Internet Relay Chat (IRC)クライアント。 [![][OSS]](https://github.com/Codeux-Software/Textual)
 * [Unite](https://furnacecreek.org/unite/) - Mac用の唯一のネイティブGroupMeアプリ。
 * [Wavebox](https://wavebox.io) - Webアプリやチームツールを整理して使えるブラウザ型ワークスペース。

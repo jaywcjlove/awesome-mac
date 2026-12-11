@@ -963,6 +963,7 @@ Awesome Mac
 * [Slack](https://slack.com/) - 팀 커뮤니케이션 및 협업 도구. ![][FREE]
 * [Teambition](https://www.teambition.com) - 작업, 일정, 파일, 토론을 관리하는 팀 협업 도구. ![][FREE]
 * [Telegram](https://desktop.telegram.org/) - 속도와 보안에 중점을 둔 메시징 앱. [![][OSS]](https://github.com/telegramdesktop/tdesktop) ![][FREE]
+* [TG AI](https://tgapp.ai) - 내장 AI 채팅 어시스턴트, 메시지 요약, 번역 및 원탭 사진 보정 기능을 갖춘 무료 Telegram 호환 macOS 메신저입니다. [![][APP]](https://apps.apple.com/app/id6760183706?platform=mac) ![][FREE]
 * [Trina AX](https://ax.trina.app) - 공용 드라이브, 채팅방, 사람별 폴더 권한을 갖춘 셀프 호스팅 팀 AI 워크스페이스. [![][OSS]](https://github.com/trina-app/trina-ax) ![][FREE]
 * [Wavebox](https://wavebox.io) - 웹 앱과 팀 도구를 정리해 쓰는 브라우저형 워크스페이스.
 * [WhatsApp](https://www.whatsapp.com/) - 전 세계적으로 사용되는 메시징 앱. ![][FREE]

@@ -1124,6 +1124,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Teams](https://teams.live.com/) - Free online meetings and video calls
 * [Teambition](https://www.teambition.com) - Team collaboration tool for tasks, schedules, files, and discussions. ![][FREE]
 * [Telegram](https://desktop.telegram.org) - Messaging app with a focus on speed and security. [![][APP]](https://apps.apple.com/us/app/telegram/id747648890?platform=mac)
+* [TG AI](https://tgapp.ai) - Free Telegram-compatible messenger for macOS with built-in AI chat assistant, message summaries, translation, and one-tap photo enhancement. [![][APP]](https://apps.apple.com/app/id6760183706?platform=mac) ![][FREE]
 * [Textual](https://github.com/Codeux-Software/Textual) - Internet Relay Chat (IRC) client. [![][OSS]](https://github.com/Codeux-Software/Textual)
 * [Trina AX](https://ax.trina.app) - Team AI workspace with one shared drive, chat rooms and per-person folder permissions, on your own server. [![][OSS]](https://github.com/trina-app/trina-ax) ![][FREE]
 * [Unite](https://furnacecreek.org/unite/) - The only native GroupMe app for Mac.

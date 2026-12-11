@@ -876,6 +876,7 @@ Awesome Mac
 * [Slack](https://slack.com/) - 团队协作，沟通工具。
 * [Teams](https://teams.live.com/) - 免费在线会议和视频通话。
 * [Telegram](https://desktop.telegram.org) - 通讯新时代。
+* [TG AI](https://tgapp.ai) - 免费兼容 Telegram 的 macOS 客户端，内置 AI 聊天助手、消息摘要、翻译和一键图片增强功能。 [![][APP]](https://apps.apple.com/app/id6760183706?platform=mac) ![][FREE]
 * [Textual](https://www.codeux.com/textual) - 最受欢迎的世界与我们相关的 KPI 应用 for OS X。[![][OSS]](https://github.com/Codeux-Software/Textual)
 * [Teambition](https://www.teambition.com) - 提供任务、日程、文件和讨论功能的团队协作工具。![][FREE]
 * [WeChat](http://weixin.qq.com/cgi-bin/readtemplate?t=mac&platform=wx&lang=zh_CN) - 微信 for Mac ![][FREE]
