@@ -1944,6 +1944,7 @@ Awesome Mac
 * [blueutil](https://github.com/toy/blueutil) - 命令行蓝牙控制工具，可以配合[SleepWatcher](https://www.bernhard-baehr.de/)实现MacBook合盖瞬间关闭蓝牙，开盖自动打开蓝牙。这在使用蓝牙耳机时尤其有用。[![][OSS]](https://github.com/toy/blueutil) ![][FREE]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - 显示Mac中有关电池的实时信息。
 * [Core Tunnel](https://codinn.com/tunnel/) - 管理你的 SSH。 [![][APP]](https://apps.apple.com/cn/app/core-tunnel/id1354318707?platform=mac)
+* [Darklid](https://github.com/Optimas-p/darklid) - 合盖时保持 MacBook 唤醒并关闭内置屏幕，过热或电量不足时自动恢复正常睡眠。 [![][OSS]](https://github.com/Optimas-p/darklid) ![][FREE] ![][NAT]
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - 将屏幕使用记录自动生成你的日程时间线，支持本地 AI 模型。 [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - 在多显示器环境中将 macOS 的 Dock 锁定在一个屏幕上。 [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - 一款高效的 macOS 文件搜索工具，基于原生 Spotlight 引擎，支持极速搜索。[![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
