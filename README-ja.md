@@ -2059,6 +2059,7 @@ Awesome Mac
 * [Tiles](https://freemacsoft.net/tiles/) - 画面端、ショートカット、メニューバーでウィンドウを整列できるツール。 ![][FREE]
 * [Topit](https://github.com/lihaoyun6/Topit) - 任意のウィンドウを画面の最前面に固定。 [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](http://totalspaces.binaryage.com/) - ワークスペースの切り替えや把握をしやすくする管理ツール。
+* [Unwindow](https://geragaraza.com/apps/unwindow/) - ウィンドウ非表示ツール：ショートカット、または任意のウィンドウのしまうボタンを修飾キー＋クリックすると、フルスクリーンを含むすべての操作スペースのウィンドウを隠し、デスクトップだけを残します。 [![Open-Source Software][OSS Icon]](https://github.com/geragarazagh/unwindow) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [WindowShade](https://windowshade.aaronlau.me/en/) - タイトルバーをダブルクリックすると、ウィンドウがその場で細いバーに巻き上がります。ピン留めプレビューとピクチャ・イン・ピクチャにも対応。 [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windowsから乗り換えた人向けに、ウィンドウプレビュー付きのWindows風タスクバー、ウィンドウ単位のAlt-Tab、スクリーンショットツール、Ctrlショートカットをひとつにまとめたアプリ。
 * [yabai](https://github.com/koekeishiya/yabai) - キーボード操作中心のタイル型ウィンドウマネージャー。 [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)

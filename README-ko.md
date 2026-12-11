@@ -1671,6 +1671,7 @@ Awesome Mac
 * [Switch](https://switch-dev.sanyamgarg.com) - 모든 Space의 열린 창을 보여주고 입력으로 필터링할 수 있는 키보드 창 전환 도구. ![][FREE]
 * [Tiles](https://freemacsoft.net/tiles/) - 화면 가장자리, 단축키, 메뉴 막대로 창을 정렬하는 도구. ![][FREE]
 * [Total Spaces](http://totalspaces.binaryage.com/) - 작업 공간 전환과 배치를 위한 단축키를 제공하는 도구.
+* [Unwindow](https://geragaraza.com/apps/unwindow/) - 창 숨김 도구: 단축키를 누르거나 보조 키를 누른 채 아무 창의 최소화 버튼을 클릭하면 전체 화면을 포함한 모든 스페이스의 창을 숨기고 데스크톱만 남깁니다. [![Open-Source Software][OSS Icon]](https://github.com/geragarazagh/unwindow) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [WindowShade](https://windowshade.aaronlau.me/en/) - 제목 표시줄을 두 번 클릭하면 창이 그 자리에서 얇은 막대로 말려 올라갑니다. 고정 미리보기와 화면 속 화면도 지원합니다. [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windows에서 넘어온 사용자를 위해 창 미리보기가 있는 Windows 스타일 작업 표시줄, 창 단위 Alt-Tab, 캡처 도구, Ctrl 단축키를 하나로 모은 앱.
 * [yabai](https://github.com/koekeishiya/yabai) - 키보드 중심의 타일링 창 관리자. [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
