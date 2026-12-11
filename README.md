@@ -1143,6 +1143,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Mailspring](https://getmailspring.com/) - A beautiful, fast, and fully open source mail client. [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]
 * [N1](https://www.nylas.com/) - Extensible, open-source mail app, free for developers and $7/month for Pro. ![][OSS]
 * [Nylas Mail](https://nylas.com/nylas-mail/) - Extensible desktop mail app built on the modern web.  [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
+* [pidgoo](https://pidgoo.com) - Fast email, calendar, tasks and contacts app with no AI, no tracking and no server in between; your data stays encrypted on your Mac. ![][FREE] [![][APP]](https://apps.apple.com/app/id6818761345?platform=mac)
 * [Polymail](https://polymail.io/) - Simple, beautiful and powerful email client. ![][FREE]
 * [Postbox](https://www.postbox-inc.com) - Powerful, simple and beautiful email client, need to pay for a license.
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - Open-source IMAP mail client with instant local full-text search and a command line for scripts and AI agents. [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
