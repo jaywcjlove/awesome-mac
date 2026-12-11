@@ -1062,6 +1062,7 @@ Awesome Mac
 * [Loadout](https://loadout.migsilva.dev) - コーディングアシスタントが読み込む内容を確認・管理 — Claude Codeのスキル、サブエージェント、スラッシュコマンド、プラグイン、MCPサーバーを実際の使用回数付きで表示。 [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
 * [Lumilo](https://github.com/kotuke/lumilo) - Splash または llama.cpp サーバーを起動し、メモリと生成速度を表示し、Hugging Face からモデルをダウンロードするオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
 * [Maestro](https://runmaestro.ai) - 仕様駆動ワークフローで複数のAIコーディングエージェントを連携させるツール。 [![][OSS]](https://github.com/pedramamini/Maestro)
+* [Meldom](https://meldom.com) - Claude Code、Codex、OpenCodeを並列チャットとして実行するデスクトップアプリ。チャットごとに独立したGit worktreeを使え、権限リクエストはスマートフォンからも応答できるカードで表示され、エージェントがMCP経由で使うチケットトラッカーを内蔵。
 * [MiniClaw](https://miniclaw.bot) - 記憶機能と自動化機能を備えたローカルファーストの個人向けAIエージェント。 ![][FREE]
 * [Miolo](https://miolo.migsilva.dev) - それぞれが仕事の一部を担当し、実行前に確認を取り、学んだことを一つの記憶で共有する個人向けAIエージェントのオープンソースアプリ。 [![][OSS]](https://github.com/migsilva89/miolo) ![][FREE]
 * [MLX Stack](https://github.com/mukhanov/mlx-stack) - MLX と llama.cpp のモデルをメモリ予算に合わせてロードし、コーディングエージェント向けにローカルの OpenAI/Anthropic 互換 API、設定のバックアップと復元、ライブ監視を提供するネイティブメニューバーアプリ。 [![][OSS]](https://github.com/mukhanov/mlx-stack) ![][FREE] ![][NAT]
