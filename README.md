@@ -604,6 +604,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Network Analysis
 
+* [ANT – Advanced Network Toolkit](https://www.anttoolkit.com) - Sets up all the VLANs and IP addresses from different subnets on one or more Mac adapters within a second, saved as network profiles, plus Wi-Fi scan, LAN scan, ping, traceroute and more in one app and in the menu bar. ![][NAT]
 * [Charles](https://www.charlesproxy.com/) - HTTP proxy/monitor to view HTTP and HTTPS traffic.
 * [James](https://github.com/james-proxy/james) - Open-source proxy tool for checking and mapping requests with http as well as https. [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - Network monitor with a world map for visualizing network connections.
