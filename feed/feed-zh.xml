@@ -5,9 +5,25 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:14:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:13:02 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenCaptions</title>
+      <link>https://opencaptions.app</link>
+      <guid isPermaLink="false">b962d782a8506df8eeed9f51ef70ad0143b9a8f8:OpenCaptions</guid>
+      <pubDate>Fri, 11 Dec 2026 03:13:02 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: OpenCaptions
+Description: 开源的逐词动画字幕工具，在本机完成语音转写，不上传任何内容。同样支持 iPhone 和 iPad。
+Website: https://opencaptions.app
+Open Source: https://github.com/leogaudin/opencaptions
+App Store: https://apps.apple.com/app/id6820548922?platform=mac
+Commit: Add OpenCaptions to Audio and Video Tools (#5760)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b962d782a8506df8eeed9f51ef70ad0143b9a8f8</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: OpenCaptions<br/>Description: 开源的逐词动画字幕工具，在本机完成语音转写，不上传任何内容。同样支持 iPhone 和 iPad。<br/>Website: https://opencaptions.app<br/>Open Source: https://github.com/leogaudin/opencaptions<br/>App Store: https://apps.apple.com/app/id6820548922?platform=mac<br/>Commit: Add OpenCaptions to Audio and Video Tools (#5760)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b962d782a8506df8eeed9f51ef70ad0143b9a8f8]]></content:encoded>
+    </item>
     <item>
       <title>Plays</title>
       <link>https://github.com/velocityzen/Plays</link>
@@ -722,21 +738,6 @@ Open Source: https://github.com/ChengAoShen/gophony
 Commit: Add Gophony to Audio and Video Tools (#5551)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8140d2652c56738d77d4344d3149ac1e6e90fb98</description>
       <content:encoded><![CDATA[Category: 音频和视频 / 流媒体音乐播放器<br/>App: Gophony<br/>Description: 支持同步歌词、桌面歌词和十段均衡器的开源 YouTube Music 客户端，适用于 macOS、Windows 和 Linux。<br/>Website: https://chengaoshen.github.io/gophony/<br/>Open Source: https://github.com/ChengAoShen/gophony<br/>Commit: Add Gophony to Audio and Video Tools (#5551)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8140d2652c56738d77d4344d3149ac1e6e90fb98]]></content:encoded>
-    </item>
-    <item>
-      <title>Openbar</title>
-      <link>https://openbar.run</link>
-      <guid isPermaLink="false">7e5f856c5acfa575d224fdd2f937bd25d494a46e:Openbar</guid>
-      <pubDate>Mon, 07 Dec 2026 04:04:31 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: Openbar
-Description: 在刘海中列出 Claude Code、Codex 等 31 种编程代理的会话，可查看完整命令或差异后批准工具调用、回答问题并发送回复，另附菜单栏工具集。
-Website: https://openbar.run
-Open Source: https://github.com/wrr-studio/OpenBar
-Commit: Add Openbar to Menu Bar Tools (#4316)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Openbar<br/>Description: 在刘海中列出 Claude Code、Codex 等 31 种编程代理的会话，可查看完整命令或差异后批准工具调用、回答问题并发送回复，另附菜单栏工具集。<br/>Website: https://openbar.run<br/>Open Source: https://github.com/wrr-studio/OpenBar<br/>Commit: Add Openbar to Menu Bar Tools (#4316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e]]></content:encoded>
     </item>
   </channel>
 </rss>
