@@ -2254,6 +2254,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [AnyDesk](https://anydesk.com) - Provides remote access across multiple machines.
 * [ClawTank](https://github.com/HMAKT99/ClawTank) - Open-source RDP server for connecting to a Mac from standard Remote Desktop clients like Windows App and mstsc. [![][OSS]](https://github.com/HMAKT99/ClawTank) ![][FREE]
 * [Glass](https://glassdesk.dev) - Low-latency remote desktop for Mac and Linux that you view from any browser, with nothing to install on the viewing device. [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
+* [HGD Link](https://webvueblog.github.io/hgd-link/) - Free, open-source LAN-first remote desktop for macOS with 4.7MP/60 measured, a 120fps encode path, input, files, clipboard and 48 kHz audio. [![][OSS]](https://github.com/webVueBlog/hgd-link) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - Tiny menu-bar launcher for remote Macs, Tailscale discovery, Screen Sharing, and SSH. [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - Open-source remote desktop and remote support tool with end-to-end encrypted sessions. [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - GUI desktop client for FRP that puts local services on the internet with one click. [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
