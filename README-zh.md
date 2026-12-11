@@ -1996,6 +1996,7 @@ Awesome Mac
 * [Tuxera NTFS](http://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Mac 上的 NTFS 文件系统驱动。
 * [Uptick](https://chengffei.github.io/uptick/) - 开源的应用更新工具，从 App Store、Sparkle、Electron 更新源和 Homebrew 查找更新，安装前核对每个下载包。 [![][OSS]](https://github.com/chengffei/uptick) ![][FREE]
 * [WattMate](https://wattmateapp.com) - 在菜单栏中直接查看哪些应用和 AI 编程代理在消耗 MacBook 电池，显示真实瓦数，以及退出某个应用能换回的分钟数。 [![][APP]](https://apps.apple.com/app/id6803641012)
+* [Wide Awake](https://builders.tinkererslabs.com/wideawake/) - 开源的菜单栏和命令行工具，即使合上盖子也能让 Mac 保持唤醒。 [![][OSS]](https://github.com/onlyoneaman/wideawake) ![][FREE] ![][NAT]
 
 ### 窗口管理
 
