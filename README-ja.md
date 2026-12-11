@@ -1729,6 +1729,7 @@ Awesome Mac
 * [Stash](https://github.com/brentc22/stash) - macOS 27 向けのオープンソースのメニューバーアイコン非表示ツールで、ステータス項目を1つの矢印の後ろにまとめます。 [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]
 * [Thaw](https://github.com/stonerl/Thaw) - メニューバーアイテムの表示・非表示のための強力なメニューバー管理ツール。 [![][OSS]](https://github.com/stonerl/Thaw)
 * [SketchyBar](https://github.com/FelixKratz/SketchyBar) - 高度にカスタマイズ可能なmacOSステータスバーの代替。 [![][OSS]](https://github.com/FelixKratz/SketchyBar) ![][FREE]
+* [SnowDesk](https://huitu.duckdns.org/snowdesk/) - macOSのウィンドウやDockの上に雪が積もりつららが伸びるネイティブSwift＆Metal製メニューバーアプリ。ミニ除雪車やオフラインのジェスチャー操作にも対応。 ![][NAT]
 * [SoundLadder](https://github.com/dirkkredinger/SoundLadder) - 優先順位リストに従ってオーディオ出力を選び、優先デバイスが未接続なら次の接続済みデバイスへ自動で切り替えるメニューバーアプリ。 [![][OSS]](https://github.com/dirkkredinger/SoundLadder) ![][FREE] ![][NAT]
 * [Spaced](https://sindresorhus.com/spaced) - メニューバーアイテムをグループに整理。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - すべてのディスクの使用量と空き容量を、メニューバー（リング・バー・数値）とデスクトップウィジェットで表示し、残りが少ないと色で警告します。 [![][OSS]](https://github.com/DenisVisualStudio/SpaceGlance) ![][FREE] ![][NAT]
