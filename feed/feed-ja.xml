@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:23:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:17:44 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Verre</title>
+      <link>https://github.com/EveningStudy/verre</link>
+      <guid isPermaLink="false">d4208ed3b9bac7f180749b289dc440ad72f89acf:Verre</guid>
+      <pubDate>Fri, 11 Dec 2026 06:17:44 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Verre
+Description: Claude Code、Codex など 22 種のコーディングエージェント CLI をプロンプト注入なしで 1 つのウィンドウに統合し、生の JSON ログ検証・親子セッション並列表示・Tailscale モバイル承認に対応する約 14 MB の Rust 製オープンソースクライアント。
+Open Source: https://github.com/EveningStudy/verre
+Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Verre<br/>Description: Claude Code、Codex など 22 種のコーディングエージェント CLI をプロンプト注入なしで 1 つのウィンドウに統合し、生の JSON ログ検証・親子セッション並列表示・Tailscale モバイル承認に対応する約 14 MB の Rust 製オープンソースクライアント。<br/>Open Source: https://github.com/EveningStudy/verre<br/>Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf]]></content:encoded>
+    </item>
     <item>
       <title>PzzaCode</title>
       <link>https://code.pzza.works</link>
@@ -724,20 +738,6 @@ Open Source: https://github.com/wrr-studio/OpenBar
 Commit: Add Openbar to Menu Bar Tools (#4316)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Openbar<br/>Description: Claude Code、Codex など31種類のコーディングエージェントのセッションをノッチに一覧表示し、コマンドや差分を確認しながらツール実行の許可、質問への回答、返信ができるアプリ。メニューバーツール集付き。<br/>Website: https://openbar.run<br/>Open Source: https://github.com/wrr-studio/OpenBar<br/>Commit: Add Openbar to Menu Bar Tools (#4316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e]]></content:encoded>
-    </item>
-    <item>
-      <title>Heres</title>
-      <link>https://github.com/trenchrun/heres</link>
-      <guid isPermaLink="false">162767718e2cecfb08d9421962f4170c84fdc70c:Heres</guid>
-      <pubDate>Mon, 07 Dec 2026 03:34:47 GMT</pubDate>
-      <category>開発ツール / バージョン管理</category>
-      <description>Category: 開発ツール / バージョン管理
-App: Heres
-Description: worktreeの概要、エージェントのノート、差分レビューを備えた、AIコーディングエージェントと共に作業するための軽量なGitクライアント。
-Open Source: https://github.com/trenchrun/heres
-Commit: Add Heres to Version Control (#5546)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c</description>
-      <content:encoded><![CDATA[Category: 開発ツール / バージョン管理<br/>App: Heres<br/>Description: worktreeの概要、エージェントのノート、差分レビューを備えた、AIコーディングエージェントと共に作業するための軽量なGitクライアント。<br/>Open Source: https://github.com/trenchrun/heres<br/>Commit: Add Heres to Version Control (#5546)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c]]></content:encoded>
     </item>
   </channel>
 </rss>
