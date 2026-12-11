@@ -1438,6 +1438,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Opera](https://www.opera.com) - Experience faster, distraction-free browsing with Ad blocking, and browse privately. ![][FREE]
 * [Ora](https://github.com/the-ora/browser) - Open-source browser with spaces, tab management, and a vertical sidebar. [![][OSS]](https://github.com/the-ora/browser) ![][FREE]
 * [Orion](https://browser.kagi.com/) - Lightweight WebKit-based browser with support for Chrome and Firefox extensions. ![][FREE]
+* [Oya Browser](https://oyabrowser.com) - Records browser tasks as playbooks that AI agents can replay with new inputs.
 * [Pilion](https://pilion.echovic.com/en/) - Open-source browser that lets Claude Code, Codex and other ACP agents drive your signed-in tabs over MCP, with approvals and one-click takeover. [![][OSS]](https://github.com/echoVic/pilion-browser) ![][FREE]
 * [qutebrowser](https://www.qutebrowser.org/) - A keyboard-driven, vim-like browser based on Python and Qt. [![][OSS] ![][FREE]](https://github.com/qutebrowser/qutebrowser)
 * [Roar](https://roarbrowser.app/) - Open-source agentic browser that uses local or bring-your-own AI models to navigate, read and fill the web for you. [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
