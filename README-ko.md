@@ -798,6 +798,7 @@ Awesome Mac
 * [LumaView](https://ixiehao.github.io/LumaView/en/) - 폴더 탐색, EXIF 정보 확인과 여러 페이지 PDF 보기를 지원하는 간결한 네이티브 이미지 뷰어. [![][OSS]](https://github.com/ixiehao/LumaView) ![][FREE]
 * [Mottie](https://recouse.me/apps/mottie/) - dotLottie 파일용 Quick Look 확장 기능을 갖춘 네이티브 Lottie 애니메이션 플레이어. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id6743446238?pt=120474400&ct=awesome-mac&mt=8)
 * [PicGo](https://github.com/Molunerfinn/PicGo) - 이미지 호스팅 업로드 도구. [![][OSS]](https://github.com/Molunerfinn/PicGo)
+* [PixCuller](https://pixculler.idealy.ch/) - iPhone, Android 휴대폰 또는 모든 폴더의 사진을 큰 화면에서 정리하는 무료 앱. 여행별 그룹화, 비슷한 사진 나란히 비교, USB 일괄 삭제를 지원하며 사진 분석은 기기 안에서 이루어집니다. ![][FREE]
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 자르기, 크기 조정, 주석, PNG·JPG·WebP·HEIC 변환을 지원하는 이미지 뷰어 겸 편집기. ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - 이미지를 일괄 변환·압축·크기 조정·이름 변경하여 웹용 JPEG, PNG, WebP, AVIF로 내보내는 도구. 반응형 너비와 프리셋을 지원하며 아무것도 업로드하지 않습니다. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [RightFont](http://rightfontapp.com/) - 글꼴 관리 및 동기화 앱.
