@@ -1481,6 +1481,7 @@ Awesome Mac
 * [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) - SFTP, FTP, S3를 지원하는 듀얼 패널 파일 관리자로, 네트워크 공유는 잠자기 후 자동으로 다시 연결되고 7z와 RAR 압축을 다루며 macFUSE 없이 USB로 Android 휴대폰을 열 수 있음. 개인 및 비상업적 이용은 무료. ![][NAT]
 * [Blankly](https://github.com/Guf-Hub/blankly) - 단축키나 우클릭 메뉴로 열려 있는 Finder 폴더에 새 파일이나 폴더를 만들고, 사용자 템플릿도 지원. [![][OSS]](https://github.com/Guf-Hub/blankly) ![][FREE] ![][NAT]
 * [Dazzi](https://dazziapp.com/) - 문서, 채팅, 메일 안의 내용을 검색하고 출처와 함께 답하며, 같은 파일의 여러 버전을 하나로 묶어 보여주는 AI 파일 관리자.
+* [DirDeck](https://dirdeck.com/en/) - 1~4분할 패널, 탭, 계층형 북마크, 빠른 로컬 검색, 슈퍼 미리보기, 압축 파일 직접 편집, 파일 마인드맵, 이미지·PDF·일괄 이름 변경 도구, 플로팅 파일, 디스크 정리를 하나로 담은 파일 워크스페이스로 7일 무료 체험을 지원. [![][APP]](https://apps.apple.com/app/dirdeck/id6794571378?mt=12) ![][NAT]
 * [DropKeeper](https://direcat.net/dropkeeper/) - 새로 다운로드한 파일마다 만료 시간을 지정하고 만료된 파일을 휴지통으로 옮기는 오픈 소스 앱(실행 취소 지원). [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - Windows 11 파일 탐색기처럼 동작하는 네이티브 파일 관리자. Enter로 열기, F2로 이름 바꾸기, 잘라내기와 붙여넣기, 경로를 직접 입력하는 주소 표시줄 지원. [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
 * [FileCat](https://github.com/benny-cz/FileCat) - 맞춤 설정 가능한 다중 패널, 탭, 내장 뷰어를 갖춘 오픈 소스 파일 관리자. [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
