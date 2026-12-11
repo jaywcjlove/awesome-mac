@@ -1388,6 +1388,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [StockDock](https://github.com/simonsruggi/StockDock) - App da barra de menus para ações, ETFs e criptomoedas em tempo real, além do lucro/prejuízo da carteira. Focado em privacidade, sem conta, com várias moedas. [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]
 * [MRRDock](https://github.com/simonsruggi/MRRDock) - App da barra de menus que soma seu MRR do Stripe, RevenueCat, Paddle, Lemon Squeezy, Polar, Dodo Payments e Gumroad em um único total. Várias moedas, chaves guardadas no Keychain, sem conta. [![][OSS]](https://github.com/simonsruggi/MRRDock) ![][FREE]
 * [Moony](https://moonyfinance.com) - App de finanças pessoais para acompanhar contas, investimentos, criptomoedas, imóveis e empréstimos em um banco de dados local criptografado, sem conta, sem nuvem e sem telemetria. [![][OSS]](https://github.com/fiiles/Moony) ![][FREE]
+* [Balanced](https://kayabyte.dev/mac/balanced/) - Converte extratos bancários e de cartão, relatórios de repasse e faturas em arquivos CSV e contábeis conferidos, no seu Mac, sem enviar nada.
 
 ## Criptografia
 
