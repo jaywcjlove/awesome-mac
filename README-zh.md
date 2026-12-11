@@ -1546,6 +1546,7 @@ Awesome Mac
 * [Dropover](https://dropoverapp.com/) - 用于暂存和搬运拖拽文件、文本与链接的临时置物架。 [![][APP]](https://apps.apple.com/cn/app/dropover-easier-drag-drop/id1355679052?platform=mac)
 * [cmd+x](https://apps.apple.com/app/cmd-x/id6754665762?platform=mac) - 使用 Ctrl+Opt+Delete 启动活动监视器，在 Finder 中用 Cmd+X 剪切并移动文件。
 * [Deskmark](https://apps.apple.com/app/Deskmark/6755948110?platform=mac) - 给桌面添加水印，适合录制视频时使用。[![][APP]](https://apps.apple.com/app/Deskmark/6755948110?platform=mac)
+* [DIYPets](https://github.com/smresponsibilities/diypets) - 跨平台 Rust 桌面吉祥物引擎，支持多宠物群和精灵工坊，并内置 MCP 服务器，可让编码代理触发宠物反应、气泡对话和玩具。 [![][OSS]](https://github.com/smresponsibilities/diypets) ![][FREE] ![][NAT]
 * [Driftwall](https://driftwall.kamaldhital.com) - 将任意视频文件作为循环播放的动态壁纸，显示在桌面图标后方，支持所有显示器。 [![][OSS]](https://github.com/dhitalkamal/driftwall) ![][FREE]
 * [Earth Now](https://hensobo.github.io/earth-now/) - 将实时 3D 地球设为桌面壁纸，呈现真实的太阳位置、城市灯光和卫星云图。 [![][OSS]](https://github.com/Hensobo/earth-now) ![][FREE]
 * [escrcpy](https://github.com/viarotel-org/escrcpy) - 使用图形化的 Scrcpy 显示和控制您的 Android 设备，由 Electron 驱动。[![][OSS]](https://github.com/viarotel-org/escrcpy) ![][FREE]
