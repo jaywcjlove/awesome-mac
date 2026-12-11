@@ -2219,6 +2219,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SiliconScope](https://siliconscope.calidalab.ai) - Sudoless Apple Silicon system monitor (menu bar + dashboard) with first-class ANE, Media Engine and memory-bandwidth tracking plus an E/P-core breakdown — the chip-level signals Activity Monitor doesn't show. [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - Keeps your laptop awake with lid-closed support, auto-off timer, and battery-floor cutoff. [![][OSS]](https://github.com/Aboudjem/Sleepless)
 * [Sleepr](https://sleepr.app/) - Sleepr brings back sleep timer on macOS. [![][APP]](https://apps.apple.com/us/app/sleepr-app/id6465683427?platform=mac)
+* [Slipout](https://slipout.app) - Native macOS away-screen that blocks input across all displays, keeps your Mac awake without root, blurs code with live Frosted Glass, and tracks live approval alerts for 7 AI coding tools plus local stdio MCP. ![][NAT]
 * [Sloth](https://sveinbjorn.org/sloth/) - Shows all open files, directories, sockets, pipes and devices in use by all running processes. [![][OSS]](https://github.com/sveinbjornt/Sloth/) ![][FREE]
 * [SteerMouse](https://plentycom.jp/en/steermouse/) - Customize mouse buttons, wheel behavior, and cursor speed.
 * [SwiftQuit](https://github.com/onebadidea/swiftquit/) - Enables automatic quitting of macOS apps when closing their windows. [![][OSS]](https://github.com/onebadidea/swiftquit) ![][FREE]
