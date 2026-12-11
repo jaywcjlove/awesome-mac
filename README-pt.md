@@ -1095,6 +1095,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - Ferramenta completa e profissional de recuperação de dados para a maioria dos casos.
 * [DiskWarrior](https://www.alsoft.com/DiskWarrior/) - A ferramenta de reparo e recuperação mais avançada do mundo para Mac.
+* [NoteRescue](https://kayabyte.dev/mac/noterescue/) - Encontra o que sumiu ou mudou em Notas, Contatos, Safari, Calendário, Lembretes e Gravador dentro de snapshots do Time Machine e backups do iPhone, e restaura. [![][APP]](https://apps.apple.com/app/noterescue-recover-notes/id6834535687)
 * [R-Studio for Mac](https://www.r-studio.com/data_recovery_macintosh/) - Ferramenta de recuperação de dados para discos danificados, apagados ou formatados.
 * [SuperDuper!](https://shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - Backups de disco totalmente inicializáveis, sem complicações.
 * [Disk Drill](https://www.cleverfiles.com/) - Ferramenta gratuita de recuperação de dados. Também possui uma versão PRO.

@@ -996,6 +996,7 @@ Awesome Mac
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - 가장 진보된 Mac 수리 및 복구 도구.
 * [Disk Drill](https://www.cleverfiles.com/) - 무료 데이터 복구 도구. ![][FREE]
 * [MicaRec](https://micalius.com/micarec/) - SD 카드와 외장 드라이브에서 숨김 파일을 찾고 삭제된 녹음 등 파일을 복구하는 도구로, 스캔과 미리 보기는 무료이며 복구는 유료입니다.
+* [NoteRescue](https://kayabyte.dev/mac/noterescue/) - Time Machine 스냅샷과 iPhone 백업에서 메모, 연락처, Safari, 캘린더, 리마인더, 음성 메모의 사라지거나 변경된 항목을 찾아 복원하는 앱. [![][APP]](https://apps.apple.com/app/noterescue-recover-notes/id6834535687)
 * [R-Studio for Mac](http://www.r-studio.com/data_recovery_macintosh/) - 손상되었거나 삭제되었거나 포맷된 디스크 데이터를 복구하는 도구.
 * [SuperDuper!](https://shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - 부팅 가능한 디스크 백업 도구.
 
