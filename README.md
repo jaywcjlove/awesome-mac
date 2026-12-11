@@ -1194,6 +1194,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Carol](https://github.com/AnaghSharma/Carol) - A minimal and beautiful lyrics app for macOS. [![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - Free, offline clip maker that turns long videos into short vertical clips with captions and no watermark. [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](https://cogx.org/) - Free, open-source audio player. [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
+* [CoreView](https://coreview.acgao.com/?ref=awesome-mac&utm_source=awesome-mac) - Live viewer for UniFi Protect, ONVIF and RTSP cameras that shows every camera at once with low latency and reconnects dropped streams on its own; also on Apple TV, iPhone and iPad. [![][APP]](https://apps.apple.com/us/app/coreview-for-ip-cameras/id6767356494?platform=mac)
 * [CutVoke](https://github.com/frankShan001/CutVoke) - Open-source, local-first video editor with a built-in MCP server, so AI agents and you edit the same multi-track timeline. [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - Free, cross-platform video editing, color grading, video effects and audio editing software.
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - Media player with broad audio and video format support.
