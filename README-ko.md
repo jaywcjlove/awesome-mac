@@ -517,6 +517,7 @@ Awesome Mac
 * [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) - 로컬 SSH 키와 Git 신원을 관리하는 네이티브 macOS 앱입니다. [![][OSS]](https://github.com/Stmol/ssh-keys-manager-macos-app) ![][FREE] ![][NAT]
 * [Starcat](https://starcat.ink/) - 저장한 저장소를 검색 가능한 AI 지원 지식 베이스로 전환하는 네이티브 로컬 우선 GitHub Stars 관리 도구. [![][OSS]](https://github.com/starcat-app/Starcat) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/starcat-for-github/id6788809803?mt=12)
 * [StarUML](http://staruml.io) - 강력한 UML 앱.
+* [Streambench](https://streambench.app) - Kafka, Redpanda, NATS JetStream용 로컬 macOS GUI. 토픽 탐색, 메시지 테일, 컨슈머 랙 확인, JetStream 스트림과 KV 버킷 관리를 지원합니다.
 * [Swiftify](https://objectivec2swift.com/#/xcode-extension/) - Objective-C to Swift 변환기.
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - 호스트 관리 및 전환 앱. [![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
 * [Switzy](https://github.com/yefga/Switzy) - Git 신원 전환과 SSH 키 관리를 위한 오픈 소스 도구입니다. [![][OSS]](https://github.com/yefga/Switzy) ![][FREE]
