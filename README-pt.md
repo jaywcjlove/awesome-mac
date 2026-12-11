@@ -1825,6 +1825,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Launchy](https://apple.co/3PLI2AH) - Um lançador e alternador de apps que usa um menu radial.
 * [Lazy](https://www.lazy-app.com/) - Comandos pelo teclado para gerenciar o seu ambiente diretamente do seu Mac.
 * [Linear Mouse](https://linearmouse.app/) - Controle total do mouse. Altere a velocidade, a direção da rolagem, o tipo de ponteiro e muito mais. [![][OSS]](https://github.com/linearmouse/linearmouse)
+* [NudgeLine](https://nudgeline.web.app/en) - Barra de linha do tempo nativa na borda da tela do macOS para eventos do calendário de hoje, Lembretes da Apple e links de reunião com um clique. [![][OSS]](https://github.com/rareram/NudgeLine) ![][FREE] ![][NAT]
 * [TaBear](https://www.tabear.app/) - Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Macaify](https://macaify.com) - Uso rápido do ChatGPT, leve, limpo e com foco no teclado. ![][FREE]
 * [Mac Mouse Fix](https://macmousefix.com) - Uma forma simples de melhorar o seu mouse. [![][OSS]](https://github.com/noah-nuebling/mac-mouse-fix) ![][FREE]
