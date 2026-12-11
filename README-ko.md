@@ -1294,6 +1294,7 @@ Awesome Mac
 * [Maccy](https://maccy.app/) - 가벼운 클립보드 관리자. [![][OSS]](https://github.com/p0deje/Maccy) ![][FREE]
 * [Mask This](https://github.com/tseylerd/MaskThis) - 클립보드의 민감한 정보를 마스킹해 주는 메뉴 바 도구. [![][OSS]](https://github.com/tseylerd/MaskThis) ![][FREE]
 * [Nimclip](https://hukdoesn.github.io/Nimclip/) - 검색, 태그, 이미지 기록을 지원하는 로컬 우선 클립보드 기록 관리자. [![][OSS]](https://github.com/hukdoesn/Nimclip) ![][FREE] ![][NAT]
+* [Paste It!](https://paste-it.app) - 시각적 카드, Apple Vision 스크린샷 OCR 검색, 커스텀 폴더, Paste Stack, 선택형 읽기 전용 로컬 MCP 서버를 갖춘 로컬 우선 네이티브 클립보드 매니저. [![][OSS]](https://github.com/yipeng-git/paste-it) ![][FREE] ![][NAT]
 * [Paste](https://pasteapp.io/) - 세계 최고의 클립보드 관리자.
 * [PastePlus](https://pasteplus.akang.store/en) - 네이티브 Swift 6 기반 클립보드 기록(빨래줄·카드·커서 추적), 스크린샷 주석 및 스크롤 캡처, 자동 줌 화면 녹화, 화면 고정 및 콜라주를 지원하는 로컬 우선 도구(macOS / Windows 지원). [![][OSS]](https://github.com/k7airos/PastePlus) ![][FREE] ![][NAT]
 * [Pastille](https://getpastille.pages.dev) - Mac과 GNOME용 오픈소스 키보드 중심 클립보드 관리자로, 이미지 속 텍스트 검색과 보드를 지원하며 기록은 디스크에 암호화됩니다. [![][OSS]](https://github.com/getpastille/pastille) ![][FREE] ![][NAT]
