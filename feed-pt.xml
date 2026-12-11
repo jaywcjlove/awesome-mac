@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:13:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:18:31 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MSnip</title>
+      <link>https://msnip.online/?lang=en</link>
+      <guid isPermaLink="false">7aa30941927da15493749b943b7fbf03994c5c42:MSnip</guid>
+      <pubDate>Fri, 11 Dec 2026 03:18:31 GMT</pubDate>
+      <category>Design e Produto / Ferramentas de Captura de Tela</category>
+      <description>Category: Design e Produto / Ferramentas de Captura de Tela
+App: MSnip
+Description: Ferramenta nativa de barra de menus em Swift (~3 MB) para capturas de tela, fixação na mesa, captura com rolagem bidirecional, gravação em MP4/GIF, OCR offline e tradução no local ou por seleção.
+Website: https://msnip.online/?lang=en
+Commit: Add MSnip to Screenshot Tools (#5761)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42</description>
+      <content:encoded><![CDATA[Category: Design e Produto / Ferramentas de Captura de Tela<br/>App: MSnip<br/>Description: Ferramenta nativa de barra de menus em Swift (~3 MB) para capturas de tela, fixação na mesa, captura com rolagem bidirecional, gravação em MP4/GIF, OCR offline e tradução no local ou por seleção.<br/>Website: https://msnip.online/?lang=en<br/>Commit: Add MSnip to Screenshot Tools (#5761)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42]]></content:encoded>
+    </item>
     <item>
       <title>OpenCaptions</title>
       <link>https://opencaptions.app</link>
@@ -722,20 +736,6 @@ Open Source: https://github.com/zhanghucheng/stepcast
 Commit: Add StepCast to Screen Recording (#5426)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9</description>
       <content:encoded><![CDATA[Category: Design e Produto / Gravação de Tela<br/>App: StepCast<br/>Description: Gravador de passos na barra de menus que transforma cliques em guias HTML interativos, tutoriais em Markdown e capturas com dados sensíveis ocultados, com cofre local pesquisável e planos gratuito e pago.<br/>Website: https://stepcast.meloza.app<br/>Open Source: https://github.com/zhanghucheng/stepcast<br/>Commit: Add StepCast to Screen Recording (#5426)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a145a0e42806510b79bc1b6a485e8b82eee08d9]]></content:encoded>
-    </item>
-    <item>
-      <title>Stenografista</title>
-      <link>https://github.com/pantafive/stenografista</link>
-      <guid isPermaLink="false">d5dd7389805ed95d0cc669836f507ed4c273aeed:Stenografista</guid>
-      <pubDate>Fri, 04 Dec 2026 04:40:11 GMT</pubDate>
-      <category>Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio</category>
-      <description>Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio
-App: Stenografista
-Description: Gravador de chamadas que transcreve, identifica os falantes e resume chamadas de qualquer app no próprio dispositivo, com busca em texto completo e um servidor MCP local para agentes de IA.
-Open Source: https://github.com/pantafive/stenografista
-Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio<br/>App: Stenografista<br/>Description: Gravador de chamadas que transcreve, identifica os falantes e resume chamadas de qualquer app no próprio dispositivo, com busca em texto completo e um servidor MCP local para agentes de IA.<br/>Open Source: https://github.com/pantafive/stenografista<br/>Commit: Add Stenografista to Audio Record and Process (EN/ZH/JA/KO/PT) (#5425)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5dd7389805ed95d0cc669836f507ed4c273aeed]]></content:encoded>
     </item>
   </channel>
 </rss>
