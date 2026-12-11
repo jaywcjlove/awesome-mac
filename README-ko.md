@@ -1621,6 +1621,7 @@ Awesome Mac
 * [Strategr](https://khrykin.github.io/strategr/) - 하루를 타임박싱으로 정리하는 시간 관리 도구. [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - 트리거 버튼을 누른 채 궤적을 그려 단축키, 앱 실행, 창 작업, Shell/AppleScript 등을 실행하는 마우스 제스처 도구. [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
 * [SuperCorners](https://supercorners.vercel.app/) - 화면 모서리를 사용자 정의 워크플로 트리거로 바꾸는 도구. [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
+* * [SweetSwitch](https://switch.sweetai.work) - 포인터를 화면 가장자리 너머로 이동해 두 대의 컴퓨터(Windows 및 macOS)에서 키보드와 마우스를 공유하고, 클립보드 동기화, 파일 전송, 원격 화면을 지원합니다. ![][FREE]
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - 맞춤형 작업 막대와 AI 확장을 갖춘 텍스트 효율 도구. [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
 * [Table Habit](https://github.com/FriesI23/mhabit) – 성장 곡선과 오프라인 우선 동기화를 지원하는 습관 추적기. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream을 포크한 앱으로, 프랑스어와 영어 음성을 Mac에서만 따라가며 재촬영 감지와 음성 명령을 지원합니다. [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
