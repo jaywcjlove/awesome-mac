@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:24:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tako</title>
+      <link>https://takocore.com</link>
+      <guid isPermaLink="false">351a55a4ac53ddd86625464bc07d1584b5897103:Tako</guid>
+      <pubDate>Fri, 11 Dec 2026 09:24:41 GMT</pubDate>
+      <category>Terminal Apps</category>
+      <description>Category: Terminal Apps
+App: Tako
+Description: Native macOS terminal with a session sidebar, tiled and floating panes, and search across every tab&apos;s history; its Rust engine also runs in an iOS SSH app.
+Website: https://takocore.com
+Open Source: https://github.com/alex09x/tako
+Commit: Add Tako to Terminal Apps (#5786)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/351a55a4ac53ddd86625464bc07d1584b5897103</description>
+      <content:encoded><![CDATA[Category: Terminal Apps<br/>App: Tako<br/>Description: Native macOS terminal with a session sidebar, tiled and floating panes, and search across every tab&apos;s history; its Rust engine also runs in an iOS SSH app.<br/>Website: https://takocore.com<br/>Open Source: https://github.com/alex09x/tako<br/>Commit: Add Tako to Terminal Apps (#5786)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/351a55a4ac53ddd86625464bc07d1584b5897103]]></content:encoded>
+    </item>
     <item>
       <title>Paste It!</title>
       <link>https://paste-it.app</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/Kombuchelada/glowbar
 Commit: Add Glowbar to Menu Bar Tools (#5562)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9b471feeb96a323824931a1c9f6de921c35ae28a</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Glowbar<br/>Description: Open-source menu bar app for the RGB LED light bar on GIGABYTE AORUS FO-series monitors, with a CLI and Home Assistant support.<br/>Website: https://kombuchelada.github.io/glowbar/<br/>Open Source: https://github.com/Kombuchelada/glowbar<br/>Commit: Add Glowbar to Menu Bar Tools (#5562)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9b471feeb96a323824931a1c9f6de921c35ae28a]]></content:encoded>
-    </item>
-    <item>
-      <title>Sysbar</title>
-      <link>https://sysbar.atanur.dev/</link>
-      <guid isPermaLink="false">18cc5e361785dd9e51515860ecf6b9ed8260789d:Sysbar</guid>
-      <pubDate>Mon, 07 Dec 2026 08:23:59 GMT</pubDate>
-      <category>Utilities / Menu Bar Tools</category>
-      <description>Category: Utilities / Menu Bar Tools
-App: Sysbar
-Description: Open-source app that puts everyday tools around the notch, from a window switcher and launcher to dictation and a system monitor.
-Website: https://sysbar.atanur.dev/
-Open Source: https://github.com/Atanur/sysbar
-Commit: Add Sysbar to Menu Bar Tools (#5541)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d</description>
-      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Sysbar<br/>Description: Open-source app that puts everyday tools around the notch, from a window switcher and launcher to dictation and a system monitor.<br/>Website: https://sysbar.atanur.dev/<br/>Open Source: https://github.com/Atanur/sysbar<br/>Commit: Add Sysbar to Menu Bar Tools (#5541)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18cc5e361785dd9e51515860ecf6b9ed8260789d]]></content:encoded>
     </item>
   </channel>
 </rss>
