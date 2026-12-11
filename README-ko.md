@@ -1518,6 +1518,7 @@ Awesome Mac
 * [Hue Configurator](https://github.com/syky27/hue-configurator) - Philips Hue 집을 설정합니다: 방과 구역, 장면, 스위치와 모션 센서 프로그램, 펌웨어 업데이트, 브리지 백업을 로컬 네트워크에서만 처리합니다. [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
 * [macUSB](https://github.com/Kruszoneq/macUSB) - Apple Silicon Mac용 부팅 가능한 macOS/OS X 설치 프로그램 생성기. [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - 로컬 AI 모델로 사진과 동영상을 업스케일, 노이즈 제거, 복원하는 오픈소스 앱. [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
+* [lostSomething](https://venkat-rj.github.io/lostSomething/) - Mac에 내장된 Bluetooth로 잃어버린 기기까지의 거리를 보여 주고 그 위치까지 안내하는 오픈소스 찾기 도구. [![][OSS]](https://github.com/Venkat-RJ/lostSomething) ![][FREE]
 * [Lucid](https://lucid-wallpaper.vercel.app) - 우주, 자연, 바다 루프 영상과 Apple Aerials를 모든 디스플레이에 보여 주는 4K 라이브 배경화면 앱. [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]
 * [Mirrorcord](https://az-13.github.io/mirrorcord/) - iPhone 미러링을 쓸 수 없는 Mac에서 USB로 연결한 iPhone을 창에 띄워 보고 조작하는 오픈 소스 앱입니다. [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
 * [Nifro](https://github.com/PathGao/Nifro) - 웹사이트를 설정 가능한 데스크톱 배경화면으로 바꾸고, 디스플레이마다 별도 화면을 설정할 수 있습니다. [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
