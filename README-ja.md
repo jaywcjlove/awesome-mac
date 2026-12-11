@@ -1747,6 +1747,7 @@ Awesome Mac
 * [Vortex](https://vortex-notch.web.app) - 集中タイマー、クリップボード履歴、新しいビルドを自動で受け取るファイル置き場、OCR付きで画面から作るタスク、Claude Codeが値を見ないまま使えるキーをまとめたMacBookノッチアプリ。 [![][OSS]](https://github.com/OrtexIsArtem/vortex) ![][FREE] ![][NAT]
 * [WandelBar](https://github.com/alexiosus/WandelBar) - ぼかし、色合い、影、テクスチャ、プリセット、Spaceごとの設定でメニューバーの背景をカスタマイズ。 [![][OSS]](https://github.com/alexiosus/WandelBar) ![][FREE] ![][NAT]
 * [Week Number](https://sindresorhus.com/week-number) - メニューバーに現在の週番号を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6502579523?platform=mac)
+* [Where’s My Cursor (鼠标在哪里)](https://mouse.lowpower.me/) - メニューバーのマウス位置表示ツールで、通常の移動ではシステムポインターのまま、素早い移動で軌跡が表示され、振ると拡大し、マルチディスプレイ、Apple シリコンと Intel、macOS 14+ に対応。 ![][FREE] ![][NAT]
 * [Whoprrr](https://whoprrr.app/?from=github) - ウィンドウのスナップ、クリップボード履歴、キーとマウスのリマップ、システムEQ、仮想マイク、ディスプレイ制御をまとめ、機器が変わるとレシピで設定を切り替えるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/ticodb/whoprrr) ![][NAT]
 * [Work Hours](https://github.com/niteoweb/work-hours-mac) - メニューバーから勤務時間を追跡するシンプルなアプリ。 [![][OSS] ![][FREE]](https://github.com/niteoweb/work-hours-mac)
 * [Xbar](https://xbarapp.com/) - あらゆるスクリプトやプログラムの出力をmacOSメニューバーに表示（BitBarのリブート版）。 [![][OSS] ![][FREE]](https://github.com/matryer/xbar)

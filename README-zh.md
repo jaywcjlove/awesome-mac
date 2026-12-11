@@ -1835,6 +1835,7 @@ Awesome Mac
 * [Xbar](https://xbarapp.com/) - 将任何脚本或程序的输出作为小工具放入 macOS 菜单栏(原 BitBar)[![][OSS] ![][FREE]](https://github.com/matryer/xbar)
 * [YANA](https://github.com/veaceslavmafteiaevoluta/yana) - 将 MacBook 刘海变成灵动岛，提供媒体控制、音量和亮度提示、通知、信息、iPhone 通话、日历、天气、计时器和文件暂存架。 [![][OSS]](https://github.com/veaceslavmafteiaevoluta/yana) ![][FREE] ![][NAT]
 * [YummyOrange](https://yummyorange.com) - 菜单栏文件轮盘：拖动文件时按 Shift、Command 或 Option，把文件放到花瓣上即可转换格式、编辑 PDF 文字、压缩、剪辑，或从 YouTube、Instagram 链接保存视频。 [![][OSS]](https://github.com/furqan4545/yummyorange) ![][FREE] ![][NAT]
+* [鼠标在哪里 Where’s My Cursor](https://mouse.lowpower.me/) - 菜单栏鼠标定位工具：正常移动保持系统指针，快速移动出现拖尾、摇晃时放大，支持多屏，Apple 芯片 / Intel 均可用（macOS 14+）。 ![][FREE] ![][NAT]
 
 ### 待办事项工具
 
