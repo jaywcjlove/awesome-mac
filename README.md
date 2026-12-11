@@ -917,6 +917,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Recordly](https://recordly.dev/) - Open-source screen recorder and editor for polished demos, tutorials, and product videos. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - Screen recorder with a built-in editor. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - Screen recorder for polished videos with automatic motion effects.
+* [screen2gif](https://github.com/bubble-wu/screen2gif) - Open-source menu bar app and CLI that turn a screen recording into a GIF, keeping changed frames, shortening pauses and auto-cropping; smooth mode (beta) follows the cursor with zoom. [![][OSS]](https://github.com/bubble-wu/screen2gif) ![][FREE]
 * [ScreenKite](https://www.screenkite.com/) - Native screen recorder and editor with auto-zoom, AI enhancements, device mockups, and teleprompter. ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - A screen recording tool for creating polished videos in minutes.
 * [Screenize](https://syi0808.github.io/screenize/) - Open-source screen recorder with auto-zoom, cursor effects, and timeline editing. [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]

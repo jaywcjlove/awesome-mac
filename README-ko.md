@@ -765,6 +765,7 @@ Awesome Mac
 * [Recordly](https://recordly.dev/) - 데모, 튜토리얼, 제품 영상을 위한 오픈 소스 화면 녹화 및 편집 도구입니다. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - 편집기가 내장된 화면 녹화 도구입니다. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - 자동 모션 효과로 보기 좋은 영상을 만드는 화면 녹화 도구입니다.
+* [screen2gif](https://github.com/bubble-wu/screen2gif) - 화면 녹화를 GIF로 변환하는 오픈 소스 메뉴 막대 앱과 CLI. 바뀐 프레임만 남기고 멈춘 구간을 줄이며 자동으로 잘라낸다. 스무스 모드(베타)는 커서를 따라가며 확대한다. [![][OSS]](https://github.com/bubble-wu/screen2gif) ![][FREE]
 * [ScreenKite](https://www.screenkite.com/) - 자동 줌, AI 향상, 디바이스 목업, 텔레프롬프터 기능을 갖춘 네이티브 화면 녹화 및 편집 도구입니다. ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - 몇 분 만에 완성도 높은 화면 녹화 영상을 만드는 도구입니다.
 * [Screenize](https://syi0808.github.io/screenize/) - 자동 줌, 커서 효과, 타임라인 편집을 지원하는 오픈 소스 화면 녹화 도구입니다. [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]

@@ -871,6 +871,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Recordly](https://recordly.dev/) - Gravador e editor de tela de código aberto para demonstrações, tutoriais e vídeos de produtos bem acabados. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - Gravador de tela com editor integrado. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - Gravador de tela para vídeos bem acabados, com efeitos de movimento automáticos.
+* [screen2gif](https://github.com/bubble-wu/screen2gif) - App de barra de menus e CLI de código aberto que transformam uma gravação de tela em GIF, mantendo os quadros que mudam, encurtando pausas e recortando automaticamente; o modo suave (beta) segue o cursor com zoom. [![][OSS]](https://github.com/bubble-wu/screen2gif) ![][FREE]
 * [ScreenKite](https://www.screenkite.com/) - Gravador e editor de tela nativo, com zoom automático, aprimoramentos com IA, mockups de dispositivos e teleprompter. ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - Uma ferramenta de gravação de tela para criar vídeos bem acabados em minutos.
 * [Screenize](https://syi0808.github.io/screenize/) - Gravador de tela de código aberto com zoom automático, efeitos de cursor e edição em linha do tempo. [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]
