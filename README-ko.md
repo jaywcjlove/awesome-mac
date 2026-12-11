@@ -1501,6 +1501,7 @@ Awesome Mac
 * [Keka](https://www.keka.io/) - 다양한 포맷을 지원하는 오픈 소스 압축/해제 도구. [![][OSS]](https://github.com/aonez/Keka) ![][FREE]
 * [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) - 파일 종류별로 압축 방식을 고르고 모든 파일을 검증한 뒤 폴더와 압축 파일을 더 작은 7z 파일로 다시 압축하는 오픈 소스 도구. [![][OSS]](https://github.com/Camponotus-vagus/Squeeze7z) ![][FREE] ![][NAT]
 * [The Unarchiver](https://theunarchiver.com/) - 모든 스타일의 압축 파일을 해제. ![][FREE]
+* [TidyShelf](https://tidyshelf.app) - 설명으로 파일을 찾고, 스크린샷과 PDF 속 텍스트를 검색하며, 다운로드 폴더를 자동 정리하는 네이티브 파일 검색·정리 도구. ![][NAT]
 * [Tidywise](https://github.com/floorianmb/tidywise) - Ollama로 흩어진 파일을 Markdown 색인이 포함된 주제별 폴더로 로컬에서 정리하는 메뉴 막대 앱. 전체 실행 취소 및 AI 어시스턴트용 읽기 전용 MCP 서버 포함. [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 다양한 일반 압축 포맷을 압축하고 해제하는 도구. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
 
