@@ -1208,6 +1208,7 @@ Awesome Mac
 
 ## 금융
 
+* [Debt-Free: Payoff Planner](https://nash-apps.com/debt-free/) - 같은 부채에 대해 스노우볼과 애벌랜치 방식을 비교하고, 추가 상환 시뮬레이션과 예상 상환 완료일을 보여주는 부채 상환 플래너. [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id6792603633?platform=mac)
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - 윈도우 HTS처럼 국내·미국 주식을 보는 조회 전용 도구. 10단계 호가, 4차트 배치, 관심종목, 작업공간 저장을 지원하며 실시간 시세는 본인 키움 REST API 키로 받음. ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 6개 시장의 주식, 지수, 암호화폐, 외환을 위한 차트 앱. 92개 지표, 스크리너, 알림, 매매 일지를 제공하며 계정이 필요 없고 데이터는 Mac에만 저장됨. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 소매점과 레스토랑을 위한 오프라인 우선 오픈 소스 POS 및 청구 소프트웨어. [![][OSS]](https://github.com/Posnic/POS)
