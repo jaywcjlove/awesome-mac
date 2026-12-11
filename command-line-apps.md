@@ -218,6 +218,7 @@ highlighting. [![][OSS]](https://github.com/dbcli/pgcli) ![][FREE]
 * [tmux](https://github.com/tmux/tmux) - Terminal multiplexer to manage multiple terminals from a single terminal. [![OSS][OSS Icon]](https://github.com/tmux/tmux)
 * [tmuxinator](https://github.com/tmuxinator/tmuxinator) - Manage complex tmux sessions easily. [![][OSS]](https://github.com/tmuxinator/tmuxinator)
 * [trash](https://github.com/sindresorhus/trash) - Move files and directories to the trash. ![][OSS]
+* [Vestige](https://github.com/samvallad33/vestige) - Local Rust safety kernel, 102 pre-execution command guardrails, signed BLAKE3 audit log, and deterministic cross-session memory for AI coding agents. [![][OSS]](https://github.com/samvallad33/vestige) ![][FREE]
 * [VisiData](https://visidata.org) - Terminal spreadsheet multitool for discovering and arranging data. [![][OSS]](https://github.com/saulpw/visidata) ![][FREE]
 * [xonsh](https://xon.sh/contents.html) - Python-powered, cross-platform, Unix-gazing shell language and command prompt. [![][OSS]](https://github.com/xonsh/xonsh) ![][FREE]
 * [Zsh](https://www.zsh.org) - Zsh is a shell designed for interactive use, although it is also a powerful scripting language. [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE] [![][AL]](https://github.com/unixorn/awesome-zsh-plugins#readme)
