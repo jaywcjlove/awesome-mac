@@ -1893,6 +1893,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Plash](https://sindresorhus.com/plash) - Make any website your desktop wallpaper. [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
 * [rem](https://github.com/jasonjmcghee/rem) - An open source approach to locally record and enable searching everything you view on your Mac. [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]
 * [Rewind](https://www.rewind.ai/) - Searchable history of your screen and audio activity.
+* [RottenCore](https://rottencore.dressyauk.chatgpt.site/) - Paid 3D desktop pet featuring Tung Tung Sahur, who can nudge supported windows.
 * [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - An OS X app that adds a global delay of 1 second to the Cmd-Q shortcut. [![][OSS] ![][FREE]](https://github.com/dteoh/SlowQuitApps)
 * [Speediness](https://sindresorhus.com/speediness) - Check your internet speed. ![][FREE] [![][APP]](https://apps.apple.com/app/id1596706466?platform=mac)
 * [SATF](https://github.com/tran-minh-khoi/SATF) - Shake a file while dragging it to convert, merge into a PDF, zip, or extract it from a radial menu under your cursor. [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]

@@ -1258,6 +1258,7 @@ Awesome Mac
 * [PDF Reader Pro](http://www.pdfreaderpro.com) - 可以查看，创建，签名，转换和压缩任何 PDF 文档。[![][APP]](https://apps.apple.com/cn/app/pdf-reader-pro-your-pdf-office/id825459243?platform=mac)
 * [PDFsail](https://pdfsail.com/) - 集编辑、转换、合并、压缩和 OCR 于一体的 PDF 工具。
 * [QOwnNotes](http://www.qownnotes.org/) - 是开源记事本，带有 markdown 支持和待办事项列表管理器。 [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
+* [RottenCore](https://rottencore.dressyauk.chatgpt.site/) - 付费 3D 桌面宠物，角色 Tung Tung Sahur 可轻推兼容的窗口。
 * [Saywing](https://www.christopherboebel.com/en/saywing) - 使用本地 OCR 和神经语音朗读选定屏幕区域，并支持离线英语和德语听写的开源工具。 [![][OSS]](https://github.com/ChrBoebel/saywing) ![][FREE]
 * [Skim](http://skim-app.sourceforge.net) - PDF 阅读器和笔记本。 [![][OSS]](https://sourceforge.net/projects/skim-app/) ![][FREE]
 * [SmoothCSV](https://smoothcsv.com/) - 支持 SQL 查询的快速全功能 CSV 编辑器。 ![][FREE]
