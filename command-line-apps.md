@@ -161,6 +161,7 @@ A curated list of useful command line apps
 * [Airlift](https://github.com/TheAcharya/Airlift) - Upload & Merge Data with Attachments to Airtable. [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
 * [archey-osx](http://obihann.github.io/archey-osx/) - An archey script for OS X. [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - Easily record terminal sessions and replay them in a terminal as well as in a web browser. [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
+* [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - Read-only command-line tool that explains CPU, memory pressure, swap, and storage when a Mac feels slow, and does not change the Mac. [![][OSS]](https://github.com/AI-Labz-AI/atlas-care-core) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - Replace `cd` with intelligent autojump. [![OSS][OSS Icon]](https://github.com/wting/autojump) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - Shameless ripoff of oh-my-zsh for bash. ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - A `cat(1)` clone with syntax highlighting and Git integration. [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]

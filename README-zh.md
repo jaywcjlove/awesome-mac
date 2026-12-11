@@ -1942,6 +1942,7 @@ Awesome Mac
 * [Amphetamine](https://apps.apple.com/cn/app/amphetamine/id937984704?platform=mac) - 覆盖您的节能设置并让您的Mac保持唤醒状态。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/amphetamine/id937984704?platform=mac)
 * [AirBattery](https://lihaoyun6.github.io/airbattery/) - 获取你所有设备的电量信息并显示在Dock/状态栏/小组件上。 [![][OSS]](https://github.com/lihaoyun6/AirBattery) ![][FREE]
 * [AirStats](https://airstats.app) - 轻量级菜单栏系统监视器，可查看 CPU、GPU、内存、网络、磁盘、电池和温度，并提供桌面小组件。 [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
+* [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - 只读命令行工具，在 Mac 变慢时说明 CPU、内存压力、交换区和存储情况，并且不会改动这台 Mac。 [![][OSS]](https://github.com/AI-Labz-AI/atlas-care-core) ![][FREE]
 * [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic) - 自动暂停音乐、设置各个应用程序的音量并录制系统音频。![][OSS] ![][FREE]
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - 显示是什么在消耗电池：实时瓦数、各应用能耗、充电历史与耗电分析，100% 本地运行。 [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [Better Wacom](https://github.com/myyccccc/Better-Wacom) - 为 Wacom Intuos Pro M（2025，PTK-670）设置按 App 切换的快捷键、长按动作和多模式波轮，与官方驱动一起运行。 [![][OSS]](https://github.com/myyccccc/Better-Wacom) ![][FREE] ![][NAT]

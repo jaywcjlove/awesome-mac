@@ -159,6 +159,7 @@
 
 ## Other
 
+* [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - 只读命令行工具，在 Mac 变慢时说明 CPU、内存压力、交换区和存储情况，并且不会改动这台 Mac。 [![][OSS]](https://github.com/AI-Labz-AI/atlas-care-core) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - 告别又臭又长的路径名，一键直达任何目录。 [![][OSS]](https://github.com/wting/autojump) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - 一个社区的 bash 的框架。![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - 带有语法高亮和Git集成的 `cat(1)` 克隆。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
