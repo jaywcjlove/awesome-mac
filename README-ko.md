@@ -625,6 +625,7 @@ Awesome Mac
 * [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - 빠르고 안정적인 Redis 데스크톱 관리자. [![][OSS]](https://github.com/qishibo/AnotherRedisDesktopManager) ![][FREE]
 * [Beekeeper Studio](https://www.beekeeperstudio.io) - 매끄러운 SQL 편집기 및 데이터베이스 관리자. [![][OSS]](https://github.com/beekeeper-studio/beekeeper-studio) ![][FREE]
 * [DataGrip](https://www.jetbrains.com/datagrip/) - 많은 데이터베이스를 지원하는 지능형 도구.
+* [Datapuddle](https://datapuddle.app) - DuckDB를 내장한 네이티브 SQL 클라이언트로, Parquet·CSV·JSON·DuckDB·공간 데이터 파일을 그대로 쿼리하고 열 프로필과 시각적 쿼리 플랜을 제공합니다. ![][APP] ![][NAT]
 * [DB Browser for SQLite](http://sqlitebrowser.org/) - SQLite를 위한 공식 DB 브라우저. [![][OSS]](https://github.com/sqlitebrowser/sqlitebrowser) ![][FREE]
 * [DBeaver](https://dbeaver.io/) - 유니버설 SQL 클라이언트.
 * [DBine](https://dbine.com) - 130개 이상의 SQL·NoSQL 데이터베이스와 클라우드 서비스를 지원하며 노트북, 스키마 및 데이터 비교, MCP 서버를 갖춘 오픈 소스 데이터베이스 관리자. [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]

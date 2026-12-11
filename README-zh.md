@@ -453,6 +453,7 @@ Awesome Mac
 * [Base 2](http://menial.co.uk/base/) - 一个用于管理 SQLite 数据库的软件。
 * [Core Data Editor](https://github.com/ChristianKienle/Core-Data-Editor) - 核心数据编辑器可让您轻松查看，编辑和分析应用程序的数据。 [![][OSS]](https://github.com/luin/medis) ![][FREE]
 * [Dataflare](https://dataflare.app) - 简单易于使用的数据库客户端，支持 Postgres、MySQL、DuckDB、libSQL、Cloudflare D1 等。
+* [Datapuddle](https://datapuddle.app) - 内置 DuckDB 的原生 SQL 客户端，可直接查询 Parquet、CSV、JSON、DuckDB 和空间数据文件，并提供列分布概览和可视化查询计划。 ![][APP] ![][NAT]
 * [DB Browser for SQLite](http://sqlitebrowser.org/) - 一个跨平台的用于管理 SQLite 数据库的软件。 [![][OSS]](https://github.com/sqlitebrowser/sqlitebrowser) ![][FREE]
 * [DataGrip](http://www.jetbrains.com/datagrip/) - JetBrains 公司旗下一款数据库管理工具。[点击这里](https://www.jetbrains.com/student/) **学生**免费。
 * [DBeaver](https://dbeaver.jkiss.org/) - 跨平台 SQL 客户端，支持大部分主流数据库

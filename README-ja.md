@@ -705,6 +705,7 @@ Awesome Mac
 * [Chrome MySQL Admin](https://github.com/yoichiro/chrome_mysql_admin) - MySQLを管理する強力なChromeアプリ。 [![][OSS] ![][FREE]](https://github.com/yoichiro/chrome_mysql_admin)
 * [Core Data Editor](https://github.com/ChristianKienle/Core-Data-Editor) - アプリケーションのデータを簡単に表示、編集、分析できるツール。 [![][OSS]](https://github.com/luin/medis) ![][FREE]
 * [Dataflare](https://dataflare.app) - Postgres、MySQL、DuckDB、libSQL、Cloudflare D1などをサポートするシンプルなデータベースクライアント。
+* [Datapuddle](https://datapuddle.app) - DuckDBを内蔵したネイティブSQLクライアント。Parquet、CSV、JSON、DuckDB、空間データのファイルをそのままクエリでき、列ごとのプロファイルとクエリプランの可視化を備える。 ![][APP] ![][NAT]
 * [DB Browser for SQLite](http://sqlitebrowser.org/) - DB Browser for SQLiteの公式ホームページ。 [![][OSS]](https://github.com/sqlitebrowser/sqlitebrowser) ![][FREE]
 * [DBeaver](https://dbeaver.io/) - ユニバーサルSQLクライアント。
 * [DBine](https://dbine.com) - 130以上のSQL・NoSQLデータベースとクラウドサービスに対応し、ノートブック、スキーマとデータの比較、MCPサーバーを備えたオープンソースのデータベースマネージャー。 [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
