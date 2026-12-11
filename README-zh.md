@@ -1148,6 +1148,7 @@ Awesome Mac
 * [iA Writer](https://ia.net/writer/) - Markdown 文本预览编辑，注重语法检查，专门为作家提供的编辑器。
 * [Imark](https://github.com/migsilva89/imark) - 开源 Markdown 阅读器，将批注以 HTML 注释的形式直接保存在文档中。 [![][OSS]](https://github.com/migsilva89/imark) ![][FREE]
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - 开源 Markdown 工作台，可将选定笔记整理为 Wiki，并在 AI 回答中引用原文段落（提供 Apple Silicon 源码预览）。 [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
+* [Italics](https://useitalics.com/) - Markdown 查看器和编辑器，将 ChatGPT 和 Claude 生成的 .md 文件以整洁的文档形式打开，可像 Word 一样阅读和编辑。
 * [Joplin](https://joplinapp.org/) - 跨平台开源记事本，支持 Markdown 和待办事项管理。 [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
 * [JustMD](https://justmd.nuta.life/) - 开源 Markdown 编辑器，直接编辑本地文件，并隐藏当前编辑行之外的语法标记。 [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
 * [MacDown](https://macdown.uranusjr.com/) - macOS 开源 Markdown 编辑器，支持实时预览以及导出为 HTML 或 PDF。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
