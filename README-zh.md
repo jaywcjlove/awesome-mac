@@ -1149,6 +1149,7 @@ Awesome Mac
 * [Joplin](https://joplinapp.org/) - 跨平台开源记事本，支持 Markdown 和待办事项管理。 [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
 * [JustMD](https://justmd.nuta.life/) - 开源 Markdown 编辑器，直接编辑本地文件，并隐藏当前编辑行之外的语法标记。 [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
 * [MacDown](https://macdown.uranusjr.com/) - macOS 开源 Markdown 编辑器，支持实时预览以及导出为 HTML 或 PDF。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
+* [Mardo](https://mardo.app/) - 快速、免费的原生 macOS Markdown 查看器，自带 Quick Look 且无 WebView。启动快于苹果自家的 NSTextView，不到 50 MB 内存即可打开 50 GiB 文件且跳转低于 13 ms，专为实时阅读 AI 正在编辑的 Markdown 而打造，支持本地 MCP 并提供强大的插件 API 用于定制。 ![][FREE] ![][NAT]
 * [Marked 2](http://marked2app.com/) - Markdown 文本预览编辑，为所有作家提供一套优雅而强大的工具。
 * [MarkText](https://marktext.app/) - 简单而优雅的 Markdown 编辑器，专注于速度和可用性。 [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - 适用于 macOS 的 Markdown 查看器和编辑器，支持 AI 辅助编辑。 ![][FREE]
