@@ -1876,6 +1876,7 @@ Awesome Mac
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - 桌面日历小组件，汇总 Google、iCloud、Outlook、Apple 提醒事项、Canvas 等学习平台的截止日期以及 Todoist、Asana、Trello，并支持菜单栏快速添加。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [Ferrocast](https://ferrocast.app) - 用 Rust 编写的快速键盘启动器，内置剪贴板历史、文本片段、窗口管理和 275 种本地文件转换。 [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
+* [Jikoku](https://jikoku.app/) - 将日历、任务和会议笔记放在一起的原生 Mac 与 iPhone 应用，支持在设备上转录会议。 ![][FREE]
 * [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 
 ### 清理卸载

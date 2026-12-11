@@ -1962,6 +1962,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Hungrymark](https://zhengying.github.io/hungrymark) - Bookmark files, folders, and links for quick menu bar access.
 * [Hyperkey](https://hyperkey.app/) - Turn Caps Lock or another modifier into a Hyper key. ![][FREE]
 * [iCMD](https://icmd.app) - Global fuzzy menu search with Vim-style navigation.
+* [Jikoku](https://jikoku.app/) - Native Mac and iPhone app that keeps your calendar, tasks and meeting notes together, with on-device meeting transcription. ![][FREE]
 * [JUMP](https://alvaldes.github.io/jump/) - Open-source tool that labels every clickable element so you can click, scroll and search any app from the keyboard. [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - Remap keys and customize keyboard behavior on macOS. [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Cowboy](https://github.com/zenangst/KeyboardCowboy) - The missing keyboard shortcut utility for macOS. [![][OSS] ![][FREE]](https://github.com/zenangst/KeyboardCowboy)
