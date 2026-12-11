@@ -1394,6 +1394,7 @@ Awesome Mac
 * [Transcripted](https://transcripted.app) - 会議メモとプッシュトゥトーク音声入力をデバイス上で行い、結果を普通の Markdown として保存し、ローカルの読み取り専用 MCP サーバーも備えた無料オープンソースの Mac メニューバーアプリ。 [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
 * [TypeWhisper](https://www.typewhisper.com) - Whisperベースのローカル音声テキスト変換ツール。 [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
 * [VoiceInk](https://tryvoiceink.com/) - リアルタイム音声テキスト変換アプリ。 [![][OSS]](https://github.com/Beingpax/VoiceInk)
+* [VoiceToText](https://voicetotext.cc) - 話した内容をどのアプリでもカーソル位置に貼り付けるオープンソースの音声入力ツールで、標準ではデバイス上で文字起こしし、ボットなしで会議も録音できます。 [![][OSS]](https://github.com/gug007/voice-to-text) ![][FREE] ![][NAT]
 * [Voltip](https://voltip.firlab.app/) - ローカルまたはクラウドの音声認識と AI による整文に対応し、ペアリングした Android スマートフォンをマイクとしても使えるオープンソースのプッシュトゥトーク音声入力ツール。 [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
 * [VoxFlow](https://github.com/xingbofeng/VoxFlow) - ローカル/クラウドASR、OCR、履歴、コーディングエージェントのワークフローに対応したオープンソース音声入力ワークスペース。 [![][OSS]](https://github.com/xingbofeng/VoxFlow) ![][FREE]
 * [VoxtMini](https://actnow.dev/voxtmini) - ローカルモデルで動く音声入力。どのアプリでも書き起こし・翻訳・書き換えができ、英語・中国語・日本語に対応。 [![][OSS]](https://github.com/hehehai/VoxtMini) ![][FREE]

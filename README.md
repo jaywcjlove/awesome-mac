@@ -1406,6 +1406,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Transcripted](https://transcripted.app) - Free, open-source Mac menubar app for on-device meeting notes and hold-to-talk dictation, saved as plain Markdown, with a local read-only MCP server. [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
 * [TypeWhisper](https://www.typewhisper.com) - Local Whisper-based speech-to-text with a global hotkey. [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
 * [VoiceInk](https://tryvoiceink.com/) - Real-time speech-to-text app. [![][OSS]](https://github.com/Beingpax/VoiceInk)
+* [VoiceToText](https://voicetotext.cc) - Open-source dictation tool that pastes your words at the cursor in any app, transcribing on-device by default, and records meetings without a bot. [![][OSS]](https://github.com/gug007/voice-to-text) ![][FREE] ![][NAT]
 * [Voltip](https://voltip.firlab.app/) - Open-source push-to-talk dictation with on-device or cloud recognition, AI polish, and a paired Android phone as an optional microphone. [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
 * [VoxFlow](https://github.com/xingbofeng/VoxFlow) - Open-source voice input workspace with local and cloud ASR, OCR, history, and coding-agent workflows. [![][OSS]](https://github.com/xingbofeng/VoxFlow) ![][FREE]
 * [VoxtMini](https://actnow.dev/voxtmini) - Voice input on local models: transcribe, translate and rewrite by voice in any app, in English, Chinese and Japanese. [![][OSS]](https://github.com/hehehai/VoxtMini) ![][FREE]
