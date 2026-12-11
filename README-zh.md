@@ -1013,6 +1013,7 @@ Awesome Mac
 * [Mooziac](https://mooziac.pages.dev) - 原生 macOS 4K YouTube 视频播放器与菜单栏音乐播放器，支持硬件加速、Hero Player 全画幅模式和 SponsorBlock。 [![][OSS]](https://github.com/shirkeharsh/mooziac) ![][FREE]
 * [MuseScore](https://musescore.org/) - 免费的作曲与乐谱软件。[![][OSS]](https://github.com/musescore/MuseScore) ![][FREE]
 * [Natron](https://natron.fr/) - 开源节点式视频合成工具。[![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
+* [Nightingale](https://nightingale.cafe) - 开源卡拉OK播放器，能从本地音乐库分离人声并同步歌词，还能为演唱打分。 [![][OSS]](https://github.com/rzru/nightingale) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - 原生 SoundCloud 客户端，支持无缝播放、可拖放调整的播放队列、Chromecast 投放和全屏黑胶唱片播放器。 [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
 * [Needle](https://yorben.me/needle/) - 在程序坞旁边的空角落里显示正在播放的内容：专辑封面，以及用封面颜色显示的标题。支持音乐、Spotify 以及“正在播放”中的任何应用。 [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NotchMuse](https://notchmuse.com/zh/) - 开源同步歌词工具，可在菜单栏、刘海旁或 Dock 上方显示 Spotify、Apple Music、网易云音乐、QQ 音乐和汽水音乐的歌词。 [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
