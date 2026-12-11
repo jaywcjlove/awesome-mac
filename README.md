@@ -1600,6 +1600,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [iPaste](https://en.toolinbox.net/iPaste) - Lightweight and efficient clipboard tool. ![][FREE] [![][APP]](https://apps.apple.com/app/id1056935452?ls=1&at=1000lv4R&ct=iPaste_me&platform=mac)
 * [Kurenai](https://lorder19.github.io/kurenai/) - Clipboard history with search, saved snippet lists and a paste queue that pastes copied items one by one. Skips passwords, history encrypted on disk. [![][OSS]](https://github.com/Lorder19/kurenai) ![][FREE] ![][NAT]
 * [Paste Quick](https://wangchujiang.com/paste-quick/) - A simple, privacy-first clipboard manager. [![][APP]](https://apps.apple.com/app/paste-quick/6723903021?platform=mac)
+* [Paste It!](https://paste-it.app) - Local-first native clipboard manager with visual cards, Apple Vision screenshot OCR search, custom folders, Paste Stack, and an optional read-only local MCP server. [![][OSS]](https://github.com/yipeng-git/paste-it) ![][FREE] ![][NAT]
 * [Paste](https://pasteapp.me) - Smart clipboard history & snippets manager. [![][APP]](https://apps.apple.com/us/app/paste-clipboard-history-manager/id967805235?platform=mac)
 * [PasteBar](https://github.com/PasteBar/PasteBarApp) - Limitless, Free Clipboard Manager for Mac and Windows. [![][OSS]](https://github.com/PasteBar/PasteBarApp) ![][FREE]
 * [PasteBot](https://tapbots.com/pastebot/) - Powerful clipboard manager. [![][APP]](https://apps.apple.com/us/app/pastebot-3/id6761201231?platform=mac)

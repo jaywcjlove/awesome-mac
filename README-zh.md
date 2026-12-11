@@ -1684,6 +1684,7 @@ Awesome Mac
 * [OneClip](https://github.com/Wcowin/OneClip) - 简单专业的 macOS 剪贴板管理工具。 [![][OSS]](https://github.com/Wcowin/OneClip) ![][FREE]
 * [Paste Quick](https://wangchujiang.com/paste-quick/) - 简洁、注重隐私的剪贴板管理工具。 [![][APP]](https://apps.apple.com/app/paste-quick/6723903021?platform=mac)
 * [Paste](http://pasteapp.me) - 智能剪贴板历史片段管理。 [![][APP]](https://apps.apple.com/cn/app/paste-clipboard-history-manager/id967805235?platform=mac)
+* [Paste It!](https://paste-it.app) - 本地优先的原生剪贴板管理工具，支持视觉卡片、Apple Vision 截图 OCR 检索、自定义文件夹、顺序粘贴队列与可选的只读本地 MCP 服务。 [![][OSS]](https://github.com/yipeng-git/paste-it) ![][FREE] ![][NAT]
 * [PasteBar](https://github.com/PasteBar/PasteBarApp) - 无限制的免费剪贴板管理器,可对代码进行智能分类 [![][OSS]](https://github.com/mattDavo/Yippy) ![][FREE]
 * [PasteBot](https://tapbots.com/pastebot/) - 强大的剪贴板管理器。 [![][APP]](https://apps.apple.com/cn/app/pastebot-3/id6761201231?platform=mac)
 * [PastePlus](https://pasteplus.akang.store) - 原生 Swift 6 剪贴板历史（晾衣架 / 卡片栏 / 跟随光标）、截图标注与长截图、自动运镜录屏、屏幕钉图与拼图工具，100% 本地存储，双端原生支持 macOS 与 Windows。 [![][OSS]](https://github.com/k7airos/PastePlus) ![][FREE] ![][NAT]
