@@ -145,6 +145,7 @@ Awesome Command Line Apps
 * [agentsync](https://github.com/x0c/agentsync) - 単一のローカル設定ソースから Claude Code、Cursor、Codex などのルール・Skills・MCP 設定を同期。 [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Claude CodeとCodex CLIのアカウントを手動で、または上限が近づいたときに自動で切り替え、各アカウントの5時間と週ごとの使用量を表示。 [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - 名前付きプロファイルでClaude Code、Codex、Gemini、Antigravity CLIのアカウントを切り替え、リポジトリごとに使うアカウントを固定。 [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
+* [ColdMemory](https://github.com/ColdStack-dev/coldstack) - MarkdownノートやObsidianボールト向けのゼロ依存ローカルMCPメモリCLI。Homebrew対応、リアルタイムのfile:line引用、キー付き意思決定管理、Claude Code・Claude Desktop・Cursor・Codexの自動設定に対応。 [![][OSS]](https://github.com/ColdStack-dev/coldstack) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - ターミナルで Claude Code、Codex、OpenCode、Cursor を並べて実行し、iPhone や Mac から続けられるセッションマネージャー。 [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple siliconのネイティブcontainerランタイム向けDocker Compose互換CLI。 [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
 * [httpie](https://httpie.org) - モダンなコマンドラインHTTPクライアント。 [![OSS][OSS Icon]](https://github.com/jakubroztocil/httpie) ![][FREE]
