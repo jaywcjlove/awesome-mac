@@ -312,6 +312,7 @@ Awesome Mac
 * [MiaoYan](https://miaoyan.app/) - ネイティブのMarkdownノート。ノートは自分で選んだフォルダにあるMarkdownファイルで、分割プレビュー、LaTeX、Mermaid、スライド表示に対応し、iPhoneとiPadでも使える。 [![][OSS]](https://github.com/tw93/MiaoYan) ![][FREE]
 * [Notable](https://github.com/notable/notable) - 優れたMarkdownベースのメモアプリ。
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) - メモ取りアプリ。 ![][FREE]
+* [NoteForce](https://noteforce.app) - オフラインでも使え、macOS・Windows・Linux・Android・Web 間で同期できるカラーメモとチェックリストのアプリ。 ![][FREE]
 * [NoteGen](https://notegen.top/) - 散在する記録をAIで構造化されたノートに整理する、オープンソースでローカルファーストなMarkdownノートアプリ。 [![][OSS]](https://github.com/codexu/note-gen) ![][FREE]
 * [Notes](http://www.get-notes.com/) - クリーンでシンプルなメモ取りアプリ。 [![][OSS]](https://github.com/nuttyartist/notes) ![][FREE]
 * [NotePlan 3](https://noteplan.co/) - タスク、メモ、カレンダーをプレーンテキストMarkdownファイルで管理。 [![][APP]](https://apps.apple.com/en/app/noteplan-3/id1505432629?platform=mac)

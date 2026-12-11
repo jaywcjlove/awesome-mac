@@ -314,6 +314,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MiaoYan](https://miaoyan.app/) - Native Markdown notes app that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and a presentation mode, also on iPhone and iPad. [![][OSS]](https://github.com/tw93/MiaoYan) ![][FREE]
 * [Notable](https://github.com/notable/notable) - The markdown-based note-taking app that doesn't suck.
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) - Note-taking app. ![][FREE]
+* [NoteForce](https://noteforce.app) - Colored notes and checklists that work offline and sync across macOS, Windows, Linux, Android and the web. ![][FREE]
 * [NoteGen](https://notegen.top/) - Open-source, local-first Markdown note-taking app that turns scattered records into structured notes with AI. [![][OSS]](https://github.com/codexu/note-gen) ![][FREE]
 * [Notes](https://www.get-notes.com/) - Clean, simple note-taking app. [![][OSS]](https://github.com/nuttyartist/notes) ![][FREE]
 * [NotePlan 3](https://noteplan.co/) - Your tasks, notes, and calendar, plain-text markdown files.  [![][APP]](https://apps.apple.com/en/app/noteplan-3/id1505432629?platform=mac)
