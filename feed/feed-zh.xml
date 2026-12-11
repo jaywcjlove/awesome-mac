@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:17:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:51:52 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DIYPets</title>
+      <link>https://github.com/smresponsibilities/diypets</link>
+      <guid isPermaLink="false">b7a613cfec491da8e7e68c7f87ace6d3591aff35:DIYPets</guid>
+      <pubDate>Fri, 11 Dec 2026 08:51:52 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: DIYPets
+Description: 跨平台 Rust 桌面吉祥物引擎，支持多宠物群和精灵工坊，并内置 MCP 服务器，可让编码代理触发宠物反应、气泡对话和玩具。
+Open Source: https://github.com/smresponsibilities/diypets
+Commit: Add DIYPets (#5553)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7a613cfec491da8e7e68c7f87ace6d3591aff35</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: DIYPets<br/>Description: 跨平台 Rust 桌面吉祥物引擎，支持多宠物群和精灵工坊，并内置 MCP 服务器，可让编码代理触发宠物反应、气泡对话和玩具。<br/>Open Source: https://github.com/smresponsibilities/diypets<br/>Commit: Add DIYPets (#5553)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7a613cfec491da8e7e68c7f87ace6d3591aff35]]></content:encoded>
+    </item>
     <item>
       <title>Verre</title>
       <link>https://github.com/EveningStudy/verre</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/VictorKildahl/cra
 Commit: Add Cra to Browsers (#5575)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f</description>
       <content:encoded><![CDATA[Category: 浏览器<br/>App: Cra<br/>Description: 基于 Chromium 的开源原生浏览器，延续 Arc 的使用方式，支持空间、固定标签页、Peek、Little Windows、分屏视图，并可一键导入 Arc 侧边栏。<br/>Website: https://crabrowser.app/<br/>Open Source: https://github.com/VictorKildahl/cra<br/>Commit: Add Cra to Browsers (#5575)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ce3c63f042df6ffa1b7069846cf8ef62f95aa27f]]></content:encoded>
-    </item>
-    <item>
-      <title>Oya Factory (Keel)</title>
-      <link>https://oyafactory.com</link>
-      <guid isPermaLink="false">60b248543b15530a3028c6ac23ee7a83d42016ed:Oya Factory (Keel)</guid>
-      <pubDate>Mon, 07 Dec 2026 06:49:19 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Oya Factory (Keel)
-Description: 桌面软件工厂，可让编码智能体在独立的 Git 分支上工作，并集中审查改动和测试结果。
-Website: https://oyafactory.com
-Open Source: https://github.com/OyadotAI/keel
-Commit: Add Oya Factory to AI tools (#5558)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60b248543b15530a3028c6ac23ee7a83d42016ed</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Oya Factory (Keel)<br/>Description: 桌面软件工厂，可让编码智能体在独立的 Git 分支上工作，并集中审查改动和测试结果。<br/>Website: https://oyafactory.com<br/>Open Source: https://github.com/OyadotAI/keel<br/>Commit: Add Oya Factory to AI tools (#5558)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/60b248543b15530a3028c6ac23ee7a83d42016ed]]></content:encoded>
     </item>
   </channel>
 </rss>
