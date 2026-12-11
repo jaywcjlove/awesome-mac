@@ -1496,6 +1496,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [StockDock](https://github.com/simonsruggi/StockDock) - Menu bar app for real-time stocks, ETFs, crypto and portfolio P&L. Privacy-first, no account, multi-currency. [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]
 * [MRRDock](https://github.com/simonsruggi/MRRDock) - Menu bar app that adds up your MRR from Stripe, RevenueCat, Paddle, Lemon Squeezy, Polar, Dodo Payments and Gumroad into one total. Multi-currency, keys stay in the Keychain, no account. [![][OSS]](https://github.com/simonsruggi/MRRDock) ![][FREE]
 * [Moony](https://moonyfinance.com) - Personal finance app for tracking accounts, investments, crypto, property and loans in an encrypted local database, with no account, no cloud and no telemetry. [![][OSS]](https://github.com/fiiles/Moony) ![][FREE]
+* [Trial Guard](https://nash-apps.com/trial-guard/) - Manual free-trial tracker that stores the dates you enter and sends the reminders you set before a trial renews. [![App Store][app-store Icon]](https://apps.apple.com/app/apple-store/id6792602816?platform=mac)
 
 ## Encryption
 
