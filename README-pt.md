@@ -2055,6 +2055,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - App na barra de menus que ejeta o disco de backup do Time Machine quando um backup termina e o monta novamente quando um backup agendado está previsto. [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
 * [Tuxera NTFS](https://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Compatibilidade total de leitura e escrita com unidades formatadas em NTFS em um Mac.
 * [WattMate](https://wattmateapp.com) - Veja quais apps e agentes de programação com IA estão consumindo a bateria do seu MacBook, direto na barra de menus, em watts reais e nos minutos que você ganha ao fechar um deles. [![][APP]](https://apps.apple.com/app/id6803641012)
+* [Wide Awake](https://builders.tinkererslabs.com/wideawake/) - Ferramenta de código aberto para a barra de menus e a linha de comando que mantém o Mac ativo, mesmo com a tampa fechada. [![][OSS]](https://github.com/onlyoneaman/wideawake) ![][FREE] ![][NAT]
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - Impede que o iTunes abra quando você conectar seu iPhone.
 
 ## Software para Jogos

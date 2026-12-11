@@ -1555,6 +1555,7 @@ Awesome Mac
 * [Swivel](https://github.com/jonathanlotan/Swivel) - 파일을 드래그하는 중 키를 누르고 휠에 놓으면 변환, 자르기, 압축, 메타데이터 제거, 공유를 할 수 있는 완전 오프라인 도구. [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
 * [Terento](https://terento.app) - Garmin 시계와 Edge 자전거 컴퓨터에 무료 지도를 설치합니다. [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Time Machine 백업이 끝나면 백업 디스크를 추출하고, 예약된 백업 시간이 되면 다시 마운트하는 메뉴 바 앱. [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
+* [Wide Awake](https://builders.tinkererslabs.com/wideawake/) - 덮개를 닫은 상태에서도 Mac을 깨어 있게 하는 오픈 소스 메뉴 막대 및 명령줄 도구입니다. [![][OSS]](https://github.com/onlyoneaman/wideawake) ![][FREE] ![][NAT]
 
 ### 할 일 목록 (To-Do Lists)
 

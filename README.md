@@ -2231,6 +2231,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TMOP](https://tekikaito.github.io/tmop/) - Task manager and system monitor with CPU, memory, disk and network graphs and process management; also runs on Windows and Linux. [![][OSS]](https://github.com/tekikaito/tmop) ![][FREE]
 * [Tuxera NTFS](https://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Full read-write compatibility with NTFS-formatted drives on a Mac.
 * [WattMate](https://wattmateapp.com) - See which apps and AI coding agents are draining your MacBook battery, right from the menu bar, in real watts and the minutes you get back by quitting one. [![][APP]](https://apps.apple.com/app/id6803641012)
+* [Wide Awake](https://builders.tinkererslabs.com/wideawake/) - Open-source menu bar and command-line tool that keeps your Mac awake, even with the lid closed. [![][OSS]](https://github.com/onlyoneaman/wideawake) ![][FREE] ![][NAT]
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - Stop iTunes from opening when you connect your iPhone.
 
 ## Gaming Software
