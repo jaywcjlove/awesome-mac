@@ -2288,6 +2288,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ## Third Party App Markets
 
 If you come across websites offering pirated software or cracks, please post [HERE](https://github.com/jaywcjlove/awesome-mac/issues/17). We love apps, but only authentic ones. :)
+* [WiredDisplay](https://github.com/sibawono/WiredDisplay) - Turn an iPad into a low-latency USB-C or encrypted Wi-Fi Retina display for Mac and headless Mac mini, with HEVC 4:4:4 10-bit, 120 Hz ProMotion, 2-way audio, touch/Apple Pencil, and Touch ID unlock. [![][OSS]](https://github.com/sibawono/WiredDisplay) ![][FREE] ![][NAT]
 
 ### Package Managers
 
