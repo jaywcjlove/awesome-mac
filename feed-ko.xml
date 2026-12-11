@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:24:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tako</title>
+      <link>https://takocore.com</link>
+      <guid isPermaLink="false">351a55a4ac53ddd86625464bc07d1584b5897103:Tako</guid>
+      <pubDate>Fri, 11 Dec 2026 09:24:41 GMT</pubDate>
+      <category>개발 도구 / 터미널 앱</category>
+      <description>Category: 개발 도구 / 터미널 앱
+App: Tako
+Description: 세션 사이드바, 타일형·플로팅 창, 모든 탭의 기록 검색을 갖춘 네이티브 macOS 터미널. Rust 엔진은 iOS SSH 앱에서도 동작합니다.
+Website: https://takocore.com
+Open Source: https://github.com/alex09x/tako
+Commit: Add Tako to Terminal Apps (#5786)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/351a55a4ac53ddd86625464bc07d1584b5897103</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 터미널 앱<br/>App: Tako<br/>Description: 세션 사이드바, 타일형·플로팅 창, 모든 탭의 기록 검색을 갖춘 네이티브 macOS 터미널. Rust 엔진은 iOS SSH 앱에서도 동작합니다.<br/>Website: https://takocore.com<br/>Open Source: https://github.com/alex09x/tako<br/>Commit: Add Tako to Terminal Apps (#5786)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/351a55a4ac53ddd86625464bc07d1584b5897103]]></content:encoded>
+    </item>
     <item>
       <title>Paste It!</title>
       <link>https://paste-it.app</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/kagan-sh/kagan
 Commit: Add Kagan to IDEs (#5556)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/873ae6cd374e4e0b1a09da86dadcccb7f6034fc6</description>
       <content:encoded><![CDATA[Category: 개발 도구 / IDE / 코드 편집기<br/>App: Kagan<br/>Description: 코딩 에이전트를 위한 오픈소스 데스크톱 IDE로, 스레드마다 별도의 Git 워크트리를 사용합니다.<br/>Website: https://kagan.sh<br/>Open Source: https://github.com/kagan-sh/kagan<br/>Commit: Add Kagan to IDEs (#5556)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/873ae6cd374e4e0b1a09da86dadcccb7f6034fc6]]></content:encoded>
-    </item>
-    <item>
-      <title>Bartu</title>
-      <link>https://github.com/bvrtu/bartu</link>
-      <guid isPermaLink="false">d34bfde5ce959cd15e38d2a278733a8418fee3fc:Bartu</guid>
-      <pubDate>Mon, 07 Dec 2026 05:49:04 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: Bartu
-Description: macOS·iPhone 알림, 지금 재생 중, 라이브 활동, 파일 선반, 클립보드 기록, 코딩 에이전트 상태 카드을 노치에 모은 오픈 소스 다이내믹 아일랜드.
-Open Source: https://github.com/bvrtu/bartu
-Commit: Add Bartu to Menu Bar Tools (#5550)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d34bfde5ce959cd15e38d2a278733a8418fee3fc</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Bartu<br/>Description: macOS·iPhone 알림, 지금 재생 중, 라이브 활동, 파일 선반, 클립보드 기록, 코딩 에이전트 상태 카드을 노치에 모은 오픈 소스 다이내믹 아일랜드.<br/>Open Source: https://github.com/bvrtu/bartu<br/>Commit: Add Bartu to Menu Bar Tools (#5550)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d34bfde5ce959cd15e38d2a278733a8418fee3fc]]></content:encoded>
     </item>
   </channel>
 </rss>
