@@ -1803,6 +1803,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Day Progress](https://sindresorhus.com/day-progress) - Tempo restante do dia na sua barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450280202?platform=mac)
 * [Dropzone](https://aptonic.com) - Crie uma grade pop-up de ações personalizáveis. Programável em Ruby e Python.
 * [escrcpy](https://github.com/viarotel-org/escrcpy) -📱 Scrcpy com interface gráfica para exibir e controlar dispositivos Android, desenvolvido com Electron.[![][OSS]](https://github.com/viarotel-org/escrcpy) ![][FREE]
+* [Exhibitly](https://kayabyte.dev/mac/exhibitly/) - Transforma mensagens de texto do iPhone e do Mac e conversas do WhatsApp em um PDF numerado com planilha Excel e os anexos originais, para advogados e tribunais. [![][APP]](https://apps.apple.com/app/exhibitly-texts-to-pdf/id6834549595)
 * [Ferrocast](https://ferrocast.app) - Lançador de teclado rápido escrito em Rust, com histórico da área de transferência, snippets, gerenciamento de janelas e 275 conversões de arquivos locais. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
 * [Focalboard](https://www.focalboard.com/) - Alternativa de código aberto e auto-hospedada ao Trello, Notion e Asana. [![][OSS]](https://github.com/mattermost/focalboard) ![][FREE]
 * [Focus Firewall](https://focusfirewall.com) - Um app minimalista de foco para bloquear redes sociais e outras distrações durante o trabalho. [![][APP]](https://apps.apple.com/app/apple-store/id6476942786?pt=124015613&ct=awesome-mac&mt=8&platform=mac)
