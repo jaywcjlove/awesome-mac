@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:24:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:54:36 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>NKS WebDev Console</title>
+      <link>https://github.com/nks-hub/webdev-console</link>
+      <guid isPermaLink="false">4338bbb7cba17cc76d8184f8b817ce3e51219fad:NKS WebDev Console</guid>
+      <pubDate>Fri, 11 Dec 2026 13:54:36 GMT</pubDate>
+      <category>开发者工具 / 开发者实用工具</category>
+      <description>Category: 开发者工具 / 开发者实用工具
+App: NKS WebDev Console
+Description: 本地 Web 开发环境，提供 Apache、按站点设置的 PHP 版本、数据库和本地 HTTPS。
+Open Source: https://github.com/nks-hub/webdev-console
+Commit: Add NKS WebDev Console to Developer Utilities (#5788)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4338bbb7cba17cc76d8184f8b817ce3e51219fad</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: NKS WebDev Console<br/>Description: 本地 Web 开发环境，提供 Apache、按站点设置的 PHP 版本、数据库和本地 HTTPS。<br/>Open Source: https://github.com/nks-hub/webdev-console<br/>Commit: Add NKS WebDev Console to Developer Utilities (#5788)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4338bbb7cba17cc76d8184f8b817ce3e51219fad]]></content:encoded>
+    </item>
     <item>
       <title>Tako</title>
       <link>https://takocore.com</link>
@@ -721,21 +735,6 @@ Open Source: https://github.com/chobitsX/githalo
 Commit: Add GitHalo to Version Control (#5570)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1ab9db69926a9832e648ba8e6f257d8a6d0a4eda</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: GitHalo<br/>Description: 使用 Rust 和 GPUI 构建的开源原生 Git 客户端，自带多仓分组同步看板、独立 Git Worktree 工作区、交互式 rebase、三方冲突编辑器与按 hunk 暂存。<br/>Open Source: https://github.com/chobitsX/githalo<br/>Commit: Add GitHalo to Version Control (#5570)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1ab9db69926a9832e648ba8e6f257d8a6d0a4eda]]></content:encoded>
-    </item>
-    <item>
-      <title>Glowbar</title>
-      <link>https://kombuchelada.github.io/glowbar/</link>
-      <guid isPermaLink="false">9b471feeb96a323824931a1c9f6de921c35ae28a:Glowbar</guid>
-      <pubDate>Mon, 07 Dec 2026 10:15:29 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: Glowbar
-Description: 开源菜单栏应用，用于控制 GIGABYTE AORUS FO 系列显示器的 RGB LED 灯条，支持命令行和 Home Assistant。
-Website: https://kombuchelada.github.io/glowbar/
-Open Source: https://github.com/Kombuchelada/glowbar
-Commit: Add Glowbar to Menu Bar Tools (#5562)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9b471feeb96a323824931a1c9f6de921c35ae28a</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Glowbar<br/>Description: 开源菜单栏应用，用于控制 GIGABYTE AORUS FO 系列显示器的 RGB LED 灯条，支持命令行和 Home Assistant。<br/>Website: https://kombuchelada.github.io/glowbar/<br/>Open Source: https://github.com/Kombuchelada/glowbar<br/>Commit: Add Glowbar to Menu Bar Tools (#5562)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9b471feeb96a323824931a1c9f6de921c35ae28a]]></content:encoded>
     </item>
   </channel>
 </rss>
