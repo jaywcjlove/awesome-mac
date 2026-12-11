@@ -1402,6 +1402,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Resonant](https://www.onresonant.com) - Free, open-source local voice dictation and bot-free meeting transcription for Mac with an 11-tool MCP server. [![][OSS]](https://github.com/tohmsc/resonant-community) ![][FREE] ![][NAT]
 * [Sayglyph](https://github.com/DamienDrash/sayglyph) - Free push-to-talk dictation in 99 languages: Whisper and a local LLM remove fillers and self-corrections in the tone of the app you are in, nothing leaves your Mac; with CLI and MCP server. [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
 * [Spokenly](https://spokenly.app/) - Voice-to-text with 100+ languages, offline mode, and AI-powered formatting.
+* [Take Dictation](https://takedictation.com/) - Speech recognition and cleanup happen on your Mac.
 * [Tambourine](https://tambourinevoice.com/) - Open-source, customizable AI voice dictation that works in any app. [![][OSS]](https://github.com/kstonekuan/tambourine-voice/) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - Open-source on-device dictation that runs NVIDIA Parakeet models on the Neural Engine and types at the cursor in any app. [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
 * [Transcripted](https://transcripted.app) - Free, open-source Mac menubar app for on-device meeting notes and hold-to-talk dictation, saved as plain Markdown, with a local read-only MCP server. [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]

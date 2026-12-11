@@ -1390,6 +1390,7 @@ Awesome Mac
 * [Resonant](https://www.onresonant.com) - 11個のツールを備えたMCPサーバー内蔵の、無料オープンソースなMac向けローカル音声入力・ボット不要の会議文字起こしアプリ。 [![][OSS]](https://github.com/tohmsc/resonant-community) ![][FREE] ![][NAT]
 * [Sayglyph](https://github.com/DamienDrash/sayglyph) - 99言語に対応した無料のプッシュトゥトーク音声入力。Whisperとローカル LLM が、使用中のアプリに合った文体でフィラーや言い直しを取り除き、データは Mac から出ません。CLI と MCP サーバー付き。 [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
 * [Spokenly](https://spokenly.app/) - 100以上の言語、オフラインモード、AI搭載のフォーマットを備えた音声テキスト変換。
+* [Take Dictation](https://takedictation.com/) - 音声認識とテキストの整形は、お使いの Mac 上で行われます。
 * [Tambourine](https://tambourinevoice.com/) - あらゆるアプリで動作するオープンソースのカスタマイズ可能なAI音声ディクテーション。 [![][OSS]](https://github.com/kstonekuan/tambourine-voice/) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - Neural EngineでNVIDIA Parakeetモデルを動かし、あらゆるアプリのカーソル位置に入力する、オープンソースのオンデバイス音声入力ツール。 [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
 * [Transcripted](https://transcripted.app) - 会議メモとプッシュトゥトーク音声入力をデバイス上で行い、結果を普通の Markdown として保存し、ローカルの読み取り専用 MCP サーバーも備えた無料オープンソースの Mac メニューバーアプリ。 [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
