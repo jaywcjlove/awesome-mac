@@ -1330,6 +1330,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Motrix](https://motrix.app/) - Download manager for HTTP, FTP, BitTorrent, magnet links, and more. [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Multron Download Manager](https://github.com/Multron-Community/Multron-Download-Manager) - Multi-connection download manager with yt-dlp and BitTorrent support. ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - Lightweight download manager with an optimized transfer engine. ![][FREE]
+* [PostShelf](https://postshelf.app/) - Save Instagram posts and Reels to a searchable local library. ![][NAT]
 * [Prism](https://prismdl.site/) - Open-source download manager that splits files into parallel connections, catches browser downloads, and saves videos. [![][OSS]](https://github.com/FortoGraphy/prism-download-manager) ![][FREE]
 * [qBittorrent](https://www.qbittorrent.org/) - A project aims to provide an open-source software alternative to µTorrent. [![][OSS]](https://github.com/qbittorrent/qBittorrent) ![][FREE]
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - Native download manager that handles magnet links, torrents, HTTP files and videos from YouTube, Bilibili, Douyin and Xiaohongshu in one window, with browser download takeover and stream-while-downloading (Chinese UI). [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
