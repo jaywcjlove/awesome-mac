@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:05:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:40:18 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Safe Lock</title>
+      <link>https://github.com/Vjex/SafeLock</link>
+      <guid isPermaLink="false">c79e3a6d47e139698841327a90994f60d289538d:Safe Lock</guid>
+      <pubDate>Sat, 12 Dec 2026 12:40:18 GMT</pubDate>
+      <category>安全工具</category>
+      <description>Category: 安全工具
+App: Safe Lock
+Description: 当别人打开你的 Slack 或你离开座位时自动锁定 Mac，人脸检查完全在本机完成。
+Open Source: https://github.com/Vjex/SafeLock
+Commit: Add Safe Lock to Security Tools (#5747)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d</description>
+      <content:encoded><![CDATA[Category: 安全工具<br/>App: Safe Lock<br/>Description: 当别人打开你的 Slack 或你离开座位时自动锁定 Mac，人脸检查完全在本机完成。<br/>Open Source: https://github.com/Vjex/SafeLock<br/>Commit: Add Safe Lock to Security Tools (#5747)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d]]></content:encoded>
+    </item>
     <item>
       <title>DockFixer</title>
       <link>https://reppden.github.io/dockfixer/</link>
@@ -720,21 +734,6 @@ Open Source: https://github.com/rgdevment/Tisty
 Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac</description>
       <content:encoded><![CDATA[Category: 阅读与写作工具 / 笔记<br/>App: Tisty<br/>Description: 本地优先的开源工作区，用于纯 Markdown 笔记、文档和任务，支持可选加密同步和本地 MCP 服务器。<br/>Website: https://www.tisty.app/<br/>Open Source: https://github.com/rgdevment/Tisty<br/>Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac]]></content:encoded>
-    </item>
-    <item>
-      <title>Needle</title>
-      <link>https://yorben.me/needle/</link>
-      <guid isPermaLink="false">f4cf042645b15367614c1e426b9c519817f4ffeb:Needle</guid>
-      <pubDate>Tue, 08 Dec 2026 05:50:34 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: Needle
-Description: 在程序坞旁边的空角落里显示正在播放的内容：专辑封面，以及用封面颜色显示的标题。支持音乐、Spotify 以及“正在播放”中的任何应用。
-Website: https://yorben.me/needle/
-Open Source: https://github.com/Yvsleyen00941/Needle
-Commit: Add Needle (#5618)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Needle<br/>Description: 在程序坞旁边的空角落里显示正在播放的内容：专辑封面，以及用封面颜色显示的标题。支持音乐、Spotify 以及“正在播放”中的任何应用。<br/>Website: https://yorben.me/needle/<br/>Open Source: https://github.com/Yvsleyen00941/Needle<br/>Commit: Add Needle (#5618)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb]]></content:encoded>
     </item>
   </channel>
 </rss>

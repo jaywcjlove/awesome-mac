@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:05:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:40:18 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Safe Lock</title>
+      <link>https://github.com/Vjex/SafeLock</link>
+      <guid isPermaLink="false">c79e3a6d47e139698841327a90994f60d289538d:Safe Lock</guid>
+      <pubDate>Sat, 12 Dec 2026 12:40:18 GMT</pubDate>
+      <category>セキュリティツール</category>
+      <description>Category: セキュリティツール
+App: Safe Lock
+Description: 他の人があなたの Slack を開いたときや席を離れたときに Mac をロック。顔の確認はすべてデバイス上で行います。
+Open Source: https://github.com/Vjex/SafeLock
+Commit: Add Safe Lock to Security Tools (#5747)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d</description>
+      <content:encoded><![CDATA[Category: セキュリティツール<br/>App: Safe Lock<br/>Description: 他の人があなたの Slack を開いたときや席を離れたときに Mac をロック。顔の確認はすべてデバイス上で行います。<br/>Open Source: https://github.com/Vjex/SafeLock<br/>Commit: Add Safe Lock to Security Tools (#5747)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d]]></content:encoded>
+    </item>
     <item>
       <title>DockFixer</title>
       <link>https://reppden.github.io/dockfixer/</link>
@@ -719,21 +733,6 @@ Open Source: https://github.com/blitzederich/waygate
 Commit: Add Waygate to Proxy and VPN Tools (#5624)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92</description>
       <content:encoded><![CDATA[Category: プロキシ・VPNツール<br/>App: Waygate<br/>Description: Mac を LAN ゲートウェイにして、Mac の VPN を他のデバイスと共有するアプリ。デバイスごとのルーティングとキルスイッチに対応。<br/>Open Source: https://github.com/blitzederich/waygate<br/>Commit: Add Waygate to Proxy and VPN Tools (#5624)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92]]></content:encoded>
-    </item>
-    <item>
-      <title>Rime</title>
-      <link>https://yorben.me/rime/</link>
-      <guid isPermaLink="false">1a1af594f1182a6ce0416c321353320a68d1a7e4:Rime</guid>
-      <pubDate>Tue, 08 Dec 2026 04:05:05 GMT</pubDate>
-      <category>読み書きツール / 電子書籍</category>
-      <description>Category: 読み書きツール / 電子書籍
-App: Rime
-Description: ページだけが残る学習向けの PDF リーダー。周りのすべてがすりガラスのような霜で覆われる。
-Website: https://yorben.me/rime/
-Open Source: https://github.com/Yvsleyen00941/Rime
-Commit: Add Rime (#5616)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1a1af594f1182a6ce0416c321353320a68d1a7e4</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / 電子書籍<br/>App: Rime<br/>Description: ページだけが残る学習向けの PDF リーダー。周りのすべてがすりガラスのような霜で覆われる。<br/>Website: https://yorben.me/rime/<br/>Open Source: https://github.com/Yvsleyen00941/Rime<br/>Commit: Add Rime (#5616)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1a1af594f1182a6ce0416c321353320a68d1a7e4]]></content:encoded>
     </item>
   </channel>
 </rss>
