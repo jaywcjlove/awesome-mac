@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:04:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:36:36 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OrcaQ</title>
+      <link>https://orca-q.com</link>
+      <guid isPermaLink="false">db1776363df1c327753cb054f58cf53503ad62d1:OrcaQ</guid>
+      <pubDate>Sat, 12 Dec 2026 06:36:36 GMT</pubDate>
+      <category>Developer Tools / Databases</category>
+      <description>Category: Developer Tools / Databases
+App: OrcaQ
+Description: Open-source database editor for PostgreSQL, MySQL, SQLite, DuckDB, Redis, MongoDB and more, with ER diagrams, schema diff and a built-in MCP server.
+Website: https://orca-q.com
+Open Source: https://github.com/cin12211/orca-q
+Commit: Add OrcaQ to Databases (#5593)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/db1776363df1c327753cb054f58cf53503ad62d1</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Databases<br/>App: OrcaQ<br/>Description: Open-source database editor for PostgreSQL, MySQL, SQLite, DuckDB, Redis, MongoDB and more, with ER diagrams, schema diff and a built-in MCP server.<br/>Website: https://orca-q.com<br/>Open Source: https://github.com/cin12211/orca-q<br/>Commit: Add OrcaQ to Databases (#5593)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/db1776363df1c327753cb054f58cf53503ad62d1]]></content:encoded>
+    </item>
     <item>
       <title>WireTunnels</title>
       <link>https://fmdigitech.com/en/wiretunnels</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/Moore-developers/pax-connect-app
 Commit: Add Pax Connect (EN &amp; ZH) (#5587)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47f0600fed40fc483690fcf7ab0305b0f371b82e</description>
       <content:encoded><![CDATA[Category: Proxy and VPN Tools<br/>App: Pax Connect<br/>Description: Native Pure AppKit sing-box proxy client with per-executable TUN routing, fail-closed pinned routes, local AI CLI usage analysis, and 59 local MCP tools.<br/>Website: https://paxproxy.org/<br/>Open Source: https://github.com/Moore-developers/pax-connect-app<br/>Commit: Add Pax Connect (EN &amp; ZH) (#5587)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47f0600fed40fc483690fcf7ab0305b0f371b82e]]></content:encoded>
-    </item>
-    <item>
-      <title>Rowel</title>
-      <link>https://rowel.app/</link>
-      <guid isPermaLink="false">7f458ff2992c2ab3a1900f03af2aa0c39872a630:Rowel</guid>
-      <pubDate>Mon, 07 Dec 2026 15:41:08 GMT</pubDate>
-      <category>Utilities / Password Management</category>
-      <description>Category: Utilities / Password Management
-App: Rowel
-Description: Local-first password and secrets manager with passkeys, TOTP and SSH keys in an encrypted on-device vault.
-Website: https://rowel.app/
-Open Source: https://github.com/fwdai/rowel
-Commit: Update Swifty to Rowel (#5564)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630</description>
-      <content:encoded><![CDATA[Category: Utilities / Password Management<br/>App: Rowel<br/>Description: Local-first password and secrets manager with passkeys, TOTP and SSH keys in an encrypted on-device vault.<br/>Website: https://rowel.app/<br/>Open Source: https://github.com/fwdai/rowel<br/>Commit: Update Swifty to Rowel (#5564)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630]]></content:encoded>
     </item>
   </channel>
 </rss>
