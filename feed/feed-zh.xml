@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:45:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:59:06 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Nightingale</title>
+      <link>https://nightingale.cafe</link>
+      <guid isPermaLink="false">d6aad368d46dfc41c526bf7d7c4a4b08f0be3def:Nightingale</guid>
+      <pubDate>Sat, 12 Dec 2026 04:59:06 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: Nightingale
+Description: 开源卡拉OK播放器，能从本地音乐库分离人声并同步歌词，还能为演唱打分。
+Website: https://nightingale.cafe
+Open Source: https://github.com/rzru/nightingale
+Commit: Add Nightingale to Audio and Video Tools (#5810)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d6aad368d46dfc41c526bf7d7c4a4b08f0be3def</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Nightingale<br/>Description: 开源卡拉OK播放器，能从本地音乐库分离人声并同步歌词，还能为演唱打分。<br/>Website: https://nightingale.cafe<br/>Open Source: https://github.com/rzru/nightingale<br/>Commit: Add Nightingale to Audio and Video Tools (#5810)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d6aad368d46dfc41c526bf7d7c4a4b08f0be3def]]></content:encoded>
+    </item>
     <item>
       <title>Qeepl</title>
       <link>https://github.com/halinskiy/qeepl</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/imaxisXD/iris
 Commit: Add Iris to Writing (#5581)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901</description>
       <content:encoded><![CDATA[Category: 阅读与写作工具 / 写作<br/>App: Iris<br/>Description: 免费、100% 离线运行的开源本地 AI 语法检查与语气改写工具，基于 Apple Silicon（MLX），通过快捷键在任意应用中一键修正文本，零云端上传。<br/>Website: https://iris.imabhishek.fyi/<br/>Open Source: https://github.com/imaxisXD/iris<br/>Commit: Add Iris to Writing (#5581)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901]]></content:encoded>
-    </item>
-    <item>
-      <title>VanishCam</title>
-      <link>https://github.com/Virtualriotc/Vanish-cam</link>
-      <guid isPermaLink="false">3bee3f9aeba2351d5c3c01f9854e55dde6660b15:VanishCam</guid>
-      <pubDate>Mon, 07 Dec 2026 13:45:47 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: VanishCam
-Description: 离线虚拟摄像头工具，在 Zoom、Teams 或 Google Meet 中比出剪刀手、合十或挥手手势即可化作 3D 烟雾消失，并支持自动退出会议。
-Open Source: https://github.com/Virtualriotc/Vanish-cam
-Commit: Add VanishCam (#5579)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: VanishCam<br/>Description: 离线虚拟摄像头工具，在 Zoom、Teams 或 Google Meet 中比出剪刀手、合十或挥手手势即可化作 3D 烟雾消失，并支持自动退出会议。<br/>Open Source: https://github.com/Virtualriotc/Vanish-cam<br/>Commit: Add VanishCam (#5579)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15]]></content:encoded>
     </item>
   </channel>
 </rss>
