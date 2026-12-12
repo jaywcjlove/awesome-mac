@@ -1336,6 +1336,7 @@ Awesome Mac
 * [cctop](https://cctop.app) - AI 코딩 세션(Claude Code, Codex, opencode, pi)의 상태를 메뉴 막대에서 보여주고 해당 터미널 창이나 에디터 창으로 바로 이동하는 오픈 소스 도구. [![][OSS]](https://github.com/st0012/cctop) ![][FREE]
 * [Çentik](https://github.com/YusufEmreYazici/Centik) - MacBook 노치를 음악, 시스템 상태, 내 Claude·Gemini·Ollama로 쓰는 AI 채팅, 클립보드 기록, 회의 알림을 담은 라이브 아일랜드로 바꿔 주는 앱. [![][OSS]](https://github.com/YusufEmreYazici/Centik) ![][FREE] ![][NAT]
 * [ChargeMonitor](https://github.com/CrashSystemZ/ChargeMonitor) - 실시간 충전 상태와 전력 사용량을 보여주는 메뉴 막대 배터리 모니터입니다. ![][FREE] [![][OSS]](https://github.com/CrashSystemZ/ChargeMonitor)
+* [ClangNotch](https://github.com/Clang-error/clangnotch) - Claude Code, Codex, Gemini 세션 상태와 사용량 한도를 노치에 표시하고, 권한 승인·질문 답변·PreToolUse 보안 검사 및 iPhone 원격 승인을 지원하는 오픈 소스 도구. [![][OSS]](https://github.com/Clang-error/clangnotch) ![][FREE] ![][NAT]
 * [Claude Accounts](https://github.com/jomonkj/claude-accounts) - Claude 데스크톱 앱의 계정을 한 번의 클릭으로 전환하는 도구. 세션은 사라지지 않습니다. [![][OSS]](https://github.com/jomonkj/claude-accounts) ![][FREE] ![][NAT]
 * [ClickSound](https://github.com/bananapie228/click-sound) - 타이핑할 때 실제 기계식 키보드 스위치 녹음을 재생합니다. 앱별 음소거와 통화 중 자동 음소거를 지원합니다. [![][OSS]](https://github.com/bananapie228/click-sound) ![][FREE] ![][NAT]
 * [CodexIsland](https://github.com/ericjypark/codex-island) - 맥북 노치를 다이나믹 아일랜드 스타일의 Live Activity로 바꿔 Claude Code와 Codex CLI의 사용 한도와 지출을 보여줍니다. 모든 데이터는 로컬에서만 처리되며 텔레메트리는 없습니다. [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
