@@ -959,7 +959,7 @@ Awesome Mac
 * [OpenQuack](https://github.com/larryxiao/openquack) - 注重隐私的语音听写工具，使用热键说话后由 WhisperKit 本地转写并将文本插入光标位置。 [![][OSS]](https://github.com/larryxiao/openquack) ![][FREE]
 * [OpenTypeless](https://github.com/tover0314-w/opentypeless) - 开源 AI 语音输入工具，可将润色后的文本输入到任意应用。 [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
 * [ParrotFlow](https://parrotflow.io/) - 可用你的规则、脚本和词汇编程的本地语音听写应用。 [![][OSS]](https://github.com/znat/parrotflow) ![][FREE]
-* [Plainsay](https://plainsay.app/) - 开源的按住说话听写工具，使用 Whisper 或 Parakeet 在本地转写，并将文本粘贴到光标处。 [![Open-Source Software][OSS Icon]](https://github.com/conrader/plainsay) ![Freeware][Freeware Icon]
+* [Plainsay](https://plainsay.app/) - 开源的按住说话听写工具，使用 Whisper 或 Parakeet 在本地转写，并将文本粘贴到光标处。 [![][OSS]](https://github.com/conrader/plainsay) ![][FREE]
 * [Point](https://point-site-opal.vercel.app) - 开源的按住说话听写工具，说话时可圈出屏幕区域，把文字和标注截图一起发送给 Claude Code、Cursor 或任意聊天应用，语音在本地识别。 [![][OSS]](https://github.com/sksareen/point) ![][FREE] ![][NAT]
 * [Presspeech](https://github.com/rcourtman/presspeech) - 基于 Parakeet TDT v3（CoreML/ANE）的 Apple Silicon Mac 本地极速全局热键语音输入工具。 [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - 开源的本地语音听写工具，使用 Parakeet 或 Whisper 在任意应用中输入文字，还能记录会议笔记、区分发言人并生成摘要。 [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
