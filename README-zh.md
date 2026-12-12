@@ -1604,6 +1604,7 @@ Awesome Mac
 * [OpenGestures](https://github.com/01wil/OpenGestures) - 开源触控板手势工具，可将手势映射为窗口、应用、快捷键和脚本操作。 [![][OSS]](https://github.com/01wil/OpenGestures) ![][FREE]
 * [OpenDisplay](https://opendisplay.app) - 把闲置的 iPhone 或 iPad 变成 Mac 的第二块屏幕，支持 USB 有线与 WiFi 无线连接，以及触控输入。 [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
 * [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) - 面向 Razer Naga V2 HyperSpeed 的开源 Razer Synapse 替代工具，可重新映射侧键并设置 DPI 和回报率。 [![][OSS]](https://github.com/Zer0codestuff/OpenNaga) ![][FREE]
+* [Oralo](https://oralo.fun) - 开源 AI 提词器，在设备端跟随你的语音，摄像头旁悬浮提词窗口，适合演讲和录制。 [![][OSS]](https://github.com/CH563/oralo) ![][FREE] ![][NAT]
 * [Pake](https://pake.run/) - 把任意网站变成轻量的桌面 App，有自己的图标、窗口和 Dock 入口。
 * [Panoply](https://github.com/anzal1/panoply) - 免费的本地文件工具集：PDF、图片、音视频、OCR、证件照、即时文件搜索和磁盘地图，所有处理都在你的电脑上完成。 [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]
 * [Qbserve](https://qotoqot.com/qbserve/) - 自动追踪时间，并提供项目、工时和效率统计。
