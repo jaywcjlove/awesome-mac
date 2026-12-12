@@ -2157,6 +2157,7 @@ Awesome Mac
 
 * [CSV Quick Look](https://github.com/adamorad/csv-quick-look) - 支持虚拟滚动、排序、筛选和深色模式的 CSV/TSV Quick Look 预览扩展。 [![][OSS]](https://github.com/adamorad/csv-quick-look) ![][FREE]
 * [QuicklookStephen](https://github.com/whomwah/qlstephen) - 可以让您查看没有文件扩展名的纯文本文件，如 README、INSTALL、Capfile、CHANGELOG...`brew install --cask install qlstephen`
+* [Floppeek](https://gfazioli.github.io/floppeek/) - Amiga 磁盘镜像（.adf）的 Quick Look 扩展：以 Workbench 风格的窗口列出磁盘中的抽屉和文件，并在 Finder 中把每个磁盘显示为带卷名的软盘图标。 [![][OSS]](https://github.com/gfazioli/floppeek) ![][FREE] ![][NAT]
 * [FluxMarkdown](https://github.com/xykong/flux-markdown) - 支持 Mermaid、KaTeX 等内容的 Markdown 快速预览插件。 [![][OSS]](https://github.com/xykong/flux-markdown) ![][FREE]
 * [Folderglass](https://dev.adityarajsingh.com/folderglass/) - 文件夹快速预览插件：显示包含子文件夹的真实大小、文件类型占比、最大和最新的文件、Git 分支与改动状态，并直接渲染 README。也可预览 zip 内容和 Markdown。 [![][OSS]](https://github.com/justadityaraj/folderglass) ![][FREE] ![][NAT]
 * [markdown-quicklook](https://github.com/ruspg/markdown-quicklook) - 用于渲染 Markdown 的 Quick Look 预览插件。 [![][OSS]](https://github.com/ruspg/markdown-quicklook) ![][FREE]
