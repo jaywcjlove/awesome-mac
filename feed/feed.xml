@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:10:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:05:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DockFixer</title>
+      <link>https://reppden.github.io/dockfixer/</link>
+      <guid isPermaLink="false">f478b20e24b05d6fd5f5daeeb94efc1ac3621be1:DockFixer</guid>
+      <pubDate>Sat, 12 Dec 2026 12:05:19 GMT</pubDate>
+      <category>Utilities / Window Management</category>
+      <description>Category: Utilities / Window Management
+App: DockFixer
+Description: Keeps your windows right at the edge of the Dock, never under it, even as the Dock grows, shrinks or moves to another monitor.
+Website: https://reppden.github.io/dockfixer/
+Commit: Add DockFixer (#5749)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f478b20e24b05d6fd5f5daeeb94efc1ac3621be1</description>
+      <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: DockFixer<br/>Description: Keeps your windows right at the edge of the Dock, never under it, even as the Dock grows, shrinks or moves to another monitor.<br/>Website: https://reppden.github.io/dockfixer/<br/>Commit: Add DockFixer (#5749)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f478b20e24b05d6fd5f5daeeb94efc1ac3621be1]]></content:encoded>
+    </item>
     <item>
       <title>QuickFaceBlur</title>
       <link>https://github.com/plan-teddy/QuickFaceBlur</link>
@@ -719,21 +733,6 @@ Open Source: https://github.com/rgdevment/Tisty
 Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac</description>
       <content:encoded><![CDATA[Category: Reading and Writing Tools / Note-taking<br/>App: Tisty<br/>Description: Local-first open-source workspace for plain Markdown notes, documents and tasks, with optional encrypted sync and a local MCP server.<br/>Website: https://www.tisty.app/<br/>Open Source: https://github.com/rgdevment/Tisty<br/>Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac]]></content:encoded>
-    </item>
-    <item>
-      <title>Needle</title>
-      <link>https://yorben.me/needle/</link>
-      <guid isPermaLink="false">f4cf042645b15367614c1e426b9c519817f4ffeb:Needle</guid>
-      <pubDate>Tue, 08 Dec 2026 05:50:34 GMT</pubDate>
-      <category>Audio and Video Tools</category>
-      <description>Category: Audio and Video Tools
-App: Needle
-Description: Shows what&apos;s playing in the empty corner beside the Dock: the cover, and the title in the cover&apos;s colour. Works with Music, Spotify and any app in Now Playing.
-Website: https://yorben.me/needle/
-Open Source: https://github.com/Yvsleyen00941/Needle
-Commit: Add Needle (#5618)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb</description>
-      <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: Needle<br/>Description: Shows what&apos;s playing in the empty corner beside the Dock: the cover, and the title in the cover&apos;s colour. Works with Music, Spotify and any app in Now Playing.<br/>Website: https://yorben.me/needle/<br/>Open Source: https://github.com/Yvsleyen00941/Needle<br/>Commit: Add Needle (#5618)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb]]></content:encoded>
     </item>
   </channel>
 </rss>
