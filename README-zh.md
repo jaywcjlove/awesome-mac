@@ -905,6 +905,7 @@ Awesome Mac
 * [Nylas Mail](https://nylas.com/nylas-mail/) - 免费邮件客户端。  [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
 * [N1](https://www.nylas.com/) - 可以扩展的开源收费邮件客户端。
 * [Newton(原Cloudmagic)](https://newtonhq.com) - 界面非常简洁的一个邮件客户端。
+* [PlainAttach](https://robiapps.com/apps/plainattach/) - 让 Apple Mail 将图片作为普通附件而非内嵌图片发送的工具。 ![][NAT]
 * [Postbox](https://www.postbox-inc.com) - 这个貌似也非常强大哦，关键是简洁漂亮的收费邮件客户端。
 * [Polymail](https://polymail.io/) - 简单，功能强大，长得好看的新晋邮件客户端。![][FREE]
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - 开源 IMAP 邮件客户端，本地全文索引让搜索即时出结果，并带供脚本和 AI 助手使用的命令行。 [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]

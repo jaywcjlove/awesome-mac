@@ -1147,6 +1147,7 @@ Awesome Mac
 * [Mailspring](https://getmailspring.com/) - 美しく、高速で、完全にオープンソースのメールクライアント。 [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]
 * [N1](https://www.nylas.com/) - 拡張可能なオープンソースのメールアプリ。開発者は無料、Proは月額$7。 ![][OSS]
 * [Nylas Mail](https://nylas.com/nylas-mail/) - モダンなWebテクノロジーで構築された拡張可能なデスクトップメールアプリ。 [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
+* [PlainAttach](https://robiapps.com/apps/plainattach/) - Apple Mail で画像をインライン表示ではなく通常の添付ファイルとして送信するツール。 ![][NAT]
 * [Polymail](https://polymail.io/) - シンプルで美しく、パワフルなメールクライアント。 ![][FREE]
 * [Postbox](https://www.postbox-inc.com) - パワフルでシンプル、美しいメールクライアント。ライセンスの購入が必要。
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - ローカル全文検索ですぐに結果が出て、スクリプトやAIエージェント向けのコマンドラインも備えたオープンソースのIMAPメールクライアント。 [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
