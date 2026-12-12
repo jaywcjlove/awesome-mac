@@ -2036,6 +2036,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [macUSB](https://github.com/Kruszoneq/macUSB) - Criador de instalador inicializável do macOS / OS X para Macs com Apple Silicon. [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [MagicQuit](https://magicquit.com/) - Fecha automaticamente apps inativos para reduzir a bagunça e liberar recursos. [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
 * [Matcha](https://github.com/jakeantelis/Matcha) - Mantenha o Mac acordado com um timer visual, um selo flutuante e detecção de agentes de programação com IA. [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
+* [MiddleClick](https://github.com/artginzburg/MiddleClick) - App da barra de menus que transforma um clique ou toque com três dedos no trackpad e no Magic Mouse em clique do meio. [![][OSS]](https://github.com/artginzburg/MiddleClick) ![][FREE]
 * [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - Gestos de trackpad com três dedos para clique do meio e arrastar com o botão do meio no macOS. [![][OSS]](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) ![][FREE]
 * [Monny](https://monny.moduix.dev) - Monitor de sistema de código aberto na barra de menus, com consulta de processos e limite de carga da bateria. [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
 * [Mounty](https://mounty.app) - Ferramenta pequena para remontar volumes NTFS protegidos contra gravação no Mac OS X 10.9+ em modo de leitura e escrita. ![][FREE]
