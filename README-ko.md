@@ -1247,6 +1247,7 @@ Awesome Mac
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - Little Snitch 스타일의 월드맵, 규칙 관리자, DNS over HTTPS, pf 기반 차단을 제공하는 오픈 소스 애플리케이션 방화벽(텔레메트리 없음). [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
 * [Santa](https://northpole.security/) - 바이너리와 파일 접근을 제어하는 권한 부여 시스템. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Mac 보안 설정을 쉬운 말로 점검하고 Wi-Fi에 연결된 기기 목록을 보여 주는 도구. ![][FREE]
+* [SpyAlert](https://spyalert.acgao.com/?ref=ghlists&utm_source=ghlists) - 연결된 Wi-Fi 네트워크를 스캔해 카메라로 보이는 기기를 찾고 각 결과의 근거를 보여 줍니다. [![][APP]](https://apps.apple.com/us/app/spyalert-keep-your-privacy/id6754781873?platform=mac)
 * [Vulert](https://vulert.com) - 오픈 소스 의존성 취약점을 모니터링하는 서비스.
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - USB 포트를 무단 접근으로부터 보호하는 도구. [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - 파일의 코드 서명 정보를 보는 Finder 확장. ![][FREE]

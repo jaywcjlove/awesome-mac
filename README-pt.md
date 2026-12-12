@@ -1421,6 +1421,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - Detecção genérica de ransomware. [![][OSS]](https://github.com/objective-see/RansomWhere)
 * [Santa](https://northpole.security/) - Sistema de autorização de acesso a binários e arquivos. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Verificação de configurações de segurança do Mac em linguagem simples, com lista de dispositivos Wi-Fi. ![][FREE]
+* [SpyAlert](https://spyalert.acgao.com/?ref=ghlists&utm_source=ghlists) - Verifica a rede Wi-Fi em que você está em busca de dispositivos que parecem câmeras e mostra as evidências de cada resultado. [![][APP]](https://apps.apple.com/us/app/spyalert-keep-your-privacy/id6754781873?platform=mac)
 * [stronghold](https://github.com/alichtman/stronghold) - Configure facilmente as definições de segurança do macOS pelo terminal. [![][OSS]](https://github.com/alichtman/stronghold) ![][FREE]
 * [Suspicious Package](https://www.mothersruin.com/software/SuspiciousPackage/) - Aplicativo para inspecionar pacotes de instalação do macOS. ![][FREE]
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - Ferramenta para proteger portas USB contra acesso não autorizado. [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
