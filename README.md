@@ -701,6 +701,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Databases
 
+* [1bench](https://1bench.dev) - Desktop client for Postgres, Redis, ClickHouse, MongoDB and about two dozen other databases.
 * [Apache Directory Studio](https://directory.apache.org/studio/) - LDAP browser and Active Directory client. [![][OSS]](https://directory.apache.org/sources.html) ![][FREE]
 * [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - A faster, better and more stable redis desktop manager.[![][OSS]](https://directory.apache.org/sources.html)![][FREE]
 * [Base 2](https://menial.co.uk/base/) - Application for creating, designing, editing and browsing SQLite 3 database files.
