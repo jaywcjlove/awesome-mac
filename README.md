@@ -2007,6 +2007,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rebind](https://rebind.moduix.dev) - Open-source tool for remapping keys, mouse buttons and trackpad gestures to shortcuts and system actions. [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Open-source launcher with Raycast-compatible extensions, voice workflows, text-to-speech, memory, and AI actions. [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [Rustcast](https://rustcast.app) - Workflow launcher for modes, quick app access, file search, clipboard history, and more. [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
+* [Reroute](https://reroute.korchasa.dev/) - Browser picker that opens each link in the browser chosen for its site and asks which one to use for sites without a rule. [![][APP]](https://apps.apple.com/app/id6781828998?platform=mac)
 * [RescueTime](https://www.rescuetime.com/) - Track time usage and get productivity reports.
 * [SuperCorners](https://supercorners.vercel.app/) - Turn Hot Corners into custom workflow triggers. [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
 * [Rize](https://rize.io/) - AI time tracker that helps you focus and build better work habits.
