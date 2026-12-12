@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:42:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:10:28 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>QuickFaceBlur</title>
+      <link>https://github.com/plan-teddy/QuickFaceBlur</link>
+      <guid isPermaLink="false">2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7:QuickFaceBlur</guid>
+      <pubDate>Sat, 12 Dec 2026 09:10:28 GMT</pubDate>
+      <category>デザインとプロダクト / その他のツール</category>
+      <description>Category: デザインとプロダクト / その他のツール
+App: QuickFaceBlur
+Description: 選択的なぼかし解除、一括書き出し、EXIF/GPS情報の自動削除に対応したオープンソースのオフライン顔・ナンバープレートぼかしアプリ。
+Open Source: https://github.com/plan-teddy/QuickFaceBlur
+Commit: Add QuickFaceBlur to Design and Product &gt; Other Tools (#4734)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / その他のツール<br/>App: QuickFaceBlur<br/>Description: 選択的なぼかし解除、一括書き出し、EXIF/GPS情報の自動削除に対応したオープンソースのオフライン顔・ナンバープレートぼかしアプリ。<br/>Open Source: https://github.com/plan-teddy/QuickFaceBlur<br/>Commit: Add QuickFaceBlur to Design and Product &gt; Other Tools (#4734)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7]]></content:encoded>
+    </item>
     <item>
       <title>Ditto</title>
       <link>https://jaydev-27.github.io/claude-desktop-ditto/</link>
@@ -721,21 +735,6 @@ Open Source: https://github.com/taeStyle/LoopIt
 Commit: Add LoopIt (#5599)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9166ce65da2493561b5c0f3492558a9c340b9bad</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: LoopIt<br/>Description: キーボードとマウスの操作を一度記録して好きなだけ繰り返し再生するツールで、F8で記録、F9で再生。<br/>Website: https://itchworks.net/en/loopit<br/>Open Source: https://github.com/taeStyle/LoopIt<br/>Commit: Add LoopIt (#5599)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9166ce65da2493561b5c0f3492558a9c340b9bad]]></content:encoded>
-    </item>
-    <item>
-      <title>Rowel</title>
-      <link>https://rowel.app/</link>
-      <guid isPermaLink="false">7f458ff2992c2ab3a1900f03af2aa0c39872a630:Rowel</guid>
-      <pubDate>Mon, 07 Dec 2026 15:41:08 GMT</pubDate>
-      <category>ユーティリティ / パスワード管理</category>
-      <description>Category: ユーティリティ / パスワード管理
-App: Rowel
-Description: パスワード、パスキー、TOTP、SSH 鍵を端末内の暗号化された保管庫に保存する、ローカルファーストのパスワード・シークレットマネージャー。
-Website: https://rowel.app/
-Open Source: https://github.com/fwdai/rowel
-Commit: Update Swifty to Rowel (#5564)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / パスワード管理<br/>App: Rowel<br/>Description: パスワード、パスキー、TOTP、SSH 鍵を端末内の暗号化された保管庫に保存する、ローカルファーストのパスワード・シークレットマネージャー。<br/>Website: https://rowel.app/<br/>Open Source: https://github.com/fwdai/rowel<br/>Commit: Update Swifty to Rowel (#5564)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630]]></content:encoded>
     </item>
   </channel>
 </rss>
