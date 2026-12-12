@@ -862,6 +862,7 @@ Awesome Mac
 * [GroAsk](https://groask.com) - 선택한 텍스트를 AI 어시스턴트와 CLI 에이전트로 보내는 메뉴 막대 런처.
 * [Grux](https://gruxai.com) - 활성 창을 읽고 로컬 메일, 캘린더, 메모, 파일에 접근하는 메뉴 막대 어시스턴트. 자신의 API 키 또는 로컬 모델로 실행. [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - AI 에이전트가 모든 Mac 앱을 백그라운드에서 조작하게 해 주는 오픈 소스 CLI 및 MCP 서버. 동작당 약 178ms이며, 포커스를 빼앗거나 포인터를 움직이지 않습니다. [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
+* [Lenscrib](https://purplelink.llc/lenscrib/?utm_source=awesome-mac&utm_content=lenscrib-awesome-mac-261208) - Mac에서 실행되는 비전 모델로 스톡 사진의 제목, 설명, 키워드를 작성하고 Adobe Stock, Shutterstock 등 각 사이트에 맞게 키워드를 정리하는 도구. ![][NAT]
 * [Jan](https://jan.ai/) - 완전히 오프라인으로 실행 가능한 ChatGPT 오픈 소스 대안. [![][OSS]](https://github.com/menloresearch/jan) ![][FREE]
 * [JoeBro](https://joebro.pages.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode)를 위한 네이티브 SwiftUI 작업 공간. 파일을 옆에 열어 둔 채 MCP 공유 메모리, 야간 작업, 로컬 또는 API 모델을 지원합니다. [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
 * [Kaeso](https://kaeso.app/mac) - 셀프 호스팅한 Kaeso AI 게이트웨이 사이를 전환하고 사용량과 요청 로그를 확인할 수 있는 네이티브 콘솔. [![][OSS]](https://github.com/logicplanes/kaeso/tree/dev/apps/desktop) ![][FREE] ![][NAT]
