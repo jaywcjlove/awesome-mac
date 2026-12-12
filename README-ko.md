@@ -1693,6 +1693,7 @@ Awesome Mac
 * [Bitwarden](https://bitwarden.com/) - 안전한 오픈 소스 비밀번호 관리 솔루션. [![][OSS]](https://github.com/bitwarden/desktop) ![][FREE]
 * [Mactokio](https://github.com/dalirnet/mactokio) - 웹캠으로 QR 코드를 스캔해 계정을 가져오고 시크릿을 AES-256으로 기기에 암호화 저장하는 네이티브 TOTP/HOTP 인증 앱. [![][OSS]](https://github.com/dalirnet/mactokio) ![][FREE] ![][NAT]
 * [NotchOTP](https://github.com/Photon94/NotchOTP) - 노치 너비의 패널, 키보드 단축키, 로컬 키체인 저장을 제공하는 네이티브 TOTP 인증 앱. ![][FREE] ![][NAT]
+* [OpenVireo](https://openvireo.com/) - 보관함을 로컬 KDBX 파일에 저장하고 선택적으로 종단 간 암호화 동기화를 제공하는 KeePass 호환 오픈 소스 비밀번호 관리자. [![][OSS]](https://github.com/openvireo/openvireo) ![][FREE]
 * [Rowel](https://rowel.app/) - 비밀번호, 패스키, TOTP, SSH 키를 기기 내 암호화된 보관함에 저장하는 로컬 우선 비밀번호·시크릿 관리자. [![][OSS]](https://github.com/fwdai/rowel) ![][FREE]
 * [Strongbox](https://strongboxsafe.com/) - KeePass와 Password Safe를 지원하는 비밀번호 관리자. [![][OSS]](https://github.com/strongbox-password-safe/Strongbox) [![][APP]](https://apps.apple.com/us/app/strongbox/id1270075435?platform=mac)
 
