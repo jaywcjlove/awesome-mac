@@ -1547,6 +1547,7 @@ Awesome Mac
 * [Matcha](https://github.com/jakeantelis/Matcha) - 시각적 타이머와 플로팅 배지를 제공하고 실행 중인 AI 코딩 에이전트를 감지해 Mac을 깨어 있게 하는 도구. [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
 * [Adrafinil](https://kagerou.glass/adrafinil/) - AI 에이전트가 작업 중일 때만 Mac을 깨어 있게 하고, 작업이 끝나면 정상적으로 잠자기 상태로 전환합니다. [![][OSS]](https://github.com/kageroumado/adrafinil) ![][FREE]
 * [LD Manager](https://codonic.dev/apps/ldmanager) - 모든 LaunchAgent와 LaunchDaemon을 보여 주고, 작업이 실행되지 않는 이유를 설명하며, diff와 백업으로 plist를 손실 없이 편집하는 오픈 소스 launchd 관리 도구입니다. [![][OSS]](https://github.com/roeehrl/ldmanager) ![][FREE] ![][NAT]
+* [LidKeeper](https://dotapps.dev/en/lidkeeper/) - 덮개를 닫아도 MacBook이 계속 동작해 Claude Code 같은 AI 에이전트가 잠자기로 멈추지 않게 하고, 과열되기 전에 자동으로 잠자기 상태로 전환합니다. [![][OSS]](https://github.com/hufuman/LidKeeper) ![][FREE] ![][NAT]
 * [Lockpaw](https://getlockpaw.com) - AI 코딩 에이전트가 실행되는 동안 화면을 가리고 Mac을 깨어 있게 하며, 에이전트가 사용자를 기다리면 화면이 빛나 알려 주는 도구. [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/) - macFUSE와 NTFS-3G를 사용해 외장 NTFS 드라이브를 읽기·쓰기 모드로 마운트하는 도구. [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - 커널 확장 없이 Mac에서 NTFS를 읽고 쓰는 무료 오픈소스 도구. [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
