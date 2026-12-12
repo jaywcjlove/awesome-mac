@@ -611,6 +611,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Controle de Versão
 
 * [Cornerstone](https://www.zennaware.com/cornerstone/) - Controle de versão poderoso com uma interface deslumbrante.
+* [FinderGit](https://findergit.app) - Navegador de arquivos com Git integrado que mostra branch, status e diffs de todos os seus repositórios de relance, e permite fazer commit, push e criar branches ali mesmo. ![][FREE] ![][NAT]
 * [Fork](https://git-fork.com/) - Cliente Git rápido e amigável para Mac.
 * [GeeTree](https://geetree.app/) - Cliente Git profissional para repositórios muito grandes, escrito em Rust e renderizado na GPU. ![][FREE]
 * [Git Cola](https://git-cola.github.io/) - Interface gráfica Git poderosa, rápida, leve e amigável. Para usuários viciados em cafeína. ![][OSS]

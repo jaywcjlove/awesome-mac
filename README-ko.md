@@ -583,6 +583,7 @@ Awesome Mac
 
 * [Branchline](https://vladboyarinov1.github.io/branchline/) - 파일 변경 사항을 검토하고 푸시할 커밋을 미리 볼 수 있는 네이티브 Git 클라이언트. [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 강력한 버전 관리 도구.
+* [FinderGit](https://findergit.app) - 모든 저장소의 브랜치, 상태, 변경 사항을 한눈에 보여 주고 그 자리에서 커밋, 푸시, 브랜치 작업까지 할 수 있는 Git 내장 파일 브라우저. ![][FREE] ![][NAT]
 * [Fork](https://git-fork.com/) - 빠르고 친절한 Git 클라이언트.
 * [GeeTree](https://geetree.app/) - 매우 큰 저장소를 위한 전문 Git 클라이언트. Rust로 작성되었으며 GPU로 렌더링됩니다. ![][FREE]
 * [GitButler](https://gitbutler.com/) - 병렬 및 스택 브랜치 관리. [![][OSS]](https://github.com/gitbutlerapp/gitbutler) ![][FREE]

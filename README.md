@@ -643,6 +643,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Branchline](https://vladboyarinov1.github.io/branchline/) - Native Git client for reviewing diffs and previewing outgoing commits. [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](https://www.zennaware.com/cornerstone/) - Powerful version control with a gorgeous interface.
+* [FinderGit](https://findergit.app) - File browser with Git built in that shows branch, status and diffs for all your repositories at a glance, and lets you commit, push and branch right there. ![][FREE] ![][NAT]
 * [Fork](https://git-fork.com/) - Fast and friendly Git client for Mac.
 * [GeeTree](https://geetree.app/) - Professional Git client for very large repositories, written in Rust and rendered on the GPU. ![][FREE]
 * [Git Cola](https://git-cola.github.io/) - Powerful, Fast, Lightweight and Friendly Git GUI. For those caffeine adicting users. ![][OSS]

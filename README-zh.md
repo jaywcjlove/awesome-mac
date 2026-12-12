@@ -413,6 +413,7 @@ Awesome Mac
 
 * [Branchline](https://vladboyarinov1.github.io/branchline/) - 用于审阅文件差异和预览待推送提交的原生 Git 客户端。 [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - Mac 上最佳的 SVN 管理工具。
+* [FinderGit](https://findergit.app) - 内置 Git 的文件浏览器，一眼查看所有仓库的分支、状态和差异，并可直接提交、推送和创建分支。 ![][FREE] ![][NAT]
 * [Fork](https://git-fork.com/) - 一个快速友好的 Git 客户端。
 * [GeeTree](https://geetree.app/) - 为超大仓库设计的专业 Git 客户端，使用 Rust 编写，纯 GPU 渲染。 ![][FREE]
 * [GitFinder](https://gitfinder.com/) - 一个快速和轻量级的 Git 客户端的 Mac 与 Finder 集成。
