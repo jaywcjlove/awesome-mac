@@ -1469,6 +1469,7 @@ Awesome Mac
 * [MangoDisk](https://mangodisk.app/) - 로컬에서 스캔하고 삭제 전에 경로와 크기를 확인할 수 있는 무료 오픈 소스 디스크 정리 및 공간 분석 도구. [![][OSS]](https://github.com/harry0703/MangoDisk) ![][FREE]
 * [Metanoia Clean](https://github.com/juanfraguirao/metanoia-clean) - 정크, 대용량 파일, 중복 파일, 앱 잔여물을 정리하는 무료 오픈 소스 SwiftUI 클리너로, 선버스트 디스크 맵을 제공하며 모든 항목을 휴지통으로 옮기고 보호된 폴더는 건드리지 않음. [![][OSS]](https://github.com/juanfraguirao/metanoia-clean) ![][FREE] ![][NAT]
 * [Mole](https://mole.fit/) - 정리, 앱 관리, 디스크 분석, 시스템 모니터링을 지원하는 네이티브 Mac 유지 관리 도구. ![][NAT]
+* [Mopup](https://mopup.online/?ref=awesome-mac) - 정크 파일, 중복 파일, 쓰지 않는 앱, 개발 도구가 남긴 파일(오래된 node_modules, Xcode 및 Docker 데이터, 병합된 git worktree)을 정리하고, 항목마다 무엇인지 설명하며 남겨 두고 싶을 수 있는 항목은 미리 선택하지 않는 디스크 정리 도구. ![][NAT]
 * [Peel](https://peel.tuguidragos.com/) - 앱이 남긴 파일까지 모두 함께 지우고, 각 파일이 왜 그 앱의 것인지 알려 주며, 모든 항목을 휴지통으로 옮겨 나중에 되돌릴 수 있는 무료 오픈 소스 제거 및 정리 도구. [![][OSS]](https://github.com/TuguiDragos/Peel) ![][FREE] ![][NAT]
 * [Photo Review](https://danielyaa5.github.io/photo-review/) - iCloud 사진 보관함을 용량순으로 보여 주고, 큰 동영상을 압축하거나 선택한 항목을 삭제하는 오픈소스 도구. [![][OSS]](https://github.com/danielyaa5/photo-review) ![][FREE]
 * [Plenty](https://plenty.klar.run) - 점수 대신 실제 측정값으로 디스크·메모리·CPU를 보여 주고, 정말 문제가 있는 것만 정리하는 오픈소스 정리 도구. 정리한 항목은 휴지통으로 옮겨져 기록에서 되돌릴 수 있습니다. [![][OSS]](https://github.com/klar-run/plenty) ![][FREE]

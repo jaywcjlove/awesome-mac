@@ -1920,6 +1920,7 @@ Awesome Mac
 * [MangoDisk](https://mangodisk.app/zh) - 免费开源的磁盘清理与空间分析工具，本地扫描并在删除前显示具体路径和大小。 [![][OSS]](https://github.com/harry0703/MangoDisk) ![][FREE]
 * [Metanoia Clean](https://github.com/juanfraguirao/metanoia-clean) - 免费开源的 SwiftUI 清理工具，可清理垃圾、大文件、重复文件和应用残留，带有旭日图磁盘地图，所有删除都先移到废纸篓，且从不触碰受保护的文件夹。 [![][OSS]](https://github.com/juanfraguirao/metanoia-clean) ![][FREE] ![][NAT]
 * [Mole](https://mole.fit/) - 原生 Mac 系统维护工具，支持清理、应用管理、磁盘分析和系统监控。 ![][NAT]
+* [Mopup](https://mopup.online/?ref=awesome-mac) - 清理垃圾文件、重复文件、不再使用的应用和开发残留（旧的 node_modules、Xcode 与 Docker 数据、已合并的 git worktree）的磁盘清理工具，会说明每一项内容，并且不会默认勾选你可能想留下的项目。 ![][NAT]
 * [OmniDiskSweeper](https://www.omnigroup.com/more) - 按体积扫描文件，快速找出占空间内容。 ![][FREE]
 * [Pear cleaner](https://itsalin.com/appInfo/?id=pearcleaner) - 免费、开源的 Mac 应用程序清理工具 ![][FREE] [![][OSS]](https://github.com/alienator88/Pearcleaner)
 * [Peel](https://peel.tuguidragos.com/) - 免费开源的卸载与清理工具：连同应用留下的所有文件一起移除，告诉你每个文件为什么属于它，并把一切移到废纸篓，需要时还能放回。 [![][OSS]](https://github.com/TuguiDragos/Peel) ![][FREE] ![][NAT]
