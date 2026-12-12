@@ -835,6 +835,7 @@ Awesome Mac
 * [SpotAsk](https://github.com/shiquda/SpotAsk) - 原生 macOS 菜单栏 AI 提问工具：先记录问题，再使用自己配置的 AI 服务获得回答，或将问题发送给其他 AI、应用或终端命令。 [![][OSS] ![][FREE]](https://github.com/shiquda/SpotAsk)
 * [SummonOS](https://sumonos.rohi-lab.org/) - 菜单栏应用和命令行工具，通过 MCP 为编程智能体提供 Mac 实时状态，并在修改受支持的系统设置前保存快照，以便撤销。 [![][OSS]](https://github.com/RohiRIK/SummonOS) ![][FREE] ![][NAT]
 * [SwarmHub](https://swarmhub.org) - 开源原生应用，可在本机或 SSH 服务器上把 Claude Code、Codex、Gemini CLI (beta) 和 OpenCode 作为常驻聊天机器人运行。 [![][OSS]](https://github.com/conrader/swarmhub) ![][FREE] ![][NAT]
+* [Tokens 4 Breakfast](https://www.tokens4breakfast.app) - 菜单栏应用，跟踪 Claude Code、Codex、Cursor、Copilot 等工具的 AI 花费、Token 用量与速率限制。 ![][NAT]
 * [Witsy](https://jan.ai/) - 桌面 AI 助手 / 通用 MCP 客户端。 [![][OSS] ![][FREE]](https://github.com/nbonamy/witsy)
 * [remio](https://www.remio.ai/?utm_source=github_list) - 基于个人知识库回答问题的本地优先 AI 聊天客户端。
   [![][FREE]](https://www.remio.ai/?utm_source=github_list)
