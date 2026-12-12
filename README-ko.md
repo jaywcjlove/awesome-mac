@@ -369,6 +369,7 @@ Awesome Mac
 * [Capd](https://capd.jxd.dev) - 링크, 텍스트, 메모, 이미지를 저장하고 전체 텍스트를 검색할 수 있는 오픈소스 캡처 및 북마크 앱. [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](http://www.hewbo.com/chm-reader.html) - .chm 문서를 읽기 위한 리더. ![][FREE]
 * [Chmox](http://chmox.sourceforge.net/) - .chm 문서를 읽기 위한 리더. ![][FREE]
+* [Docr'd](https://getdocrd.com/) - 스캔한 논문을 검색 가능한 텍스트, LaTeX 수식, 실제 표로 재구성하는 연구 라이브러리.
 * [Garnet PDF](https://garnetpdf.com/) - 오프라인으로 작동하는 오픈 소스 PDF 편집기로, PDF의 텍스트와 이미지를 편집하고, 페이지 순서를 바꾸고, 양식을 작성하고, 서명하고, 민감한 정보를 검게 가려 지울 수 있습니다. [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
 * [Highlights](https://highlightsapp.net) - 학습 및 연구를 위한 PDF 리더. ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - Web of Science에서 내보낸 데이터를 계량서지학적으로 분석하고 인용 네트워크를 시각화하는 오픈소스 도구. [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
