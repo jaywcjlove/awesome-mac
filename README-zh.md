@@ -2098,6 +2098,7 @@ Awesome Mac
 * [Lokii](https://lokii.huangy.top) - 基于 Rust 与 AppKit 的原生 macOS 极速即时文件搜索工具，带来 Everything 级的检索体验。 [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
 * [Hazel](https://www.noodlesoft.com) - 设计精美的自动文件管理软件。
 * [Marta](https://marta.sh) - 完全用 Swift 编写的 macOS 文件管理器 ![][FREE]
+* [Nuclr Commander](https://nuclr.dev) - 支持本地磁盘、SFTP、S3、数据库和 Kubernetes 的双栏文件管理器，内置每次修改前都会征求确认的 AI 编程助手。 ![][FREE]
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - 支持 RAR、批量解压和加密压缩包的归档工具。 [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
 * [Path Finder](http://www.cocoatech.com/pathfinder/) - 强大的 Finder 替代者，拥有很多特性。
 * [PC Mode](https://github.com/getguruhat/PCMode) - 免费应用，把 Windows 习惯带到 Mac：用 Delete 键在 Finder 中删除文件，用 ⌘X 和 ⌘V 剪切并移动文件，用 ⌘Tab 切换单个窗口。 [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
