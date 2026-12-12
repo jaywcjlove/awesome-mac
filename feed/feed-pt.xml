@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:27:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:12:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CamiTune</title>
+      <link>https://github.com/Shuail135/CamiTune</link>
+      <guid isPermaLink="false">ec0db5cb1608bc6e7332c5ff91efc5ee292569ae:CamiTune</guid>
+      <pubDate>Sat, 12 Dec 2026 08:12:21 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio</category>
+      <description>Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio
+App: CamiTune
+Description: Equalizador de áudio para todo o sistema no macOS (13+) com EQ paramétrico, controle de áudio por app, Auto EQ, suporte a plugins AU/VST3 e DSP avançado.
+Open Source: https://github.com/Shuail135/CamiTune
+Commit: docs: fix CamiTune list formatting
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec0db5cb1608bc6e7332c5ff91efc5ee292569ae</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio<br/>App: CamiTune<br/>Description: Equalizador de áudio para todo o sistema no macOS (13+) com EQ paramétrico, controle de áudio por app, Auto EQ, suporte a plugins AU/VST3 e DSP avançado.<br/>Open Source: https://github.com/Shuail135/CamiTune<br/>Commit: docs: fix CamiTune list formatting<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec0db5cb1608bc6e7332c5ff91efc5ee292569ae]]></content:encoded>
+    </item>
     <item>
       <title>AgentEd</title>
       <link>https://agentedapp.com/</link>
@@ -720,21 +734,6 @@ Open Source: https://github.com/Yvsleyen00941/Frostline
 Commit: Add Frostline to Menu Bar Tools (#5466)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Frostline<br/>Description: Neve que se acumula sobre as janelas, e um pequeno limpa-neve vermelho que passa para a empurrar. Também para Windows.<br/>Website: https://yorben.me/frostline/<br/>Open Source: https://github.com/Yvsleyen00941/Frostline<br/>Commit: Add Frostline to Menu Bar Tools (#5466)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632]]></content:encoded>
-    </item>
-    <item>
-      <title>FastRevers</title>
-      <link>https://fastrevers.com</link>
-      <guid isPermaLink="false">2b61b570ac928f9ca3e1a213cee2771f0a81a275:FastRevers</guid>
-      <pubDate>Sat, 05 Dec 2026 02:51:51 GMT</pubDate>
-      <category>Métodos de Entrada</category>
-      <description>Category: Métodos de Entrada
-App: FastRevers
-Description: Alternador de layout de teclado russo/inglês que redigita a palavra digitada no layout errado e troca o layout.
-Website: https://fastrevers.com
-Open Source: https://github.com/U-Said/FastRevers
-Commit: Add FastRevers to Input Methods (#5459)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275</description>
-      <content:encoded><![CDATA[Category: Métodos de Entrada<br/>App: FastRevers<br/>Description: Alternador de layout de teclado russo/inglês que redigita a palavra digitada no layout errado e troca o layout.<br/>Website: https://fastrevers.com<br/>Open Source: https://github.com/U-Said/FastRevers<br/>Commit: Add FastRevers to Input Methods (#5459)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275]]></content:encoded>
     </item>
   </channel>
 </rss>
