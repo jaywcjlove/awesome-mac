@@ -1571,7 +1571,7 @@ Awesome Mac
 * [Brink](https://brinknotch.site) - 화면 가장자리에 노치를 표시해 마우스를 올리는 것만으로 Notion 페이지와 작업에 접근하는 도구. [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - 클릭할 때마다 페이지가 스크롤되는 Magic Mouse 동작을 막아주는 도구. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [Clickless](https://github.com/smresponsibilities/clickless) - 화면의 대상 격자와 Vim 스타일 이동으로 키보드에서 마우스 포인터를 제어하는 도구(macOS 지원은 실험 단계). [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
-* [Cockpit](https://yorben.me/cockpit/) - 하루 전체를 하나의 창에: 24시간 다이얼에 캘린더와 Notion 작업을 모으고, 메일과 메시지는 답장이 필요한 것만 남기며, 재생 중인 음악도 보여 줍니다. Windows 버전도 있습니다. [![][OSS]](https://github.com/Yvsleyen00941/Cockpit) ![][FREE] ![][NAT]
+* [Cockpit](https://yorben.me/cockpit/) - 하루 전체를 하나의 창에: 24시간 다이얼에 캘린더와 Notion 작업을 모으고, 메일과 메시지는 답장이 필요한 것만 남기며, 재생 중인 음악도 보여 줍니다. Windows 버전도 있습니다. ![][FREE] ![][NAT]
 * [CurrentKey](https://currentkey.com) - Spaces에 사용자 지정 이름과 아이콘을 붙이고 앱 사용 시간을 추적하는 도구. [![][APP]](https://apps.apple.com/us/app/currentkey/id1456226992?mt=12)
 * [Ferrocast](https://ferrocast.app) - Rust로 만든 빠른 키보드 런처. 클립보드 기록, 스니펫, 창 관리, 275가지 로컬 파일 변환을 제공합니다. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - 메뉴 막대에서 기능 키를 빠르게 호출하는 도구. [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
