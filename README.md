@@ -1425,7 +1425,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Safari](https://www.apple.com/safari/) - Native browser for Macs. ![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)
 * [Stedding](https://stedding.dev/) - Open-source Arc-style browser on Chromium with Spaces, vertical tabs, pinned folders, a command bar and Arc import. [![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - An AI-native browser that understands your context, chats with webpages, and automates tasks. ![][FREE]
-* [TabGecko](https://tabgecko.com/) - Dual-engine (Chromium and Firefox) anti-detect browser with isolated profiles, per-profile fingerprints and proxies, RPA workflows, and 364 MCP tools, with free and paid plans.
+* [TabGecko](https://tabgecko.com/) - Anti-detect browser for Apple silicon Macs with separate Chromium and Firefox profiles, visual workflows and MCP support.
 * [Tarn](https://tarnbrowser.com/) - Open-source browser with vertical tabs, spaces backed by profiles, Split View and built-in ad and tracker blocking, on the system WebKit with Chromium optional per tab. [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [Tor Browser](https://www.torproject.org/projects/torbrowser.html) - Privacy browser designed for anonymous web browsing. [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/tor-browser/)
 * [Mullvad Browser](https://mullvad.net/en/download/browser/) - Privacy browser focused on anti-fingerprinting protection. [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/mullvad-browser/)
