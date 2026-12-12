@@ -1786,6 +1786,7 @@ Awesome Mac
 * [Cleanzo](https://cleanzo.echovic.com/en/) - システムとディスクの使用状況を確認してから、キャッシュや大きなファイル、久しく更新していないビルド成果物を削除するオープンソースのクリーナー。 [![][OSS]](https://github.com/echoVic/cleanzo) ![][FREE]
 * [ClearDisk](https://github.com/bysiber/cleardisk) - 開発者キャッシュを可視化・整理して容量を確保するツール。 [![][OSS]](https://github.com/bysiber/cleardisk) ![][FREE]
 * [DaisyDisk](https://daisydiskapp.com/) - ディスク使用量の分析とクリーナー。
+* [Diskling](https://diskling.com) - Mac のディスクを何が占めているか、どのアプリやツールが作ったかを示し、各項目をわかりやすく説明して、一度確認してからゴミ箱へ移動するツール。 ![][NAT]
 * [DiskPilot](https://diskpilot.live) - 各フォルダ（Docker、node_modules、Xcode DerivedData、AI ツールのキャッシュ）が何かを説明し、安全に削除できるものを示して、すべてをまずゴミ箱へ移動する、開発者向けの無料・オープンソースのストレージ分析ツール。 [![][OSS]](https://github.com/Devanshgoel-123/diskpilot) ![][FREE]
 * [DiskWise](https://github.com/DreamOfXM/diskwise) - 削除手段をゴミ箱への移動のみに限定したオープンソースのディスククリーナー。セッション内の元に戻すと各キャッシュ項目の説明に対応。 [![][OSS]](https://github.com/DreamOfXM/diskwise) ![][FREE]
 * [Dusty](https://toprak.sh/dusty) - 固定の許可リスト内だけを削除し、削除前にすべてのパスを表示して、クリーンアップを取り消せるオープンソースのメニューバー型ディスククリーナー。 [![][OSS]](https://github.com/yagcioglutoprak/dusty) ![][FREE]
