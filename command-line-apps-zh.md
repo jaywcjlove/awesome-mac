@@ -137,6 +137,7 @@
 ## 媒体
 
 * [cmus](https://cmus.github.io/) - 命令行播放音乐应用。 [![][OSS]](https://github.com/cmus) ![][FREE]
+* [murmurs](https://github.com/thoughtpunch/murmurs) - 只读 CLI、零依赖 Python 库与 MCP 服务器，用于搜索并导出 Apple 语音备忘录及其设备端自带转录文本（支持 Markdown、SRT、VTT 和 JSON）。 [![][OSS]](https://github.com/thoughtpunch/murmurs) ![][FREE]
 * [trackmend](https://github.com/Bouliw/trackmend) - 修复由本地文件组成的音乐资料库：清理标题，从 Deezer 获取封面和专辑信息，从 LRCLIB 添加歌词，删除重复歌曲，并将整张专辑拆分为单曲。 [![][OSS]](https://github.com/Bouliw/trackmend) ![][FREE]
 * [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - 从 YouTube.com 及其他一些网站下载视频。 [![][OSS]](https://github.com/ytdl-org/youtube-dl)
 
