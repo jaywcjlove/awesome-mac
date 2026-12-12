@@ -1795,6 +1795,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [BetterTouchTool](https://folivora.ai/) - Personalize gestos, atalhos e ações de entrada em trackpads, mouses e teclados.
 * [Brink](https://brinknotch.site) - Um recorte na borda da tela que mantém suas páginas e tarefas do Notion a um passar do cursor. [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - Seletor de links de código aberto que pergunta qual navegador, perfil do navegador ou espaço do Zen deve abrir cada link. [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
+* [Burly](https://www.burly.click/) - Seletor de navegador que abre links no perfil de navegador escolhido usando um menu radial ou atalhos de teclado. ![Freeware][Freeware Icon]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - Impede que o Magic Mouse role a página toda vez que você clicar. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [Cerebro](https://cerebroapp.com/) - Potencializador de produtividade de código aberto com um cérebro. [![][OSS]](https://github.com/cerebroapp/cerebro) ![][FREE]
 * [Choosy](https://www.choosyosx.com) - Interface, API de URL e conjunto de extensão para navegador para gerenciar regras de onde e como abrir links.
