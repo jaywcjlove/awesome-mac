@@ -1916,6 +1916,7 @@ Awesome Mac
 * [Metanoia Clean](https://github.com/juanfraguirao/metanoia-clean) - 免费开源的 SwiftUI 清理工具，可清理垃圾、大文件、重复文件和应用残留，带有旭日图磁盘地图，所有删除都先移到废纸篓，且从不触碰受保护的文件夹。 [![][OSS]](https://github.com/juanfraguirao/metanoia-clean) ![][FREE] ![][NAT]
 * [Mole](https://mole.fit/) - 原生 Mac 系统维护工具，支持清理、应用管理、磁盘分析和系统监控。 ![][NAT]
 * [OmniDiskSweeper](https://www.omnigroup.com/more) - 按体积扫描文件，快速找出占空间内容。 ![][FREE]
+* [Pangalin Space Manager](https://pangalin.com/space-manager/) - 磁盘空间管理工具：说明每一项是什么、删除后空间是否会再被占用，可将大文件夹移到外置硬盘，删除任何内容前都会先询问。 ![][NAT]
 * [Pear cleaner](https://itsalin.com/appInfo/?id=pearcleaner) - 免费、开源的 Mac 应用程序清理工具 ![][FREE] [![][OSS]](https://github.com/alienator88/Pearcleaner)
 * [Peel](https://peel.tuguidragos.com/) - 免费开源的卸载与清理工具：连同应用留下的所有文件一起移除，告诉你每个文件为什么属于它，并把一切移到废纸篓，需要时还能放回。 [![][OSS]](https://github.com/TuguiDragos/Peel) ![][FREE] ![][NAT]
 * [Photo Review](https://danielyaa5.github.io/photo-review/) - 开源工具，按大小列出 iCloud 照片图库，可压缩大视频或删除选中的项目。 [![][OSS]](https://github.com/danielyaa5/photo-review) ![][FREE]
