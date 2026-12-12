@@ -706,6 +706,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SurrealDB](https://github.com/surrealdb/surrealdb) - Um banco de dados de documentos e grafos escalável, distribuído e colaborativo, para a web em tempo real. [![][OSS]](https://github.com/surrealdb/surrealdb)
 * [TablePlus](https://tableplus.io) - Suporta: PostgreSQL, MySQL, RedShift, MariaDB... Segurança de alto nível garantida.
 * [TablePro](https://github.com/datlechin/TablePro) - Cliente de banco de dados rápido com edição de SQL assistida por IA e suporte aos principais mecanismos SQL/NoSQL. [![][OSS]](https://github.com/datlechin/TablePro) ![][FREE] ![][NAT]
+* [Tabularis](https://tabularis.dev) - Cliente SQL de código aberto para MySQL, PostgreSQL e SQLite, com plugins de driver para outros bancos de dados, notebooks SQL e EXPLAIN visual. [![][OSS]](https://github.com/TabularisDB/tabularis) ![][FREE]
 * [TrailBase](https://trailbase.io) - Plataforma de backend de código aberto com APIs type-safe, autenticação e ferramentas de administração, construída sobre SQLite. [![][OSS]](https://github.com/trailbaseio/trailbase)
 * [redis-pro](https://github.com/cmushroom/redis-pro) - Gerenciador de Redis pequeno e fácil de usar, escrito com SwiftUI, com suporte ao modo escuro. [![][OSS]](https://github.com/cmushroom/redis-pro) ![][FREE]
 

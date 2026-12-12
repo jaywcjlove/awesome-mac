@@ -638,6 +638,7 @@ Awesome Mac
 * [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) - Sequel Pro의 계보를 잇는 MySQL/MariaDB용 도구. [![][OSS]](https://github.com/Sequel-Ace/Sequel-Ace)
 * [TablePlus](https://tableplus.io) - 고급 데이터베이스 클라이언트.
 * [TablePro](https://github.com/datlechin/TablePro) - 주요 SQL/NoSQL 엔진 연결과 AI 지원 SQL 편집을 제공하는 빠른 데이터베이스 클라이언트. [![][OSS]](https://github.com/datlechin/TablePro) ![][FREE] ![][NAT]
+* [Tabularis](https://tabularis.dev) - MySQL, PostgreSQL, SQLite를 지원하고 드라이버 플러그인으로 더 많은 데이터베이스를 연결할 수 있으며 SQL 노트북과 시각적 EXPLAIN을 제공하는 오픈 소스 SQL 클라이언트. [![][OSS]](https://github.com/TabularisDB/tabularis) ![][FREE]
 * [TrailBase](https://trailbase.io) - 타입 안전한 API, 인증, 관리 도구를 제공하는 SQLite 기반 오픈 소스 백엔드 플랫폼. [![][OSS]](https://github.com/trailbaseio/trailbase)
 
 ### 터미널 앱
