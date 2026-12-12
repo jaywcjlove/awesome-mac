@@ -2078,6 +2078,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [RPCS3](https://rpcs3.net) - O Emulador de PlayStation 3 de Código Aberto [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
 * [Ryubing](https://github.com/Ryubing) - Um fork do emulador de Switch descontinuado, o Ryujinx. [![][OSS] ![][FREE]](https://github.com/Ryubing)
 * [Soju](https://didimlabs.com) - Instala os clientes oficiais do Windows para Battle.net, Steam, Epic, GOG, EA app, Rockstar e Ubisoft Connect em Macs com Apple Silicon, através do Wine e do GPTK da Apple, com uma biblioteca nativa de todos os seus jogos. [![][OSS] ![][FREE]](https://github.com/BCD1210/soju)
+* [Uncork](https://uncorkmac.com/en/) - Execute jogos do Windows da sua biblioteca Steam em Macs com Apple Silicon através de uma camada de compatibilidade. ![][FREE]
 * [Whisky](https://github.com/frankea/Whisky) - Uma ferramenta para executar apps do Windows no macOS, construída com SwiftUI e com suporte aos backends D3DMetal e DXVK. [![][OSS] ![][FREE]](https://github.com/frankea/Whisky)
 * [ConsoleMini](https://github.com/momenbasel/ConsoleMini) - Launcher de grade completa focado em controle que transforma um Mac mini em um console de PS1 a PS4 e retrô (integra DuckStation, PCSX2, RPCS3, shadPS4, PPSSPP, RetroArch, mGBA, Flycast). [![][OSS] ![][FREE]](https://github.com/momenbasel/ConsoleMini)
 

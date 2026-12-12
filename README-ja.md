@@ -2234,6 +2234,7 @@ Awesome Mac
 * [RPCS3](https://rpcs3.net) - オープンソースのPlayStation 3エミュレーター。 [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
 * [Ryubing](https://github.com/Ryubing) - 開発終了したSwitchエミュレーターRyujinxのフォーク。 [![][OSS] ![][FREE]](https://github.com/Ryubing)
 * [Soju](https://didimlabs.com) - Wine と Apple の GPTK を使い、Apple Silicon に公式の Windows 版 Battle.net、Steam、Epic、GOG、EA app、Rockstar、Ubisoft Connect をインストールし、ネイティブのゲームライブラリで管理します。 [![][OSS] ![][FREE]](https://github.com/BCD1210/soju)
+* [Uncork](https://uncorkmac.com/en/) - 互換レイヤーを通じて、Steam ライブラリの Windows ゲームを Apple Silicon で実行します。 ![][FREE]
 * [Whisky](https://github.com/frankea/Whisky) - macOSでWindowsアプリを実行するためのツール。SwiftUIで構築され、D3DMetalとDXVKバックエンドに対応。 [![][OSS] ![][FREE]](https://github.com/frankea/Whisky)
 
 ## リモートログインソフトウェア
