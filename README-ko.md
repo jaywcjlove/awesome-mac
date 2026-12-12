@@ -249,6 +249,7 @@ Awesome Mac
 * [Obsidian](https://obsidian.md) - 당신을 위한 영원한 제2의 뇌.
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - AI 도구가 생성한 마크다운 명세, 문서, 변경 로그를 읽는 리더. [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/app/id6758722045?platform=mac)
 * [Quill](https://quill.hridya.tech) - Claude Code, Codex, Cursor가 초안을 그 자리에서 고치고, 변경마다 유지하거나 되돌릴 수 있는 Markdown 편집기. [![][OSS]](https://github.com/hridaya423/quill) ![][FREE] ![][NAT]
+* [Soliko](https://soliko.page) - Obsidian 보관함을 일반 .md 파일 그대로 여는 네이티브 Markdown 글쓰기 앱으로, Word와 PDF 내보내기를 지원하며 14일 무료 체험 후 29달러 일회성 결제입니다. ![][NAT]
 * [Splat](https://github.com/sventmueller/splat) - Rust로 작성된 네이티브 macOS 마크다운 편집기. 소스와 실시간 미리보기 모두에서 바로 편집 가능. [![][OSS]](https://github.com/sventmueller/splat) ![][FREE]
 * [Textus](https://textus.md) - 수식, 표, Mermaid를 지원하고 클라우드·로컬 모델과 함께 쓰는 AI 글쓰기 도우미를 갖춘 WYSIWYG 마크다운 편집기. [![][OSS]](https://github.com/CatVinci-Studio/Textus) ![][FREE]
 * [Typeset](https://typeset.md) - 파일이 변경되면 실시간으로 다시 불러오는 네이티브 macOS 마크다운 리더(Finder 훑어보기 지원). [![][OSS]](https://github.com/deeflect/typeset) ![][FREE] ![][NAT]
