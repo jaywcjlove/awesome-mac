@@ -1299,6 +1299,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### Audio Record and Process
 
 * [akou](https://geiserx.github.io/akou/) - Open-source call and meeting recorder that transcribes on-device with speaker labels and lets Claude Code or Codex question a call over MCP. [![][OSS]](https://github.com/GeiserX/akou) ![][FREE]
+* [Brooky](https://brookyapp.github.io/) - Native macOS audio mixer for calls that combines microphones, any channels of multichannel audio interfaces, apps, and system audio into an uncompressed 48 kHz stereo virtual microphone with a separate headphone mix. [![][OSS]](https://github.com/brookyapp/brooky) ![][FREE] ![][NAT]
 * [CamiTune](https://github.com/Shuail135/CamiTune) - System-wide audio equalizer for macOS(13+) with parametric EQ, per-app audio control, Auto EQ, AU/VST3 plugin support, and advanced DSP. [![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
 * [CapSoftware](https://github.com/CapSoftware/) - An open-source alternative to Loom. Beautiful, shareable screen recording tool. [![][OSS]](https://github.com/CapSoftware/) ![][FREE]
 * [Carbon](https://carbon.alexandrejoly.me) - Menu bar app that transcribes meetings on device and saves each one as a Markdown file, with no bot and no cloud. [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
