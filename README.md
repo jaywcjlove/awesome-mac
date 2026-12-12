@@ -2133,6 +2133,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Lokii](https://lokii.huangy.top) - Ultra-fast, lightweight native macOS instant file search tool like Everything for Mac. [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
 * [fman](https://fman.io) - The first dual-pane file manager to integrate features from Sublime Text.
 * [ForkLift](https://binarynights.com/forklift/) - The most advanced dual pane file manager and file transfer client for macOS.
+* [Née](https://purplelink.llc/nee/?utm_source=awesome-mac&utm_content=nee-awesome-mac-261208) - Hold Option while dragging files in Finder to open a ring of actions that fit them (convert or shrink images, read text in an image and more); results are saved next to the original. ![][NAT]
 * [Path Finder](https://www.cocoatech.com/) - File management app.
 * [PC Mode](https://github.com/getguruhat/PCMode) - Free app that brings Windows habits to your Mac: delete from Finder with the Delete key, cut and move files with ⌘X and ⌘V, and switch individual windows with ⌘Tab. [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [QSpace](https://qspace.awehunt.com) - A clean and efficient Multi-view File Manager. [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
