@@ -970,6 +970,7 @@ Awesome Mac
 * [TypeWhisper](https://www.typewhisper.com) - 支持全局热键的本地 Whisper 语音转文字工具。 [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
 * [Wavo](https://github.com/vladkens/wavo-app) - 不拖慢 Mac 的语音听写工具：在神经网络引擎上运行，语音不上传云端，并把你说的话输入到你正在打字的任何地方。 [![][OSS]](https://github.com/vladkens/wavo-app) ![][FREE] ![][NAT]
 * [WhisPaste](https://whispaste.de/en/) - 适用于 macOS、Windows 和 Linux 的按键说话听写工具，使用 Whisper 或 Parakeet 在本地转写，并把文字粘贴到任意应用的光标处。 [![][OSS]](https://github.com/whispaste/whispaste) ![][FREE]
+* [Whisper Notes](https://whispernotes.app/mac) - 离线语音转文字工具，可转写录音、音视频文件和无需机器人入会的会议录音并区分说话人，还能按住 Fn 在任意应用中听写。 ![][NAT]
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - 开源本地转写工具，支持音频、视频、YouTube 和会议，并可在任意应用中听写输入。 [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Ardour](http://ardour.org/) - 录制，编辑和混合多轨音频。[![][OSS]](https://github.com/Ardour/ardour)
 * [Audacity](http://www.audacityteam.org/) - 免费开源的编辑音频的软件。[![][OSS]](https://github.com/audacity/audacity)
