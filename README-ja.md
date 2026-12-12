@@ -476,7 +476,6 @@ Awesome Mac
 
 * [AGASTHY](https://github.com/HMAKT99/Agasthy) - リポジトリ、ランタイム、パッケージ、AIコーディングエージェントを1つのナレッジグラフにまとめ、トークン使用量、影響分析、安全なディスククリーンアップを提供するオープンソースアプリ。 [![][OSS]](https://github.com/HMAKT99/Agasthy) ![][FREE]
 * [Agent Monitor](https://github.com/paveler/agent-monitor) - Claude Code と Codex のどのセッションがあなたの対応を待っているかを表示し、クリックでそのセッションを開き、使用量の上限も追跡するオープンソースのデスクトップウィジェット兼メニューバーアプリ。 [![][OSS]](https://github.com/paveler/agent-monitor) ![][FREE] ![][NAT]
-* [arowser](https://github.com/HankMonster/arowser) - コーディングエージェント向けCLIで駆動する、macOS用のエージェント・プログラマブルな枠なしWebウィンドウ。 [![][OSS]](https://github.com/HankMonster/arowser) ![][FREE]
 * [AXe](https://github.com/cameroncooke/AXe) - アクセシビリティAPIとHID自動化でiOSシミュレーターを操作できるCLIツール。 [![][OSS]](https://github.com/cameroncooke/AXe) ![][FREE]
 * [baton](https://baton.kurnaz.dev) - 使用中のアカウントが利用上限に達すると、Claude Code と Claude Desktop を別の Claude サブスクリプションに切り替えるメニューバーアプリ兼 CLI。 [![][OSS]](https://github.com/DogukanK/baton) ![][FREE]
 * [BetterRename](http://www.publicspace.net/BetterRename/) - 市場で最も強力で完成度の高いMacファイルリネームアプリケーション。 [![][APP]](https://apps.apple.com/us/app/better-rename-11/id1501308038?platform=mac)
@@ -2104,7 +2103,6 @@ Awesome Mac
 * [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/index.html) - あらゆるアプリからファイルやフォルダに素早くアクセス。
 * [AppPorts](https://github.com/wzh4869/AppPorts) - `/Applications` の起動リンクを保ったままアプリを外部ストレージへ移せるツール。 [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - Windows 11 のエクスプローラーと同じ操作感のネイティブファイルマネージャー。Enter で開く、F2 で名前の変更、切り取りと貼り付け、パスを直接入力できるアドレスバーに対応。 [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
-* [FileCat](https://github.com/benny-cz/FileCat) - カスタマイズ可能な複数ペイン、タブ、内蔵ビューアーを備えたオープンソースのファイルマネージャー。 [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
 * [FileMint](https://github.com/FileMintApp/FileMint) - Finder の右クリックメニューからテンプレートを使ってファイルを作成できるネイティブ拡張機能で、個人・非商用利用は無料。 ![][NAT]
 * [FileMinutes](https://www.fileminutes.com/) - ファイルを見つけてアクションを実行、すべてを一つで。
 * [FinderFix](https://synappser.github.io/apps/finderfix/) - Finderウィンドウのサイズと位置を永続的に解決。 ![][FREE].

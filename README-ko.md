@@ -451,7 +451,6 @@ Awesome Mac
 
 * [AGASTHY](https://github.com/HMAKT99/Agasthy) - 저장소, 런타임, 패키지, AI 코딩 에이전트를 하나의 지식 그래프로 연결하고 토큰 사용량, 영향 분석, 안전한 디스크 정리를 제공하는 오픈 소스 앱. [![][OSS]](https://github.com/HMAKT99/Agasthy) ![][FREE]
 * [Agent Monitor](https://github.com/paveler/agent-monitor) - Claude Code와 Codex 중 어떤 세션이 사용자를 기다리고 있는지 보여 주고, 클릭하면 해당 세션을 열며, 사용량 한도도 추적하는 오픈 소스 데스크톱 위젯 및 메뉴 막대 앱입니다. [![][OSS]](https://github.com/paveler/agent-monitor) ![][FREE] ![][NAT]
-* [arowser](https://github.com/HankMonster/arowser) - 코딩 에이전트를 위해 설계된 CLI로 구동되는 macOS용 에이전트 프로그래밍 가능 테두리 없는 웹 윈도우. [![][OSS]](https://github.com/HankMonster/arowser) ![][FREE]
 * [AXe](https://github.com/cameroncooke/AXe) - 접근성 API와 HID 자동화를 통해 iOS 시뮬레이터를 제어할 수 있는 CLI 도구. [![][OSS]](https://github.com/cameroncooke/AXe) ![][FREE]
 * [baton](https://baton.kurnaz.dev) - 사용 중인 계정이 사용량 한도에 도달하면 Claude Code와 Claude Desktop을 다른 Claude 구독으로 옮겨 주는 메뉴 막대 앱 및 CLI. [![][OSS]](https://github.com/DogukanK/baton) ![][FREE]
 * [BetterRename](http://www.publicspace.net/BetterRename/) - 강력한 파일 이름 변경 앱.
@@ -1496,7 +1495,6 @@ Awesome Mac
 * [Dazzi](https://dazziapp.com/) - 문서, 채팅, 메일 안의 내용을 검색하고 출처와 함께 답하며, 같은 파일의 여러 버전을 하나로 묶어 보여주는 AI 파일 관리자.
 * [DropKeeper](https://direcat.net/dropkeeper/) - 새로 다운로드한 파일마다 만료 시간을 지정하고 만료된 파일을 휴지통으로 옮기는 오픈 소스 앱(실행 취소 지원). [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - Windows 11 파일 탐색기처럼 동작하는 네이티브 파일 관리자. Enter로 열기, F2로 이름 바꾸기, 잘라내기와 붙여넣기, 경로를 직접 입력하는 주소 표시줄 지원. [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
-* [FileCat](https://github.com/benny-cz/FileCat) - 맞춤 설정 가능한 다중 패널, 탭, 내장 뷰어를 갖춘 오픈 소스 파일 관리자. [![][OSS]](https://github.com/benny-cz/FileCat) ![][FREE]
 * [FileMint](https://github.com/FileMintApp/FileMint) - Finder 우클릭 메뉴에서 템플릿으로 파일을 만드는 네이티브 확장으로, 개인 및 비상업적 이용은 무료. ![][NAT]
 * [Filewise](https://filewise.gatheon.com) - 파일 내용을 기기 안에서 읽고 알아보기 쉬운 이름과 폴더를 제안하는 파일 관리자. 변경 전에 대조표로 확인하고 되돌릴 수 있습니다. [![][OSS]](https://github.com/depthsky2016/filewise) ![][FREE]
 * [FinderRight](https://github.com/funny-dog/FinderRight) - Finder 우클릭 메뉴에 새 파일 만들기, 터미널 열기, 경로 복사, 잘라내기/붙여넣기를 추가하는 오픈소스 확장. [![][OSS]](https://github.com/funny-dog/FinderRight) ![][FREE]
