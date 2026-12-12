@@ -1948,6 +1948,7 @@ Awesome Mac
 * [Hook for Mac](https://hookproductivity.com/) - ファイル、メール、メモを関連付けてすばやく行き来できるツール。
 * [Hourmint](https://hourmint.abdur.tech) - フリーランス向けのメニューバー時間記録アプリ。作業ログ、タイムシート、PDF 請求書に対応。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Hungrymark](https://zhengying.github.io/hungrymark) - ファイル、フォルダ、リンクをブックマークしてメニューバーから開けるツール。
+* [Hup](https://yorben.me/hup/) - 勉強の相棒。勉強中に TikTok、Instagram、YouTube ショートを開くとブラウザによじ登って注意し、見続けるとハンマーでタブを叩き割って閉じる。Windows にも対応。 [![][OSS]](https://github.com/Yvsleyen00941/Hup) ![][FREE]
 * [Hyperkey](https://hyperkey.app/) - Caps LockなどをHyperキーに変換するツール。 ![][FREE]
 * [iCMD](https://icmd.app) - グローバルなあいまいメニュー検索とVim風ナビゲーションを提供するツール。
 * [Journey Navigation](https://gowithjourney.com) - 天気や交通情報付きでルートを計画できるナビゲーションツール。 [![][APP]](https://apps.apple.com/us/app/journey-navigation/id1662059644?platform=mac)
