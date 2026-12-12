@@ -1764,6 +1764,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [WaifuX](https://jipika.github.io/WaifuX) - App ACG de código aberto para papéis de parede, fundos animados e vídeos de anime. [![][OSS]](https://github.com/jipika/WaifuX) ![][FREE]
 * [CapsLockNoDelay](https://github.com/gkpln3/CapsLockNoDelay) - Remove o atraso de ativação da tecla Caps Lock para quem digita rápido. [![][OSS] ![][FREE]](https://github.com/gkpln3/CapsLockNoDelay)
 * [Seodisias](https://seodisias.com) - Rastreador de SEO que audita sites em busca de problemas técnicos e oportunidades de otimização. [![][FREE]](https://seodisias.com)
+* [Weatherling](https://www.weatherling.app/) - Clima animado na área de trabalho, com chuva, neve, folhas de outono e luz do sol que interagem com suas janelas. [![App Store][app-store Icon]](https://apps.apple.com/app/id6813641198)
 
 ### Listas de Tarefas
 
