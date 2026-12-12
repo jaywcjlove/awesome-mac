@@ -254,7 +254,7 @@ Awesome Mac
 
 ### Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
-* [AgentEd](https://agentedapp.com/) - YAMLフロントマターの編集とリアルタイムのトークン数見積もりに対応した、オープンソースのビジュアルMarkdownエディタ（Apple Silicon向け）。 [![Open-Source Software][OSS Icon]](https://github.com/cgxopen/AgentEd) ![Freeware][Freeware Icon]
+* [AgentEd](https://agentedapp.com/) - YAMLフロントマターの編集とリアルタイムのトークン数見積もりに対応した、オープンソースのビジュアルMarkdownエディタ（Apple Silicon向け）。 [![][OSS]](https://github.com/cgxopen/AgentEd) ![][FREE]
 * [Archimedes](https://furnacecreek.org/archimedes/) - インラインLaTeXをサポートした数学的記述向けのネイティブmacOS Markdownエディタ。
 * [dotPen](https://dotpen.app) - コーディングエージェントが書く計画書や仕様書のためのMarkdownリーダー。前回読んだ後に変わった箇所をマーク。 [![][OSS]](https://github.com/dotbrainhq/dotpen) ![][FREE] ![][NAT]
 * [Downright](https://downright.cc/) - 普通のファイルをそのまま開ける、ネイティブでオープンソースのMarkdownリーダー兼エディタ。Quick LookプレビューとFinderサムネイルに対応し、他のアプリやエージェントがファイルを変更するとライブで更新。 [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
@@ -306,7 +306,7 @@ Awesome Mac
 * [Knopo](https://github.com/alkalim/Knopo) - ノートをプレーンMarkdownファイルとして保存するmacOSネイティブのローカルファーストアウトライナー。 [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - 知っていることを結びつけ、次の創作につなげる、ローカルファーストの AI ナレッジワークスペース。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - デバイス間のエンドツーエンド暗号化同期に対応した、Rust製のオフラインファーストなオープンソースのノート・ドキュメント用ワークスペース。 [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
-* [Logseq](https://logseq.com/) - プライバシー重視のオープンソースナレッジベース。 [![OSS][OSS Icon]](https://github.com/logseq/logseq) ![][FREE]
+* [Logseq](https://logseq.com/) - プライバシー重視のオープンソースナレッジベース。 [![][OSS]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - Markdownファイルのフォルダをそのまま編集できる、Notion風のブロックとデータベースを備えたオープンソースの執筆アプリ。 [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://marginnote.com/) - PDFとEPUBの深い読書、学習、管理、メモ取りアプリ。
 * [massCode](https://masscode.io/) - コードスニペット、Markdownノート、HTTPリクエストをまとめたオープンソースの開発者向けワークスペース。データはローカルのMarkdownファイルとして保存。 [![][OSS]](https://github.com/massCodeIO/massCode) ![][FREE]
@@ -351,25 +351,25 @@ Awesome Mac
 * [Iris](https://iris.imabhishek.fyi/) - Apple Silicon（MLX）上で完全オフライン動作する無料のオープンソースAI文法チェッカー＆トーン書き換えツール。ショートカットキーでどのアプリの文章もクラウド送信なしで修正。 [![][OSS]](https://github.com/imaxisXD/iris) ![][FREE]
 * [Retrotype](https://retrotype.ink/) - 本物のタイプライターのような感覚の楽しくミニマルなライティングアプリ。 ![][FREE]
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 文章の書き換えと文法の修正ができ、Word・LaTeX・PDF ファイルも編集できるエディタ。 ![][FREE]
-* [novelWriter](https://github.com/vkbo/novelWriter) - 最小限のMarkdown風構文で小説を書くためのオープンソースプレーンテキストエディタ。 [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![][FREE]
+* [novelWriter](https://github.com/vkbo/novelWriter) - 最小限のMarkdown風構文で小説を書くためのオープンソースプレーンテキストエディタ。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - ライターのための定番ワードプロセッサ。
 * [THORN](https://thorn.so) - パーソナルライティングとWebサイト構築に必要なすべてを。
 
 ### 電子書籍
 
-* [Calibre](http://calibre-ebook.com/) - 無料のオープンソース電子書籍管理・リーダー。 [![OSS][OSS Icon]](https://github.com/kovidgoyal/calibre) ![][FREE]
+* [Calibre](http://calibre-ebook.com/) - 無料のオープンソース電子書籍管理・リーダー。 [![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
 * [BookShelves](https://getbookshelves.app/) - パブリックドメイン書籍と同期に対応した電子書籍リーダー兼ライブラリ管理アプリ。 ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - PDF、EPUB（DRMフリー）、CHM、MOBIに対応したタブ形式の電子書籍リーダー。 [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - CBZ、CBR、CB7、CBT、PDFに対応したコミックライブラリブラウザ兼リーダー。 [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - CHM（Microsoft Compiled HTML help）ファイル用の電子書籍リーダー。 [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
 * [Kindle App](https://www.amazon.com/l/16571048011) - Amazon公式のKindle読書アプリ。
 * [Klib](http://klib.me/) - KindleとiBooksのハイライトを管理する新しい方法。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?platform=mac)
-* [Koodo Reader](https://www.koodoreader.com/en) - 15以上のフォーマットに対応したオールインワン電子書籍リーダー。 ![][FREE] [![OSS][OSS Icon]](https://github.com/koodo-reader/koodo-reader)
+* [Koodo Reader](https://www.koodoreader.com/en) - 15以上のフォーマットに対応したオールインワン電子書籍リーダー。 ![][FREE] [![][OSS]](https://github.com/koodo-reader/koodo-reader)
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - EPUB、PDF、ウェブ記事に対応し、全文表示も備えたオープンソースのRSVP速読リーダー。 [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - すっきりしたUIと豊富な読書機能を備えたオープンソースの電子書籍リーダー。 [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - セマンティック検索、AIチャット、ノート管理に対応した電子書籍リーダー。 [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
 * [Rime](https://yorben.me/rime/) - ページだけが残る学習向けの PDF リーダー。周りのすべてがすりガラスのような霜で覆われる。 [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
-* [Scribus](https://www.scribus.net/) - プロフェッショナルなレイアウト・出版ソフトウェア。 [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
+* [Scribus](https://www.scribus.net/) - プロフェッショナルなレイアウト・出版ソフトウェア。 [![][OSS]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - マルチプラットフォームEPUB電子書籍エディタ。 [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - PDF、CBZ、CBRフォーマットに対応し、Live Text検索機能を備えた電子書籍リーダー。 [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
 * [VoxCarrel](https://voxcarrel.com/) - オーディオブック、電子書籍、コミックをまとめて管理するネイティブのライブラリ管理アプリ。ファイルは通常のフォルダに保存され、Kindle、Kobo、Audible のハイライトも取り込めます。 [![][OSS]](https://github.com/gemglobalventures/voxcarrel) ![][FREE] ![][NAT]
@@ -417,7 +417,7 @@ Awesome Mac
 * [Tad](https://www.tadviewer.com) - CSVファイルなどの表形式データを表示・分析するアプリケーション。 [![][OSS]](https://github.com/antonycourtney/tad) ![][FREE]
 * [texifier](https://www.texifier.com/) - 自動更新PDFとLaTeXコマンドの自動補完を備えたMac用の優れたLaTeXエディタ。
 * [UPDF](https://updf.com/) - PDFの読み取り、注釈付け、編集のための無料PDFエディタ。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
-* [Zotero](https://www.zotero.org/) - 研究資料の収集、整理、注釈付け、引用、共有のための無料ツール。 [![OSS][OSS Icon]](https://github.com/zotero/zotero/) ![][FREE]
+* [Zotero](https://www.zotero.org/) - 研究資料の収集、整理、注釈付け、引用、共有のための無料ツール。 [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
 * [Collate](https://collate.one/get-started) - AIでPDFを収集、要約、クエリするための無料ツール。完全オフラインで無料。 [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac) ![][FREE]
 * [PDFsail](https://pdfsail.com/) - 編集、変換、結合、圧縮、OCRに対応したオールインワンPDFツール。
 * [TableTool](https://tabletool.io/) - 手軽なCSVブラウザ！
@@ -434,7 +434,7 @@ Awesome Mac
 * [Coincide](https://coincide.dev) - コーディングエージェント（Claude Code、Codex、Cursor、Grok Build、OpenCode、Antigravity）のためのオープンソースのネイティブワークスペース。スレッドの途中でエージェントを切り替えられる。 [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
 * [CresoEdit](https://github.com/cresohq/cresoedit) - Rust 製の GPU 描画によるネイティブコードエディタで、Git、ターミナル、コーディングエージェントとのチャットを内蔵。 [![][OSS]](https://github.com/cresohq/cresoedit) ![][FREE] ![][NAT]
 * [Deco IDE](https://www.decoide.org) - React Nativeアプリ構築に最適なIDE。 [![][OSS]](https://github.com/decosoftware/deco-ide) ![][FREE]
-* [Eclipse](https://www.eclipse.org) - 多言語のプラグインサポートを備えたJava用の人気オープンソースIDE。 ![OSS][OSS Icon] ![][FREE]
+* [Eclipse](https://www.eclipse.org) - 多言語のプラグインサポートを備えたJava用の人気オープンソースIDE。 ![][OSS] ![][FREE]
 * [Espresso](http://espressoapp.com/) - Mac用Webエディタが復活。洗練された革新的で高速なWebサイトを作る人のために。
 * [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) - SQL クライアントを内蔵したオープンソースの Rust 製 IDE で、その操作を利用者が持ち込む AI エージェント向けの MCP ツールとして提供します。 [![][OSS]](https://github.com/DamienDrash/ferris-idea) ![][FREE]
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - AI コーディングエージェント向けのネイティブ IDE。各エージェントにリポジトリのサンドボックス化されたクローンと共有のシンボル・コールグラフインデックスを提供し、マージ前に差分をレビューできます。 [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
@@ -454,7 +454,7 @@ Awesome Mac
   * [WebStorm](http://www.jetbrains.com/webstorm/) - JetBrains製の最もスマートなJavaScript IDE。学生は**無料**、詳細は[こちら](https://www.jetbrains.com/student/)をご覧ください。
 * [Haskell for Mac](http://haskellformac.com) - Haskellのためのモダンな開発環境。 [![][APP]](https://apps.apple.com/app/haskell-development-platform/id841285201?platform=mac)
 * [Kagan](https://kagan.sh) - コーディングエージェント向けのオープンソースデスクトップ IDE。スレッドごとに独立した Git ワークツリーを使用します。 [![][OSS]](https://github.com/kagan-sh/kagan) ![][FREE] ![][NAT]
-* [NetBeans IDE](https://netbeans.org/) - Javaおよびその他の言語のための無料オープンソースIDE。 [![OSS][OSS Icon]](https://github.com/apache/netbeans) ![][FREE]
+* [NetBeans IDE](https://netbeans.org/) - Javaおよびその他の言語のための無料オープンソースIDE。 [![][OSS]](https://github.com/apache/netbeans) ![][FREE]
 * [Nova](https://nova.app/) - [Panic](https://panic.com/)製の美しく、高速で、柔軟なMacコードエディタ。
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 既存のCLIサブスクリプションのまま、Claude Code、Codex、Geminiが1つのルームで相互レビューとgit管理のMarkdown共有メモリを行える、ローカルファーストのオープンソースワークスペース。 [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 複数のAIコーディングエージェントをそれぞれ独立したgitワークツリーで並列実行できるオープンソースIDE。 [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
@@ -495,7 +495,7 @@ Awesome Mac
 * [ContextRing](https://github.com/vladsboev-web/ContextRing) - Google Antigravity 2.0向けのmacOSネイティブなフローティングコンテキストモニターおよびメニューバーツール。ローカルでの内訳分析と24時間/7日間の統計に対応。 [![][OSS]](https://github.com/vladsboev-web/ContextRing) ![][FREE] ![][NAT]
 * [CubicBezier](https://github.com/isaced/CubicBezier) - macOS用CubicBezierジェネレーター。 [![][OSS]](https://github.com/isaced/CubicBezier) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cubicbezier/id1228492117?platform=mac)
 * [Cutter](https://cutter.re/) - 強力なマルチプラットフォームリバースエンジニアリングツール。 ![][OSS]
-* [DevHub](https://wangchujiang.com/DevHub/) - 開発者向けの多機能オフラインアプリ。 ![OSS][OSS Icon] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
+* [DevHub](https://wangchujiang.com/DevHub/) - 開発者向けの多機能オフラインアプリ。 ![][OSS] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
 * [Dash](https://kapeli.com/dash) - 素晴らしいAPIドキュメントブラウザ兼コードスニペット管理ツール。 ![][FREE]
 * [Deeplink Buddy](https://deeplinkbuddy.com) - 開発者による開発者のためのディープリンク管理ツール。
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Android エミュレーターと端末、iOS シミュレーターと iPhone を並べてミラーリング・操作・テストできるツール。 [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
@@ -507,7 +507,7 @@ Awesome Mac
 * [FinderGo](https://github.com/onmyway133/FinderGo) - Finderからターミナルを素早く開く。 [![][FREE] ![][OSS]](https://github.com/onmyway133/FinderGo)
 * [Tintpad](https://github.com/sorkila/tintpad) - Menu bar launcher that opens your terminal at the right repo with a coding agent (Claude Code, Codex) already running. [![][OSS]](https://github.com/sorkila/tintpad) ![][FREE]
 * [FlyEnv](https://www.flyenv.com) - 言語、データベース、サービスを管理できるローカル開発環境ツール。 [![][OSS]](https://github.com/xpf0000/FlyEnv)
-* [Finicky](https://johnste.github.io/finicky/) - リンクごとに開くブラウザを決めるルールを設定できるツール。 [![OSS][OSS Icon]](https://github.com/johnste/finicky) ![][FREE]
+* [Finicky](https://johnste.github.io/finicky/) - リンクごとに開くブラウザを決めるルールを設定できるツール。 [![][OSS]](https://github.com/johnste/finicky) ![][FREE]
 * [Frpc-Desktop](https://github.com/luckjiawei/frpc-desktop) - FRPリバースプロキシおよびイントラネット侵入（NAT越え）のためのオープンソースGUIクライアント。[![][OSS]](https://github.com/luckjiawei/frpc-desktop) ![][FREE]
 * [Gas Mask](https://github.com/2ndalpha/gasmask) - Mac OS X用のシンプルなhostsファイルマネージャー。 [![][OSS] ![][FREE]](https://github.com/2ndalpha/gasmask)
 * [Gemini](https://macpaw.com/gemini) - インテリジェントな重複ファイル検索ツール。
@@ -520,7 +520,7 @@ Awesome Mac
 * [Itsyconnect](https://github.com/nickustinov/itsyconnect-macos) - メタデータ、TestFlight、レビュー、分析、ローカライズを管理できるApp Store Connectツール。 [![][OSS]](https://github.com/nickustinov/itsyconnect-macos)
 * [SaneHosts](https://sanehosts.com) - hostsベースの広告・トラッカーブロッカー。 [![][OSS]](https://github.com/sane-apps/SaneHosts)
 * [ILLA Cloud](https://www.illacloud.com/) - ローコードの社内ツールビルダー。 [![][OSS]](https://github.com/illacloud/illa-builder)
-* [ImHex](https://imhex.werwolv.net/) - リバースエンジニアやプログラマー向けのHexエディター。 [![OSS][OSS Icon]](https://github.com/WerWolv/ImHex/) ![][FREE]
+* [ImHex](https://imhex.werwolv.net/) - リバースエンジニアやプログラマー向けのHexエディター。 [![][OSS]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [Integrity](http://peacockmedia.software/mac/integrity/free.html) - Mac用の無料ウェブサイトリンクチェッカー。 ![][FREE]
 * [JET Pilot](https://jet-pilot.app/) - 複数のクラスター、ネームスペース、クラウドアカウントを横断して扱えるオープンソースのKubernetesデスクトップクライアント。 [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - JSONの整形、編集、差分、変換、検証、ログからの抽出に対応したローカル優先のJSONワークスペース。 [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
@@ -532,7 +532,7 @@ Awesome Mac
 * [MacSystemColors](https://github.com/kaunteya/MacSystemColors) - Cocoa開発者向けに、ライトモードとダークモードの全システムカラーを表示するMacアプリ。 [![][OSS] ![][FREE]](https://github.com/kaunteya/MacSystemColors)
 * [Medio](https://github.com/nuance-dev/medio) - クリーンなUIとリアルタイムハイライト機能を備えた、ネイティブで軽量なテキスト差分ツール。 [![][OSS] ![][FREE]](https://github.com/nuance-dev/medio)
 * [mirroir-mcp](https://mirroir.dev) - デベロッパモードやXcodeなしで、iPhoneミラーリング経由でAIエージェントが実機iPhoneを見て、タップ、スワイプ、入力できるオープンソースのMCPサーバー兼CLI。 [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
-* [MJML](https://mjmlio.github.io/mjml-app/) - セマンティックな構文とリッチなコンポーネントでレスポンシブメールを作成。 [![OSS][OSS Icon]](https://github.com/mjmlio/mjml) ![][FREE]
+* [MJML](https://mjmlio.github.io/mjml-app/) - セマンティックな構文とリッチなコンポーネントでレスポンシブメールを作成。 [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
 * [NameQuick](https://namequick.app) - macOS用のAI搭載ファイルリネームツール。
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - Apache、サイトごとのPHPバージョン、データベース、ローカルHTTPSを備えたローカルWeb開発環境。 [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
 * [PaintCode](https://www.paintcodeapp.com/) - リアルタイムでObjective-CまたはSwiftコードを生成するベクタードローイングアプリ。
@@ -571,7 +571,7 @@ Awesome Mac
 * [Woodpecker](http://www.woodpeck.cn) - MacでiOSアプリのSandboxファイル、UserDefaults、Keychainアイテムを表示するツール。 [![][APP]](https://apps.apple.com/app/woodpecker/id1333548463?platform=mac)
 * [WWDC](https://github.com/insidegui/WWDC) - Mac OS非公式WWDCアプリ。 [![][OSS] ![][FREE]](https://github.com/insidegui/WWDC)
 * [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) - 複数バージョンのXcodeをインストール・切り替えできるツール。 [![][OSS] ![][FREE]](https://github.com/RobotsAndPencils/XcodesApp)
-* [XCSnippetsApp](https://github.com/MarcoEidinger/XCSnippetsApp) - Xcode用のSwiftおよびiOSコードスニペットを探索、表示、編集するツール。 [![OSS][OSS Icon]](https://github.com/MarcoEidinger/XCSnippetsApp) ![][FREE]
+* [XCSnippetsApp](https://github.com/MarcoEidinger/XCSnippetsApp) - Xcode用のSwiftおよびiOSコードスニペットを探索、表示、編集するツール。 [![][OSS]](https://github.com/MarcoEidinger/XCSnippetsApp) ![][FREE]
 * [zeplin](https://www.zeplin.io/) - デザイナーとデベロッパーの間の作業を支援するコラボレーションツール。 ![][FREE]
 * [ZOC Terminal](https://www.emtec.com/zoc/index.html) - SSH、telnet接続やその他のプロトコルをサポートするターミナルエミュレーター。
 * [Nib Unlocker](https://apps.apple.com/by/app/nib-unlocker/id1475697086?platform=mac) - .nibから.xibへのコンバーター [![][APP]](https://apps.apple.com/by/app/nib-unlocker/id1475697086?platform=mac)
@@ -626,17 +626,17 @@ Awesome Mac
 * [DMG Maker](https://github.com/saihgupr/DMGMaker) - 洗練されたビジュアルとCLI対応を備えたDMG作成ツール。 [![][OSS]](https://github.com/saihgupr/DMGMaker) ![][FREE]
 * [create-dmg](https://github.com/sindresorhus/create-dmg) - macOSアプリの見栄えの良いDMGを数秒で作成。 [![][OSS]](https://github.com/sindresorhus/create-dmg) ![][FREE]
 * [Rilmazafone](https://kagerou.glass/rilmazafone/) - WYSIWYG キャンバスで DMG インストーラーをデザインし、描いたとおりにビルド。スクリプト不要です。 [![][OSS]](https://github.com/kageroumado/rilmazafone) ![][FREE] [![][APP]](https://apps.apple.com/us/app/id6790960011?platform=mac)
-* [Electrino](https://github.com/pojala/electrino) - システムのブラウザエンジンを使用するWebアプリ用デスクトップランタイム。 [![OSS][OSS Icon]](https://github.com/pojala/electrino) ![][FREE]
+* [Electrino](https://github.com/pojala/electrino) - システムのブラウザエンジンを使用するWebアプリ用デスクトップランタイム。 [![][OSS]](https://github.com/pojala/electrino) ![][FREE]
 * [Electron](http://electron.atom.io) - JavaScript、HTML、CSSでクロスプラットフォームのデスクトップアプリケーションを構築。 [![][OSS] ![][FREE]](https://github.com/electron/electron)
-* [ionic](http://ionicframework.com/) - Angularとオープンウェブ技術でネイティブおよびWebアプリを構築。 [![OSS][OSS Icon]](https://github.com/driftyco/ionic) ![][FREE]
-* [MacGap](http://macgapproject.github.io/) - OS X統合のための軽量JavaScript API。 [![OSS][OSS Icon]](https://github.com/MacGapProject) ![][FREE]
+* [ionic](http://ionicframework.com/) - Angularとオープンウェブ技術でネイティブおよびWebアプリを構築。 [![][OSS]](https://github.com/driftyco/ionic) ![][FREE]
+* [MacGap](http://macgapproject.github.io/) - OS X統合のための軽量JavaScript API。 [![][OSS]](https://github.com/MacGapProject) ![][FREE]
 * [MyPack](https://mypack.pages.dev) - ウェブサイトをmacOS、Windows、Linux向けのデスクトップアプリにパッケージする。 [![][OSS]](https://github.com/sinhong2011/mypack) ![][FREE]
-* [nw.js](http://nwjs.io) - HTMLとJavaScriptでデスクトップアプリを構築。 [![OSS][OSS Icon]](https://github.com/nwjs/nw.js) ![][FREE]
+* [nw.js](http://nwjs.io) - HTMLとJavaScriptでデスクトップアプリを構築。 [![][OSS]](https://github.com/nwjs/nw.js) ![][FREE]
 * [Qt](https://www.qt.io) - クロスプラットフォームアプリケーションフレームワーク。
 * [React Native for Ubuntu](https://github.com/CanonicalLtd/react-native) - React Nativeを使ってUbuntuデスクトップアプリを構築。 [![][OSS]](https://github.com/CanonicalLtd/react-native) ![][FREE]
 * [React Native macOS](https://github.com/ptmt/react-native-desktop) - React NativeとCocoaを使ってOS Xデスクトップアプリを構築。 [![][OSS] ![][FREE]](https://github.com/ptmt/react-native-desktop)
 * [react-desktop](http://reactdesktop.js.org) - macOS Sierra用のReact UIコンポーネント。 [![][OSS]](https://github.com/gabrielbull/react-desktop) ![][FREE]
-* [ReactXP](https://microsoft.github.io/reactxp/) - Web、iOS、Android、Windows UWP向けのMicrosoftプラットフォーム。 [![OSS][OSS Icon]](https://github.com/microsoft/reactxp) ![][FREE]
+* [ReactXP](https://microsoft.github.io/reactxp/) - Web、iOS、Android、Windows UWP向けのMicrosoftプラットフォーム。 [![][OSS]](https://github.com/microsoft/reactxp) ![][FREE]
 * [Tauri](https://tauri.app/) - 小さく、高速で、安全なクロスプラットフォームアプリケーションを作成。 [![][OSS] ![][FREE]](https://github.com/tauri-apps/tauri)
 
 ### バージョン管理
@@ -687,7 +687,7 @@ Awesome Mac
 * [OrbStack](https://orbstack.dev/) - macOSでDockerコンテナとLinuxマシンを実行する、高速で軽量かつシンプルな方法。 ![][FREE]
 * [Parallels](http://www.parallels.com/) - 強力で使いやすいVM。新しいMac OSごとの無料アップグレードはなし。
 * [Podman Desktop](https://podman-desktop.io/) - コンテナとKubernetesを管理するオープンソースのグラフィカルツール。 [![][OSS]](https://github.com/containers/podman-desktop) ![][FREE]
-* [Rancher Desktop](https://rancherdesktop.io) - デスクトップ上でのコンテナ管理とKubernetes。 [![OSS][OSS Icon]](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)
+* [Rancher Desktop](https://rancherdesktop.io) - デスクトップ上でのコンテナ管理とKubernetes。 [![][OSS]](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)
 * [Lima](https://github.com/lima-vm/lima) - 自動ファイル共有とポートフォワーディングを備えたLinux仮想マシンを起動するツール。 [![][OSS]](https://github.com/lima-vm/lima)
 * [QEMU](https://www.qemu.org/) - ハードウェア仮想化を実行できる無料でオープンソースのエミュレーターおよびバーチャライザー。 [![][OSS]](https://github.com/qemu/qemu) ![][FREE]
 * [UTM](https://mac.getutm.app/) - QEMU向けの使いやすいGUIで、M1 Mac上でARM64、x64、その他のVMを実行可能。 [![][OSS]](https://github.com/utmapp/UTM)
@@ -713,14 +713,14 @@ Awesome Mac
 * [DBine](https://dbine.com) - 130以上のSQL・NoSQLデータベースとクラウドサービスに対応し、ノートブック、スキーマとデータの比較、MCPサーバーを備えたオープンソースのデータベースマネージャー。 [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
 * [DB Pro](https://dbpro.app) - SQLデータベースのクエリと管理を行うクライアント。
 * [ElectroCRUD](http://garrylachman.github.io/ElectroCRUD/) - モダンなMySQL CRUDアプリケーション。 [![][OSS] ![][FREE]](https://github.com/garrylachman/ElectroCRUD)
-* [FastoNoSQL](https://fastonosql.com/) - 様々なキーバリューデータベース用のクロスプラットフォームGUIクライアント。 [![OSS][OSS Icon]](https://github.com/fastogt/fastonosql) ![][FREE]
+* [FastoNoSQL](https://fastonosql.com/) - 様々なキーバリューデータベース用のクロスプラットフォームGUIクライアント。 [![][OSS]](https://github.com/fastogt/fastonosql) ![][FREE]
 * [FastoRedis](https://fastoredis.com/) - Redis用のクロスプラットフォーム・プロフェッショナルGUI管理ツール。 [![][OSS]](https://github.com/fastogt/fastoredis) ![][FREE]
 * [JackDB](https://www.jackdb.com/) - クエリとデータ駆動のインサイトのための安全で協調的な環境。 [![][OSS] ![][FREE]](https://github.com/yoichiro/chrome_mysql_admin)
 * [MDB Explorer](http://www.macexplorer.co/en/mdb-explorer.php) - MDBファイルを開き、読み取り、他のフォーマットやデータベースにエクスポートするMDBツール。
 * [Medis](http://getmedis.com) - Redis用のGUIマネージャー。 [![][OSS]](https://github.com/luin/medis)
 * [Mingo](https://mingo.io/) - 驚くべき機能を備えた使いやすいMongoDB GUI。
 * [mongoDB.app](https://gcollazo.github.io/mongodbapp/) - MacでmongoDBを始める最も簡単な方法。 [![][OSS] ![][FREE]](https://github.com/gcollazo/mongodbapp)
-* [MongoDB](https://www.mongodb.com) - クエリとインデックスを備えたスケーラブルで柔軟なドキュメントデータベース。 [![OSS][OSS Icon]](https://github.com/gcollazo/mongodbapp) ![][FREE] [![][AL]](https://github.com/ramnes/awesome-mongodb#desktop)
+* [MongoDB](https://www.mongodb.com) - クエリとインデックスを備えたスケーラブルで柔軟なドキュメントデータベース。 [![][OSS]](https://github.com/gcollazo/mongodbapp) ![][FREE] [![][AL]](https://github.com/ramnes/awesome-mongodb#desktop)
 * [MySQL Workbench](http://dev.mysql.com/downloads/workbench/) - 公式MySQL GUI。
 * [Navicat Data Modeler](https://www.navicat.com/en/products/navicat-data-modeler) - 高品質なデータモデルのためのコスト効率の良いデータベース設計ツール。
 * [neo4j](https://neo4j.com) - 主要なグラフデータベース! [![][OSS] ![][FREE]](https://github.com/neo4j/neo4j)
@@ -823,7 +823,7 @@ Awesome Mac
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - 画面の任意の部分を別ウィンドウでピクセル単位で正確に拡大表示するオープンソースのライブ拡大鏡。 [![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [ScreenToLayers](https://github.com/duyquoc/ScreenToLayers) - 画面をレイヤー付きPSDファイルに簡単にエクスポート。 [![][OSS]](https://github.com/duyquoc/ScreenToLayers) ![][FREE] [![][APP]](https://apps.apple.com/app/screentolayers/id1077317077?platform=mac)
 * [Sketch](http://www.sketchapp.com/) - Mac用のプロフェッショナルなデジタルデザインツール。
-    * [Sketch Cache Cleaner](https://yo-op.github.io/sketchcachecleaner/) - 隠れたSketch履歴ファイルを削除。 [![OSS][OSS Icon]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
+    * [Sketch Cache Cleaner](https://yo-op.github.io/sketchcachecleaner/) - 隠れたSketch履歴ファイルを削除。 [![][OSS]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
     * [Measure Plugin](https://github.com/utom/sketch-measure) - 開発者やチームメイトのための仕様書作成を楽しく。 [![][OSS]](https://github.com/utom/sketch-measure) ![][FREE]
     * [Sketch Toolbox Plugin Manager](http://sketchtoolbox.com/) - Sketch用のシンプルなプラグインマネージャー。 [![][OSS] ![][FREE]](https://github.com/buzzfeed/Sketch-Toolbox)
     * [User Flows Plugin](https://abynim.github.io/UserFlows/) - アートボードからフローダイアグラムを生成。 [![][OSS]](https://github.com/abynim/UserFlows) ![][FREE]
@@ -833,7 +833,7 @@ Awesome Mac
 * [Tayasui Sketches](http://www.tayasui.com/sketches/) - プロフェッショナルなドローイングソフトウェア。
 * [Vectornator: Design Software](https://www.vectornator.io/) - 銀河系で最も直感的で精密なイラストレーションソフトウェア。 [![][APP]](https://apps.apple.com/us/app/vectornator-design-software/id1219074514?platform=mac)
 * [Vectr](https://vectr.com/) - ベクターグラフィックスを簡単かつ直感的に作成できる無料グラフィックスエディター。 ![][FREE]
-* [Nugget](https://github.com/cartesiancs/nugget-app) - モーションエフェクトと多様性を重視した動画編集ソフトウェア。 [![OSS][OSS Icon]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
+* [Nugget](https://github.com/cartesiancs/nugget-app) - モーションエフェクトと多様性を重視した動画編集ソフトウェア。 [![][OSS]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
 * [Lunacy](https://icons8.com/lunacy) - オフラインサポート、組み込みアセット、リアルタイムコラボレーションを備えたUI/UX向けのベクターグラフィックデザインツール。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunacy-graphic-design-editor/id1582493835?platform=mac)
 
 ### プロトタイピングとマインドマッピングツール
@@ -1390,7 +1390,7 @@ Awesome Mac
 * [OpenTypeless](https://github.com/tover0314-w/opentypeless) - 整形済みテキストを任意のアプリに入力できるオープンソースのAI音声入力ツール。 [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
 * [Ottex](https://ottex.ai) - 使用中のアプリやサイトに合わせて整形するAIディクテーションツール。
 * [ParrotFlow](https://parrotflow.io/) - 独自のルール・スクリプト・語彙でプログラムできるローカル音声入力アプリ。 [![][OSS]](https://github.com/znat/parrotflow) ![][FREE]
-* [Plainsay](https://plainsay.app/) - WhisperまたはParakeetで端末内で文字起こしし、カーソル位置に貼り付けるオープンソースのプッシュ・トゥ・トーク型ディクテーションアプリ。 [![Open-Source Software][OSS Icon]](https://github.com/conrader/plainsay) ![Freeware][Freeware Icon]
+* [Plainsay](https://plainsay.app/) - WhisperまたはParakeetで端末内で文字起こしし、カーソル位置に貼り付けるオープンソースのプッシュ・トゥ・トーク型ディクテーションアプリ。 [![][OSS]](https://github.com/conrader/plainsay) ![][FREE]
 * [Point](https://point-site-opal.vercel.app) - 話しながら画面の一部を丸で囲むと、音声の文字起こしと注釈付きスクリーンショットを Claude Code、Cursor、任意のチャットに送れるオープンソースのプッシュ・トゥ・トーク音声入力アプリ。音声認識はオンデバイス。 [![][OSS]](https://github.com/sksareen/point) ![][FREE] ![][NAT]
 * [Presspeech](https://github.com/rcourtman/presspeech) - Parakeet TDT v3（CoreML/ANE）を使用した、Apple Silicon Mac 用のネイティブなプッシュ・トゥ・トーク対応ローカル音声入力アプリ。 [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - Parakeet または Whisper であらゆるアプリに文字入力できるオープンソースのオンデバイス音声入力アプリで、話者を区別した会議メモと要約にも対応。 [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]

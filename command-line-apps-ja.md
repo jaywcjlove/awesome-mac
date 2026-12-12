@@ -147,7 +147,7 @@ Awesome Command Line Apps
 * [aisw](https://aiswitcher.dev) - 名前付きプロファイルでClaude Code、Codex、Gemini、Antigravity CLIのアカウントを切り替え、リポジトリごとに使うアカウントを固定。 [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - ターミナルで Claude Code、Codex、OpenCode、Cursor を並べて実行し、iPhone や Mac から続けられるセッションマネージャー。 [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple siliconのネイティブcontainerランタイム向けDocker Compose互換CLI。 [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
-* [httpie](https://httpie.org) - モダンなコマンドラインHTTPクライアント。 [![OSS][OSS Icon]](https://github.com/jakubroztocil/httpie) ![][FREE]
+* [httpie](https://httpie.org) - モダンなコマンドラインHTTPクライアント。 [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON Schemaを扱うためのCLI。フォーマット、リンティング、テスト、バンドリングなど、ローカル開発からCI/CDパイプラインまでカバー。 [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Homebrew、開発ツールチェーン、エディタ拡張機能、macOSアプリを高速に並列更新するDAGオーケストレーター。Bubble Tea TUI、静かなlaunchdオートパイロット、オフラインロールバックに対応。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - Markdownファイルを処理するためのコマンドラインツール。画像のダウンロード、ファイルの翻訳など。 ![][OSS] ![][FREE]
@@ -163,14 +163,14 @@ Awesome Command Line Apps
 * [Airlift](https://github.com/TheAcharya/Airlift) - 添付ファイル付きデータをAirtableにアップロード＆マージ。 [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
 * [archey-osx](http://obihann.github.io/archey-osx/) - OS X向けのarcheyスクリプト。 [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - ターミナルセッションを簡単に録画し、ターミナルやWebブラウザで再生。 [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
-* [autojump](https://github.com/wting/autojump/wiki) - インテリジェントなautojumpで`cd`を置き換え。 [![OSS][OSS Icon]](https://github.com/wting/autojump) ![][FREE]
+* [autojump](https://github.com/wting/autojump/wiki) - インテリジェントなautojumpで`cd`を置き換え。 [![][OSS]](https://github.com/wting/autojump) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - bash版のoh-my-zsh。 ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - シンタックスハイライトとGit統合を備えた`cat(1)`クローン。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - バッテリーの最大充電量を制限するmacOSコマンドラインユーティリティ。 [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
 * [Clipport](https://github.com/arihantsethia/clipport) - MacのクリップボードテキストやスクリーンショットをリモートのiTerm SSHセッションへ貼り付け。 [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [ccat](https://github.com/jingweno/ccat) - catと同様に動作するが、シンタックスハイライト付きでコンテンツを表示するカラーリングcat。 [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
-* [ClamAV](https://www.clamav.net/) - クロスプラットフォームのオープンソースアンチウイルスエンジン。 [![OSS][OSS Icon]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
-* [cmatrix](https://github.com/abishekvashok/cmatrix/) - 映画「マトリックス」にインスパイアされたターミナルスクリーンセーバー。 [![OSS][OSS Icon]](https://github.com/abishekvashok/cmatrix/) ![][FREE]
+* [ClamAV](https://www.clamav.net/) - クロスプラットフォームのオープンソースアンチウイルスエンジン。 [![][OSS]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
+* [cmatrix](https://github.com/abishekvashok/cmatrix/) - 映画「マトリックス」にインスパイアされたターミナルスクリーンセーバー。 [![][OSS]](https://github.com/abishekvashok/cmatrix/) ![][FREE]
 * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 古いブラウン管ディスプレイを模倣した見た目の良いターミナルエミュレーター。 [![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)
 * [CSV2Notion Neo](https://github.com/TheAcharya/csv2notion-neo) - CSVまたはJSONデータを画像付きでNotionデータベースにアップロード＆マージ。 [![][OSS]](https://github.com/TheAcharya/csv2notion-neo) ![][FREE]
 * [dark-mode](https://github.com/sindresorhus/dark-mode) - コマンドラインからダークモードを制御。 ![][OSS] ![][FREE]
@@ -197,9 +197,9 @@ Awesome Command Line Apps
 * [ndm](https://720kb.github.io/ndm/) - ソファから直接[npm](http://npmjs.org/)を管理。 [![][OSS]](https://github.com/720kb/ndm) ![][FREE]
 * [nfd2nfc](https://github.com/elgar328/nfd2nfc) - 指定したフォルダを監視し、NFDファイル名（分離した濁点など）をバックグラウンドでNFCに変換するツール（TUI・CLI対応）。 [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
 * [nushell](https://github.com/nushell/nushell) - Rustで書かれたモダンなGitHub時代のシェル。 [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE]
-* [nvm](https://github.com/nvm-sh/nvm) - 複数のアクティブなnode.jsバージョンを管理するPOSIX準拠のbashスクリプト。 [![OSS][OSS Icon]](https://github.com/nvm-sh/nvm) ![][FREE]
+* [nvm](https://github.com/nvm-sh/nvm) - 複数のアクティブなnode.jsバージョンを管理するPOSIX準拠のbashスクリプト。 [![][OSS]](https://github.com/nvm-sh/nvm) ![][FREE]
 * [OpenBoot](https://github.com/openbootdotdev/openboot) - Homebrewパッケージ、Cask、dotfiles、シェル設定、git設定、macOS環境設定をキャプチャ・復元するMac開発環境マネージャー。 [![][OSS]](https://github.com/openbootdotdev/openboot) ![][FREE]
-* [OpenRecall](https://github.com/openrecall/openrecall) - プライバシーを維持しながら、デジタル履歴にアクセスし、記憶と生産性を向上。 [![OSS][OSS Icon]](https://github.com/openrecall/openrecall) ![][FREE]
+* [OpenRecall](https://github.com/openrecall/openrecall) - プライバシーを維持しながら、デジタル履歴にアクセスし、記憶と生産性を向上。 [![][OSS]](https://github.com/openrecall/openrecall) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - 再生成可能なビルド成果物、キャッシュ、Xcode DerivedDataを検出し、対話式チェックリストでチェックした項目だけを削除するターミナル用ディスククリーナー。 [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 * [Rebound](https://github.com/shobrook/rebound/) - コンパイルエラーが発生した際にターミナルで即座にStack Overflowの結果を閲覧。 ![][OSS] ![][FREE]
 * [renamed.to](https://github.com/upspawn/cli.renamed.to) - ドキュメントの内容とOCRを使用したAI搭載のバルクファイルリネームCLI。Homebrewでインストール可能（`brew tap renamed-to/cli`）。 [![][OSS]](https://github.com/upspawn/cli.renamed.to) ![][FREE]
@@ -216,7 +216,7 @@ Awesome Command Line Apps
 * [TextQL](https://github.com/dinedal/textql) - CSVやTSVなどの構造化テキストに対してSQLを実行。 [![][OSS]](https://github.com/dinedal/textql) ![][FREE]
 * [thefuck](https://github.com/nvbn/thefuck) - 前のコンソールコマンドのエラーを修正する面白いソフトウェア。 [![][OSS]](https://github.com/nvbn/thefuck)
 * [tldr](https://tldr.sh/) - コンソールコマンドの共同チートシート。 [![][OSS]](https://github.com/tldr-pages/tldr) ![][FREE]
-* [tmux](https://github.com/tmux/tmux) - 1つのターミナルから複数のターミナルを管理するターミナルマルチプレクサー。 [![OSS][OSS Icon]](https://github.com/tmux/tmux)
+* [tmux](https://github.com/tmux/tmux) - 1つのターミナルから複数のターミナルを管理するターミナルマルチプレクサー。 [![][OSS]](https://github.com/tmux/tmux)
 * [tmuxinator](https://github.com/tmuxinator/tmuxinator) - 複雑なtmuxセッションを簡単に管理。 [![][OSS]](https://github.com/tmuxinator/tmuxinator)
 * [trash](https://github.com/sindresorhus/trash) - ファイルやディレクトリをゴミ箱に移動。 ![][OSS]
 * [VisiData](https://visidata.org) - データの発見と整理のためのターミナルスプレッドシートマルチツール。 [![][OSS]](https://github.com/saulpw/visidata) ![][FREE]
