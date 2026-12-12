@@ -1626,6 +1626,7 @@ Awesome Mac
 * [Candela](https://candela.fyi) - 外部ディスプレイをいたわるメニューバーアプリ。OLED焼き付き防止、パネルの使用履歴、そして輝度・音量・コントラストの日常操作。 [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
 * [CapyBar](https://github.com/stepn1k/CapyBar) - macOS 27向けのメニューバー管理ツール。ノッチに隠れたものも含めてアイコンを隠し、カピバラのアイコンから開くパネルにまとめる。 [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
 * [cctop](https://cctop.app) - AI コーディングセッション(Claude Code、Codex、opencode、pi)の状態をメニューバーに表示し、対応するターミナルペインやエディタウィンドウへジャンプできるオープンソースツール。 [![][OSS]](https://github.com/st0012/cctop) ![][FREE]
+* [Maekbak](https://itchworks.net/en/maekbak) - ネットワーク・CPU・メモリ・GPUの状態と、最も使っているアプリをわかりやすく表示するメニューバーモニター。 [![][OSS]](https://github.com/taeStyle/Maekbak) ![][FREE] ![][NAT]
 * [Çentik](https://github.com/YusufEmreYazici/Centik) - MacBook のノッチを、音楽、システム状態、自分の Claude・Gemini・Ollama で使える AI チャット、クリップボード履歴、会議通知をまとめたライブアイランドに変えるアプリ。 [![][OSS]](https://github.com/YusufEmreYazici/Centik) ![][FREE] ![][NAT]
 * [ChargeMonitor](https://github.com/CrashSystemZ/ChargeMonitor) - リアルタイムの充電状態と電力消費を表示するメニューバー型バッテリーモニター。![][FREE] [![][OSS]](https://github.com/CrashSystemZ/ChargeMonitor)
 * [Claude Accounts](https://github.com/jomonkj/claude-accounts) - Claude デスクトップアプリのアカウントをワンクリックで切り替えるツール。セッションは失われません。 [![][OSS]](https://github.com/jomonkj/claude-accounts) ![][FREE] ![][NAT]
