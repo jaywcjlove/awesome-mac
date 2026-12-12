@@ -849,6 +849,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Justinmind](https://www.justinmind.com) - Prototyping platform for web and mobile apps.
 * [Kite](https://kiteapp.co/) - Powerful animation and prototyping application for Mac & iOS.
 * [Lighten](https://lighten-test.xmind.net) - The best way to clarify thinking, boost productivity, brainstorm, and visualize concepts.
+* [Maprism](https://www.maprism.work/) - Mind mapping and outlining with task boards and Gantt charts. [![][APP]](https://apps.apple.com/app/id6833010537?platform=mac)
 * [Marvel](https://marvelapp.com/) - Simple design, prototyping and collaboration.![][FREE]
 * [MindNode](https://mindnode.com/) - Mind-mapping software with an emphasis on simplicity and ease-of-use.
 * [MockFlow](https://www.mockflow.com) - Online prototyping suite for web-design and usability testing.

@@ -593,6 +593,7 @@ Awesome Mac
 * [Scapple](http://www.literatureandlatte.com/scapple.php) - 一款实用的思维导图软件。
 * [Simple Diagrams](https://www.simplediagrams.com/) - 用于快速绘制手绘风格草图的图表工具。
 * [Framer](https://framer.com/) - 做交互原型的工具。
+* [Maprism](https://www.maprism.work/) - 支持思维导图、大纲、任务看板和甘特图。 [![][APP]](https://apps.apple.com/app/id6833010537?platform=mac)
 * [Marvel](https://marvelapp.com/) - 简单设计，原型设计和协作。![][FREE]
 * [MindNode](http://mindnode.com/) - 简洁的风格与人性化的操作，绘制思维脑图。
 * [WriteMapper](https://writemapper.com/) - 专为写作者而设的脑图工具。
