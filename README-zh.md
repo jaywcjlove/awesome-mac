@@ -1114,6 +1114,7 @@ Awesome Mac
 
 ### Office
 
+* [Gridhand](https://kayabyte.dev/mac/gridhand/) - 批量合并、拆分、比较、清理和转换多个 Excel 与 CSV 文件的工具，写入前会先显示预览。 [![][APP]](https://apps.apple.com/app/gridhand-merge-split-sheets/id6829538096)
 * [Kantor](https://kantor.paparanai.id) - 原生办公套件（Sheets、Docs、Slides），可打开并保存 Excel、Word 和 PowerPoint 文件。 [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [KOffice](https://www.kde.org/applications/office/) - 集成化办公套件，包含文字处理器、电子 表格、幻灯片制作、项目管理等多种工具。![][FREE]
 * [Keynote 讲演](https://apps.apple.com/cn/app/keynote/id361285480?platform=mac) - 构建炫目的演示文稿。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/keynote/id361285480?platform=mac)

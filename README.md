@@ -243,6 +243,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Office
 
+* [Gridhand](https://kayabyte.dev/mac/gridhand/) - Batch tool that merges, splits, compares, cleans and converts many Excel and CSV files at once, with a preview before anything is written. [![][APP]](https://apps.apple.com/app/gridhand-merge-split-sheets/id6829538096)
 * [Kantor](https://kantor.paparanai.id) - Native office suite (Sheets, Docs, Slides) that opens and saves Excel, Word and PowerPoint files. [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - Build stunning presentations. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - Free, open-source office software used and tested daily by a large community. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
