@@ -400,6 +400,7 @@ Awesome Mac
 * [Highlights](https://highlightsapp.net) - Mac、iPad、iPhone向けの研究用PDFリーダー。 ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - Web of Scienceのエクスポートデータを計量書誌学的に分析し、引用ネットワークを可視化するオープンソースツール。 [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
 * [Lemma](https://github.com/fus3r/lemma) - 数学の教科書や論文のためのPDFリーダー。定理や数式への参照をリンクに変え、証明を折りたたみ、自分で書いた導出をチェック。 [![][OSS]](https://github.com/fus3r/lemma) ![][FREE]
+* [ModernTex](https://purplelink.llc/moderntex/?utm_source=awesome-mac&utm_content=moderntex-awesome-mac-261208) - 学術執筆向けのネイティブLaTeXエディタ。ソースとPDFを双方向に同期し、ビルドエラーを平易な言葉で説明し、投稿前のチェックも行う。 ![][NAT]
 * [OffPDF](https://offpdf.com/) - Appleシリコン搭載Mac向けのオープンソースPDFツールボックスで、ファイルの結合、分割、変換、圧縮、OCRをすべてローカルかつオフラインで実行できます。 [![][OSS]](https://github.com/McanKul/offpdf) ![][FREE]
 * [PDF Auditor](https://pura-vida.in/apps/pdf-auditor/?utm_source=github&utm_medium=awesome-mac) - メタデータ、構造、セキュリティリスクを分析するPDF検査ツール。 [![][APP]](https://apps.apple.com/app/apple-store/id6738956506?pt=127483661&ct=GitHub&mt=8&platform=mac)
 * [PDF Expert](https://pdfexpert.com/) - PDFの読み取り、注釈付け、編集、テキストと画像の変更。

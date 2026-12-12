@@ -402,6 +402,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Highlights](https://highlightsapp.net) - The PDF Reader for Research on Mac, iPad & iPhone. ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - Open-source bibliometric analysis and citation network visualization for Web of Science exports. [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
 * [Lemma](https://github.com/fus3r/lemma) - PDF reader for mathematics textbooks and papers that turns theorem and equation references into links, folds proofs and checks the derivations you write. [![][OSS]](https://github.com/fus3r/lemma) ![][FREE]
+* [ModernTex](https://purplelink.llc/moderntex/?utm_source=awesome-mac&utm_content=moderntex-awesome-mac-261208) - Native LaTeX editor with a synced PDF preview, plain-language build errors and pre-submission checks. ![][NAT]
 * [OffPDF](https://offpdf.com/) - Open-source offline PDF toolbox for Apple silicon Macs that merges, splits, converts, compresses, and OCRs files locally. [![][OSS]](https://github.com/McanKul/offpdf) ![][FREE]
 * [PDF Auditor](https://pura-vida.in/apps/pdf-auditor/?utm_source=github&utm_medium=awesome-mac) - PDF inspection tool for analyzing metadata, structure, and security risks. [![][APP]](https://apps.apple.com/app/apple-store/id6738956506?pt=127483661&ct=GitHub&mt=8&platform=mac)
 * [PDF Expert](https://pdfexpert.com/) - Read, annotate and edit PDFs, change text and images.
