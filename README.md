@@ -2222,6 +2222,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OnyX](https://www.titanium-software.fr/en/onyx.html) - System maintenance utility for cleanup, verification, and hidden settings. ![][FREE]
 * [PowerLock](https://github.com/pandengyao/PowerLock) - Keeps your Mac unlocked and awake with the lid closed while on AC power, and restores normal sleep on battery. [![][OSS]](https://github.com/pandengyao/PowerLock) ![][FREE] ![][NAT]
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - Read/write access to NTFS in macOS Sierra.
+* [QuickQuit](https://www.quickquit.site/) - Quit all open Dock apps with Control+Shift+Q, keeping the apps you choose open. [![][OSS]](https://github.com/choudharyjayesh668/QuickQuit) ![][FREE] ![][NAT]
 * [RamDock](https://github.com/simonsruggi/RamDock) - Featherweight menu bar monitor for RAM and CPU, colored by load, with a per-process list to quit or force quit what's eating your Mac. [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
 * [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - Open-source command-line tool that turns off Apple Intelligence on macOS 27 and removes its downloaded models. [![][OSS]](https://github.com/omlahore/RemoveMacAI) ![][FREE] ![][NAT]
 * [stats](https://github.com/exelban/stats) - free Mac system monitor for the menubar. [![][OSS]](https://github.com/exelban/stats)
