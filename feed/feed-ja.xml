@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:04:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:36:36 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OrcaQ</title>
+      <link>https://orca-q.com</link>
+      <guid isPermaLink="false">db1776363df1c327753cb054f58cf53503ad62d1:OrcaQ</guid>
+      <pubDate>Sat, 12 Dec 2026 06:36:36 GMT</pubDate>
+      <category>開発ツール / データベース</category>
+      <description>Category: 開発ツール / データベース
+App: OrcaQ
+Description: PostgreSQL、MySQL、SQLite、DuckDB、Redis、MongoDBなどに対応し、ER図、スキーマ差分、内蔵MCPサーバーを備えたオープンソースのデータベースエディタ。
+Website: https://orca-q.com
+Open Source: https://github.com/cin12211/orca-q
+Commit: Add OrcaQ to Databases (#5593)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/db1776363df1c327753cb054f58cf53503ad62d1</description>
+      <content:encoded><![CDATA[Category: 開発ツール / データベース<br/>App: OrcaQ<br/>Description: PostgreSQL、MySQL、SQLite、DuckDB、Redis、MongoDBなどに対応し、ER図、スキーマ差分、内蔵MCPサーバーを備えたオープンソースのデータベースエディタ。<br/>Website: https://orca-q.com<br/>Open Source: https://github.com/cin12211/orca-q<br/>Commit: Add OrcaQ to Databases (#5593)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/db1776363df1c327753cb054f58cf53503ad62d1]]></content:encoded>
+    </item>
     <item>
       <title>WireTunnels</title>
       <link>https://fmdigitech.com/en/wiretunnels</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/borjasolerme/Openpals
 Commit: Add Openpals to AI Tools (#5578)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: Openpals<br/>Description: ボットごとに記憶・スキル・自動化・連携アプリを持ち、手持ちの Claude Code や Codex のプランで動く、連絡先がすべて AI ボットのセルフホスト型オープンソースチャットアプリ。<br/>Open Source: https://github.com/borjasolerme/Openpals<br/>Commit: Add Openpals to AI Tools (#5578)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545]]></content:encoded>
-    </item>
-    <item>
-      <title>GitHalo</title>
-      <link>https://github.com/chobitsX/githalo</link>
-      <guid isPermaLink="false">1ab9db69926a9832e648ba8e6f257d8a6d0a4eda:GitHalo</guid>
-      <pubDate>Mon, 07 Dec 2026 13:31:36 GMT</pubDate>
-      <category>開発ツール / バージョン管理</category>
-      <description>Category: 開発ツール / バージョン管理
-App: GitHalo
-Description: Rust と GPUI で構築されたネイティブ Git クライアント。複数リポジトリのグループ同期ボード、専用 Git Worktree ワークスペース、インタラクティブ rebase、3-way コンフリクトエディタに対応。
-Open Source: https://github.com/chobitsX/githalo
-Commit: Add GitHalo to Version Control (#5570)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1ab9db69926a9832e648ba8e6f257d8a6d0a4eda</description>
-      <content:encoded><![CDATA[Category: 開発ツール / バージョン管理<br/>App: GitHalo<br/>Description: Rust と GPUI で構築されたネイティブ Git クライアント。複数リポジトリのグループ同期ボード、専用 Git Worktree ワークスペース、インタラクティブ rebase、3-way コンフリクトエディタに対応。<br/>Open Source: https://github.com/chobitsX/githalo<br/>Commit: Add GitHalo to Version Control (#5570)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1ab9db69926a9832e648ba8e6f257d8a6d0a4eda]]></content:encoded>
     </item>
   </channel>
 </rss>
