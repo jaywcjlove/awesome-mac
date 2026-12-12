@@ -725,6 +725,7 @@ Awesome Mac
 
 ### 스크린샷 도구
 
+* [AhaShot](https://ahashot.app/) - 주석, 스크롤 캡처, 기기 내 OCR, 민감한 정보 흐림 제안, 이미지 속 텍스트로 스크린샷 검색을 지원하는 스크린샷 도구. ![][NAT]
 * [AInnotator](https://github.com/porco-rs/ainnotator) - 번호가 붙은 표시, 메모, 검은색 가림 처리를 그 자체로 설명되는 이미지 한 장으로 만들어 Claude Code, Codex, ChatGPT에 붙여 넣을 수 있게 하는, SSH 환경에서도 쓸 수 있는 스크린샷 주석 도구. [![][OSS]](https://github.com/porco-rs/ainnotator) ![][FREE]
 * [capcap](https://capcap.skyrin.fun) - Command 키 더블 탭 캡처, 주석, 스크롤 캡처, 꾸미기, 핀 고정, 이미지 호스팅 업로드를 지원하는 네이티브 메뉴 막대 스크린샷 도구. [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Mac 화면 캡처를 위한 최고의 방법.

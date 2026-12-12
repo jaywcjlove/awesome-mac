@@ -609,6 +609,7 @@ Awesome Mac
 
 ### 截图工具
 
+* [AhaShot](https://ahashot.app/zh/) - 截图工具，支持标注、长截图、本地 OCR、自动提示模糊敏感信息，并可按图片中的文字搜索截图。 ![][NAT]
 * [AInnotator](https://github.com/porco-rs/ainnotator) - 截图标注工具，将编号标记、备注和涂黑区域合成一张无需额外说明的图片，可粘贴到 Claude Code、Codex 或 ChatGPT，SSH 远程场景同样支持。 [![][OSS]](https://github.com/porco-rs/ainnotator) ![][FREE]
 * [capcap](https://capcap.skyrin.fun) - 原生菜单栏截图工具，支持双击 Command 截图、标注、长截图、美化、钉图和图床上传。 [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - 像专业人士一样捕捉你的 Mac 屏幕。
