@@ -2206,6 +2206,7 @@ Awesome Mac
 * [SwiftQuit](https://github.com/onebadidea/swiftquit/) - ウィンドウを閉じた際にmacOSアプリを自動的に終了する機能を有効化。 [![][OSS]](https://github.com/onebadidea/swiftquit) ![][FREE]
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - MacとAndroidデバイス間でファイルの閲覧と転送を行うためのオープンソースMTP管理ツール。 [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]
 * [Core Tunnel](https://codinn.com/tunnel/) - SSH接続を管理するアプリケーション。 [![][APP]](https://apps.apple.com/us/app/core-tunnel/id1354318707?platform=mac)
+* [Task Manager Pro](https://taskmanager.samhq.app) - Windowsのタスクマネージャーに着想を得た、高速なネイティブのタスクマネージャー。 ![][NAT]
 * [TG Pro](https://www.tunabellysoftware.com/tgpro/) - 温度監視、ファン制御、ハードウェア診断でMacを涼しく健全に保つ。
 * [Time Machine Inspector](https://github.com/probablykasper/time-machine-inspector) - Time Machineのバックアップで容量を消費しているものを確認。 [![][OSS]](https://github.com/probablykasper/time-machine-inspector) ![][FREE]
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Time Machineのバックアップが終わるとバックアップディスクを取り出し、定期バックアップの時刻になると再びマウントするメニューバーアプリ。 [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
