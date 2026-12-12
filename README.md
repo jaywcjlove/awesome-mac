@@ -1143,6 +1143,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Airmail](https://airmailapp.com) - Fast email client. For both Mac OS and iOS.
 * [CanaryMail](https://canarymail.io/) - Secure email app for Mac and iPhone with built-in PGP Support and AI assistance. ![][FREE] [![][APP]](https://apps.apple.com/us/app/canary-mail-email-meet-ai/id1236045954?platform=mac)
 * [ElectronMail](https://github.com/vladimiry/ElectronMail) - An Electron-based unofficial desktop client for ProtonMail. [![][OSS]](https://github.com/vladimiry/ElectronMail) ![][FREE]
+* [FlatInbox](https://flatinbox.com/download) - Business email on your own domain with a shared team inbox, opened in a panel over any app from the menu bar. ![][FREE]
 * [Foxmail](https://www.foxmail.com/mac/en) - Fast email client. ![][FREE]
 * [MailTags](https://smallcubed.com/) - Use tags to organize email and schedule.
 * [Mailspring](https://getmailspring.com/) - A beautiful, fast, and fully open source mail client. [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]
