@@ -1858,6 +1858,7 @@ Awesome Mac
 * [Day-O 2](http://www.shauninman.com/archive/2016/10/20/day_o_2_mac_menu_bar_clock) - 菜单日历更换内置日历。![][FREE]
 * [Fantastical](https://flexibits.com/fantastical) - 日历应用程序，你将管理好生活。
 * [Focus](https://masterbuilders.io) - 一个漂亮的番茄工作法为基础的时间管理工具。 [![][APP]](https://apps.apple.com/cn/app/focus-productivity-timer/id777233759?platform=mac)
+* [Hobba](https://gethobba.app/en/) - 安静的待办应用，提供收件箱、今天、即将到来，以及可切换为看板的项目，无需账号，也没有订阅。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6800440853?platform=mac)
 * [Lotti](https://matthiasn.github.io/lotti/) - 私密的工作日志，集任务、时间追踪、日记和习惯于一体，支持端到端加密同步和可选的 AI 助手。 [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
 * [Microsoft To-Do](https://www.microsoft.com/en-us/microsoft-365/microsoft-to-do-list-app) - 任务管理工具微软出品。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/microsoft-to-do/id1274495053?platform=mac)
 * [Nozbe](https://nozbe.com) - 面向个人与团队的 GTD 任务管理器。[![][APP]](https://apps.apple.com/cn/app/nozbe-tasks-projects-team/id508957583?platform=mac)
