@@ -1162,6 +1162,7 @@ Awesome Mac
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - 互換性のある Android デバイスとの双方向 Google Quick Share 転送に対応する独立した macOS メニューバーアプリで、USB MTP、Finder 共有、QR ツール、実験的な Windows 連携も備えています。 ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - macOS用の非公式Google Nearby Share/Quick Shareアプリ。 [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Rclone UI](https://rcloneui.com/) - RcloneとS3のためのGUI。 [![][APP]](https://apps.apple.com/app/rclone-ui/id6756127598?platform=mac) [![][OSS]](https://github.com/rclone-ui/rclone-ui) ![][FREE]
+* [RSync Pro](https://www.orsyncui.com/) - ウィンドウからrsyncを実行し、フォルダを別のディスクやSSH経由で自分のサーバーへ同期。変更された部分だけを転送。 [![][APP]](https://apps.apple.com/app/id6756862738?platform=mac)
 * [Transmit](https://panic.com/transmit/) - 非常に柔軟で直感的なFTPクライアント。SFTP、S3、iDisk/WebDAVをサポート。
 
 ## データ復旧ツール
