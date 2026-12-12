@@ -1825,6 +1825,7 @@ Awesome Mac
 * [Modal File Manager](https://github.com/raguay/ModalFileManager/) - Vimスタイルのショートカットを備えたデュアルペインファイルマネージャー。 [![][OSS]](https://GitHub.com/raguay/ModalFileManager) ![][FREE]
 * [neatly](https://alpozaydin.github.io/neatly/) - ダウンロード、スクリーンショット、写真を内容に合わせて自動で名前を付けるAIファイルリネームツール。Apple Intelligenceでデバイス上で動作。 [![][OSS]](https://github.com/alpozaydin/neatly) ![][FREE] ![][NAT]
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - RARやパスワード付きアーカイブに対応した圧縮・解凍ツール。 [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
+* [Pairfold](https://kayabyte.dev/mac/pairfold/) - 2 つのフォルダを同期・ミラーバックアップするツールで、すべての変更をプレビューし、置き換えや削除されたファイルは削除せずアーカイブフォルダへ移動する。
 * [PDF Archiver](https://github.com/JulianKahnert/PDF-Archiver) - タグ付けとアーカイブ作業に便利なツール。 [![][OSS]](https://github.com/JulianKahnert/PDF-Archiver) [![][APP]](https://apps.apple.com/app/pdf-archiver/id1433801905?platform=mac)
 * [Rapidmg](https://rapidmg.branchseer.com/) ワンクリックでDMGイメージからアプリを「アプリケーション」フォルダに展開。 [![][APP]](https://apps.apple.com/app/rapidmg/id6451349778?platform=mac)
 * [Shuffle](https://shuffleapp.co) - Rustで開発されたGPUレンダリングの高速ファイルマネージャー、Finderの代替。 [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
