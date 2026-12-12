@@ -2036,6 +2036,7 @@ Awesome Mac
 * [HyprMac](https://hyprmac.app) - Hyprlandに着想を得たキーボード操作のタイリングウィンドウマネージャー。自動dwindleレイアウトと10個のワークスペースを備える。 [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - Dockを自動的に非表示に。
 * [JankyBorders](https://github.com/FelixKratz/JankyBorders) - macOS用の軽量ウィンドウボーダーシステム。 [![][OSS]](https://github.com/FelixKratz/JankyBorders) ![][FREE]
+* [KanKan](https://getkankan.pages.dev) - 画面をお好みのゾーンに分け、Shift ドラッグでウィンドウを配置し、プリセット1つで複数モニターの作業画面をまるごと復元できるウィンドウマネージャー。
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - 設定ファイル不要ですぐに使え、ネイティブの設定アプリを備え、アプリ内で自動アップデートするタイリングウィンドウマネージャー。 ![][FREE]
 * [Loop](https://github.com/MrKai77/Loop) - エレガントなウィンドウ管理。 ![][FREE] [![][OSS]](https://github.com/MrKai77/Loop)
 * [LumaRing](https://github.com/potatoQi/LumaRing) - 放射状メニューでアプリ、ウィンドウ、ブラウザーのタブを切り替えるツール。 [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]

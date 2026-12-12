@@ -2020,6 +2020,7 @@ Awesome Mac
 * [HyprMac](https://hyprmac.app) - 受 Hyprland 启发的键盘驱动平铺式窗口管理器，自动 dwindle 布局，支持十个工作区。 [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - 自动隐藏 Dock。
 * [JankyBorders](https://github.com/FelixKratz/JankyBorders) - 一个轻量级的 macOS 窗口边框系统。 [![][OSS]](https://github.com/FelixKratz/JankyBorders) ![][FREE]
+* [KanKan](https://getkankan.pages.dev) - 将屏幕划分为自定义区域，按住 Shift 拖动窗口即可吸附到区域中，用一个预设即可恢复整个多显示器工作区的窗口管理器。
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - 平铺式窗口管理器，开箱即用、无需配置文件，带原生设置应用，并支持应用内自动更新。 ![][FREE]
 * [Loop](https://github.com/MrKai77/Loop) - 一个优雅的窗口管理器，美观且强大  [![][OSS]](https://github.com/MrKai77/Loop) ![][FREE]
 * [LumaRing](https://github.com/potatoQi/LumaRing) - 通过环形菜单切换应用、窗口和浏览器标签页。 [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
