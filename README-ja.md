@@ -1026,6 +1026,7 @@ Awesome Mac
 * [Fazm](https://fazm.ai) - アプリ、ファイル、ワークフローを音声で操作できるオープンソースのAIエージェント。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
 * [Flock](https://github.com/Divagation/flock) - 1つのワークスペースで複数のClaude Codeとシェルセッションを並列実行できるターミナルマルチプレクサ。 [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - 各種アプリでモデルとコンテキストを使えるAIアシスタント。
+* [Footbridge](https://github.com/mrahmadt/footbridge) - ClaudeやChatGPTなどのMCPクライアントに、Macのメッセージ、iCloud Drive、リマインダー、メモ、メール、カレンダー、連絡先へのクライアント別アクセスを提供するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/mrahmadt/footbridge) ![][FREE] ![][NAT]
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - Force Click ジェスチャーを Claude Code、Codex、Ollama、Gemini CLI やカスタムスクリプトなどのローカル AI CLI で動作する即時ルックアップポップオーバーに変えるネイティブメニューバーアプリ。 [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]
 * [Frink](https://frink.dev) - すでに利用中の AI コーディングエージェントのプロバイダーをまたいで、並列エージェントと、スケジュール、Webhook、または Linear や Sentry などのツールからのイベントをトリガーに実行されるマルチステップのカスタムワークフローを動かせる、デスクトップファーストのオープンソース（MIT）アプリケーション。 [![][OSS]](https://github.com/benord-labs/frink) ![][FREE]
 * [Gemini Collector](https://github.com/FirenzeLor/gemini-collector) - Google Geminiの会話・添付ファイル・AI生成メディアをJSONとしてローカルにバックアップ。 [![][OSS]](https://github.com/FirenzeLor/gemini-collector) ![][FREE]
