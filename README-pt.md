@@ -1414,6 +1414,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - Scanner e ferramenta de remoção de malware. ![][FREE]
 * [Mana Security](https://github.com/manasecurity/mana-security-app) - App de gerenciamento de vulnerabilidades para indivíduos. [![][OSS]](https://github.com/manasecurity/mana-security-app)
 * [Vulert](https://vulert.com) - Serviço de monitoramento de vulnerabilidades em dependências para pacotes de código aberto.
+* [NetSieve](https://netsieve.app) - Bloqueia anúncios, rastreadores e sites de golpe em todos os apps e mostra a quais empresas o seu Mac se conecta.
 * [OffSight](https://storiinnovations.github.io/OffSight/) - Obturador de câmera em software que mostra aos apps de reunião uma imagem de "Câmera desligada" até você aprovar o vídeo ao vivo. [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - Ferramenta para monitorar o acesso ao microfone e à webcam. [![][OSS]](https://github.com/objective-see/OverSight) ![][FREE]
 * [ParetoSecurity](https://paretosecurity.com/) - Um app na barra de menus que audita automaticamente seu Mac em busca de práticas básicas de segurança. [![][OSS]](https://github.com/ParetoSecurity/pareto-mac)
