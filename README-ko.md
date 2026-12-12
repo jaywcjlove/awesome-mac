@@ -1383,6 +1383,7 @@ Awesome Mac
 * [Dimly](https://feuerbacher.me/projects/dimly) - 하나의 메뉴 막대 앱에서 여러 모니터의 밝기를 함께 제어하는 도구. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 * [RamDock](https://github.com/simonsruggi/RamDock) - 부하에 따라 색이 바뀌는 가벼운 메뉴 바 RAM·CPU 모니터. 프로세스 목록에서 자원을 많이 쓰는 프로세스를 종료하거나 강제 종료할 수 있음. [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - 디스플레이별 밝기, 색온도, 대비를 조절하고 프리셋, 일정, DDC/CI 모니터 제어를 지원하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
+* [DisplayManage](https://github.com/BartosK97/display-manage-mac) - DDC/CI로 외부 모니터 밝기를 제어하고 일일 자동 디밍 일정과 밝기 키를 지원하는 Apple Silicon용 메뉴 막대 앱. ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - 색상 필터, 밝기, 라이트/다크 모드를 일정에 따라 조절하고 밤에는 화면을 짙은 빨간색으로 바꾸는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [StableBar](https://stablebar.app) - 테마, 위젯, 팝업과 AeroSpace, yabai, OmniWM 워크스페이스를 지원하는 커스터마이즈 가능한 메뉴 바 대체 도구. [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15에 macOS 26 스타일의 투명한 메뉴 막대를 제공하여 배경화면이 비쳐 보이게 합니다. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]

@@ -2152,6 +2152,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DisplayBuddy](https://displaybuddy.app) - Control external display brightness, contrast, and input source.
 * [Dimly](https://feuerbacher.me/projects/dimly) - Control brightness across mixed monitor setups from one menu bar app. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - Open-source menu bar app for per-display brightness, warmth, and contrast, with presets, schedules, and DDC/CI monitor control. [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
+* [DisplayManage](https://github.com/BartosK97/display-manage-mac) - Menu bar app for Apple Silicon that controls external monitor brightness via DDC/CI, with a daily auto-dim schedule and brightness key support. ![][FREE] ![][NAT]
 * [f.lux](https://justgetflux.com/) - Makes the color of your computer's display adapt to the time of day. ![][FREE]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - Toggle a grayscale screen filter from the menu bar or a shortcut. [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [Hyperduck](https://sindresorhus.com/hyperduck) - Receive links from your iOS & visionOS devices. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)

@@ -1542,6 +1542,7 @@ Awesome Mac
 * [DisplayBuddy](https://displaybuddy.app) - 直接控制外接显示器的亮度、对比度和输入源。
 * [Dimly](https://feuerbacher.me/projects/dimly) - 从一个菜单栏应用统一控制多显示器环境下的亮度。 [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - 开源菜单栏应用，可分别调节每块显示器的亮度、色温和对比度，支持预设、定时切换和 DDC/CI 显示器控制。 [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
+* [DisplayManage](https://github.com/BartosK97/display-manage-mac) - 适用于 Apple Silicon 的菜单栏应用，通过 DDC/CI 控制外接显示器亮度，支持每日定时自动调暗和亮度键。 ![][FREE] ![][NAT]
 * [DNS Heaven](https://github.com/greenboxal/dns-heaven) - 可以令基于 glibc 的 macOS 应用直接使用原生栈来解析 DNS，主要适用于 VPN。 [![][OSS]](https://github.com/greenboxal/dns-heaven) ![][FREE]
 * [Convertino](https://github.com/hasanzadee/convertino) - 拖动文件时按下 Shift，把它放到环形菜单上即可转换或编辑。 [![][OSS]](https://github.com/hasanzadee/convertino) ![][FREE]
 * [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) - 快速切换 DNS 提供商或自定义解析器的菜单栏工具。 [![][OSS]](https://github.com/glinford/dns-easy-switcher) ![][FREE]
