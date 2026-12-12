@@ -1090,6 +1090,7 @@ Awesome Mac
 * [remio](https://www.remio.ai/?utm_source=github_list) - 自分の知識ベースを使って応答するローカルファーストのAIチャットクライアント。 [![][FREE]](https://www.remio.ai/?utm_source=github_list)
 * [Warden](https://karatsidhu.gumroad.com/l/warden) - 独自のAPIキーを使って複数のLLMモデルを実行できるネイティブSwift macOSアプリ。 [![][OSS] ![][FREE]](https://github.com/SidhuK/WardenApp)
 * [Wayfinder](https://wayfinder-ai.pages.dev/) - CodexとClaude Codeのセッション、分岐、失敗、判断、ファイル変更を保存するローカルファーストのビジュアル航海図。 [![][OSS]](https://github.com/StayCurious-Xuan/wayfinder) ![][FREE]
+* [XIU Desktop](https://xiu.ai/integrations) - Claude Code、Codex、Claude Desktop、OpenCode の API ルートをワンクリックで設定・切り替えできる無料・Apple 公証済みの macOS デスクトップアプリ。サインイン不要の BYOK、変更前 diff プレビュー、自動設定バックアップに対応（ローカルプロキシ不要）。 ![][FREE]
 * [Yardlet](https://yardlet.app) - 各エージェント自身のログインとセッション履歴をそのまま使い、Codex や Claude Code などのコーディングエージェント CLI を1つのウィンドウで並べて実行できるオープンソースアプリ。 [![][OSS]](https://github.com/zzunkie/yardlet) ![][FREE] ![][NAT]
 * [YUI](https://github.com/yw0nam/YUI) - VRMキャラクターがデスクトップ上に住み、あなたがすでに使っているAIエージェント（OpenClaw、Hermes Agent、任意のOpenAI互換モデル）の身体として、彼女自身の声で話すデスクトップアプリ。 ![][FREE]
 * [KuroCat](https://kurocat.org/ja/) - Rust + Tauri v2 製の無料オープンソース 3D/2D 透過デスクトップタイピング黒猫＆AI コーディング相棒。パスワード自動目閉じ、OBS 透過ソース、内蔵 MCP サーバーに対応。 [![][OSS]](https://github.com/qianyiai/KuroCat) ![][FREE]

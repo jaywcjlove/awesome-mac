@@ -1019,6 +1019,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [remio](https://www.remio.ai/?utm_source=github_list) - Cliente de chat de IA local-first que responde com base na sua base de conhecimento.  [![][FREE]](https://www.remio.ai/?utm_source=github_list)
 * [Warden](https://karatsidhu.gumroad.com/l/warden) - App macOS nativo em Swift que permite executar vários modelos de LLM usando suas próprias chaves de API. [![][OSS] ![][FREE]](https://github.com/SidhuK/WardenApp)
 * [Wayfinder](https://wayfinder-ai.pages.dev/) - Mapa visual de viagem local-first para preservar sessões, branches, falhas, decisões e alterações de arquivos do Codex e do Claude Code. [![][OSS]](https://github.com/StayCurious-Xuan/wayfinder) ![][FREE]
+* [XIU Desktop](https://xiu.ai/integrations) - Aplicativo macOS gratuito e notarizado pela Apple para configurar e alternar rotas de API no Claude Code, Codex, Claude Desktop e OpenCode com BYOK sem login, prévia de diff e backup automático de configurações (sem proxy local). ![][FREE]
 * [Yardlet](https://yardlet.app) - App de código aberto para executar Codex, Claude Code e outras CLIs de agentes de programação lado a lado em uma janela, usando o login e o histórico de sessão de cada agente. [![][OSS]](https://github.com/zzunkie/yardlet) ![][FREE] ![][NAT]
 * [YUI](https://github.com/yw0nam/YUI) - App de desktop em que um personagem VRM vive na sua tela como o corpo do agente de IA que você já usa (OpenClaw, Hermes Agent ou qualquer modelo compatível com a OpenAI), conversando com a própria voz. ![][FREE]
 
