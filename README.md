@@ -1850,6 +1850,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [BetterZip](https://macitbetter.com/) - Archive tool supports ZIP, TAR, TGZ, TBZ, TXZ (new), 7-ZIP, RAR.
 * [Dazzi](https://dazziapp.com/) - AI file manager that searches inside documents, chats and mail, answers with cited sources, and stacks versions of the same file.
 * [DropKeeper](https://direcat.net/dropkeeper/) - Open-source app that gives every new download an expiry and moves expired files to the Trash, with Undo. [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
+* [DuPanel](https://dupanel.dev) - Dual-pane file manager with F-key shortcuts, a built-in viewer, archives opened as folders, and FTP, SFTP and SMB connections. ![][FREE]
 * [eZip](https://ezip.awehunt.com) - Lightweight archive tool for ZIP, RAR, 7Z, and other common formats. ![][FREE]
 * [Fileside](https://www.fileside.app) - A modern, tiling file manager with unlimited panes.
 * [Folders File Manager](https://foldersapp.dev) - A file manager with an expandable folder tree, similar to that of Windows Explorer.
