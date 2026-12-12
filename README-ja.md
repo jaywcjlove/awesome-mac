@@ -2101,6 +2101,7 @@ Awesome Mac
 * [FinderFix](https://synappser.github.io/apps/finderfix/) - Finderウィンドウのサイズと位置を永続的に解決。 ![][FREE].
 * [FinderRight](https://github.com/funny-dog/FinderRight) - Finder の右クリックメニューに新規ファイル作成、ターミナルで開く、パスのコピー、切り取り＆貼り付けを追加するオープンソース拡張機能。 [![][OSS]](https://github.com/funny-dog/FinderRight) ![][FREE]
 * [Findly](https://findly.rocavence.com) - ショートカットで画面の端から引き出し、他のアプリに切り替えると自動で隠れる Finder 風のファイルドロワー。 [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]
+* [Foldsmith](https://www.vision-structure.com/foldsmith/en/) - フォルダやファイルのアイコンを作成でき、フォルダ内のファイル数に応じて見た目が最大5段階で変わるアプリ。 [![][APP]](https://apps.apple.com/app/foldsmith-custom-folder-icons/id6832550188?platform=mac)
 * [SaneClick](https://saneclick.com) - Finder の右クリックメニューにファイル操作、変換、開発者向けアクションを追加する拡張機能。 [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [FlowVision](https://github.com/netdcy/FlowVision) - macOS向けのウォーターフォールスタイル画像ビューアー。 [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lokii](https://lokii.huangy.top) - Everything のような高速な検索体験を提供する、Rust と AppKit で構築されたネイティブ macOS 向け即時ファイル検索ツール。 [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
