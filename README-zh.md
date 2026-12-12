@@ -1562,6 +1562,7 @@ Awesome Mac
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - 通过菜单栏或快捷键快速切换灰度显示。 [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - 在菜单栏快速调用功能键。 [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - 按项目整理应用、链接和文件的工作台。 [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
+* [Gestures & Scroll](https://github.com/sailjkeee/gestures-and-scroll) - 分别设置鼠标和触控板的滚动方向，支持自定义触控板手势和绘制图形打开应用。 [![][OSS]](https://github.com/sailjkeee/gestures-and-scroll) ![][FREE]
 * [Hammerspoon](http://www.hammerspoon.org/) - 功能强大的自动化工具，Lua 脚本驱动，支持窗口管理。[![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - 为 Touch Bar 点击加入触觉反馈。 [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [Hook for Mac](https://hookproductivity.com/) - 关联文件、邮件和笔记，方便快速跳转。

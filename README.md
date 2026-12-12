@@ -1962,6 +1962,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Focus Firewall](https://focusfirewall.com) - A minimalist focus app to block social media and other distractions during work. [![][APP]](https://apps.apple.com/app/apple-store/id6476942786?pt=124015613&ct=awesome-mac&mt=8&platform=mac)
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - Quick access to function keys from the menu bar. [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - Organize apps, links, and files by project in one workspace. [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
+* [Gestures & Scroll](https://github.com/sailjkeee/gestures-and-scroll) - Set mouse and trackpad scroll directions independently, customize trackpad gestures, and draw shapes to open apps. [![][OSS]](https://github.com/sailjkeee/gestures-and-scroll) ![][FREE]
 * [Hammerspoon](https://www.hammerspoon.org/) - Tool for powerful OSX automation with the Lua scripting engine. [![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Add haptic feedback when using the Touch Bar. [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [HazeOver](https://hazeover.com) - App that dims your background app windows so you can focus more on your main task! [![][APP]](https://apps.apple.com/ph/app/hazeover-distraction-dimmer/id430798174?platform=mac)
