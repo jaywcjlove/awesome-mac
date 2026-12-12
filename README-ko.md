@@ -407,6 +407,7 @@ Awesome Mac
 * [BBEdit](http://www.barebones.com/products/bbedit/) - 인기 있고 강력한 HTML 및 텍스트 편집기.
 * [Brackets](http://brackets.io/) - 웹 디자인을 고집하는 오픈 소스 텍스트 편집기. [![][OSS]](https://github.com/adobe/brackets) ![][FREE]
 * [Cate](https://cate.cero-ai.com) - 무한 줌 캔버스 기반의 오픈소스 IDE로, 에디터, 터미널, 브라우저, AI 에이전트 패널을 공간형 워크스페이스에 배치할 수 있습니다. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
+* [Cocobox](https://cocobox.io/) - Claude Code, Codex, Gemini 같은 코딩 에이전트를 나란히 실행하는 데스크톱 앱으로, 에이전트마다 별도의 git worktree를 쓰며 승인과 데이터베이스 가드레일을 제공한다. ![][FREE]
 * [Coda 2](https://panic.com/coda/) - 빠르고 투명하며 강력한 텍스트 편집기.
 * [Coincide](https://coincide.dev) - 코딩 에이전트(Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity)를 위한 오픈소스 네이티브 작업 공간. 하나의 스레드에서 도중에 에이전트를 바꿀 수 있다. [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
 * [CresoEdit](https://github.com/cresohq/cresoedit) - Rust로 만든 GPU 렌더링 기반 네이티브 코드 편집기로, Git, 터미널, 코딩 에이전트 채팅을 내장합니다. [![][OSS]](https://github.com/cresohq/cresoedit) ![][FREE] ![][NAT]

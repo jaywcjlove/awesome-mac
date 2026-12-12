@@ -429,6 +429,7 @@ Awesome Mac
 * [Alook](https://alook.ai/) - Claude Code や Codex などのコーディングエージェントと人が共有ルームで協働できる、オープンソースのローカルファーストなグループチャット。 [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Intellij IDEAベースのAndroid公式IDE。 [![][OSS]](http://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - 無限ズームキャンバス上のオープンソース IDE。エディタ、ターミナル、ブラウザ、AI エージェントのパネルを空間的に配置できます。 [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
+* [Cocobox](https://cocobox.io/) - Claude Code、Codex、Gemini などのコーディングエージェントを並べて実行するデスクトップアプリ。各エージェントは専用の git worktree で動き、承認とデータベースのガードレールを備える。 ![][FREE]
 * [CodeRunner](https://coderunnerapp.com) - 軽量のマルチ言語対応プログラミングテキストエディタ兼IDE。
 * [Coincide](https://coincide.dev) - コーディングエージェント（Claude Code、Codex、Cursor、Grok Build、OpenCode、Antigravity）のためのオープンソースのネイティブワークスペース。スレッドの途中でエージェントを切り替えられる。 [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
 * [CresoEdit](https://github.com/cresohq/cresoedit) - Rust 製の GPU 描画によるネイティブコードエディタで、Git、ターミナル、コーディングエージェントとのチャットを内蔵。 [![][OSS]](https://github.com/cresohq/cresoedit) ![][FREE] ![][NAT]
