@@ -1517,6 +1517,7 @@ Awesome Mac
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - 可按域名和服务将流量绕过 VPN 路由的菜单栏工具。 [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
 * [Waygate](https://github.com/blitzederich/waygate) - 将 Mac 变成局域网网关，把 Mac 上的 VPN 共享给其他设备，支持按设备分流和 Kill Switch。 [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - 提供广告拦截和节点切换的 VPN 与代理服务。 ![][FREE]
+* [WireTunnels](https://fmdigitech.com/en/wiretunnels) - 开源 WireGuard 客户端，支持终止开关（Kill Switch）、多跳、网络配置文件，并可选自托管服务器。 [![][OSS]](https://github.com/FMDigitech/WireTunnels) ![][FREE] ![][NAT]
 * [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - 菜单栏工具，基于 zapret2 引擎，在运营商用 DPI 限制 YouTube 和 Discord 时恢复访问，无需 VPN。 [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 
 ## 其它实用工具
