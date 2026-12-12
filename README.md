@@ -284,6 +284,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Typora](https://www.typora.io/) - Truly minimal Markdown editor featuring seamless live preview.
 * [Ulysses](https://www.ulyssesapp.com/features/) - The Ultimate Writing App for Mac, iPad and iPhone.
 * [Zettlr](https://www.zettlr.com/) - A markdown editor for the 21st century. [![][OSS]](https://github.com/Zettlr/Zettlr) ![][FREE]
+* [SpecStream](https://specstream.ai): Live web data engine with cited web search, page extraction, structured public datasets, and MCP support.
 
 ### Note-taking
 
