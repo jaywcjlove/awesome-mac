@@ -488,6 +488,7 @@ Awesome Mac
 
 ### 命令行应用
 
+* [aiopsterm](https://aiopsterm.com/zh-cn/) - 面向人与 AI 的本地优先桌面运维终端，支持 SSH、跳板机、JumpServer、双栏 SFTP、免装远端 Agent 排障以及多编码 Agent（Claude Code、Codex、Antigravity）统一收件箱。 [![][OSS]](https://github.com/TangGee/aiopsterm) ![][FREE]
 * [alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator. [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [arowser](https://github.com/HankMonster/arowser) - 面向 agent 可编程的 macOS 无边框网页窗口，由为编码 agent 设计的 CLI 驱动。 [![][OSS]](https://github.com/HankMonster/arowser) ![][FREE]
 * [Aster](https://aster.foo/) - 基于 Ghostty 的开源 AppKit 终端工作区，支持分屏、文件浏览和 Markdown 预览。 [![][OSS]](https://github.com/OpenFabrica/aster) ![][FREE]
