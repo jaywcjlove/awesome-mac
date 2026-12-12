@@ -1678,6 +1678,7 @@ Awesome Mac
 * [Switch](https://switch-dev.sanyamgarg.com) - 모든 Space의 열린 창을 보여주고 입력으로 필터링할 수 있는 키보드 창 전환 도구. ![][FREE]
 * [Tiles](https://freemacsoft.net/tiles/) - 화면 가장자리, 단축키, 메뉴 막대로 창을 정렬하는 도구. ![][FREE]
 * [Total Spaces](http://totalspaces.binaryage.com/) - 작업 공간 전환과 배치를 위한 단축키를 제공하는 도구.
+* [WideSnap](https://github.com/matism/widesnap) - 울트라와이드 모니터에서는 창을 3분할, 일반 화면에서는 2분할로 맞추며, 같은 단축키나 화면 가장자리로 끌어서 사용할 수 있습니다. ![][FREE] ![][NAT]
 * [WindowShade](https://windowshade.aaronlau.me/en/) - 제목 표시줄을 두 번 클릭하면 창이 그 자리에서 얇은 막대로 말려 올라갑니다. 고정 미리보기와 화면 속 화면도 지원합니다. [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windows에서 넘어온 사용자를 위해 창 미리보기가 있는 Windows 스타일 작업 표시줄, 창 단위 Alt-Tab, 캡처 도구, Ctrl 단축키를 하나로 모은 앱.
 * [yabai](https://github.com/koekeishiya/yabai) - 키보드 중심의 타일링 창 관리자. [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
