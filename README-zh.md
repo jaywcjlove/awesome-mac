@@ -2101,6 +2101,7 @@ Awesome Mac
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - 支持 RAR、批量解压和加密压缩包的归档工具。 [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
 * [Path Finder](http://www.cocoatech.com/pathfinder/) - 强大的 Finder 替代者，拥有很多特性。
 * [PC Mode](https://github.com/getguruhat/PCMode) - 免费应用，把 Windows 习惯带到 Mac：用 Delete 键在 Finder 中删除文件，用 ⌘X 和 ⌘V 剪切并移动文件，用 ⌘Tab 切换单个窗口。 [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
+* [Quick Catalog](https://robiapps.com/apps/quickcatalog/) - 磁盘目录工具，为外置硬盘、NAS 共享和备份建立索引，即使磁盘未连接也能搜索其中的文件。 ![][NAT]
 * [Quicklook-Plugins](https://github.com/sindresorhus/quick-look-plugins) - Finder 快速预览文件插件。
 * [QSpace](https://qspace.awehunt.com) - 一款简洁高效的多视图文件管理器。 [![][APP]](https://apps.apple.com/cn/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - 一款简洁实用的 Finder 右键菜单增强工具 [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
