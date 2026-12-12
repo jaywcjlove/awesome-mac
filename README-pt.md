@@ -1955,6 +1955,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas do Finder
 
+* [Burrow](https://tryburrow.app) - Gerenciador de arquivos nativo e alternativa ao Finder, com painéis divididos, paleta de comandos Cmd+K e visualizações em tabela, quadro e calendário para qualquer pasta. ![][NAT]
 * [Command X](https://sindresorhus.com/command-x) - Recorte e cole arquivos no Finder. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/index.html) - Acesso rápido aos seus arquivos e pastas em qualquer app.
 * [FileMinutes](https://www.fileminutes.com/) - Encontre arquivos e execute ações, tudo em um só lugar.
