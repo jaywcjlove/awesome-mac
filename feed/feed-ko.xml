@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:42:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:10:28 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>QuickFaceBlur</title>
+      <link>https://github.com/plan-teddy/QuickFaceBlur</link>
+      <guid isPermaLink="false">2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7:QuickFaceBlur</guid>
+      <pubDate>Sat, 12 Dec 2026 09:10:28 GMT</pubDate>
+      <category>디자인 및 제품 / 기타 도구</category>
+      <description>Category: 디자인 및 제품 / 기타 도구
+App: QuickFaceBlur
+Description: 선택적 블러 해제, 일괄 내보내기, EXIF/GPS 자동 제거를 지원하는 오픈 소스 오프라인 얼굴·번호판 블러 앱.
+Open Source: https://github.com/plan-teddy/QuickFaceBlur
+Commit: Add QuickFaceBlur to Design and Product &gt; Other Tools (#4734)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7</description>
+      <content:encoded><![CDATA[Category: 디자인 및 제품 / 기타 도구<br/>App: QuickFaceBlur<br/>Description: 선택적 블러 해제, 일괄 내보내기, EXIF/GPS 자동 제거를 지원하는 오픈 소스 오프라인 얼굴·번호판 블러 앱.<br/>Open Source: https://github.com/plan-teddy/QuickFaceBlur<br/>Commit: Add QuickFaceBlur to Design and Product &gt; Other Tools (#4734)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7]]></content:encoded>
+    </item>
     <item>
       <title>Ditto</title>
       <link>https://jaydev-27.github.io/claude-desktop-ditto/</link>
@@ -721,21 +735,6 @@ Open Source: https://github.com/taeStyle/LoopIt
 Commit: Add LoopIt (#5599)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9166ce65da2493561b5c0f3492558a9c340b9bad</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: LoopIt<br/>Description: 키보드와 마우스 동작을 한 번 기록해 원하는 만큼 반복 재생하는 도구로, F8로 기록하고 F9로 재생.<br/>Website: https://itchworks.net/loopit<br/>Open Source: https://github.com/taeStyle/LoopIt<br/>Commit: Add LoopIt (#5599)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9166ce65da2493561b5c0f3492558a9c340b9bad]]></content:encoded>
-    </item>
-    <item>
-      <title>Rowel</title>
-      <link>https://rowel.app/</link>
-      <guid isPermaLink="false">7f458ff2992c2ab3a1900f03af2aa0c39872a630:Rowel</guid>
-      <pubDate>Mon, 07 Dec 2026 15:41:08 GMT</pubDate>
-      <category>유틸리티 / 비밀번호 관리</category>
-      <description>Category: 유틸리티 / 비밀번호 관리
-App: Rowel
-Description: 비밀번호, 패스키, TOTP, SSH 키를 기기 내 암호화된 보관함에 저장하는 로컬 우선 비밀번호·시크릿 관리자.
-Website: https://rowel.app/
-Open Source: https://github.com/fwdai/rowel
-Commit: Update Swifty to Rowel (#5564)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 비밀번호 관리<br/>App: Rowel<br/>Description: 비밀번호, 패스키, TOTP, SSH 키를 기기 내 암호화된 보관함에 저장하는 로컬 우선 비밀번호·시크릿 관리자.<br/>Website: https://rowel.app/<br/>Open Source: https://github.com/fwdai/rowel<br/>Commit: Update Swifty to Rowel (#5564)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f458ff2992c2ab3a1900f03af2aa0c39872a630]]></content:encoded>
     </item>
   </channel>
 </rss>
