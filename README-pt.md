@@ -259,6 +259,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [iA Writer](https://ia.net/writer/) - App de escrita com foco em simplicidade e design.
 * [Imark](https://github.com/migsilva89/imark) - Leitor de Markdown de código aberto que armazena seus comentários dentro do próprio documento como comentários HTML. [![][OSS]](https://github.com/migsilva89/imark) ![][FREE] ![][NAT]
 * [JustMD](https://justmd.nuta.life/) - Editor de Markdown de código aberto para arquivos locais que oculta a sintaxe fora da linha que está sendo editada. [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
+* [LeanMark](https://abooodbah.github.io/leanmark/) - Visualizador de Markdown somente leitura e de código aberto que renderiza fórmulas matemáticas e diagramas Mermaid offline e recarrega quando o arquivo muda (a versão para macOS é uma prévia). [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - Editor de Markdown de código aberto para macOS com pré-visualização ao vivo e exportação para HTML/PDF. [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](https://marked2app.com/) - Esta é a pré-visualização de Markdown com um conjunto elegante e poderoso de ferramentas para todos os escritores.
 * [MarkText](https://github.com/marktext/marktext) - Editor de markdown de nova geração, executado nas plataformas macOS, Windows e Linux. [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
