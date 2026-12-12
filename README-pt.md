@@ -2026,6 +2026,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - Limitador de carga de código aberto com fluxo de energia em tempo real e saúde da bateria a longo prazo para MacBooks com Apple Silicon. [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
 * [IconCraft](https://iconcraft.co) - Dê a qualquer app do Mac o nome e o ícone que você já conhece. O app por trás não muda. [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - Monitor de sistema avançado para a barra de menus.
+* [iStateBar](https://istatebar.com) - Monitor legível na barra de menus para pressão de memória, CPU/GPU, temperatura, ventoinhas, rede e discos. [![][APP]](https://apps.apple.com/app/id6818971138)
 * [iStats](https://github.com/Chris911/iStats) - Ferramenta de linha de comando para informações do sistema. [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
 * [Juice](https://github.com/brianmichel/Juice) - Exibição aprimorada de informações da bateria. [![][OSS]](https://github.com/brianmichel/Juice) ![][FREE]
 * [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - Alternativa ao Caffeine com suporte ao modo escuro. [![][OSS]](https://github.com/newmarcel/KeepingYouAwake)

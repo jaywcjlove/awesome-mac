@@ -2171,6 +2171,7 @@ Awesome Mac
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - Apple Silicon MacBook 向けのオープンソース充電上限ツール。リアルタイムの電力フローと長期的なバッテリー状態を表示。 [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
 * [IconCraft](https://iconcraft.co) - 任意のMacアプリに、見慣れた名前とアイコンを付けられます。アプリ本体は変更されません。 [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - メニューバー向けの高度なシステムモニター。
+* [iStateBar](https://istatebar.com) - メモリプレッシャー、CPU/GPU、温度、ファン、ネットワーク、ドライブを見やすく表示するメニューバーモニター。 [![][APP]](https://apps.apple.com/app/id6818971138)
 * [iStats](https://github.com/Chris911/iStats) - コマンドライン対応のシステム情報ツール。 [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
 * [Juice](https://github.com/brianmichel/Juice) - 強化されたバッテリー情報表示。 [![][OSS]](https://github.com/brianmichel/Juice) ![][FREE]
 * [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - ダークモード対応のCaffeine代替。 [![][OSS]](https://github.com/newmarcel/KeepingYouAwake)
