@@ -2006,6 +2006,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Apple Silicon App Test](https://doesitarm.com/apple-silicon-app-test/) - Verifique a compatibilidade de apps com Apple Silicon. [![][OSS]](https://github.com/ThatGuySam/doesitarm) ![][FREE]
 * [AirBattery](https://lihaoyun6.github.io/airbattery/) - Veja as baterias de todos os dispositivos no Dock, na barra de menus ou em widgets. [![][OSS]](https://github.com/lihaoyun6/AirBattery) ![][FREE]
 * [AirStats](https://airstats.app) - Monitor leve do sistema na barra de menus para CPU, GPU, memória, rede, disco, bateria e temperatura, com widget na área de trabalho. [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
+* [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - Ferramenta de linha de comando somente leitura que explica CPU, pressão de memória, swap e armazenamento quando um Mac fica lento, e não altera o Mac. [![][OSS]](https://github.com/AI-Labz-AI/atlas-care-core) ![][FREE]
 * [Background Music](https://github.com/kyleneideck/BackgroundMusic) - Controle o volume dos apps e grave o áudio do sistema. [![][OSS]](https://github.com/kyleneideck/BackgroundMusic)
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - Mostra o que está consumindo a bateria: watts em tempo real, energia por app, histórico de carga e análises de consumo. 100% local. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Informações e estatísticas da bateria do Mac.
