@@ -1479,6 +1479,7 @@ Awesome Mac
 * [Purge](https://github.com/jithin-sabu/purge-app) - 파일을 삭제하지 않고 휴지통으로 이동하며, 고정 허용 목록을 사용하고 텔레메트리가 없는 오픈소스 캐시 정리 도구. [![][OSS]](https://github.com/jithin-sabu/purge-app) ![][FREE]
 * [Qingo](https://github.com/chenmozhe008/qingo) - CapCut, DaVinci Resolve, Adobe 앱, Cursor, Claude Code 등 60개 이상의 영상·디자인·AI 도구 캐시를 식별해 자동으로 다시 만들어지는 것만 휴지통으로 옮기고 되돌릴 수 있는 클리너. 프로젝트와 대화는 건드리지 않음 (UI는 중국어). [![][OSS]](https://github.com/chenmozhe008/qingo) ![][FREE] ![][NAT]
 * [RefreshYourMac](https://refreshyourmac.com/) - 모든 항목을 “안전하게 삭제 가능”, “검토 필요”, “백업으로 이동”, “보호됨”으로 평가하고, 삭제하기 전에 어떤 앱이 남긴 파일인지 보여 주는 Mac 정리 도구. ![][NAT]
+* [Revivo](https://revivomac.com/) - 무료 스캔으로 캐시, 삭제한 앱의 잔여 파일, 대용량 파일, 중복 파일, ‘시스템 데이터’를 찾고 앱과 파일을 휴지통으로 옮겨 되돌릴 수 있게 하는 Mac 정리 도구.
 * [Sectr](https://sectr.one/) - 클릭해 들어갈 수 있는 선버스트 지도, 주간 증가량 추적, 삭제 전에 검토하는 개발·AI 잔여 파일 정리 기능을 갖춘 소스 공개 디스크 공간 분석기. [![][OSS]](https://github.com/OlixIgnacious/sectr) ![][FREE] ![][NAT]
 * [ShinyMac](https://github.com/pballada/shinyMac) - 한 번의 검사로 끝나는 Smart Care, 남은 파일까지 찾는 앱 제거, Xcode 정리, Space Lens 디스크 맵, 숨은 설정을 갖춘 오픈소스 SwiftUI Mac 클리너. [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - 디스크를 확대해 들어갈 수 있는 중첩 트리맵으로 그려 주는 디스크 사용량 분석기로, 스캔하는 동안 실시간으로 채워집니다. [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
