@@ -704,6 +704,7 @@ Awesome Mac
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - 화면의 원하는 영역을 별도 창에서 픽셀 단위로 정확하게 실시간 확대해 보여주는 오픈 소스 돋보기. [![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [Sketch](http://www.sketchapp.com/) - 전문적인 네이티브 디지털 디자인 도구.
 * [SketchBook](https://www.sketchbook.com/) - 드로잉 및 페인팅 소프트웨어. ![][FREE]
+* [Stopdown](https://stopdown.pro/) - 클라이언트 갤러리가 내장된 Mac용 RAW 사진 편집기 및 라이브러리.
 * [System Color Picker](https://github.com/sindresorhus/System-Color-Picker) - 향상된 기능을 제공하는 macOS 색상 선택기 앱. [![][OSS]](https://github.com/sindresorhus/System-Color-Picker) ![][FREE]
 
 ### 프로토타이핑 및 마인드맵 도구
