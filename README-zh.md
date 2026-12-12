@@ -1678,6 +1678,7 @@ Awesome Mac
 * [ClipHistory](https://github.com/weiykong/ClipHistory) - 轻量的原生剪贴板管理器，支持热键弹窗、搜索、置顶和文本/图片历史。 [![][OSS]](https://github.com/weiykong/ClipHistory) ![][FREE]
 * [Clipivo](https://clipivo.jishnumahanta.in) - 本地优先的原生剪贴板管理器，让剪贴板历史可搜索、有条理且保持私密。 ![][FREE] ![][NAT]
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - 键盘优先的剪贴板历史弹窗，边输入边筛选，一键粘贴。 [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
+* [Clipsa](https://clipsa.dev) - 在本机加密保存历史记录的剪贴板管理工具，支持搜索和键盘快速选取面板。 [![][OSS]](https://github.com/mordamax/clipsa) ![][FREE]
 * [Clipy](https://clipy-app.com/) - 基于 ClipMenu 继续开发的强大的剪切板管理器。 [![][OSS]](https://github.com/Clipy/Clipy) ![][FREE]
 * [Clipy (跨端版)](https://github.com/JunWeiUp/Clipy) - 本地优先的跨平台剪贴板管理器，支持 macOS、Windows 与 Android 局域网加密同步、文件互传、Android 通知镜像及截图 OCR。 [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
 * [CoPanda](https://www.copanda.app/) - 开源剪贴板管理器，提供可搜索的本地剪贴板历史，无需账号，无遥测。 [![][OSS]](https://github.com/rgdevment/CopyPaste) ![][FREE]
