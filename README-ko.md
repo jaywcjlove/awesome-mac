@@ -337,6 +337,7 @@ Awesome Mac
 * [Kindle App](https://www.amazon.com/l/16571048011) - Amazon Kindle 공식 앱.
 * [Klib](http://klib.me/) - Kindle 및 iBooks의 하이라이트를 관리하는 새로운 방법. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?at=1000lv4R&ct=klib_me&platform=mac)
 * [Koodo Reader](https://www.koodoreader.com/en) - 15개 이상의 형식을 지원하는 올인원 전자책 리더. ![][FREE] [![OSS][OSS Icon]](https://github.com/koodo-reader/koodo-reader)
+* [OnlyText](https://studiojin.dev/ko/onlytext/) - 인코딩 자동 감지와 오른쪽에서 왼쪽으로 읽는 만화를 지원하는 TXT·EPUB·PDF·CBZ 리더. [![][APP]](https://apps.apple.com/app/id6820324553?platform=mac) ![][NAT]
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - EPUB, PDF, 웹 문서를 지원하고 전체 텍스트 보기를 제공하는 오픈 소스 RSVP 속독 리더. [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - 깔끔한 인터페이스와 다양한 읽기 도구를 갖춘 오픈 소스 전자책 리더. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - 시맨틱 검색, AI 채팅, 메모 관리를 지원하는 전자책 리더. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]

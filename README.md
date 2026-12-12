@@ -366,6 +366,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Kindle App](https://www.amazon.com/l/16571048011) - Amazon official reading app of kindle.
 * [Klib](https://klib.me/) - New way to manage highlights for Kindle and iBooks. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?platform=mac)
 * [Koodo Reader](https://www.koodoreader.com/en) - All-in-one eBook reader supporting over 15 formats. ![][FREE] [![OSS][OSS Icon]](https://github.com/koodo-reader/koodo-reader)
+* [OnlyText](https://studiojin.dev/onlytext/) - Reader for TXT, EPUB, PDF and CBZ comics with automatic encoding detection and right-to-left manga support. [![][APP]](https://apps.apple.com/app/id6820324553?platform=mac) ![][NAT]
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - Open-source RSVP speed reader for EPUB, PDF, and web articles with a full-text view. [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - Open-source ebook reader with a clean interface and powerful reading tools. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - AI-powered e-book reader with semantic search, chat, and note management. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
