@@ -1151,6 +1151,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Nylas Mail](https://nylas.com/nylas-mail/) - Extensible desktop mail app built on the modern web.  [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
 * [Polymail](https://polymail.io/) - Simple, beautiful and powerful email client. ![][FREE]
 * [Postbox](https://www.postbox-inc.com) - Powerful, simple and beautiful email client, need to pay for a license.
+* [Premail](https://www.premail.pro/) - AI email-filtering companion for Gmail, Outlook, and iCloud that works alongside your existing email client. ![Freeware][Freeware Icon]
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - Open-source IMAP mail client with instant local full-text search and a command line for scripts and AI agents. [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
 * [Spark](https://sparkmailapp.com/) - Fast email client. For both Mac OS and iOS.![][FREE]
 * [Spool](https://joedesigns.com/spool) - Keyboard-driven email client written in Rust on gpui, the framework Zed is built with. [![][OSS]](https://github.com/wes/spool) ![][FREE]
