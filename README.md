@@ -2008,6 +2008,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [PaletteBrain](https://palettebrain.com) - Access the power of ChatGPT across all your Mac applications with the press of a shortcut.
 * [Pie Menu](https://www.pie-menu.com) – Control your tools with a radial menu customized for your active app.
 * [Perplexity](https://www.perplexity.ai/) - Search and discovery with AI.
+* [Pocket Deck](https://github.com/AlexMC/pocket-deck) - Open-source floating Stream Deck+ panel that runs your Stream Deck plugins when the deck isn't connected. [![][OSS]](https://github.com/AlexMC/pocket-deck) ![][FREE]
 * [Pomodoro Cycle](https://github.com/jet8a/pomodoro-cycle-app) - Pomodoro tracker
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - Use one board to manage all your project information efficiently.[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
 * [Qbserve](https://qotoqot.com/qbserve/) - Automatic time tracking with projects, timesheets, and productivity insights.
