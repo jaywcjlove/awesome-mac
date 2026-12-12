@@ -168,6 +168,7 @@
 * [Cakebrew](http://www.cakebrew.com) - [Homebrew](http://brew.sh) 的客户端软件。摆脱命令方便安装、查看、卸载软件。[![][OSS] ![][FREE]](https://github.com/brunophilipe/Cakebrew/)
 * [Dnote](https://www.getdnote.com/) - 命令行上的笔记本，支持多设备同步和网络界面。 [![][OSS]](https://github.com/dnote/dnote) ![][FREE]
 * [Fish Shell](https://fishshell.com/) - 智能且用户友好的命令行终端。 [![][AL]](https://github.com/fisherman/awesome-fish-shell#readme)
+* [folder-atlas](https://github.com/siftmac/mac-folder-atlas) - 告诉你 Mac 上的某个文件夹能否安全删除、删除后是否会重新生成，以及如何清理。 [![][OSS]](https://github.com/siftmac/mac-folder-atlas) ![][FREE]
 * [Glances](https://github.com/nicolargo/glances) - 在命令行中查看你系统运行状态的工具。[![][OSS] ![][FREE]](https://github.com/nicolargo/glances)
 * [hbkit](https://github.com/YordiLorenzo/hbkit) - 无需 NAS，即可在命令行或 TUI 中读取并恢复群晖 Hyper Backup（.hbk）备份。 [![][OSS]](https://github.com/YordiLorenzo/hbkit) ![][FREE]
 * [job](https://github.com/liujianping/job) - 短命令并发、重复执行工具, 适用于压测. [![][OSS]](https://github.com/liujianping/job) ![][FREE]

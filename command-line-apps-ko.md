@@ -167,6 +167,7 @@
 * [Cakebrew](http://www.cakebrew.com) - [Homebrew](http://brew.sh)를 위한 GUI 클라이언트. 명령어를 사용하지 않고도 소프트웨어 설치, 확인, 제거 가능. [![][OSS] ![][FREE]](https://github.com/brunophilipe/Cakebrew/)
 * [Clipport](https://github.com/arihantsethia/clipport) - Mac 클립보드 텍스트와 스크린샷을 원격 iTerm SSH 세션에 붙여넣습니다. [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [Fish Shell](https://fishshell.com/) - 지능적이고 사용자 친화적인 명령줄 쉘. [![][AL]](https://github.com/fisherman/awesome-fish-shell#readme)
+* [folder-atlas](https://github.com/siftmac/mac-folder-atlas) - Mac 폴더를 삭제해도 안전한지, 다시 생기는지, 어떻게 정리하는지 알려주는 도구. [![][OSS]](https://github.com/siftmac/mac-folder-atlas) ![][FREE]
 * [Glances](https://github.com/nicolargo/glances) - 명령줄에서 시스템 리소스 상태를 확인하는 도구. [![][OSS] ![][FREE]](https://github.com/nicolargo/glances)
 * [hbkit](https://github.com/YordiLorenzo/hbkit) - NAS 없이 Synology Hyper Backup(.hbk) 아카이브를 읽고 복원하는 명령줄 도구(TUI 포함). [![][OSS]](https://github.com/YordiLorenzo/hbkit) ![][FREE]
 * [lysosome](https://github.com/lysosome-dev/cli) - 코딩 에이전트와 개발 도구가 남긴 디스크 공간(병합된 Git worktree, 빌드 산출물, 캐시 등)을 찾아 파일을 휴지통으로 옮겨 확보하는 도구. [![][OSS]](https://github.com/lysosome-dev/cli) ![][FREE]
