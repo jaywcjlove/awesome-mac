@@ -829,6 +829,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
     * [User Flows Plugin](https://abynim.github.io/UserFlows/) -  Generating flow diagrams from Artboards. [![][OSS]](https://github.com/abynim/UserFlows) ![][FREE]
 * [SketchBook](https://www.sketchbook.com/?locale=en-US) - Drawing software for concept design, comic art, and digital sketching. ![][FREE]
 * [Sparkle](https://sparkleapp.com/) - Pro visual web design.
+* [Stopdown](https://stopdown.pro/) - RAW photo editor and library for Mac with client galleries built in.
 * [System Color Picker](https://github.com/sindresorhus/System-Color-Picker) - The macOS color picker as an app with more features. [![][OSS]](https://github.com/sindresorhus/System-Color-Picker) ![][FREE] [![][APP]](https://apps.apple.com/app/id1545870783?platform=mac)
 * [Tayasui Sketches](https://www.tayasui.com/sketches/) - Professional drawing software.
 * [Vectornator: Design Software](https://www.vectornator.io/) - The Most Intuitive and Precise Illustration Software in the Galaxy. [![][APP]](https://apps.apple.com/us/app/vectornator-design-software/id1219074514?platform=mac)
