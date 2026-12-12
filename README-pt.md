@@ -919,6 +919,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - Visualizador e editor de imagens para recortar, redimensionar, anotar e converter entre PNG, JPG, WebP e HEIC. ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - Converta, comprima, redimensione e renomeie imagens em lote para JPEG, PNG, WebP e AVIF prontos para a web, com larguras responsivas e predefinições. Nada é enviado para a internet. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [Preset Brewery](https://www.presetbrewery.com) - Ferramenta para converter predefinições do Lightroom para o Adobe Camera Raw.
+* [Qingluan](https://qingluan.app/) - Gerenciador local-first de ativos criativos de IA para organizar imagens, vídeos, prompts, linhagem de versões, fontes e arquivos de design, com extensão de coleta e servidor MCP local.
 * [qView](https://interversehq.com/qview/) - qView é um visualizador de imagens projetado com foco em minimalismo e usabilidade. [![][OSS] ![][FREE]](https://github.com/jurplel/qView)
 * [Resize Master](https://www.boltnev.com/resizemaster/) - Redimensione e aplique marca d'água em suas imagens em lote, de forma rápida e fácil.  [![][APP]](https://apps.apple.com/app/resize-master/id1025306797?platform=mac)
 * [RightFont](https://rightfontapp.com/) - Visualize, sincronize, instale e gerencie fontes no Mac, Dropbox ou Google Drive.
