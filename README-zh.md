@@ -2021,6 +2021,7 @@ Awesome Mac
 * [Dimsum](https://github.com/nshi/dimsum) - 通过淡化非活动窗口来突出当前焦点窗口的极简菜单栏小工具。 [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
 * [DockFlip](https://geezery.github.io/DockFlip/) - 一个应用集成程序坞窗口列表（含浏览器标签页）、Flip 3D 风格的 ⌘Tab 窗口切换和 Windows 式窗口贴靠。 [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
 * [Dockit](https://dockit-docs.pages.dev/) - 一款可以将任何窗口停靠到屏幕边缘的应用程序。 [![][OSS] ![][FREE]](https://github.com/XiCheng148/Dockit)
+* [Docklane](https://github.com/mertdurukan/docklane) - 开源菜单栏应用，可实时预览所有桌面上每个窗口的缩略图，并提供 ⌘Tab 窗口切换器。 [![][OSS] ![][FREE]](https://github.com/mertdurukan/docklane)
 * [DockLens](https://github.com/firstfu/DockLens-app) - 鼠标停在 Dock 图标上，即可预览该应用所有窗口的实时缩略图，并可切换、关闭或最小化。 [![][OSS] ![][FREE]](https://github.com/firstfu/DockLens-app)
 * [Divvy](http://mizage.com/divvy/) - 凭借其惊人的 Divvy Grid 系统，窗口管理处于最佳状态。
 * [Fenestra](https://github.com/PRMotorWorks/Fenestra) - Windows 11 风格的 macOS 桌面，提供任务栏、开始菜单、贴靠布局、Alt+Tab 和剪贴板历史。 [![][OSS]](https://github.com/PRMotorWorks/Fenestra) ![][FREE] ![][NAT]
