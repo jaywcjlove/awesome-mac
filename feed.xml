@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:42:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:50:12 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Agent Screen</title>
+      <link>https://agentscreen.app</link>
+      <guid isPermaLink="false">05190908601568b7e26eb7deb744c30758e11447:Agent Screen</guid>
+      <pubDate>Sat, 12 Dec 2026 08:50:12 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: Agent Screen
+Description: Menu bar app that gives AI agents dedicated virtual Mac displays, 1-click Takeover, and live Android/iOS phone screens while keeping your mouse free (macOS 15+).
+Website: https://agentscreen.app
+Open Source: https://github.com/Fanzzzd/agent-screen
+Commit: Add Agent Screen (#5715)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/05190908601568b7e26eb7deb744c30758e11447</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: Agent Screen<br/>Description: Menu bar app that gives AI agents dedicated virtual Mac displays, 1-click Takeover, and live Android/iOS phone screens while keeping your mouse free (macOS 15+).<br/>Website: https://agentscreen.app<br/>Open Source: https://github.com/Fanzzzd/agent-screen<br/>Commit: Add Agent Screen (#5715)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/05190908601568b7e26eb7deb744c30758e11447]]></content:encoded>
+    </item>
     <item>
       <title>Ditto</title>
       <link>https://jaydev-27.github.io/claude-desktop-ditto/</link>
@@ -720,20 +735,6 @@ Open Source: https://github.com/Torravia/Torravia
 Commit: Add Torravia to Download Management Tools (#5625)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/281389ddf5cbaacd9f2f44405e6cddb727ce11b8</description>
       <content:encoded><![CDATA[Category: Download Management Tools<br/>App: Torravia<br/>Description: Native, open-source BitTorrent client powered by libtorrent with integrated search, download queues, RSS rules, torrent creation, and optional browser control.<br/>Website: https://torravia.com/<br/>Open Source: https://github.com/Torravia/Torravia<br/>Commit: Add Torravia to Download Management Tools (#5625)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/281389ddf5cbaacd9f2f44405e6cddb727ce11b8]]></content:encoded>
-    </item>
-    <item>
-      <title>Waygate</title>
-      <link>https://github.com/blitzederich/waygate</link>
-      <guid isPermaLink="false">4cb41a901243e5354860a6cb45f8446d0335fd92:Waygate</guid>
-      <pubDate>Tue, 08 Dec 2026 05:18:57 GMT</pubDate>
-      <category>Proxy and VPN Tools</category>
-      <description>Category: Proxy and VPN Tools
-App: Waygate
-Description: Turns a Mac into a LAN gateway that shares its VPN with other devices, with per-device routing and a kill switch.
-Open Source: https://github.com/blitzederich/waygate
-Commit: Add Waygate to Proxy and VPN Tools (#5624)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92</description>
-      <content:encoded><![CDATA[Category: Proxy and VPN Tools<br/>App: Waygate<br/>Description: Turns a Mac into a LAN gateway that shares its VPN with other devices, with per-device routing and a kill switch.<br/>Open Source: https://github.com/blitzederich/waygate<br/>Commit: Add Waygate to Proxy and VPN Tools (#5624)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4cb41a901243e5354860a6cb45f8446d0335fd92]]></content:encoded>
     </item>
   </channel>
 </rss>
