@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - The professional Git client, rendered entirely on the GPU.</a><br/>
+  <a href="https://geetree.app">Built for huge repositories: millions of commits open in a second, instant search, JetBrains-grade diff and merge. Free.</a>
+  <br/><br/>
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -48,6 +56,7 @@
 
 <p style="display: inline_block">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -126,6 +135,7 @@ A curated list of useful command line apps
 ## Media
 
 * [cmus](https://cmus.github.io/) - Small, fast and powerful console music player for Unix-like operating systems. [![][OSS]](https://github.com/cmus) ![][FREE]
+* [murmurs](https://github.com/thoughtpunch/murmurs) - Read-only CLI, zero-dependency Python library, and MCP server for searching and exporting Apple Voice Memos and their built-in on-device transcripts to Markdown, SRT, VTT, and JSON. [![][OSS]](https://github.com/thoughtpunch/murmurs) ![][FREE]
 * [trackmend](https://github.com/Bouliw/trackmend) - Repairs a Music library of local files: clean titles, artwork and album info from Deezer, lyrics from LRCLIB, duplicates removed and full albums split into tracks. [![][OSS]](https://github.com/Bouliw/trackmend) ![][FREE]
 * [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - Download videos from YouTube.com and a few more sites. [![][OSS]](https://github.com/ytdl-org/youtube-dl)
 
@@ -140,6 +150,7 @@ A curated list of useful command line apps
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Fast, DAG-parallel macOS update orchestrator for Homebrew, toolchains, editor extensions, and apps with a Bubble Tea TUI, silent launchd Autopilot, and offline rollback. [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - A command-line tool for processing Markdown files. Download Images, Translate Files, etc. ![][OSS] ![][FREE]
+* [Mercury CLI](https://mercury-cli.ai) - Open-source terminal coding agent for macOS, Linux and Windows with parallel sessions, isolated git worktree crewmates, 80+ model providers, project memory, LSP, and a DAP debugger. [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - Inspect and clean a USB-connected iPhone from your terminal: storage, apps, media, and a live syslog viewer. No jailbreak. [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - Pronounce developer jargon out loud — community dictionary of 1,650+ sourced entries (kubectl, nginx, GIF, JSON) on top of the macOS say command. [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
@@ -173,6 +184,7 @@ A curated list of useful command line apps
 * [htop](https://github.com/hishamhm/htop) - htop is an interactive text-mode process viewer for Unix systems. It aims to be a better 'top'. [![][OSS] ![][FREE]](https://github.com/hishamhm/htop)
 * [job](https://github.com/liujianping/job) - JOB, make your short-term command as a long-term job. [![][OSS]](https://github.com/liujianping/job) ![][FREE]
 * [lnav](http://lnav.org) - A log file navigator. [![][OSS]](https://github.com/tstack/lnav) ![][FREE]
+* [lysosome](https://github.com/lysosome-dev/cli) - Find and reclaim the disk space that coding agents and dev tools leave behind, such as merged Git worktrees, build output and caches, moving files to the Trash. [![][OSS]](https://github.com/lysosome-dev/cli) ![][FREE]
 * [m-cli](https://github.com/rgcr/m-cli) - Swiss Army Knife for macOS. [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - macOS disk cleanup TUI with a preview-first workflow: scan caches and development artifacts, preview results, and move selected items to Trash. [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - The ultimate tool to manage your Mac. Automatize the usage of your OS X system. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
@@ -182,6 +194,7 @@ A curated list of useful command line apps
 * [Miller](https://miller.readthedocs.io/en/latest/) - Like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON. [![][OSS]](https://github.com/johnkerl/miller) ![][FREE]
 * [Mole](https://github.com/tw93/Mole) - Clean, uninstall, analyze, optimize, and monitor your Mac from the terminal. [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [ndm](https://720kb.github.io/ndm/) - Manage [npm](http://npmjs.org/) straight from the couch. [![][OSS]](https://github.com/720kb/ndm) ![][FREE]
+* [nfd2nfc](https://github.com/elgar328/nfd2nfc) - Watches folders and converts NFD filenames to NFC in the background, with a TUI and CLI. [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
 * [nushell](https://github.com/nushell/nushell) - nushell is a modern, GitHub-era shell written in Rust. [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE]
 * [nvm](https://github.com/nvm-sh/nvm) - POSIX-compliant bash script to manage multiple active node.js versions. [![][OSS]](https://github.com/nvm-sh/nvm) ![][FREE]
 * [OpenBoot](https://github.com/openbootdotdev/openboot) - Mac dev environment manager that captures and restores Homebrew packages, casks, dotfiles, shell config, git settings, and macOS preferences. [![][OSS]](https://github.com/openbootdotdev/openboot) ![][FREE]

@@ -3,6 +3,15 @@
   <br>
   <br>
 
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - GPUで描画するプロフェッショナル向けGitクライアント。</a><br/>
+  <a href="https://geetree.app">巨大なリポジトリにも対応。数百万件のコミットを一瞬で開き、瞬時に検索。JetBrains級の差分表示とマージ機能を搭載。無料。</a>
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -49,6 +58,7 @@
 
 <p style="display: inline_block">
   <sup><a href="https://wangchujiang.com/#/app" target="_blank">私のアプリ</a>を使うことも、<a href="https://wangchujiang.com/#/sponsor" target="_blank">支援</a>する方法のひとつです:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -127,6 +137,7 @@ Awesome Command Line Apps
 ## メディア
 
 * [cmus](https://cmus.github.io/) - Unix系オペレーティングシステム向けの小さく、高速で強力なコンソール音楽プレイヤー。 [![][OSS]](https://github.com/cmus) ![][FREE]
+* [murmurs](https://github.com/thoughtpunch/murmurs) - Appleボイスメモとそのオンデバイス文字起こしを検索し、Markdown・SRT・VTT・JSONへ書き出せる読み取り専用CLI・Pythonライブラリ・MCPサーバー。 [![][OSS]](https://github.com/thoughtpunch/murmurs) ![][FREE]
 * [trackmend](https://github.com/Bouliw/trackmend) - ローカルファイルのミュージックライブラリを修復：タイトルの整理、Deezerからのアートワークとアルバム情報、LRCLIBからの歌詞、重複の削除、アルバムの曲ごとの分割。 [![][OSS]](https://github.com/Bouliw/trackmend) ![][FREE]
 * [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - YouTube.comおよびその他のサイトから動画をダウンロード。 [![][OSS]](https://github.com/ytdl-org/youtube-dl)
 
@@ -141,6 +152,7 @@ Awesome Command Line Apps
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON Schemaを扱うためのCLI。フォーマット、リンティング、テスト、バンドリングなど、ローカル開発からCI/CDパイプラインまでカバー。 [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Homebrew、開発ツールチェーン、エディタ拡張機能、macOSアプリを高速に並列更新するDAGオーケストレーター。Bubble Tea TUI、静かなlaunchdオートパイロット、オフラインロールバックに対応。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - Markdownファイルを処理するためのコマンドラインツール。画像のダウンロード、ファイルの翻訳など。 ![][OSS] ![][FREE]
+* [Mercury CLI](https://mercury-cli.ai) - macOS、Linux、Windows向けのオープンソースのターミナルAIコーディングエージェント。並列セッション、分離されたgit worktreeのサブエージェント、80以上のモデルプロバイダー、セッションをまたぐプロジェクトメモリ、LSP、DAPデバッガーを備える。 [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - ターミナルからUSB接続したiPhoneを検査・整理。ストレージ、アプリ、メディア、ライブsyslogビューア。脱獄不要。 [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - 開発者用語の正しい発音を読み上げるコミュニティ発音辞典。出典付きの1650以上のエントリ（kubectl、nginx、GIF、JSON）を収録し、macOSのsayコマンドを利用。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - 強力なアプリブラウジングとファイル表示機能を備えたiOSシミュレーター管理用ターミナルUI。 [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
@@ -174,6 +186,7 @@ Awesome Command Line Apps
 * [htop](https://github.com/hishamhm/htop) - Unixシステム向けのインタラクティブなテキストモードプロセスビューアー。より良い'top'を目指す。 [![][OSS] ![][FREE]](https://github.com/hishamhm/htop)
 * [job](https://github.com/liujianping/job) - 短期的なコマンドを長期的なジョブに変換。 [![][OSS]](https://github.com/liujianping/job) ![][FREE]
 * [lnav](http://lnav.org) - ログファイルナビゲーター。 [![][OSS]](https://github.com/tstack/lnav) ![][FREE]
+* [lysosome](https://github.com/lysosome-dev/cli) - コーディングエージェントや開発ツールが残したディスク領域（マージ済みの Git worktree、ビルド成果物、キャッシュなど）を見つけ、ファイルをゴミ箱に移動して解放するツール。 [![][OSS]](https://github.com/lysosome-dev/cli) ![][FREE]
 * [m-cli](https://github.com/rgcr/m-cli) - macOS用のスイスアーミーナイフ。 [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - プレビューファーストのワークフローを持つmacOSディスククリーンアップTUI：キャッシュと開発アーティファクトをスキャンし、結果をプレビューし、選択したアイテムをゴミ箱に移動。 [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - Macを管理する究極のツール。OS Xシステムの使用を自動化。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
@@ -183,6 +196,7 @@ Awesome Command Line Apps
 * [Miller](https://miller.readthedocs.io/en/latest/) - CSV、TSV、表形式JSONなどの名前付きインデックスデータに対するawk、sed、cut、join、sortのようなツール。 [![][OSS]](https://github.com/johnkerl/miller) ![][FREE]
 * [Mole](https://github.com/tw93/Mole) - ターミナルから Mac をクリーンアップ・アンインストール・分析・最適化・監視するツール。 [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [ndm](https://720kb.github.io/ndm/) - ソファから直接[npm](http://npmjs.org/)を管理。 [![][OSS]](https://github.com/720kb/ndm) ![][FREE]
+* [nfd2nfc](https://github.com/elgar328/nfd2nfc) - 指定したフォルダを監視し、NFDファイル名（分離した濁点など）をバックグラウンドでNFCに変換するツール（TUI・CLI対応）。 [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
 * [nushell](https://github.com/nushell/nushell) - Rustで書かれたモダンなGitHub時代のシェル。 [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE]
 * [nvm](https://github.com/nvm-sh/nvm) - 複数のアクティブなnode.jsバージョンを管理するPOSIX準拠のbashスクリプト。 [![][OSS]](https://github.com/nvm-sh/nvm) ![][FREE]
 * [OpenBoot](https://github.com/openbootdotdev/openboot) - Homebrewパッケージ、Cask、dotfiles、シェル設定、git設定、macOS環境設定をキャプチャ・復元するMac開発環境マネージャー。 [![][OSS]](https://github.com/openbootdotdev/openboot) ![][FREE]
