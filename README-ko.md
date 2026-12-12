@@ -991,6 +991,7 @@ Awesome Mac
 * [LocalSend](https://localsend.org/) - AirDrop의 오픈 소스 크로스 플랫폼 대안. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - 호환되는 Android 기기와 양방향 Google Quick Share 전송을 지원하는 독립 macOS 메뉴 막대 앱으로, USB MTP, Finder 공유, QR 도구와 실험적인 Windows 연동도 제공합니다. ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - macOS용 비공식 Google Quick Share 앱. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
+* [Sidekick](https://sidekickapp.in/) - 로컬 Wi-Fi로 Android 휴대폰과 Mac을 연결해 파일 전송, 화면 미러링, 클립보드 공유를 지원합니다. [![][OSS]](https://github.com/chetanpujari5105/sidekick) ![][FREE]
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - Mac과 Android 기기 사이에서 파일을 탐색하고 전송하는 오픈 소스 MTP 관리 도구입니다. [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]
 * [Transmit](https://panic.com/transmit/) - 세계 최고의 Mac용 파일 전송 앱.
 
