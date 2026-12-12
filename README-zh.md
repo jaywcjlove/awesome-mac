@@ -1002,6 +1002,7 @@ Awesome Mac
 * [Kodi](https://kodi.tv/) - 用于视频、音乐、图片等内容的开源媒体中心。[![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - 轻量级菜单栏应用级音量混音器与通用媒体键（F7/F8/F9）控制器，支持浏览器网页与桌面播放器。 [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
 * [LMMS](https://lmms.io) - 用于音乐制作的开源数字音频工作站。[![][OSS]](https://github.com/lmms/lmms) ![][FREE]
+* [Loopea](https://useloopea.com) - 免费的无版权费采样浏览器，支持 BPM 与调性预览，并可直接拖入 DAW。 ![][FREE]
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - 支持逐词发光效果的同步歌词播放器。 [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台工具，使用ffmpeg进行快速无损的视频和音频修剪。 [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
 * [LyricsX](https://github.com/ddddxxx/LyricsX) - 一款功能完备的歌词工具。 [![][OSS]](https://github.com/ddddxxx/LyricsX) ![][FREE]
