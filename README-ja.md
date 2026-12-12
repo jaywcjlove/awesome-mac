@@ -1219,6 +1219,7 @@ Awesome Mac
 * [MacYTDL](https://github.com/section83/MacYTDL) - youtube-dlビデオダウンローダーのmacOS GUIフロントエンド。 [![][OSS]](https://github.com/section83/MacYTDL) ![][FREE]
 * [Marker Data](https://github.com/TheAcharya/MarkerData) - Final Cut Pro向けに作られた先進的なマーカー抽出アプリケーション。 [![][OSS] ![][FREE]](https://github.com/TheAcharya/MarkerData)
 * [Metadatics](http://markvapps.com/metadatics) - 高度なオーディオメタデータエディター。 [![][APP]](https://apps.apple.com/us/app/metadatics/id554883654?platform=mac)
+* [MicKeeper](https://github.com/fratayaydn/mickeeper) - AirPodsやiPhoneにマイクを奪われるのを防ぎ、入力レベルの固定も可能。 [![][OSS]](https://github.com/fratayaydn/mickeeper) ![][FREE] ![][NAT]
 * [Mp3tag](https://mp3tag.app/) - オーディオファイルのメタデータを編集するための強力で使いやすいツール。 [![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](http://mixxx.org/) - 最も高度な無料DJソフトウェア。 [![][OSS] ![][FREE]](https://github.com/mixxxdj/mixxx)
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - 映画や動画を検索し、視聴やオフライン保存ができるツール。 [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
