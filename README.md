@@ -1095,6 +1095,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Yardlet](https://yardlet.app) - Open-source app for running Codex, Claude Code and other coding agent CLIs side by side in one window, using each agent's own sign-in and session history. [![][OSS]](https://github.com/zzunkie/yardlet) ![][FREE] ![][NAT]
 * [YUI](https://github.com/yw0nam/YUI) - Desktop app where a VRM character lives on your screen as the body of the AI agent you already run (OpenClaw, Hermes Agent, or any OpenAI-compatible model), talking with her own voice. ![][FREE]
 * [KuroCat](https://kurocat.org/en/) - Open-source 3D/2D transparent desktop typing cat and AI coding companion built with Rust and Tauri v2, featuring OS-level password privacy guard, OBS alpha overlay, and a built-in MCP server. [![][OSS]](https://github.com/qianyiai/KuroCat) ![][FREE]
+* [Tarn](https://www.tarndesk.com) - Open-source private AI that runs open models on your Mac, offline and with no account: circle anything on screen to ask or reply, write in any text box, dictate clean text, and name and sort files. [![][OSS]](https://github.com/Rishab87/tarn) ![][FREE] ![][NAT]
 
 
 ## Communication
