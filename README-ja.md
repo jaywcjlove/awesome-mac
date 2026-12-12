@@ -1584,6 +1584,7 @@ Awesome Mac
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - 検索、ピン留め、⌘⇧V での復元に対応した無料のクリップボード履歴ツール。テキスト、リンク、画像、ファイルをローカルに保存。 [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]
 * [ClipHistory](https://github.com/weiykong/ClipHistory) - ホットキー即時表示、検索、ピン留め、テキスト/画像履歴に対応した軽量なネイティブクリップボードマネージャー。 [![][OSS]](https://github.com/weiykong/ClipHistory) ![][FREE]
 * [Clipivo](https://clipivo.jishnumahanta.in) - クリップボード履歴を検索しやすく整理し、プライベートに保つローカルファーストのネイティブクリップボードマネージャー。 ![][FREE] ![][NAT]
+* [Clipory](https://clipory.app/ja) - 種類ごとのプレビュー、画像内の文字検索、スニペットを備えたキーボード重視のクリップボード履歴。 ![][NAT]
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - 入力しながら絞り込み、1キーで貼り付けできるキーボード重視のクリップボード履歴ポップアップ。 [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
 * [Clipstack](https://chiranjeebhub.github.io/clipstack-site/) - 検索、種類別フィルター、ピン留め、オプションの iCloud 同期に対応したネイティブのクリップボード履歴アプリ。 [![][OSS]](https://github.com/chiranjeebhub/ClipStack) ![][FREE] ![][NAT]
 * [ClipTools](https://macmost.com/cliptools) - コピー、ペースト、テキスト整形を手早くこなせるクリップボードツール集。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/cliptools/id1619348240?platform=mac)
