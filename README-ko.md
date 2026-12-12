@@ -1633,6 +1633,7 @@ Awesome Mac
 * [Trace](https://github.com/lxyeternal/Trace) - 앱, 창, 파일, 웹 페이지를 자동으로 기록하는 시간 추적기로, 모든 데이터는 Mac에만 저장됩니다. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [TripleClick](https://github.com/wilu222/tripleclick) - 트랙패드 세 손가락 클릭을 가운데 클릭으로 바꿔 주고 가운데 버튼 드래그도 지원하는 오픈 소스 메뉴 바 도구. [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
 * [Desktop Control](https://desktopctl.com/) - 화면, 마우스, 키보드로 모든 앱을 제어할 수 있는 AI 에이전트용 로컬 CLI 도구. [![][OSS]](https://github.com/yaroshevych/desktopctl) ![][FREE]
+* [DeskWeb](https://github.com/FernandoWahl/deskweb) - 어떤 웹 페이지든 데스크톱 배경화면으로 사용하고, 디스플레이마다 URL을 지정하며, Vue로 작성한 라이브 위젯을 올릴 수 있습니다. ![][FREE]
 * [DevUtils.app](https://devutils.com/) - 자주 쓰는 데이터 포맷 변환과 디버깅을 모아둔 개발자 도구 상자. ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
 * [DIYPets](https://github.com/smresponsibilities/diypets) - 크로스 플랫폼 Rust 데스크톱 마스코트 엔진으로, 멀티 펫 무리와 스프라이트 스튜디오를 갖추고, 코딩 에이전트가 반응, 말풍선, 장난감을 트리거할 수 있는 내장 MCP 서버를 제공합니다. [![][OSS]](https://github.com/smresponsibilities/diypets) ![][FREE] ![][NAT]
 * [Driftwall](https://driftwall.kamaldhital.com) - 어떤 동영상 파일이든 데스크톱 아이콘 뒤에서 반복 재생되는 라이브 배경화면으로 사용하세요. 모든 디스플레이를 지원합니다. [![][OSS]](https://github.com/dhitalkamal/driftwall) ![][FREE]
