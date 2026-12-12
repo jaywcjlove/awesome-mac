@@ -1294,6 +1294,7 @@ Awesome Mac
 * [ClipTools](https://macmost.com/cliptools) - 복사, 붙여넣기, 텍스트 정리를 빠르게 처리하는 클립보드 유틸리티 모음. ![][FREE] [![][APP]](https://apps.apple.com/us/app/cliptools/id1619348240?platform=mac)
 * [Clipy](https://clipy-app.com/) - macOS용 클립보드 확장 프로그램. [![][OSS]](https://github.com/Clipy/Clipy) ![][FREE]
 * [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - macOS, Windows, Android 간 암호화된 LAN 동기화, 파일 전송, Android 알림 미러링, 스크린샷 및 OCR을 지원하는 로컬 우선 클립보드 관리자. [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
+* [Clivra](https://clivra.app) - 스크린샷, Mac에서 실행되는 OCR, 컬렉션, 빠른 붙여넣기를 지원하는 시각적 클립보드 기록. ![][NAT]
 * [CoPanda](https://www.copanda.app/) - 검색 가능한 로컬 기록을 제공하며 계정과 원격 측정이 없는 오픈 소스 클립보드 관리자. [![][OSS]](https://github.com/rgdevment/CopyPaste) ![][FREE]
 * [Copia](https://geragaraza.com/apps/copia/) - 복사한 모든 항목을 보관하고 여러 항목을 한 번에 또는 하나씩 붙여넣는 클립보드 관리자. [![][OSS]](https://github.com/geragarazagh/copia) ![][FREE] ![][NAT]
 * [Kurenai](https://lorder19.github.io/kurenai/) - 검색 가능한 클립보드 기록, 저장된 스니펫 목록, 복사한 항목을 ⌘V로 하나씩 붙여넣는 붙여넣기 대기열. 비밀번호는 저장하지 않으며 기록은 디스크에 암호화됩니다. [![][OSS]](https://github.com/Lorder19/kurenai) ![][FREE] ![][NAT]
