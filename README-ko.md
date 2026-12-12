@@ -1034,6 +1034,7 @@ Awesome Mac
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - Xtream Codes와 M3U를 지원하는 네이티브 IPTV 플레이어. 빠른 검색, mpv 재생, 화면 속 화면, 다운로드를 지원합니다. [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
 * [Kodi](https://kodi.tv/) - 비디오, 음악, 사진 등을 다루는 오픈 소스 미디어 센터. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - 앱별 볼륨 믹서와 웹 브라우저 및 데스크톱 플레이어용 범용 미디어 키(F7/F8/F9) 컨트롤러를 제공하는 경량 메뉴 막대 앱. [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
+* [Listenjar](https://listenjar.com/) - YouTube 동영상도 재생할 수 있는 팟캐스트 앱으로, 챕터, 대본, 취침 타이머를 지원합니다. [![][OSS]](https://github.com/listenjar/app) ![][FREE]
 * [LMMS](https://lmms.io) - 음악 제작을 위한 오픈 소스 디지털 오디오 워크스테이션. [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
 * [GarageBand](https://www.apple.com/mac/garageband/) - 녹음과 음악 제작을 위한 디지털 오디오 워크스테이션. ![][FREE] [![][APP]](https://apps.apple.com/cn/app/garageband/id682658836?l=zh&ls=1&platform=mac)
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - EQ, AutoEQ, 컨볼버, 크로스피드, ViPER-DDC 등 JamesDSP 오디오 효과를 시스템 전체 오디오에 적용하는 메뉴 막대 앱. [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]

@@ -1136,6 +1136,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - O Sistema de Mídia de Software Livre. [![][OSS]](https://jellyfin.org) ![][FREE]
 * [Kaset](https://github.com/sozercan/kaset) - Cliente nativo do YouTube Music para macOS. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [Kodi](https://kodi.tv/) - Central de mídia de código aberto para vídeos, músicas, imagens e muito mais. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
+* [Listenjar](https://listenjar.com/) - Aplicativo de podcasts que também reproduz vídeos do YouTube, com capítulos, transcrições e temporizador de sono. [![][OSS]](https://github.com/listenjar/app) ![][FREE]
 * [LMMS](https://lmms.io) - Estação de trabalho de áudio digital de código aberto para produção musical. [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - Ferramenta multiplataforma para cortar vídeo e áudio de forma rápida e sem perda, usando ffmpeg. [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - Player de letras sincronizadas com efeitos de brilho palavra por palavra. [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
