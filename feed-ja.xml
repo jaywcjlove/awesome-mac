@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:36:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:27:00 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AgentEd</title>
+      <link>https://agentedapp.com/</link>
+      <guid isPermaLink="false">f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4:AgentEd</guid>
+      <pubDate>Sat, 12 Dec 2026 07:27:00 GMT</pubDate>
+      <category>読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: 読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: AgentEd
+Description: YAMLフロントマターの編集とリアルタイムのトークン数見積もりに対応した、オープンソースのビジュアルMarkdownエディタ（Apple Silicon向け）。
+Website: https://agentedapp.com/
+Commit: Adds AgentEd to the Markdown Tools section (#4742)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: AgentEd<br/>Description: YAMLフロントマターの編集とリアルタイムのトークン数見積もりに対応した、オープンソースのビジュアルMarkdownエディタ（Apple Silicon向け）。<br/>Website: https://agentedapp.com/<br/>Commit: Adds AgentEd to the Markdown Tools section (#4742)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4]]></content:encoded>
+    </item>
     <item>
       <title>OrcaQ</title>
       <link>https://orca-q.com</link>
@@ -722,20 +736,6 @@ Open Source: https://github.com/Virtualriotc/Vanish-cam
 Commit: Add VanishCam (#5579)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15</description>
       <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: VanishCam<br/>Description: Zoom、Teams、Google Meet でピース・合掌・手を振るジェスチャーにより 3D の煙となって消えるオフライン仮想カメラツール。<br/>Open Source: https://github.com/Virtualriotc/Vanish-cam<br/>Commit: Add VanishCam (#5579)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15]]></content:encoded>
-    </item>
-    <item>
-      <title>Openpals</title>
-      <link>https://github.com/borjasolerme/Openpals</link>
-      <guid isPermaLink="false">268efa690c89025e91626a19b8fbeb622380e545:Openpals</guid>
-      <pubDate>Mon, 07 Dec 2026 13:42:47 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Openpals
-Description: ボットごとに記憶・スキル・自動化・連携アプリを持ち、手持ちの Claude Code や Codex のプランで動く、連絡先がすべて AI ボットのセルフホスト型オープンソースチャットアプリ。
-Open Source: https://github.com/borjasolerme/Openpals
-Commit: Add Openpals to AI Tools (#5578)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Openpals<br/>Description: ボットごとに記憶・スキル・自動化・連携アプリを持ち、手持ちの Claude Code や Codex のプランで動く、連絡先がすべて AI ボットのセルフホスト型オープンソースチャットアプリ。<br/>Open Source: https://github.com/borjasolerme/Openpals<br/>Commit: Add Openpals to AI Tools (#5578)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545]]></content:encoded>
     </item>
   </channel>
 </rss>
