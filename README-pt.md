@@ -501,6 +501,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [JsonStudio](https://jsonstudio.js.org/) - Espaço de trabalho JSON local-first para formatar, editar, comparar, converter, validar e extrair JSON de logs. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - Compare textos, imagens e pastas.
 * [Koala](https://koala-app.com) - Aplicativo com interface gráfica para compilar Less, Sass, Compass e CoffeeScript. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
+* [Lancetta](https://lancetta.app) - App de barra de menus que lê suas cotas do Codex e do Claude Code e diz quando seguir em frente, desacelerar ou trocar de agente. ![][FREE] ![][NAT]
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - Analise, revise e edite traduções de aplicativos.
 * [LINQPad](https://www.linqpad.net/) - .NET scratchpad para executar código, consultas e explorar bancos de dados. ![][FREE]
 * [Loupe](https://github.com/britchie4/Loupe) - Inspetor de acessibilidade que gera saída pronta para agentes de IA. [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
