@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:05:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:45:31 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Qeepl</title>
+      <link>https://github.com/halinskiy/qeepl</link>
+      <guid isPermaLink="false">f50710bd8d1cc31db175bda9924141eb53cb2dd3:Qeepl</guid>
+      <pubDate>Sat, 12 Dec 2026 03:45:31 GMT</pubDate>
+      <category>Terminal Apps</category>
+      <description>Category: Terminal Apps
+App: Qeepl
+Description: Infinite canvas for terminals and coding agents (Claude Code, Codex), with notes as their task boards and terminals that survive restarts.
+Open Source: https://github.com/halinskiy/qeepl
+Commit: Add Qeepl to Terminal Apps (#5814)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f50710bd8d1cc31db175bda9924141eb53cb2dd3</description>
+      <content:encoded><![CDATA[Category: Terminal Apps<br/>App: Qeepl<br/>Description: Infinite canvas for terminals and coding agents (Claude Code, Codex), with notes as their task boards and terminals that survive restarts.<br/>Open Source: https://github.com/halinskiy/qeepl<br/>Commit: Add Qeepl to Terminal Apps (#5814)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f50710bd8d1cc31db175bda9924141eb53cb2dd3]]></content:encoded>
+    </item>
     <item>
       <title>Textida</title>
       <link>https://github.com/nks-hub/textida</link>
@@ -721,20 +735,6 @@ Open Source: https://github.com/Virtualriotc/Vanish-cam
 Commit: Add VanishCam (#5579)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15</description>
       <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: VanishCam<br/>Description: Offline virtual camera that replaces you with a 3D volumetric smoke cloud in Zoom, Teams, or Google Meet on a peace sign, namaste, or wave gesture.<br/>Open Source: https://github.com/Virtualriotc/Vanish-cam<br/>Commit: Add VanishCam (#5579)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15]]></content:encoded>
-    </item>
-    <item>
-      <title>Openpals</title>
-      <link>https://github.com/borjasolerme/Openpals</link>
-      <guid isPermaLink="false">268efa690c89025e91626a19b8fbeb622380e545:Openpals</guid>
-      <pubDate>Mon, 07 Dec 2026 13:42:47 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Openpals
-Description: Open-source, self-hosted chat app where every contact is an AI bot with its own memory, skills, automations and connected apps, running on the Claude Code or Codex plan you already have.
-Open Source: https://github.com/borjasolerme/Openpals
-Commit: Add Openpals to AI Tools (#5578)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Openpals<br/>Description: Open-source, self-hosted chat app where every contact is an AI bot with its own memory, skills, automations and connected apps, running on the Claude Code or Codex plan you already have.<br/>Open Source: https://github.com/borjasolerme/Openpals<br/>Commit: Add Openpals to AI Tools (#5578)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/268efa690c89025e91626a19b8fbeb622380e545]]></content:encoded>
     </item>
   </channel>
 </rss>
