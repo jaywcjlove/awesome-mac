@@ -1581,6 +1581,7 @@ Awesome Mac
 * [Clickless](https://github.com/smresponsibilities/clickless) - 화면의 대상 격자와 Vim 스타일 이동으로 키보드에서 마우스 포인터를 제어하는 도구(macOS 지원은 실험 단계). [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
 * [CurrentKey](https://currentkey.com) - Spaces에 사용자 지정 이름과 아이콘을 붙이고 앱 사용 시간을 추적하는 도구. [![][APP]](https://apps.apple.com/us/app/currentkey/id1456226992?mt=12)
 * [Ferrocast](https://ferrocast.app) - Rust로 만든 빠른 키보드 런처. 클립보드 기록, 스니펫, 창 관리, 275가지 로컬 파일 변환을 제공합니다. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
+* [Zapthen](https://zapthen.com) - 마우스 오른쪽 버튼을 길게 눌러 런처 패널을 여는 메뉴 막대 도구. 텍스트 선택 액션 바, 클립보드 기록, 메모를 제공하며 데이터는 로컬에 저장됩니다. [![Open-Source Software][OSS Icon]](https://github.com/depthsky2016/zapthen) ![Freeware][Freeware Icon]
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - 메뉴 막대에서 기능 키를 빠르게 호출하는 도구. [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - 앱, 링크, 파일을 프로젝트별로 정리하는 작업 공간 도구. [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Touch Bar에 촉각 피드백을 추가하는 도구. [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
