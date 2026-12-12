@@ -941,6 +941,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Lap](https://github.com/julyx10/lap) - Local photo manager for browsing and organizing personal media libraries offline. [![][OSS]](https://github.com/julyx10/lap) ![][FREE]
 * [Couleurs](https://couleursapp.com) - Simple app for grabbing and tweaking the colors you see on your screen. ![][FREE]
 * [CompressO](https://github.com/codeforreal1/compressO) - Open-source tool for compressing videos and images to smaller sizes. [![][OSS]](https://github.com/codeforreal1/compressO) ![][FREE]
+* [Culla](https://getculla.com/) - Photo culling app that works right on memory cards, with on-device AI that flags blurry shots and near-duplicates, and XMP ratings that Lightroom reads. [![][APP]](https://apps.apple.com/app/id6818320656?platform=mac)
 * [Diffusion Bee](https://diffusionbee.com/) - The easiest way to generate AI art on your computer with Stable Diffusion. [![][OSS]](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/) ![][FREE]
 * [Eagle App](https://en.eagle.cool/) - Asset manager for images, videos, audio, fonts, and design files.
 * [ExifCleaner](https://exifcleaner.com) - Remove exif metadata from images and videos with drag and drop. [![][OSS] ![][FREE]](https://github.com/szTheory/exifcleaner)
