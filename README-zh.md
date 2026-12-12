@@ -815,6 +815,7 @@ Awesome Mac
 * [RecurseChat](https://recurse.chat) - 支持自定义工作流的本地优先 AI 聊天应用。
 * [Relay](https://github.com/ahmetcankacar54/relay) - 在多个账号之间切换 Claude 应用，在所有账号上保留 Claude Code 历史，并查看每个账号的 5 小时和每周限额。 [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
 * [Rota](https://github.com/psardana/rota) - 开源的守门工具，带菜单栏应用，告诉 Claude Code、Codex 等编程智能体何时可以使用 Mac 的 CPU、内存和 GPU，并让它们的任务避开你预留的时间。 [![][OSS]](https://github.com/psardana/rota) ![][FREE] ![][NAT]
+* [Rota（任务调度器）](https://wiltodelta.com/projects/rota/) - 开源菜单栏应用，可在 Claude Code、Codex、Grok Build、Antigravity 或 Shell 上定时运行例行任务，并在统一收件箱中查看结果和继续对话。 [![][OSS]](https://github.com/wiltodelta/rota) ![][FREE] ![][NAT]
 * [MiniClaw](https://miniclaw.bot) - 具备记忆和自动化能力的本地优先个人 AI 代理。 ![][FREE]
 * [Miolo](https://miolo.migsilva.dev) - 开源个人 AI 智能体应用，每个机器人负责你工作的一部分，行动前先征求你的同意，并把学到的内容存入同一份记忆。 [![][OSS]](https://github.com/migsilva89/miolo) ![][FREE]
 * [MLX Stack](https://github.com/mukhanov/mlx-stack) - 原生菜单栏应用：按内存预算加载 MLX 与 llama.cpp 模型，为编程智能体提供本机 OpenAI/Anthropic 兼容 API、配置备份与恢复及实时监控。 [![][OSS]](https://github.com/mukhanov/mlx-stack) ![][FREE] ![][NAT]
