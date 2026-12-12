@@ -1127,6 +1127,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [HandBrake](https://handbrake.fr/) - Transcodificador de vídeo para converter mídia em formatos modernos. [![][OSS]](https://github.com/HandBrake/HandBrake) ![][FREE]
 * [Hertzwise](https://zeetabit.github.io/Hertzwise/) - App na barra de menus que ajusta a taxa de amostragem do DAC para cada faixa do Apple Music ou Tidal, para que as faixas sem perdas toquem em bit-perfect, com EQ de fones por dispositivo usando AutoEq. [![][OSS]](https://github.com/zeetabit/Hertzwise) ![][FREE]
 * [Hongguo Drama](https://github.com/jackotom/hongguo-drama) - Player e downloader não oficial de dramas curtos chineses da Hongguo, Xifan e Hema, para Macs com Apple Silicon e Intel. [![][OSS]](https://github.com/jackotom/hongguo-drama) ![][FREE]
+* [How to Convert](https://howtoconvert.co) - Converte quase qualquer arquivo de vídeo, áudio, imagem ou documento para outro formato localmente, por arrastar e soltar ou pelo menu de contexto.
 * [Hydrogen](https://hydrogen-music.org/) - Bateria programável baseada em padrões, profissional mas simples e intuitiva, para GNU/Linux. [![][OSS]](https://github.com/hydrogen-music/hydrogen)
 * [ffWorks](https://www.ffworks.net/) - Ferramenta de mídia completa para macOS. Tornando a codificação de vídeo de alta qualidade acessível a todos.
 * [IINA](https://iina.io/) - O player de vídeo moderno para macOS. Baseado no mpv, o poderoso projeto de player de mídia. [![][OSS]](https://github.com/iina/iina) ![][FREE]
