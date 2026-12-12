@@ -827,6 +827,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas de Captura de Tela
 
+* [AhaShot](https://ahashot.app/) - Ferramenta de captura de tela com anotação, captura com rolagem, OCR no próprio dispositivo, sugestão de desfoque para dados sensíveis e busca pelo texto dentro das capturas. ![][NAT]
 * [capcap](https://capcap.skyrin.fun) - Ferramenta nativa de captura de tela na barra de menu, com captura ao pressionar Command duas vezes, anotação, captura com rolagem, embelezamento, fixação e envio de imagens para hospedagem. [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Descubra uma forma superior de capturar a tela do seu Mac.
 * [CloudApp](https://www.getcloudapp.com/) - Trabalhe na velocidade do olhar. ![][FREE]
