@@ -1477,6 +1477,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Real-time on-screen translation of any system audio (YouTube, podcasts, meetings) using OpenAI or Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - Linguistic search engine that helps you to write better in English.
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Translate in Safari and any app on macOS between 103 languages.
+* [Meeting Translator](https://meetingtranslator.app) - Live captions of Zoom, Teams, Google Meet and other meeting apps in your language, with notes when the meeting ends. ![][NAT]
 * [MoePeek](https://github.com/cosZone/MoePeek) - Translation tool with text selection, OCR, clipboard, and manual input support. [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - Fast AI translation with explanations.
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - Translation app and browser extension powered by AI models. [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
