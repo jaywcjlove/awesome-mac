@@ -1072,6 +1072,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [LingShu](https://royzhao1991.github.io/LingShu/) - Open-source, model-agnostic macOS agent for verified code, documents, slides, and computer actions. [![][OSS]](https://github.com/RoyZhao1991/LingShu) ![][FREE]
 * [LokalBot](https://www.lokalbot.com/) - On-device meeting notes, dictation, inline autocomplete, and searchable work memory for macOS. [![][OSS]](https://github.com/stevyhacker/lokalbot) ![][FREE]
 * [Loadout](https://loadout.migsilva.dev) - See and manage what coding assistants load — Claude Code skills, subagents, slash commands, plugins, and MCP servers, with real usage counts. [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
+* [LUCI](https://luci.memories.ai) - Local-first desktop screen memory and bot-free meeting note-taker for Apple Silicon Macs with native Ollama, Foundry Local, and LM Studio support plus memory integrations for Claude Code, Cursor, Codex, and ACP agents.
 * [Lumilo](https://github.com/kotuke/lumilo) - Open-source menu bar app that runs Splash or llama.cpp servers, shows memory and token speed, and downloads models from Hugging Face. [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
 * [Maestro](https://runmaestro.ai) - Multi-agent AI coding tool with spec-driven workflows. [![][OSS]](https://github.com/pedramamini/Maestro)
 * [MiniClaw](https://miniclaw.bot) - Local-first personal AI agent with memory and automation tools. ![][FREE]
