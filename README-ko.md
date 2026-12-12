@@ -1060,6 +1060,7 @@ Awesome Mac
 * [PitchTap](https://github.com/gkudva96/pitchtap) - 템포를 바꾸지 않고 모든 앱 오디오의 키를 실시간으로 바꾸는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
 * [Plays](https://github.com/velocityzen/Plays) - 여러 파일을 각자의 블록에 나란히 놓고 동시에 재생하는 오픈 소스 비디오·오디오 플레이어. [![][OSS]](https://github.com/velocityzen/Plays) ![][FREE]
 * [Popcorn Time](https://popcorn-time.site/) - 토렌트 영화를 찾아보고 감상할 수 있는 스트리밍 도구. [![][OSS]](https://github.com/popcorn-official/popcorn-desktop) ![][FREE]
+* [Praat](https://www.fon.hum.uva.nl/praat/) - 스펙트로그램, 피치 곡선, 포먼트 측정으로 녹음된 음성을 분석하는 도구. [![][OSS]](https://github.com/praat/praat.github.io) ![][FREE]
 * [Radif](https://www.yuvrajangadsingh.com/radif) - Tauri로 만든 비공식 오픈 소스 YouTube Music 클라이언트로, 동기화된 가사와 비디오 모드를 지원하며 YouTube Music Premium이 필요합니다. [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) - 무대 조명, 레이저, MilkDrop 프리셋으로 Mac에서 재생 중인 음악의 비트에 맞춰 움직이는 페스티벌 라이트 쇼. [![][OSS]](https://github.com/jedbrnth-eng/rave-live) ![][FREE]
 * [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) - 토킹헤드 촬영 폴더를 Final Cut Pro 러프 컷으로 만들어 주는 앱으로, Whisper 전사는 기기에서 실행되고 컷은 로컬 또는 클라우드 AI 모델이 고릅니다. [![][OSS]](https://github.com/Bouliw/fcpxml-roughcut) ![][FREE]
