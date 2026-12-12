@@ -248,6 +248,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [OnlyOffice](https://www.onlyoffice.com/) - Suíte de escritório com editores de documentos, planilhas e apresentações. [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages](https://apps.apple.com/app/pages/id361309726?platform=mac) - Documentos que se destacam. ![][FREE] [![][APP]](https://apps.apple.com/app/pages/id361309726?platform=mac)
 * [SoftMaker Office](https://www.softmaker.com/en/softmaker-office) - Uma suíte de escritório completa que busca total compatibilidade com documentos do Microsoft Office.
+* [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - Mesa de controle para PowerPoint e PDF em eventos ao vivo: slides em tela cheia no projetor e Modo de Apresentador na tela do palestrante. [![][OSS]](https://github.com/srdjankotarlic/stagedeck) ![][FREE]
 * [WPS](https://www.wps.com/mac) - É uma suíte de software de escritório multiplataforma. ![][FREE]
 
 ### Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)

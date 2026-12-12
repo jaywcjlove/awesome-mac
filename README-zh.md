@@ -1122,6 +1122,7 @@ Awesome Mac
 * [Numbers 表格](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac) - 创建令人印象深刻的电子表格。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac)
 * [OnlyOffice](https://www.onlyoffice.com/) - 集成文档、表格和演示编辑器的办公套件。 [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages 文稿](https://apps.apple.com/cn/app/pages/id361309726?platform=mac) - 引人注目的文稿。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/pages/id361309726?platform=mac)
+* [StageDeck](https://srdjankotarlic.github.io/stagedeck/) - 面向现场活动的 PowerPoint 和 PDF 放映控制台：投影仪全屏显示幻灯片，演讲者显示器显示演示者视图。 [![][OSS]](https://github.com/srdjankotarlic/stagedeck) ![][FREE]
 * [WPS](https://www.wps.cn/product/wpsmac/) - 是一套跨平台的办公室软件套件。 ![][FREE]
 
 ### RSS
