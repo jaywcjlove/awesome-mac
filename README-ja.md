@@ -2241,6 +2241,7 @@ Awesome Mac
 
 * [AnyDesk](https://anydesk.com) - 複数のマシン間でリモートアクセスを提供。
 * [ClawTank](https://github.com/HMAKT99/ClawTank) - Windows App や mstsc などの標準的なリモートデスクトップクライアントから Mac に接続できるオープンソースの RDP サーバー。 [![][OSS]](https://github.com/HMAKT99/ClawTank) ![][FREE]
+* [DualMac](https://dualmac.app) - LAN・Tailscale・SSH 経由で macOS 画面共有に接続し iPad・iPhone・Android から Mac を操作できるリモートデスクトップクライアントで、アカウントや中継サーバー不要、H.264 ストリーミングやクリップボード共有、ファイル転送用の無料 Mac メニューバーアプリ DualMac Companion も任意で利用可能。
 * [Glass](https://glassdesk.dev) - Mac と Linux 向けの低遅延リモートデスクトップ。任意のブラウザから操作でき、操作する側には何もインストール不要。 [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - リモートMac、Tailscale検出、画面共有、SSH用の軽量メニューバーランチャー。 [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - エンドツーエンド暗号化に対応したオープンソースのリモートデスクトップ/リモートサポートツール。 [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
