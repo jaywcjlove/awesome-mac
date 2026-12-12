@@ -922,6 +922,7 @@ Awesome Mac
 
 ## 数据恢复
 
+* [Card Lifeboat](https://cardlifeboat.com/) - 以只读方式恢复 SD 卡和 U 盘中的照片与文件，每个文件都有预览和评分，扫描和预览免费。
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - 恢复文件系统损坏时，磁盘工具进行选择。
 * [Data Rescue](https://www.prosofteng.com/datarescue-mac-data-recovery/) - 多种情况下的全面和专业的数据恢复。
 * [MicaRec](https://micalius.com/micarec/) - 查找 SD 卡和外置驱动器上的隐藏文件，并恢复已删除的录音及其他文件，扫描和预览免费，恢复文件需付费。

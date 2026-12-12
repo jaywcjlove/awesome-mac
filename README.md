@@ -1171,6 +1171,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ## Data Recovery Tools
 
+* [Card Lifeboat](https://cardlifeboat.com/) - Read-only photo and file recovery for SD cards and USB sticks, with a preview and a grade for each file. Free to scan and preview.
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - Comprehensive and professional data recovery tool for most cases.
 * [DiskWarrior](https://www.alsoft.com/DiskWarrior/) - The world’s most advanced repair and recovery tool for Mac.
 * [MicaRec](https://micalius.com/micarec/) - Find hidden files and recover deleted recordings and other files from SD cards and external drives, with free scanning and preview before paid recovery.
