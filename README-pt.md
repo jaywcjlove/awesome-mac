@@ -1471,6 +1471,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - Gerenciador de área de transferência nativo e leve, com marcadores e OCR para imagens. [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - O gerenciador de área de transferência mais limpo do macOS, de todos os tempos! ![][FREE]
+* [Clip 4 Breakfast](https://clip4breakfast.app) - Histórico da área de transferência focado no teclado, com busca, Keepers nomeados, uma Paste Stack ordenada e capturas de tela com moldura. ![][NAT]
 * [Clipbara](https://github.com/mobrava/Clipbara) - Gerenciador de área de transferência gratuito semelhante ao Paste, com painéis fixos, visualizações Quick Look e cópia com um clique. [![][OSS]](https://github.com/mobrava/Clipbara) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/clipbara/id6803537696?platform=mac)
 * [Clipboard](https://getclipboard.app/) - Gerenciador de área de transferência para terminal, fácil de usar, para todas as plataformas. [![][OSS]](https://github.com/Slackadays/Clipboard) ![][FREE]
 * [ClipMenu](https://www.clipmenu.com) - Gerenciador de área de transferência para Mac OS X. [![][OSS]](https://github.com/naotaka/ClipMenu) ![][FREE]
