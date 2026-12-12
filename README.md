@@ -2098,6 +2098,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Topit](https://github.com/lihaoyun6/Topit) - Pin any window to the top of your screen [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](https://totalspaces.binaryage.com/) - Workspace manager with hotkeys and spatial overview.
 * [Tungsten Edge](https://tungstenedge.app) - Per-window taskbar and Dock replacement: every open window gets its own labeled card, while single-window apps stay compact icons. [![][OSS]](https://github.com/moonbai-studio/tungsten-edge) ![][FREE]
+* [Universal Display Magnet](https://universaldisplaymagnet.app/) - Native macOS multi-monitor manager with display arrangement persistence, Local Dock Pinning, window workspaces, Universal Control alignment, and optional scrolling windows.
 * [WindowShade](https://windowshade.aaronlau.me/en/) - Double-click a title bar and the window rolls up into a thin bar where it was; also pinned previews and Picture in Picture. [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windows-style taskbar with window previews, Alt-Tab between windows, snipping tool and Ctrl shortcuts in one app for people switching from Windows.
 * [yabai](https://github.com/koekeishiya/yabai) - Keyboard-driven tiling window manager. [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
