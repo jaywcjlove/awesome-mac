@@ -1221,6 +1221,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Kaset](https://github.com/sozercan/kaset) - Native YouTube Music client for macOS. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [Kodi](https://kodi.tv/) - Open-source media center for video, music, pictures, and more. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - Lightweight menu bar per-app audio mixer and universal media key controller for web browsers and desktop players. [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
+* [Listenbox](https://listenbox.app) - Native Go desktop app and CLI for audio and video podcast hosting, with automatic YouTube-to-podcast syncing and RSS feed publishing. [![][OSS]](https://github.com/listenbox/client) ![][NAT]
 * [LMMS](https://lmms.io) - Open-source digital audio workstation for music production. [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - Cross platform tool for quick and lossless video and audio trimming using ffmpeg. [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - Synced lyrics player with word-by-word glow effects. [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]

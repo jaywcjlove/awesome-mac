@@ -1006,6 +1006,7 @@ Awesome Mac
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - 原生 IPTV 播放器，支持 Xtream Codes 和 M3U，具备即时搜索、基于 mpv 的播放、画中画和下载功能。 [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
 * [Kodi](https://kodi.tv/) - 用于视频、音乐、图片等内容的开源媒体中心。[![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - 轻量级菜单栏应用级音量混音器与通用媒体键（F7/F8/F9）控制器，支持浏览器网页与桌面播放器。 [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
+* [Listenbox](https://listenbox.app) - 基于 Go 的原生音频和视频播客托管桌面应用与命令行工具，支持 YouTube 自动同步为播客和 RSS 发布。 [![][OSS]](https://github.com/listenbox/client) ![][NAT]
 * [LMMS](https://lmms.io) - 用于音乐制作的开源数字音频工作站。[![][OSS]](https://github.com/lmms/lmms) ![][FREE]
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - 支持逐词发光效果的同步歌词播放器。 [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台工具，使用ffmpeg进行快速无损的视频和音频修剪。 [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)

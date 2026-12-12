@@ -1037,6 +1037,7 @@ Awesome Mac
 * [LMMS](https://lmms.io) - 음악 제작을 위한 오픈 소스 디지털 오디오 워크스테이션. [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
 * [GarageBand](https://www.apple.com/mac/garageband/) - 녹음과 음악 제작을 위한 디지털 오디오 워크스테이션. ![][FREE] [![][APP]](https://apps.apple.com/cn/app/garageband/id682658836?l=zh&ls=1&platform=mac)
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - EQ, AutoEQ, 컨볼버, 크로스피드, ViPER-DDC 등 JamesDSP 오디오 효과를 시스템 전체 오디오에 적용하는 메뉴 막대 앱. [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
+* [Listenbox](https://listenbox.app) - 오디오 및 비디오 팟캐스트 호스팅을 위한 Go 기반 네이티브 데스크톱 앱 및 CLI로, YouTube 자동 팟캐스트 동기화와 RSS 발행을 지원합니다. [![][OSS]](https://github.com/listenbox/client) ![][NAT]
 * [Local Transcriber](https://transcriber.teconomix.net) - 통화와 회의를 녹음해 Whisper로 기기에서 전사하고 화자 인식, 통화 감지, 모든 앱에서의 받아쓰기를 지원하는 메뉴 막대 앱. [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
 * [Logic Pro X](https://www.apple.com/logic-pro/) - 음악과 오디오 제작을 위한 전문가용 디지털 오디오 워크스테이션. [![][APP]](https://apps.apple.com/cn/app/logic-pro-x/id634148309?l=zh&platform=mac)
 * [LosslessCut](https://github.com/mifi/lossless-cut) - 손실 없는 비디오 및 오디오 트리밍 도구. [![][OSS]](https://github.com/mifi/lossless-cut) ![][FREE]
