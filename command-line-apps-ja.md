@@ -137,6 +137,7 @@ Awesome Command Line Apps
 ## メディア
 
 * [cmus](https://cmus.github.io/) - Unix系オペレーティングシステム向けの小さく、高速で強力なコンソール音楽プレイヤー。 [![][OSS]](https://github.com/cmus) ![][FREE]
+* [murmurs](https://github.com/thoughtpunch/murmurs) - Appleボイスメモとそのオンデバイス文字起こしを検索し、Markdown・SRT・VTT・JSONへ書き出せる読み取り専用CLI・Pythonライブラリ・MCPサーバー。 [![][OSS]](https://github.com/thoughtpunch/murmurs) ![][FREE]
 * [trackmend](https://github.com/Bouliw/trackmend) - ローカルファイルのミュージックライブラリを修復：タイトルの整理、Deezerからのアートワークとアルバム情報、LRCLIBからの歌詞、重複の削除、アルバムの曲ごとの分割。 [![][OSS]](https://github.com/Bouliw/trackmend) ![][FREE]
 * [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - YouTube.comおよびその他のサイトから動画をダウンロード。 [![][OSS]](https://github.com/ytdl-org/youtube-dl)
 
