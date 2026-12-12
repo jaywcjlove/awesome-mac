@@ -228,6 +228,7 @@ Awesome Mac
 
 ### 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
+* [AgentEd](https://agentedapp.com/) - YAML 프런트매터 편집과 실시간 토큰 추정을 지원하는 오픈 소스 비주얼 마크다운 편집기(Apple Silicon용). [![Open-Source Software][OSS Icon]](https://github.com/cgxopen/AgentEd) ![Freeware][Freeware Icon]
 * [Archimedes](https://furnacecreek.org/archimedes/) - 인라인 LaTeX를 지원하는 수학 쓰기에 최적화된 마크다운 편집기.
 * [dotPen](https://dotpen.app) - 코딩 에이전트가 쓰는 계획서와 명세서를 위한 마크다운 리더. 마지막으로 읽은 뒤 바뀐 부분을 표시. [![][OSS]](https://github.com/dotbrainhq/dotpen) ![][FREE] ![][NAT]
 * [Downright](https://downright.cc/) - 일반 파일을 그대로 여는 네이티브 오픈 소스 마크다운 리더 겸 편집기. Quick Look 미리보기와 Finder 썸네일을 지원하며, 다른 앱이나 에이전트가 파일을 바꾸면 실시간으로 갱신. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]

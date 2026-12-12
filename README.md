@@ -255,6 +255,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Markdown Tools [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
+* [AgentEd](https://agentedapp.com/) - Open-source visual Markdown editor with YAML frontmatter editing and live token estimates (Apple Silicon). [![Open-Source Software][OSS Icon]](https://github.com/cgxopen/AgentEd) ![Freeware][Freeware Icon]
 * [Archimedes](https://furnacecreek.org/archimedes/) - Native macOS Markdown editor geared toward mathematical writing with inline LaTeX support.
 * [dotPen](https://dotpen.app) - Markdown reader that marks what changed since you last read a file, made for the plans and specs coding agents write. [![][OSS]](https://github.com/dotbrainhq/dotpen) ![][FREE] ![][NAT]
 * [Downright](https://downright.cc/) - Native, open-source Markdown reader and editor for ordinary files, with Quick Look previews, Finder thumbnails, and live reload when another app or agent changes the file. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
