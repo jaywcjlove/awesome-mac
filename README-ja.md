@@ -1983,6 +1983,7 @@ Awesome Mac
 * [PaletteBrain](https://palettebrain.com) - ショートカットキーひとつですべてのMacアプリケーションからChatGPTのパワーにアクセス。
 * [Pie Menu](https://www.pie-menu.com) – アクティブなアプリに合わせてカスタマイズされたラジアルメニューでツールを操作。
 * [Perplexity](https://www.perplexity.ai/) - AIによる検索と発見。
+* [Pocket Deck](https://github.com/AlexMC/pocket-deck) - デバイスが接続されていないときにStream Deckプラグインを実行する、オープンソースのフローティングStream Deck+パネル。 [![][OSS]](https://github.com/AlexMC/pocket-deck) ![][FREE]
 * [Pomodoro Cycle](https://github.com/jet8a/pomodoro-cycle-app) - ポモドーロトラッカー。
 * [Qbserve](https://qotoqot.com/qbserve/) - プロジェクト管理や工数集計に対応した自動時間追跡ツール。
 * [QDuo](https://xueshi.dev/qduo/) - 任意のアプリでテキストを選択するとカーソル付近にポップアップを表示し、AIプロンプト、検索、テキスト変換、ショートカットアプリ、シェルスクリプトなど、自分で設定したアクションを実行。 [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
