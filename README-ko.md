@@ -995,6 +995,7 @@ Awesome Mac
 
 ## 데이터 복구 도구
 
+* [AlbumRescue](https://kayabyte.dev/mac/albumrescue/) - 외장 드라이브, 이전 Mac, Time Machine 백업의 사진 보관함을 읽기 전용으로 열고 앨범을 원본 파일과 XMP 사이드카가 포함된 폴더로 내보내는 도구.
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - 전문가용 데이터 복구 도구.
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - 가장 진보된 Mac 수리 및 복구 도구.
 * [Disk Drill](https://www.cleverfiles.com/) - 무료 데이터 복구 도구. ![][FREE]

@@ -1171,6 +1171,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ## Data Recovery Tools
 
+* [AlbumRescue](https://kayabyte.dev/mac/albumrescue/) - Read-only tool that opens Photos libraries from external drives, old Macs and Time Machine backups and exports albums to folders with the original files and XMP sidecars.
 * [Data Rescue](https://www.prosofteng.com/mac-data-recovery) - Comprehensive and professional data recovery tool for most cases.
 * [DiskWarrior](https://www.alsoft.com/DiskWarrior/) - The world’s most advanced repair and recovery tool for Mac.
 * [MicaRec](https://micalius.com/micarec/) - Find hidden files and recover deleted recordings and other files from SD cards and external drives, with free scanning and preview before paid recovery.
