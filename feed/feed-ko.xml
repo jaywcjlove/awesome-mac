@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:27:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:32:32 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>agy-switcher</title>
+      <link>https://github.com/ParsifalC/agy-switcher</link>
+      <guid isPermaLink="false">711b027b065f645a7095e6aeeabfa76048136343:agy-switcher</guid>
+      <pubDate>Sat, 12 Dec 2026 08:32:32 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: agy-switcher
+Description: 네트워크 요청 없이 Google Antigravity Desktop 계정을 로컬에서 전환하는 네이티브 Swift CLI. 이전 리프레시 토큰 무효화와 macOS 키체인 반복 팝업을 방지하며, 트랜잭션 자동 롤백과 암호화된 기기 간 내보내기/가져오기를 지원.
+Open Source: https://github.com/ParsifalC/agy-switcher
+Commit: Add agy-switcher to AI Tools (#5705)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: agy-switcher<br/>Description: 네트워크 요청 없이 Google Antigravity Desktop 계정을 로컬에서 전환하는 네이티브 Swift CLI. 이전 리프레시 토큰 무효화와 macOS 키체인 반복 팝업을 방지하며, 트랜잭션 자동 롤백과 암호화된 기기 간 내보내기/가져오기를 지원.<br/>Open Source: https://github.com/ParsifalC/agy-switcher<br/>Commit: Add agy-switcher to AI Tools (#5705)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343]]></content:encoded>
+    </item>
     <item>
       <title>AgentEd</title>
       <link>https://agentedapp.com/</link>
@@ -722,20 +736,6 @@ Open Source: https://github.com/imaxisXD/iris
 Commit: Add Iris to Writing (#5581)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901</description>
       <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 쓰기<br/>App: Iris<br/>Description: Apple Silicon(MLX)에서 100% 오프라인으로 실행되는 무료 오픈 소스 로컬 AI 문법 검사 및 톤 재작성 도구. 단축키로 클라우드 전송 없이 모든 앱의 텍스트를 수정합니다.<br/>Website: https://iris.imabhishek.fyi/<br/>Open Source: https://github.com/imaxisXD/iris<br/>Commit: Add Iris to Writing (#5581)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901]]></content:encoded>
-    </item>
-    <item>
-      <title>VanishCam</title>
-      <link>https://github.com/Virtualriotc/Vanish-cam</link>
-      <guid isPermaLink="false">3bee3f9aeba2351d5c3c01f9854e55dde6660b15:VanishCam</guid>
-      <pubDate>Mon, 07 Dec 2026 13:45:47 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: VanishCam
-Description: Zoom, Teams, Google Meet에서 브이, 합장, 손 흔들기 제스처로 3D 연기 속에 사라지는 오프라인 가상 카메라 도구.
-Open Source: https://github.com/Virtualriotc/Vanish-cam
-Commit: Add VanishCam (#5579)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: VanishCam<br/>Description: Zoom, Teams, Google Meet에서 브이, 합장, 손 흔들기 제스처로 3D 연기 속에 사라지는 오프라인 가상 카메라 도구.<br/>Open Source: https://github.com/Virtualriotc/Vanish-cam<br/>Commit: Add VanishCam (#5579)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15]]></content:encoded>
     </item>
   </channel>
 </rss>

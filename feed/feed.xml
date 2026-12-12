@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:12:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:32:32 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>agy-switcher</title>
+      <link>https://github.com/ParsifalC/agy-switcher</link>
+      <guid isPermaLink="false">711b027b065f645a7095e6aeeabfa76048136343:agy-switcher</guid>
+      <pubDate>Sat, 12 Dec 2026 08:32:32 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: agy-switcher
+Description: Pure-local Swift CLI for switching Google Antigravity Desktop accounts without revoking refresh tokens or triggering macOS Keychain prompt spam, with zero network calls, transactional rollback, and encrypted cross-device export/import.
+Open Source: https://github.com/ParsifalC/agy-switcher
+Commit: Add agy-switcher to AI Tools (#5705)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: agy-switcher<br/>Description: Pure-local Swift CLI for switching Google Antigravity Desktop accounts without revoking refresh tokens or triggering macOS Keychain prompt spam, with zero network calls, transactional rollback, and encrypted cross-device export/import.<br/>Open Source: https://github.com/ParsifalC/agy-switcher<br/>Commit: Add agy-switcher to AI Tools (#5705)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343]]></content:encoded>
+    </item>
     <item>
       <title>CamiTune</title>
       <link>https://github.com/Shuail135/CamiTune</link>
@@ -719,21 +733,6 @@ Open Source: https://github.com/Zonghang-FU/Meeting-Me
 Commit: Add Meeting Me to Audio Record and Process (#5622)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b097b516edf9e5c625b57882254386f1fb097b4b</description>
       <content:encoded><![CDATA[Category: Audio and Video Tools / Audio Record and Process<br/>App: Meeting Me<br/>Description: Native Swift macOS meeting assistant with local MLX GPU and Apple Speech transcription, live bilingual captions, context-aware AI Q&amp;A, Keychain-secured keys, and window sharing protection.<br/>Open Source: https://github.com/Zonghang-FU/Meeting-Me<br/>Commit: Add Meeting Me to Audio Record and Process (#5622)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b097b516edf9e5c625b57882254386f1fb097b4b]]></content:encoded>
-    </item>
-    <item>
-      <title>Rime</title>
-      <link>https://yorben.me/rime/</link>
-      <guid isPermaLink="false">1a1af594f1182a6ce0416c321353320a68d1a7e4:Rime</guid>
-      <pubDate>Tue, 08 Dec 2026 04:05:05 GMT</pubDate>
-      <category>Reading and Writing Tools / Ebooks</category>
-      <description>Category: Reading and Writing Tools / Ebooks
-App: Rime
-Description: PDF reader for studying where only the page is left: everything around it freezes over into frosted ice.
-Website: https://yorben.me/rime/
-Open Source: https://github.com/Yvsleyen00941/Rime
-Commit: Add Rime (#5616)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1a1af594f1182a6ce0416c321353320a68d1a7e4</description>
-      <content:encoded><![CDATA[Category: Reading and Writing Tools / Ebooks<br/>App: Rime<br/>Description: PDF reader for studying where only the page is left: everything around it freezes over into frosted ice.<br/>Website: https://yorben.me/rime/<br/>Open Source: https://github.com/Yvsleyen00941/Rime<br/>Commit: Add Rime (#5616)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1a1af594f1182a6ce0416c321353320a68d1a7e4]]></content:encoded>
     </item>
   </channel>
 </rss>
