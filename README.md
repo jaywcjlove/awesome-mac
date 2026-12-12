@@ -1235,6 +1235,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Museeks](https://museeks.io) - A simple, clean and cross-platform music player. [![][OSS]](https://github.com/martpie/museeks) ![][FREE]
 * [Muxie](https://muxie.duhnnie.com) - Last.fm scrobbler for Apple Music, Spotify Desktop, iPod Classic, Rockbox devices and some others. ![][FREE]
 * [Natron](https://natrongithub.github.io/) - Open-source node-based compositing software. [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
+* [Nightingale](https://nightingale.cafe) - Open-source karaoke player that separates vocals and syncs lyrics from your own music library, then scores your pitch. [![][OSS]](https://github.com/rzru/nightingale) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - Native SoundCloud client with gapless playback, a drag-and-drop queue, Chromecast and a full-screen vinyl player. [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
 * [Needle](https://yorben.me/needle/) - Shows what's playing in the empty corner beside the Dock: the cover, and the title in the cover's colour. Works with Music, Spotify and any app in Now Playing. [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NotchMuse](https://notchmuse.com/) - Open-source synced lyrics for Spotify, Apple Music, NetEase Cloud Music, QQ Music and Soda Music in the menu bar, beside the notch, or above the Dock. [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
