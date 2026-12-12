@@ -1594,6 +1594,7 @@ Awesome Mac
 * [MessAuto](https://github.com/LeeeSe/MessAuto) - 自动提取Mac平台的短信和邮箱验证码 [![][OSS]](https://github.com/LeeeSe/MessAuto) ![][FREE]
 * [Metrune](https://treafree.github.io/Metrune/) - 本地优先的专注工作台，将任务、AI 编程、GitHub 活动、设备事件、徽章和报告汇入 MacBook 刘海。 ![][FREE]
 * [MindMac](https://mindmac.app/) - 在一个客户端中使用多种 AI 模型与服务。
+* [MirrorAct](https://mirroract.com) - 开源应用，通过数据线或无线方式镜像 iPhone、iPad 或 Android 手机的屏幕，并为其添加设备外框和录制。 [![][OSS]](https://github.com/sopitz/MirrorAct) ![][FREE] ![][NAT]
 * [Mirrorcord](https://az-13.github.io/mirrorcord/) - 开源应用，在窗口中查看并控制通过 USB 连接的 iPhone，适用于无法使用 iPhone 镜像的 Mac。 [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
 * [Mos](https://mos.caldis.me/) - 让你的鼠标滚轮丝滑如触控板。[![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MacPacker](https://macpacker.app) - 归档管理工具，支持归档文件的预览和提取。[![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
