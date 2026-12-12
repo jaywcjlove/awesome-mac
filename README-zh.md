@@ -1809,6 +1809,7 @@ Awesome Mac
 * [FreeDisplay](https://github.com/hakanotal/FreeDisplay) - 在菜单栏控制外接显示器的亮度、HiDPI 模式、分辨率和排列。 [![][OSS]](https://github.com/hakanotal/FreeDisplay) ![][FREE]
 * [MonitorControl](https://github.com/MonitorControl/MonitorControl/) - 直接控制外接显示器亮度和音量的工具。 [![][OSS]](https://github.com/MonitorControl/MonitorControl/) ![][FREE]
 * [Monny](https://monny.moduix.dev) - 开源菜单栏系统监视器，支持进程查找和电池充电上限。 [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
+* [Muffle](https://muffleapp.com) - 按压 AirPods 或按下一个快捷键，即可在所有 App 中将 Mac 麦克风静音。 ![][NAT] [![][APP]](https://apps.apple.com/app/muffle-mic-mute-button/id6817455178?platform=mac)
 * [Music Router](https://github.com/drumandbytes/music-router) - 阻止 Music.app 自动启动，并将媒体键路由到你实际正在使用的应用。 [![][OSS]](https://github.com/drumandbytes/music-router) ![][FREE]
 * [muxbar](https://github.com/1989v/muxbar) - 在菜单栏管理 tmux 会话的工具，支持列出、连接、关闭会话与实时预览，并提供合盖工作模式。 [![][OSS]](https://github.com/1989v/muxbar) ![][FREE]
 * [mysa](https://github.com/alishansnsn/mysa) - 用于快速呼吸放松的 macOS 菜单栏应用，配有磨砂屏幕遮罩和手写格言。 [![][OSS]](https://github.com/alishansnsn/mysa) ![][FREE]

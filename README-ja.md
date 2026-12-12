@@ -1711,6 +1711,7 @@ Awesome Mac
 * [FreeAudio](https://github.com/hakanotal/FreeAudio) - アプリごとの音量とミュート、出力デバイスの切り替え、HDMI/DisplayPort モニターの音量調整ができるツール。 [![][OSS]](https://github.com/hakanotal/FreeAudio) ![][FREE]
 * [FreeDisplay](https://github.com/hakanotal/FreeDisplay) - メニューバーから外部ディスプレイの明るさ、HiDPI モード、解像度、配置を調整できるツール。 [![][OSS]](https://github.com/hakanotal/FreeDisplay) ![][FREE]
 * [MonitorControl](https://github.com/MonitorControl/MonitorControl/) - 外部ディスプレイの明るさと音量を直接調整できるツール。 [![][OSS]](https://github.com/MonitorControl/MonitorControl/) ![][FREE]
+* [Muffle](https://muffleapp.com) - AirPods を押すかショートカットキーひとつで、すべてのアプリで Mac のマイクをミュートします。 ![][NAT] [![][APP]](https://apps.apple.com/app/muffle-mic-mute-button/id6817455178?platform=mac)
 * [Music Router](https://github.com/drumandbytes/music-router) - Music.app の自動起動を止め、メディアキーを実際に使っているアプリに振り分けます。 [![][OSS]](https://github.com/drumandbytes/music-router) ![][FREE]
 * [muxbar](https://github.com/1989v/muxbar) - メニューバーから tmux セッションの一覧表示・接続・終了・ライブプレビューを行えるツール。蓋を閉じたままの作業モードも備える。 [![][OSS]](https://github.com/1989v/muxbar) ![][FREE]
 * [mysa](https://github.com/alishansnsn/mysa) - 素早い深呼吸の休憩のための macOS メニューバーアプリ。すりガラス風の画面オーバーレイと手書きの格言を備える。 [![][OSS]](https://github.com/alishansnsn/mysa) ![][FREE]
