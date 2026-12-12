@@ -606,6 +606,7 @@ Awesome Mac
 
 ### ネットワーク分析
 
+* [ANT – Advanced Network Toolkit](https://www.anttoolkit.com) - 1つまたは複数のネットワークアダプタに異なるサブネットのVLANとIPアドレスをワンクリックで設定してネットワークプロファイルとして保存でき、Wi-FiとLANのスキャン、ping、tracerouteも備えたネットワークツールキット。
 * [Charles](https://www.charlesproxy.com/) - HTTPおよびHTTPSトラフィックを表示するHTTPプロキシ/モニター。
 * [James](https://github.com/james-proxy/james) - httpおよびhttpsでリクエストの確認とマッピングを行うオープンソースのプロキシツール。 [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - ネットワーク接続を世界地図で可視化するネットワークモニター。

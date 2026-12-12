@@ -606,6 +606,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Network Analysis
 
+* [ANT – Advanced Network Toolkit](https://www.anttoolkit.com) - Network toolkit that sets up VLANs and IP addresses from different subnets on one or more adapters in one click and saves them as network profiles, with Wi-Fi and LAN scans, ping and traceroute.
 * [Charles](https://www.charlesproxy.com/) - HTTP proxy/monitor to view HTTP and HTTPS traffic.
 * [James](https://github.com/james-proxy/james) - Open-source proxy tool for checking and mapping requests with http as well as https. [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - Network monitor with a world map for visualizing network connections.
