@@ -1193,6 +1193,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tuneful](https://www.tuneful.dev) - Controlador do Spotify e do Apple Music pela barra de menus ou pelo mini player. [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
 * [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Câmera virtual offline que faz você desaparecer em uma nuvem de fumaça 3D no Zoom, Teams ou Google Meet com um gesto de paz, namastê ou aceno. [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
 * [VLC](https://www.videolan.org/index.html) - Player multimídia de código aberto para a maioria dos formatos de áudio, vídeo e streaming. [![][OSS] ![][FREE]](https://github.com/videolan/vlc)
+* [VocalStack Desktop](https://vocalstack.com/vocalstack-desktop-app/) - Ditado, transcrição de chamadas ao vivo e legendas flutuantes sobre qualquer app ou vídeo, com tradução para mais de 100 idiomas. ![][NAT]
 * [VOX Player](https://vox.rocks/mac-music-player) - Player de áudio de alta definição para Mac e iPhone. A música simplesmente soa melhor! ![][FREE]
 * [VidCrop](https://apps.apple.com/app/VidCrop/6752624705?platform=mac) - Ferramenta simples para cortar vídeos que oferece suporte a vários formatos e recorte preciso.
 * [XLD](https://tmkk.undo.jp/xld/index_e.html) - Ferramenta para decodificar, converter e reproduzir diversos arquivos de áudio 'sem perdas'. [![][OSS] ![][FREE]](https://code.google.com/archive/p/xld/source)
