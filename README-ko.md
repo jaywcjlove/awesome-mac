@@ -572,7 +572,7 @@ Awesome Mac
 
 * [DMG Maker](https://github.com/saihgupr/DMGMaker) - 세련된 시각 효과와 CLI 지원을 갖춘 DMG 제작 도구. [![][OSS]](https://github.com/saihgupr/DMGMaker) ![][FREE]
 * [Rilmazafone](https://kagerou.glass/rilmazafone/) - WYSIWYG 캔버스에서 DMG 설치 프로그램을 디자인하고 그린 그대로 빌드하세요. 스크립트가 필요 없습니다. [![][OSS]](https://github.com/kageroumado/rilmazafone) ![][FREE] [![][APP]](https://apps.apple.com/us/app/id6790960011?platform=mac)
-* [Electron](http://electron.atom.io) - JS, HTML, CSS로 데스크톱 앱 빌드. [![][OSS] ![][FREE]](https://github.com/electron/electron)
+* [Electron](https://www.electronjs.org/) - JS, HTML, CSS로 데스크톱 앱 빌드. [![][OSS] ![][FREE]](https://github.com/electron/electron)
 * [Ionic](http://ionicframework.com/) - 웹 기술로 네이티브 및 웹 앱 빌드. [![][OSS]](https://github.com/driftyco/ionic) ![][FREE]
 * [MyPack](https://mypack.pages.dev) - 웹사이트를 macOS, Windows, Linux용 데스크톱 앱으로 패키징. [![][OSS]](https://github.com/sinhong2011/mypack) ![][FREE]
 * [Qt](https://www.qt.io) - 크로스 플랫폼 애플리케이션 프레임워크.

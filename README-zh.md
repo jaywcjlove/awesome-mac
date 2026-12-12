@@ -1284,7 +1284,7 @@ Awesome Mac
 * [DMG Maker](https://github.com/saihgupr/DMGMaker) - 一款带精美视觉效果和 CLI 支持的 DMG 制作工具。 [![][OSS]](https://github.com/saihgupr/DMGMaker) ![][FREE]
 * [create-dmg](https://github.com/sindresorhus/create-dmg) - 快速创建一个压缩镜像文件。 [![][OSS]](https://github.com/sindresorhus/create-dmg) ![][FREE]
 * [Rilmazafone](https://kagerou.glass/rilmazafone/) - 在所见即所得画布上设计 DMG 安装器，构建结果与设计完全一致，无需脚本。 [![][OSS]](https://github.com/kageroumado/rilmazafone) ![][FREE] [![][APP]](https://apps.apple.com/us/app/id6790960011?platform=mac)
-* [Electron](https://electronjs.org/) - 前身是 AtomShell，使用 JS、HTML 和 CSS 构建跨平台的桌面应用程序。[![][OSS]](https://github.com/electron/electron) ![][FREE]
+* [Electron](https://www.electronjs.org/) - 前身是 AtomShell，使用 JS、HTML 和 CSS 构建跨平台的桌面应用程序。[![][OSS]](https://github.com/electron/electron) ![][FREE]
 * [Electrino](https://github.com/pojala/electrino) - 使用 JS、HTML 和 CSS 构建跨平台的桌面应用程序，构建出的应用体积比 Electron 小。[![][OSS]](https://github.com/pojala/electrino) ![][FREE]
 * [Finicky](https://johnste.github.io/finicky/) - Web 应用程序转化为苹果的应用程序。[![][OSS]](https://github.com/johnste/finicky) ![][FREE]
 * [HEX](http://hex.youdao.com/zh-cn/index.html) - 使用 JS、HTML 和 CSS 构建跨平台的桌面应用程序，有道出品。[![][OSS]](https://github.com/netease-youdao/hex) ![][FREE]
