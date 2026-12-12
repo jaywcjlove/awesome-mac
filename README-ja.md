@@ -2042,6 +2042,7 @@ Awesome Mac
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - 設定ファイル不要ですぐに使え、ネイティブの設定アプリを備え、アプリ内で自動アップデートするタイリングウィンドウマネージャー。 ![][FREE]
 * [Loop](https://github.com/MrKai77/Loop) - エレガントなウィンドウ管理。 ![][FREE] [![][OSS]](https://github.com/MrKai77/Loop)
 * [LumaRing](https://github.com/potatoQi/LumaRing) - 放射状メニューでアプリ、ウィンドウ、ブラウザーのタブを切り替えるツール。 [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
+* [Mac Taskbar](https://mac-taskbar.com) - スタートメニュー、Option–Tab ウィンドウスイッチャー、ライブプレビュー、カレンダー、音量・メディアコントロール、Liquid Glass テーマ、マルチモニターに対応したネイティブ macOS 用 Windows 風タスクバー。 ![][NAT]
 * [MacsyZones](https://macsyzones.com/) - ウィンドウを簡単に整理して生産性を向上。 [![][OSS]](https://github.com/rohanrhu/MacsyZones) ![][FREE]
 * [Lasso](https://thelasso.app) - 直感的で使いやすいグリッドベースのウィンドウマネージャー。
 * [Magnet](http://magnet.crowdcafe.com/) - ワークスペースを整理するウィンドウマネージャー。 [![][APP]](https://apps.apple.com/us/app/id441258766?platform=mac)

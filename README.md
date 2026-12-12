@@ -2068,6 +2068,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - Tiling window manager that works out of the box with no config file, has a native Settings app, and updates itself from inside the app. ![][FREE]
 * [Loop](https://github.com/MrKai77/Loop) - Window management made elegant. ![][FREE] [![][OSS]](https://github.com/MrKai77/Loop)
 * [LumaRing](https://github.com/potatoQi/LumaRing) - Radial menu for switching apps, windows, and browser tabs. [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
+* [Mac Taskbar](https://mac-taskbar.com) - Native Windows-like taskbar for macOS with a Start menu, Option–Tab window switcher, live window previews, calendar, volume and media controls, Liquid Glass themes, and multi-monitor support. ![][NAT]
 * [MacsyZones](https://macsyzones.com/) - Organize your windows with ease and boost your productivity. [![][OSS]](https://github.com/rohanrhu/MacsyZones) ![][FREE]
 * [Lasso](https://thelasso.app) - Intuitive and easy to use grid-based window manager.
 * [Magnet](https://magnet.crowdcafe.com/) - Window manager that keeps your workspace organized. [![][APP]](https://apps.apple.com/us/app/id441258766?platform=mac)
