@@ -1049,6 +1049,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Muzzle](https://muzzleapp.com/) - Um aplicativo simples para Mac que silencia notificações constrangedoras durante o compartilhamento de tela.
 * [Presentify](https://presentify.compzets.com/) - Um aplicativo para Mac que permite desenhar na tela durante chamadas, destacar o cursor e muito mais. ![][APP]
 * [Rambox](https://rambox.pro/) - Aplicativo de mensagens e e-mails que reúne aplicações web comuns em um só lugar. [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
+* [ScreenAct](https://screenact.app/) - Compartilhe um palco no Zoom, Teams ou Meet e troque as janelas nele com um atalho, sem interromper o compartilhamento. [![][APP]](https://apps.apple.com/app/id6838643023) ![][NAT]
 * [Signal Desktop](https://signal.org/download/) - Rápido, simples, seguro. Privacidade que cabe no seu bolso. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/downloads/mac) - Ótima ferramenta para colaboração e comunicação em equipe. ![][FREE]
 * [Teams](https://teams.live.com/) - Reuniões online e videochamadas gratuitas

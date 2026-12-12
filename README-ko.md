@@ -968,6 +968,7 @@ Awesome Mac
 * [Gitter](https://gitter.im) - 개발자와 GitHub 커뮤니티를 위한 채팅 플랫폼. ![][FREE]
 * [Lark](https://www.larksuite.com/en_us/) - 올인원 협업 스위트. ![][FREE]
 * [Mattermost](https://mattermost.com/) - 오픈 소스 팀 협업 플랫폼. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
+* [ScreenAct](https://screenact.app/) - Zoom, Teams, Meet에서 하나의 스테이지를 공유하고, 공유를 멈추지 않고 단축키로 스테이지의 창을 전환합니다. [![][APP]](https://apps.apple.com/app/id6838643023) ![][NAT]
 * [Signal](https://signal.org/download/) - 빠르고 단순하며 안전한 메시징 앱. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/) - 팀 커뮤니케이션 및 협업 도구. ![][FREE]
 * [Teambition](https://www.teambition.com) - 작업, 일정, 파일, 토론을 관리하는 팀 협업 도구. ![][FREE]

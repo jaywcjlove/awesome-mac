@@ -1129,6 +1129,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Muzzle](https://muzzleapp.com/) - A simple mac app to silence embarrassing notifications while screensharing.
 * [Presentify](https://presentify.compzets.com/) - A mac app to draw on your screen while on calls, highlight your cursor, and more. ![][APP]
 * [Rambox](https://rambox.pro/) - Messaging and emailing app that combines common web applications into one. [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
+* [ScreenAct](https://screenact.app/) - Share one stage in Zoom, Teams or Meet and switch the windows on it with a shortcut, without stopping the share. [![][APP]](https://apps.apple.com/app/id6838643023) ![][NAT]
 * [Signal Desktop](https://signal.org/download/) - Fast, simple, secure. Privacy that fits in your pocket. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/downloads/mac) - Awesome tool for team collaboration and communication. ![][FREE]
 * [Teams](https://teams.live.com/) - Free online meetings and video calls
