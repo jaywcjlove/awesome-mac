@@ -1955,6 +1955,7 @@ Awesome Mac
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - 一款高效的 macOS 文件搜索工具，基于原生 Spotlight 引擎，支持极速搜索。[![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [FixTim](https://github.com/Lakr233/FixTim) - 无须重启即可修复 macOS 上的所有运行时的 bug。[![][OSS] ![][FREE]](https://github.com/Lakr233/FixTim)
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/zh/) - 通过 macFUSE 和 NTFS-3G 挂载外接 NTFS 磁盘并读写文件。 [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]
+* [Falconry Drive](https://falconrylabs.com/drive/) - 基于 Apple FSKit 的 NTFS 读写驱动，适用于搭载 Apple 芯片、运行 macOS 26.5 及以上或 macOS 27 的 Mac，以与 Windows 相同的格式写入 NTFS 日志，并可打开 BitLocker 加密的磁盘。 ![Native App][Native Icon]
 * [Fan Curve](https://github.com/8thlyr/fan-curve) - 适用于 Apple Silicon Mac 的开源风扇曲线控制器，根据 CPU 温度调节风扇转速。 [![][OSS]](https://github.com/8thlyr/fan-curve) ![][FREE] ![][NAT]
 * [Fannic](https://github.com/HanryYu/Fannic) - 解决 Mac 高负载散热不可控问题的原生风扇控制工具：自定义温度-转速曲线、随温度变色的菜单栏控制面板、定时定速及防失控 XPC 辅助服务。 [![][OSS]](https://github.com/HanryYu/Fannic) ![][FREE] ![][NAT]
 * [FanPilot](https://github.com/zyvren/FanPilot) - Apple Silicon Mac 的风扇控制与温度监控：菜单栏温度，手动、最大、自动加速规则或自定义曲线，带安全保护的辅助进程和命令行工具。 [![][OSS]](https://github.com/zyvren/FanPilot) ![][FREE] ![][NAT]

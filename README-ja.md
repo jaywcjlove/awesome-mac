@@ -2158,6 +2158,7 @@ Awesome Mac
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - Spotlightを使った高速ファイル検索。 [![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [ExtendFS](https://apps.kpchew.com/extendfs/) - macOS Sequoia以降でカーネル拡張なしにLinux ext2/3/4への読み取り専用アクセスを提供。 [![][OSS]](https://github.com/kthchew/ExtendFS) [![][APP]](https://apps.apple.com/us/app/mount-ext4-drives-extendfs/id6755664332?platform=mac)
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/ja/) - macFUSE と NTFS-3G を使い、外付け NTFS ドライブを読み書き可能な状態でマウント。 [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]
+* [Falconry Drive](https://falconrylabs.com/drive/) - Apple FSKit で構築された、Apple シリコン搭載の macOS 26.5 以降および macOS 27 向け NTFS 読み書きドライバ。Windows と同じ形式で NTFS ジャーナルを書き込み、BitLocker ドライブも開けます。 ![Native App][Native Icon]
 * [Fan Curve](https://github.com/8thlyr/fan-curve) - Apple Silicon Mac向けのオープンソースのファンカーブコントローラー。CPU温度に応じてファン速度を調整。 [![][OSS]](https://github.com/8thlyr/fan-curve) ![][FREE] ![][NAT]
 * [Fannic](https://github.com/HanryYu/Fannic) - Macの高負荷時の冷却を予測可能にするネイティブファン制御アプリ。カスタム温度カーブ、温度に応じて色が変わるメニューバーと時間指定の回転数固定、フェイルセーフなXPCヘルパーを搭載。 [![][OSS]](https://github.com/HanryYu/Fannic) ![][FREE] ![][NAT]
 * [FanPilot](https://github.com/zyvren/FanPilot) - Apple Silicon Mac向けのファン制御・温度モニター。メニューバーに温度を表示し、手動・最大・Auto Boostルール・カスタムカーブで制御。フェイルセーフなヘルパーとCLI付き。 [![][OSS]](https://github.com/zyvren/FanPilot) ![][FREE] ![][NAT]
