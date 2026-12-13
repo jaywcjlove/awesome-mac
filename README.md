@@ -398,6 +398,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Thrum** - Adds haptic feedback to the MacBook trackpad as you scroll, pinch and swipe.
   * Website: [nazaroff.studio/thrum](https://nazaroff.studio/thrum)
   * Releases: [Releases](https://github.com/aonetimeusername/thrum/releases)
+* **TidyByte** - Free, open-source Mac cleaner and app uninstaller with a built-in system monitor; deletions go to the Trash.
+  * Website: [tidybyte.site/mac](https://tidybyte.site/mac)
+  * Download: [Download](https://github.com/YORDINDIA/tidybyte/releases)
 * **Timbre** - Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers.
   * Website: [nazaroff.studio/timbre](https://nazaroff.studio/timbre)
   * Releases: [Releases](https://github.com/aonetimeusername/timbre/releases)
