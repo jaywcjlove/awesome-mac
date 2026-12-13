@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:53:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:02:59 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>UsageSwitch</title>
+      <link>https://github.com/deximple/usageswitch</link>
+      <guid isPermaLink="false">65a039d4e7eccc044db4c7bfc754681bc1e9ae47:UsageSwitch</guid>
+      <pubDate>Sun, 13 Dec 2026 05:02:59 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: UsageSwitch
+Description: リセット前に上限に達しそうなClaudeやCodexのアカウントを知らせ、次に使うアカウントを提案するメニューバーアプリ。
+Open Source: https://github.com/deximple/usageswitch
+Commit: Add UsageSwitch to AI Tools (#5796)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: UsageSwitch<br/>Description: リセット前に上限に達しそうなClaudeやCodexのアカウントを知らせ、次に使うアカウントを提案するメニューバーアプリ。<br/>Open Source: https://github.com/deximple/usageswitch<br/>Commit: Add UsageSwitch to AI Tools (#5796)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47]]></content:encoded>
+    </item>
     <item>
       <title>ShellLeap</title>
       <link>https://shellleap.com</link>
@@ -717,21 +731,6 @@ Website: https://plainsay.app/
 Commit: Add Plainsay to Voice-to-Text (EN/ZH/JA/KO) (#2628)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b07525333c8fe017ce6b91b55ba771eaf2a35ec</description>
       <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Plainsay<br/>Description: WhisperまたはParakeetで端末内で文字起こしし、カーソル位置に貼り付けるオープンソースのプッシュ・トゥ・トーク型ディクテーションアプリ。<br/>Website: https://plainsay.app/<br/>Commit: Add Plainsay to Voice-to-Text (EN/ZH/JA/KO) (#2628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b07525333c8fe017ce6b91b55ba771eaf2a35ec]]></content:encoded>
-    </item>
-    <item>
-      <title>Qubit</title>
-      <link>https://usequbit.app</link>
-      <guid isPermaLink="false">47afaf5735bd4cca5c580a2c07f0023a45f13536:Qubit</guid>
-      <pubDate>Tue, 08 Dec 2026 07:07:52 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: Qubit
-Description: オープンソースのネイティブ Kubernetes・SSH アプリ。すべてのクラスターリソースの閲覧、ログのストリーミング、コンテナへの exec、SSH ホスト・鍵・SFTP・ポートフォワーディングの管理に対応。
-Website: https://usequbit.app
-Open Source: https://github.com/loopyreviews/qubit
-Commit: Add Qubit to Developer Utilities (#5631)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: Qubit<br/>Description: オープンソースのネイティブ Kubernetes・SSH アプリ。すべてのクラスターリソースの閲覧、ログのストリーミング、コンテナへの exec、SSH ホスト・鍵・SFTP・ポートフォワーディングの管理に対応。<br/>Website: https://usequbit.app<br/>Open Source: https://github.com/loopyreviews/qubit<br/>Commit: Add Qubit to Developer Utilities (#5631)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536]]></content:encoded>
     </item>
   </channel>
 </rss>

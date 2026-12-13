@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:53:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:02:59 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>UsageSwitch</title>
+      <link>https://github.com/deximple/usageswitch</link>
+      <guid isPermaLink="false">65a039d4e7eccc044db4c7bfc754681bc1e9ae47:UsageSwitch</guid>
+      <pubDate>Sun, 13 Dec 2026 05:02:59 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: UsageSwitch
+Description: App da barra de menus que mostra qual conta do Claude ou do Codex pode esgotar o limite antes da redefinição e sugere qual usar em seguida.
+Open Source: https://github.com/deximple/usageswitch
+Commit: Add UsageSwitch to AI Tools (#5796)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: UsageSwitch<br/>Description: App da barra de menus que mostra qual conta do Claude ou do Codex pode esgotar o limite antes da redefinição e sugere qual usar em seguida.<br/>Open Source: https://github.com/deximple/usageswitch<br/>Commit: Add UsageSwitch to AI Tools (#5796)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47]]></content:encoded>
+    </item>
     <item>
       <title>ShellLeap</title>
       <link>https://shellleap.com</link>
@@ -718,20 +732,6 @@ Open Source: https://github.com/Abbos29/laylakqor
 Commit: Add Laylakqor to Menu Bar Tools (#5540)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/460ef99d64735e56d96039df384cd8325f963d84</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Laylakqor<br/>Description: Neve que se acumula sobre as janelas e pode seguir o tempo real, com um monte de neve que serve de temporizador de foco, luzes de Ano Novo que tocam ao passar o mouse e um boneco de neve.<br/>Open Source: https://github.com/Abbos29/laylakqor<br/>Commit: Add Laylakqor to Menu Bar Tools (#5540)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/460ef99d64735e56d96039df384cd8325f963d84]]></content:encoded>
-    </item>
-    <item>
-      <title>Fannic</title>
-      <link>https://github.com/HanryYu/Fannic</link>
-      <guid isPermaLink="false">2a69cff7a56fe9779aabdad7cfdea9ef1856629b:Fannic</guid>
-      <pubDate>Sun, 06 Dec 2026 03:31:51 GMT</pubDate>
-      <category>Utilitários / Ferramentas Relacionadas ao Sistema</category>
-      <description>Category: Utilitários / Ferramentas Relacionadas ao Sistema
-App: Fannic
-Description: Controlador nativo de ventoinhas no macOS para um resfriamento previsível: curvas de temperatura personalizadas, barra de menus sensível à temperatura com velocidade fixa temporizada e auxiliar XPC à prova de falhas.
-Open Source: https://github.com/HanryYu/Fannic
-Commit: Add Fannic to System Tools (#5515)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: Fannic<br/>Description: Controlador nativo de ventoinhas no macOS para um resfriamento previsível: curvas de temperatura personalizadas, barra de menus sensível à temperatura com velocidade fixa temporizada e auxiliar XPC à prova de falhas.<br/>Open Source: https://github.com/HanryYu/Fannic<br/>Commit: Add Fannic to System Tools (#5515)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a69cff7a56fe9779aabdad7cfdea9ef1856629b]]></content:encoded>
     </item>
   </channel>
 </rss>
