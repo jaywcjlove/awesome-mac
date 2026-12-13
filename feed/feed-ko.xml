@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:02:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:02:30 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Gzyms</title>
+      <link>https://gzyms.dev</link>
+      <guid isPermaLink="false">ac817b798b342ce56a53e52d8935863019f5e658:Gzyms</guid>
+      <pubDate>Sun, 13 Dec 2026 08:02:30 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Gzyms
+Description: 개발자를 위한 상태 바로, 알림을 배너 하나씩 보여주며 단축키로 열거나 닫거나 나중으로 미룰 수 있다.
+Website: https://gzyms.dev
+Open Source: https://github.com/zalewskigrzegorz/gzyms
+Commit: Add Gzyms to Menu Bar Tools (#5800)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Gzyms<br/>Description: 개발자를 위한 상태 바로, 알림을 배너 하나씩 보여주며 단축키로 열거나 닫거나 나중으로 미룰 수 있다.<br/>Website: https://gzyms.dev<br/>Open Source: https://github.com/zalewskigrzegorz/gzyms<br/>Commit: Add Gzyms to Menu Bar Tools (#5800)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658]]></content:encoded>
+    </item>
     <item>
       <title>UsageSwitch</title>
       <link>https://github.com/deximple/usageswitch</link>
@@ -717,20 +732,6 @@ Open Source: https://github.com/WillSuo-Github/GitPico
 Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb</description>
       <content:encoded><![CDATA[Category: 개발 도구 / 버전 관리<br/>App: GitPico<br/>Description: SwiftUI로 제작된 네이티브 macOS Git 클라이언트. 헝크/라인 단위 스테이징, 인터랙티브 리베이스, Worktree, 로컬 변경 복구를 지원합니다.<br/>Open Source: https://github.com/WillSuo-Github/GitPico<br/>Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb]]></content:encoded>
-    </item>
-    <item>
-      <title>Plainsay</title>
-      <link>https://plainsay.app/</link>
-      <guid isPermaLink="false">0b07525333c8fe017ce6b91b55ba771eaf2a35ec:Plainsay</guid>
-      <pubDate>Tue, 08 Dec 2026 07:18:36 GMT</pubDate>
-      <category>음성 텍스트 변환 (Voice-to-Text)</category>
-      <description>Category: 음성 텍스트 변환 (Voice-to-Text)
-App: Plainsay
-Description: Whisper 또는 Parakeet으로 기기 내에서 전사해 커서 위치에 붙여 넣는 오픈 소스 푸시 투 토크 받아쓰기 앱.
-Website: https://plainsay.app/
-Commit: Add Plainsay to Voice-to-Text (EN/ZH/JA/KO) (#2628)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b07525333c8fe017ce6b91b55ba771eaf2a35ec</description>
-      <content:encoded><![CDATA[Category: 음성 텍스트 변환 (Voice-to-Text)<br/>App: Plainsay<br/>Description: Whisper 또는 Parakeet으로 기기 내에서 전사해 커서 위치에 붙여 넣는 오픈 소스 푸시 투 토크 받아쓰기 앱.<br/>Website: https://plainsay.app/<br/>Commit: Add Plainsay to Voice-to-Text (EN/ZH/JA/KO) (#2628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0b07525333c8fe017ce6b91b55ba771eaf2a35ec]]></content:encoded>
     </item>
   </channel>
 </rss>

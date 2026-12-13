@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:02:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:02:30 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Gzyms</title>
+      <link>https://gzyms.dev</link>
+      <guid isPermaLink="false">ac817b798b342ce56a53e52d8935863019f5e658:Gzyms</guid>
+      <pubDate>Sun, 13 Dec 2026 08:02:30 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Gzyms
+Description: 面向开发者的状态栏，一次只显示一条通知横幅，可用快捷键打开、忽略或稍后提醒。
+Website: https://gzyms.dev
+Open Source: https://github.com/zalewskigrzegorz/gzyms
+Commit: Add Gzyms to Menu Bar Tools (#5800)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Gzyms<br/>Description: 面向开发者的状态栏，一次只显示一条通知横幅，可用快捷键打开、忽略或稍后提醒。<br/>Website: https://gzyms.dev<br/>Open Source: https://github.com/zalewskigrzegorz/gzyms<br/>Commit: Add Gzyms to Menu Bar Tools (#5800)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658]]></content:encoded>
+    </item>
     <item>
       <title>UsageSwitch</title>
       <link>https://github.com/deximple/usageswitch</link>
@@ -719,20 +734,6 @@ Open Source: https://github.com/taeStyle/Sseuksak
 Commit: Add Sseuksak (#5594)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8306b9b9447d9f7ccb695a6fbc01d6ceb4f54607</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 清理卸载<br/>App: Sseuksak<br/>Description: 菜单栏清理工具，按计划扫描缓存、日志、开发工具垃圾、旧的大文件、重复文件和应用残留，并全部移到废纸篓。<br/>Website: https://itchworks.net/en/sseuksak<br/>Open Source: https://github.com/taeStyle/Sseuksak<br/>Commit: Add Sseuksak (#5594)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8306b9b9447d9f7ccb695a6fbc01d6ceb4f54607]]></content:encoded>
-    </item>
-    <item>
-      <title>AudioAnchor</title>
-      <link>https://github.com/wata/AudioAnchor</link>
-      <guid isPermaLink="false">72791c758f302ade3eb8f86e4d2f25bb29507901:AudioAnchor</guid>
-      <pubDate>Tue, 08 Dec 2026 09:59:50 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: AudioAnchor
-Description: 将声音输出固定在你选择的设备（如 AirPods）上，macOS 切换后自动切回的菜单栏工具。
-Open Source: https://github.com/wata/AudioAnchor
-Commit: Add AudioAnchor to Audio and Video Tools (EN/ZH/JA/KO/PT) (#4180)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/72791c758f302ade3eb8f86e4d2f25bb29507901</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: AudioAnchor<br/>Description: 将声音输出固定在你选择的设备（如 AirPods）上，macOS 切换后自动切回的菜单栏工具。<br/>Open Source: https://github.com/wata/AudioAnchor<br/>Commit: Add AudioAnchor to Audio and Video Tools (EN/ZH/JA/KO/PT) (#4180)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/72791c758f302ade3eb8f86e4d2f25bb29507901]]></content:encoded>
     </item>
   </channel>
 </rss>
