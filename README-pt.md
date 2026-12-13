@@ -572,6 +572,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Reqable](https://reqable.com) - Ferramenta de desenvolvimento de APIs de nova geração, proxy avançado para depuração de APIs e cliente REST. ![][FREE]
 * [ReqRes](https://reqresapp.com/) - App nativo para macOS para monitorar, depurar e simular requisições e respostas HTTP(S). [![][OSS] ![][FREE]](https://github.com/OloApps/ReqRes)
 * [Requestly](https://requestly.io) - Cliente de API de código aberto, leve e amigável ao Git, criado para desenvolvedores modernos. [![][OSS]](https://github.com/requestly/requestly) ![][FREE]
+* [Specly](https://mac.knowns.dev/specly) - Cliente de API nativo para macOS com validação OpenAPI 3.1 em tempo real, GraphQL, streaming SSE e WebSocket, scripts em sandbox e coleções YAML no Git. [![][OSS]](https://github.com/howznguyen/specly) ![][FREE] ![][NAT]
 * [Trayce](https://trayce.dev) - Ferramenta leve para monitorar o tráfego de contêineres Docker, com um cliente HTTP .bru integrado. [![][FREE] ![][OSS]](https://github.com/evanrolfe/trayce_gui)
 * [Yaak](https://yaak.app) - Um cliente de API moderno que suporta vários protocolos, uso offline e integração com Git. [![][OSS]](https://github.com/mountain-loop/yaak)
 
