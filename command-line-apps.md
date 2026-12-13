@@ -188,6 +188,7 @@ A curated list of useful command line apps
 * [m-cli](https://github.com/rgcr/m-cli) - Swiss Army Knife for macOS. [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - macOS disk cleanup TUI with a preview-first workflow: scan caches and development artifacts, preview results, and move selected items to Trash. [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - The ultimate tool to manage your Mac. Automatize the usage of your OS X system. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [mac-tune](https://github.com/rodrigomcps/mac-tune) - macOS command-line tool for battery sleep drain and System Data forensics, read-only by default. [![][OSS]](https://github.com/rodrigomcps/mac-tune) ![][FREE]
 * [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/) - Get Things From One Computer To Another, Safely. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
 * [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor) - Marker metadata extraction and conversion tool and library for Final Cut Pro. [![][OSS]](https://github.com/TheAcharya/MarkersExtractor) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - Simple command line interface for the Mac App Store. [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]

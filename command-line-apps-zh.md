@@ -177,6 +177,7 @@
 * [m-cli](https://github.com/rgcr/m-cli) - 用于 macOS 的瑞士军刀。 [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - 基于终端界面的 macOS 磁盘清理工具，支持预览优先的清理流程，可扫描缓存和开发构建产物，并安全地将选定文件移至废纸篓。 [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - 自动化您的 OS X 系统的使用。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [mac-tune](https://github.com/rodrigomcps/mac-tune) - macOS 命令行工具，用于排查睡眠时的电池耗电和“系统数据”占用，默认只读。 [![][OSS]](https://github.com/rodrigomcps/mac-tune) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - 一个简单的命令行界面的苹果应用商店。 [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [ngrrram](https://github.com/wintermute-cell/ngrrram) - 一个帮助你提高打字速度并学习新布局的 TUI 工具，附赠一只免费的小猫。[![][OSS] ![][FREE]](https://github.com/wintermute-cell/ngrrram)
 * [Mole](https://github.com/tw93/Mole) - 从终端清理、卸载、分析、优化并监控你的 Mac。 [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
