@@ -2072,6 +2072,7 @@ Awesome Mac
 * [Plonk](https://github.com/ostapondo/plonk) - スナップゾーン、ショートカット、アプリを再起動して各ウィンドウを元のディスプレイに戻すワークスペースを備えたメニューバー型ウィンドウマネージャー。MCP 経由で AI エージェントからも操作できます。 [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
 * [rcmd](https://lowtechguys.com/rcmd/) - <kbd>⌘ 右Command</kbd>キーでアプリケーション名に基づいてアプリを切り替え。 [![][APP]](https://apps.apple.com/us/app/rcmd-app-switcher/id1596283165?platform=mac)
 * [Rectangle-app](https://github.com/rxhanson/Rectangle) - RectangleはSpectacleをベースにSwiftで書かれたウィンドウ管理アプリ。 [![][OSS] ![][FREE]](https://github.com/rxhanson/Rectangle)
+* [Restage](https://getrestage.app) - スリープ、ロック、ドッキング、モニターの変更の後に、各ウィンドウを元のディスプレイ、デスクトップ、位置、サイズに戻すメニューバーアプリ。
 * [ShiftIt](https://github.com/fikovnik/ShiftIt) - OSXでウィンドウのサイズと位置を管理。 [![][OSS]](https://github.com/fikovnik/ShiftIt) ![][FREE]
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - コンテキストごとにまとめたアプリ群を1つのホットキーで切り替えるツール。 [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)
 * [Show Desktop](https://stanczykwyatt.github.io/show-desktop/) - ワンクリックまたはショートカットですべてのウインドウを隠してデスクトップを表示し、もう一度押すと元どおりに戻すメニューバーアプリ。 [![][OSS]](https://github.com/stanczykwyatt/show-desktop) ![][FREE] ![][NAT]
