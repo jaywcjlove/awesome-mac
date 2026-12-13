@@ -1220,6 +1220,7 @@ Awesome Mac
 * [LazyTune](https://github.com/Vic3z/LazyTune) - アプリ別音量ミキサーとブラウザ・デスクトッププレーヤー対応のユニバーサルメディアキー（F7/F8/F9）コントローラーを備えた軽量メニューバーアプリ。 [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
 * [LMMS](https://lmms.io) - 音楽制作向けのオープンソースDAW。 [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - ffmpegを使用した素早くロスレスなビデオ・オーディオトリミングのためのクロスプラットフォームツール。 [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
+* [Luce Player](https://luce.d0d0d9.org/) - MKV の Dolby Vision と HDR をシステム標準の HDR パイプラインで再生し、QuickTime と同じ色で表示するオープンソースのビデオプレーヤー。 [![][OSS]](https://github.com/beyond009/luce-player) ![][FREE] ![][NAT]
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - 単語ごとのグロー演出に対応した同期歌詞プレーヤー。 [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
 * [LyricsX](https://github.com/ddddxxx/LyricsX) - iTunes、Spotify、Vox用の歌詞表示。 [![][OSS]](https://github.com/ddddxxx/LyricsX) ![][FREE]
 * [Lyrimuse](https://github.com/Yudaotor/lyrimuse) - Apple Music、Spotify、QQ Music、NetEase Cloud Music、Kugou、ブラウザ内の YouTube Music / Spotify Web に対応した単語単位同期のデスクトップ歌詞。 [![][OSS]](https://github.com/Yudaotor/lyrimuse) ![][FREE]
