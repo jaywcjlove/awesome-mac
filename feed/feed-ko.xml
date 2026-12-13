@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:08:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:40:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Easy Write</title>
+      <link>https://www.onekapisch.com/products/easy-write/</link>
+      <guid isPermaLink="false">53af2c059ae9b83024bfd81e82d06a383d580722:Easy Write</guid>
+      <pubDate>Sun, 13 Dec 2026 03:40:26 GMT</pubDate>
+      <category>번역 도구</category>
+      <description>Category: 번역 도구
+App: Easy Write
+Description: 기기 내 Apple Intelligence로 선택한 텍스트를 그 자리에서 번역하거나 다시 쓰며, 격식체 또는 비격식체 어조를 고를 수 있습니다.
+Website: https://www.onekapisch.com/products/easy-write/
+Open Source: https://github.com/onekapisch/easy-write
+Commit: Add Easy Write to Translation Tools (#4356)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
+      <content:encoded><![CDATA[Category: 번역 도구<br/>App: Easy Write<br/>Description: 기기 내 Apple Intelligence로 선택한 텍스트를 그 자리에서 번역하거나 다시 쓰며, 격식체 또는 비격식체 어조를 고를 수 있습니다.<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
+    </item>
     <item>
       <title>HacBox</title>
       <link>https://github.com/hacrubin/HacBox</link>
@@ -718,21 +733,6 @@ Open Source: https://github.com/rgdevment/Tisty
 Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac</description>
       <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 노트 작성<br/>App: Tisty<br/>Description: 일반 Markdown 메모, 문서, 작업을 위한 로컬 우선 오픈 소스 워크스페이스. 선택적 암호화 동기화와 로컬 MCP 서버 지원.<br/>Website: https://www.tisty.app/<br/>Open Source: https://github.com/rgdevment/Tisty<br/>Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac]]></content:encoded>
-    </item>
-    <item>
-      <title>Needle</title>
-      <link>https://yorben.me/needle/</link>
-      <guid isPermaLink="false">f4cf042645b15367614c1e426b9c519817f4ffeb:Needle</guid>
-      <pubDate>Tue, 08 Dec 2026 05:50:34 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: Needle
-Description: Dock 옆 빈 구석에 지금 재생 중인 곡을 보여 줍니다: 커버와 커버 색으로 된 제목. 음악, Spotify 등 지금 재생 중에 나타나는 모든 앱을 지원합니다.
-Website: https://yorben.me/needle/
-Open Source: https://github.com/Yvsleyen00941/Needle
-Commit: Add Needle (#5618)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Needle<br/>Description: Dock 옆 빈 구석에 지금 재생 중인 곡을 보여 줍니다: 커버와 커버 색으로 된 제목. 음악, Spotify 등 지금 재생 중에 나타나는 모든 앱을 지원합니다.<br/>Website: https://yorben.me/needle/<br/>Open Source: https://github.com/Yvsleyen00941/Needle<br/>Commit: Add Needle (#5618)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb]]></content:encoded>
     </item>
   </channel>
 </rss>
