@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:08:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:40:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Easy Write</title>
+      <link>https://www.onekapisch.com/products/easy-write/</link>
+      <guid isPermaLink="false">53af2c059ae9b83024bfd81e82d06a383d580722:Easy Write</guid>
+      <pubDate>Sun, 13 Dec 2026 03:40:26 GMT</pubDate>
+      <category>Ferramentas de Tradução</category>
+      <description>Category: Ferramentas de Tradução
+App: Easy Write
+Description: Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal.
+Website: https://www.onekapisch.com/products/easy-write/
+Open Source: https://github.com/onekapisch/easy-write
+Commit: Add Easy Write to Translation Tools (#4356)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Tradução<br/>App: Easy Write<br/>Description: Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal.<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
+    </item>
     <item>
       <title>HacBox</title>
       <link>https://github.com/hacrubin/HacBox</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/ProxedService/zapret2-mac
 Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f</description>
       <content:encoded><![CDATA[Category: Ferramentas de Proxy e VPN<br/>App: Zapret2Mac<br/>Description: App na barra de menus que restaura o YouTube e o Discord quando o provedor os filtra com DPI, usando o motor zapret2 sem VPN.<br/>Open Source: https://github.com/ProxedService/zapret2-mac<br/>Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f]]></content:encoded>
-    </item>
-    <item>
-      <title>MyXterm</title>
-      <link>https://myxterm.org</link>
-      <guid isPermaLink="false">2c4024de4204cf0f77417681ea18f2344cb1a8a6:MyXterm</guid>
-      <pubDate>Sat, 05 Dec 2026 11:46:21 GMT</pubDate>
-      <category>Aplicativos de Terminal</category>
-      <description>Category: Aplicativos de Terminal
-App: MyXterm
-Description: Cliente SSH e gerenciador de conexões de código aberto com terminais SSH, Telnet e serial em abas, painel SFTP, túneis e abas RDP e VNC integradas.
-Website: https://myxterm.org
-Open Source: https://github.com/adramelech/MyXterm
-Commit: Add MyXterm to Terminal Apps (#5474)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
-      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: MyXterm<br/>Description: Cliente SSH e gerenciador de conexões de código aberto com terminais SSH, Telnet e serial em abas, painel SFTP, túneis e abas RDP e VNC integradas.<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
     </item>
   </channel>
 </rss>
