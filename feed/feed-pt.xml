@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:40:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:47:54 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TouchBar Layers</title>
+      <link>https://github.com/Genesius001/touchbar-layers</link>
+      <guid isPermaLink="false">ec5792aa83fbfdd4026640bd4fe310b4f6861d11:TouchBar Layers</guid>
+      <pubDate>Sun, 13 Dec 2026 04:47:54 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: TouchBar Layers
+Description: App de código aberto para a Touch Bar que mostra os limites de uso do Claude e do Codex com o tempo até a redefinição, além de camadas de status e de apps alternadas com Fn.
+Open Source: https://github.com/Genesius001/touchbar-layers
+Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: TouchBar Layers<br/>Description: App de código aberto para a Touch Bar que mostra os limites de uso do Claude e do Codex com o tempo até a redefinição, além de camadas de status e de apps alternadas com Fn.<br/>Open Source: https://github.com/Genesius001/touchbar-layers<br/>Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11]]></content:encoded>
+    </item>
     <item>
       <title>Easy Write</title>
       <link>https://www.onekapisch.com/products/easy-write/</link>
@@ -717,20 +731,6 @@ Open Source: https://github.com/syky27/hue-configurator
 Commit: Add Hue Configurator to General Tools (#5499)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Hue Configurator<br/>Description: Configure uma casa Philips Hue: cômodos e zonas, cenas, programas de interruptores e sensores de movimento, atualizações de firmware e backups da bridge, só pela rede local.<br/>Open Source: https://github.com/syky27/hue-configurator<br/>Commit: Add Hue Configurator to General Tools (#5499)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed]]></content:encoded>
-    </item>
-    <item>
-      <title>Zapret2Mac</title>
-      <link>https://github.com/ProxedService/zapret2-mac</link>
-      <guid isPermaLink="false">79cdf2bd82784030fdf75074358f571038a7eb4f:Zapret2Mac</guid>
-      <pubDate>Sun, 06 Dec 2026 02:29:51 GMT</pubDate>
-      <category>Ferramentas de Proxy e VPN</category>
-      <description>Category: Ferramentas de Proxy e VPN
-App: Zapret2Mac
-Description: App na barra de menus que restaura o YouTube e o Discord quando o provedor os filtra com DPI, usando o motor zapret2 sem VPN.
-Open Source: https://github.com/ProxedService/zapret2-mac
-Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Proxy e VPN<br/>App: Zapret2Mac<br/>Description: App na barra de menus que restaura o YouTube e o Discord quando o provedor os filtra com DPI, usando o motor zapret2 sem VPN.<br/>Open Source: https://github.com/ProxedService/zapret2-mac<br/>Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f]]></content:encoded>
     </item>
   </channel>
 </rss>
