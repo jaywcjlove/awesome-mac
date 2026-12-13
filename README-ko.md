@@ -1561,6 +1561,7 @@ Awesome Mac
 * [ftop](https://github.com/Nongfsq/ftop) - 어떤 창 크기에도 레이아웃이 맞춰지는 Apple Silicon용 플로팅 시스템 모니터로, 코어별 사용률과 주파수, GPU, 메모리 압력, 네트워크를 표시합니다. [![][OSS]](https://github.com/Nongfsq/ftop) ![][FREE] ![][NAT]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - 메뉴 막대나 단축키로 흑백 화면을 켜고 끄는 도구. [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [IconCraft](https://iconcraft.co) - 어떤 Mac 앱이든 익숙한 이름과 아이콘으로 바꿔 줍니다. 앱 자체는 변경되지 않습니다. [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
+* [Mac Deck Studio](https://affinity-ops.github.io/mac-deck-studio/) - iPad, iPhone, 브라우저 또는 Android 태블릿을 로컬 macOS Stream Deck 컨트롤러로 바꿔 주는 앱으로, 24개 자동 전환 애드온 팩(Adobe, Final Cut, DaVinci, Logic, OBS v5, Home Assistant), CoreMIDI 페이더, Elgato/WLED/Hue 조명 슬라이더 및 MCP 서버를 내장합니다. [![][OSS]](https://github.com/affinity-ops/mac-deck-studio) ![][FREE]
 * [MaCursor](https://github.com/writronic/MaCursor) - macOS용 커스텀 커서 테마 도구. [![][OSS]](https://github.com/writronic/MaCursor) ![][FREE]
 * [MagicQuit](https://magicquit.com/) - 비활성 앱을 자동 종료해 리소스와 화면을 정리하는 도구. [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
 * [Matcha](https://github.com/jakeantelis/Matcha) - 시각적 타이머와 플로팅 배지를 제공하고 실행 중인 AI 코딩 에이전트를 감지해 Mac을 깨어 있게 하는 도구. [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
