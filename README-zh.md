@@ -639,6 +639,7 @@ Awesome Mac
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - 支持标注、自定义边框和本地 OCR 的免费原生截图编辑器（尚未经 Apple 公证的预览版）。 [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - 开源的截图工具，支持 macOS 和 Windows，提供箭头、编号标注，以及不读取被遮挡像素的模糊。 [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
 * [Xnip](http://xnipapp.com/) - 免费好用的滚动截屏利器。[![][APP]](https://apps.apple.com/cn/app/xnip-handy-screenshot-app/id1221250572?platform=mac) ![][FREE]
+* [YetiShot](https://yetishot.com/) - 按标题查找窗口，无需切换应用即可截图。 ![][NAT]
 * [图几（Tuji）](https://tuji.app/) - 截图、标注并美化。[![][APP]](https://apps.apple.com/cn/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [截图(Jietu)](http://jietu.qq.com/) - 截图附带强大的标注功能，腾讯作品。![][FREE]
 * [Shotbox](https://box.gatheon.com) - 菜单栏截图工具，截图后在本机识别图里的文字并自动起标题，之后凭图里的一个词就能搜回原图，支持滚动长截图。 [![][OSS]](https://github.com/depthsky2016/shotbox) ![][FREE]
