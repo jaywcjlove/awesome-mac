@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:02:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:12:00 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>VoiceBridge</title>
+      <link>https://github.com/diegoyleowu/VoiceBridge</link>
+      <guid isPermaLink="false">324efe504a6270d71d9b4c2dfd29c5bf54a15f31:VoiceBridge</guid>
+      <pubDate>Sun, 13 Dec 2026 08:12:00 GMT</pubDate>
+      <category>Voice-to-Text</category>
+      <description>Category: Voice-to-Text
+App: VoiceBridge
+Description: Use your phone keyboard&apos;s voice typing to type into any focused input on your Mac over the local network, with no phone app, account or cloud.
+Open Source: https://github.com/diegoyleowu/VoiceBridge
+Commit: Add VoiceBridge to Voice-to-Text (#5813)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/324efe504a6270d71d9b4c2dfd29c5bf54a15f31</description>
+      <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: VoiceBridge<br/>Description: Use your phone keyboard&apos;s voice typing to type into any focused input on your Mac over the local network, with no phone app, account or cloud.<br/>Open Source: https://github.com/diegoyleowu/VoiceBridge<br/>Commit: Add VoiceBridge to Voice-to-Text (#5813)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/324efe504a6270d71d9b4c2dfd29c5bf54a15f31]]></content:encoded>
+    </item>
     <item>
       <title>Gzyms</title>
       <link>https://gzyms.dev</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/Dark-Shaun/NotchStudio
 Commit: Add Notch Studio to Menu Bar Tools (#5643)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a7d7cc1d92db2d3c956051f43e52191662305af</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Notch Studio<br/>Description: Open-source editor for designing your own notch island by dragging in widgets like a focus timer, Now Playing, your next meeting and a word goal, then publishing it to the real notch.<br/>Website: https://dark-shaun.github.io/NotchStudio/<br/>Open Source: https://github.com/Dark-Shaun/NotchStudio<br/>Commit: Add Notch Studio to Menu Bar Tools (#5643)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a7d7cc1d92db2d3c956051f43e52191662305af]]></content:encoded>
-    </item>
-    <item>
-      <title>Dranslate</title>
-      <link>https://itchworks.net/en/dranslate</link>
-      <guid isPermaLink="false">7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f:Dranslate</guid>
-      <pubDate>Tue, 08 Dec 2026 15:49:55 GMT</pubDate>
-      <category>Translation Tools</category>
-      <description>Category: Translation Tools
-App: Dranslate
-Description: Menu bar translator that shows the translation of selected text in a small window right next to it, using Apple Translation or, optionally, Gemini.
-Website: https://itchworks.net/en/dranslate
-Open Source: https://github.com/taeStyle/Dranslate
-Commit: Add Dranslate (#5596)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f</description>
-      <content:encoded><![CDATA[Category: Translation Tools<br/>App: Dranslate<br/>Description: Menu bar translator that shows the translation of selected text in a small window right next to it, using Apple Translation or, optionally, Gemini.<br/>Website: https://itchworks.net/en/dranslate<br/>Open Source: https://github.com/taeStyle/Dranslate<br/>Commit: Add Dranslate (#5596)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f]]></content:encoded>
     </item>
   </channel>
 </rss>
