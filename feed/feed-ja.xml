@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:08:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:40:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Easy Write</title>
+      <link>https://www.onekapisch.com/products/easy-write/</link>
+      <guid isPermaLink="false">53af2c059ae9b83024bfd81e82d06a383d580722:Easy Write</guid>
+      <pubDate>Sun, 13 Dec 2026 03:40:26 GMT</pubDate>
+      <category>翻訳ツール</category>
+      <description>Category: 翻訳ツール
+App: Easy Write
+Description: 端末上の Apple Intelligence で、選択したテキストをその場で翻訳または書き直し。フォーマルかカジュアルな口調を選べます。
+Website: https://www.onekapisch.com/products/easy-write/
+Open Source: https://github.com/onekapisch/easy-write
+Commit: Add Easy Write to Translation Tools (#4356)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
+      <content:encoded><![CDATA[Category: 翻訳ツール<br/>App: Easy Write<br/>Description: 端末上の Apple Intelligence で、選択したテキストをその場で翻訳または書き直し。フォーマルかカジュアルな口調を選べます。<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
+    </item>
     <item>
       <title>HacBox</title>
       <link>https://github.com/hacrubin/HacBox</link>
@@ -718,21 +733,6 @@ Open Source: https://github.com/rgdevment/Tisty
 Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac</description>
       <content:encoded><![CDATA[Category: 読み書きツール / メモ・ノート<br/>App: Tisty<br/>Description: プレーンなMarkdownのメモ、ドキュメント、タスクを扱うローカルファーストのオープンソースワークスペース。任意の暗号化同期とローカルMCPサーバーに対応。<br/>Website: https://www.tisty.app/<br/>Open Source: https://github.com/rgdevment/Tisty<br/>Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac]]></content:encoded>
-    </item>
-    <item>
-      <title>Needle</title>
-      <link>https://yorben.me/needle/</link>
-      <guid isPermaLink="false">f4cf042645b15367614c1e426b9c519817f4ffeb:Needle</guid>
-      <pubDate>Tue, 08 Dec 2026 05:50:34 GMT</pubDate>
-      <category>オーディオ・ビデオツール</category>
-      <description>Category: オーディオ・ビデオツール
-App: Needle
-Description: Dock の横の空いた隅に再生中の曲を表示する。ジャケットと、ジャケットの色で書かれた曲名。ミュージック、Spotify など「再生中」に出るすべてのアプリに対応。
-Website: https://yorben.me/needle/
-Open Source: https://github.com/Yvsleyen00941/Needle
-Commit: Add Needle (#5618)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Needle<br/>Description: Dock の横の空いた隅に再生中の曲を表示する。ジャケットと、ジャケットの色で書かれた曲名。ミュージック、Spotify など「再生中」に出るすべてのアプリに対応。<br/>Website: https://yorben.me/needle/<br/>Open Source: https://github.com/Yvsleyen00941/Needle<br/>Commit: Add Needle (#5618)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f4cf042645b15367614c1e426b9c519817f4ffeb]]></content:encoded>
     </item>
   </channel>
 </rss>
