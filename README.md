@@ -424,6 +424,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [PDFsail](https://pdfsail.com/) - All-in-one PDF tool for editing, converting, merging, compressing, and OCR.
 * [TableTool](https://tabletool.io/) - Effortless CSV Browser!
 * [Heynote](https://heynote.com/) - A dedicated scratchpad for developers. ![][FREE] ![][OSS]
+* [Hearem](https://hearem.cc/en/) - AI text-to-speech reader for Mac that reads selected text from any app aloud, turns PDFs, webpages, and ebooks into natural speech with live sentence highlighting and MP3 export.
 
 ## Developer Tools
 
