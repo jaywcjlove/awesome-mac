@@ -1816,7 +1816,7 @@ Awesome Mac
 * [SpaceMap](https://github.com/renkagod/spacemap) - ディスクをズームで掘り下げられる入れ子のツリーマップとして描くディスク使用量アナライザー。スキャン中もリアルタイムに表示されます。 [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 無料オープンソースのディスク使用量アナライザー。サンバーストとツリーマップでディスクやクラウドストレージを可視化。 [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
 * [Sseuksak](https://itchworks.net/en/sseuksak) - スケジュールに合わせてキャッシュ・ログ・開発ツールの不要ファイル・古い大きなファイル・重複ファイル・アプリの残りを探し、すべてゴミ箱へ移すメニューバークリーナー。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
-* [TidyByte](https://tidybyte.site/mac) - 不要ファイル・重複ファイル・アプリの残りを探してゴミ箱へ移す、システムモニター付きのオープンソースの Mac クリーナー兼アンインストーラー。 [![][OSS]](https://github.com/YORDINDIA/tidybyte) ![][FREE] ![][NAT]
+* [TidyByte](https://tidybyte.site/mac) - 不要ファイル・重複ファイル・アプリの残存ファイルを探し、削除するファイルだけをゴミ箱へ移すオープンソースの Mac 向け直接配布クリーナー兼アンインストーラーで、システムモニターも搭載。 [![][OSS]](https://github.com/YORDINDIA/tidybyte) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 項目をゴミ箱へ移すだけのオープンソースのディスククリーナー。重複ファイルの削除前にプロジェクトのスクリプトが参照していないか確認。 [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
 
 ### ファイル管理ツール
