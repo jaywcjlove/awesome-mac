@@ -248,6 +248,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **MacMD Viewer** - A read-only Markdown viewer with Quick Look previews, Mermaid diagrams and PDF export.
   * Website: [macmdviewer.com](https://macmdviewer.com)
   * Download: [Download](https://macmdviewer.com/download)
+* **Markio** - Read-only Markdown viewer that renders without a web engine, reloads in place when the file changes, and draws Mermaid diagrams offline. $1.99 once.
+  * Website: [markio.korchasa.dev](https://markio.korchasa.dev/)
+  * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6781874190?mt=12)
 * **TypeNod** - Mac input method that previews on-device translations as you type and inserts them on confirmation. US$9.90 once.
   * Website: [typenod.com](https://typenod.com/)
 * **Yap** - Voice dictation that types into any app, with speech recognized on the Mac. Paid after a free trial.
