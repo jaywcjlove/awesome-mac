@@ -945,6 +945,7 @@ Awesome Mac
 * [AMR](https://amraudio.app) - 자동 비트퍼펙트 DAC 샘플레이트 전환, 64비트 DSD256/PCM DSP, 룸 Auto-PEQ 보정 및 스마트폰·태블릿 원격 제어를 지원하는 Apple Music용 메뉴 막대 오디오 서버. [![][OSS]](https://github.com/1orgar/amr) ![][FREE]
 * [BeMyEars](https://www.bemyears.cn/) - 온디바이스 전사와 다국어 자막을 지원하는 실시간 자막 도구. ![][FREE]
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - 다양한 오디오와 비디오 포맷을 지원하는 미디어 플레이어.
+* [SimulSub](https://github.com/CHC108/SimulSub-app) - 시스템 오디오를 실시간으로 번역해 화면에 자막으로 표시하는 실시간 자막 도구. ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - 빠른 재생 제어에 초점을 맞춘 가벼운 Spotify 플레이어. [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [Spotify](https://www.spotify.com/) - 수백만 곡의 노래를 즐길 수 있는 디지털 음악 서비스. ![][FREE]
 
