@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:02:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:12:00 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>VoiceBridge</title>
+      <link>https://github.com/diegoyleowu/VoiceBridge</link>
+      <guid isPermaLink="false">324efe504a6270d71d9b4c2dfd29c5bf54a15f31:VoiceBridge</guid>
+      <pubDate>Sun, 13 Dec 2026 08:12:00 GMT</pubDate>
+      <category>音声テキスト変換</category>
+      <description>Category: 音声テキスト変換
+App: VoiceBridge
+Description: スマホのキーボードの音声入力で、ローカルネットワーク経由で Mac のフォーカス中の入力欄に文字を入力できるツール。スマホアプリ、アカウント、クラウドは不要。
+Open Source: https://github.com/diegoyleowu/VoiceBridge
+Commit: Add VoiceBridge to Voice-to-Text (#5813)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/324efe504a6270d71d9b4c2dfd29c5bf54a15f31</description>
+      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: VoiceBridge<br/>Description: スマホのキーボードの音声入力で、ローカルネットワーク経由で Mac のフォーカス中の入力欄に文字を入力できるツール。スマホアプリ、アカウント、クラウドは不要。<br/>Open Source: https://github.com/diegoyleowu/VoiceBridge<br/>Commit: Add VoiceBridge to Voice-to-Text (#5813)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/324efe504a6270d71d9b4c2dfd29c5bf54a15f31]]></content:encoded>
+    </item>
     <item>
       <title>Gzyms</title>
       <link>https://gzyms.dev</link>
@@ -718,20 +732,6 @@ Open Source: https://github.com/wata/AudioAnchor
 Commit: Add AudioAnchor to Audio and Video Tools (EN/ZH/JA/KO/PT) (#4180)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/72791c758f302ade3eb8f86e4d2f25bb29507901</description>
       <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: AudioAnchor<br/>Description: 選んだデバイス（AirPodsなど）にサウンド出力を固定し、macOSが切り替えても元に戻すメニューバーアプリ。<br/>Open Source: https://github.com/wata/AudioAnchor<br/>Commit: Add AudioAnchor to Audio and Video Tools (EN/ZH/JA/KO/PT) (#4180)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/72791c758f302ade3eb8f86e4d2f25bb29507901]]></content:encoded>
-    </item>
-    <item>
-      <title>GitPico</title>
-      <link>https://github.com/WillSuo-Github/GitPico</link>
-      <guid isPermaLink="false">55245e16452879c8c9873ff049e4e8f583953bfb:GitPico</guid>
-      <pubDate>Tue, 08 Dec 2026 09:55:29 GMT</pubDate>
-      <category>開発ツール / バージョン管理</category>
-      <description>Category: 開発ツール / バージョン管理
-App: GitPico
-Description: SwiftUI で構築されたネイティブ macOS Git クライアント。ハンク/行単位のステージング、インタラクティブリベース、Worktree、ローカル変更の復元に対応。
-Open Source: https://github.com/WillSuo-Github/GitPico
-Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb</description>
-      <content:encoded><![CDATA[Category: 開発ツール / バージョン管理<br/>App: GitPico<br/>Description: SwiftUI で構築されたネイティブ macOS Git クライアント。ハンク/行単位のステージング、インタラクティブリベース、Worktree、ローカル変更の復元に対応。<br/>Open Source: https://github.com/WillSuo-Github/GitPico<br/>Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb]]></content:encoded>
     </item>
   </channel>
 </rss>
