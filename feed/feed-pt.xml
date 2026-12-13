@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:02:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:16:04 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tabularis</title>
+      <link>https://tabularis.dev</link>
+      <guid isPermaLink="false">136f837b5ab4e4b20c0d0bbf1a351088a3053269:Tabularis</guid>
+      <pubDate>Sun, 13 Dec 2026 08:16:04 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Bancos de dados</category>
+      <description>Category: Ferramentas para Desenvolvedores / Bancos de dados
+App: Tabularis
+Description: Cliente SQL de código aberto para MySQL, PostgreSQL e SQLite, com plugins de driver para outros bancos de dados, notebooks SQL e EXPLAIN visual.
+Website: https://tabularis.dev
+Open Source: https://github.com/TabularisDB/tabularis
+Commit: Add Tabularis to Databases (#5815)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Bancos de dados<br/>App: Tabularis<br/>Description: Cliente SQL de código aberto para MySQL, PostgreSQL e SQLite, com plugins de driver para outros bancos de dados, notebooks SQL e EXPLAIN visual.<br/>Website: https://tabularis.dev<br/>Open Source: https://github.com/TabularisDB/tabularis<br/>Commit: Add Tabularis to Databases (#5815)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269]]></content:encoded>
+    </item>
     <item>
       <title>Gzyms</title>
       <link>https://gzyms.dev</link>
@@ -718,21 +733,6 @@ Open Source: https://github.com/trenchrun/heres
 Commit: Add Heres to Version Control (#5546)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c</description>
       <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: Heres<br/>Description: Cliente Git leve para trabalhar ao lado de agentes de programação com IA, com visão geral de worktrees, notas dos agentes e revisões de diffs.<br/>Open Source: https://github.com/trenchrun/heres<br/>Commit: Add Heres to Version Control (#5546)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c]]></content:encoded>
-    </item>
-    <item>
-      <title>PastePlus</title>
-      <link>https://pasteplus.akang.store/en</link>
-      <guid isPermaLink="false">3e310ed5e92c110422a72b50f7c5243dccde36e0:PastePlus</guid>
-      <pubDate>Sun, 06 Dec 2026 15:17:39 GMT</pubDate>
-      <category>Utilitários / Ferramentas de Área de Transferência</category>
-      <description>Category: Utilitários / Ferramentas de Área de Transferência
-App: PastePlus
-Description: Histórico de área de transferência nativo em Swift 6 (modos Varal, Cartões e Seguir Cursor), captura de tela com anotações e rolagem, gravação com zoom automático, fixação na tela e colagem — 100% local, para macOS e Windows.
-Website: https://pasteplus.akang.store/en
-Open Source: https://github.com/k7airos/PastePlus
-Commit: Add PastePlus to Clipboard Tools (#5534)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Área de Transferência<br/>App: PastePlus<br/>Description: Histórico de área de transferência nativo em Swift 6 (modos Varal, Cartões e Seguir Cursor), captura de tela com anotações e rolagem, gravação com zoom automático, fixação na tela e colagem — 100% local, para macOS e Windows.<br/>Website: https://pasteplus.akang.store/en<br/>Open Source: https://github.com/k7airos/PastePlus<br/>Commit: Add PastePlus to Clipboard Tools (#5534)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e310ed5e92c110422a72b50f7c5243dccde36e0]]></content:encoded>
     </item>
   </channel>
 </rss>
