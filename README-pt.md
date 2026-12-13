@@ -497,6 +497,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ILLA Cloud](https://github.com/illacloud/illa-builder) - Criador de ferramentas internas de baixo código. [![][OSS]](https://github.com/illacloud/illa-builder)
 * [ImHex](https://imhex.werwolv.net/) - Editor hexadecimal para engenheiros reversos e programadores. [![][OSS]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [Integrity](https://peacockmedia.software/mac/integrity/free.html) - Verificador gratuito de links de sites para Mac. ![][FREE]
+* [iphone-control](https://derrors.github.io/iphone-control/en/) - Daemon Rust em binário único, servidor MCP e visualizador web de 60 fps para controlar iPhones e iPads reais via USB ou Wi-Fi sem Xcode ou jailbreak. [![][OSS]](https://github.com/Derrors/iphone-control) ![][FREE]
 * [JET Pilot](https://jet-pilot.app/) - Cliente desktop de Kubernetes de código aberto para trabalhar com vários clusters, namespaces e contas de nuvem. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - Espaço de trabalho JSON local-first para formatar, editar, comparar, converter, validar e extrair JSON de logs. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - Compare textos, imagens e pastas.
