@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:22:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:27:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DevDock</title>
+      <link>https://github.com/Osama-Yusuf/devdock</link>
+      <guid isPermaLink="false">f11a07df6c0d3f37184ba83746b34c9030d1eb61:DevDock</guid>
+      <pubDate>Sun, 13 Dec 2026 08:27:55 GMT</pubDate>
+      <category>開発ツール / 開発者ユーティリティ</category>
+      <description>Category: 開発ツール / 開発者ユーティリティ
+App: DevDock
+Description: Mac で動いている開発サーバーが、どのプロジェクトとターミナルセッションのものかを表示する開発サーバー・ポートモニター。
+Open Source: https://github.com/Osama-Yusuf/devdock
+Commit: Add DevDock to Developer Utilities (#5819)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: DevDock<br/>Description: Mac で動いている開発サーバーが、どのプロジェクトとターミナルセッションのものかを表示する開発サーバー・ポートモニター。<br/>Open Source: https://github.com/Osama-Yusuf/devdock<br/>Commit: Add DevDock to Developer Utilities (#5819)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61]]></content:encoded>
+    </item>
     <item>
       <title>TouchBar Studio</title>
       <link>https://github.com/csmunozgonzalez/touchbar-studio</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/Dark-Shaun/NotchStudio
 Commit: Add Notch Studio to Menu Bar Tools (#5643)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a7d7cc1d92db2d3c956051f43e52191662305af</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Notch Studio<br/>Description: フォーカスタイマー、再生中の曲、次の予定、文字数目標などのウィジェットを並べて自分だけのノッチアイランドをデザインし、実際のノッチに表示できるオープンソースのエディタ。<br/>Website: https://dark-shaun.github.io/NotchStudio/<br/>Open Source: https://github.com/Dark-Shaun/NotchStudio<br/>Commit: Add Notch Studio to Menu Bar Tools (#5643)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7a7d7cc1d92db2d3c956051f43e52191662305af]]></content:encoded>
-    </item>
-    <item>
-      <title>Dranslate</title>
-      <link>https://itchworks.net/en/dranslate</link>
-      <guid isPermaLink="false">7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f:Dranslate</guid>
-      <pubDate>Tue, 08 Dec 2026 15:49:55 GMT</pubDate>
-      <category>翻訳ツール</category>
-      <description>Category: 翻訳ツール
-App: Dranslate
-Description: 選択したテキストの翻訳をすぐ横の小さなウィンドウに表示するメニューバー翻訳ツールで、Apple翻訳を使い、Geminiも選択可能。
-Website: https://itchworks.net/en/dranslate
-Open Source: https://github.com/taeStyle/Dranslate
-Commit: Add Dranslate (#5596)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f</description>
-      <content:encoded><![CDATA[Category: 翻訳ツール<br/>App: Dranslate<br/>Description: 選択したテキストの翻訳をすぐ横の小さなウィンドウに表示するメニューバー翻訳ツールで、Apple翻訳を使い、Geminiも選択可能。<br/>Website: https://itchworks.net/en/dranslate<br/>Open Source: https://github.com/taeStyle/Dranslate<br/>Commit: Add Dranslate (#5596)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7964f87fa68e3a8f99c7dd2c11e2e4c9acd8e55f]]></content:encoded>
     </item>
   </channel>
 </rss>
