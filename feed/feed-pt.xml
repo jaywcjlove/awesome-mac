@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:05:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:08:53 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>HacBox</title>
+      <link>https://github.com/hacrubin/HacBox</link>
+      <guid isPermaLink="false">ed534c47e9147b40524d8a9dcd537c5f76cf6dd2:HacBox</guid>
+      <pubDate>Sun, 13 Dec 2026 03:08:53 GMT</pubDate>
+      <category>Ferramentas de Proxy e VPN</category>
+      <description>Category: Ferramentas de Proxy e VPN
+App: HacBox
+Description: Cliente de proxy multiplataforma baseado em sing-box para macOS, Windows e Android, com suporte a VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, importação Clash/Mihomo YAML, roteamento TUN por aplicativo e sincronização WebDAV AES-256.
+Open Source: https://github.com/hacrubin/HacBox
+Commit: Add HacBox to Proxy and VPN Tools (#5754)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Proxy e VPN<br/>App: HacBox<br/>Description: Cliente de proxy multiplataforma baseado em sing-box para macOS, Windows e Android, com suporte a VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, importação Clash/Mihomo YAML, roteamento TUN por aplicativo e sincronização WebDAV AES-256.<br/>Open Source: https://github.com/hacrubin/HacBox<br/>Commit: Add HacBox to Proxy and VPN Tools (#5754)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2]]></content:encoded>
+    </item>
     <item>
       <title>DockFixer</title>
       <link>https://reppden.github.io/dockfixer/</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/adramelech/MyXterm
 Commit: Add MyXterm to Terminal Apps (#5474)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
       <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: MyXterm<br/>Description: Cliente SSH e gerenciador de conexões de código aberto com terminais SSH, Telnet e serial em abas, painel SFTP, túneis e abas RDP e VNC integradas.<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
-    </item>
-    <item>
-      <title>Freshen</title>
-      <link>https://freshen.gatheon.com</link>
-      <guid isPermaLink="false">82f96df72f91c4274f0a547b87acb6c51a708a8f:Freshen</guid>
-      <pubDate>Sat, 05 Dec 2026 09:12:08 GMT</pubDate>
-      <category>Utilitários / Ferramentas gerais</category>
-      <description>Category: Utilitários / Ferramentas gerais
-App: Freshen
-Description: Atualiza todos os apps da pasta Aplicativos a partir do feed de cada app, do Homebrew, do GitHub ou da App Store, guarda a versão anterior por 3 dias para reverter e traz uma lista de apps com assinatura de desenvolvedor verificada.
-Website: https://freshen.gatheon.com
-Open Source: https://github.com/depthsky2016/freshen
-Commit: Add Freshen to General Tools (#5482)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Freshen<br/>Description: Atualiza todos os apps da pasta Aplicativos a partir do feed de cada app, do Homebrew, do GitHub ou da App Store, guarda a versão anterior por 3 dias para reverter e traz uma lista de apps com assinatura de desenvolvedor verificada.<br/>Website: https://freshen.gatheon.com<br/>Open Source: https://github.com/depthsky2016/freshen<br/>Commit: Add Freshen to General Tools (#5482)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f]]></content:encoded>
     </item>
   </channel>
 </rss>
