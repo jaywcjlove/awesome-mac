@@ -1272,7 +1272,6 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ScreenFlow](https://www.telestream.net/screenflow/) - Screencasting and video editing software.
 * [Shotcut](https://www.shotcut.org) - Free open-source video editor. [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - Turn videos into storyboard images with smart frame selection, manual refinement, and local PNG/JPG export. [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
-* [SimulSub](https://github.com/CHC108/SimulSub-app) - Live captioning tool that translates any system audio into on-screen subtitles. ![][FREE]
 * [Smorza](https://smorza.app) - Menu bar volume mixer that gives each app its own volume, mute, and output device. [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - Native music player with synchronized lyrics and menu bar and notch playback controls. [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - Native YouTube Music app with an equalizer, visualizer and synced lyrics. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
@@ -1491,6 +1490,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - Translation app and browser extension powered by AI models. [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
 * [ScreenTranslate](https://screentranslate.filient.ai/) - Capture any area or select text to translate instantly, fully on-device. [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
 * [Seven](https://github.com/crismakes/Seven) - Menu bar tool that translates text directly on screenshots, with annotation and on-device OCR. [![][OSS]](https://github.com/crismakes/Seven) ![][FREE]
+* [SimulSub](https://github.com/CHC108/SimulSub-app) - Live captioning tool that translates any system audio into on-screen subtitles. ![][FREE]
 * [SwaprTrans](https://linrol.github.io/swapr-trans/) - Lightweight (<2MB) native menu bar tool for select-and-space translation and in-place Enter rewrite, powered by Apple's on-device model. [![][OSS]](https://github.com/linrol/swapr-trans) ![][FREE]
 * [Tercana](https://rumpony.github.io/Tercana/) - Menu bar companion for PS5 Remote Play: live on-device subtitle translation into any language, plus a PSN trophy tracker. [![][OSS]](https://github.com/Rumpony/Tercana) ![][FREE]
 * [Tlumach](https://github.com/jlab13/tlumach) - Keyboard-first menu bar translator for selected text, with Google, DeepL and on-device Apple engines. [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]

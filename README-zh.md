@@ -1045,7 +1045,6 @@ Awesome Mac
 * [Recordia](https://sindresorhus.com/recordia) - 直接从菜单栏或使用全局键盘快捷键录制音频。 [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
 * [ScreenFlow](http://www.telestream.net/screenflow/) - 屏幕和视频编辑软件。
 * [Shotcut](https://www.shotcut.org) - 免费开源视频编辑器。 [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
-* [SimulSub](https://github.com/CHC108/SimulSub-app) - 将系统音频实时翻译成屏幕字幕的实时字幕工具。 ![][FREE]
 * [Smorza](https://smorza.app) - 菜单栏音量混合器，可为每个应用单独设置音量、静音和输出设备。 [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - 原生音乐播放器，支持同步歌词、菜单栏选歌与顶部播放器。 [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify 和 Apple music 在状态菜单栏中显示。 [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
@@ -1435,6 +1434,7 @@ Awesome Mac
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - 基于 AI 模型的翻译应用和浏览器扩展。 [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
 * [ScreenTranslate](https://screentranslate.filient.ai/) - 屏幕任意区域截取或选择文本即时翻译，完全在设备上运行。 [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
 * [Seven](https://github.com/crismakes/Seven) - 可在截图原位显示译文的菜单栏工具，支持截图标注和本机 OCR。 [![][OSS]](https://github.com/crismakes/Seven) ![][FREE]
+* [SimulSub](https://github.com/CHC108/SimulSub-app) - 将系统音频实时翻译成屏幕字幕的实时字幕工具。 ![][FREE]
 * [SwaprTrans](https://linrol.github.io/swapr-trans/) - 极轻量（<2MB）的原生菜单栏工具，支持敲空格查词与敲回车原地覆写翻译，基于 macOS 端侧模型离线运行。 [![][OSS]](https://github.com/linrol/swapr-trans) ![][FREE]
 * [Tlumach](https://github.com/jlab13/tlumach) - 键盘优先的菜单栏翻译工具，可翻译任意应用中选中的文本，支持 Google、DeepL 和 Apple 端侧离线翻译。 [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
 * [Tomoru](https://tomoru.acane.dev) - 为直播、生肉番剧、游戏和会议提供实时双语字幕与截屏文字翻译，支持按应用收音、专名词表防听错，可在 Mac 本地完全离线运行或使用云端。 [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
