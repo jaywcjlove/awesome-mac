@@ -1619,6 +1619,7 @@ Awesome Mac
 * [TaBear](https://www.tabear.app/) - 사이트나 링크를 보낸 앱별 규칙으로 각 링크를 열 브라우저나 브라우저 프로필을 고르는 오픈 소스 브라우저 선택기. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [LinkUnbound](https://www.linkunbound.app/) - 사이트나 링크를 보낸 앱별 규칙으로 각 링크를 열 브라우저나 브라우저 프로필을 고르는 오픈 소스 브라우저 선택기. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [LoopIt](https://itchworks.net/loopit) - 키보드와 마우스 동작을 한 번 기록해 원하는 만큼 반복 재생하는 도구로, F8로 기록하고 F9로 재생. [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
+* [MacPalm Pro](https://macpalmpro.github.io/) - 지원되는 Apple Silicon MacBook의 팜레스트를 두드려 단축어나 워크플로를 실행합니다. ![][NAT]
 * [Magic Switch](https://magic-switch.com/) - 여러 Mac 사이에서 Magic Keyboard, Mouse, Trackpad를 전환하는 도구.
 * [MagicInput](https://bullfighterstudio.com/magicinput) - 화면 가장자리 너머로 포인터를 옮겨 Mac과 Windows PC에서 하나의 키보드와 마우스를 함께 쓰는 도구로, 클립보드 동기화와 파일 전송을 지원합니다. [![][OSS]](https://github.com/betoxf/Magicinput) ![][FREE]
 * [Metrune](https://treafree.github.io/Metrune/ko/) - 작업, AI 코딩, GitHub 활동, 기기 이벤트, 배지, 리포트를 MacBook 노치에 모으는 로컬 우선 집중 작업 공간. ![][FREE]
