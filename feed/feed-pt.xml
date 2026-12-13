@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:16:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:22:45 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TouchBar Studio</title>
+      <link>https://github.com/csmunozgonzalez/touchbar-studio</link>
+      <guid isPermaLink="false">c48f0b0b41e1fb7891ef072dd817da4b528734f9:TouchBar Studio</guid>
+      <pubDate>Sun, 13 Dec 2026 08:22:45 GMT</pubDate>
+      <category>Utilitários / Ferramentas Relacionadas ao Sistema</category>
+      <description>Category: Utilitários / Ferramentas Relacionadas ao Sistema
+App: TouchBar Studio
+Description: Estúdio nativo em SwiftUI/AppKit para personalizar a Touch Bar do macOS com perfis, larguras em pixels, brilho 3-em-1 (Tela/OLED/Teclado), 6 mini-apps integrados, animações de repouso e ajuste de janelas.
+Open Source: https://github.com/csmunozgonzalez/touchbar-studio
+Commit: Add TouchBar Studio to System Related Tools (#5818)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: TouchBar Studio<br/>Description: Estúdio nativo em SwiftUI/AppKit para personalizar a Touch Bar do macOS com perfis, larguras em pixels, brilho 3-em-1 (Tela/OLED/Teclado), 6 mini-apps integrados, animações de repouso e ajuste de janelas.<br/>Open Source: https://github.com/csmunozgonzalez/touchbar-studio<br/>Commit: Add TouchBar Studio to System Related Tools (#5818)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9]]></content:encoded>
+    </item>
     <item>
       <title>Tabularis</title>
       <link>https://tabularis.dev</link>
@@ -719,20 +733,6 @@ Open Source: https://github.com/wrr-studio/OpenBar
 Commit: Add Openbar to Menu Bar Tools (#4316)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Openbar<br/>Description: Lista as sessões do Claude Code, do Codex e de mais 29 agentes de programação no notch, onde você aprova chamadas de ferramentas vendo o comando ou o diff completo, responde perguntas e envia respostas. Inclui um kit de ferramentas para a barra de menus.<br/>Website: https://openbar.run<br/>Open Source: https://github.com/wrr-studio/OpenBar<br/>Commit: Add Openbar to Menu Bar Tools (#4316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e]]></content:encoded>
-    </item>
-    <item>
-      <title>Heres</title>
-      <link>https://github.com/trenchrun/heres</link>
-      <guid isPermaLink="false">162767718e2cecfb08d9421962f4170c84fdc70c:Heres</guid>
-      <pubDate>Mon, 07 Dec 2026 03:34:47 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / Controle de Versão</category>
-      <description>Category: Ferramentas para Desenvolvedores / Controle de Versão
-App: Heres
-Description: Cliente Git leve para trabalhar ao lado de agentes de programação com IA, com visão geral de worktrees, notas dos agentes e revisões de diffs.
-Open Source: https://github.com/trenchrun/heres
-Commit: Add Heres to Version Control (#5546)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: Heres<br/>Description: Cliente Git leve para trabalhar ao lado de agentes de programação com IA, com visão geral de worktrees, notas dos agentes e revisões de diffs.<br/>Open Source: https://github.com/trenchrun/heres<br/>Commit: Add Heres to Version Control (#5546)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/162767718e2cecfb08d9421962f4170c84fdc70c]]></content:encoded>
     </item>
   </channel>
 </rss>
