@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:27:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:55:33 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>lostSomething</title>
+      <link>https://venkat-rj.github.io/lostSomething/</link>
+      <guid isPermaLink="false">d77f2785c7bba1f4421c720d3fa380079848d031:lostSomething</guid>
+      <pubDate>Sun, 13 Dec 2026 08:55:33 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: lostSomething
+Description: 开源蓝牙寻物工具，利用 Mac 自带的蓝牙显示丢失设备的距离，并引导你找到它。
+Website: https://venkat-rj.github.io/lostSomething/
+Open Source: https://github.com/Venkat-RJ/lostSomething
+Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: lostSomething<br/>Description: 开源蓝牙寻物工具，利用 Mac 自带的蓝牙显示丢失设备的距离，并引导你找到它。<br/>Website: https://venkat-rj.github.io/lostSomething/<br/>Open Source: https://github.com/Venkat-RJ/lostSomething<br/>Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031]]></content:encoded>
+    </item>
     <item>
       <title>DevDock</title>
       <link>https://github.com/Osama-Yusuf/devdock</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/mukhanov/mlx-stack
 Commit: Add MLX Stack to AI Tools (#5127)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: MLX Stack<br/>Description: 原生菜单栏应用：按内存预算加载 MLX 与 llama.cpp 模型，为编程智能体提供本机 OpenAI/Anthropic 兼容 API、配置备份与恢复及实时监控。<br/>Open Source: https://github.com/mukhanov/mlx-stack<br/>Commit: Add MLX Stack to AI Tools (#5127)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211]]></content:encoded>
-    </item>
-    <item>
-      <title>Doan</title>
-      <link>https://doan.design</link>
-      <guid isPermaLink="false">ebd1d9a73e12e02e54e36706f2e929b6667ee4d0:Doan</guid>
-      <pubDate>Wed, 09 Dec 2026 03:22:24 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Doan
-Description: 开源应用和 CLI，让 Claude Code、Codex 等编程代理在你的代码仓库中以 HTML 画布绘制设计稿，你可以指向画框和元素与代理讨论。
-Website: https://doan.design
-Open Source: https://github.com/SinhyeokKang/doan-design
-Commit: Add Doan (#5675)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ebd1d9a73e12e02e54e36706f2e929b6667ee4d0</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Doan<br/>Description: 开源应用和 CLI，让 Claude Code、Codex 等编程代理在你的代码仓库中以 HTML 画布绘制设计稿，你可以指向画框和元素与代理讨论。<br/>Website: https://doan.design<br/>Open Source: https://github.com/SinhyeokKang/doan-design<br/>Commit: Add Doan (#5675)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ebd1d9a73e12e02e54e36706f2e929b6667ee4d0]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:22:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:55:33 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>lostSomething</title>
+      <link>https://venkat-rj.github.io/lostSomething/</link>
+      <guid isPermaLink="false">d77f2785c7bba1f4421c720d3fa380079848d031:lostSomething</guid>
+      <pubDate>Sun, 13 Dec 2026 08:55:33 GMT</pubDate>
+      <category>Utilitários / Ferramentas gerais</category>
+      <description>Category: Utilitários / Ferramentas gerais
+App: lostSomething
+Description: Localizador Bluetooth de código aberto que mostra a que distância está um dispositivo perdido e guia você até ele usando o rádio do próprio Mac.
+Website: https://venkat-rj.github.io/lostSomething/
+Open Source: https://github.com/Venkat-RJ/lostSomething
+Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: lostSomething<br/>Description: Localizador Bluetooth de código aberto que mostra a que distância está um dispositivo perdido e guia você até ele usando o rádio do próprio Mac.<br/>Website: https://venkat-rj.github.io/lostSomething/<br/>Open Source: https://github.com/Venkat-RJ/lostSomething<br/>Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031]]></content:encoded>
+    </item>
     <item>
       <title>TouchBar Studio</title>
       <link>https://github.com/csmunozgonzalez/touchbar-studio</link>
@@ -718,21 +733,6 @@ Open Source: https://github.com/ChengAoShen/gophony
 Commit: Add Gophony to Audio and Video Tools (#5551)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8140d2652c56738d77d4344d3149ac1e6e90fb98</description>
       <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Gophony<br/>Description: Cliente de código aberto do YouTube Music para macOS, Windows e Linux, com letras sincronizadas, letras na área de trabalho e equalizador de 10 bandas.<br/>Website: https://chengaoshen.github.io/gophony/<br/>Open Source: https://github.com/ChengAoShen/gophony<br/>Commit: Add Gophony to Audio and Video Tools (#5551)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8140d2652c56738d77d4344d3149ac1e6e90fb98]]></content:encoded>
-    </item>
-    <item>
-      <title>Openbar</title>
-      <link>https://openbar.run</link>
-      <guid isPermaLink="false">7e5f856c5acfa575d224fdd2f937bd25d494a46e:Openbar</guid>
-      <pubDate>Mon, 07 Dec 2026 04:04:31 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Openbar
-Description: Lista as sessões do Claude Code, do Codex e de mais 29 agentes de programação no notch, onde você aprova chamadas de ferramentas vendo o comando ou o diff completo, responde perguntas e envia respostas. Inclui um kit de ferramentas para a barra de menus.
-Website: https://openbar.run
-Open Source: https://github.com/wrr-studio/OpenBar
-Commit: Add Openbar to Menu Bar Tools (#4316)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Openbar<br/>Description: Lista as sessões do Claude Code, do Codex e de mais 29 agentes de programação no notch, onde você aprova chamadas de ferramentas vendo o comando ou o diff completo, responde perguntas e envia respostas. Inclui um kit de ferramentas para a barra de menus.<br/>Website: https://openbar.run<br/>Open Source: https://github.com/wrr-studio/OpenBar<br/>Commit: Add Openbar to Menu Bar Tools (#4316)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7e5f856c5acfa575d224fdd2f937bd25d494a46e]]></content:encoded>
     </item>
   </channel>
 </rss>
