@@ -1029,7 +1029,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Desktop Control](https://github.com/yaroshevych/desktopctl) - GPU-accelerated CLI for AI agents to control any macOS app via screen, mouse, and keyboard.
 * [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - Open-source AI workspace that runs Claude Code, Codex, OpenCode and other coding agents on free, local, or your own models. [![][OSS]](https://github.com/JayDev-27/claude-desktop-ditto) ![][FREE]
 * [Doan](https://doan.design) - Open-source app and CLI where coding agents like Claude Code and Codex draw design drafts as HTML canvases in your repo, and you point at frames and elements to talk with the agent about them. [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
-* [Dogoyoko](https://dogoyoko.com/) - Tiny pixel-art dog that lives on the Dock, types along with you, and shows what Claude Code, Codex, Cursor and other coding agents are doing, barking "Done!" when a task finishes. ![][NAT]
+* [Dogoyoko](https://dogoyoko.com/) - Tiny animated dog that lives on the Dock, types along with you, and shows what Claude Code, Codex, Cursor and other coding agents are doing, barking "Done!" when a task finishes. ![][NAT]
 * [Enconvo](https://www.enconvo.com/) - AI agent that understands your screen and completes tasks across apps.
 * [Even](https://even.dev) - Desktop workspace that runs Claude Code, Codex, opencode and Grok in real terminal panes, each in its own git worktree, with a built-in browser agents drive over MCP. ![][FREE]
 * [Fazm](https://fazm.ai) - Open-source voice-controlled AI agent for apps, files, and workflows. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
