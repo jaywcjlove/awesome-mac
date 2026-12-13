@@ -1299,6 +1299,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Musicer](https://apps.apple.com/app/musicer/6745227444?platform=mac) - A retro local music player that supports multiple formats and AI control.
 * [Fmusic](https://github.com/wandercn/fmusic) - A fmusic is a open source music player on SwiftUI.[![][OSS]](https://github.com/wandercn/fmusic)
 
+* [Radio KER-O-SIN](https://github.com/SnowCat6/radio-ker-o-sin) - Native SwiftUI generative radio station: an on-device model writes songs from your lyrics and plays them as a continuous broadcast, with an AU/VST3 effect chain and ICY/AAC/HLS streaming. [![][OSS]](https://github.com/SnowCat6/radio-ker-o-sin) ![][FREE] ![][NAT]
+
 ### Audio Record and Process
 
 * [akou](https://geiserx.github.io/akou/) - Open-source call and meeting recorder that transcribes on-device with speaker labels and lets Claude Code or Codex question a call over MCP. [![][OSS]](https://github.com/GeiserX/akou) ![][FREE]
