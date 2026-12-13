@@ -5,9 +5,151 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:17:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:47:54 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TouchBar Layers</title>
+      <link>https://github.com/Genesius001/touchbar-layers</link>
+      <guid isPermaLink="false">ec5792aa83fbfdd4026640bd4fe310b4f6861d11:TouchBar Layers</guid>
+      <pubDate>Sun, 13 Dec 2026 04:47:54 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: TouchBar Layers
+Description: App de código aberto para a Touch Bar que mostra os limites de uso do Claude e do Codex com o tempo até a redefinição, além de camadas de status e de apps alternadas com Fn.
+Open Source: https://github.com/Genesius001/touchbar-layers
+Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: TouchBar Layers<br/>Description: App de código aberto para a Touch Bar que mostra os limites de uso do Claude e do Codex com o tempo até a redefinição, além de camadas de status e de apps alternadas com Fn.<br/>Open Source: https://github.com/Genesius001/touchbar-layers<br/>Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11]]></content:encoded>
+    </item>
+    <item>
+      <title>Easy Write</title>
+      <link>https://www.onekapisch.com/products/easy-write/</link>
+      <guid isPermaLink="false">53af2c059ae9b83024bfd81e82d06a383d580722:Easy Write</guid>
+      <pubDate>Sun, 13 Dec 2026 03:40:26 GMT</pubDate>
+      <category>Ferramentas de Tradução</category>
+      <description>Category: Ferramentas de Tradução
+App: Easy Write
+Description: Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal.
+Website: https://www.onekapisch.com/products/easy-write/
+Open Source: https://github.com/onekapisch/easy-write
+Commit: Add Easy Write to Translation Tools (#4356)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Tradução<br/>App: Easy Write<br/>Description: Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal.<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
+    </item>
+    <item>
+      <title>HacBox</title>
+      <link>https://github.com/hacrubin/HacBox</link>
+      <guid isPermaLink="false">ed534c47e9147b40524d8a9dcd537c5f76cf6dd2:HacBox</guid>
+      <pubDate>Sun, 13 Dec 2026 03:08:53 GMT</pubDate>
+      <category>Ferramentas de Proxy e VPN</category>
+      <description>Category: Ferramentas de Proxy e VPN
+App: HacBox
+Description: Cliente de proxy multiplataforma baseado em sing-box para macOS, Windows e Android, com suporte a VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, importação Clash/Mihomo YAML, roteamento TUN por aplicativo e sincronização WebDAV AES-256.
+Open Source: https://github.com/hacrubin/HacBox
+Commit: Add HacBox to Proxy and VPN Tools (#5754)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Proxy e VPN<br/>App: HacBox<br/>Description: Cliente de proxy multiplataforma baseado em sing-box para macOS, Windows e Android, com suporte a VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, importação Clash/Mihomo YAML, roteamento TUN por aplicativo e sincronização WebDAV AES-256.<br/>Open Source: https://github.com/hacrubin/HacBox<br/>Commit: Add HacBox to Proxy and VPN Tools (#5754)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2]]></content:encoded>
+    </item>
+    <item>
+      <title>DockFixer</title>
+      <link>https://reppden.github.io/dockfixer/</link>
+      <guid isPermaLink="false">f478b20e24b05d6fd5f5daeeb94efc1ac3621be1:DockFixer</guid>
+      <pubDate>Sat, 12 Dec 2026 12:05:19 GMT</pubDate>
+      <category>Utilitários / Gerenciamento de Janelas</category>
+      <description>Category: Utilitários / Gerenciamento de Janelas
+App: DockFixer
+Description: Mantém suas janelas bem na borda do Dock, nunca embaixo dele, mesmo quando o Dock cresce, encolhe ou muda para outro monitor.
+Website: https://reppden.github.io/dockfixer/
+Commit: Add DockFixer (#5749)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f478b20e24b05d6fd5f5daeeb94efc1ac3621be1</description>
+      <content:encoded><![CDATA[Category: Utilitários / Gerenciamento de Janelas<br/>App: DockFixer<br/>Description: Mantém suas janelas bem na borda do Dock, nunca embaixo dele, mesmo quando o Dock cresce, encolhe ou muda para outro monitor.<br/>Website: https://reppden.github.io/dockfixer/<br/>Commit: Add DockFixer (#5749)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f478b20e24b05d6fd5f5daeeb94efc1ac3621be1]]></content:encoded>
+    </item>
+    <item>
+      <title>agy-switcher</title>
+      <link>https://github.com/ParsifalC/agy-switcher</link>
+      <guid isPermaLink="false">711b027b065f645a7095e6aeeabfa76048136343:agy-switcher</guid>
+      <pubDate>Sat, 12 Dec 2026 08:32:32 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: agy-switcher
+Description: CLI nativa em Swift 100% local para alternar contas do Google Antigravity Desktop sem revogar refresh tokens nem disparar pop-ups repetidos do Keychain, com zero chamadas de rede, rollback transacional e exportação/importação criptografada entre dispositivos.
+Open Source: https://github.com/ParsifalC/agy-switcher
+Commit: Add agy-switcher to AI Tools (#5705)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: agy-switcher<br/>Description: CLI nativa em Swift 100% local para alternar contas do Google Antigravity Desktop sem revogar refresh tokens nem disparar pop-ups repetidos do Keychain, com zero chamadas de rede, rollback transacional e exportação/importação criptografada entre dispositivos.<br/>Open Source: https://github.com/ParsifalC/agy-switcher<br/>Commit: Add agy-switcher to AI Tools (#5705)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343]]></content:encoded>
+    </item>
+    <item>
+      <title>CamiTune</title>
+      <link>https://github.com/Shuail135/CamiTune</link>
+      <guid isPermaLink="false">ec0db5cb1608bc6e7332c5ff91efc5ee292569ae:CamiTune</guid>
+      <pubDate>Sat, 12 Dec 2026 08:12:21 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio</category>
+      <description>Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio
+App: CamiTune
+Description: Equalizador de áudio para todo o sistema no macOS (13+) com EQ paramétrico, controle de áudio por app, Auto EQ, suporte a plugins AU/VST3 e DSP avançado.
+Open Source: https://github.com/Shuail135/CamiTune
+Commit: docs: fix CamiTune list formatting
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec0db5cb1608bc6e7332c5ff91efc5ee292569ae</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio<br/>App: CamiTune<br/>Description: Equalizador de áudio para todo o sistema no macOS (13+) com EQ paramétrico, controle de áudio por app, Auto EQ, suporte a plugins AU/VST3 e DSP avançado.<br/>Open Source: https://github.com/Shuail135/CamiTune<br/>Commit: docs: fix CamiTune list formatting<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec0db5cb1608bc6e7332c5ff91efc5ee292569ae]]></content:encoded>
+    </item>
+    <item>
+      <title>AgentEd</title>
+      <link>https://agentedapp.com/</link>
+      <guid isPermaLink="false">f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4:AgentEd</guid>
+      <pubDate>Sat, 12 Dec 2026 07:27:00 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: AgentEd
+Description: Editor visual de Markdown de código aberto, com edição de frontmatter YAML e estimativas de tokens em tempo real (Apple Silicon).
+Website: https://agentedapp.com/
+Commit: Adds AgentEd to the Markdown Tools section (#4742)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: AgentEd<br/>Description: Editor visual de Markdown de código aberto, com edição de frontmatter YAML e estimativas de tokens em tempo real (Apple Silicon).<br/>Website: https://agentedapp.com/<br/>Commit: Adds AgentEd to the Markdown Tools section (#4742)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4]]></content:encoded>
+    </item>
+    <item>
+      <title>Qeepl</title>
+      <link>https://github.com/halinskiy/qeepl</link>
+      <guid isPermaLink="false">f50710bd8d1cc31db175bda9924141eb53cb2dd3:Qeepl</guid>
+      <pubDate>Sat, 12 Dec 2026 03:45:31 GMT</pubDate>
+      <category>Aplicativos de Terminal</category>
+      <description>Category: Aplicativos de Terminal
+App: Qeepl
+Description: Tela infinita para terminais e agentes de código (Claude Code, Codex), com notas como quadro de tarefas dos agentes e terminais que continuam após reiniciar.
+Open Source: https://github.com/halinskiy/qeepl
+Commit: Add Qeepl to Terminal Apps (#5814)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f50710bd8d1cc31db175bda9924141eb53cb2dd3</description>
+      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: Qeepl<br/>Description: Tela infinita para terminais e agentes de código (Claude Code, Codex), com notas como quadro de tarefas dos agentes e terminais que continuam após reiniciar.<br/>Open Source: https://github.com/halinskiy/qeepl<br/>Commit: Add Qeepl to Terminal Apps (#5814)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f50710bd8d1cc31db175bda9924141eb53cb2dd3]]></content:encoded>
+    </item>
+    <item>
+      <title>Paste It!</title>
+      <link>https://paste-it.app</link>
+      <guid isPermaLink="false">e9929a3590967051943d00bb3ae1fe397d93c015:Paste It!</guid>
+      <pubDate>Fri, 11 Dec 2026 09:12:27 GMT</pubDate>
+      <category>Utilitários / Ferramentas de Área de Transferência</category>
+      <description>Category: Utilitários / Ferramentas de Área de Transferência
+App: Paste It!
+Description: Gerenciador de área de transferência nativo e local com cartões visuais, busca OCR em capturas de tela via Apple Vision, pastas personalizadas, Paste Stack e servidor MCP local somente leitura opcional.
+Website: https://paste-it.app
+Open Source: https://github.com/yipeng-git/paste-it
+Commit: Add Paste It! to Clipboard Tools (#5785)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e9929a3590967051943d00bb3ae1fe397d93c015</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Área de Transferência<br/>App: Paste It!<br/>Description: Gerenciador de área de transferência nativo e local com cartões visuais, busca OCR em capturas de tela via Apple Vision, pastas personalizadas, Paste Stack e servidor MCP local somente leitura opcional.<br/>Website: https://paste-it.app<br/>Open Source: https://github.com/yipeng-git/paste-it<br/>Commit: Add Paste It! to Clipboard Tools (#5785)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e9929a3590967051943d00bb3ae1fe397d93c015]]></content:encoded>
+    </item>
+    <item>
+      <title>DIYPets</title>
+      <link>https://github.com/smresponsibilities/diypets</link>
+      <guid isPermaLink="false">b7a613cfec491da8e7e68c7f87ace6d3591aff35:DIYPets</guid>
+      <pubDate>Fri, 11 Dec 2026 08:51:52 GMT</pubDate>
+      <category>Utilitários / Ferramentas gerais</category>
+      <description>Category: Utilitários / Ferramentas gerais
+App: DIYPets
+Description: Motor de mascotes de desktop multiplataforma em Rust com rebanhos de vários pets, estúdio de sprites e um servidor MCP embutido que permite a agentes de código disparar reações, balões de fala e brinquedos.
+Open Source: https://github.com/smresponsibilities/diypets
+Commit: Add DIYPets (#5553)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7a613cfec491da8e7e68c7f87ace6d3591aff35</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: DIYPets<br/>Description: Motor de mascotes de desktop multiplataforma em Rust com rebanhos de vários pets, estúdio de sprites e um servidor MCP embutido que permite a agentes de código disparar reações, balões de fala e brinquedos.<br/>Open Source: https://github.com/smresponsibilities/diypets<br/>Commit: Add DIYPets (#5553)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7a613cfec491da8e7e68c7f87ace6d3591aff35]]></content:encoded>
+    </item>
     <item>
       <title>Verre</title>
       <link>https://github.com/EveningStudy/verre</link>
@@ -589,152 +731,6 @@ Open Source: https://github.com/syky27/hue-configurator
 Commit: Add Hue Configurator to General Tools (#5499)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Hue Configurator<br/>Description: Configure uma casa Philips Hue: cômodos e zonas, cenas, programas de interruptores e sensores de movimento, atualizações de firmware e backups da bridge, só pela rede local.<br/>Open Source: https://github.com/syky27/hue-configurator<br/>Commit: Add Hue Configurator to General Tools (#5499)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b9849553bc77b9b7bc740f270b0214f360699ed]]></content:encoded>
-    </item>
-    <item>
-      <title>Zapret2Mac</title>
-      <link>https://github.com/ProxedService/zapret2-mac</link>
-      <guid isPermaLink="false">79cdf2bd82784030fdf75074358f571038a7eb4f:Zapret2Mac</guid>
-      <pubDate>Sun, 06 Dec 2026 02:29:51 GMT</pubDate>
-      <category>Ferramentas de Proxy e VPN</category>
-      <description>Category: Ferramentas de Proxy e VPN
-App: Zapret2Mac
-Description: App na barra de menus que restaura o YouTube e o Discord quando o provedor os filtra com DPI, usando o motor zapret2 sem VPN.
-Open Source: https://github.com/ProxedService/zapret2-mac
-Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Proxy e VPN<br/>App: Zapret2Mac<br/>Description: App na barra de menus que restaura o YouTube e o Discord quando o provedor os filtra com DPI, usando o motor zapret2 sem VPN.<br/>Open Source: https://github.com/ProxedService/zapret2-mac<br/>Commit: Add Zapret2Mac to Proxy and VPN Tools (#5498)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79cdf2bd82784030fdf75074358f571038a7eb4f]]></content:encoded>
-    </item>
-    <item>
-      <title>MyXterm</title>
-      <link>https://myxterm.org</link>
-      <guid isPermaLink="false">2c4024de4204cf0f77417681ea18f2344cb1a8a6:MyXterm</guid>
-      <pubDate>Sat, 05 Dec 2026 11:46:21 GMT</pubDate>
-      <category>Aplicativos de Terminal</category>
-      <description>Category: Aplicativos de Terminal
-App: MyXterm
-Description: Cliente SSH e gerenciador de conexões de código aberto com terminais SSH, Telnet e serial em abas, painel SFTP, túneis e abas RDP e VNC integradas.
-Website: https://myxterm.org
-Open Source: https://github.com/adramelech/MyXterm
-Commit: Add MyXterm to Terminal Apps (#5474)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6</description>
-      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: MyXterm<br/>Description: Cliente SSH e gerenciador de conexões de código aberto com terminais SSH, Telnet e serial em abas, painel SFTP, túneis e abas RDP e VNC integradas.<br/>Website: https://myxterm.org<br/>Open Source: https://github.com/adramelech/MyXterm<br/>Commit: Add MyXterm to Terminal Apps (#5474)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c4024de4204cf0f77417681ea18f2344cb1a8a6]]></content:encoded>
-    </item>
-    <item>
-      <title>Freshen</title>
-      <link>https://freshen.gatheon.com</link>
-      <guid isPermaLink="false">82f96df72f91c4274f0a547b87acb6c51a708a8f:Freshen</guid>
-      <pubDate>Sat, 05 Dec 2026 09:12:08 GMT</pubDate>
-      <category>Utilitários / Ferramentas gerais</category>
-      <description>Category: Utilitários / Ferramentas gerais
-App: Freshen
-Description: Atualiza todos os apps da pasta Aplicativos a partir do feed de cada app, do Homebrew, do GitHub ou da App Store, guarda a versão anterior por 3 dias para reverter e traz uma lista de apps com assinatura de desenvolvedor verificada.
-Website: https://freshen.gatheon.com
-Open Source: https://github.com/depthsky2016/freshen
-Commit: Add Freshen to General Tools (#5482)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Freshen<br/>Description: Atualiza todos os apps da pasta Aplicativos a partir do feed de cada app, do Homebrew, do GitHub ou da App Store, guarda a versão anterior por 3 dias para reverter e traz uma lista de apps com assinatura de desenvolvedor verificada.<br/>Website: https://freshen.gatheon.com<br/>Open Source: https://github.com/depthsky2016/freshen<br/>Commit: Add Freshen to General Tools (#5482)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82f96df72f91c4274f0a547b87acb6c51a708a8f]]></content:encoded>
-    </item>
-    <item>
-      <title>Lokyr</title>
-      <link>https://lokyr.dev</link>
-      <guid isPermaLink="false">75c5578ecd408c2dff6471162429e57eb8845f37:Lokyr</guid>
-      <pubDate>Sat, 05 Dec 2026 04:30:27 GMT</pubDate>
-      <category>Aplicativos de Terminal</category>
-      <description>Category: Aplicativos de Terminal
-App: Lokyr
-Description: Terminal rápido escrito em Rust em que abas, painéis divididos e busca são plugins, com plugins de terceiros isolados em uma sandbox Luau.
-Website: https://lokyr.dev
-Open Source: https://github.com/sephiroth74/lokyr
-Commit: Add Lokyr to Terminal Apps (#5467)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37</description>
-      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: Lokyr<br/>Description: Terminal rápido escrito em Rust em que abas, painéis divididos e busca são plugins, com plugins de terceiros isolados em uma sandbox Luau.<br/>Website: https://lokyr.dev<br/>Open Source: https://github.com/sephiroth74/lokyr<br/>Commit: Add Lokyr to Terminal Apps (#5467)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/75c5578ecd408c2dff6471162429e57eb8845f37]]></content:encoded>
-    </item>
-    <item>
-      <title>Frostline</title>
-      <link>https://yorben.me/frostline/</link>
-      <guid isPermaLink="false">46bd40fa8a3868a1710adcaa24f9199723a7f632:Frostline</guid>
-      <pubDate>Sat, 05 Dec 2026 04:24:57 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Frostline
-Description: Neve que se acumula sobre as janelas, e um pequeno limpa-neve vermelho que passa para a empurrar. Também para Windows.
-Website: https://yorben.me/frostline/
-Open Source: https://github.com/Yvsleyen00941/Frostline
-Commit: Add Frostline to Menu Bar Tools (#5466)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Frostline<br/>Description: Neve que se acumula sobre as janelas, e um pequeno limpa-neve vermelho que passa para a empurrar. Também para Windows.<br/>Website: https://yorben.me/frostline/<br/>Open Source: https://github.com/Yvsleyen00941/Frostline<br/>Commit: Add Frostline to Menu Bar Tools (#5466)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/46bd40fa8a3868a1710adcaa24f9199723a7f632]]></content:encoded>
-    </item>
-    <item>
-      <title>FastRevers</title>
-      <link>https://fastrevers.com</link>
-      <guid isPermaLink="false">2b61b570ac928f9ca3e1a213cee2771f0a81a275:FastRevers</guid>
-      <pubDate>Sat, 05 Dec 2026 02:51:51 GMT</pubDate>
-      <category>Métodos de Entrada</category>
-      <description>Category: Métodos de Entrada
-App: FastRevers
-Description: Alternador de layout de teclado russo/inglês que redigita a palavra digitada no layout errado e troca o layout.
-Website: https://fastrevers.com
-Open Source: https://github.com/U-Said/FastRevers
-Commit: Add FastRevers to Input Methods (#5459)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275</description>
-      <content:encoded><![CDATA[Category: Métodos de Entrada<br/>App: FastRevers<br/>Description: Alternador de layout de teclado russo/inglês que redigita a palavra digitada no layout errado e troca o layout.<br/>Website: https://fastrevers.com<br/>Open Source: https://github.com/U-Said/FastRevers<br/>Commit: Add FastRevers to Input Methods (#5459)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2b61b570ac928f9ca3e1a213cee2771f0a81a275]]></content:encoded>
-    </item>
-    <item>
-      <title>LuxCurve</title>
-      <link>https://github.com/nonml/LuxCurve</link>
-      <guid isPermaLink="false">8fee27c4912c719dab75945ce9267ca9505be512:LuxCurve</guid>
-      <pubDate>Fri, 04 Dec 2026 17:23:15 GMT</pubDate>
-      <category>Utilitários / Melhorias de Qualidade de Vida</category>
-      <description>Category: Utilitários / Melhorias de Qualidade de Vida
-App: LuxCurve
-Description: App de código aberto na barra de menus que substitui o brilho automático da tela integrada por uma curva de brilho e temperatura de cor calibrada conforme suas preferências.
-Open Source: https://github.com/nonml/LuxCurve
-Commit: Add LuxCurve to Quality of Life Improvements (#5455)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512</description>
-      <content:encoded><![CDATA[Category: Utilitários / Melhorias de Qualidade de Vida<br/>App: LuxCurve<br/>Description: App de código aberto na barra de menus que substitui o brilho automático da tela integrada por uma curva de brilho e temperatura de cor calibrada conforme suas preferências.<br/>Open Source: https://github.com/nonml/LuxCurve<br/>Commit: Add LuxCurve to Quality of Life Improvements (#5455)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fee27c4912c719dab75945ce9267ca9505be512]]></content:encoded>
-    </item>
-    <item>
-      <title>vz</title>
-      <link>https://rayanparsa.github.io/vz/</link>
-      <guid isPermaLink="false">6e458f635531d6170c3191a2a2fd46d39f4b017e:vz</guid>
-      <pubDate>Fri, 04 Dec 2026 07:27:34 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / Virtualização</category>
-      <description>Category: Ferramentas para Desenvolvedores / Virtualização
-App: vz
-Description: Ferramenta de linha de comando de código aberto que cria laboratórios de VMs Linux, switches e cabos a partir de um único arquivo YAML.
-Website: https://rayanparsa.github.io/vz/
-Open Source: https://github.com/rayanparsa/vz
-Commit: Add vz to Virtualization (#5392)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Virtualização<br/>App: vz<br/>Description: Ferramenta de linha de comando de código aberto que cria laboratórios de VMs Linux, switches e cabos a partir de um único arquivo YAML.<br/>Website: https://rayanparsa.github.io/vz/<br/>Open Source: https://github.com/rayanparsa/vz<br/>Commit: Add vz to Virtualization (#5392)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/6e458f635531d6170c3191a2a2fd46d39f4b017e]]></content:encoded>
-    </item>
-    <item>
-      <title>Metanoia Clean</title>
-      <link>https://github.com/juanfraguirao/metanoia-clean</link>
-      <guid isPermaLink="false">c2392edb504220046073be07b7668c6695e5631a:Metanoia Clean</guid>
-      <pubDate>Fri, 04 Dec 2026 05:52:05 GMT</pubDate>
-      <category>Utilitários / Limpeza e desinstalação</category>
-      <description>Category: Utilitários / Limpeza e desinstalação
-App: Metanoia Clean
-Description: Limpador gratuito e de código aberto em SwiftUI para lixo, arquivos grandes, duplicados e restos de apps, com mapa de disco em sunburst, que move tudo para o Lixo e nunca toca em pastas protegidas.
-Open Source: https://github.com/juanfraguirao/metanoia-clean
-Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a</description>
-      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Metanoia Clean<br/>Description: Limpador gratuito e de código aberto em SwiftUI para lixo, arquivos grandes, duplicados e restos de apps, com mapa de disco em sunburst, que move tudo para o Lixo e nunca toca em pastas protegidas.<br/>Open Source: https://github.com/juanfraguirao/metanoia-clean<br/>Commit: Add Metanoia Clean to Cleanup and Uninstall (#5433)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2392edb504220046073be07b7668c6695e5631a]]></content:encoded>
-    </item>
-    <item>
-      <title>SpaceGlance</title>
-      <link>https://github.com/DenisVisualStudio/SpaceGlance</link>
-      <guid isPermaLink="false">198f1a38e32f69e3a69d221c820a8bc1b4486a28:SpaceGlance</guid>
-      <pubDate>Fri, 04 Dec 2026 05:43:17 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: SpaceGlance
-Description: Mostra o espaço usado e livre de cada disco na barra de menus (anel, barra ou números) e em widgets da área de trabalho, com cores de alerta.
-Open Source: https://github.com/DenisVisualStudio/SpaceGlance
-Commit: Add SpaceGlance (#5430)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: SpaceGlance<br/>Description: Mostra o espaço usado e livre de cada disco na barra de menus (anel, barra ou números) e em widgets da área de trabalho, com cores de alerta.<br/>Open Source: https://github.com/DenisVisualStudio/SpaceGlance<br/>Commit: Add SpaceGlance (#5430)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/198f1a38e32f69e3a69d221c820a8bc1b4486a28]]></content:encoded>
     </item>
   </channel>
 </rss>

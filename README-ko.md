@@ -206,6 +206,7 @@ Awesome Mac
 * [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - 단순하고 집중을 방해하지 않는 메모장. ![][FREE] [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
 * [Sublime Text](http://www.sublimetext.com/3) - 빠른 인터페이스와 플러그인 생태계를 갖춘 텍스트 편집기. [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)
 * [SubEthaEdit](https://subethaedit.net/) - 쓰기, 코딩 및 협업을 위한 강력한 편집기. [![][OSS]](https://github.com/subethaedit/SubEthaEdit)
+* [Textida](https://github.com/nks-hub/textida) - 16진수, 마크다운, 구조화 데이터 보기를 제공하는 대용량 파일용 텍스트 편집기. [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
 * [TextMate](https://macromates.com) - 텍스트 편집기 세계에 Apple의 운영 체제 접근 방식을 도입한 편집기. [![][OSS]](https://github.com/textmate/textmate) ![][FREE]
 * [Tot](https://tot.rocks/) - 텍스트를 수집하고 편집하는 우아하고 간단한 방법. ![][FREE] [![][APP]](https://apps.apple.com/us/app/tot/id1491071483?platform=mac)
 * [Umbra](https://umbraeditor.com/) - 코딩 에이전트와 디버깅 기능을 내장한 macOS 네이티브 코드 편집기. [![][OSS]](https://github.com/alex-cova/Penumbra) ![][FREE]
@@ -227,6 +228,7 @@ Awesome Mac
 
 ### 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
+* [AgentEd](https://agentedapp.com/) - YAML 프런트매터 편집과 실시간 토큰 추정을 지원하는 오픈 소스 비주얼 마크다운 편집기(Apple Silicon용). [![][OSS]](https://github.com/cgxopen/AgentEd) ![][FREE]
 * [Archimedes](https://furnacecreek.org/archimedes/) - 인라인 LaTeX를 지원하는 수학 쓰기에 최적화된 마크다운 편집기.
 * [dotPen](https://dotpen.app) - 코딩 에이전트가 쓰는 계획서와 명세서를 위한 마크다운 리더. 마지막으로 읽은 뒤 바뀐 부분을 표시. [![][OSS]](https://github.com/dotbrainhq/dotpen) ![][FREE] ![][NAT]
 * [Downright](https://downright.cc/) - 일반 파일을 그대로 여는 네이티브 오픈 소스 마크다운 리더 겸 편집기. Quick Look 미리보기와 Finder 썸네일을 지원하며, 다른 앱이나 에이전트가 파일을 바꾸면 실시간으로 갱신. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
@@ -277,7 +279,7 @@ Awesome Mac
 * [Knopo](https://github.com/alkalim/Knopo) - 노트를 일반 Markdown 파일로 저장하는 macOS 네이티브 로컬 우선 아웃라이너. [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - 알고 있는 것을 연결해 다음 창작으로 이어가는 로컬 우선 AI 지식 작업 공간. [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - 기기 간 종단 간 암호화 동기화를 지원하는, Rust로 만든 오프라인 우선 오픈 소스 노트·문서 워크스페이스. [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
-* [Logseq](https://logseq.com/) - 개인정보 우선의 오픈 소스 지식 베이스. [![OSS][OSS Icon]](https://github.com/logseq/logseq) ![][FREE]
+* [Logseq](https://logseq.com/) - 개인정보 우선의 오픈 소스 지식 베이스. [![][OSS]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - Markdown 파일 폴더를 그대로 편집하는, Notion 스타일 블록과 데이터베이스를 갖춘 오픈 소스 글쓰기 앱. [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://marginnote.com/) - 심도 있는 PDF 및 EPUB 읽기, 학습 및 노트 앱.
 * [massCode](https://masscode.io/) - 코드 스니펫, 마크다운 노트, HTTP 요청을 한곳에서 관리하는 오픈 소스 개발자 워크스페이스. 데이터는 로컬 마크다운 파일로 저장. [![][OSS]](https://github.com/massCodeIO/massCode) ![][FREE]
@@ -322,25 +324,25 @@ Awesome Mac
 * [Iris](https://iris.imabhishek.fyi/) - Apple Silicon(MLX)에서 100% 오프라인으로 실행되는 무료 오픈 소스 로컬 AI 문법 검사 및 톤 재작성 도구. 단축키로 클라우드 전송 없이 모든 앱의 텍스트를 수정합니다. [![][OSS]](https://github.com/imaxisXD/iris) ![][FREE]
 * [Retrotype](https://retrotype.ink/) - 실제 타자기 느낌을 주는 미니멀한 쓰기 앱. ![][FREE]
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 텍스트를 다시 쓰고 문법을 고치며 Word, LaTeX, PDF 파일을 편집하는 앱. ![][FREE]
-* [novelWriter](https://github.com/vkbo/novelWriter) - 소설 작성을 위한 오픈 소스 일반 텍스트 편집기. [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![][FREE]
+* [novelWriter](https://github.com/vkbo/novelWriter) - 소설 작성을 위한 오픈 소스 일반 텍스트 편집기. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - 작가를 위한 전형적인 워드 프로세서.
 * [THORN](https://thorn.so) - 개인 쓰기 및 웹사이트 구축을 위한 모든 것.
 
 ### 전자책
 
-* [Calibre](http://calibre-ebook.com/) - 무료 오픈 소스 전자책 관리자 및 리더. [![OSS][OSS Icon]](https://github.com/kovidgoyal/calibre) ![][FREE]
+* [Calibre](http://calibre-ebook.com/) - 무료 오픈 소스 전자책 관리자 및 리더. [![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
 * [BookShelves](https://getbookshelves.app/) - 퍼블릭 도메인 도서와 동기화를 지원하는 전자책 리더 및 라이브러리 관리자. ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - PDF, EPUB, CHM, MOBI를 위한 탭 스타일 전자책 리더. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - CBZ, CBR, CB7, CBT, PDF 파일을 위한 만화 라이브러리 브라우저 및 리더. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - CHM 파일용 전자책 리더. [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
 * [Kindle App](https://www.amazon.com/l/16571048011) - Amazon Kindle 공식 앱.
 * [Klib](http://klib.me/) - Kindle 및 iBooks의 하이라이트를 관리하는 새로운 방법. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?at=1000lv4R&ct=klib_me&platform=mac)
-* [Koodo Reader](https://www.koodoreader.com/en) - 15개 이상의 형식을 지원하는 올인원 전자책 리더. ![][FREE] [![OSS][OSS Icon]](https://github.com/koodo-reader/koodo-reader)
+* [Koodo Reader](https://www.koodoreader.com/en) - 15개 이상의 형식을 지원하는 올인원 전자책 리더. ![][FREE] [![][OSS]](https://github.com/koodo-reader/koodo-reader)
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - EPUB, PDF, 웹 문서를 지원하고 전체 텍스트 보기를 제공하는 오픈 소스 RSVP 속독 리더. [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - 깔끔한 인터페이스와 다양한 읽기 도구를 갖춘 오픈 소스 전자책 리더. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - 시맨틱 검색, AI 채팅, 메모 관리를 지원하는 전자책 리더. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
 * [Rime](https://yorben.me/rime/) - 페이지만 남기는 공부용 PDF 리더로, 주변의 모든 것이 반투명한 서리로 얼어붙습니다. [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
-* [Scribus](https://www.scribus.net/) - 전문가 수준의 레이아웃 및 출판 소프트웨어. [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
+* [Scribus](https://www.scribus.net/) - 전문가 수준의 레이아웃 및 출판 소프트웨어. [![][OSS]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - 멀티 플랫폼 EPUB 전자책 편집기. [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - 라이브 텍스트 검색을 지원하는 PDF, CBZ, CBR용 전자책 리더. [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
 * [VoxCarrel](https://voxcarrel.com/) - 오디오북, 전자책, 만화를 한곳에서 관리하는 네이티브 라이브러리 관리 앱으로, 파일을 일반 폴더에 보관하고 Kindle, Kobo, Audible 하이라이트를 모읍니다. [![][OSS]](https://github.com/gemglobalventures/voxcarrel) ![][FREE] ![][NAT]
@@ -388,7 +390,7 @@ Awesome Mac
 * [Tad](https://www.tadviewer.com) - CSV와 같은 표 데이터를 시각화하는 도구. [![][OSS]](https://github.com/antonycourtney/tad) ![][FREE]
 * [texifier](https://www.texifier.com/) - 자동 업데이트를 지원하는 LaTeX 편집기.
 * [UPDF](https://updf.com/) - PDF 읽기 및 편집을 위한 무료 편집기. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
-* [Zotero](https://www.zotero.org/) - 연구 자료 수집 및 관리 도구. [![OSS][OSS Icon]](https://github.com/zotero/zotero/) ![][FREE]
+* [Zotero](https://www.zotero.org/) - 연구 자료 수집 및 관리 도구. [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
 * [Collate](https://collate.one/get-started) - AI를 사용하여 PDF를 요약하고 쿼리하는 무료 도구. ![][FREE] [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac)
 * [PDFsail](https://pdfsail.com/) - 편집, 변환, 병합, 압축, OCR을 지원하는 올인원 PDF 도구.
 * [TableTool](https://tabletool.io/) - 간편한 CSV 브라우저.
@@ -472,7 +474,7 @@ Awesome Mac
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Android 에뮬레이터와 기기, iOS 시뮬레이터와 iPhone을 나란히 미러링하고 제어하며 테스트하는 도구. [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
 * [Devtop](https://github.com/islandboymv/devtop) - 모든 개발 서버, 포트, 프로젝트, 컨테이너, 데이터베이스를 보여주고 시작하거나 중지할 수 있는 개발자용 프로세스 및 포트 모니터. [![][OSS]](https://github.com/islandboymv/devtop) ![][FREE] ![][NAT]
 * [DiffMerge](http://sourcegear.com/diffmerge/) - 파일 비교 및 병합 도구. ![][FREE]
-* [DevHub](https://wangchujiang.com/DevHub/) - 개발자를 위한 기능 풍부한 오프라인 앱. ![OSS][OSS Icon] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
+* [DevHub](https://wangchujiang.com/DevHub/) - 개발자를 위한 기능 풍부한 오프라인 앱. ![][OSS] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
 * [EasyAlias](https://easyalias.org) - 예약 실행과 전역 단축키를 지원하는 셸 별칭 및 다단계 터미널 자동화 관리용 오픈소스 도구. [![][OSS]](https://github.com/hannesgnann-hub/easyalias) ![][FREE] [![][APP]](https://apps.apple.com/app/easyalias/id6794944241)
 * [Eleven](https://github.com/Zfinix/eleven) - AI 에이전트가 바이너리, Android 앱, GPU 커널을 읽고 이름을 바꾸고 패치하는 오픈소스 리버스 엔지니어링 앱. [![][OSS]](https://github.com/Zfinix/eleven) ![][FREE]
 * [EnvPane](https://github.com/hschmidt/EnvPane) - 환경 변수 설정 창. [![][OSS] ![][FREE]](https://github.com/hschmidt/EnvPane)
@@ -486,7 +488,7 @@ Awesome Mac
 * [Helmr](https://neelrocketbots.github.io/helmr/) - 비공개 저장소용 GitHub Actions 셀프 호스티드 러너를 설정하고 감시하며 문제가 생기면 복구하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/neelrocketbots/helmr) ![][FREE] ![][NAT]
 * [Hex Fiend](https://ridiculousfish.com/hexfiend/) - 빠르고 영리한 오픈 소스 16진수 편집기. [![][OSS]](https://github.com/ridiculousfish/HexFiend/) ![][FREE]
 * [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - 호스트 파일 관리 설정 창. [![][OSS] ![][FREE]](https://github.com/specialunderwear/Hosts.prefpane)
-* [ImHex](https://imhex.werwolv.net/) - 역공학 및 프로그래머를 위한 16진수 편집기. [![OSS][OSS Icon]](https://github.com/WerWolv/ImHex/) ![][FREE]
+* [ImHex](https://imhex.werwolv.net/) - 역공학 및 프로그래머를 위한 16진수 편집기. [![][OSS]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [Itsyconnect](https://github.com/nickustinov/itsyconnect-macos) - 메타데이터, TestFlight, 리뷰, 분석, 현지화를 관리하는 App Store Connect 도구. [![][OSS]](https://github.com/nickustinov/itsyconnect-macos)
 * [JET Pilot](https://jet-pilot.app/) - 여러 클러스터, 네임스페이스, 클라우드 계정을 넘나들며 작업할 수 있는 오픈 소스 Kubernetes 데스크톱 클라이언트. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - JSON 포맷팅, 편집, 비교, 변환, 검증, 로그 추출을 지원하는 로컬 우선 JSON 워크스페이스. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
@@ -497,8 +499,9 @@ Awesome Mac
 * [Loupe](https://github.com/britchie4/Loupe) - AI 에이전트 준비 출력을 생성하는 접근성 검사기. [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
 * [Medio](https://github.com/nuance-dev/medio) - 네이티브 경량 텍스트 diff 도구. [![][OSS] ![][FREE]](https://github.com/nuance-dev/medio)
 * [mirroir-mcp](https://mirroir.dev) - iPhone 미러링으로 AI 에이전트가 실제 iPhone을 보고 탭, 스와이프, 입력할 수 있게 하는 오픈 소스 MCP 서버 겸 CLI. [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
-* [MJML](https://mjmlio.github.io/mjml-app/) - 반응형 이메일 제작 도구. [![OSS][OSS Icon]](https://github.com/mjmlio/mjml) ![][FREE]
+* [MJML](https://mjmlio.github.io/mjml-app/) - 반응형 이메일 제작 도구. [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
 * [NameQuick](https://namequick.app) - AI 기반 파일 이름 변경 도구.
+* [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - Apache, 사이트별 PHP 버전, 데이터베이스, 로컬 HTTPS를 제공하는 로컬 웹 개발 환경. [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
 * [PaintCode](https://www.paintcodeapp.com/) - 코드를 생성하는 벡터 드로잉 앱.
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - Claude Code 세션을 탐색하고 diff를 확인하며 명령을 다시 실행하는 보조 도구. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
 * [Muxy](https://github.com/muxy-app/muxy) - AI 코딩 세션 및 프로젝트 관리용 AI 네이티브 GUI. 분할 창, Git 통합, AI 사용량 추적 기능을 포함합니다.
@@ -570,7 +573,7 @@ Awesome Mac
 * [DMG Maker](https://github.com/saihgupr/DMGMaker) - 세련된 시각 효과와 CLI 지원을 갖춘 DMG 제작 도구. [![][OSS]](https://github.com/saihgupr/DMGMaker) ![][FREE]
 * [Rilmazafone](https://kagerou.glass/rilmazafone/) - WYSIWYG 캔버스에서 DMG 설치 프로그램을 디자인하고 그린 그대로 빌드하세요. 스크립트가 필요 없습니다. [![][OSS]](https://github.com/kageroumado/rilmazafone) ![][FREE] [![][APP]](https://apps.apple.com/us/app/id6790960011?platform=mac)
 * [Electron](http://electron.atom.io) - JS, HTML, CSS로 데스크톱 앱 빌드. [![][OSS] ![][FREE]](https://github.com/electron/electron)
-* [Ionic](http://ionicframework.com/) - 웹 기술로 네이티브 및 웹 앱 빌드. [![OSS][OSS Icon]](https://github.com/driftyco/ionic) ![][FREE]
+* [Ionic](http://ionicframework.com/) - 웹 기술로 네이티브 및 웹 앱 빌드. [![][OSS]](https://github.com/driftyco/ionic) ![][FREE]
 * [MyPack](https://mypack.pages.dev) - 웹사이트를 macOS, Windows, Linux용 데스크톱 앱으로 패키징. [![][OSS]](https://github.com/sinhong2011/mypack) ![][FREE]
 * [Qt](https://www.qt.io) - 크로스 플랫폼 애플리케이션 프레임워크.
 * [React Native macOS](https://github.com/ptmt/react-native-desktop) - React Native와 Cocoa로 데스크톱 앱 빌드. [![][OSS] ![][FREE]](https://github.com/ptmt/react-native-desktop)
@@ -630,6 +633,7 @@ Awesome Mac
 * [DBine](https://dbine.com) - 130개 이상의 SQL·NoSQL 데이터베이스와 클라우드 서비스를 지원하며 노트북, 스키마 및 데이터 비교, MCP 서버를 갖춘 오픈 소스 데이터베이스 관리자. [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
 * [DB Pro](https://dbpro.app) - SQL 데이터베이스를 조회하고 관리하는 클라이언트.
 * [Navicat Premium](https://www.navicat.com/en/products/navicat-premium) - 데이터베이스 관리 도구.
+* [OrcaQ](https://orca-q.com) - PostgreSQL, MySQL, SQLite, DuckDB, Redis, MongoDB 등을 지원하고 ER 다이어그램, 스키마 비교, 내장 MCP 서버를 갖춘 오픈소스 데이터베이스 편집기. [![][OSS]](https://github.com/cin12211/orca-q) ![][FREE]
 * [Paul](https://guillim.github.io/products/paul) - 기본 읽기 전용으로 데이터베이스에서 빠르게 답을 찾을 수 있게 해주는 AI 우선 PostgreSQL 클라이언트.
 * [Postico](https://eggerapps.at/postico/) - 현대적인 PostgreSQL 클라이언트.
 * [Redis Insight](https://redis.io/insight/) - Redis 데이터를 탐색하고 디버깅하며 시각화할 수 있는 공식 도구. ![][FREE]
@@ -661,10 +665,12 @@ Awesome Mac
 * [MyXterm](https://myxterm.org) - 탭 방식의 SSH·Telnet·시리얼 터미널, SFTP 패널, 터널, 내장 RDP·VNC 탭을 갖춘 오픈 소스 SSH 클라이언트 겸 연결 관리자. [![][OSS]](https://github.com/adramelech/MyXterm) ![][FREE]
 * [Lokyr](https://lokyr.dev) - Rust로 작성된 빠른 터미널로, 탭, 분할 창, 검색이 모두 플러그인이며 서드파티 플러그인은 Luau 샌드박스에서 실행됩니다. [![][OSS]](https://github.com/sephiroth74/lokyr) ![][FREE] ![][NAT]
 * [PzzaCode](https://code.pzza.works) - 셸과 코딩 에이전트 CLI를 tmux 기반 타일에서 실행하고 git worktree 작업, diff 리뷰, SSH 원격 기기를 지원하는 오픈소스 그리드 터미널 관리자. [![][OSS]](https://github.com/pzzaworks/pzza-code) ![][FREE]
+* [Qeepl](https://github.com/halinskiy/qeepl) - 터미널과 코딩 에이전트(Claude Code, Codex)를 무한 캔버스에 배치하는 앱. 노트가 에이전트의 작업 보드가 되고, 터미널은 재시작 후에도 이어집니다. [![][OSS]](https://github.com/halinskiy/qeepl) ![][NAT]
 * [ShellLeap](https://shellleap.com) - 그룹별 호스트 저장, 탭, 분할 창, 2창 파일 브라우저, 점프 호스트, 포트 포워딩, 암호화된 로컬 보관소를 갖춘 오픈소스 SSH·SFTP 클라이언트. [![][OSS]](https://github.com/shareefsakk2/shellleap) ![][FREE]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - 터미널, 세션 관리자, 현재 디렉터리를 따라가는 SFTP 브라우저를 갖춘 크로스 플랫폼 SSH 클라이언트. [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - 탭, 분할 창, SFTP/SCP 파일 관리자를 갖추고 PuTTY 세션을 클릭 한 번으로 가져오는 PuTTY 호환 SSH·Telnet·시리얼 터미널. [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
 * [Tabby](https://github.com/Eugeny/tabby) - 현대적인 터미널 도구. [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
+* [Tako](https://takocore.com) - 세션 사이드바, 타일형·플로팅 창, 모든 탭의 기록 검색을 갖춘 네이티브 macOS 터미널. Rust 엔진은 iOS SSH 앱에서도 동작합니다. [![][OSS]](https://github.com/alex09x/tako) ![][FREE]
 * [Termstead](https://khorenyan.com/termstead/) - 세션 트리, 점프 호스트, 터미널 옆 SFTP를 갖춘 네이티브 SSH 클라이언트. [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - 여러 프로젝트와 그 안의 코딩 에이전트를 한곳에서 다루며 어떤 에이전트가 입력을 기다리는지 보여 주는 터미널 작업 공간. [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - 순수 Rust로 작성된 GPU 렌더링 데몬 기반 터미널로, tmux 없이 세션을 유지합니다. [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]
@@ -737,7 +743,7 @@ Awesome Mac
 * [Shottr](https://shottr.cc/) - 스크롤 캡처, OCR 등 기능을 갖춘 캡처 앱.
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 스타일 스크린샷 도구. ⌘C로 클립보드에 바로 복사, 캡처 후 작업 자동 실행, 마지막 영역 다시 캡처, 스크롤 캡처 지원. [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - 테이퍼드 화살표, 블러, 모자이크를 지원하며 완전히 오프라인으로 동작하는 Skitch 스타일 스크린샷 주석 도구. [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
-* [SnapApp](https://snapapp.im/) - Windows 캡처 도구처럼 쓰는 무료 화면 캡처 도구로, 캡처한 이미지를 바로 편집기에서 화살표, 도형, 텍스트, 형광펜으로 표시할 수 있습니다(흐림, 가리기, OCR은 Pro). [![App Store][app-store Icon]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![Native App][Native Icon]
+* [SnapApp](https://snapapp.im/) - Windows 캡처 도구처럼 쓰는 무료 화면 캡처 도구로, 캡처한 이미지를 바로 편집기에서 화살표, 도형, 텍스트, 형광펜으로 표시할 수 있습니다(흐림, 가리기, OCR은 Pro). [![][APP]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![][NAT]
 * [Snappy](https://beqaabu.github.io/Snappy/) - 선택 영역 조정, 창 및 전체 화면 캡처, 주석, 블러, 텍스트 복사를 지원하는 Ubuntu 스타일 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/beqaabu/Snappy) ![][FREE]
 * [Snapzy](https://snapzy.app/) - 스크린샷, 화면 녹화, 주석, 동영상 편집을 지원하는 무료 오픈 소스 네이티브 macOS 앱입니다. [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
 * [Snipaste](https://www.snipaste.com) - 단순하지만 강력한 캡처 도구. ![][FREE]
@@ -801,6 +807,7 @@ Awesome Mac
 * [PicGo](https://github.com/Molunerfinn/PicGo) - 이미지 호스팅 업로드 도구. [![][OSS]](https://github.com/Molunerfinn/PicGo)
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 자르기, 크기 조정, 주석, PNG·JPG·WebP·HEIC 변환을 지원하는 이미지 뷰어 겸 편집기. ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - 이미지를 일괄 변환·압축·크기 조정·이름 변경하여 웹용 JPEG, PNG, WebP, AVIF로 내보내는 도구. 반응형 너비와 프리셋을 지원하며 아무것도 업로드하지 않습니다. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
+* [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - 선택적 블러 해제, 일괄 내보내기, EXIF/GPS 자동 제거를 지원하는 오픈 소스 오프라인 얼굴·번호판 블러 앱. [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 * [RightFont](http://rightfontapp.com/) - 글꼴 관리 및 동기화 앱.
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - Swift와 Metal로 작성된 Apple 실리콘용 로컬 AI 이미지 생성 및 지시 기반 이미지 편집 오픈 소스 앱. [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - Seedance 2.5 또는 Wan 2.2 Animate로 영상 속 캐릭터를 교체하고 Apple 실리콘에서 전처리를 수행하는 오픈 소스 도구. [![][OSS]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![][FREE]
@@ -813,6 +820,7 @@ Awesome Mac
 * [Agent Duel](https://agentduel.com) - AI 코딩 모델을 블라인드 테스트하는 오픈 소스 데스크톱 앱. 이름이 가려진 두 모델이 프로젝트에서 같은 프롬프트로 나란히 작업하고, 더 나은 결과를 골라 이어서 쓰며, 투표는 공개 리더보드에 반영됩니다. [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - 팀 메시징, 작업 보드, 코드 리뷰를 통해 자율 AI 코딩 에이전트를 조율하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - AI 코딩 에이전트 세션, 비용, 토큰, 지연, 도구 실패, 상태, diff를 점검하는 로컬 우선 TUI. [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
+* [agy-switcher](https://github.com/ParsifalC/agy-switcher) - 네트워크 요청 없이 Google Antigravity Desktop 계정을 로컬에서 전환하는 네이티브 Swift CLI. 이전 리프레시 토큰 무효화와 macOS 키체인 반복 팝업을 방지하며, 트랜잭션 자동 롤백과 암호화된 기기 간 내보내기/가져오기를 지원. [![][OSS]](https://github.com/ParsifalC/agy-switcher) ![][FREE] ![][NAT]
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - Claude, Codex, Copilot, Gemini CLI, Cursor의 사용량 한도를 보여 주고, 실행 중인 에이전트 세션을 모두 나열하며, 권한 요청에 알림에서 바로 응답하는 오픈소스 메뉴바 앱. [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
 * [Airbag](https://github.com/a1murt/airbag) - AI 코딩 에이전트가 파일을 바꿀 수 있는 셸 명령을 실행하기 전에 프로젝트 스냅샷을 만들어, 삭제된 파일과 지워진 .env를 클릭 한 번으로 복원하는 오픈소스 메뉴바 앱. [![][OSS]](https://github.com/a1murt/airbag) ![][FREE] ![][NAT]
 * [AppleAi](https://www.theappleai.tech/) - 메뉴바에서 여러 AI 어시스턴트 접근. [![][OSS]](https://github.com/bunnysayzz/AppleAI)
@@ -845,6 +853,7 @@ Awesome Mac
 * [Cursor Voice](https://cursorvoice.app) - 커서 옆에서 동작하며 화면을 보고 OpenAI Realtime API로 앱을 제어할 수 있는 음성 어시스턴트. [![][OSS]](https://github.com/cursorvoice/cursor-voice) ![][FREE]
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - 여러 데이터베이스를 읽기 전용 보호와 감사를 갖춘 단일 접근 지점으로 통합하여 AI 에이전트에게 제공하는 오픈소스 데스크톱용 데이터베이스 MCP 게이트웨이. [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - DeepSeek Harness 기반의 데스크톱 AI 작업 공간으로, 웹사이트 작업을 위한 WebMCP 도구를 만들고 재사용할 수 있습니다. [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
+* [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - Claude Code, Codex, OpenCode 등 코딩 에이전트를 무료, 로컬 또는 자체 모델로 실행하는 오픈 소스 AI 워크스페이스. [![][OSS]](https://github.com/JayDev-27/claude-desktop-ditto) ![][FREE]
 * [Doan](https://doan.design) - Claude Code, Codex 같은 코딩 에이전트가 저장소 안에 디자인 시안을 HTML 캔버스로 그리고, 프레임과 요소를 가리키며 에이전트와 대화할 수 있는 오픈 소스 앱 및 CLI. [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
 * [Enconvo](https://www.enconvo.com/ko) - 화면을 이해하고 다양한 앱에서 작업을 수행하는 AI 에이전트.
 * [Even](https://even.dev) - Claude Code, Codex, opencode, Grok를 실제 터미널 창에서 실행하고 에이전트마다 별도의 Git worktree를 사용하며, 에이전트가 MCP로 조작하는 내장 브라우저를 갖춘 데스크톱 작업 공간. ![][FREE]
@@ -905,6 +914,7 @@ Awesome Mac
 * [ThinkWatch Lite](https://thinkwat.ch/lite/) - 클라이언트 설정을 바꾸지 않고 업스트림을 전환하고, 요청별 비용을 기록하며, 요청이 나가기 전에 API 키를 치환하는 Claude Code, Codex 등 AI 코딩 클라이언트용 로컬 게이트웨이. [![][OSS]](https://github.com/ThinkWatchProject/ThinkWatch-Lite) ![][FREE]
 * [TokenMeter](https://priyans-hu.github.io/tokenmeter/) - Claude Code 사용량, 속도 제한, 비용, 활동 히트맵을 추적하는 도구. [![][OSS]](https://github.com/Priyans-hu/tokenmeter) ![][FREE]
 * [TokenTracker](https://www.tokentracker.cc) - 20개 이상의 AI 코딩 도구의 토큰 사용량과 비용을 추적하는 로컬 우선 메뉴바 앱과 CLI 도구. [![][OSS]](https://github.com/mm7894215/TokenTracker) ![][FREE]
+* [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) - Claude와 Codex의 사용 한도와 초기화 시간을 보여 주고, Fn으로 상태 및 앱 독 레이어로 전환할 수 있는 오픈 소스 Touch Bar 앱. [![][OSS]](https://github.com/Genesius001/touchbar-layers) ![][FREE] ![][NAT]
 * [Tura](https://turaai.net/) - Tura는 모호한 역량 주장, 근거 없는 토큰 절약 확장 프로그램, 저장소를 이해하기 전에 변경하는 에이전트에 지친 개발자를 위한 로컬 오픈 소스 코딩 에이전트입니다. [![][OSS]](https://github.com/Tura-AI/tura) ![][FREE]
 * [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - 저사양 8 GB M 시리즈 Mac에서도 Google의 Gemma AI(26B-A4B MoE)를 사용자 기기에서 프라이버시를 보호하며 실행하는 ChatGPT 스타일의 네이티브 Mac 앱. [![][OSS]](https://github.com/drumih/turbo-fieldfare) ![][FREE] ![][NAT]
 * [Usage4Claude](https://github.com/f-is-h/Usage4Claude) - Claude의 다양한 사용량 한도를 실시간으로 모니터링하는 도구. [![][OSS]](https://github.com/f-is-h/Usage4Claude) ![][FREE]
@@ -1042,6 +1052,7 @@ Awesome Mac
 * [Mooziac](https://mooziac.pages.dev) - YouTube Music 및 로컬 오디오를 지원하는 가벼운 네이티브 macOS 메뉴 막대 플레이어. [![][OSS]](https://github.com/shirkeharsh/mooziac) ![][FREE]
 * [MySpotify](https://margbug01.github.io/MySpotify/en.html) - Go(MyGo)로 제작된 가벼운 비공식 네이티브 Spotify 데스크톱 클라이언트. 플로팅 데스크톱 가사, 동기화 가사 보완, 뮤직비디오, 비디오 팟캐스트, 노치 플레이어를 지원합니다. [![][OSS]](https://github.com/margbug01/MySpotify) ![][FREE] ![][NAT]
 * [Natron](https://natrongithub.github.io/) - 오픈 소스 노드 기반 합성 도구. [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
+* [Nightingale](https://nightingale.cafe) - 보유한 음악 라이브러리에서 보컬을 분리하고 가사 싱크를 맞춘 뒤 음정을 채점하는 오픈소스 노래방 플레이어. [![][OSS]](https://github.com/rzru/nightingale) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - 갭리스 재생, 드래그 앤 드롭 대기열, Chromecast, 전체 화면 바이닐 플레이어를 지원하는 네이티브 SoundCloud 클라이언트. [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
 * [Needle](https://yorben.me/needle/) - Dock 옆 빈 구석에 지금 재생 중인 곡을 보여 줍니다: 커버와 커버 색으로 된 제목. 음악, Spotify 등 지금 재생 중에 나타나는 모든 앱을 지원합니다. [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NotchMuse](https://notchmuse.com/) - Spotify, Apple Music, NetEase Cloud Music, QQ Music, Soda Music의 동기화 가사를 메뉴 막대, 노치 옆 또는 Dock 위에 표시하는 오픈 소스 가사 도구. [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
@@ -1128,7 +1139,7 @@ Awesome Mac
 
 * [Aiko](https://sindresorhus.com/aiko) - 고품질 온디바이스 전사 도구. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Amical](https://amical.ai) - 어떤 앱에서나 입력하고 사용 중인 앱에 맞게 텍스트를 다듬는 오픈 소스 AI 받아쓰기·노트 앱으로, 로컬 Whisper 또는 Parakeet 모델을 지원. [![][OSS]](https://github.com/amicalhq/amical)
-* [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 무료 오픈 소스 macOS 음성 입력 도구. 단축키를 누른 채 말하면 커서 위치에 텍스트가 입력되며, 음성은 로컬 모델로 인식하므로 계정이 필요 없고 오디오를 업로드하지 않는다. [!][][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
+* [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 무료 오픈 소스 macOS 음성 입력 도구. 단축키를 누른 채 말하면 커서 위치에 텍스트가 입력되며, 음성은 로컬 모델로 인식하므로 계정이 필요 없고 오디오를 업로드하지 않는다. [![][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 단어 단위 타이밍으로 자막을 자동 생성하는 오프라인 앱. 자막 스타일, SRT/VTT 내보내기, 영상에 자막 입히기 지원. [![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
 * [Cue](https://heycue.io) - 음성 입력, 회의 내용의 텍스트 변환, 사용자가 제공한 맥락을 활용하는 지원 범위 내 에이전트 작업을 제공하는 데스크톱 AI 어시스턴트.
 * [Earshot](https://github.com/Bouliw/earshot) - 선택한 앱의 오디오를 기기에서 실시간으로 전사하고 Microsoft Teams에서는 화자 이름도 표시하는 메뉴 막대 앱. [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
@@ -1144,7 +1155,7 @@ Awesome Mac
 * [OpenQuack](https://github.com/larryxiao/openquack) - 프라이버시 중심 음성 받아쓰기 도구로, 단축키로 말하면 WhisperKit이 로컬에서 전사해 커서 위치에 입력합니다. [![][OSS]](https://github.com/larryxiao/openquack) ![][FREE]
 * [OpenTypeless](https://github.com/tover0314-w/opentypeless) - 다듬어진 텍스트를 어떤 앱에든 입력할 수 있는 오픈 소스 AI 음성 입력 도구. [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
 * [ParrotFlow](https://parrotflow.io/) - 자신만의 규칙, 스크립트, 어휘로 프로그래밍할 수 있는 로컬 음성 받아쓰기 앱. [![][OSS]](https://github.com/znat/parrotflow) ![][FREE]
-* [Plainsay](https://plainsay.app/) - Whisper 또는 Parakeet으로 기기 내에서 전사해 커서 위치에 붙여 넣는 오픈 소스 푸시 투 토크 받아쓰기 앱. [![Open-Source Software][OSS Icon]](https://github.com/conrader/plainsay) ![Freeware][Freeware Icon]
+* [Plainsay](https://plainsay.app/) - Whisper 또는 Parakeet으로 기기 내에서 전사해 커서 위치에 붙여 넣는 오픈 소스 푸시 투 토크 받아쓰기 앱. [![][OSS]](https://github.com/conrader/plainsay) ![][FREE]
 * [Point](https://point-site-opal.vercel.app) - 말하면서 화면 일부에 동그라미를 그리면 받아쓴 텍스트와 표시된 스크린샷을 Claude Code, Cursor 또는 모든 채팅 앱으로 보내 주는 오픈 소스 푸시 투 토크 음성 받아쓰기 앱. 음성 인식은 온디바이스. [![][OSS]](https://github.com/sksareen/point) ![][FREE] ![][NAT]
 * [Presspeech](https://github.com/rcourtman/presspeech) - Parakeet TDT v3(CoreML/ANE)를 사용하여 로컬에서 작동하는 Apple Silicon Mac용 네이티브 푸시 투 토크(Push-to-Talk) 음성 받아쓰기 앱. [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - Parakeet 또는 Whisper로 모든 앱에 입력하는 오픈 소스 온디바이스 받아쓰기 앱으로, 화자 구분과 요약이 포함된 회의 노트도 지원. [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
@@ -1187,6 +1198,7 @@ Awesome Mac
 
 * [DeepL](https://www.deepl.com/) - 최고의 품질을 자랑하는 기계 번역 서비스. ![][FREE]
 * [Dranslate](https://itchworks.net/dranslate) - 선택한 글의 번역을 바로 옆 작은 창에 보여 주는 메뉴 바 번역 도구로, Apple 번역을 쓰고 Gemini는 선택해서 사용. [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
+* [Easy Write](https://www.onekapisch.com/products/easy-write/) - 기기 내 Apple Intelligence로 선택한 텍스트를 그 자리에서 번역하거나 다시 쓰며, 격식체 또는 비격식체 어조를 고를 수 있습니다. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - 단어 검색과 텍스트 번역을 간편하게 해주는 사전·번역 도구. [![][OSS]](https://github.com/tisfeng/Easydict)
 * [iTranslate](http://www.itranslate.com/) - 텍스트와 웹페이지를 여러 언어로 번역하는 앱. ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - OpenAI 또는 Gemini를 사용해 시스템 오디오를 화면에서 실시간 번역하는 도구. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
@@ -1240,6 +1252,7 @@ Awesome Mac
 * [OffSight](https://storiinnovations.github.io/OffSight/) - 실시간 영상을 승인하기 전까지 화상회의 앱에 "카메라 꺼짐" 화면을 보여주는 소프트웨어 카메라 셔터. [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - 마이크와 웹캠 접근을 감시하는 도구. ![][FREE]
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - Little Snitch 스타일의 월드맵, 규칙 관리자, DNS over HTTPS, pf 기반 차단을 제공하는 오픈 소스 애플리케이션 방화벽(텔레메트리 없음). [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
+* [Safe Lock](https://github.com/Vjex/SafeLock) - 다른 사람이 내 Slack을 열거나 자리를 비우면 Mac을 잠급니다. 얼굴 확인은 모두 기기 안에서 처리됩니다. [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
 * [Santa](https://northpole.security/) - 바이너리와 파일 접근을 제어하는 권한 부여 시스템. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Mac 보안 설정을 쉬운 말로 점검하고 Wi-Fi에 연결된 기기 목록을 보여 주는 도구. ![][FREE]
 * [Vulert](https://vulert.com) - 오픈 소스 의존성 취약점을 모니터링하는 서비스.
@@ -1255,6 +1268,7 @@ Awesome Mac
 * [ClashX Guide](https://clashx.tech) - ClashX용 가이드와 문제 해결 도구. ![][FREE]
 * [Cloudflare WARP](https://1.1.1.1/) - Cloudflare를 통해 트래픽을 라우팅하는 보안 네트워크 서비스. ![][FREE]
 * [DashVPN](https://getdashvpn.com/) - 스마트 라우팅을 지원하는 프록시 클라이언트로 VLESS, Shadowsocks, HTTPS 구독을 지원합니다. ![][FREE] [![][APP]](https://apps.apple.com/us/app/dash-vpn-for-outline-vless/id6758860923?platform=mac)
+* [HacBox](https://github.com/hacrubin/HacBox) - macOS, Windows, Android용 sing-box 기반 크로스플랫폼 프록시 클라이언트. VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, Clash/Mihomo YAML 가져오기, 앱별 TUN 라우팅 및 AES-256 WebDAV 동기화를 지원합니다. [![][OSS]](https://github.com/hacrubin/HacBox) ![][FREE]
 * [Hiddify](https://github.com/hiddify/hiddify-app) - 여러 프록시 프로토콜과 구독을 관리할 수 있는 멀티플랫폼 클라이언트. [![][OSS]](https://github.com/hiddify/hiddify-app) ![][FREE]
 * [LockPlus](https://github.com/steiale/lockplus) - macOS가 직접 적용하는 킬 스위치를 갖춘 WireGuard 및 OpenVPN 클라이언트. [![][OSS]](https://github.com/steiale/lockplus) ![][FREE] ![][NAT]
 * [Mullvad VPN](https://mullvad.net) - 익명 계정과 강한 개인정보 보호를 앞세운 VPN 서비스. [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
@@ -1263,6 +1277,7 @@ Awesome Mac
 * [unbraid](https://unbraid.app) - 앱별 VPN 클라이언트. 앱마다 다른 출구를 쓰거나 VPN을 거치지 않게 할 수 있고, 그동안 Tailscale은 계속 연결됩니다. [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
 * [Vafa](https://github.com/k33ssa/vafa) - 허용된 출구 국가의 VPN이 연결될 때까지 선택한 앱을 멈추고 네트워크를 차단하는 오픈 소스 VPN 킬 스위치. [![][OSS]](https://github.com/k33ssa/vafa) ![][FREE]
 * [Windscribe](https://windscribe.com) - 광고 차단과 서버 전환을 제공하는 VPN 및 프록시 서비스. ![][FREE]
+* [WireTunnels](https://fmdigitech.com/en/wiretunnels) - 킬 스위치, 멀티홉, 네트워크 프로필과 선택형 자체 호스팅 서버를 갖춘 오픈 소스 WireGuard 클라이언트. [![][OSS]](https://github.com/FMDigitech/WireTunnels) ![][FREE] ![][NAT]
 * [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) - 통신사가 DPI로 YouTube와 Discord를 제한할 때 zapret2 엔진으로 VPN 없이 접속을 복구하는 메뉴 막대 앱. [![][OSS]](https://github.com/ProxedService/zapret2-mac) ![][FREE]
 * [Tailscale](https://tailscale.com/) - 기기, 서비스, 사용자를 안전하게 연결하는 메시 VPN. ![][FREE]
 * [tailmux](https://github.com/GrowlyX/tailmux) - 여러 Tailscale tailnet에 동시에 연결하고 각 연결을 해당 tailnet으로 보내는 도구로, 메뉴 막대 앱을 포함합니다. [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
@@ -1295,6 +1310,7 @@ Awesome Mac
 * [Maccy](https://maccy.app/) - 가벼운 클립보드 관리자. [![][OSS]](https://github.com/p0deje/Maccy) ![][FREE]
 * [Mask This](https://github.com/tseylerd/MaskThis) - 클립보드의 민감한 정보를 마스킹해 주는 메뉴 바 도구. [![][OSS]](https://github.com/tseylerd/MaskThis) ![][FREE]
 * [Nimclip](https://hukdoesn.github.io/Nimclip/) - 검색, 태그, 이미지 기록을 지원하는 로컬 우선 클립보드 기록 관리자. [![][OSS]](https://github.com/hukdoesn/Nimclip) ![][FREE] ![][NAT]
+* [Paste It!](https://paste-it.app) - 시각적 카드, Apple Vision 스크린샷 OCR 검색, 커스텀 폴더, Paste Stack, 선택형 읽기 전용 로컬 MCP 서버를 갖춘 로컬 우선 네이티브 클립보드 매니저. [![][OSS]](https://github.com/yipeng-git/paste-it) ![][FREE] ![][NAT]
 * [Paste](https://pasteapp.io/) - 세계 최고의 클립보드 관리자.
 * [PastePlus](https://pasteplus.akang.store/en) - 네이티브 Swift 6 기반 클립보드 기록(빨래줄·카드·커서 추적), 스크린샷 주석 및 스크롤 캡처, 자동 줌 화면 녹화, 화면 고정 및 콜라주를 지원하는 로컬 우선 도구(macOS / Windows 지원). [![][OSS]](https://github.com/k7airos/PastePlus) ![][FREE] ![][NAT]
 * [Pastille](https://getpastille.pages.dev) - Mac과 GNOME용 오픈소스 키보드 중심 클립보드 관리자로, 이미지 속 텍스트 검색과 보드를 지원하며 기록은 디스크에 암호화됩니다. [![][OSS]](https://github.com/getpastille/pastille) ![][FREE] ![][NAT]
@@ -1631,6 +1647,7 @@ Awesome Mac
 * [TripleClick](https://github.com/wilu222/tripleclick) - 트랙패드 세 손가락 클릭을 가운데 클릭으로 바꿔 주고 가운데 버튼 드래그도 지원하는 오픈 소스 메뉴 바 도구. [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
 * [Desktop Control](https://desktopctl.com/) - 화면, 마우스, 키보드로 모든 앱을 제어할 수 있는 AI 에이전트용 로컬 CLI 도구. [![][OSS]](https://github.com/yaroshevych/desktopctl) ![][FREE]
 * [DevUtils.app](https://devutils.com/) - 자주 쓰는 데이터 포맷 변환과 디버깅을 모아둔 개발자 도구 상자. ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
+* [DIYPets](https://github.com/smresponsibilities/diypets) - 크로스 플랫폼 Rust 데스크톱 마스코트 엔진으로, 멀티 펫 무리와 스프라이트 스튜디오를 갖추고, 코딩 에이전트가 반응, 말풍선, 장난감을 트리거할 수 있는 내장 MCP 서버를 제공합니다. [![][OSS]](https://github.com/smresponsibilities/diypets) ![][FREE] ![][NAT]
 * [Driftwall](https://driftwall.kamaldhital.com) - 어떤 동영상 파일이든 데스크톱 아이콘 뒤에서 반복 재생되는 라이브 배경화면으로 사용하세요. 모든 디스플레이를 지원합니다. [![][OSS]](https://github.com/dhitalkamal/driftwall) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - 링크를 열 때마다 어떤 브라우저, 브라우저 프로필 또는 Zen 스페이스로 열지 고르는 오픈 소스 링크 선택 도구. [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Google, iCloud, Outlook, Apple 미리 알림, Canvas 등 LMS 마감일, Todoist, Asana, Trello를 한곳에 모아 보여 주고 메뉴 막대에서 빠르게 추가할 수 있는 데스크톱 캘린더 위젯. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
@@ -1648,6 +1665,7 @@ Awesome Mac
 * [Convoker](https://github.com/varie-ai/convoker) - 앱 이름을 입력하고 엔터를 누르면 해당 앱의 모든 창이 모입니다. [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - 여러 화면 환경에서 앱과 창을 빠르게 전환하는 앱 스위처.
 * [Dimsum](https://github.com/nshi/dimsum) - 비활성 창을 어둡게 만들어 포커스된 창을 강조하는 미니멀 메뉴 막대 유틸리티. [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
+* [DockFixer](https://reppden.github.io/dockfixer/) - Dock이 커지거나 작아지거나 다른 모니터로 옮겨 가도 창을 항상 Dock 가장자리에 딱 맞춰 두고, 절대 Dock 아래로 가려지지 않게 합니다. [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - 브라우저 탭까지 보여 주는 Dock 창 목록, Flip 3D 스타일의 ⌘Tab 창 전환, Windows식 창 스냅을 하나로 묶은 앱. [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
 * [DockLens](https://github.com/firstfu/DockLens-app) - Dock 아이콘에 포인터를 올리면 해당 앱의 모든 창의 실시간 썸네일을 보여 주며, 전환·닫기·최소화할 수 있습니다. [![][OSS] ![][FREE]](https://github.com/firstfu/DockLens-app)
 * [Fenestra](https://github.com/PRMotorWorks/Fenestra) - macOS에서 Windows 11 데스크톱을 구현하며, 작업 표시줄, 시작 메뉴, 스냅 레이아웃, Alt+Tab, 클립보드 기록을 제공합니다. [![][OSS]](https://github.com/PRMotorWorks/Fenestra) ![][FREE] ![][NAT]

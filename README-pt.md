@@ -252,6 +252,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
+* [AgentEd](https://agentedapp.com/) - Editor visual de Markdown de código aberto, com edição de frontmatter YAML e estimativas de tokens em tempo real (Apple Silicon). [![][OSS]](https://github.com/cgxopen/AgentEd) ![][FREE]
 * [Archimedes](https://furnacecreek.org/archimedes/) - Editor de Markdown nativo para macOS voltado à escrita matemática, com suporte a LaTeX em linha.
 * [Downright](https://downright.cc/) - Leitor e editor de Markdown nativo e de código aberto para arquivos comuns, com pré-visualizações do Quick Look, miniaturas no Finder e recarregamento ao vivo quando outro app ou agente altera o arquivo. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Edmund](https://github.com/I7T5/Edmund) - Editor de Markdown minimalista e nativo para macOS, com pré-visualização ao vivo; funciona com seus arquivos existentes, sem cofre. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE] ![][NAT]
@@ -300,7 +301,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Knovum](https://github.com/madebyzan/knovum) - Espaço de conhecimento espacial 2D com IA, local-first, com busca vetorial LanceDB embutida, tela infinita e transcrição Whisper no dispositivo. [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - Workspace offline-first e de código aberto para notas e documentos, com sincronização ponta a ponta entre dispositivos, desenvolvido em Rust. [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
 * [LawPulse](https://lttxzmj.github.io/lawpulse-site/) - Ferramenta de pesquisa jurídica local-first para advogados chineses: biblioteca de estatutos offline com anotações por artigo; todos os dados permanecem no seu Mac. ![][FREE]
-* [Logseq](https://logseq.com/) - Base de conhecimento de código aberto com foco em privacidade. [![OSS][OSS Icon]](https://github.com/logseq/logseq) ![][FREE]
+* [Logseq](https://logseq.com/) - Base de conhecimento de código aberto com foco em privacidade. [![][OSS]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - Aplicativo de escrita de código aberto para uma pasta de arquivos Markdown, com blocos e bancos de dados no estilo do Notion. [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://marginnote.com/) - Aplicativo para leitura aprofundada, aprendizado, gerenciamento e anotações de PDFs e EPUBs.
 * [massCode](https://masscode.io/) - Workspace de código aberto para desenvolvedores, com trechos de código, notas em Markdown e requisições HTTP, armazenados como arquivos Markdown locais. [![][OSS]](https://github.com/massCodeIO/massCode) ![][FREE]
@@ -344,25 +345,25 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Iris](https://iris.imabhishek.fyi/) - Corretor gramatical e reescritor de tom de IA local, gratuito e 100% offline para Apple Silicon (MLX), que funciona em qualquer aplicativo via atalho sem envio para a nuvem. [![][OSS]](https://github.com/imaxisXD/iris) ![][FREE]
 * [Retrotype](https://retrotype.ink/) - Um aplicativo de escrita divertido e minimalista que lembra uma máquina de escrever de verdade. ![][FREE]
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - Reescreve textos, corrige a gramática e edita arquivos Word, LaTeX e PDF. ![][FREE]
-* [novelWriter](https://github.com/vkbo/novelWriter) - Editor de texto simples de código aberto para escrever romances, com sintaxe mínima semelhante ao Markdown. [![OSS][OSS Icon]](https://github.com/vkbo/novelWriter) ![][FREE]
+* [novelWriter](https://github.com/vkbo/novelWriter) - Editor de texto simples de código aberto para escrever romances, com sintaxe mínima semelhante ao Markdown. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - O processador de texto por excelência para escritores.
 * [THORN](https://thorn.so) - Tudo o que você precisa para escrever e criar sites.
 
 ### Ebooks
 
-* [Calibre](https://calibre-ebook.com/) - Gerenciador e leitor de e-books gratuito e de código aberto. [![OSS][OSS Icon]](https://github.com/kovidgoyal/calibre) ![][FREE]
+* [Calibre](https://calibre-ebook.com/) - Gerenciador e leitor de e-books gratuito e de código aberto. [![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
 * [BookShelves](https://getbookshelves.app/) - Leitor de e-books e gerenciador de biblioteca com livros de domínio público e sincronização. ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - Leitor de e-books com abas para PDF, EPUB (sem DRM), CHM e MOBI. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - Navegador e leitor de bibliotecas de quadrinhos para arquivos CBZ, CBR, CB7, CBT e PDF. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - Leitor de e-books para arquivos CHM (Microsoft Compiled HTML help). [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
 * [Kindle App](https://www.amazon.com/l/16571048011) - Aplicativo oficial de leitura da Amazon para Kindle.
 * [Klib](https://klib.me/) - Nova forma de gerenciar destaques do Kindle e do iBooks. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?platform=mac)
-* [Koodo Reader](https://www.koodoreader.com/en) - Leitor de e-books completo com suporte a mais de 15 formatos. ![][FREE] [![OSS][OSS Icon]](https://github.com/koodo-reader/koodo-reader)
+* [Koodo Reader](https://www.koodoreader.com/en) - Leitor de e-books completo com suporte a mais de 15 formatos. ![][FREE] [![][OSS]](https://github.com/koodo-reader/koodo-reader)
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - Leitor RSVP de código aberto para EPUB, PDF e artigos da web, com visualização de texto completo. [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - Leitor de e-books de código aberto com interface limpa e recursos de leitura poderosos. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - Leitor de e-books com IA, busca semântica, chat e gerenciamento de anotações. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
 * [Rime](https://yorben.me/rime/) - Leitor de PDF para estudar em que só a página fica à vista: todo o resto congela sob uma camada de gelo fosco. [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
-* [Scribus](https://www.scribus.net/) - Software profissional de diagramação e publicação. [![OSS][OSS Icon]](https://sourceforge.net/projects/scribus/) ![][FREE]
+* [Scribus](https://www.scribus.net/) - Software profissional de diagramação e publicação. [![][OSS]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - Editor de ebooks EPUB multiplataforma. [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - Leitor de e-books para os formatos PDF, CBZ e CBR, com busca por Texto ao Vivo. [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
 
@@ -406,7 +407,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tad](https://www.tadviewer.com) - Aplicativo para visualizar e analisar dados tabulares, como arquivos CSV. [![][OSS]](https://github.com/antonycourtney/tad) ![][FREE]
 * [texifier](https://www.texifier.com/) - Ótimo editor de LaTeX para Mac, com atualização automática do PDF e autocompletar de comandos LaTeX.
 * [UPDF](https://updf.com/) - Editor de PDF gratuito para ler, anotar e editar PDFs. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
-* [Zotero](https://www.zotero.org/) - Ferramenta gratuita para coletar, organizar, anotar, citar e compartilhar pesquisas. [![OSS][OSS Icon]](https://github.com/zotero/zotero/) ![][FREE]
+* [Zotero](https://www.zotero.org/) - Ferramenta gratuita para coletar, organizar, anotar, citar e compartilhar pesquisas. [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
 * [Collate](https://collate.one/get-started) - Ferramenta gratuita para coletar, resumir e consultar PDFs com IA. Tudo offline e gratuito. [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac) ![][FREE]
 * [PDFsail](https://pdfsail.com/) - Ferramenta completa para PDF, para editar, converter, mesclar, comprimir e fazer OCR.
 * [TableTool](https://tabletool.io/) - Navegador de CSV simples e sem esforço!
@@ -421,7 +422,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [CodeRunner](https://coderunnerapp.com) - Editor de texto e IDE leve de programação, com suporte a várias linguagens.
 * [Coincide](https://coincide.dev) - Espaço de trabalho nativo de código aberto para agentes de programação (Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity), em que uma única conversa pode trocar de agente no meio. [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
 * [Deco IDE](https://www.decoide.org) - A melhor IDE para criar apps em React Native. [![][OSS]](https://github.com/decosoftware/deco-ide) ![][FREE]
-* [Eclipse](https://www.eclipse.org) - IDE de código aberto popular para Java, com suporte a plugins para muitas linguagens. ![OSS][OSS Icon] ![][FREE]
+* [Eclipse](https://www.eclipse.org) - IDE de código aberto popular para Java, com suporte a plugins para muitas linguagens. ![][OSS] ![][FREE]
 * [Espresso](https://espressoapp.com/) - O editor web para Mac voltou. Para quem cria sites encantadores, inovadores e rápidos.
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - IDE nativa para agentes de programação com IA, dando a cada agente um clone isolado do seu repositório, além de um índice compartilhado de símbolos e grafo de chamadas, com revisão de diferenças antes do merge. [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
 * [BeagleEditor](https://github.com/beaglesoftware/editor) - Um editor "beagleful" com recursos como realce de sintaxe, plugins e... - um pouco feio, mas funciona
@@ -438,7 +439,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
   * [Rider](https://www.jetbrains.com/rider/) - IDE multiplataforma para C# com recursos do Resharper.
   * [WebStorm](https://www.jetbrains.com/webstorm/) - A IDE de JavaScript mais inteligente da JetBrains. **GRATUITA** para estudantes, veja [aqui](https://www.jetbrains.com/student/) mais informações.
 * [Haskell for Mac](https://haskellformac.com) - Um Ambiente de Desenvolvimento Moderno para Haskell. [![][APP]](https://apps.apple.com/app/haskell-development-platform/id841285201?platform=mac)
-* [NetBeans IDE](https://netbeans.org/) - IDE gratuita e de código aberto para Java e outras linguagens. [![OSS][OSS Icon]](https://github.com/apache/netbeans) ![][FREE]
+* [NetBeans IDE](https://netbeans.org/) - IDE gratuita e de código aberto para Java e outras linguagens. [![][OSS]](https://github.com/apache/netbeans) ![][FREE]
 * [Nimbalyst](https://nimbalyst.com/) - Um espaço de trabalho visual para gerenciar sessões de programação com IA, tarefas e arquivos de projeto.
 * [Nova](https://nova.app/) - Editor de código para Mac bonito, rápido e flexível, da [Panic](https://panic.com/).
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - Espaço de trabalho local-first e de código aberto para agentes de programação (Claude Code, Codex, Gemini) com revisão cruzada entre modelos, memória compartilhada em Markdown versionada em git e leitura incremental por agente nas assinaturas CLI existentes. [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
@@ -471,7 +472,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Configs](https://github.com/iHongRen/configEditor) - Gerenciador de arquivos de configuração para visualizar, editar e gerenciar rapidamente arquivos de config. [![][OSS]](https://github.com/iHongRen/configEditor) ![][FREE]
 * [CubicBezier](https://github.com/isaced/CubicBezier) - Gerador de CubicBezier para macOS. [![][OSS]](https://github.com/isaced/CubicBezier) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cubicbezier/id1228492117?platform=mac)
 * [Cutter](https://cutter.re/) - Ferramenta poderosa de engenharia reversa multiplataforma. ![][OSS]
-* [DevHub](https://wangchujiang.com/DevHub/) - Aplicativo offline repleto de recursos para desenvolvedores. ![OSS][OSS Icon] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
+* [DevHub](https://wangchujiang.com/DevHub/) - Aplicativo offline repleto de recursos para desenvolvedores. ![][OSS] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
 * [Dash](https://kapeli.com/dash) - Excelente navegador de documentação de APIs e gerenciador de trechos de código. ![][FREE]
 * [Deeplink Buddy](https://deeplinkbuddy.com) - Gerenciadores de deeplinks, feitos por desenvolvedores para desenvolvedores.
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Espelhe, controle e teste emuladores e celulares Android, além de simuladores e iPhones iOS, lado a lado. [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
@@ -481,7 +482,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [FinderGo](https://github.com/onmyway133/FinderGo) - Abra o terminal rapidamente a partir do Finder. [![][FREE] ![][OSS]](https://github.com/onmyway133/FinderGo)
 * [Tintpad](https://github.com/sorkila/tintpad) - Lançador na barra de menus que abre seu terminal no repositório certo com um agente de programação (Claude Code, Codex) já em execução. [![][OSS]](https://github.com/sorkila/tintpad) ![][FREE]
 * [FlyEnv](https://www.flyenv.com) - Gerenciador de ambientes de desenvolvimento locais para linguagens, bancos de dados e serviços. [![][OSS]](https://github.com/xpf0000/FlyEnv)
-* [Finicky](https://johnste.github.io/finicky/) - Defina regras para decidir qual navegador abre cada link. [![OSS][OSS Icon]](https://github.com/johnste/finicky) ![][FREE]
+* [Finicky](https://johnste.github.io/finicky/) - Defina regras para decidir qual navegador abre cada link. [![][OSS]](https://github.com/johnste/finicky) ![][FREE]
 * [Frpc-Desktop](https://github.com/luckjiawei/frpc-desktop) - Cliente de desktop de código aberto para o proxy reverso FRP e penetração de intranet com interface visual. [![][OSS]](https://github.com/luckjiawei/frpc-desktop) ![][FREE]
 * [Gas Mask](https://github.com/2ndalpha/gasmask) - Gerenciador simples de arquivo hosts para Mac OS X. [![][OSS] ![][FREE]](https://github.com/2ndalpha/gasmask)
 * [Gemini](https://macpaw.com/gemini) - Localizador inteligente de arquivos duplicados.
@@ -494,7 +495,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Itsyconnect](https://github.com/nickustinov/itsyconnect-macos) - Cliente do App Store Connect para metadados, TestFlight, avaliações, análises e localização. [![][OSS]](https://github.com/nickustinov/itsyconnect-macos)
 * [SaneHosts](https://sanehosts.com) - Bloqueador de anúncios e rastreadores baseado em hosts. [![][OSS]](https://github.com/sane-apps/SaneHosts)
 * [ILLA Cloud](https://github.com/illacloud/illa-builder) - Criador de ferramentas internas de baixo código. [![][OSS]](https://github.com/illacloud/illa-builder)
-* [ImHex](https://imhex.werwolv.net/) - Editor hexadecimal para engenheiros reversos e programadores. [![OSS][OSS Icon]](https://github.com/WerWolv/ImHex/) ![][FREE]
+* [ImHex](https://imhex.werwolv.net/) - Editor hexadecimal para engenheiros reversos e programadores. [![][OSS]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [Integrity](https://peacockmedia.software/mac/integrity/free.html) - Verificador gratuito de links de sites para Mac. ![][FREE]
 * [JET Pilot](https://jet-pilot.app/) - Cliente desktop de Kubernetes de código aberto para trabalhar com vários clusters, namespaces e contas de nuvem. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - Espaço de trabalho JSON local-first para formatar, editar, comparar, converter, validar e extrair JSON de logs. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
@@ -506,7 +507,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MacSystemColors](https://github.com/kaunteya/MacSystemColors) - App para Mac que mostra todas as cores do sistema no modo claro e escuro para desenvolvedores Cocoa. [![][OSS] ![][FREE]](https://github.com/kaunteya/MacSystemColors)
 * [Medio](https://github.com/nuance-dev/medio) - Uma ferramenta nativa, leve e de comparação de texto, com interface limpa e destaque em tempo real. [![][OSS] ![][FREE]](https://github.com/nuance-dev/medio)
 * [mirroir-mcp](https://mirroir.dev) - Servidor MCP e CLI de código aberto que permite que agentes de IA vejam, toquem, deslizem e digitem em um iPhone real pelo iPhone Mirroring, sem Modo Desenvolvedor ou Xcode. [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
-* [MJML](https://mjmlio.github.io/mjml-app/) - Crie e-mails responsivos com sintaxe semântica e componentes avançados. [![OSS][OSS Icon]](https://github.com/mjmlio/mjml) ![][FREE]
+* [MJML](https://mjmlio.github.io/mjml-app/) - Crie e-mails responsivos com sintaxe semântica e componentes avançados. [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
 * [NameQuick](https://namequick.app) - Ferramenta de renomeação de arquivos com IA para macOS
 * [PaintCode](https://www.paintcodeapp.com/) - App de desenho vetorial que gera código Objective-C ou Swift em tempo real.
 * [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) - Inspecione as áreas de transferência do sistema. [![][OSS]](https://github.com/sindresorhus/Pasteboard-Viewer) ![][FREE] [![][APP]](https://apps.apple.com/app/id1499215709?platform=mac)
@@ -542,7 +543,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Woodpecker](https://www.woodpeck.cn) - Visualize os arquivos Sandbox, UserDefaults e itens do Keychain de apps iOS em um Mac. [![][APP]](https://apps.apple.com/app/woodpecker/id1333548463?platform=mac)
 * [WWDC](https://github.com/insidegui/WWDC) - App não oficial da WWDC para macOS. [![][OSS] ![][FREE]](https://github.com/insidegui/WWDC)
 * [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) - Instale e alterne entre várias versões do Xcode. [![][OSS] ![][FREE]](https://github.com/RobotsAndPencils/XcodesApp)
-* [XCSnippetsApp](https://github.com/MarcoEidinger/XCSnippetsApp) - Explore, visualize e edite trechos de código Swift e iOS para o Xcode. [![OSS][OSS Icon]](https://github.com/MarcoEidinger/XCSnippetsApp) ![][FREE]
+* [XCSnippetsApp](https://github.com/MarcoEidinger/XCSnippetsApp) - Explore, visualize e edite trechos de código Swift e iOS para o Xcode. [![][OSS]](https://github.com/MarcoEidinger/XCSnippetsApp) ![][FREE]
 * [zeplin](https://www.zeplin.io/) - Ferramenta de colaboração para o trabalho entre designers e desenvolvedores. ![][FREE]
 * [ZOC Terminal](https://www.emtec.com/zoc/index.html) - Emulador de terminal que suporta SSH, telnet, conexões e outros protocolos.
 * [Nib Unlocker](https://apps.apple.com/by/app/nib-unlocker/id1475697086?platform=mac) - .nib para .xib conversor [![][APP]](https://apps.apple.com/by/app/nib-unlocker/id1475697086?platform=mac)
@@ -595,16 +596,16 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DMG Maker](https://github.com/saihgupr/DMGMaker) - Ferramenta de criação de DMG com visual refinado e suporte a CLI. [![][OSS]](https://github.com/saihgupr/DMGMaker) ![][FREE]
 * [create-dmg](https://github.com/sindresorhus/create-dmg) - Crie um DMG com boa aparência para o seu app macOS em segundos. [![][OSS]](https://github.com/sindresorhus/create-dmg) ![][FREE]
 * [Rilmazafone](https://kagerou.glass/rilmazafone/) - Crie instaladores DMG em uma tela WYSIWYG e gere exatamente o que você desenhou, sem scripts. [![][OSS]](https://github.com/kageroumado/rilmazafone) ![][FREE] [![][APP]](https://apps.apple.com/us/app/id6790960011?platform=mac)
-* [Electrino](https://github.com/pojala/electrino) - Runtime de desktop para aplicativos web que usa o mecanismo de navegador do sistema. [![OSS][OSS Icon]](https://github.com/pojala/electrino) ![][FREE]
+* [Electrino](https://github.com/pojala/electrino) - Runtime de desktop para aplicativos web que usa o mecanismo de navegador do sistema. [![][OSS]](https://github.com/pojala/electrino) ![][FREE]
 * [Electron](https://electron.atom.io) - Crie aplicativos de desktop multiplataforma com JavaScript, HTML e CSS. [![][OSS] ![][FREE]](https://github.com/electron/electron)
-* [ionic](https://ionicframework.com/) - Crie aplicativos nativos e web com Angular e tecnologias web abertas. [![OSS][OSS Icon]](https://github.com/driftyco/ionic) ![][FREE]
-* [MacGap](https://macgapproject.github.io/) - API JavaScript leve para integração com OS X. [![OSS][OSS Icon]](https://github.com/MacGapProject) ![][FREE]
-* [nw.js](https://nwjs.io) - Crie aplicativos de desktop com HTML e JavaScript. [![OSS][OSS Icon]](https://github.com/nwjs/nw.js) ![][FREE]
+* [ionic](https://ionicframework.com/) - Crie aplicativos nativos e web com Angular e tecnologias web abertas. [![][OSS]](https://github.com/driftyco/ionic) ![][FREE]
+* [MacGap](https://macgapproject.github.io/) - API JavaScript leve para integração com OS X. [![][OSS]](https://github.com/MacGapProject) ![][FREE]
+* [nw.js](https://nwjs.io) - Crie aplicativos de desktop com HTML e JavaScript. [![][OSS]](https://github.com/nwjs/nw.js) ![][FREE]
 * [Qt](https://www.qt.io) - Framework de aplicativos multiplataforma.
 * [React Native for Ubuntu](https://github.com/CanonicalLtd/react-native) - Crie aplicativos de desktop para Ubuntu usando React Native. [![][OSS]](https://github.com/CanonicalLtd/react-native) ![][FREE]
 * [React Native macOS](https://github.com/ptmt/react-native-desktop) - Crie aplicativos de desktop para OS X usando React Native e Cocoa. [![][OSS] ![][FREE]](https://github.com/ptmt/react-native-desktop)
 * [react-desktop](https://reactdesktop.js.org) - Componentes de UI em React para macOS Sierra. [![][OSS]](https://github.com/gabrielbull/react-desktop) ![][FREE]
-* [ReactXP](https://microsoft.github.io/reactxp/) - Plataforma da Microsoft para Web, iOS, Android e Windows UWP. [![OSS][OSS Icon]](https://github.com/microsoft/reactxp) ![][FREE]
+* [ReactXP](https://microsoft.github.io/reactxp/) - Plataforma da Microsoft para Web, iOS, Android e Windows UWP. [![][OSS]](https://github.com/microsoft/reactxp) ![][FREE]
 * [Tauri](https://tauri.app/) - Crie aplicativos pequenos, rápidos, seguros e multiplataforma. [![][OSS] ![][FREE]](https://github.com/tauri-apps/tauri)
 
 ### Controle de Versão
@@ -652,7 +653,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [OrbStack](https://orbstack.dev/) - Forma rápida, leve e simples de executar contêineres Docker e máquinas Linux no macOS. ![][FREE]
 * [Parallels](https://www.parallels.com/) - VM poderosa e fácil de usar. Sem atualização gratuita para cada nova versão do Mac OS.
 * [Podman Desktop](https://podman-desktop.io/) - Ferramenta gráfica de código aberto para gerenciar contêineres e Kubernetes. [![][OSS]](https://github.com/containers/podman-desktop) ![][FREE]
-* [Rancher Desktop](https://rancherdesktop.io) - Gerenciamento de contêineres e Kubernetes no desktop. [![OSS][OSS Icon]](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)
+* [Rancher Desktop](https://rancherdesktop.io) - Gerenciamento de contêineres e Kubernetes no desktop. [![][OSS]](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)
 * [Lima](https://github.com/lima-vm/lima) - O Lima inicia máquinas virtuais Linux com compartilhamento automático de arquivos e encaminhamento de portas. [![][OSS]](https://github.com/lima-vm/lima)
 * [QEMU](https://www.qemu.org/) - Emulador e virtualizador gratuito e de código aberto que pode realizar virtualização de hardware. [![][OSS]](https://github.com/qemu/qemu) ![][FREE]
 * [UTM](https://mac.getutm.app/) - UTM é uma GUI fácil de usar para QEMU e pode executar VMs ARM64, x64 e outras em Macs M1. [![][OSS]](https://github.com/utmapp/UTM)
@@ -678,14 +679,14 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DBine](https://dbine.com) - Gerenciador de banco de dados de código aberto para mais de 130 bancos SQL e NoSQL e serviços em nuvem, com notebooks, comparação de esquema e dados e um servidor MCP. [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
 * [DB Pro](https://dbpro.app) - Cliente de banco de dados para consultar e gerenciar bancos SQL.
 * [ElectroCRUD](https://garrylachman.github.io/ElectroCRUD/) - Aplicativo moderno de CRUD para MySQL. [![][OSS] ![][FREE]](https://github.com/garrylachman/ElectroCRUD)
-* [FastoNoSQL](https://fastonosql.com/) - Cliente GUI multiplataforma para diversos bancos de dados chave-valor. [![OSS][OSS Icon]](https://github.com/fastogt/fastonosql) ![][FREE]
+* [FastoNoSQL](https://fastonosql.com/) - Cliente GUI multiplataforma para diversos bancos de dados chave-valor. [![][OSS]](https://github.com/fastogt/fastonosql) ![][FREE]
 * [FastoRedis](https://github.com/fastogt/fastoredis) - Ferramenta gráfica profissional e multiplataforma para gerenciar Redis. [![][OSS]](https://github.com/fastogt/fastoredis) ![][FREE]
 * [JackDB](https://www.jackdb.com/) - Ambiente seguro e colaborativo para suas consultas e insights baseados em dados. [![][OSS] ![][FREE]](https://github.com/yoichiro/chrome_mysql_admin)
 * [MDB Explorer](https://www.macexplorer.co/en/mdb-explorer.php) - Ferramenta MDB para abrir, ler e exportar seus arquivos MDB para outros formatos e bancos de dados.
 * [Medis](https://getmedis.com) - Gerenciador GUI para Redis. [![][OSS]](https://github.com/luin/medis)
 * [Mingo](https://mingo.io/) - GUI fácil de usar para MongoDB, com recursos incríveis.
 * [mongoDB.app](https://gcollazo.github.io/mongodbapp/) - A forma mais fácil de começar com o MongoDB no Mac. [![][OSS] ![][FREE]](https://github.com/gcollazo/mongodbapp)
-* [MongoDB](https://www.mongodb.com) - Banco de dados de documentos escalável e flexível, com consultas e indexação. [![OSS][OSS Icon]](https://github.com/gcollazo/mongodbapp) ![][FREE] [![][AL]](https://github.com/ramnes/awesome-mongodb#desktop)
+* [MongoDB](https://www.mongodb.com) - Banco de dados de documentos escalável e flexível, com consultas e indexação. [![][OSS]](https://github.com/gcollazo/mongodbapp) ![][FREE] [![][AL]](https://github.com/ramnes/awesome-mongodb#desktop)
 * [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) - A GUI oficial do MySQL.
 * [Navicat Data Modeler](https://www.navicat.com/en/products/navicat-data-modeler) - Ferramenta de design de banco de dados com bom custo-benefício para modelos de dados de alta qualidade.
 * [neo4j](https://neo4j.com) - O principal banco de dados de grafos! [![][OSS] ![][FREE]](https://github.com/neo4j/neo4j)
@@ -733,6 +734,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MyXterm](https://myxterm.org) - Cliente SSH e gerenciador de conexões de código aberto com terminais SSH, Telnet e serial em abas, painel SFTP, túneis e abas RDP e VNC integradas. [![][OSS]](https://github.com/adramelech/MyXterm) ![][FREE]
 * [Lokyr](https://lokyr.dev) - Terminal rápido escrito em Rust em que abas, painéis divididos e busca são plugins, com plugins de terceiros isolados em uma sandbox Luau. [![][OSS]](https://github.com/sephiroth74/lokyr) ![][FREE] ![][NAT]
 * [PzzaCode](https://code.pzza.works) - Gerenciador de terminais em grade, de código aberto, que roda shells e CLIs de agentes de programação em painéis baseados em tmux, com tarefas em git worktrees, revisão de diffs e dispositivos remotos via SSH. [![][OSS]](https://github.com/pzzaworks/pzza-code) ![][FREE]
+* [Qeepl](https://github.com/halinskiy/qeepl) - Tela infinita para terminais e agentes de código (Claude Code, Codex), com notas como quadro de tarefas dos agentes e terminais que continuam após reiniciar. [![][OSS]](https://github.com/halinskiy/qeepl) ![][NAT]
 * [ShellLeap](https://shellleap.com) - Cliente SSH e SFTP de código aberto com hosts salvos em grupos, abas, painéis divididos, navegador de arquivos em dois painéis, jump hosts, encaminhamento de portas e um cofre local criptografado. [![][OSS]](https://github.com/shareefsakk2/shellleap) ![][FREE]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - Cliente SSH multiplataforma com terminal, gerenciador de sessões e navegador SFTP que acompanha o diretório atual. [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - Terminal SSH, Telnet e serial compatível com PuTTY, com abas, painéis divididos, gerenciador de arquivos SFTP/SCP e importação de sessões do PuTTY com um clique. [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
@@ -784,7 +786,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - Lupa ao vivo de código aberto que mostra qualquer parte da tela ampliada, com pixels precisos, em uma janela separada. [![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [ScreenToLayers](https://github.com/duyquoc/ScreenToLayers) - Exporte facilmente sua tela para um arquivo PSD em camadas. [![][OSS]](https://github.com/duyquoc/ScreenToLayers) ![][FREE] [![][APP]](https://apps.apple.com/app/screentolayers/id1077317077?platform=mac)
 * [Sketch](https://www.sketchapp.com/) - Design digital profissional para Mac.
-    * [Sketch Cache Cleaner](https://yo-op.github.io/sketchcachecleaner/) - Exclui arquivos ocultos de histórico do Sketch. [![OSS][OSS Icon]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
+    * [Sketch Cache Cleaner](https://yo-op.github.io/sketchcachecleaner/) - Exclui arquivos ocultos de histórico do Sketch. [![][OSS]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
     * [Measure Plugin](https://github.com/utom/sketch-measure) - Torne divertido criar especificações para desenvolvedores e colegas de equipe. [![][OSS]](https://github.com/utom/sketch-measure) ![][FREE]
     * [Sketch Toolbox Plugin Manager](https://sketchtoolbox.com/) - Gerenciador de plugins simples para o Sketch. [![][OSS] ![][FREE]](https://github.com/buzzfeed/Sketch-Toolbox)
     * [User Flows Plugin](https://abynim.github.io/UserFlows/) - Gera diagramas de fluxo a partir de Artboards. [![][OSS]](https://github.com/abynim/UserFlows) ![][FREE]
@@ -794,7 +796,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tayasui Sketches](https://www.tayasui.com/sketches/) - Software de desenho profissional.
 * [Vectornator: Design Software](https://www.vectornator.io/) - O Software de Ilustração Mais Intuitivo e Preciso da Galáxia. [![][APP]](https://apps.apple.com/us/app/vectornator-design-software/id1219074514?platform=mac)
 * [Vectr](https://vectr.com/) - Editor gráfico gratuito usado para criar gráficos vetoriais de forma fácil e intuitiva. ![][FREE]
-* [Nugget](https://github.com/cartesiancs/nugget-app) - Software de edição de vídeo projetado para efeitos de movimento e versatilidade. [![OSS][OSS Icon]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
+* [Nugget](https://github.com/cartesiancs/nugget-app) - Software de edição de vídeo projetado para efeitos de movimento e versatilidade. [![][OSS]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
 * [Lunacy](https://icons8.com/lunacy) - Ferramenta de design vetorial com recursos integrados e colaboração em tempo real. ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunacy-graphic-design-editor/id1582493835?platform=mac)
 
 ### Ferramentas de Prototipagem e Mapas Mentais
@@ -937,6 +939,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Agent Duel](https://agentduel.com) - App de desktop de código aberto para testes cegos de modelos de IA para programação. Dois modelos ocultos trabalham lado a lado no mesmo prompt no seu projeto, você fica com o melhor resultado e os votos formam um ranking público. [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - App de desktop de código aberto para coordenar agentes autônomos de programação com IA por meio de mensagens de equipe, quadros de tarefas e revisão de código. [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - TUI local-first para inspecionar sessões de agentes de programação com IA, custos, tokens, latência, falhas de ferramentas, saúde e diffs. [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
+* [agy-switcher](https://github.com/ParsifalC/agy-switcher) - CLI nativa em Swift 100% local para alternar contas do Google Antigravity Desktop sem revogar refresh tokens nem disparar pop-ups repetidos do Keychain, com zero chamadas de rede, rollback transacional e exportação/importação criptografada entre dispositivos. [![][OSS]](https://github.com/ParsifalC/agy-switcher) ![][FREE] ![][NAT]
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - App de barra de menu de código aberto que mostra os limites de uso do Claude, Codex, Copilot, Gemini CLI e Cursor, lista todas as sessões de agentes em execução e responde aos pedidos de permissão a partir de uma notificação. [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
 * [Airbag](https://github.com/a1murt/airbag) - App de barra de menu de código aberto que tira um snapshot do projeto antes de cada comando de shell que um agente de programação com IA executa e que pode alterar arquivos, para que arquivos apagados e um .env perdido possam ser restaurados com um clique. [![][OSS]](https://github.com/a1murt/airbag) ![][FREE] ![][NAT]
 * [AppleAi](https://github.com/bunnysayzz/AppleAI) - Acesse vários assistentes de IA pela barra de menu com um único atalho. [![][OSS]](https://github.com/bunnysayzz/AppleAI)
@@ -989,6 +992,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ThinkWatch Lite](https://thinkwat.ch/lite/) - Gateway local para Claude Code, Codex e outros clientes de programação com IA que alternam upstreams sem mudanças no cliente, registram o custo de cada requisição e ocultam chaves de API antes que as requisições saiam. [![][OSS]](https://github.com/ThinkWatchProject/ThinkWatch-Lite) ![][FREE]
 * [TokenMeter](https://priyans-hu.github.io/tokenmeter/) - Acompanhe o uso do Claude Code, limites de taxa, custos e mapas de calor de atividade. [![][OSS]](https://github.com/Priyans-hu/tokenmeter) ![][FREE]
 * [TokenTracker](https://www.tokentracker.cc) - App e CLI local-first na barra de menus que acompanha o uso de tokens e o custo em mais de 20 ferramentas de programação com IA. [![][OSS]](https://github.com/mm7894215/TokenTracker) ![][FREE]
+* [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) - App de código aberto para a Touch Bar que mostra os limites de uso do Claude e do Codex com o tempo até a redefinição, além de camadas de status e de apps alternadas com Fn. [![][OSS]](https://github.com/Genesius001/touchbar-layers) ![][FREE] ![][NAT]
 * [Tura](https://turaai.net/) - Tura é um agente de programação local e de código aberto para desenvolvedores cansados de promessas vagas sobre habilidades, extensões de economia de tokens sem evidências e agentes que alteram um repositório antes de entendê-lo. [![][OSS]](https://github.com/Tura-AI/tura) ![][FREE]
 * [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - App nativo para Mac, no estilo ChatGPT, que executa o Gemma AI do Google (26B-A4B MoE) de forma privada no seu dispositivo, mesmo em Macs M-series com 8 GB. [![][OSS]](https://github.com/drumih/turbo-fieldfare) ![][FREE] ![][NAT]
 * [Usage4Claude](https://github.com/f-is-h/Usage4Claude) - Monitoramento em tempo real das cotas de uso do Claude em diferentes janelas de tempo e planos. [![][OSS]](https://github.com/f-is-h/Usage4Claude) ![][FREE]
@@ -1206,7 +1210,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Gravação e Processamento de Áudio
 
 * [akou](https://geiserx.github.io/akou/) - Gravador de chamadas e reuniões de código aberto que transcreve no próprio dispositivo com rótulos de falantes e permite que o Claude Code ou o Codex façam perguntas sobre uma chamada via MCP. [![][OSS]](https://github.com/GeiserX/akou) ![][FREE]
-[CamiTune](https://github.com/Shuail135/CamiTune) - Equalizador de áudio para todo o sistema no macOS (13+) com EQ paramétrico, controle de áudio por app, Auto EQ, suporte a plugins AU/VST3 e DSP avançado. [![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
+* [CamiTune](https://github.com/Shuail135/CamiTune) - Equalizador de áudio para todo o sistema no macOS (13+) com EQ paramétrico, controle de áudio por app, Auto EQ, suporte a plugins AU/VST3 e DSP avançado. [![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
 * [CapSoftware](https://github.com/CapSoftware/) - Uma alternativa de código aberto ao Loom. Ferramenta de gravação de tela bonita e fácil de compartilhar. [![][OSS]](https://github.com/CapSoftware/) ![][FREE]
 * [Carbon](https://carbon.alexandrejoly.me) - App na barra de menus que transcreve reuniões no próprio dispositivo e salva cada uma como arquivo Markdown, sem bot e sem nuvem. [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
 * [Digisensus Recorder](https://digisensus.com/call-recorder-mac/) - Gravador de chamadas e assistente de anotações de reuniões com IA, sem bot, para Zoom, Meet, Teams, FaceTime, WhatsApp e ligações telefônicas. [![][OSS]](https://github.com/Digisensus/digisensus-recorder) ![][FREE]
@@ -1357,6 +1361,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 *(Ou você pode simplesmente usar o dicionário integrado do Mac OS)*
 
 * [DeepL](https://www.deepl.com/en/app/) - Traduções de melhor qualidade ![][FREE]
+* [Easy Write](https://www.onekapisch.com/products/easy-write/) - Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - Um dicionário e tradutor conciso para consultar palavras e traduzir textos. [![][OSS]](https://github.com/tisfeng/Easydict)
 * [Grammarly](https://app.grammarly.com/) - Aprimore seu inglês
 * [iTranslate](https://www.itranslate.com/) - Aplicativo de tradução de textos e páginas web em vários idiomas. ![][FREE]
@@ -1436,6 +1441,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ClashX Guide](https://clashx.tech) - Guias e ferramentas de solução de problemas para o ClashX. ![][FREE]
 * [Cloudflare WARP](https://1.1.1.1/) - Serviço de rede seguro que roteia o tráfego pela Cloudflare. ![][FREE]
 * [DashVPN](https://getdashvpn.com/) - Cliente de proxy com roteamento inteligente e suporte a VLESS, Shadowsocks e assinaturas HTTPS. ![][FREE] [![][APP]](https://apps.apple.com/us/app/dash-vpn-for-outline-vless/id6758860923?platform=mac)
+* [HacBox](https://github.com/hacrubin/HacBox) - Cliente de proxy multiplataforma baseado em sing-box para macOS, Windows e Android, com suporte a VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, importação Clash/Mihomo YAML, roteamento TUN por aplicativo e sincronização WebDAV AES-256. [![][OSS]](https://github.com/hacrubin/HacBox) ![][FREE]
 * [Hiddify](https://github.com/hiddify/hiddify-app) - Cliente de proxy multiplataforma para gerenciar assinaturas e vários protocolos de proxy. [![][OSS]](https://github.com/hiddify/hiddify-app) ![][FREE]
 * [Jumper VPN](https://jumpervpn.com/) - Cliente VPN para Mac e outras plataformas, seguro e rápido.
 * [Lantern](https://getlantern.org) - Aplicativo gratuito que oferece acesso rápido, confiável e seguro à internet aberta. [![][OSS] ![][FREE]](https://github.com/getlantern/lantern)
@@ -1490,6 +1496,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [iPaste](https://en.toolinbox.net/iPaste) - Ferramenta de área de transferência leve e eficiente. ![][FREE] [![][APP]](https://apps.apple.com/app/id1056935452?ls=1&at=1000lv4R&ct=iPaste_me&platform=mac)
 * [Kurenai](https://lorder19.github.io/kurenai/) - Histórico da área de transferência com busca, listas de trechos salvos e uma fila de colagem que cola os itens copiados um a um. Ignora senhas e criptografa o histórico no disco. [![][OSS]](https://github.com/Lorder19/kurenai) ![][FREE] ![][NAT]
 * [Paste Quick](https://wangchujiang.com/paste-quick/) - Um gerenciador de área de transferência simples e focado em privacidade. [![][APP]](https://apps.apple.com/app/paste-quick/6723903021?platform=mac)
+* [Paste It!](https://paste-it.app) - Gerenciador de área de transferência nativo e local com cartões visuais, busca OCR em capturas de tela via Apple Vision, pastas personalizadas, Paste Stack e servidor MCP local somente leitura opcional. [![][OSS]](https://github.com/yipeng-git/paste-it) ![][FREE] ![][NAT]
 * [Paste](https://pasteapp.me) - Gerenciador inteligente de histórico da área de transferência e trechos. [![][APP]](https://apps.apple.com/us/app/paste-clipboard-history-manager/id967805235?platform=mac)
 * [PasteBar](https://github.com/PasteBar/PasteBarApp) - Gerenciador de área de transferência ilimitado e gratuito para Mac e Windows. [![][OSS]](https://github.com/PasteBar/PasteBarApp) ![][FREE]
 * [PasteBot](https://tapbots.com/pastebot/) - Gerenciador de área de transferência poderoso. [![][APP]](https://apps.apple.com/us/app/pastebot-3/id6761201231?platform=mac)
@@ -1725,6 +1732,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DevToysMac](https://github.com/ObuchiYuki/DevToysMac) - Caixa de ferramentas offline que ajuda desenvolvedores em tarefas do dia a dia. ![][OSS] ![][FREE]
 * [DevUtils.app](https://devutils.com/) - Caixa de ferramentas para desenvolvedores, para formatar, converter e depurar dados do dia a dia. ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
 * [Deskmark](https://apps.apple.com/app/Deskmark/6755948110?platform=mac) - Adiciona marcas d'água à área de trabalho, ideal para gravar vídeos. [![][APP]](https://apps.apple.com/app/Deskmark/6755948110?platform=mac)
+* [DIYPets](https://github.com/smresponsibilities/diypets) - Motor de mascotes de desktop multiplataforma em Rust com rebanhos de vários pets, estúdio de sprites e um servidor MCP embutido que permite a agentes de código disparar reações, balões de fala e brinquedos. [![][OSS]](https://github.com/smresponsibilities/diypets) ![][FREE] ![][NAT]
 * [Etcher](https://www.balena.io/etcher/) - Grave imagens de SO em cartões SD e pendrives USB com segurança e facilidade. [![][OSS]](https://github.com/balena-io/etcher) ![][FREE]
 * [Equinox](https://github.com/rlxone/Equinox) - Crie papéis de parede dinâmicos para macOS. ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/us/app/equinox-create-wallpaper/id1591510203?platform=mac)
 * [Freshen](https://freshen.gatheon.com) - Atualiza todos os apps da pasta Aplicativos a partir do feed de cada app, do Homebrew, do GitHub ou da App Store, guarda a versão anterior por 3 dias para reverter e traz uma lista de apps com assinatura de desenvolvedor verificada. [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
@@ -1891,6 +1899,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [contexts](https://contexts.co/) - Alternador de apps para trocar de janela e de app com mais rapidez em vários monitores.
 * [Dimsum](https://github.com/nshi/dimsum) - App minimalista na barra de menus que escurece as janelas inativas para destacar a janela em foco. [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
 * [DockDoor](https://dockdoor.net) - Visualização de janelas e alt-tab gratuitos e de código aberto para macOS. [![][OSS] ![][FREE]](https://github.com/ejbills/DockDoor)
+* [DockFixer](https://reppden.github.io/dockfixer/) - Mantém suas janelas bem na borda do Dock, nunca embaixo dele, mesmo quando o Dock cresce, encolhe ou muda para outro monitor. [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - Listas de janelas no Dock com abas do navegador, um alternador de janelas Flip 3D com ⌘Tab e encaixe de janelas no estilo Windows, tudo em um só app. [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
 * [Dockit](https://dockit-docs.pages.dev) - Um aplicativo que pode fixar qualquer janela na borda da tela. [![][OSS] ![][FREE]](https://github.com/XiCheng148/Dockit)
 * [DockLens](https://github.com/firstfu/DockLens-app) - Passe o cursor sobre o ícone de um app no Dock para ver miniaturas ao vivo de todas as janelas dele e então alternar, fechar ou minimizar cada uma. [![][OSS] ![][FREE]](https://github.com/firstfu/DockLens-app)
