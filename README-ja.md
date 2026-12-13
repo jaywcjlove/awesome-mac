@@ -1219,6 +1219,7 @@ Awesome Mac
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - フリーソフトウェアメディアシステム。 [![][OSS]](https://jellyfin.org) ![][FREE]
 * [Kodi](https://kodi.tv/) - 動画、音楽、画像などを扱えるオープンソースのメディアセンター。 [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - アプリ別音量ミキサーとブラウザ・デスクトッププレーヤー対応のユニバーサルメディアキー（F7/F8/F9）コントローラーを備えた軽量メニューバーアプリ。 [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
+* [Listenbox](https://listenbox.app) - 音声・動画ポッドキャストホスティング向けの Go 製ネイティブデスクトップアプリおよび CLI。YouTube からポッドキャストへの自動同期や RSS 配信に対応。 [![][OSS]](https://github.com/listenbox/client) ![][NAT]
 * [LMMS](https://lmms.io) - 音楽制作向けのオープンソースDAW。 [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - ffmpegを使用した素早くロスレスなビデオ・オーディオトリミングのためのクロスプラットフォームツール。 [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - 単語ごとのグロー演出に対応した同期歌詞プレーヤー。 [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
