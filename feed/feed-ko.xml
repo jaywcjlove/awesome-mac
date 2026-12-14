@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:52:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:03:37 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>iphone-control</title>
+      <link>https://derrors.github.io/iphone-control/en/</link>
+      <guid isPermaLink="false">41087f68e9115b27918ec3bdc0c45c8e0b5b07f8:iphone-control</guid>
+      <pubDate>Mon, 14 Dec 2026 16:03:37 GMT</pubDate>
+      <category>개발 도구 / 개발자 유틸리티</category>
+      <description>Category: 개발 도구 / 개발자 유틸리티
+App: iphone-control
+Description: Xcode나 탈옥 없이 USB 또는 Wi-Fi로 실제 iPhone과 iPad를 제어하는 단일 바이너리 Rust 데몬, MCP 서버 및 60 fps 브라우저 뷰어.
+Website: https://derrors.github.io/iphone-control/en/
+Open Source: https://github.com/Derrors/iphone-control
+Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: iphone-control<br/>Description: Xcode나 탈옥 없이 USB 또는 Wi-Fi로 실제 iPhone과 iPad를 제어하는 단일 바이너리 Rust 데몬, MCP 서버 및 60 fps 브라우저 뷰어.<br/>Website: https://derrors.github.io/iphone-control/en/<br/>Open Source: https://github.com/Derrors/iphone-control<br/>Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8]]></content:encoded>
+    </item>
     <item>
       <title>Tivano</title>
       <link>https://tivano.app/</link>
@@ -716,20 +731,6 @@ Open Source: https://github.com/velocityzen/Plays
 Commit: Add Plays to Audio and Video Tools (#5768)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf</description>
       <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Plays<br/>Description: 여러 파일을 각자의 블록에 나란히 놓고 동시에 재생하는 오픈 소스 비디오·오디오 플레이어.<br/>Open Source: https://github.com/velocityzen/Plays<br/>Commit: Add Plays to Audio and Video Tools (#5768)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf]]></content:encoded>
-    </item>
-    <item>
-      <title>MacPad</title>
-      <link>https://github.com/nks-hub/nks-macpad</link>
-      <guid isPermaLink="false">c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5:MacPad</guid>
-      <pubDate>Thu, 10 Dec 2026 13:50:23 GMT</pubDate>
-      <category>읽기 및 쓰기 도구 / 텍스트 편집기</category>
-      <description>Category: 읽기 및 쓰기 도구 / 텍스트 편집기
-App: MacPad
-Description: 초안 복구와 고정 메모를 지원하는 탭 방식 네이티브 텍스트 편집기, 현재는 소스에서 빌드해야 함.
-Open Source: https://github.com/nks-hub/nks-macpad
-Commit: Add MacPad to text editors (#5726)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5</description>
-      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 텍스트 편집기<br/>App: MacPad<br/>Description: 초안 복구와 고정 메모를 지원하는 탭 방식 네이티브 텍스트 편집기, 현재는 소스에서 빌드해야 함.<br/>Open Source: https://github.com/nks-hub/nks-macpad<br/>Commit: Add MacPad to text editors (#5726)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5]]></content:encoded>
     </item>
   </channel>
 </rss>
