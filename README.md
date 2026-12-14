@@ -1266,6 +1266,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Playback](https://mafintosh.github.io/playback/) - Experimental video player. ![][FREE] [![][OSS]](https://github.com/mafintosh/playback)
 * [Plays](https://github.com/velocityzen/Plays) - Open-source video and audio player that plays many files at once, side by side, each in a block of its own. [![][OSS]](https://github.com/velocityzen/Plays) ![][FREE]
 * [Plug](https://plugformac.com) - Discover and listen to music from Hype Machine. [![][OSS]](https://github.com/wulkano/Plug) ![][FREE] [![][APP]](https://apps.apple.com/app/id1514182074?platform=mac)
+* [Plugin Organizer](https://github.com/Retromadee/plugin-organizer) - Sorts FL Studio's plugin list into folders by category and manufacturer, and shows which plugins your songs use. [![][OSS]](https://github.com/Retromadee/plugin-organizer) ![][FREE]
 * [Petrichor](https://github.com/kushalpandya/Petrichor) - Offline music player with broad format support, lyrics, playlists, and queue management. [![][OSS]](https://github.com/kushalpandya/Petrichor) ![][FREE]
 * [Popcorn Time](https://popcorn-time.site/) - Streaming app for browsing and watching torrent-based movies.[![][OSS]](https://github.com/popcorn-official/popcorn-desktop) ![][FREE]
 * [Potplayer X](https://okaapps.com/product/1612400976)- a Video Audio Player. ![][FREE] [![][APP]](https://apps.apple.com/cn/app/potplayer-x-%E9%9F%B3%E8%A7%86%E9%A2%91%E6%92%AD%E6%94%BE%E5%99%A8/id1612400976?platform=mac)
