@@ -1476,6 +1476,7 @@ Awesome Mac
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - OpenAI または Gemini を使って、任意のシステム音声を画面上でリアルタイム翻訳。 [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - より良い英語を書くための言語検索エンジン。
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Safariおよびすべてのmacosアプリで103言語間の翻訳。
+* [Mimi](https://mimi.yuxino.cn/en/) - システム音声やマイク入力をリアルタイムで同時翻訳して表示する二言語字幕オーバーレイ。アプリ単位の音声キャプチャ、クリック透過、BYOK 同時通訳、macOS 26+ の Apple シリコン Mac でのローカル音声認識・翻訳に対応。 [![][OSS]](https://github.com/yuxino/mimi) ![][FREE]
 * [MoePeek](https://github.com/cosZone/MoePeek) - 選択テキスト、OCR、クリップボード、手入力に対応した翻訳ツール。 [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - 解説付きの高速AI翻訳。
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - AIモデルを使った翻訳アプリ兼ブラウザ拡張。 [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
