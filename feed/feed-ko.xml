@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:46:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:21:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Project Purge</title>
+      <link>https://github.com/Davin-X/project-purge</link>
+      <guid isPermaLink="false">329a928c22783021137e8e4bb4da2cb90aa82ec8:Project Purge</guid>
+      <pubDate>Mon, 14 Dec 2026 08:21:08 GMT</pubDate>
+      <category>개발 도구 / 개발자 유틸리티</category>
+      <description>Category: 개발 도구 / 개발자 유틸리티
+App: Project Purge
+Description: 빌드 폴더, 패키지 캐시, Xcode 데이터를 찾아 선택한 항목을 휴지통으로 옮기는 오픈 소스 앱 및 CLI.
+Open Source: https://github.com/Davin-X/project-purge
+Commit: Add Project Purge to Developer Utilities (#5842)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/329a928c22783021137e8e4bb4da2cb90aa82ec8</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: Project Purge<br/>Description: 빌드 폴더, 패키지 캐시, Xcode 데이터를 찾아 선택한 항목을 휴지통으로 옮기는 오픈 소스 앱 및 CLI.<br/>Open Source: https://github.com/Davin-X/project-purge<br/>Commit: Add Project Purge to Developer Utilities (#5842)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/329a928c22783021137e8e4bb4da2cb90aa82ec8]]></content:encoded>
+    </item>
     <item>
       <title>MirrorAct</title>
       <link>https://mirroract.com</link>
@@ -715,20 +729,6 @@ Open Source: https://github.com/aonetimeusername/thrum
 Commit: Add Thrum to Menu Bar Tools (#5719)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Thrum<br/>Description: MacBook 트랙패드에 햅틱 피드백을 더합니다. 스크롤할 때의 틱, 핀치할 때의 걸림, 데스크탑 전환 스와이프가 끝날 때의 진동, 포인터가 화면 가장자리에 닿을 때의 노크.<br/>Website: https://nazaroff.studio/thrum<br/>Open Source: https://github.com/aonetimeusername/thrum<br/>Commit: Add Thrum to Menu Bar Tools (#5719)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65]]></content:encoded>
-    </item>
-    <item>
-      <title>GeeTree</title>
-      <link>https://geetree.app/</link>
-      <guid isPermaLink="false">318eb5adf06b7a201507d6807519487cf21ddfe1:GeeTree</guid>
-      <pubDate>Thu, 10 Dec 2026 02:11:57 GMT</pubDate>
-      <category>개발 도구 / 버전 관리</category>
-      <description>Category: 개발 도구 / 버전 관리
-App: GeeTree
-Description: 매우 큰 저장소를 위한 전문 Git 클라이언트. Rust로 작성되었으며 GPU로 렌더링됩니다.
-Website: https://geetree.app/
-Commit: Add GeeTree (#3912)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 버전 관리<br/>App: GeeTree<br/>Description: 매우 큰 저장소를 위한 전문 Git 클라이언트. Rust로 작성되었으며 GPU로 렌더링됩니다.<br/>Website: https://geetree.app/<br/>Commit: Add GeeTree (#3912)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1]]></content:encoded>
     </item>
   </channel>
 </rss>
