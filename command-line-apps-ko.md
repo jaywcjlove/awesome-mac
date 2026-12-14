@@ -3,6 +3,15 @@
   <br>
   <br>
 
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - GPU로 렌더링하는 전문가용 Git 클라이언트.</a><br/>
+  <a href="https://geetree.app">대규모 저장소에 최적화: 수백만 개의 커밋도 1초 만에 열 수 있고, 즉시 검색하며, JetBrains급 차이점 비교 및 병합 기능을 제공합니다. 무료입니다.</a>
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -128,6 +137,7 @@
 ## 미디어
 
 * [cmus](https://cmus.github.io/) - 명령줄 기반의 음악 플레이어. [![][OSS]](https://github.com/cmus) ![][FREE]
+* [murmurs](https://github.com/thoughtpunch/murmurs) - Apple 음성 메모와 기기 내 자동 전사 텍스트를 검색하고 Markdown, SRT, VTT, JSON으로 내보내는 읽기 전용 CLI, Python 라이브러리 및 MCP 서버. [![][OSS]](https://github.com/thoughtpunch/murmurs) ![][FREE]
 * [trackmend](https://github.com/Bouliw/trackmend) - 로컬 파일로 된 음악 보관함을 고치는 도구: 제목 정리, Deezer의 아트워크와 앨범 정보, LRCLIB의 가사, 중복 제거, 앨범을 곡별로 분할. [![][OSS]](https://github.com/Bouliw/trackmend) ![][FREE]
 * [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - YouTube.com 및 기타 사이트에서 비디오를 다운로드하는 도구. [![][OSS]](https://github.com/ytdl-org/youtube-dl)
 
@@ -164,6 +174,7 @@
 * [m-cli](https://github.com/rgcr/m-cli) - macOS를 위한 스위스 아미 나이프 같은 도구. [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - 간단한 Mac App Store 명령줄 인터페이스. [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [Mole](https://github.com/tw93/Mole) - 터미널에서 Mac을 정리·제거·분석·최적화·모니터링하는 도구. [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
+* [nfd2nfc](https://github.com/elgar328/nfd2nfc) - 지정한 폴더를 감시해 NFD 파일명(분리된 한글 자모 등)을 백그라운드에서 NFC로 변환하는 도구(TUI·CLI 지원). [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - 재생성 가능한 빌드 산출물, 캐시, Xcode DerivedData를 찾아 대화형 체크리스트에서 선택한 항목만 삭제하는 터미널 디스크 정리 도구. [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - 프로세스 식별 및 심층 패킷 검사를 지원하는 크로스 플랫폼 네트워크 모니터링 TUI. [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
 * [Summon](https://github.com/juan294/summon) - Ghostty 또는 Rex에서 설정 가능한 멀티 페인 프로젝트 작업 공간을 명령 하나로 실행하는 CLI (tmux 불필요). [![][OSS]](https://github.com/juan294/summon) ![][FREE]
