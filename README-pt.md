@@ -1348,6 +1348,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Opera](https://www.opera.com) - Navegue mais rápido e sem distrações, com bloqueio de anúncios e navegação privada. ![][FREE]
 * [Ora](https://github.com/the-ora/browser) - Navegador de código aberto com espaços, gerenciamento de abas e barra lateral vertical. [![][OSS]](https://github.com/the-ora/browser) ![][FREE]
 * [Orion](https://browser.kagi.com/) - Navegador leve baseado em WebKit, com suporte a extensões do Chrome e do Firefox. ![][FREE]
+* [Pane](https://rounded.works/pt-br/) - Navegador nativo para macOS baseado em Chromium em que cada perfil é uma identidade própria, com sessão, proxy e extensões do Chrome criptografados em disco. [![][OSS]](https://github.com/rounded-corners/pane) ![][FREE]
 * [qutebrowser](https://www.qutebrowser.org/) - Navegador baseado em Python e Qt, controlado pelo teclado no estilo Vim. [![][OSS] ![][FREE]](https://github.com/qutebrowser/qutebrowser)
 * [Roar](https://roarbrowser.app/) - Navegador agêntico de código aberto que usa modelos de IA locais ou próprios para navegar, ler e preencher a web para você. [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
 * [Safari](https://www.apple.com/safari/) - Navegador nativo para Macs. ![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)

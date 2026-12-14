@@ -1450,6 +1450,7 @@ Awesome Mac
 * [Opera](https://www.opera.com) - 広告ブロック機能でより速く、集中できるブラウジングを体験し、プライベートに閲覧。 ![][FREE]
 * [Ora](https://github.com/the-ora/browser) - スペース、タブ管理、垂直サイドバーを備えたオープンソースブラウザ。 [![][OSS]](https://github.com/the-ora/browser) ![][FREE]
 * [Orion](https://browser.kagi.com/) - ChromeおよびFirefox拡張機能をサポートする軽量WebKitベースのブラウザ。 ![][FREE]
+* [Pane](https://rounded.works/) - 各プロファイルが独自のセッション・プロキシ・Chrome 拡張機能を持ち、ディスク上で暗号化される Chromium ベースのネイティブ macOS ブラウザ。 [![][OSS]](https://github.com/rounded-corners/pane) ![][FREE]
 * [Pilion](https://pilion.echovic.com/en/) - Claude Code や Codex などの ACP エージェントが MCP 経由でログイン済みのタブを操作できる、承認と即時引き継ぎ付きのオープンソースブラウザ。 [![][OSS]](https://github.com/echoVic/pilion-browser) ![][FREE]
 * [qutebrowser](https://www.qutebrowser.org/) - PythonとQtベースのキーボード駆動のvimライクなブラウザ。 [![][OSS] ![][FREE]](https://github.com/qutebrowser/qutebrowser)
 * [Roar](https://roarbrowser.app/) - ローカルまたは自分のAIモデルを使い、ウェブページを開く・読む・入力まで代行するエージェント内蔵のオープンソースブラウザ。 [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
