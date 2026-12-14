@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:24:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:12:45 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sondine</title>
+      <link>https://sondine.app</link>
+      <guid isPermaLink="false">078897fee9feb99b13be61d58563076e192fbb5f:Sondine</guid>
+      <pubDate>Mon, 14 Dec 2026 05:12:45 GMT</pubDate>
+      <category>音声テキスト変換</category>
+      <description>Category: 音声テキスト変換
+App: Sondine
+Description: あらゆるアプリの音声とマイクをデバイス上で話者ごとに文字起こしし、音声入力とローカルの読み取り専用 MCP サーバーも備えたオープンソースの聴覚メモリーアプリ。
+Website: https://sondine.app
+Open Source: https://github.com/Synapsr/sondine
+Commit: Add Sondine to Voice-to-Text (#5825)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f</description>
+      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Sondine<br/>Description: あらゆるアプリの音声とマイクをデバイス上で話者ごとに文字起こしし、音声入力とローカルの読み取り専用 MCP サーバーも備えたオープンソースの聴覚メモリーアプリ。<br/>Website: https://sondine.app<br/>Open Source: https://github.com/Synapsr/sondine<br/>Commit: Add Sondine to Voice-to-Text (#5825)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f]]></content:encoded>
+    </item>
     <item>
       <title>Orchbee</title>
       <link>https://orchbee.com</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/mukhanov/mlx-stack
 Commit: Add MLX Stack to AI Tools (#5127)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: MLX Stack<br/>Description: MLX と llama.cpp のモデルをメモリ予算に合わせてロードし、コーディングエージェント向けにローカルの OpenAI/Anthropic 互換 API、設定のバックアップと復元、ライブ監視を提供するネイティブメニューバーアプリ。<br/>Open Source: https://github.com/mukhanov/mlx-stack<br/>Commit: Add MLX Stack to AI Tools (#5127)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211]]></content:encoded>
-    </item>
-    <item>
-      <title>Doan</title>
-      <link>https://doan.design</link>
-      <guid isPermaLink="false">ebd1d9a73e12e02e54e36706f2e929b6667ee4d0:Doan</guid>
-      <pubDate>Wed, 09 Dec 2026 03:22:24 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Doan
-Description: Claude Code や Codex などのコーディングエージェントがリポジトリ内に HTML キャンバスでデザイン案を描き、フレームや要素を指し示しながらエージェントと対話できるオープンソースのアプリと CLI。
-Website: https://doan.design
-Open Source: https://github.com/SinhyeokKang/doan-design
-Commit: Add Doan (#5675)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ebd1d9a73e12e02e54e36706f2e929b6667ee4d0</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Doan<br/>Description: Claude Code や Codex などのコーディングエージェントがリポジトリ内に HTML キャンバスでデザイン案を描き、フレームや要素を指し示しながらエージェントと対話できるオープンソースのアプリと CLI。<br/>Website: https://doan.design<br/>Open Source: https://github.com/SinhyeokKang/doan-design<br/>Commit: Add Doan (#5675)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ebd1d9a73e12e02e54e36706f2e929b6667ee4d0]]></content:encoded>
     </item>
   </channel>
 </rss>

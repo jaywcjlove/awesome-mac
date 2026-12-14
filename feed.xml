@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:24:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:12:45 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sondine</title>
+      <link>https://sondine.app</link>
+      <guid isPermaLink="false">078897fee9feb99b13be61d58563076e192fbb5f:Sondine</guid>
+      <pubDate>Mon, 14 Dec 2026 05:12:45 GMT</pubDate>
+      <category>Voice-to-Text</category>
+      <description>Category: Voice-to-Text
+App: Sondine
+Description: Open-source auditory memory that transcribes the audio of every app and the microphone on-device, with who said what, plus dictation and a read-only local MCP server.
+Website: https://sondine.app
+Open Source: https://github.com/Synapsr/sondine
+Commit: Add Sondine to Voice-to-Text (#5825)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f</description>
+      <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: Sondine<br/>Description: Open-source auditory memory that transcribes the audio of every app and the microphone on-device, with who said what, plus dictation and a read-only local MCP server.<br/>Website: https://sondine.app<br/>Open Source: https://github.com/Synapsr/sondine<br/>Commit: Add Sondine to Voice-to-Text (#5825)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f]]></content:encoded>
+    </item>
     <item>
       <title>Orchbee</title>
       <link>https://orchbee.com</link>
@@ -716,21 +731,6 @@ Website: https://deckclip.app/
 Commit: Add Deck to Clipboard Tools (#5681)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8</description>
       <content:encoded><![CDATA[Category: Utilities / Clipboard Tools<br/>App: Deck<br/>Description: Clipboard manager with searchable local history, image text recognition (OCR), and a queue for pasting multiple items in order.<br/>Website: https://deckclip.app/<br/>Commit: Add Deck to Clipboard Tools (#5681)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8]]></content:encoded>
-    </item>
-    <item>
-      <title>Mirrorcord</title>
-      <link>https://az-13.github.io/mirrorcord/</link>
-      <guid isPermaLink="false">ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27:Mirrorcord</guid>
-      <pubDate>Wed, 09 Dec 2026 04:38:53 GMT</pubDate>
-      <category>Utilities / General Tools</category>
-      <description>Category: Utilities / General Tools
-App: Mirrorcord
-Description: Open-source app for seeing and controlling a USB-connected iPhone in a window, for Macs that can&apos;t run iPhone Mirroring.
-Website: https://az-13.github.io/mirrorcord/
-Open Source: https://github.com/az-13/mirrorcord
-Commit: Add Mirrorcord to General Tools (#5678)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27</description>
-      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Mirrorcord<br/>Description: Open-source app for seeing and controlling a USB-connected iPhone in a window, for Macs that can&apos;t run iPhone Mirroring.<br/>Website: https://az-13.github.io/mirrorcord/<br/>Open Source: https://github.com/az-13/mirrorcord<br/>Commit: Add Mirrorcord to General Tools (#5678)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27]]></content:encoded>
     </item>
   </channel>
 </rss>
