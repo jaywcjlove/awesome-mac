@@ -1359,6 +1359,7 @@ Awesome Mac
 * [Nook](https://github.com/siliconile/Nook) - 브라우저를 포함한 모든 플레이어의 재생 컨트롤, 볼륨·밝기 HUD, 집중 타이머, 미리 알림, 할 일, Markdown 메모, 파일 선반을 노치에 담은 오픈 소스 앱. [![][OSS]](https://github.com/siliconile/Nook) ![][FREE] ![][NAT]
 * [Notch Studio](https://dark-shaun.github.io/NotchStudio/) - 집중 타이머, 지금 재생 중, 다음 회의, 글자 수 목표 같은 위젯을 끌어다 놓아 나만의 노치 아일랜드를 디자인하고 실제 노치에 띄우는 오픈 소스 편집기. [![][OSS]](https://github.com/Dark-Shaun/NotchStudio) ![][FREE] ![][NAT]
 * [Openbar](https://openbar.run) - Claude Code, Codex 등 31가지 코딩 에이전트 세션을 노치에 모아 보여 주고, 전체 명령이나 diff를 보며 도구 실행을 허용하고 질문에 답하고 답장을 보낼 수 있는 앱. 메뉴 막대 도구 모음 포함. [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
+* [OSX Stats Nano](https://hefeicoder.github.io/osx_stats_nano/) - 메뉴 막대 한 곳에 CPU, 메모리, GPU 사용률과 네트워크 업로드 및 다운로드 속도를 표시하는 가벼운 시스템 모니터입니다. [![][OSS]](https://github.com/hefeicoder/osx_stats_nano) ![][FREE] ![][NAT]
 * [Out to Sea](https://sea.cwdx.md) - 메뉴 막대 휴식 알림 앱. 휴식 시간이 되면 실시간으로 그려지는 바다가 화면을 채우고, 먼 곳을 바라보게 한 뒤 1분간 느린 호흡을 안내합니다. [![][OSS]](https://github.com/cwdx/out-to-sea) ![][FREE]
 * [Perch](https://perchapp.dev) - Claude Code, Codex, OpenCode, pi 세션을 한곳에서 다루는 키보드 중심 MacBook 노치 앱으로, 각 세션의 진행 상황을 보고 노치에서 바로 답하며 해당 창이나 터미널 패널로 바로 돌아갈 수 있다. [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
 * [Polka](https://romabmstu.github.io/polka/) - 노치를 VPN 연결, 모든 브라우저의 탭 그룹, 현재 재생 중인 곡, 캘린더, 온디바이스 번역, 클립보드 기록을 모은 제어 센터로 바꿔준다. [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
