@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:59:03 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DeskWeb</title>
+      <link>https://github.com/FernandoWahl/deskweb</link>
+      <guid isPermaLink="false">913ceb882c5ff795d65147a69dc853e3861a4220:DeskWeb</guid>
+      <pubDate>Mon, 14 Dec 2026 05:59:03 GMT</pubDate>
+      <category>ユーティリティ / 一般ツール</category>
+      <description>Category: ユーティリティ / 一般ツール
+App: DeskWeb
+Description: 任意の Web ページをデスクトップの壁紙にします。ディスプレイごとに URL を設定でき、Vue で書くライブウィジェットも置けます。
+Open Source: https://github.com/FernandoWahl/deskweb
+Commit: Add DeskWeb to General Tools (#5832)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: DeskWeb<br/>Description: 任意の Web ページをデスクトップの壁紙にします。ディスプレイごとに URL を設定でき、Vue で書くライブウィジェットも置けます。<br/>Open Source: https://github.com/FernandoWahl/deskweb<br/>Commit: Add DeskWeb to General Tools (#5832)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220]]></content:encoded>
+    </item>
     <item>
       <title>Defi</title>
       <link>https://getdefi.app/</link>
@@ -717,20 +731,6 @@ Open Source: https://github.com/teydra/OpenAutark
 Commit: Add Autark to AI Tools (#5691)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a42542680a5bd8939d873c3a012b0ddf69cd8eb</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: Autark<br/>Description: マネージャーエージェントが編成した AI エージェントのチームが、互いにタスクを引き継ぎながらスケジュールに沿って作業する、手持ちの Claude または ChatGPT のプランで使えるオープンソースのデスクトップアプリ。<br/>Website: https://openautark.com/<br/>Open Source: https://github.com/teydra/OpenAutark<br/>Commit: Add Autark to AI Tools (#5691)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a42542680a5bd8939d873c3a012b0ddf69cd8eb]]></content:encoded>
-    </item>
-    <item>
-      <title>Deck</title>
-      <link>https://deckclip.app/</link>
-      <guid isPermaLink="false">5e2fddd0ee0750292b49adaba31c3647c767a5f8:Deck</guid>
-      <pubDate>Wed, 09 Dec 2026 04:48:37 GMT</pubDate>
-      <category>ユーティリティ / クリップボードツール</category>
-      <description>Category: ユーティリティ / クリップボードツール
-App: Deck
-Description: ローカル履歴の検索、画像内の文字認識（OCR）、複数の項目を順番に貼り付けるキューを備えたクリップボードマネージャー。
-Website: https://deckclip.app/
-Commit: Add Deck to Clipboard Tools (#5681)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / クリップボードツール<br/>App: Deck<br/>Description: ローカル履歴の検索、画像内の文字認識（OCR）、複数の項目を順番に貼り付けるキューを備えたクリップボードマネージャー。<br/>Website: https://deckclip.app/<br/>Commit: Add Deck to Clipboard Tools (#5681)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8]]></content:encoded>
     </item>
   </channel>
 </rss>
