@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:59:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:12:13 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Zapthen</title>
+      <link>https://zapthen.com</link>
+      <guid isPermaLink="false">bdb3507645d9084adc4911c3ed261073cda1252c:Zapthen</guid>
+      <pubDate>Mon, 14 Dec 2026 06:12:13 GMT</pubDate>
+      <category>其它实用工具 / 效率工具</category>
+      <description>Category: 其它实用工具 / 效率工具
+App: Zapthen
+Description: 按住右键叫出面板的菜单栏工具，可搜 App、算算式、跳系统设置，选中文字旁边有翻译等操作小条，剪贴板历史和笔记只存本机。
+Website: https://zapthen.com
+Commit: Add Zapthen to Productivity Tools (#5162)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdb3507645d9084adc4911c3ed261073cda1252c</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: Zapthen<br/>Description: 按住右键叫出面板的菜单栏工具，可搜 App、算算式、跳系统设置，选中文字旁边有翻译等操作小条，剪贴板历史和笔记只存本机。<br/>Website: https://zapthen.com<br/>Commit: Add Zapthen to Productivity Tools (#5162)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdb3507645d9084adc4911c3ed261073cda1252c]]></content:encoded>
+    </item>
     <item>
       <title>DeskWeb</title>
       <link>https://github.com/FernandoWahl/deskweb</link>
@@ -716,21 +730,6 @@ Open Source: https://github.com/owenuone/Zyo
 Commit: Add Zyo (字游) input method (#5695)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794</description>
       <content:encoded><![CDATA[Category: 输入法<br/>App: 字游 Zyo<br/>Description: 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。<br/>Open Source: https://github.com/owenuone/Zyo<br/>Commit: Add Zyo (字游) input method (#5695)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794]]></content:encoded>
-    </item>
-    <item>
-      <title>Kaeso</title>
-      <link>https://kaeso.app/mac</link>
-      <guid isPermaLink="false">14be9d0e6e8862e045dd00eeb5c0827c73efeae5:Kaeso</guid>
-      <pubDate>Wed, 09 Dec 2026 07:22:32 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Kaeso
-Description: 用于切换自托管的 Kaeso AI 网关并查看用量和请求日志的原生控制台。
-Website: https://kaeso.app/mac
-Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop
-Commit: Add Kaeso for Mac to AI Tools (#5637)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Kaeso<br/>Description: 用于切换自托管的 Kaeso AI 网关并查看用量和请求日志的原生控制台。<br/>Website: https://kaeso.app/mac<br/>Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop<br/>Commit: Add Kaeso for Mac to AI Tools (#5637)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5]]></content:encoded>
     </item>
   </channel>
 </rss>
