@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:52:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:03:37 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>iphone-control</title>
+      <link>https://derrors.github.io/iphone-control/en/</link>
+      <guid isPermaLink="false">41087f68e9115b27918ec3bdc0c45c8e0b5b07f8:iphone-control</guid>
+      <pubDate>Mon, 14 Dec 2026 16:03:37 GMT</pubDate>
+      <category>開発ツール / 開発者ユーティリティ</category>
+      <description>Category: 開発ツール / 開発者ユーティリティ
+App: iphone-control
+Description: Xcode や脱獄なしで、USB または Wi-Fi 経由で実機の iPhone・iPad を操作できる単一バイナリの Rust デーモン・MCP サーバー・60 fps ブラウザビューア。
+Website: https://derrors.github.io/iphone-control/en/
+Open Source: https://github.com/Derrors/iphone-control
+Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: iphone-control<br/>Description: Xcode や脱獄なしで、USB または Wi-Fi 経由で実機の iPhone・iPad を操作できる単一バイナリの Rust デーモン・MCP サーバー・60 fps ブラウザビューア。<br/>Website: https://derrors.github.io/iphone-control/en/<br/>Open Source: https://github.com/Derrors/iphone-control<br/>Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8]]></content:encoded>
+    </item>
     <item>
       <title>Tivano</title>
       <link>https://tivano.app/</link>
@@ -716,20 +731,6 @@ Open Source: https://github.com/velocityzen/Plays
 Commit: Add Plays to Audio and Video Tools (#5768)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf</description>
       <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Plays<br/>Description: 複数のファイルをそれぞれのブロックに並べて同時に再生できる、オープンソースの動画・音声プレイヤー。<br/>Open Source: https://github.com/velocityzen/Plays<br/>Commit: Add Plays to Audio and Video Tools (#5768)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf]]></content:encoded>
-    </item>
-    <item>
-      <title>MacPad</title>
-      <link>https://github.com/nks-hub/nks-macpad</link>
-      <guid isPermaLink="false">c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5:MacPad</guid>
-      <pubDate>Thu, 10 Dec 2026 13:50:23 GMT</pubDate>
-      <category>読み書きツール / テキストエディタ</category>
-      <description>Category: 読み書きツール / テキストエディタ
-App: MacPad
-Description: 下書きの復元とピン留めメモに対応したタブ型ネイティブテキストエディタ、現在はソースからのビルドが必要。
-Open Source: https://github.com/nks-hub/nks-macpad
-Commit: Add MacPad to text editors (#5726)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / テキストエディタ<br/>App: MacPad<br/>Description: 下書きの復元とピン留めメモに対応したタブ型ネイティブテキストエディタ、現在はソースからのビルドが必要。<br/>Open Source: https://github.com/nks-hub/nks-macpad<br/>Commit: Add MacPad to text editors (#5726)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c9212e9ac8cc3cf5a6eeafedbdf3ac4a0c54e3b5]]></content:encoded>
     </item>
   </channel>
 </rss>
