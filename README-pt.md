@@ -516,6 +516,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PortKiller](https://github.com/productdevbook/port-killer) - Ferramenta para inspecionar portas, gerenciar encaminhamentos e túneis e encerrar processos vinculados. [![][OSS]](https://github.com/productdevbook/port-killer)
 * [PPRows](https://github.com/jkpang/PPRows) - Aplicativo para calcular quantas linhas de código você escreve. ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
 * [ProcessSpy](https://process-spy.app/) - Um monitor de processos limpo e poderoso.
+* [Project Purge](https://github.com/Davin-X/project-purge) - Aplicativo e CLI de código aberto que encontra pastas de build, caches de pacotes e dados do Xcode e move os itens selecionados para o Lixo. [![][OSS]](https://github.com/Davin-X/project-purge) ![][FREE]
 * [PushMate](https://pushmate.app) - Resolve problemas comuns de notificações push no macOS.
 * [Qubit](https://usequbit.app) - App nativo de código aberto para Kubernetes e SSH: navegue por todos os recursos do cluster, acompanhe logs, execute comandos em contêineres e gerencie hosts SSH, chaves, SFTP e encaminhamento de portas. [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - Uma ferramenta indispensável para desenvolvedores web, para um desenvolvimento responsivo mais rápido. [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
