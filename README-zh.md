@@ -1663,6 +1663,7 @@ Awesome Mac
 * [Swivel](https://github.com/jonathanlotan/Swivel) - 拖动文件时按一下按键，把它们放到转盘上即可转换、裁剪、压缩、去除元数据或分享，完全离线。 [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
 * [Terento](https://terento.app) - 为 Garmin 手表和 Edge 自行车码表安装免费地图。 [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
 * [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) - 开源工具，将文件夹和压缩包重新打包为更小的 7z 文件，按文件类型选择压缩方法，并在保留结果前逐一校验每个文件。 [![][OSS]](https://github.com/Camponotus-vagus/Squeeze7z) ![][FREE] ![][NAT]
+* [Tauri Explorer](https://tauri-explorer.vercel.app) - 键盘优先的文件管理器，支持 Ctrl+P 模糊快速打开、ripgrep 内容搜索，以及可执行所有操作的命令面板。 [![][OSS]](https://github.com/xnmp/tauri-explorer) ![][FREE]
 * [The Unarchiver](https://theunarchiver.com/) - 解压许多不同种类的归档压缩文件。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/the-unarchiver/id425424353?platform=mac)
 * [Tidywise](https://github.com/floorianmb/tidywise) - 本地优先的菜单栏应用，通过 Ollama 将散落文件分类到带 Markdown 索引的主题文件夹，支持完整撤销和只读 MCP 服务器。 [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [TripleClick](https://github.com/wilu222/tripleclick) - 开源菜单栏工具，用三指点按触控板触发鼠标中键点击，并支持中键拖动。 [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]

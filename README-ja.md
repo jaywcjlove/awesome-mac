@@ -1858,6 +1858,7 @@ Awesome Mac
 * [Rapidmg](https://rapidmg.branchseer.com/) ワンクリックでDMGイメージからアプリを「アプリケーション」フォルダに展開。 [![][APP]](https://apps.apple.com/app/rapidmg/id6451349778?platform=mac)
 * [Shuffle](https://shuffleapp.co) - Rustで開発されたGPUレンダリングの高速ファイルマネージャー、Finderの代替。 [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
 * [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) - ファイルの種類ごとに圧縮方式を選び、全ファイルを検証したうえで、フォルダやアーカイブをより小さな 7z ファイルに再圧縮するオープンソースツール。 [![][OSS]](https://github.com/Camponotus-vagus/Squeeze7z) ![][FREE] ![][NAT]
+* [Tauri Explorer](https://tauri-explorer.vercel.app) - Ctrl+P のあいまいクイックオープン、ripgrep による内容検索、すべての操作を実行できるコマンドパレットを備えたキーボード中心のファイルマネージャー。 [![][OSS]](https://github.com/xnmp/tauri-explorer) ![][FREE]
 * [The Unarchiver](https://theunarchiver.com/) - 様々な種類のアーカイブファイルを解凍。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/the-unarchiver/id425424353?platform=mac)
 * [Tidywise](https://github.com/floorianmb/tidywise) - Ollama を使って散らばったファイルを Markdown インデックス付きのトピックフォルダにローカルで整理するメニューバーアプリ。完全な元に戻す機能と読み取り専用 MCP サーバーを搭載。 [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 多くの一般的な形式に対応した圧縮・解凍ツール。 ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
