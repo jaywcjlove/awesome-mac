@@ -1750,6 +1750,7 @@ Awesome Mac
 * [cctop](https://cctop.app) - 在菜单栏实时显示 AI 编程会话(Claude Code、Codex、opencode、pi)状态的开源工具,可一键跳回对应的终端窗格或编辑器窗口。 [![][OSS]](https://github.com/st0012/cctop) ![][FREE]
 * [Çentik](https://github.com/YusufEmreYazici/Centik) - 把 MacBook 刘海变成实时岛屿，集成音乐、系统状态、可接入你自己的 Claude、Gemini 或 Ollama 的 AI 聊天、剪贴板历史和会议提醒。 [![][OSS]](https://github.com/YusufEmreYazici/Centik) ![][FREE] ![][NAT]
 * [ChargeMonitor](https://github.com/CrashSystemZ/ChargeMonitor) - 显示实时充电状态和能耗信息的菜单栏电池监控工具。![][FREE] [![][OSS]](https://github.com/CrashSystemZ/ChargeMonitor)
+* [ClangNotch](https://github.com/Clang-error/clangnotch) - 开源刘海监控工具，支持查看 Claude Code、Codex 和 Gemini 的会话状态与用量限额，在刘海内直接审批权限、回答提问、执行 PreToolUse 安全检查，并支持 iPhone 联动审批。 [![][OSS]](https://github.com/Clang-error/clangnotch) ![][FREE] ![][NAT]
 * [Claude Accounts](https://github.com/jomonkj/claude-accounts) - 一键在多个账号之间切换 Claude 桌面应用，不会丢失会话。 [![][OSS]](https://github.com/jomonkj/claude-accounts) ![][FREE] ![][NAT]
 * [ClickSound](https://github.com/bananapie228/click-sound) - 打字时播放真实机械键盘轴体的录音，支持按应用静音，通话时自动静音。 [![][OSS]](https://github.com/bananapie228/click-sound) ![][FREE] ![][NAT]
 * [CodexIsland](https://github.com/ericjypark/codex-island) - 将 MacBook 刘海打造成动态岛风格的 Live Activity，实时显示 Claude Code 与 Codex CLI 的速率限制和花费。所有数据本地计算，无任何遥测。 [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
