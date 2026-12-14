@@ -417,6 +417,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TabType](https://github.com/nilava/TabType) - Free, open-source AI autocomplete for every Mac app — on-device ghost-text suggestions powered by a local LLM (MLX); nothing leaves your Mac. [![][OSS]](https://github.com/nilava/TabType) ![][FREE]
 * [Tad](https://www.tadviewer.com) - Application for viewing and analyzing tabular data such as CSV files. [![][OSS]](https://github.com/antonycourtney/tad) ![][FREE]
 * [texifier](https://www.texifier.com/) - Great LaTeX editor for Mac with auto-update PDF and autocomplete LaTeX commands.
+* [TeXline](https://texline.dev) - Native local-first LaTeX editor with inline AI diff review, post-compile PDF overlay comparison, SyncTeX, and iPad/iPhone companion. ![][FREE] ![][NAT]
 * [UPDF](https://updf.com/) - Free PDF editor for reading, annotating, and editing PDFs. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
 * [Zotero](https://www.zotero.org/) - Free tool to collect, organize, annotate, cite, and share research. [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
 * [Collate](https://collate.one/get-started) - Free tool to collect, summarize and query PDFs with AI. All offline and free. [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac) ![][FREE]
