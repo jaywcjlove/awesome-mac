@@ -1756,6 +1756,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Netty](https://alvaldes.github.io/netty/) - Open-source menu bar dot that shows whether the internet really answers, with latency, jitter, packet loss and speed tests. [![][OSS]](https://github.com/alvaldes/netty) ![][FREE] ![][NAT]
 * [Nightbar](https://nightbar.app) - Makes the menu bar black with white icons on any wallpaper, so the notch blends in. ![][FREE] ![][NAT]
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - Control center around the MacBook notch with system metrics, media controls, quick notes, screen recording and task profiles. [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
+* [NotchFox](https://notchfox.xyz) - Dynamic Island-style hub for music, notifications, files, clipboard history and Claude Code, Codex and OpenCode approvals, on Macs with or without a notch.
 * [Notchly](https://notchly.xyz) - Lightweight Dynamic Island for macOS with AI coding agent notifications. [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - Turns the MacBook notch into live activities and a command center for music, files, clipboard, calendar, notes and tools. [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - Open-source menu bar app for monitoring remote NVIDIA GPU servers over SSH. [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
