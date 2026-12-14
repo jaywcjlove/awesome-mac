@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:56:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:01:44 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>aiopsterm</title>
+      <link>https://aiopsterm.com/zh-cn/</link>
+      <guid isPermaLink="false">8706ea36d1d687ae001a2fe47ad099486b276e53:aiopsterm</guid>
+      <pubDate>Mon, 14 Dec 2026 09:01:44 GMT</pubDate>
+      <category>开发者工具 / 命令行应用</category>
+      <description>Category: 开发者工具 / 命令行应用
+App: aiopsterm
+Description: 面向人与 AI 的本地优先桌面运维终端，支持 SSH、跳板机、JumpServer、双栏 SFTP、免装远端 Agent 排障以及多编码 Agent（Claude Code、Codex、Antigravity）统一收件箱。
+Website: https://aiopsterm.com/zh-cn/
+Open Source: https://github.com/TangGee/aiopsterm
+Commit: Add aiopsterm to Terminal Apps (#5847)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8706ea36d1d687ae001a2fe47ad099486b276e53</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: aiopsterm<br/>Description: 面向人与 AI 的本地优先桌面运维终端，支持 SSH、跳板机、JumpServer、双栏 SFTP、免装远端 Agent 排障以及多编码 Agent（Claude Code、Codex、Antigravity）统一收件箱。<br/>Website: https://aiopsterm.com/zh-cn/<br/>Open Source: https://github.com/TangGee/aiopsterm<br/>Commit: Add aiopsterm to Terminal Apps (#5847)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8706ea36d1d687ae001a2fe47ad099486b276e53]]></content:encoded>
+    </item>
     <item>
       <title>Nightbar</title>
       <link>https://nightbar.app</link>
@@ -714,21 +729,6 @@ Open Source: https://github.com/smresponsibilities/clickless
 Commit: Add clickless to Productivity  (#5728)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Clickless<br/>Description: 通过屏幕目标网格和 Vim 风格移动，用键盘控制鼠标指针（macOS 支持尚处于实验阶段）。<br/>Open Source: https://github.com/smresponsibilities/clickless<br/>Commit: Add clickless to Productivity  (#5728)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6]]></content:encoded>
-    </item>
-    <item>
-      <title>baton</title>
-      <link>https://baton.kurnaz.dev</link>
-      <guid isPermaLink="false">2fe10d5042b678ebd6e2b9159731f405689b1c4c:baton</guid>
-      <pubDate>Thu, 10 Dec 2026 06:57:13 GMT</pubDate>
-      <category>开发者工具 / 开发者实用工具</category>
-      <description>Category: 开发者工具 / 开发者实用工具
-App: baton
-Description: 菜单栏应用和命令行工具，当前账号达到用量上限时，把 Claude Code 和 Claude Desktop 切换到你的另一个 Claude 订阅。
-Website: https://baton.kurnaz.dev
-Open Source: https://github.com/DogukanK/baton
-Commit: Add baton to Developer Utilities (#5722)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: baton<br/>Description: 菜单栏应用和命令行工具，当前账号达到用量上限时，把 Claude Code 和 Claude Desktop 切换到你的另一个 Claude 订阅。<br/>Website: https://baton.kurnaz.dev<br/>Open Source: https://github.com/DogukanK/baton<br/>Commit: Add baton to Developer Utilities (#5722)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c]]></content:encoded>
     </item>
   </channel>
 </rss>
