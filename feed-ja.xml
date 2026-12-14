@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:20:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:34:20 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Glide</title>
+      <link>https://github.com/Vatsal057/Glide</link>
+      <guid isPermaLink="false">b174f8123e0c1777d4ddba211f398c2f0aed2c59:Glide</guid>
+      <pubDate>Mon, 14 Dec 2026 06:34:20 GMT</pubDate>
+      <category>ユーティリティ / 生産性ツール</category>
+      <description>Category: ユーティリティ / 生産性ツール
+App: Glide
+Description: トラックパッドジェスチャ、物理エッジスライダー、TrackPoint モード、グローバルショートカットを備えた軽量で無料のツール。
+Open Source: https://github.com/Vatsal057/Glide
+Commit: Add Glide (#5839)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b174f8123e0c1777d4ddba211f398c2f0aed2c59</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Glide<br/>Description: トラックパッドジェスチャ、物理エッジスライダー、TrackPoint モード、グローバルショートカットを備えた軽量で無料のツール。<br/>Open Source: https://github.com/Vatsal057/Glide<br/>Commit: Add Glide (#5839)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b174f8123e0c1777d4ddba211f398c2f0aed2c59]]></content:encoded>
+    </item>
     <item>
       <title>HuiYi</title>
       <link>https://huiyi.cturing.cn/?lang=en</link>
@@ -715,21 +729,6 @@ Open Source: https://github.com/harrisonwang/detect-radar
 Commit: Add DetectRadarBar to Menu Bar Tools (#5569)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: DetectRadarBar<br/>Description: 現在の出口IP・ネットワーク種別（DCH / RES / ISP）、TUN/PAC/システムプロキシ経路、IPv6リーク警告、AI API疎通をメニューバーに表示するネイティブアプリ。<br/>Website: https://detectradar.com/en/macos/<br/>Open Source: https://github.com/harrisonwang/detect-radar<br/>Commit: Add DetectRadarBar to Menu Bar Tools (#5569)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea]]></content:encoded>
-    </item>
-    <item>
-      <title>Kaeso</title>
-      <link>https://kaeso.app/mac</link>
-      <guid isPermaLink="false">14be9d0e6e8862e045dd00eeb5c0827c73efeae5:Kaeso</guid>
-      <pubDate>Wed, 09 Dec 2026 07:22:32 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Kaeso
-Description: セルフホストした Kaeso AI ゲートウェイを切り替え、使用量やリクエストログを確認できるネイティブコンソール。
-Website: https://kaeso.app/mac
-Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop
-Commit: Add Kaeso for Mac to AI Tools (#5637)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Kaeso<br/>Description: セルフホストした Kaeso AI ゲートウェイを切り替え、使用量やリクエストログを確認できるネイティブコンソール。<br/>Website: https://kaeso.app/mac<br/>Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop<br/>Commit: Add Kaeso for Mac to AI Tools (#5637)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5]]></content:encoded>
     </item>
   </channel>
 </rss>
