@@ -2047,6 +2047,7 @@ Awesome Mac
 * [Convoker](https://github.com/varie-ai/convoker) - アプリ名を入力してエンターキーを押すだけで、そのアプリのすべてのウィンドウを呼び出せます。 [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - マルチディスプレイ環境でアプリやウィンドウを素早く切り替えるツール。
 * [Defi](https://getdefi.app/) - Niri に着想を得た高速でネイティブなスクロール型タイリングウィンドウマネージャー。 [![][OSS]](https://github.com/qeude/Defi) ![][FREE] ![][NAT]
+* [Deskmap](https://deskmap.holos-bios.com/) - すべてのディスプレイ・デスクトップ・ウィンドウを目の前の画面にマップで表示し、フルスクリーンアプリも含めてドラッグで別のディスプレイへ移せるメニューバーアプリ。 ![][NAT]
 * [Dimsum](https://github.com/nshi/dimsum) - 非アクティブなウィンドウを暗くしてフォーカス中のウィンドウを際立たせる、ミニマルなメニューバーユーティリティ。 [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
 * [DockDoor](https://dockdoor.net) - macOS用の無料でオープンソースのウィンドウプレビュー＆Alt-Tab。 [![][OSS] ![][FREE]](https://github.com/ejbills/DockDoor)
 * [DockFixer](https://reppden.github.io/dockfixer/) - Dockが大きくなっても、小さくなっても、別のモニターに移っても、ウィンドウを常にDockのすぐ端に保ち、Dockの下に隠れないようにする。 [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)

@@ -2074,6 +2074,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Convoker](https://github.com/varie-ai/convoker) - Type an app name, press Enter, all its windows come to you. [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - App switcher for faster window and app switching across multiple screens.
 * [Defi](https://getdefi.app/) - Fast, native scrollable-tiling window manager inspired by Niri. [![][OSS]](https://github.com/qeude/Defi) ![][FREE] ![][NAT]
+* [Deskmap](https://deskmap.holos-bios.com/) - Menu bar app that maps every display, desktop and window onto the screen in front of you, so you can drag any window, even a full-screen app, to another display. ![][NAT]
 * [Dimsum](https://github.com/nshi/dimsum) - Minimalist menu bar app that dims inactive windows to highlight the focused one. [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
 * [DockDoor](https://dockdoor.net) - Free and open source window peeking & alt-tab for macOS. [![][OSS] ![][FREE]](https://github.com/ejbills/DockDoor)
 * [DockFixer](https://reppden.github.io/dockfixer/) - Keeps your windows right at the edge of the Dock, never under it, even as the Dock grows, shrinks or moves to another monitor. [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
