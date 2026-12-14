@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:59:03 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DeskWeb</title>
+      <link>https://github.com/FernandoWahl/deskweb</link>
+      <guid isPermaLink="false">913ceb882c5ff795d65147a69dc853e3861a4220:DeskWeb</guid>
+      <pubDate>Mon, 14 Dec 2026 05:59:03 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: DeskWeb
+Description: 把任意网页设为桌面壁纸，每个显示器可设置不同网址，并支持用 Vue 编写的实时小组件。
+Open Source: https://github.com/FernandoWahl/deskweb
+Commit: Add DeskWeb to General Tools (#5832)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: DeskWeb<br/>Description: 把任意网页设为桌面壁纸，每个显示器可设置不同网址，并支持用 Vue 编写的实时小组件。<br/>Open Source: https://github.com/FernandoWahl/deskweb<br/>Commit: Add DeskWeb to General Tools (#5832)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220]]></content:encoded>
+    </item>
     <item>
       <title>Defi</title>
       <link>https://getdefi.app/</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop
 Commit: Add Kaeso for Mac to AI Tools (#5637)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: Kaeso<br/>Description: 用于切换自托管的 Kaeso AI 网关并查看用量和请求日志的原生控制台。<br/>Website: https://kaeso.app/mac<br/>Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop<br/>Commit: Add Kaeso for Mac to AI Tools (#5637)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5]]></content:encoded>
-    </item>
-    <item>
-      <title>Miolo</title>
-      <link>https://miolo.migsilva.dev</link>
-      <guid isPermaLink="false">d516110e0d53ed3946b0f08ec92f0c0334d44264:Miolo</guid>
-      <pubDate>Wed, 09 Dec 2026 06:14:11 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Miolo
-Description: 开源个人 AI 智能体应用，每个机器人负责你工作的一部分，行动前先征求你的同意，并把学到的内容存入同一份记忆。
-Website: https://miolo.migsilva.dev
-Open Source: https://github.com/migsilva89/miolo
-Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Miolo<br/>Description: 开源个人 AI 智能体应用，每个机器人负责你工作的一部分，行动前先征求你的同意，并把学到的内容存入同一份记忆。<br/>Website: https://miolo.migsilva.dev<br/>Open Source: https://github.com/migsilva89/miolo<br/>Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264]]></content:encoded>
     </item>
   </channel>
 </rss>
