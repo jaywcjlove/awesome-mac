@@ -1471,6 +1471,7 @@ Awesome Mac
 * [Burrow](https://github.com/khan-umirzakoff/Mole-GUI) - Mole 클리너를 위한 무료 오픈소스 네이티브 앱. 캐시 정리, 앱 및 삭제된 앱의 잔여 파일 제거, 디스크 사용량 시각화, 시스템 상태 모니터링을 모두 Mole의 안전 검사를 거쳐 수행합니다. [![][OSS]](https://github.com/khan-umirzakoff/Mole-GUI) ![][FREE] ![][NAT]
 * [Cleaner](https://ciromaciel.click/tools/cleaner) - 삭제 전에 모든 항목을 보여 주고, 정리 규칙을 공개된 파일 하나에 담으며, 제거한 항목을 7일 동안 격리해 되돌릴 수 있게 하는 오픈 소스 정리 도구. [![][OSS]](https://github.com/ciro-maciel/cleaner) ![][FREE] ![][NAT]
 * [Mac Clean](https://github.com/iliyami/MacClean) - 무료 오픈소스 정리, 최적화, 악성코드 검사 도구. [![][OSS]](https://github.com/iliyami/MacClean) ![][FREE]
+* [CleanMac (Aitoolsoft)](https://www.aitoolsoft.com/cleanmac.html) - 정크 파일 정리, 앱 완전 삭제, 중복 파일 찾기를 지원하며, 삭제 전에 모든 항목을 확인할 수 있는 무료 Mac 클리너. ![][FREE]
 * [Cleanzo](https://cleanzo.echovic.com/en/) - 시스템과 디스크 사용량을 먼저 보여 주고, 확인 후 캐시와 큰 파일, 오래 손대지 않은 빌드 산출물을 정리하는 오픈 소스 클리너. [![][OSS]](https://github.com/echoVic/cleanzo) ![][FREE]
 * [ClearDisk](https://github.com/bysiber/cleardisk) - 개발자 캐시를 시각화하고 정리해 디스크 공간을 확보하는 도구. [![][OSS]](https://github.com/bysiber/cleardisk) ![][FREE]
 * [DiskPilot](https://diskpilot.live) - 각 폴더(Docker, node_modules, Xcode DerivedData, AI 도구 캐시)가 무엇인지 설명하고, 안전하게 삭제할 수 있는 항목을 표시하며, 모든 항목을 먼저 휴지통으로 옮기는 개발자용 무료 오픈 소스 저장 공간 분석 도구. [![][OSS]](https://github.com/Devanshgoel-123/diskpilot) ![][FREE]

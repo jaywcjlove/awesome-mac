@@ -1673,6 +1673,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Mac Clean](https://github.com/iliyami/MacClean) - Limpador, otimizador e verificador de malware gratuito e de código aberto. [![][OSS]](https://github.com/iliyami/MacClean) ![][FREE]
 * [Cleaner One](https://apps.apple.com/app/apple-store/id1133028347?pt=444218&ct=GitHub&mt=8&platform=mac) - Limpeza de disco e otimização do Mac. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1133028347?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [Cleaner for Xcode](https://github.com/waylybaye/XcodeCleaner-SwiftUI) - Remove arquivos indesejados do Xcode. [![][OSS]](https://github.com/waylybaye/XcodeCleaner-SwiftUI) ![][FREE]
+* [CleanMac (Aitoolsoft)](https://www.aitoolsoft.com/cleanmac.html) - Limpador gratuito para Mac que remove arquivos indesejados, desinstala apps junto com os arquivos restantes e encontra duplicatas, mostrando cada item antes de qualquer remoção. ![][FREE]
 * [ClearDisk](https://github.com/bysiber/cleardisk) - Visualize e limpe caches de desenvolvedor para liberar espaço em disco rapidamente. [![][OSS]](https://github.com/bysiber/cleardisk) ![][FREE]
 * [DaisyDisk](https://daisydiskapp.com/) - Analisador e limpador de uso de disco.
 * [DiskWise](https://github.com/DreamOfXM/diskwise) - Limpador de disco de código aberto em SwiftUI cujo único método de exclusão é a Lixeira, com desfazer por sessão e uma base de conhecimento que explica cada entrada de cache. [![][OSS]](https://github.com/DreamOfXM/diskwise) ![][FREE]
