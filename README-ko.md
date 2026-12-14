@@ -839,6 +839,7 @@ Awesome Mac
 * [BoltAI](https://boltai.com) - Mac용 아름답고 강력한 ChatGPT 앱.
 * [BotArk](https://qybaihe.github.io/botark/) - Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, Hermes를 하나로 통합하는 오픈 소스(MIT) 데스크톱 워크스페이스. 멀티 에이전트 협업 룸, 계정별 프록시 격리, 승인 기반 로컬 MCP 지원. [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - OpenAI 공식 데스크톱 앱.
+* [Claktory](https://claktory.com/) - 무료 앱: 첫 에이전트 Rivet에게 원하는 것을 말하면 AI 에이전트 팀을 꾸려 처리하고, 당신은 결정만 하면 됩니다. 컴퓨터로 할 수 있는 모든 일에. Claude, ChatGPT, Google AI, Grok 요금제로 실행되며 Mac, Windows, Linux를 지원하고, iPhone, iPad, Android로 어디서든 접속할 수 있습니다. ![][FREE]
 * [Claude](https://claude.ai/download) - Anthropic의 공식 데스크톱 앱.
 * [Claude God](https://claudegod.app) - Claude 사용량, 비용, 세션 통계를 모니터링하는 도구. [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
 * [Claude Usage](https://github.com/Bread-bang/claude-usage) - Claude Code용 메뉴 막대 앱. 상태 줄에 페인별 컨텍스트를 표시하고, 세션·주간 사용량도 항상 확인 가능. usage·context 명령을 실행할 필요 없음. [![][OSS]](https://github.com/Bread-bang/claude-usage) ![][FREE]

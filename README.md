@@ -1011,6 +1011,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [BoltAI](https://boltai.com) - A beautiful & powerful ChatGPT app for Mac. Stay ahead by integrating AI into your workflow today.
 * [BotArk](https://qybaihe.github.io/botark/) - Open-source (MIT) native desktop workspace unifying Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, and Hermes with multi-agent collaboration rooms, per-account proxy isolation, and approval-gated local MCP. [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - A conversational AI system that listens, learns, and challenges
+* [Claktory](https://claktory.com/) - Free app: tell its first agent, Rivet, what you want, and he sets up a team of AI agents to do it while you make the decisions, for any work that can be done on a computer. Runs on your Claude, ChatGPT, Google AI or Grok plan, on Mac, Windows and Linux; reach it from anywhere on iPhone, iPad and Android. ![][FREE]
 * [Claude](https://claude.ai/download) - Your AI partner on desktop. Fast, focused, and designed for deep work.
 * [Claude God](https://claudegod.app) - Monitor Claude usage, costs, and session stats. [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
 * [Claude Usage](https://github.com/Bread-bang/claude-usage) - Menu bar app for Claude Code that keeps per-pane context (in the status line) and session/weekly usage always visible — no usage or context command to run. [![][OSS]](https://github.com/Bread-bang/claude-usage) ![][FREE]
