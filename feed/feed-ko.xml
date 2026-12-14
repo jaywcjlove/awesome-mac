@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:21:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:22:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Cockpit</title>
+      <link>https://yorben.me/cockpit/</link>
+      <guid isPermaLink="false">2825c2508774f7f8d85daf350fff4c46502057b6:Cockpit</guid>
+      <pubDate>Mon, 14 Dec 2026 08:22:46 GMT</pubDate>
+      <category>유틸리티 / 생산성</category>
+      <description>Category: 유틸리티 / 생산성
+App: Cockpit
+Description: 하루 전체를 하나의 창에: 24시간 다이얼에 캘린더와 Notion 작업을 모으고, 메일과 메시지는 답장이 필요한 것만 남기며, 재생 중인 음악도 보여 줍니다. Windows 버전도 있습니다.
+Website: https://yorben.me/cockpit/
+Commit: Add Cockpit to Productivity (#5782)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2825c2508774f7f8d85daf350fff4c46502057b6</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: Cockpit<br/>Description: 하루 전체를 하나의 창에: 24시간 다이얼에 캘린더와 Notion 작업을 모으고, 메일과 메시지는 답장이 필요한 것만 남기며, 재생 중인 음악도 보여 줍니다. Windows 버전도 있습니다.<br/>Website: https://yorben.me/cockpit/<br/>Commit: Add Cockpit to Productivity (#5782)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2825c2508774f7f8d85daf350fff4c46502057b6]]></content:encoded>
+    </item>
     <item>
       <title>Project Purge</title>
       <link>https://github.com/Davin-X/project-purge</link>
@@ -714,21 +728,6 @@ Open Source: https://github.com/aonetimeusername/timbre
 Commit: Add Timbre to Audio Record and Process (#5720)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da</description>
       <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Timbre<br/>Description: Mac에서 재생되는 모든 소리를 내장 스피커, 헤드폰, 외장 스피커별로 따로 조정하는 메뉴 막대 앱.<br/>Website: https://nazaroff.studio/timbre<br/>Open Source: https://github.com/aonetimeusername/timbre<br/>Commit: Add Timbre to Audio Record and Process (#5720)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da]]></content:encoded>
-    </item>
-    <item>
-      <title>Thrum</title>
-      <link>https://nazaroff.studio/thrum</link>
-      <guid isPermaLink="false">5f34f70731c89c1673d2db036d22749040048e65:Thrum</guid>
-      <pubDate>Thu, 10 Dec 2026 06:37:42 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: Thrum
-Description: MacBook 트랙패드에 햅틱 피드백을 더합니다. 스크롤할 때의 틱, 핀치할 때의 걸림, 데스크탑 전환 스와이프가 끝날 때의 진동, 포인터가 화면 가장자리에 닿을 때의 노크.
-Website: https://nazaroff.studio/thrum
-Open Source: https://github.com/aonetimeusername/thrum
-Commit: Add Thrum to Menu Bar Tools (#5719)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Thrum<br/>Description: MacBook 트랙패드에 햅틱 피드백을 더합니다. 스크롤할 때의 틱, 핀치할 때의 걸림, 데스크탑 전환 스와이프가 끝날 때의 진동, 포인터가 화면 가장자리에 닿을 때의 노크.<br/>Website: https://nazaroff.studio/thrum<br/>Open Source: https://github.com/aonetimeusername/thrum<br/>Commit: Add Thrum to Menu Bar Tools (#5719)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5f34f70731c89c1673d2db036d22749040048e65]]></content:encoded>
     </item>
   </channel>
 </rss>

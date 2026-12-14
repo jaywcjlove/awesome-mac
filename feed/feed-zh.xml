@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:21:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:22:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Cockpit</title>
+      <link>https://yorben.me/cockpit/</link>
+      <guid isPermaLink="false">2825c2508774f7f8d85daf350fff4c46502057b6:Cockpit</guid>
+      <pubDate>Mon, 14 Dec 2026 08:22:46 GMT</pubDate>
+      <category>其它实用工具 / 效率工具</category>
+      <description>Category: 其它实用工具 / 效率工具
+App: Cockpit
+Description: 把一整天放进一个窗口：24 小时表盘汇总日历和 Notion 任务，邮件和消息只留下需要回复的，并显示正在播放的音乐。也支持 Windows。
+Website: https://yorben.me/cockpit/
+Commit: Add Cockpit to Productivity (#5782)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2825c2508774f7f8d85daf350fff4c46502057b6</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: Cockpit<br/>Description: 把一整天放进一个窗口：24 小时表盘汇总日历和 Notion 任务，邮件和消息只留下需要回复的，并显示正在播放的音乐。也支持 Windows。<br/>Website: https://yorben.me/cockpit/<br/>Commit: Add Cockpit to Productivity (#5782)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2825c2508774f7f8d85daf350fff4c46502057b6]]></content:encoded>
+    </item>
     <item>
       <title>Project Purge</title>
       <link>https://github.com/Davin-X/project-purge</link>
@@ -715,21 +729,6 @@ Open Source: https://github.com/aonetimeusername/velvane
 Commit: Add Velvane to General Tools (#5721)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Velvane<br/>Description: 动态壁纸、用于音乐和文件的刘海岛，以及放在桌面上的时钟、文字和图片。<br/>Open Source: https://github.com/aonetimeusername/velvane<br/>Commit: Add Velvane to General Tools (#5721)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016]]></content:encoded>
-    </item>
-    <item>
-      <title>Timbre</title>
-      <link>https://nazaroff.studio/timbre</link>
-      <guid isPermaLink="false">203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da:Timbre</guid>
-      <pubDate>Thu, 10 Dec 2026 06:44:37 GMT</pubDate>
-      <category>音频和视频 / 音频录制与编辑</category>
-      <description>Category: 音频和视频 / 音频录制与编辑
-App: Timbre
-Description: 菜单栏应用，对 Mac 播放的所有声音分别针对内置扬声器、耳机和外接音箱进行调校。
-Website: https://nazaroff.studio/timbre
-Open Source: https://github.com/aonetimeusername/timbre
-Commit: Add Timbre to Audio Record and Process (#5720)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da</description>
-      <content:encoded><![CDATA[Category: 音频和视频 / 音频录制与编辑<br/>App: Timbre<br/>Description: 菜单栏应用，对 Mac 播放的所有声音分别针对内置扬声器、耳机和外接音箱进行调校。<br/>Website: https://nazaroff.studio/timbre<br/>Open Source: https://github.com/aonetimeusername/timbre<br/>Commit: Add Timbre to Audio Record and Process (#5720)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da]]></content:encoded>
     </item>
   </channel>
 </rss>
