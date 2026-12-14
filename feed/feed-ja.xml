@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:50:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Listenjar</title>
+      <link>https://listenjar.com/</link>
+      <guid isPermaLink="false">d5757db1f1a3ef1430dc906b2d95319861b00f3a:Listenjar</guid>
+      <pubDate>Mon, 14 Dec 2026 13:50:27 GMT</pubDate>
+      <category>オーディオ・ビデオツール</category>
+      <description>Category: オーディオ・ビデオツール
+App: Listenjar
+Description: YouTube動画も再生できるポッドキャストアプリ。チャプター、文字起こし、スリープタイマーに対応。
+Website: https://listenjar.com/
+Open Source: https://github.com/listenjar/app
+Commit: Add Listenjar to Audio and Video Tools (#5857)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5757db1f1a3ef1430dc906b2d95319861b00f3a</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Listenjar<br/>Description: YouTube動画も再生できるポッドキャストアプリ。チャプター、文字起こし、スリープタイマーに対応。<br/>Website: https://listenjar.com/<br/>Open Source: https://github.com/listenjar/app<br/>Commit: Add Listenjar to Audio and Video Tools (#5857)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5757db1f1a3ef1430dc906b2d95319861b00f3a]]></content:encoded>
+    </item>
     <item>
       <title>Clipsa</title>
       <link>https://clipsa.dev</link>
@@ -713,21 +728,6 @@ Open Source: https://github.com/smresponsibilities/clickless
 Commit: Add clickless to Productivity  (#5728)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Clickless<br/>Description: 画面上のターゲットグリッドと Vim 風の移動操作でマウスポインターをキーボードから操作するツール（macOS 対応は実験段階）。<br/>Open Source: https://github.com/smresponsibilities/clickless<br/>Commit: Add clickless to Productivity  (#5728)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ffcaea4f115cc4448c57f9fb8dfd2475c1eb78c6]]></content:encoded>
-    </item>
-    <item>
-      <title>baton</title>
-      <link>https://baton.kurnaz.dev</link>
-      <guid isPermaLink="false">2fe10d5042b678ebd6e2b9159731f405689b1c4c:baton</guid>
-      <pubDate>Thu, 10 Dec 2026 06:57:13 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: baton
-Description: 使用中のアカウントが利用上限に達すると、Claude Code と Claude Desktop を別の Claude サブスクリプションに切り替えるメニューバーアプリ兼 CLI。
-Website: https://baton.kurnaz.dev
-Open Source: https://github.com/DogukanK/baton
-Commit: Add baton to Developer Utilities (#5722)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: baton<br/>Description: 使用中のアカウントが利用上限に達すると、Claude Code と Claude Desktop を別の Claude サブスクリプションに切り替えるメニューバーアプリ兼 CLI。<br/>Website: https://baton.kurnaz.dev<br/>Open Source: https://github.com/DogukanK/baton<br/>Commit: Add baton to Developer Utilities (#5722)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c]]></content:encoded>
     </item>
   </channel>
 </rss>
