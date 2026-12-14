@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:12:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:20:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>HuiYi</title>
+      <link>https://huiyi.cturing.cn/</link>
+      <guid isPermaLink="false">01ca3ad39f2a320e604dc3f0f9b4275933692087:HuiYi</guid>
+      <pubDate>Mon, 14 Dec 2026 06:20:08 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: HuiYi
+Description: 免费开源的本地优先 AI 会议助手，支持 Core Audio 免虚拟声卡直录会议、99 语种离线/云端识别、实时双语字幕、声纹区分、AI 纪要追问与同声传译。
+Website: https://huiyi.cturing.cn/
+Open Source: https://github.com/LingyiChen-AI/huiyi
+Commit: Add HuiYi to Voice-to-Text (#5836)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: HuiYi<br/>Description: 免费开源的本地优先 AI 会议助手，支持 Core Audio 免虚拟声卡直录会议、99 语种离线/云端识别、实时双语字幕、声纹区分、AI 纪要追问与同声传译。<br/>Website: https://huiyi.cturing.cn/<br/>Open Source: https://github.com/LingyiChen-AI/huiyi<br/>Commit: Add HuiYi to Voice-to-Text (#5836)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087]]></content:encoded>
+    </item>
     <item>
       <title>Zapthen</title>
       <link>https://zapthen.com</link>
@@ -716,20 +731,6 @@ Open Source: https://github.com/harrisonwang/detect-radar
 Commit: Add DetectRadarBar to Menu Bar Tools (#5569)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: DetectRadarBar<br/>Description: 原生菜单栏网络出口伴侣，实时显示出口 IP 与网络类型（DCH / RES / ISP）、TUN/PAC/系统代理状态、IPv6 泄露提醒及按需 AI 接口连通性。<br/>Website: https://detectradar.com/macos/<br/>Open Source: https://github.com/harrisonwang/detect-radar<br/>Commit: Add DetectRadarBar to Menu Bar Tools (#5569)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea]]></content:encoded>
-    </item>
-    <item>
-      <title>字游 Zyo</title>
-      <link>https://github.com/owenuone/Zyo</link>
-      <guid isPermaLink="false">b958a007898f22f3050178ba6a32211ca7c19794:字游 Zyo</guid>
-      <pubDate>Wed, 09 Dec 2026 10:15:21 GMT</pubDate>
-      <category>输入法</category>
-      <description>Category: 输入法
-App: 字游 Zyo
-Description: 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。
-Open Source: https://github.com/owenuone/Zyo
-Commit: Add Zyo (字游) input method (#5695)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794</description>
-      <content:encoded><![CDATA[Category: 输入法<br/>App: 字游 Zyo<br/>Description: 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。<br/>Open Source: https://github.com/owenuone/Zyo<br/>Commit: Add Zyo (字游) input method (#5695)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b958a007898f22f3050178ba6a32211ca7c19794]]></content:encoded>
     </item>
   </channel>
 </rss>
