@@ -456,6 +456,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Releases: [Releases](https://github.com/tamia6/AppDuo/releases)
 * **Multimeter** - Live menu bar meters for battery, watts, CPU, network, timers and your own numbers, drawn as gauges, LCD digits or sparklines. $19.99 once.
   * Website: [multimeterapp.com](https://multimeterapp.com)
+* **SnapApp** - Free snipping tool: drag over part of the screen and mark it up with arrows, shapes, text and highlights. Blur, redaction, numbered steps and copying text out of an image are in Pro.
+  * Website: [snapapp.im](https://snapapp.im/)
+  * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6817683799)
+  * Download: [Download](https://snapapp.im/download)
 
 ## Security
 *Encryption, Password Manager and other tools for your safety*
