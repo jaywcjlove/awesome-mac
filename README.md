@@ -1978,6 +1978,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CurrentKey](https://currentkey.com) - Add custom names and icons to Spaces and track app usage time. [![][APP]](https://apps.apple.com/us/app/currentkey/id1456226992?mt=12)
 * [CursorSense](https://www.plentycom.jp/en/cursorsense/index.html) - Mouse & trackpad driver that lets you tweak the acceleration curve and more.
 * [Day Progress](https://sindresorhus.com/day-progress) - Time remaining today in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450280202?platform=mac)
+* [Daylanes](https://daylanes.app/) - Tracks work time and parallel coding agent sessions separately for client reports. [![][OSS]](https://github.com/DomenicoDD/Daylanes)
 * [Dropzone](https://aptonic.com) - Create a popup grid of customizable actions. Scriptable in Ruby & Python.
 * [escrcpy](https://github.com/viarotel-org/escrcpy) -📱 Graphical Scrcpy to display and control Android devices, powered by Electron.[![][OSS]](https://github.com/viarotel-org/escrcpy) ![][FREE]
 * [Ferrocast](https://ferrocast.app) - Fast keyboard launcher written in Rust, with clipboard history, snippets, window management and 275 local file conversions. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
