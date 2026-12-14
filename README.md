@@ -356,6 +356,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [novelWriter](https://github.com/vkbo/novelWriter) - Open-source plain text editor for writing novels with minimal markdown-like syntax. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - The quintessential word processor for writers.
 * [THORN](https://thorn.so) - All you need to power personal writing and website building.
+* [QuillPress](https://wpoid.com/quillpress-pro/) - Native 3.7 MB SwiftUI macOS editorial writing studio for WordPress with Gutenberg blocks, Media Library picker, SEO/AEO/GEO checklist, and BYOK/local Ollama AI. [![][OSS]](https://github.com/arunpd/quillpress) ![][FREE] ![][NAT]
 
 ### Ebooks
 
