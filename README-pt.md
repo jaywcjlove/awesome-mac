@@ -1057,6 +1057,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Rambox](https://rambox.pro/) - Aplicativo de mensagens e e-mails que reúne aplicações web comuns em um só lugar. [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 * [Signal Desktop](https://signal.org/download/) - Rápido, simples, seguro. Privacidade que cabe no seu bolso. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/downloads/mac) - Ótima ferramenta para colaboração e comunicação em equipe. ![][FREE]
+* [Supermessage](https://github.com/tairabun/supermessage) - Cliente do Apple Mensagens focado no teclado, com busca local rápida e assistente de IA opcional com o seu próprio modelo. [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]
 * [Teams](https://teams.live.com/) - Reuniões online e videochamadas gratuitas
 * [Teambition](https://www.teambition.com) - Ferramenta de colaboração em equipe para tarefas, agendas, arquivos e discussões. ![][FREE]
 * [Telegram](https://desktop.telegram.org) - Aplicativo de mensagens focado em velocidade e segurança. [![][APP]](https://apps.apple.com/us/app/telegram/id747648890?platform=mac)
