@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:34:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:46:50 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MirrorAct</title>
+      <link>https://mirroract.com</link>
+      <guid isPermaLink="false">3d23e348ba25163e0844786599c4c90d222329be:MirrorAct</guid>
+      <pubDate>Mon, 14 Dec 2026 06:46:50 GMT</pubDate>
+      <category>ユーティリティ / 一般ツール</category>
+      <description>Category: ユーティリティ / 一般ツール
+App: MirrorAct
+Description: iPhone、iPad、Android スマートフォンをケーブルまたはワイヤレスでミラーリングし、デバイスフレームを付けて撮影・録画できるオープンソースアプリ。
+Website: https://mirroract.com
+Open Source: https://github.com/sopitz/MirrorAct
+Commit: Add MirrorAct to General Tools (#5840)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d23e348ba25163e0844786599c4c90d222329be</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: MirrorAct<br/>Description: iPhone、iPad、Android スマートフォンをケーブルまたはワイヤレスでミラーリングし、デバイスフレームを付けて撮影・録画できるオープンソースアプリ。<br/>Website: https://mirroract.com<br/>Open Source: https://github.com/sopitz/MirrorAct<br/>Commit: Add MirrorAct to General Tools (#5840)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d23e348ba25163e0844786599c4c90d222329be]]></content:encoded>
+    </item>
     <item>
       <title>Glide</title>
       <link>https://github.com/Vatsal057/Glide</link>
@@ -714,21 +729,6 @@ Website: https://geetree.app/
 Commit: Add GeeTree (#3912)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1</description>
       <content:encoded><![CDATA[Category: 開発ツール / バージョン管理<br/>App: GeeTree<br/>Description: 非常に大きなリポジトリのためのプロフェッショナルなGitクライアント。Rustで書かれ、GPUでレンダリングされます。<br/>Website: https://geetree.app/<br/>Commit: Add GeeTree (#3912)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/318eb5adf06b7a201507d6807519487cf21ddfe1]]></content:encoded>
-    </item>
-    <item>
-      <title>DetectRadarBar</title>
-      <link>https://detectradar.com/en/macos/</link>
-      <guid isPermaLink="false">1c44c113e5eabc46b85a2c6822b645d8726afeea:DetectRadarBar</guid>
-      <pubDate>Wed, 09 Dec 2026 11:33:33 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: DetectRadarBar
-Description: 現在の出口IP・ネットワーク種別（DCH / RES / ISP）、TUN/PAC/システムプロキシ経路、IPv6リーク警告、AI API疎通をメニューバーに表示するネイティブアプリ。
-Website: https://detectradar.com/en/macos/
-Open Source: https://github.com/harrisonwang/detect-radar
-Commit: Add DetectRadarBar to Menu Bar Tools (#5569)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: DetectRadarBar<br/>Description: 現在の出口IP・ネットワーク種別（DCH / RES / ISP）、TUN/PAC/システムプロキシ経路、IPv6リーク警告、AI API疎通をメニューバーに表示するネイティブアプリ。<br/>Website: https://detectradar.com/en/macos/<br/>Open Source: https://github.com/harrisonwang/detect-radar<br/>Commit: Add DetectRadarBar to Menu Bar Tools (#5569)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1c44c113e5eabc46b85a2c6822b645d8726afeea]]></content:encoded>
     </item>
   </channel>
 </rss>
