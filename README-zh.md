@@ -1916,6 +1916,7 @@ Awesome Mac
 * [Zapthen](https://zapthen.com) - 按住右键叫出面板的菜单栏工具，可搜 App、算算式、跳系统设置，选中文字旁边有翻译等操作小条，剪贴板历史和笔记只存本机。 [![Open-Source Software][OSS Icon]](https://github.com/depthsky2016/zapthen) ![Freeware][Freeware Icon]
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
+* [Work Address TimeTracker](https://address.work/en/download/) - 在菜单栏记录客户项目工时，并分享分别显示人工工时与编程代理活动的报告。 ![][FREE]
 
 ### 清理卸载
 
