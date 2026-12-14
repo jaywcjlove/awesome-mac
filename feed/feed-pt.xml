@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:50:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Listenjar</title>
+      <link>https://listenjar.com/</link>
+      <guid isPermaLink="false">d5757db1f1a3ef1430dc906b2d95319861b00f3a:Listenjar</guid>
+      <pubDate>Mon, 14 Dec 2026 13:50:27 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo</category>
+      <description>Category: Ferramentas de Áudio e Vídeo
+App: Listenjar
+Description: Aplicativo de podcasts que também reproduz vídeos do YouTube, com capítulos, transcrições e temporizador de sono.
+Website: https://listenjar.com/
+Open Source: https://github.com/listenjar/app
+Commit: Add Listenjar to Audio and Video Tools (#5857)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5757db1f1a3ef1430dc906b2d95319861b00f3a</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Listenjar<br/>Description: Aplicativo de podcasts que também reproduz vídeos do YouTube, com capítulos, transcrições e temporizador de sono.<br/>Website: https://listenjar.com/<br/>Open Source: https://github.com/listenjar/app<br/>Commit: Add Listenjar to Audio and Video Tools (#5857)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5757db1f1a3ef1430dc906b2d95319861b00f3a]]></content:encoded>
+    </item>
     <item>
       <title>Clipsa</title>
       <link>https://clipsa.dev</link>
@@ -718,20 +733,6 @@ Open Source: https://github.com/imaxisXD/iris
 Commit: Add Iris to Writing (#5581)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901</description>
       <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Escrita<br/>App: Iris<br/>Description: Corretor gramatical e reescritor de tom de IA local, gratuito e 100% offline para Apple Silicon (MLX), que funciona em qualquer aplicativo via atalho sem envio para a nuvem.<br/>Website: https://iris.imabhishek.fyi/<br/>Open Source: https://github.com/imaxisXD/iris<br/>Commit: Add Iris to Writing (#5581)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0000e8cc8acf9c5c2df3c092030fe702f0fca901]]></content:encoded>
-    </item>
-    <item>
-      <title>VanishCam</title>
-      <link>https://github.com/Virtualriotc/Vanish-cam</link>
-      <guid isPermaLink="false">3bee3f9aeba2351d5c3c01f9854e55dde6660b15:VanishCam</guid>
-      <pubDate>Mon, 07 Dec 2026 13:45:47 GMT</pubDate>
-      <category>Ferramentas de Áudio e Vídeo</category>
-      <description>Category: Ferramentas de Áudio e Vídeo
-App: VanishCam
-Description: Câmera virtual offline que faz você desaparecer em uma nuvem de fumaça 3D no Zoom, Teams ou Google Meet com um gesto de paz, namastê ou aceno.
-Open Source: https://github.com/Virtualriotc/Vanish-cam
-Commit: Add VanishCam (#5579)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: VanishCam<br/>Description: Câmera virtual offline que faz você desaparecer em uma nuvem de fumaça 3D no Zoom, Teams ou Google Meet com um gesto de paz, namastê ou aceno.<br/>Open Source: https://github.com/Virtualriotc/Vanish-cam<br/>Commit: Add VanishCam (#5579)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3bee3f9aeba2351d5c3c01f9854e55dde6660b15]]></content:encoded>
     </item>
   </channel>
 </rss>
