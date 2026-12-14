@@ -499,6 +499,7 @@ Awesome Mac
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - 앱 번역 분석 및 편집.
 * [Loupe](https://github.com/britchie4/Loupe) - AI 에이전트 준비 출력을 생성하는 접근성 검사기. [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
 * [Medio](https://github.com/nuance-dev/medio) - 네이티브 경량 텍스트 diff 도구. [![][OSS] ![][FREE]](https://github.com/nuance-dev/medio)
+* [MerPlant](https://merplant.xyz) - Mac용 오프라인 Mermaid, PlantUML, Graphviz 다이어그램 스튜디오. 온디바이스에서 렌더링하고 PNG, SVG, PDF로 내보냅니다. [![][APP]](https://apps.apple.com/app/id6837908316?platform=mac) ![][NAT]
 * [mirroir-mcp](https://mirroir.dev) - iPhone 미러링으로 AI 에이전트가 실제 iPhone을 보고 탭, 스와이프, 입력할 수 있게 하는 오픈 소스 MCP 서버 겸 CLI. [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
 * [MJML](https://mjmlio.github.io/mjml-app/) - 반응형 이메일 제작 도구. [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
 * [NameQuick](https://namequick.app) - AI 기반 파일 이름 변경 도구.
