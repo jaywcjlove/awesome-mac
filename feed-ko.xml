@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:12:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:18:44 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Footbridge</title>
+      <link>https://github.com/mrahmadt/footbridge</link>
+      <guid isPermaLink="false">d60ac6ab510c13625519c2ba64c54ff52a3a650c:Footbridge</guid>
+      <pubDate>Mon, 14 Dec 2026 05:18:44 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: Footbridge
+Description: Claude, ChatGPT 같은 MCP 클라이언트에 Mac의 메시지, iCloud Drive, 미리 알림, 메모, 메일, 캘린더, 연락처에 대한 클라이언트별 접근 권한을 제공하는 오픈 소스 메뉴 막대 앱.
+Open Source: https://github.com/mrahmadt/footbridge
+Commit: Add Footbridge to AI Tools (#5827)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d60ac6ab510c13625519c2ba64c54ff52a3a650c</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: Footbridge<br/>Description: Claude, ChatGPT 같은 MCP 클라이언트에 Mac의 메시지, iCloud Drive, 미리 알림, 메모, 메일, 캘린더, 연락처에 대한 클라이언트별 접근 권한을 제공하는 오픈 소스 메뉴 막대 앱.<br/>Open Source: https://github.com/mrahmadt/footbridge<br/>Commit: Add Footbridge to AI Tools (#5827)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d60ac6ab510c13625519c2ba64c54ff52a3a650c]]></content:encoded>
+    </item>
     <item>
       <title>Sondine</title>
       <link>https://sondine.app</link>
@@ -717,20 +731,6 @@ Open Source: https://github.com/GrowlyX/tailmux
 Commit: Add tailmux to Proxy and VPN Tools (#5677)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2872e4f1355af020c1ab44390e606d3534a3302f</description>
       <content:encoded><![CDATA[Category: 프록시 및 VPN 도구<br/>App: tailmux<br/>Description: 여러 Tailscale tailnet에 동시에 연결하고 각 연결을 해당 tailnet으로 보내는 도구로, 메뉴 막대 앱을 포함합니다.<br/>Open Source: https://github.com/GrowlyX/tailmux<br/>Commit: Add tailmux to Proxy and VPN Tools (#5677)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2872e4f1355af020c1ab44390e606d3534a3302f]]></content:encoded>
-    </item>
-    <item>
-      <title>MLX Stack</title>
-      <link>https://github.com/mukhanov/mlx-stack</link>
-      <guid isPermaLink="false">3f7b029794dbc2a0d84934f705010eb4a3d59211:MLX Stack</guid>
-      <pubDate>Wed, 09 Dec 2026 04:13:27 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: MLX Stack
-Description: MLX 및 llama.cpp 모델을 메모리 예산에 맞춰 로드하고, 코딩 에이전트용 로컬 OpenAI/Anthropic 호환 API, 설정 백업·복원, 실시간 모니터링을 제공하는 네이티브 메뉴 바 앱.
-Open Source: https://github.com/mukhanov/mlx-stack
-Commit: Add MLX Stack to AI Tools (#5127)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: MLX Stack<br/>Description: MLX 및 llama.cpp 모델을 메모리 예산에 맞춰 로드하고, 코딩 에이전트용 로컬 OpenAI/Anthropic 호환 API, 설정 백업·복원, 실시간 모니터링을 제공하는 네이티브 메뉴 바 앱.<br/>Open Source: https://github.com/mukhanov/mlx-stack<br/>Commit: Add MLX Stack to AI Tools (#5127)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3f7b029794dbc2a0d84934f705010eb4a3d59211]]></content:encoded>
     </item>
   </channel>
 </rss>
