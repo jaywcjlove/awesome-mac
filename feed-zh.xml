@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:36:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:52:34 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tivano</title>
+      <link>https://tivano.app/</link>
+      <guid isPermaLink="false">611086dcf2f83ee4e180dae3fec3ba4f853d32b2:Tivano</guid>
+      <pubDate>Mon, 14 Dec 2026 15:52:34 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: Tivano
+Description: 原生 macOS 工作台，把 Claude Code、Codex 等编程智能体命令行工具组织成主智能体加子智能体的团队来协作。
+Website: https://tivano.app/
+Open Source: https://github.com/elijah7x/tivano
+Commit: Add Tivano to AI Tools (#5873)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: Tivano<br/>Description: 原生 macOS 工作台，把 Claude Code、Codex 等编程智能体命令行工具组织成主智能体加子智能体的团队来协作。<br/>Website: https://tivano.app/<br/>Open Source: https://github.com/elijah7x/tivano<br/>Commit: Add Tivano to AI Tools (#5873)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2]]></content:encoded>
+    </item>
     <item>
       <title>Sive Desktop</title>
       <link>https://sive.antv.vision/</link>
@@ -718,20 +733,6 @@ App Store: https://apps.apple.com/app/id6820548922?platform=mac
 Commit: Add OpenCaptions to Audio and Video Tools (#5760)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b962d782a8506df8eeed9f51ef70ad0143b9a8f8</description>
       <content:encoded><![CDATA[Category: 音频和视频<br/>App: OpenCaptions<br/>Description: 开源的逐词动画字幕工具，在本机完成语音转写，不上传任何内容。同样支持 iPhone 和 iPad。<br/>Website: https://opencaptions.app<br/>Open Source: https://github.com/leogaudin/opencaptions<br/>App Store: https://apps.apple.com/app/id6820548922?platform=mac<br/>Commit: Add OpenCaptions to Audio and Video Tools (#5760)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b962d782a8506df8eeed9f51ef70ad0143b9a8f8]]></content:encoded>
-    </item>
-    <item>
-      <title>Plays</title>
-      <link>https://github.com/velocityzen/Plays</link>
-      <guid isPermaLink="false">ba19a2330b037fef1652a00f33578bb2c662eccf:Plays</guid>
-      <pubDate>Thu, 10 Dec 2026 20:14:19 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: Plays
-Description: 开源的视频和音频播放器，可同时并排播放多个文件，每个文件各占一个区块。[![][OSS]](https://github.com/velocityzen/Plays)
-Open Source: https://github.com/velocityzen/Plays
-Commit: Add Plays to Audio and Video Tools (#5768)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Plays<br/>Description: 开源的视频和音频播放器，可同时并排播放多个文件，每个文件各占一个区块。[![][OSS]](https://github.com/velocityzen/Plays)<br/>Open Source: https://github.com/velocityzen/Plays<br/>Commit: Add Plays to Audio and Video Tools (#5768)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ba19a2330b037fef1652a00f33578bb2c662eccf]]></content:encoded>
     </item>
   </channel>
 </rss>
