@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:22:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:56:09 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Nightbar</title>
+      <link>https://nightbar.app</link>
+      <guid isPermaLink="false">bc0f898339c4071962c47ec248a21e16eb2e155c:Nightbar</guid>
+      <pubDate>Mon, 14 Dec 2026 08:56:09 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Nightbar
+Description: 어떤 배경화면에서도 메뉴 막대를 검은 바탕에 흰색 아이콘으로 표시해 노치가 자연스럽게 섞이도록 합니다.
+Website: https://nightbar.app
+Commit: Add Nightbar to Menu Bar Tools (#5843)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc0f898339c4071962c47ec248a21e16eb2e155c</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Nightbar<br/>Description: 어떤 배경화면에서도 메뉴 막대를 검은 바탕에 흰색 아이콘으로 표시해 노치가 자연스럽게 섞이도록 합니다.<br/>Website: https://nightbar.app<br/>Commit: Add Nightbar to Menu Bar Tools (#5843)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc0f898339c4071962c47ec248a21e16eb2e155c]]></content:encoded>
+    </item>
     <item>
       <title>Cockpit</title>
       <link>https://yorben.me/cockpit/</link>
@@ -713,21 +727,6 @@ Open Source: https://github.com/aonetimeusername/velvane
 Commit: Add Velvane to General Tools (#5721)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 시스템 도구<br/>App: Velvane<br/>Description: 라이브 배경화면, 음악과 파일을 위한 노치 아일랜드, 그리고 데스크탑에 놓는 시계·텍스트·사진.<br/>Open Source: https://github.com/aonetimeusername/velvane<br/>Commit: Add Velvane to General Tools (#5721)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016]]></content:encoded>
-    </item>
-    <item>
-      <title>Timbre</title>
-      <link>https://nazaroff.studio/timbre</link>
-      <guid isPermaLink="false">203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da:Timbre</guid>
-      <pubDate>Thu, 10 Dec 2026 06:44:37 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: Timbre
-Description: Mac에서 재생되는 모든 소리를 내장 스피커, 헤드폰, 외장 스피커별로 따로 조정하는 메뉴 막대 앱.
-Website: https://nazaroff.studio/timbre
-Open Source: https://github.com/aonetimeusername/timbre
-Commit: Add Timbre to Audio Record and Process (#5720)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Timbre<br/>Description: Mac에서 재생되는 모든 소리를 내장 스피커, 헤드폰, 외장 스피커별로 따로 조정하는 메뉴 막대 앱.<br/>Website: https://nazaroff.studio/timbre<br/>Open Source: https://github.com/aonetimeusername/timbre<br/>Commit: Add Timbre to Audio Record and Process (#5720)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/203d545c2dd5acacccdaa7b7bd56d8c9cd1d34da]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:22:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:56:09 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Nightbar</title>
+      <link>https://nightbar.app</link>
+      <guid isPermaLink="false">bc0f898339c4071962c47ec248a21e16eb2e155c:Nightbar</guid>
+      <pubDate>Mon, 14 Dec 2026 08:56:09 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Nightbar
+Description: 让菜单栏在任何壁纸上都显示为黑底白色图标，使刘海与之融为一体。
+Website: https://nightbar.app
+Commit: Add Nightbar to Menu Bar Tools (#5843)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc0f898339c4071962c47ec248a21e16eb2e155c</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Nightbar<br/>Description: 让菜单栏在任何壁纸上都显示为黑底白色图标，使刘海与之融为一体。<br/>Website: https://nightbar.app<br/>Commit: Add Nightbar to Menu Bar Tools (#5843)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc0f898339c4071962c47ec248a21e16eb2e155c]]></content:encoded>
+    </item>
     <item>
       <title>Cockpit</title>
       <link>https://yorben.me/cockpit/</link>
@@ -715,20 +729,6 @@ Open Source: https://github.com/DogukanK/baton
 Commit: Add baton to Developer Utilities (#5722)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: baton<br/>Description: 菜单栏应用和命令行工具，当前账号达到用量上限时，把 Claude Code 和 Claude Desktop 切换到你的另一个 Claude 订阅。<br/>Website: https://baton.kurnaz.dev<br/>Open Source: https://github.com/DogukanK/baton<br/>Commit: Add baton to Developer Utilities (#5722)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c]]></content:encoded>
-    </item>
-    <item>
-      <title>Velvane</title>
-      <link>https://github.com/aonetimeusername/velvane</link>
-      <guid isPermaLink="false">55505a893a810defa085cfd45bc5ecb54cadc016:Velvane</guid>
-      <pubDate>Thu, 10 Dec 2026 06:49:38 GMT</pubDate>
-      <category>其它实用工具</category>
-      <description>Category: 其它实用工具
-App: Velvane
-Description: 动态壁纸、用于音乐和文件的刘海岛，以及放在桌面上的时钟、文字和图片。
-Open Source: https://github.com/aonetimeusername/velvane
-Commit: Add Velvane to General Tools (#5721)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016</description>
-      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Velvane<br/>Description: 动态壁纸、用于音乐和文件的刘海岛，以及放在桌面上的时钟、文字和图片。<br/>Open Source: https://github.com/aonetimeusername/velvane<br/>Commit: Add Velvane to General Tools (#5721)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016]]></content:encoded>
     </item>
   </channel>
 </rss>
