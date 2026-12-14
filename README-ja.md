@@ -522,6 +522,7 @@ Awesome Mac
 * [ILLA Cloud](https://www.illacloud.com/) - ローコードの社内ツールビルダー。 [![][OSS]](https://github.com/illacloud/illa-builder)
 * [ImHex](https://imhex.werwolv.net/) - リバースエンジニアやプログラマー向けのHexエディター。 [![][OSS]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [Integrity](http://peacockmedia.software/mac/integrity/free.html) - Mac用の無料ウェブサイトリンクチェッカー。 ![][FREE]
+* [iphone-control](https://derrors.github.io/iphone-control/en/) - Xcode や脱獄なしで、USB または Wi-Fi 経由で実機の iPhone・iPad を操作できる単一バイナリの Rust デーモン・MCP サーバー・60 fps ブラウザビューア。 [![][OSS]](https://github.com/Derrors/iphone-control) ![][FREE]
 * [JET Pilot](https://jet-pilot.app/) - 複数のクラスター、ネームスペース、クラウドアカウントを横断して扱えるオープンソースのKubernetesデスクトップクライアント。 [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - JSONの整形、編集、差分、変換、検証、ログからの抽出に対応したローカル優先のJSONワークスペース。 [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - テキスト、画像、フォルダーを比較するツール。
