@@ -1156,6 +1156,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CanaryMail](https://canarymail.io/) - Secure email app for Mac and iPhone with built-in PGP Support and AI assistance. ![][FREE] [![][APP]](https://apps.apple.com/us/app/canary-mail-email-meet-ai/id1236045954?platform=mac)
 * [ElectronMail](https://github.com/vladimiry/ElectronMail) - An Electron-based unofficial desktop client for ProtonMail. [![][OSS]](https://github.com/vladimiry/ElectronMail) ![][FREE]
 * [Foxmail](https://www.foxmail.com/mac/en) - Fast email client. ![][FREE]
+* [Hyperbox](https://hyperbox.email) - Open-source email and calendar client written in Rust and Qt, with offline search and HTML mail drawn without a web view. [![][OSS]](https://github.com/daedlock/hyperbox) ![][FREE]
 * [MailTags](https://smallcubed.com/) - Use tags to organize email and schedule.
 * [Mailspring](https://getmailspring.com/) - A beautiful, fast, and fully open source mail client. [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]
 * [N1](https://www.nylas.com/) - Extensible, open-source mail app, free for developers and $7/month for Pro. ![][OSS]
