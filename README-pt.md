@@ -1145,6 +1145,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Listenjar](https://listenjar.com/) - Aplicativo de podcasts que também reproduz vídeos do YouTube, com capítulos, transcrições e temporizador de sono. [![][OSS]](https://github.com/listenjar/app) ![][FREE]
 * [LMMS](https://lmms.io) - Estação de trabalho de áudio digital de código aberto para produção musical. [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - Ferramenta multiplataforma para cortar vídeo e áudio de forma rápida e sem perda, usando ffmpeg. [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
+* [Luce Player](https://luce.d0d0d9.org/) - Player de vídeo de código aberto que reproduz Dolby Vision e HDR em MKV pelo pipeline HDR do próprio sistema, com cores iguais às do QuickTime. [![][OSS]](https://github.com/beyond009/luce-player) ![][FREE] ![][NAT]
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - Player de letras sincronizadas com efeitos de brilho palavra por palavra. [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
 * [LyricsX](https://github.com/ddddxxx/LyricsX) - Letras para iTunes, Spotify e Vox. [![][OSS]](https://github.com/ddddxxx/LyricsX) ![][FREE]
 * [Lyrimuse](https://github.com/Yudaotor/lyrimuse) - Letras sincronizadas palavra por palavra na área de trabalho para Apple Music, Spotify, QQ Music, NetEase Cloud Music, Kugou e YouTube Music / Spotify Web no navegador. [![][OSS]](https://github.com/Yudaotor/lyrimuse) ![][FREE]
