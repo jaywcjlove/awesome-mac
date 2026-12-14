@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:26:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:36:53 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sive Desktop</title>
+      <link>https://sive.antv.vision/</link>
+      <guid isPermaLink="false">5fd1797e87f136cb633d44624a7176d1408917e3:Sive Desktop</guid>
+      <pubDate>Mon, 14 Dec 2026 14:36:53 GMT</pubDate>
+      <category>開発ツール / データベース</category>
+      <description>Category: 開発ツール / データベース
+App: Sive Desktop
+Description: AntVが開発するオープンソースのAIデスクトップデータ分析ワークベンチで、複数のデータソースへの接続、自然言語クエリ、グラフによる可視化に対応（Apple Silicon対応）。
+Website: https://sive.antv.vision/
+Open Source: https://github.com/antvis/Sive
+Commit: Add Sive Desktop to database tools (#5524)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3</description>
+      <content:encoded><![CDATA[Category: 開発ツール / データベース<br/>App: Sive Desktop<br/>Description: AntVが開発するオープンソースのAIデスクトップデータ分析ワークベンチで、複数のデータソースへの接続、自然言語クエリ、グラフによる可視化に対応（Apple Silicon対応）。<br/>Website: https://sive.antv.vision/<br/>Open Source: https://github.com/antvis/Sive<br/>Commit: Add Sive Desktop to database tools (#5524)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3]]></content:encoded>
+    </item>
     <item>
       <title>ClangNotch</title>
       <link>https://github.com/Clang-error/clangnotch</link>
@@ -714,20 +729,6 @@ Open Source: https://github.com/yw0nam/YUI
 Commit: Add YUI to AI Tools (#5732)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dc06018a7337f1fb70ac18f03cc3527ca9a19a</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: YUI<br/>Description: VRMキャラクターがデスクトップ上に住み、あなたがすでに使っているAIエージェント（OpenClaw、Hermes Agent、任意のOpenAI互換モデル）の身体として、彼女自身の声で話すデスクトップアプリ。<br/>Open Source: https://github.com/yw0nam/YUI<br/>Commit: Add YUI to AI Tools (#5732)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dc06018a7337f1fb70ac18f03cc3527ca9a19a]]></content:encoded>
-    </item>
-    <item>
-      <title>Activity Switchboard</title>
-      <link>https://github.com/hugocomunica/activity-switchboard</link>
-      <guid isPermaLink="false">07e7998e38fb3d3120c979a72d78c4031dd81ef8:Activity Switchboard</guid>
-      <pubDate>Thu, 10 Dec 2026 09:55:19 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Activity Switchboard
-Description: Apple シリコン向けの軽量なメニューバー型システムモニター。CPU、メモリ、温度を表示し、使っていないアプリの終了やファン速度の手動調整ができる。
-Open Source: https://github.com/hugocomunica/activity-switchboard
-Commit: Add Activity Switchboard to Menu Bar Tools (#5729)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/07e7998e38fb3d3120c979a72d78c4031dd81ef8</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Activity Switchboard<br/>Description: Apple シリコン向けの軽量なメニューバー型システムモニター。CPU、メモリ、温度を表示し、使っていないアプリの終了やファン速度の手動調整ができる。<br/>Open Source: https://github.com/hugocomunica/activity-switchboard<br/>Commit: Add Activity Switchboard to Menu Bar Tools (#5729)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/07e7998e38fb3d3120c979a72d78c4031dd81ef8]]></content:encoded>
     </item>
   </channel>
 </rss>
