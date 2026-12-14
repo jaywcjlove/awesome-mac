@@ -424,6 +424,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Eclipse](https://www.eclipse.org) - IDE de código aberto popular para Java, com suporte a plugins para muitas linguagens. ![][OSS] ![][FREE]
 * [Espresso](https://espressoapp.com/) - O editor web para Mac voltou. Para quem cria sites encantadores, inovadores e rápidos.
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - IDE nativa para agentes de programação com IA, dando a cada agente um clone isolado do seu repositório, além de um índice compartilhado de símbolos e grafo de chamadas, com revisão de diferenças antes do merge. [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
+* [Glazecode](https://alexoftheforest.github.io/glazecode/) - Editor de código com IA gratuito e de código aberto baseado no VSCodium, com agente, pré-visualização ao vivo e autocompletar usando modelos locais ou sua própria chave de API. [![][OSS]](https://github.com/AlexOfTheForest/glazecode) ![][FREE]
 * [BeagleEditor](https://github.com/beaglesoftware/editor) - Um editor "beagleful" com recursos como realce de sintaxe, plugins e... - um pouco feio, mas funciona
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox/) - Gerencie as ferramentas JetBrains instaladas, baixe novas e abra projetos recentes. ![][FREE]
   * [AppCode](https://www.jetbrains.com/objc/) - IDE inteligente para desenvolvimento iOS/macOS
