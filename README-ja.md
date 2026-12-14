@@ -1657,6 +1657,7 @@ Awesome Mac
 * [ClangNotch](https://github.com/Clang-error/clangnotch) - Claude Code、Codex、Gemini のセッション状態と使用量制限をノッチに表示し、権限承認・質問への回答・PreToolUse セキュリティチェックや iPhone からのリモート承認にも対応するオープンソースツール。 [![][OSS]](https://github.com/Clang-error/clangnotch) ![][FREE] ![][NAT]
 * [Claude Accounts](https://github.com/jomonkj/claude-accounts) - Claude デスクトップアプリのアカウントをワンクリックで切り替えるツール。セッションは失われません。 [![][OSS]](https://github.com/jomonkj/claude-accounts) ![][FREE] ![][NAT]
 * [ClickSound](https://github.com/bananapie228/click-sound) - タイピングに合わせて本物のメカニカルキーボードのスイッチ音を再生します。アプリごとのミュートと通話中の自動ミュートに対応。 [![][OSS]](https://github.com/bananapie228/click-sound) ![][FREE] ![][NAT]
+* [Clocklet](https://kolee.kr/apps/clocklet?ref=awesome-mac) - フリップ、ネオン、LED、ドットマトリクスなど 9 種類の文字盤と 12 色のテーマを選べ、次のカレンダー予定を進行バー付きで表示することもできるメニューバー時計。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6777704155?platform=mac) ![][NAT]
 * [CodexIsland](https://github.com/ericjypark/codex-island) - MacBook のノッチを Dynamic Island 風の Live Activity に変え、Claude Code と Codex CLI のレート制限と利用額をローカルだけで表示します。テレメトリは一切なし。 [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
 * [Convrt](https://github.com/atuuuuuuu/Convrt) - ファイルをドラッグ中に Shift を押すと、そのファイルに合う形式とツールだけを並べたホイールが開く、オフライン動作のメニューバー用ファイル変換ツール（コマンドライン版付き）。 [![][OSS]](https://github.com/atuuuuuuu/Convrt) ![][FREE] ![][NAT]
 * [Konverter](https://github.com/davidpraznik/Konverter) - ドラッグしたファイルをホイールにドロップして操作する、メニューバーのファイル変換・画像圧縮ツール。 [![][OSS]](https://github.com/davidpraznik/Konverter) ![][FREE] ![][NAT]
