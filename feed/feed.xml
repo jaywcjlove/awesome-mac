@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:53:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Defi</title>
+      <link>https://getdefi.app/</link>
+      <guid isPermaLink="false">be4480ae67537ce0a8c0f37a63561e9bf65c23ab:Defi</guid>
+      <pubDate>Mon, 14 Dec 2026 05:53:22 GMT</pubDate>
+      <category>Utilities / Window Management</category>
+      <description>Category: Utilities / Window Management
+App: Defi
+Description: Fast, native scrollable-tiling window manager inspired by Niri.
+Website: https://getdefi.app/
+Open Source: https://github.com/qeude/Defi
+Commit: Add Defi to Window Management (#5831)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab</description>
+      <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: Defi<br/>Description: Fast, native scrollable-tiling window manager inspired by Niri.<br/>Website: https://getdefi.app/<br/>Open Source: https://github.com/qeude/Defi<br/>Commit: Add Defi to Window Management (#5831)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab]]></content:encoded>
+    </item>
     <item>
       <title>Docklane</title>
       <link>https://github.com/mertdurukan/docklane</link>
@@ -715,21 +730,6 @@ Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop
 Commit: Add Kaeso for Mac to AI Tools (#5637)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: Kaeso<br/>Description: Native console for switching between self-hosted Kaeso AI gateways and inspecting their usage and request logs.<br/>Website: https://kaeso.app/mac<br/>Open Source: https://github.com/logicplanes/kaeso/tree/dev/apps/desktop<br/>Commit: Add Kaeso for Mac to AI Tools (#5637)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/14be9d0e6e8862e045dd00eeb5c0827c73efeae5]]></content:encoded>
-    </item>
-    <item>
-      <title>Miolo</title>
-      <link>https://miolo.migsilva.dev</link>
-      <guid isPermaLink="false">d516110e0d53ed3946b0f08ec92f0c0334d44264:Miolo</guid>
-      <pubDate>Wed, 09 Dec 2026 06:14:11 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Miolo
-Description: Open-source app for personal AI agents that each look after one part of your work, ask before they act, and share what they learn in one memory.
-Website: https://miolo.migsilva.dev
-Open Source: https://github.com/migsilva89/miolo
-Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Miolo<br/>Description: Open-source app for personal AI agents that each look after one part of your work, ask before they act, and share what they learn in one memory.<br/>Website: https://miolo.migsilva.dev<br/>Open Source: https://github.com/migsilva89/miolo<br/>Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264]]></content:encoded>
     </item>
   </channel>
 </rss>

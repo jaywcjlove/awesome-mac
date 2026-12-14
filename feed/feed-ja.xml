@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:53:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Defi</title>
+      <link>https://getdefi.app/</link>
+      <guid isPermaLink="false">be4480ae67537ce0a8c0f37a63561e9bf65c23ab:Defi</guid>
+      <pubDate>Mon, 14 Dec 2026 05:53:22 GMT</pubDate>
+      <category>ユーティリティ / ウィンドウ管理</category>
+      <description>Category: ユーティリティ / ウィンドウ管理
+App: Defi
+Description: Niri に着想を得た高速でネイティブなスクロール型タイリングウィンドウマネージャー。
+Website: https://getdefi.app/
+Open Source: https://github.com/qeude/Defi
+Commit: Add Defi to Window Management (#5831)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: Defi<br/>Description: Niri に着想を得た高速でネイティブなスクロール型タイリングウィンドウマネージャー。<br/>Website: https://getdefi.app/<br/>Open Source: https://github.com/qeude/Defi<br/>Commit: Add Defi to Window Management (#5831)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab]]></content:encoded>
+    </item>
     <item>
       <title>Docklane</title>
       <link>https://github.com/mertdurukan/docklane</link>
@@ -716,21 +731,6 @@ Website: https://deckclip.app/
 Commit: Add Deck to Clipboard Tools (#5681)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8</description>
       <content:encoded><![CDATA[Category: ユーティリティ / クリップボードツール<br/>App: Deck<br/>Description: ローカル履歴の検索、画像内の文字認識（OCR）、複数の項目を順番に貼り付けるキューを備えたクリップボードマネージャー。<br/>Website: https://deckclip.app/<br/>Commit: Add Deck to Clipboard Tools (#5681)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5e2fddd0ee0750292b49adaba31c3647c767a5f8]]></content:encoded>
-    </item>
-    <item>
-      <title>Mirrorcord</title>
-      <link>https://az-13.github.io/mirrorcord/</link>
-      <guid isPermaLink="false">ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27:Mirrorcord</guid>
-      <pubDate>Wed, 09 Dec 2026 04:38:53 GMT</pubDate>
-      <category>ユーティリティ / 一般ツール</category>
-      <description>Category: ユーティリティ / 一般ツール
-App: Mirrorcord
-Description: iPhone ミラーリングが使えない Mac で、USB 接続した iPhone をウィンドウに表示して操作できるオープンソースアプリ。
-Website: https://az-13.github.io/mirrorcord/
-Open Source: https://github.com/az-13/mirrorcord
-Commit: Add Mirrorcord to General Tools (#5678)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Mirrorcord<br/>Description: iPhone ミラーリングが使えない Mac で、USB 接続した iPhone をウィンドウに表示して操作できるオープンソースアプリ。<br/>Website: https://az-13.github.io/mirrorcord/<br/>Open Source: https://github.com/az-13/mirrorcord<br/>Commit: Add Mirrorcord to General Tools (#5678)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ad94e8f78fe5e6e0aa2fd0f67e602d7bc4515a27]]></content:encoded>
     </item>
   </channel>
 </rss>
