@@ -1976,6 +1976,7 @@ Awesome Mac
 
 * [AdBlock One](https://cleanerone.trendmicro.com/ad-block-one-for-mac/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 适用于MacOS/iOS的免费广告拦截器 停止在Safari中看到烦人的广告。更快地打开网站。更安全地浏览网页。![][FREE] [![][APP]](https://apps.apple.com/cn/app/apple-store/id1491889901?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [Adrafinil](https://kagerou.glass/adrafinil/) - 仅在 AI 智能体仍在工作时保持 Mac 唤醒，任务结束后恢复正常睡眠。 [![][OSS]](https://github.com/kageroumado/adrafinil) ![][FREE]
+* [AdSkip](https://adskip.wherethingsbegin.com/) - 极简的 Safari 扩展，将每个 YouTube 视频以嵌入方式播放，从而跳过广告。 [![][APP]](https://apps.apple.com/app/apple-store/id6782190165?pt=123501309&ct=awesome-mac&mt=8&platform=mac) ![][NAT]
 * [AlDente](https://apphousekitchen.com/) - 充电保护软件，延长 MacBook 电池寿命。 [![][OSS]](https://github.com/davidwernhart/AlDente)
 * [AltStore](https://altstore.io/) - 非越狱 iOS 设备的替代应用商店。[![][OSS]](https://altstore.io/#Downloads) ![][FREE]
 * [Aman Check](https://github.com/MidZai/aman_check) - 为二手 Mac 生成带日期、如实的状况报告：锁定状态、电池、SSD 及引导式硬件测试。 [![][OSS]](https://github.com/MidZai/aman_check) ![][FREE] ![][NAT]

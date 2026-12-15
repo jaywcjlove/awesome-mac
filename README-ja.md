@@ -2185,6 +2185,7 @@ Awesome Mac
 ### システム関連ツール
 
 * [Adrafinil](https://kagerou.glass/adrafinil/) - AI エージェントが作業している間だけ Mac をスリープさせず、終わったら通常どおりスリープさせます。 [![][OSS]](https://github.com/kageroumado/adrafinil) ![][FREE]
+* [AdSkip](https://adskip.wherethingsbegin.com/) - すべての YouTube 動画を埋め込みとして再生し、広告をスキップするミニマルな Safari 拡張機能。 [![][APP]](https://apps.apple.com/app/apple-store/id6782190165?pt=123501309&ct=awesome-mac&mt=8&platform=mac) ![][NAT]
 * [AlDente](https://apphousekitchen.com/) - MacBook用バッテリー充電制限ツール。 [![][OSS]](https://github.com/davidwernhart/AlDente)
 * [Aman Check](https://github.com/MidZai/aman_check) - 中古 Mac の日付入りで正直な状態レポートを作成：ロック、バッテリー、SSD、ガイド付きハードウェアテスト。 [![][OSS]](https://github.com/MidZai/aman_check) ![][FREE] ![][NAT]
 * [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704?platform=mac) - Macのスリープを防止。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/amphetamine/id937984704?platform=mac)
