@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:10:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:33:45 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CleanMac</title>
+      <link>https://github.com/kadirmertabatay/clean-mac</link>
+      <guid isPermaLink="false">79a777b510a1b8c1dca801932f0db0323a7c0d1d:CleanMac</guid>
+      <pubDate>Tue, 15 Dec 2026 12:33:45 GMT</pubDate>
+      <category>其它实用工具 / 清理卸载</category>
+      <description>Category: 其它实用工具 / 清理卸载
+App: CleanMac
+Description: 开源原生存储助手：查找大文件、重复文件、垃圾文件和开发者缓存，可按应用设置保护，安全清理。
+Open Source: https://github.com/kadirmertabatay/clean-mac
+Commit: Add CleanMac to Cleanup and Uninstall (#4398)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79a777b510a1b8c1dca801932f0db0323a7c0d1d</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 清理卸载<br/>App: CleanMac<br/>Description: 开源原生存储助手：查找大文件、重复文件、垃圾文件和开发者缓存，可按应用设置保护，安全清理。<br/>Open Source: https://github.com/kadirmertabatay/clean-mac<br/>Commit: Add CleanMac to Cleanup and Uninstall (#4398)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79a777b510a1b8c1dca801932f0db0323a7c0d1d]]></content:encoded>
+    </item>
     <item>
       <title>Specly</title>
       <link>https://mac.knowns.dev/specly</link>
@@ -720,21 +734,6 @@ Open Source: https://github.com/FMDigitech/WireTunnels
 Commit: Add WireTunnels to Proxy and VPN Tools (#5591)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f6e2cbd6fdf764409a85e63ebe64c7080be0a74</description>
       <content:encoded><![CDATA[Category: 科学上网<br/>App: WireTunnels<br/>Description: 开源 WireGuard 客户端，支持终止开关（Kill Switch）、多跳、网络配置文件，并可选自托管服务器。<br/>Website: https://fmdigitech.com/en/wiretunnels<br/>Open Source: https://github.com/FMDigitech/WireTunnels<br/>Commit: Add WireTunnels to Proxy and VPN Tools (#5591)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f6e2cbd6fdf764409a85e63ebe64c7080be0a74]]></content:encoded>
-    </item>
-    <item>
-      <title>Nightingale</title>
-      <link>https://nightingale.cafe</link>
-      <guid isPermaLink="false">d6aad368d46dfc41c526bf7d7c4a4b08f0be3def:Nightingale</guid>
-      <pubDate>Sat, 12 Dec 2026 04:59:06 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: Nightingale
-Description: 开源卡拉OK播放器，能从本地音乐库分离人声并同步歌词，还能为演唱打分。
-Website: https://nightingale.cafe
-Open Source: https://github.com/rzru/nightingale
-Commit: Add Nightingale to Audio and Video Tools (#5810)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d6aad368d46dfc41c526bf7d7c4a4b08f0be3def</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Nightingale<br/>Description: 开源卡拉OK播放器，能从本地音乐库分离人声并同步歌词，还能为演唱打分。<br/>Website: https://nightingale.cafe<br/>Open Source: https://github.com/rzru/nightingale<br/>Commit: Add Nightingale to Audio and Video Tools (#5810)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d6aad368d46dfc41c526bf7d7c4a4b08f0be3def]]></content:encoded>
     </item>
   </channel>
 </rss>
