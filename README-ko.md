@@ -1152,7 +1152,7 @@ Awesome Mac
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - 윈도우 HTS처럼 국내·미국 주식을 보는 조회 전용 도구. 10단계 호가, 4차트 배치, 관심종목, 작업공간 저장을 지원하며 실시간 시세는 본인 키움 REST API 키로 받음. ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 6개 시장의 주식, 지수, 암호화폐, 외환을 위한 차트 앱. 92개 지표, 스크리너, 알림, 매매 일지를 제공하며 계정이 필요 없고 데이터는 Mac에만 저장됨. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
-* [PositionBar](https://positionbar.com) - 증권사, 암호화폐 거래소, 예측 시장, 19개 체인 Web3 지갑 등 16개 플랫폼을 지원하는 읽기 전용 네이티브 메뉴 바 포트폴리오 추적 도구로, 자격 증명은 로컬 Apple 키체인에 저장됨. ![][FREE] ![][NAT]
+* [PositionBar](https://positionbar.com) - 암호화폐 거래소, 증권사, 예측 시장, 온체인 지갑의 총자산·포지션·손익을 한눈에 확인하는 네이티브 macOS 메뉴 막대 포트폴리오 트래커. ![][FREE] ![][NAT]
 * [Posnic](https://www.posnic.com/) - 소매점과 레스토랑을 위한 오프라인 우선 오픈 소스 POS 및 청구 소프트웨어. [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 미국·홍콩·중국 주식, 암호화폐, 지수, ETF 및 포트폴리오 손익을 보여주는 네이티브 메뉴 막대 시세 도구. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
 * [SubManager](https://submanager.app/) - 갱신 알림을 제공하는 구독 관리 도구. [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)
