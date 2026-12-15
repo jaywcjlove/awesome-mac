@@ -2044,7 +2044,7 @@ Awesome Mac
 * [TimeScribe](https://timescribe.app/) - シンプルで無料の作業時間記録。 [![][OSS] ![][FREE]](https://github.com/WINBIGFOX/TimeScribe)
 * [Timing](https://timingapp.com/) - 自動で時間を記録し、作業分析や工数管理を支援するツール。
 * [Textream](https://textream.fka.dev) - リアルタイムの単語追跡と音声起動スクロールを備えた無料テレプロンプター。 [![][OSS]](https://github.com/f/textream) ![][FREE]
-* [TotalFocus](https://github.com/Reinaldoking147/TotalFocus-Releases) - アクティブウィンドウ以外をすべて暗くぼかし、比例するウィンドウボーダーと内蔵ポモドーロタイマーを備える。
+* [TotalFocus](https://github.com/Reinaldoking147/TotalFocus-Releases) - アクティブウィンドウの外側を好みに合わせてぼかし、色合い・減光・粒子・グレースケール、比例するウィンドウボーダー、内蔵ポモドーロタイマーを備える。
 * [Trace](https://trace.techulus.xyz) - Spotlightの代替となるオープンソースのショートカットツールキット。 [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - アプリ、ウィンドウ、ファイル、Web ページを自動で記録する時間トラッカー。データはすべて Mac 内に保存。 [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [Trello](https://trello.com) - プロジェクトをカンバンボードで整理するコラボレーションツール。 ![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
