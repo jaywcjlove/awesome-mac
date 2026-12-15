@@ -990,6 +990,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [AppIconBuilder](https://apps.apple.com/app/shotbuilder/id1294179975?platform=mac) - Export icons for multi-platform[![][APP]](https://apps.apple.com/app/shotbuilder/id1294179975?platform=mac)
 * [uPic](https://github.com/gee1k/uPic) - macOS native app, powerful terse image hosting client. [![][OSS] ![][FREE]](https://github.com/gee1k/uPic)
 * [Vaquero](https://github.com/BitWise-0x/Vaquero) - Learns a face from a few photos, then finds every photo and video of that person in your folders, fully offline. [![][OSS]](https://github.com/BitWise-0x/Vaquero) ![][FREE]
+* [WebP Converter.](https://d1v1b.com/en/products/webp-converter) - Batch-convert PNG, JPG, HEIC and GIF images to WebP, and WebP back to PNG. Fully local and offline; no account needed. [![][APP]](https://apps.apple.com/app/id1522368690)
 * [Zipic](https://zipic.app/) - Batch image compression tool with presets and automation.
 
 ## AI Tools
