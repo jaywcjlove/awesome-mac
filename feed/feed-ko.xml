@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:02:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:09:18 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>PurrCore</title>
+      <link>https://github.com/aliaksandryasiukatsis/purrcore</link>
+      <guid isPermaLink="false">c5ad6fb1b83d033a3b48241e24b9fcad2a566201:PurrCore</guid>
+      <pubDate>Tue, 15 Dec 2026 06:09:18 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: PurrCore
+Description: CPU 부하에 따라 내 반려동물이 달리는 속도가 달라지고 GPU, 메모리, 스왑 사용량도 확인할 수 있는 가벼운 메뉴 막대 모니터.
+Open Source: https://github.com/aliaksandryasiukatsis/purrcore
+Commit: Add PurrCore to Menu Bar Tools (#5018)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5ad6fb1b83d033a3b48241e24b9fcad2a566201</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: PurrCore<br/>Description: CPU 부하에 따라 내 반려동물이 달리는 속도가 달라지고 GPU, 메모리, 스왑 사용량도 확인할 수 있는 가벼운 메뉴 막대 모니터.<br/>Open Source: https://github.com/aliaksandryasiukatsis/purrcore<br/>Commit: Add PurrCore to Menu Bar Tools (#5018)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5ad6fb1b83d033a3b48241e24b9fcad2a566201]]></content:encoded>
+    </item>
     <item>
       <title>CoreWidgets</title>
       <link>https://ckesid.gr/corewidgets/</link>
@@ -717,20 +731,6 @@ Open Source: https://github.com/pzzaworks/pzza-code
 Commit: Add PzzaCode to Terminal Apps (#5764)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef</description>
       <content:encoded><![CDATA[Category: 개발 도구 / 터미널 앱<br/>App: PzzaCode<br/>Description: 셸과 코딩 에이전트 CLI를 tmux 기반 타일에서 실행하고 git worktree 작업, diff 리뷰, SSH 원격 기기를 지원하는 오픈소스 그리드 터미널 관리자.<br/>Website: https://code.pzza.works<br/>Open Source: https://github.com/pzzaworks/pzza-code<br/>Commit: Add PzzaCode to Terminal Apps (#5764)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef]]></content:encoded>
-    </item>
-    <item>
-      <title>MSnip</title>
-      <link>https://msnip.online/?lang=en</link>
-      <guid isPermaLink="false">7aa30941927da15493749b943b7fbf03994c5c42:MSnip</guid>
-      <pubDate>Fri, 11 Dec 2026 03:18:31 GMT</pubDate>
-      <category>디자인 및 제품 / 스크린샷 도구</category>
-      <description>Category: 디자인 및 제품 / 스크린샷 도구
-App: MSnip
-Description: 스크린샷, 주석, 핀 고정, 양방향 스크롤 캡처, MP4/GIF 녹화, 오프라인 OCR, 인플레이스 및 선택 번역을 담은 약 3 MB의 네이티브 Swift 메뉴 막대 도구.
-Website: https://msnip.online/?lang=en
-Commit: Add MSnip to Screenshot Tools (#5761)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42</description>
-      <content:encoded><![CDATA[Category: 디자인 및 제품 / 스크린샷 도구<br/>App: MSnip<br/>Description: 스크린샷, 주석, 핀 고정, 양방향 스크롤 캡처, MP4/GIF 녹화, 오프라인 OCR, 인플레이스 및 선택 번역을 담은 약 3 MB의 네이티브 Swift 메뉴 막대 도구.<br/>Website: https://msnip.online/?lang=en<br/>Commit: Add MSnip to Screenshot Tools (#5761)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42]]></content:encoded>
     </item>
   </channel>
 </rss>

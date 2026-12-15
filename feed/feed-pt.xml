@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:02:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:09:18 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>PurrCore</title>
+      <link>https://github.com/aliaksandryasiukatsis/purrcore</link>
+      <guid isPermaLink="false">c5ad6fb1b83d033a3b48241e24b9fcad2a566201:PurrCore</guid>
+      <pubDate>Tue, 15 Dec 2026 06:09:18 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: PurrCore
+Description: Monitor leve que mostra seu pet correndo na barra de menus no ritmo da CPU e exibe o uso de GPU, memória e swap.
+Open Source: https://github.com/aliaksandryasiukatsis/purrcore
+Commit: Add PurrCore to Menu Bar Tools (#5018)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5ad6fb1b83d033a3b48241e24b9fcad2a566201</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: PurrCore<br/>Description: Monitor leve que mostra seu pet correndo na barra de menus no ritmo da CPU e exibe o uso de GPU, memória e swap.<br/>Open Source: https://github.com/aliaksandryasiukatsis/purrcore<br/>Commit: Add PurrCore to Menu Bar Tools (#5018)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5ad6fb1b83d033a3b48241e24b9fcad2a566201]]></content:encoded>
+    </item>
     <item>
       <title>CoreWidgets</title>
       <link>https://ckesid.gr/corewidgets/</link>
@@ -718,21 +732,6 @@ Open Source: https://github.com/rgdevment/Tisty
 Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac</description>
       <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Anotações<br/>App: Tisty<br/>Description: Espaço de trabalho local-first e de código aberto para notas, documentos e tarefas em Markdown puro, com sincronização criptografada opcional e servidor MCP local.<br/>Website: https://www.tisty.app/<br/>Open Source: https://github.com/rgdevment/Tisty<br/>Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac]]></content:encoded>
-    </item>
-    <item>
-      <title>Veil</title>
-      <link>https://yorben.me/veil/</link>
-      <guid isPermaLink="false">ecb8a79bfc15eaa170d399a73eef1513b08168a8:Veil</guid>
-      <pubDate>Tue, 08 Dec 2026 05:52:44 GMT</pubDate>
-      <category>Utilitários / Produtividade</category>
-      <description>Category: Utilitários / Produtividade
-App: Veil
-Description: Ferramenta de foco que congela a tela inteira, exceto os um ou dois apps em que você está trabalhando.
-Website: https://yorben.me/veil/
-Open Source: https://github.com/Yvsleyen00941/Veil
-Commit: Add Veil to the Portuguese README (#5619)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ecb8a79bfc15eaa170d399a73eef1513b08168a8</description>
-      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: Veil<br/>Description: Ferramenta de foco que congela a tela inteira, exceto os um ou dois apps em que você está trabalhando.<br/>Website: https://yorben.me/veil/<br/>Open Source: https://github.com/Yvsleyen00941/Veil<br/>Commit: Add Veil to the Portuguese README (#5619)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ecb8a79bfc15eaa170d399a73eef1513b08168a8]]></content:encoded>
     </item>
   </channel>
 </rss>
