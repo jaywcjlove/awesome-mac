@@ -499,6 +499,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [miaoyan.app](https://miaoyan.app/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6759252269)
   * Releases: [Releases](https://github.com/tw93/MiaoYan/releases)
+* **Momo** - Native Markdown editor and reader for the folders AI coding agents work in, with inline comments handed to Claude Code and Codex over local MCP. Paid after a 7-day trial.
+  * Website: [momowrite.com](https://momowrite.com)
+  * Download: [Download](https://github.com/zhangtuansia/momo-releases/releases)
 * **Sublime Text 4** - A sophisticated text editor for code, markup and prose.
   * Website: [sublimetext.com](https://www.sublimetext.com/)
   * Download: [Download](https://www.sublimetext.com/download)
