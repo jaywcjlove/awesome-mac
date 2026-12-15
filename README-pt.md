@@ -2071,6 +2071,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - Mantém o notebook acordado com suporte a tampa fechada, temporizador de desligamento automático e corte por nível mínimo de bateria. [![][OSS]](https://github.com/Aboudjem/Sleepless)
 * [Sleepr](https://sleepr.app/) - O Sleepr traz de volta o temporizador de suspensão no macOS. [![][APP]](https://apps.apple.com/us/app/sleepr-app/id6465683427?platform=mac)
 * [Sloth](https://sveinbjorn.org/sloth/) - Mostra todos os arquivos abertos, diretórios, sockets, pipes e dispositivos em uso por todos os processos em execução. [![][OSS]](https://github.com/sveinbjornt/Sloth/) ![][FREE]
+* [Stay Awake Timer](https://github.com/sailjkeee/stay-awake-timer) - Evite que o Mac entre em repouso por um período definido e acompanhe a contagem regressiva na barra de menus. [![][OSS]](https://github.com/sailjkeee/stay-awake-timer) ![][FREE] ![][NAT]
 * [SteerMouse](https://plentycom.jp/en/steermouse/) - Personalize os botões do mouse, o comportamento da roda e a velocidade do cursor.
 * [SwiftQuit](https://github.com/onebadidea/swiftquit/) - Ativa o encerramento automático de apps do macOS ao fechar suas janelas. [![][OSS]](https://github.com/onebadidea/swiftquit) ![][FREE]
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - Gerenciador de dispositivos MTP de código aberto para navegar e transferir arquivos entre Mac e dispositivos Android. [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]
