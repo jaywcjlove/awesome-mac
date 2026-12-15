@@ -2012,6 +2012,7 @@ Awesome Mac
 * [Latest](https://github.com/mangerlahn/Latest) - 一个小型实用程序应用程序，可确保您了解所使用应用程序的所有最新更新。 [![][OSS]](https://github.com/mangerlahn/Latest) ![][FREE]
 * [LD Manager](https://codonic.dev/apps/ldmanager) - 开源 launchd 管理工具，列出所有 LaunchAgent 和 LaunchDaemon，说明任务为何没有运行，并以差异对比和备份无损编辑 plist。 [![][OSS]](https://github.com/roeehrl/ldmanager) ![][FREE] ![][NAT]
 * [Lockpaw](https://getlockpaw.com) - 在 AI 编程智能体运行时遮住屏幕并保持 Mac 唤醒，智能体需要你时屏幕会发光提醒。 [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]
+* [Mac Deck Studio](https://affinity-ops.github.io/mac-deck-studio/) - 将 iPad、iPhone、任意浏览器或 Android 平板变为本地 macOS Stream Deck 控制台，内置 24 款自动切换插件包（Adobe、Final Cut、DaVinci、Logic、OBS v5、Home Assistant）、CoreMIDI 推子、Elgato/WLED/Hue 灯光滑块与 MCP 服务器。 [![][OSS]](https://github.com/affinity-ops/mac-deck-studio) ![][FREE]
 * [Mac Monitor](https://github.com/Ahmadjondev/MacMonitor) - 轻量级菜单栏系统监视器，显示内存、CPU、网络和磁盘，专注于内存压力。 [![][OSS]](https://github.com/Ahmadjondev/MacMonitor) ![][FREE] ![][NAT]
 * [MacFanPro](https://github.com/macfanpro/macfanpro) - 适用于 Apple Silicon Mac 的风扇控制工具，提供菜单栏应用、按温度调节的模式和命令行工具。 [![][OSS]](https://github.com/macfanpro/macfanpro) ![][FREE] ![][NAT]
 * [MaCursor](https://github.com/writronic/MaCursor) - macOS自定义光标主题工具。 [![][OSS]](https://github.com/writronic/MaCursor) ![][FREE]
