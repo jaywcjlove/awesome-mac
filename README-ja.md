@@ -1405,7 +1405,7 @@ Awesome Mac
 * [Lowspeak](https://github.com/sventmueller/lowspeak) - Rustで書かれたネイティブで超高速なAI音声入力ツール。fnを押しながら話すとどのアプリにも35言語で入力でき、自分のGroqキーで無料のオンライン変換、またはWhisperとParakeetによるオフライン動作に対応。 [![][OSS]](https://github.com/sventmueller/lowspeak) ![][FREE]
 * [OpenDictation](https://github.com/kdcokenny/OpenDictation) - ローカルとクラウドの音声テキスト変換に対応したオープンソースのディクテーションツール。 [![][OSS]](https://github.com/kdcokenny/OpenDictation) ![][FREE]
 * [OpenQuack](https://github.com/larryxiao/openquack) - プライバシー重視の音声ディクテーションツールで、ホットキーで話すとWhisperKitがローカルで文字起こしし、カーソル位置に入力します。 [![][OSS]](https://github.com/larryxiao/openquack) ![][FREE]
-* [OpenTypeless](https://github.com/tover0314-w/opentypeless) - 整形済みテキストを任意のアプリに入力できるオープンソースのAI音声入力ツール。 [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
+* [OpenTypeless](https://www.opentypeless.com/en) - 音声認識サービスを選択でき、必要に応じて文章を整えられるオープンソースのデスクトップ音声入力ツール。 [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
 * [Ottex](https://ottex.ai) - 使用中のアプリやサイトに合わせて整形するAIディクテーションツール。
 * [ParrotFlow](https://parrotflow.io/) - 独自のルール・スクリプト・語彙でプログラムできるローカル音声入力アプリ。 [![][OSS]](https://github.com/znat/parrotflow) ![][FREE]
 * [Plainsay](https://plainsay.app/) - WhisperまたはParakeetで端末内で文字起こしし、カーソル位置に貼り付けるオープンソースのプッシュ・トゥ・トーク型ディクテーションアプリ。 [![][OSS]](https://github.com/conrader/plainsay) ![][FREE]
