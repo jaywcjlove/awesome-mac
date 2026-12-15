@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:10:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:33:45 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CleanMac</title>
+      <link>https://github.com/kadirmertabatay/clean-mac</link>
+      <guid isPermaLink="false">79a777b510a1b8c1dca801932f0db0323a7c0d1d:CleanMac</guid>
+      <pubDate>Tue, 15 Dec 2026 12:33:45 GMT</pubDate>
+      <category>ユーティリティ / クリーンアップとアンインストール</category>
+      <description>Category: ユーティリティ / クリーンアップとアンインストール
+App: CleanMac
+Description: 大きなファイル、重複ファイル、不要ファイル、開発者キャッシュを見つけ、アプリごとの保護設定で安全にクリーンアップするオープンソースのネイティブストレージアシスタント。
+Open Source: https://github.com/kadirmertabatay/clean-mac
+Commit: Add CleanMac to Cleanup and Uninstall (#4398)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79a777b510a1b8c1dca801932f0db0323a7c0d1d</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: CleanMac<br/>Description: 大きなファイル、重複ファイル、不要ファイル、開発者キャッシュを見つけ、アプリごとの保護設定で安全にクリーンアップするオープンソースのネイティブストレージアシスタント。<br/>Open Source: https://github.com/kadirmertabatay/clean-mac<br/>Commit: Add CleanMac to Cleanup and Uninstall (#4398)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79a777b510a1b8c1dca801932f0db0323a7c0d1d]]></content:encoded>
+    </item>
     <item>
       <title>Specly</title>
       <link>https://mac.knowns.dev/specly</link>
@@ -718,20 +732,6 @@ Open Source: https://github.com/nks-hub/textida
 Commit: Add Textida to Text Editors (#5789)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/039f2ee36f90cabd8b73c5ca7898b2712ce2d232</description>
       <content:encoded><![CDATA[Category: 読み書きツール / テキストエディタ<br/>App: Textida<br/>Description: 16進数、Markdown、構造化データの表示に対応した大容量ファイル向けテキストエディタ。<br/>Open Source: https://github.com/nks-hub/textida<br/>Commit: Add Textida to Text Editors (#5789)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/039f2ee36f90cabd8b73c5ca7898b2712ce2d232]]></content:encoded>
-    </item>
-    <item>
-      <title>NKS WebDev Console</title>
-      <link>https://github.com/nks-hub/webdev-console</link>
-      <guid isPermaLink="false">4338bbb7cba17cc76d8184f8b817ce3e51219fad:NKS WebDev Console</guid>
-      <pubDate>Fri, 11 Dec 2026 13:54:36 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: NKS WebDev Console
-Description: Apache、サイトごとのPHPバージョン、データベース、ローカルHTTPSを備えたローカルWeb開発環境。
-Open Source: https://github.com/nks-hub/webdev-console
-Commit: Add NKS WebDev Console to Developer Utilities (#5788)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4338bbb7cba17cc76d8184f8b817ce3e51219fad</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: NKS WebDev Console<br/>Description: Apache、サイトごとのPHPバージョン、データベース、ローカルHTTPSを備えたローカルWeb開発環境。<br/>Open Source: https://github.com/nks-hub/webdev-console<br/>Commit: Add NKS WebDev Console to Developer Utilities (#5788)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4338bbb7cba17cc76d8184f8b817ce3e51219fad]]></content:encoded>
     </item>
   </channel>
 </rss>
