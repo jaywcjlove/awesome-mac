@@ -822,6 +822,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MakeHuman](https://www.makehumancommunity.org) - Powerful and free 3D human modeler. ![][FREE]
 * [Monodraw](https://monodraw.helftone.com) - Powerful ASCII art editor designed for the Mac. [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - Nik Collection by DxO.
+* [openSolid](https://github.com/winterlzd/openSolid) - Parametric CAD prototype for modeling parts from sketches and generating engineering drawings.
 * [Paintbrush](https://paintbrush.sourceforge.net/) - Bitmap image editor. [![][OSS]](https://sourceforge.net/projects/paintbrush/files/) ![][FREE]
 * [Pencil2D](https://www.pencil2d.org) - A easy, intuitive tool to make 2D hand-drawn animations. [![][OSS]](https://github.com/pencil2d/pencil) ![][FREE]
 * [Pixelmator](https://www.pixelmator.com/mac/) - Full-featured image editor for Mac.
