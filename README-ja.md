@@ -545,6 +545,7 @@ Awesome Mac
 * [ProcessSpy](https://process-spy.app/) - クリーンで強力なプロセスモニター。
 * [Project Purge](https://github.com/Davin-X/project-purge) - ビルドフォルダ、パッケージキャッシュ、Xcodeのデータを検出し、選択した項目をゴミ箱に移動するオープンソースのアプリとCLI。 [![][OSS]](https://github.com/Davin-X/project-purge) ![][FREE]
 * [PushMate](https://pushmate.app) - macOSでのプッシュ通知に関する一般的な問題を解決するツール。
+* [QUARE](https://getquare.com) - iPhoneやシミュレータ上のiOSアプリでUIの不具合に注釈を付け、Claude CodeやCodexに送り、デバイスにインストールされた修正をレビューできます。 ![][NAT]
 * [Qubit](https://usequbit.app) - オープンソースのネイティブ Kubernetes・SSH アプリ。すべてのクラスターリソースの閲覧、ログのストリーミング、コンテナへの exec、SSH ホスト・鍵・SFTP・ポートフォワーディングの管理に対応。 [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - レスポンシブWeb開発を高速化するWeb開発者必携のDevTool。 [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
 * [Runner](https://github.com/yicheng47/runner) - Claude Code、Codex、Copilot CLI、pi などの CLI コーディングエージェントがクルーとして一つのタスクに協力して取り組み、それぞれが本物のターミナルで動作するオープンソースのワークスペース。 [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]
