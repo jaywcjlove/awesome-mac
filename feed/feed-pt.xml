@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:10:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:43:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>frugl</title>
+      <link>https://github.com/ambujone/frugl</link>
+      <guid isPermaLink="false">4b263e938c6fac460337a31aaf1aa161e8483e89:frugl</guid>
+      <pubDate>Tue, 15 Dec 2026 12:43:17 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: frugl
+Description: Linguagem de programação e compilador de código aberto para criar LLMs, que planeja a memória do treino antes de ele começar e treina modelos pequenos em Apple Silicon, CPU e CUDA.
+Open Source: https://github.com/ambujone/frugl
+Commit: Add frugl to AI Tools (#5917)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4b263e938c6fac460337a31aaf1aa161e8483e89</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: frugl<br/>Description: Linguagem de programação e compilador de código aberto para criar LLMs, que planeja a memória do treino antes de ele começar e treina modelos pequenos em Apple Silicon, CPU e CUDA.<br/>Open Source: https://github.com/ambujone/frugl<br/>Commit: Add frugl to AI Tools (#5917)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4b263e938c6fac460337a31aaf1aa161e8483e89]]></content:encoded>
+    </item>
     <item>
       <title>Specly</title>
       <link>https://mac.knowns.dev/specly</link>
@@ -716,21 +730,6 @@ Open Source: https://github.com/WillSuo-Github/GitPico
 Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb</description>
       <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: GitPico<br/>Description: Cliente Git nativo em SwiftUI para macOS com staging por bloco/linha, rebase interativo, worktrees e recuperação local.<br/>Open Source: https://github.com/WillSuo-Github/GitPico<br/>Commit: Add GitPico to Version Control (EN/ZH/JA/KO/PT) (#5640)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55245e16452879c8c9873ff049e4e8f583953bfb]]></content:encoded>
-    </item>
-    <item>
-      <title>Qubit</title>
-      <link>https://usequbit.app</link>
-      <guid isPermaLink="false">47afaf5735bd4cca5c580a2c07f0023a45f13536:Qubit</guid>
-      <pubDate>Tue, 08 Dec 2026 07:07:52 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores</category>
-      <description>Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores
-App: Qubit
-Description: App nativo de código aberto para Kubernetes e SSH: navegue por todos os recursos do cluster, acompanhe logs, execute comandos em contêineres e gerencie hosts SSH, chaves, SFTP e encaminhamento de portas.
-Website: https://usequbit.app
-Open Source: https://github.com/loopyreviews/qubit
-Commit: Add Qubit to Developer Utilities (#5631)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: Qubit<br/>Description: App nativo de código aberto para Kubernetes e SSH: navegue por todos os recursos do cluster, acompanhe logs, execute comandos em contêineres e gerencie hosts SSH, chaves, SFTP e encaminhamento de portas.<br/>Website: https://usequbit.app<br/>Open Source: https://github.com/loopyreviews/qubit<br/>Commit: Add Qubit to Developer Utilities (#5631)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536]]></content:encoded>
     </item>
   </channel>
 </rss>
