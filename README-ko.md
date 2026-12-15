@@ -1769,6 +1769,7 @@ Awesome Mac
 * [Folderglass](https://dev.adityarajsingh.com/folderglass/) - 폴더용 Quick Look 확장. 하위 폴더를 포함한 실제 크기, 파일 유형 비율, 가장 큰 파일과 최신 파일, Git 브랜치와 변경 상태를 보여 주고 README를 바로 렌더링. zip 내용과 Markdown 미리보기도 지원. [![][OSS]](https://github.com/justadityaraj/folderglass) ![][FREE] ![][NAT]
 * [markdown-quicklook](https://github.com/ruspg/markdown-quicklook) - 렌더링된 Markdown을 Quick Look으로 보여주는 플러그인. [![][OSS]](https://github.com/ruspg/markdown-quicklook) ![][FREE]
 * [MD QuickLook](https://github.com/armamut/md-quicklook) - 구문 강조, 수식, Mermaid 다이어그램을 지원하는 웹 엔진 없는 네이티브 Markdown Quick Look 확장 프로그램. [![][OSS]](https://github.com/armamut/md-quicklook) ![][FREE]
+* [Quick X Folder Preview](https://1dot.ai/QuickFolderPreview-macos) - 폴더, ZIP/RAR/7Z/TAR 압축 파일, 소스 코드, Markdown, Jupyter 노트북, CSV를 미리 보는 QuickLook 확장 프로그램.
 * [Torrent Preview](https://github.com/sveinbjornpalsson/torrentpreview/) - `.torrent` 내용과 메타데이터를 미리 보는 Quick Look 확장. [![][OSS]](https://github.com/sveinbjornpalsson/torrentpreview/) ![][FREE]
 * [quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) - 개발자를 위한 유용한 Quick Look 플러그인 목록. ![][FREE]
 
