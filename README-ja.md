@@ -1074,6 +1074,7 @@ Awesome Mac
 * [UsageSwitch](https://github.com/deximple/usageswitch) - リセット前に上限に達しそうなClaudeやCodexのアカウントを知らせ、次に使うアカウントを提案するメニューバーアプリ。 [![][OSS]](https://github.com/deximple/usageswitch) ![][FREE] ![][NAT]
 * [Jan](https://jan.ai/) - コンピューター上で完全にオフラインで動作するChatGPTのオープンソース代替。 [![][OSS] ![][FREE]](https://github.com/menloresearch/jan)
 * [JoeBro](https://joebro.pages.dev) - コーディングエージェント（Claude Code、Codex、OpenCode）向けのネイティブSwiftUIワークスペース。ファイルを横に開いたまま、MCPによる共有メモリ、夜間タスク、ローカルまたはAPIモデルに対応。 [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
+* [JTWingman](https://github.com/JingtianWu/jtwingman) - 音声で Mac アプリを操作し、リアルタイムの図解やバックグラウンド作業を行う AI エージェント。 [![][OSS]](https://github.com/JingtianWu/jtwingman) ![][FREE]
 * [Kaeso](https://kaeso.app/mac) - セルフホストした Kaeso AI ゲートウェイを切り替え、使用量やリクエストログを確認できるネイティブコンソール。 [![][OSS]](https://github.com/logicplanes/kaeso/tree/dev/apps/desktop) ![][FREE] ![][NAT]
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - ネイティブの Metal カーネルと Neural Engine で動く Apple シリコン向けのオープンソース LLM 推論エンジンで、OpenAI・Anthropic 互換 API とワンコマンドで起動するローカルのコーディングエージェントを備える。 [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
 * [kwant](https://kwant.si) - 1つのRustバイナリで動くセルフホストのAIボットチーム。スペース、ローカルモデル、引き継ぎ、承認に対応。 [![][OSS]](https://github.com/alexsergivan/kwant) ![][FREE]
