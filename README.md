@@ -2183,6 +2183,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [PC Mode](https://github.com/getguruhat/PCMode) - Free app that brings Windows habits to your Mac: delete from Finder with the Delete key, cut and move files with ⌘X and ⌘V, and switch individual windows with ⌘Tab. [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [QSpace](https://qspace.awehunt.com) - A clean and efficient Multi-view File Manager. [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - Add new functionality to the macOS Finder context menu.  [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
+* [Rsync Commander](https://lacike007.github.io/rsync-commander/) - Open-source dual-pane file manager built on rsync, with verified transfers, SSH servers, scheduled backups and a terminal version. [![][OSS]](https://github.com/Lacike007/rsync-commander) ![][FREE] ![][NAT]
 * [Strata Files](https://stratafiles.app) - Open-source file manager and Finder alternative with instant search, live folder sizes, a disk usage map and dual pane. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - Finder extension for opening selected files or folders with custom app shortcuts.
 * [TotalFinder](https://totalfinder.binaryage.com/) - Chrome-styled Finder substitute.

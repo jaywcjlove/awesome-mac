@@ -2143,6 +2143,7 @@ Awesome Mac
 * [Quicklook-Plugins](https://github.com/sindresorhus/quick-look-plugins) - Finder 快速预览文件插件。
 * [QSpace](https://qspace.awehunt.com) - 一款简洁高效的多视图文件管理器。 [![][APP]](https://apps.apple.com/cn/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - 一款简洁实用的 Finder 右键菜单增强工具 [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
+* [Rsync Commander](https://lacike007.github.io/rsync-commander/) - 基于 rsync 的开源双栏文件管理器，支持校验传输、SSH 服务器、定时备份和终端版本。 [![][OSS]](https://github.com/Lacike007/rsync-commander) ![][FREE] ![][NAT]
 * [SaneClick](https://saneclick.com) - 为 Finder 右键菜单增加文件处理、转换和开发者操作。 [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [Shuffle](https://shuffleapp.co) - 使用 Rust 构建的 GPU 渲染高速文件管理器，Finder 的替代品。 [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
 * [Strata Files](https://stratafiles.app) - 开源文件管理器和 Finder 替代品，支持即时搜索、实时文件夹大小、磁盘占用图和双栏视图。 [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
