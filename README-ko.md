@@ -1365,6 +1365,7 @@ Awesome Mac
 * [CodexIsland](https://github.com/ericjypark/codex-island) - 맥북 노치를 다이나믹 아일랜드 스타일의 Live Activity로 바꿔 Claude Code와 Codex CLI의 사용 한도와 지출을 보여줍니다. 모든 데이터는 로컬에서만 처리되며 텔레메트리는 없습니다. [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
 * [Convrt](https://github.com/atuuuuuuu/Convrt) - 파일을 드래그하는 중에 Shift를 누르면 그 파일에 맞는 형식과 도구만 보여 주는 휠이 열리는 오프라인 메뉴 막대 파일 변환기(명령줄 버전 포함). [![][OSS]](https://github.com/atuuuuuuu/Convrt) ![][FREE] ![][NAT]
 * [CoreWidgets](https://ckesid.gr/corewidgets/) - 노치에서 음악, 음량, 밝기를 조절하고, 클립보드 기록이 있는 ⌥ Space 런처와 데스크톱 위젯, Dock 위를 걷는 픽셀 펫을 제공하는 앱. [![][OSS]](https://github.com/xSaliva/corewidgets) ![][FREE] ![][NAT]
+* [Dynamic Islet](https://dynamicislet.com) - MacBook 노치를 마우스를 올리면 열리는 38가지 작은 도구 모음으로 바꿉니다. 지금 재생 중, 파일 보관함, 타이머, 클립보드 기록, AI 사용량 등을 도구별로 구매할 수 있습니다.
 * [Kombucha](https://github.com/askuksov/kombucha) - 설정한 잔량에서 충전을 멈춰 배터리 수명을 늘려 주는 메뉴 막대 충전 제한 도구. [![][OSS]](https://github.com/askuksov/kombucha) ![][FREE] ![][NAT]
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - Apple Silicon MacBook용 오픈 소스 충전 한도 도구로, 실시간 전력 흐름과 장기 배터리 상태를 보여줍니다. [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
 * [Konverter](https://github.com/davidpraznik/Konverter) - 파일을 휠에 끌어다 놓아 사용하는 메뉴 바 파일 변환 및 이미지 압축 도구. [![][OSS]](https://github.com/davidpraznik/Konverter) ![][FREE] ![][NAT]
