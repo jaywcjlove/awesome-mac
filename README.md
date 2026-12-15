@@ -2064,11 +2064,13 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [StrokeMouse](https://strokemouse.com) - Custom mouse gestures that can trigger keyboard shortcuts, open apps, perform window actions, run shell commands, or execute AppleScript after drawing a stroke. [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - Text productivity tool with a customizable action bar and AI extensions. [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
 * [Table Habit](https://github.com/FriesI23/mhabit) – Habit tracker with growth charts and offline-first sync. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
-* [Takeline](https://github.com/Bouliw/takeline) - Fork of Textream that follows your voice in French and English entirely on the Mac, with retake detection and voice commands. [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
+* [Takeline](https://github.com/Bouliw/takeline) - Fork of Textream that follows your voice in French and English entirely on the Mac, with retake detection and voice commands. [![][OSS]]
+* (https://github.com/Bouliw/takeline) ![][FREE]
 * [Time Out](https://www.dejal.com/timeout/) - Easy break reminders, with micro-break and flexible customization if you want it. ![][FREE] [![][APP]](https://apps.apple.com/us/app/time-out-break-reminders/id402592703?platform=mac)
 * [TimeScribe](https://timescribe.app/) - Simple and free working time recording. [![][OSS] ![][FREE]](https://github.com/WINBIGFOX/TimeScribe)
 * [Timing](https://timingapp.com/) - Automatic time tracking with productivity insights and billing-friendly records.
 * [Textream](https://textream.fka.dev) - Free teleprompter with real-time word tracking and voice-activated scrolling. [![][OSS]](https://github.com/f/textream) ![][FREE]
+* [TotalFocus](https://github.com/Reinaldoking147/TotalFocus-Releases) - Dims and blurs everything except the active window, with proportional Window Borders and a built-in Pomodoro timer.
 * [Trace](https://trace.techulus.xyz) - Open-source spotlight alternative and shortcut toolkit. [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - Automatic time tracker that records apps, windows, files, and web pages, with all data kept on your Mac. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [Trello](https://trello.com) - A collaboration tool that organizes your projects into Kanban boards.![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
