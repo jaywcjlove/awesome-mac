@@ -293,6 +293,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Bear Writer](https://www.bear-writer.com/) - Beautiful, flexible writing app for crafting notes and prose. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
 * [Boostnote](https://boostnote.io/) - Note-taking app made for programmers. [![][OSS]](https://github.com/BoostIO/Boostnote)
 * [Craft](https://www.craft.do/) - Notetaking and writing made beautiful. [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
+* [Deckloud Notes](https://github.com/hweihwang/deckloud-notes-releases) - Offline-first Markdown client for self-hosted Nextcloud Notes with visible sync state, conditional ETag conflict merging, local version history, and menu bar quick capture. ![][FREE]
 * [Devot](https://devot.online) - Local-first Markdown notes app with end-to-end encrypted sync and a two-way Markdown folder for external editors.
 * [Dnote](https://www.getdnote.com/) - A simple command line notebook with multi-device sync and a web interface. [![][OSS]](https://github.com/dnote/dnote) ![][FREE]
 * [EdgeEver](https://edgeever.org/) - Open-source note-taking and knowledge workspace with self-hosting, multi-device sync, and MCP integration. [![][OSS]](https://github.com/tianma-if/edgeever) ![][FREE]
