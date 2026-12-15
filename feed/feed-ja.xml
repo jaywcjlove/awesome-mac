@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:09:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:14:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>QuotaView</title>
+      <link>https://quotaview.app/ja/</link>
+      <guid isPermaLink="false">7916e4509543e8cfd2fbbe6a6c67c094ce82ec17:QuotaView</guid>
+      <pubDate>Tue, 15 Dec 2026 06:14:42 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: QuotaView
+Description: Mac の Dynamic Island で 17 種類の AI コーディングエージェントのタスクや Claude Code の承認依頼、Codex のリセットクレジットを確認でき、オープンソース版と製品版を選べます。
+Website: https://quotaview.app/ja/
+Open Source: https://github.com/Duoasa/QuotaView
+Commit: Add QuotaView to AI Tools in four languages (#5889)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7916e4509543e8cfd2fbbe6a6c67c094ce82ec17</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: QuotaView<br/>Description: Mac の Dynamic Island で 17 種類の AI コーディングエージェントのタスクや Claude Code の承認依頼、Codex のリセットクレジットを確認でき、オープンソース版と製品版を選べます。<br/>Website: https://quotaview.app/ja/<br/>Open Source: https://github.com/Duoasa/QuotaView<br/>Commit: Add QuotaView to AI Tools in four languages (#5889)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7916e4509543e8cfd2fbbe6a6c67c094ce82ec17]]></content:encoded>
+    </item>
     <item>
       <title>PurrCore</title>
       <link>https://github.com/aliaksandryasiukatsis/purrcore</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/EveningStudy/verre
 Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: Verre<br/>Description: Claude Code、Codex など 22 種のコーディングエージェント CLI をプロンプト注入なしで 1 つのウィンドウに統合し、生の JSON ログ検証・親子セッション並列表示・Tailscale モバイル承認に対応する約 14 MB の Rust 製オープンソースクライアント。<br/>Open Source: https://github.com/EveningStudy/verre<br/>Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf]]></content:encoded>
-    </item>
-    <item>
-      <title>PzzaCode</title>
-      <link>https://code.pzza.works</link>
-      <guid isPermaLink="false">552ee864f2dbff870924aa03e2e77b3ed5320cef:PzzaCode</guid>
-      <pubDate>Fri, 11 Dec 2026 05:23:18 GMT</pubDate>
-      <category>ターミナルアプリ</category>
-      <description>Category: ターミナルアプリ
-App: PzzaCode
-Description: シェルとコーディングエージェントの CLI を tmux ベースのタイルで実行し、git worktree タスク、差分レビュー、SSH 経由のリモートデバイスに対応するオープンソースのグリッド型ターミナルマネージャー。
-Website: https://code.pzza.works
-Open Source: https://github.com/pzzaworks/pzza-code
-Commit: Add PzzaCode to Terminal Apps (#5764)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef</description>
-      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: PzzaCode<br/>Description: シェルとコーディングエージェントの CLI を tmux ベースのタイルで実行し、git worktree タスク、差分レビュー、SSH 経由のリモートデバイスに対応するオープンソースのグリッド型ターミナルマネージャー。<br/>Website: https://code.pzza.works<br/>Open Source: https://github.com/pzzaworks/pzza-code<br/>Commit: Add PzzaCode to Terminal Apps (#5764)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef]]></content:encoded>
     </item>
   </channel>
 </rss>
