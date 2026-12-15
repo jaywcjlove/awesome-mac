@@ -2097,6 +2097,7 @@ Awesome Mac
 * [Omni](https://github.com/BarutSRB/OmniWM) - アニメーション付きのNiriおよびHyprlandにインスパイアされた公証済みタイリングウィンドウマネージャー。 [![][OSS]](https://github.com/BarutSRB/OmniWM) ![][FREE]
 * [Open Contexts](https://opencontexts.app/) - 常駐アプリバーと保存可能なウィンドウグループを備えたオープンソースのウィンドウ切り替えツール。 [![][OSS]](https://github.com/zshnb/open-contexts) ![][FREE]
 * [ordino](https://ordino-app.github.io/ordino/) - ワンキーでディスプレイ上のすべてのウィンドウを整列するメニューバーアプリ。ウィンドウ数と画面の形に合わせてレイアウトを選びます。 [![][OSS]](https://github.com/ordino-app/ordino) ![][FREE]
+* [Pilot](https://www.pilotformac.com) - AI を備えたランチャー兼オープンソースのタイリングウィンドウマネージャー。キーボードの図のキーをクリックして Hyper キーの割り当てを設定でき、トップバー、Dock、カーソル、アプリのテーマをワンプレスで変更できる。 [![][OSS]](https://github.com/banozz0/pilot) ![][FREE] ![][NAT]
 * [Plonk](https://github.com/ostapondo/plonk) - スナップゾーン、ショートカット、アプリを再起動して各ウィンドウを元のディスプレイに戻すワークスペースを備えたメニューバー型ウィンドウマネージャー。MCP 経由で AI エージェントからも操作できます。 [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
 * [rcmd](https://lowtechguys.com/rcmd/) - <kbd>⌘ 右Command</kbd>キーでアプリケーション名に基づいてアプリを切り替え。 [![][APP]](https://apps.apple.com/us/app/rcmd-app-switcher/id1596283165?platform=mac)
 * [Rectangle-app](https://github.com/rxhanson/Rectangle) - RectangleはSpectacleをベースにSwiftで書かれたウィンドウ管理アプリ。 [![][OSS] ![][FREE]](https://github.com/rxhanson/Rectangle)
