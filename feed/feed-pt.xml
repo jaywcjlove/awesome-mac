@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:55:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:10:10 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Specly</title>
+      <link>https://mac.knowns.dev/specly</link>
+      <guid isPermaLink="false">befbc84a0e2855f1d65aab4919027090e027bec5:Specly</guid>
+      <pubDate>Tue, 15 Dec 2026 11:10:10 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Desenvolvimento e Análise de APIs</category>
+      <description>Category: Ferramentas para Desenvolvedores / Desenvolvimento e Análise de APIs
+App: Specly
+Description: Cliente de API nativo para macOS com validação OpenAPI 3.1 em tempo real, GraphQL, streaming SSE e WebSocket, scripts em sandbox e coleções YAML no Git.
+Website: https://mac.knowns.dev/specly
+Open Source: https://github.com/howznguyen/specly
+Commit: Add Specly to API Development and Analysis (#5902)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Desenvolvimento e Análise de APIs<br/>App: Specly<br/>Description: Cliente de API nativo para macOS com validação OpenAPI 3.1 em tempo real, GraphQL, streaming SSE e WebSocket, scripts em sandbox e coleções YAML no Git.<br/>Website: https://mac.knowns.dev/specly<br/>Open Source: https://github.com/howznguyen/specly<br/>Commit: Add Specly to API Development and Analysis (#5902)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5]]></content:encoded>
+    </item>
     <item>
       <title>Dayslats</title>
       <link>https://github.com/stefankommm/dayslats</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/loopyreviews/qubit
 Commit: Add Qubit to Developer Utilities (#5631)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536</description>
       <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: Qubit<br/>Description: App nativo de código aberto para Kubernetes e SSH: navegue por todos os recursos do cluster, acompanhe logs, execute comandos em contêineres e gerencie hosts SSH, chaves, SFTP e encaminhamento de portas.<br/>Website: https://usequbit.app<br/>Open Source: https://github.com/loopyreviews/qubit<br/>Commit: Add Qubit to Developer Utilities (#5631)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/47afaf5735bd4cca5c580a2c07f0023a45f13536]]></content:encoded>
-    </item>
-    <item>
-      <title>TaBear</title>
-      <link>https://www.tabear.app/</link>
-      <guid isPermaLink="false">062e9aa5edf29fefe1a36194541e886c72e36dd3:TaBear</guid>
-      <pubDate>Tue, 08 Dec 2026 06:54:57 GMT</pubDate>
-      <category>Utilitários / Produtividade</category>
-      <description>Category: Utilitários / Produtividade
-App: TaBear
-Description: Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link.
-Website: https://www.tabear.app/
-Open Source: https://github.com/rgdevment/LinkUnbound
-Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3</description>
-      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: TaBear<br/>Description: Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link.<br/>Website: https://www.tabear.app/<br/>Open Source: https://github.com/rgdevment/LinkUnbound<br/>Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3]]></content:encoded>
     </item>
   </channel>
 </rss>
