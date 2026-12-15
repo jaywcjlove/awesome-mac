@@ -547,6 +547,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [PushMate](https://pushmate.app) - Solves common push notification problems on macOS.
 * [Qubit](https://usequbit.app) - Open-source native app for Kubernetes and SSH: browse every cluster resource, stream logs, exec into containers, and manage SSH hosts, keys, SFTP and port forwarding. [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - A must-have devtool for web developers for quicker responsive web development. [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
+* [RexPhone](https://github.com/lusor-ai/rexphone) - Mirror and control Android phones and emulators in a Rex terminal pane. [![][OSS]](https://github.com/lusor-ai/rexphone) ![][FREE]
 * [Runner](https://github.com/yicheng47/runner) - Open-source workspace where CLI coding agents such as Claude Code, Codex, Copilot CLI, and pi work one task together as a crew, each in its own real terminal. [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - Set of shell scripts (for bash and zsh) that enhance your interaction with git. ![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
 * [SecureCRT](https://www.vandyke.com/products/securecrt/) - Terminal emulation which supports SSH, Telnet or other protocols.
