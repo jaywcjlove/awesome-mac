@@ -694,6 +694,7 @@ Awesome Mac
 * [Frank DeLoupe](http://jumpzero.com/frank/) - 支持 Retina 的屏幕拾色器。
 * [Image2icon](http://www.img2icnsapp.com) - 将你的图片转换成图标。![][FREE]
 * [ImageAlpha](https://pngmini.com/) - 压缩 PNG 图片，去掉无效的透明。[![][OSS]](https://github.com/pornel/ImageAlpha) ![][FREE]
+* [Image Tool+](https://d1v1b.com/en/products/image-tool) - 批量将图片转换为 WebP、AVIF 和 JPEG XL，支持调整大小、添加水印和移除背景。保留 HDR 和增益图数据；仅本地处理。 [![][APP]](https://apps.apple.com/app/id1524216218)
 * [ImageOptim](https://imageoptim.com/mac) - 压缩图片，删除 EXIF 信息。[![][OSS]](https://github.com/ImageOptim/ImageOptim) ![][FREE]
 * [iPic](http://toolinbox.net/iPic/) - 上传图片至七牛、阿里云等图床，支持 Markdown 链接。![][FREE] [![][APP]](https://apps.apple.com/cn/app/id1101244278?ls=1&at=1000lv4R&ct=iPic_me&platform=mac)
 * [IconKit](http://appersian.net/) - App图标自动生成器。[![][APP]](https://apps.apple.com/cn/app/iconkit-icon-resizer-for-app/id507135296?platform=mac)

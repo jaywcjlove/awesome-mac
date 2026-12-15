@@ -961,6 +961,7 @@ Awesome Mac
 * [IconKit](http://appersian.net/) - アプリアイコンジェネレーター。 [![][APP]](https://apps.apple.com/app/iconkit-icon-resizer-for-app/id507135296?platform=mac)
 * [Image2icon](http://www.img2icnsapp.com) - 画像からアイコンを作成しカスタマイズ。 ![][FREE]
 * [ImageAlpha](https://pngmini.com/) - PNG形式の画像を圧縮し透明度を除去。 [![][OSS]](https://github.com/pornel/ImageAlpha) ![][FREE]
+* [Image Tool+](https://d1v1b.com/en/products/image-tool) - 画像をWebP、AVIF、JPEG XLへ一括変換。リサイズ、透かし、背景除去に対応し、HDRとゲインマップ情報を保持。ローカル処理のみ。 [![][APP]](https://apps.apple.com/app/id1524216218)
 * [ImageOptim](https://imageoptim.com/mac) - 画像を圧縮しEXIF情報を削除。 [![][OSS] ![][FREE]](https://github.com/ImageOptim/ImageOptim)
 * [iPic](https://en.toolinbox.net/iPic/) - Markdownをサポートした簡単な画像アップロード。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1101244278?ls=1&at=1000lv4R&ct=iPic_me&platform=mac)
 * [CompressO](https://github.com/codeforreal1/compressO) - 動画や画像の容量を小さくできるオープンソースの圧縮ツール。 [![][OSS]](https://github.com/codeforreal1/compressO) ![][FREE]

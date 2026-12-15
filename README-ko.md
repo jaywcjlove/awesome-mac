@@ -802,6 +802,7 @@ Awesome Mac
 * [Flipic](https://github.com/xmasdong/flipic) - 사진 선별(컬링)용 뷰어: 방향키로 폴더 넘겨 보기, 100% 포커스 확인, Lightroom에서 읽히는 XMP 평점, 온디바이스 정리 모드. [![][OSS]](https://github.com/xmasdong/flipic) ![][FREE]
 * [Graphis](https://github.com/Campfire7/graphis) - MOSS-Image 모델을 사용해 Apple 실리콘에서 텍스트로 이미지를 로컬 생성하는 오픈 소스 앱. [![][OSS]](https://github.com/Campfire7/graphis) ![][FREE]
 * [HEIC Converter](https://sindresorhus.com/heic-converter) - HEIC 이미지를 JPEG나 PNG로 변환. ![][FREE]
+* [Image Tool+](https://d1v1b.com/en/products/image-tool) - 이미지를 WebP, AVIF, JPEG XL로 일괄 변환하며 크기 조정, 워터마크, 배경 제거를 지원합니다. HDR 및 게인맵 정보를 유지하고 로컬에서만 처리합니다. [![][APP]](https://apps.apple.com/app/id1524216218)
 * [ImageOptim](https://imageoptim.com/mac) - 이미지 압축 및 EXIF 정보 제거. [![][OSS]](https://github.com/ImageOptim/ImageOptim) ![][FREE]
 * [iPic](https://en.toolinbox.net/iPic/) - 마크다운 지원 이미지 업로드 도구. ![][FREE]
 * [Jutsu Studio](https://jutsustudio.com/) - Seedance, Kling, Genjutsu로 AI 영상과 이미지를 만들고 모든 결과를 로컬 디스크에 보관하는 오픈 소스 비공식 Higgsfield 클라이언트. [![][OSS]](https://github.com/jutsuhq/jutsu-studio) ![][FREE]

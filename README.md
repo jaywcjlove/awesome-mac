@@ -964,6 +964,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [IconKit](https://appersian.net/) - App icon generator. [![][APP]](https://apps.apple.com/app/iconkit-icon-resizer-for-app/id507135296?platform=mac)
 * [Image2icon](https://www.img2icnsapp.com) - Create and personalize icons from your pictures. ![][FREE]
 * [ImageAlpha](https://pngmini.com/) - Compress images with PNG format and remove transparency. [![][OSS]](https://github.com/pornel/ImageAlpha) ![][FREE]
+* [Image Tool+](https://d1v1b.com/en/products/image-tool) - Batch-convert images to WebP, AVIF and JPEG XL, with resizing, watermarking and background removal. Preserves HDR and gain-map data; local processing only. [![][APP]](https://apps.apple.com/app/id1524216218)
 * [ImageOptim](https://imageoptim.com/mac) - Compress images and remove EXIF information. [![][OSS] ![][FREE]](https://github.com/ImageOptim/ImageOptim)
 * [iPic](https://en.toolinbox.net/iPic/) - Easily upload images with Markdown supported. ![][FREE] [![][APP]](https://apps.apple.com/app/id1101244278?ls=1&at=1000lv4R&ct=iPic_me&platform=mac)
 * [JPEGmini](https://www.jpegmini.com/) - Reduce image size by up to 80%, without compromising quality.
