@@ -1917,7 +1917,7 @@ Awesome Mac
 * [TaBear](https://www.tabear.app/) - 开源的浏览器选择器，打开链接时可选择使用哪个浏览器或浏览器配置文件，并可按网站或来源应用设置规则。 [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Timing](https://timingapp.com/) - 自动记录时间并提供效率分析与工时统计。
 * [Textream](https://textream.fka.dev) - 免费提词器，具有实时单词跟踪和语音激活滚动功能。[![][OSS]](https://github.com/f/textream) ![][FREE]
-* [TotalFocus](https://github.com/Reinaldoking147/TotalFocus-Releases) - 将活动窗口以外的所有内容调暗并模糊，带有按比例缩放的窗口边框和内置番茄钟计时器。
+* [TotalFocus](https://github.com/Reinaldoking147/TotalFocus-Releases) - 按你的方式模糊活动窗口以外的一切，带有色调、调暗、颗粒和灰度效果，以及按比例缩放的窗口边框和内置番茄钟计时器。
 * [Trace](https://trace.techulus.xyz) - 开源的 Spotlight 替代品和快捷工具套件。 [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - 自动记录应用、窗口、文件和网页的时间追踪工具，数据全部保存在本机。 [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - 通过一个面板来帮助你高效管理所有项目信息。[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
