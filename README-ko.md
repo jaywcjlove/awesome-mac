@@ -1510,6 +1510,7 @@ Awesome Mac
 
 ### 파일 정리 도구
 
+* [7-Zip for Mac](https://github.com/marekkijo/7zip-mac) - 압축을 풀기 전에 아카이브 내용을 볼 수 있는 7-Zip 파일 관리자의 네이티브 포팅. Finder 메뉴와 체크섬 지원. [![][OSS]](https://github.com/marekkijo/7zip-mac) ![][FREE] ![][NAT]
 * [AppPorts](https://github.com/wzh4869/AppPorts) - `/Applications`의 실행 링크를 유지한 채 앱을 외부 저장소로 옮기는 도구. [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
 * [Archivator](https://github.com/davidpraznik/Archivator) - 파일을 휠에 끌어다 놓아 압축하고 푸는 메뉴 바 아카이브 도구. [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) - SFTP, FTP, S3를 지원하는 듀얼 패널 파일 관리자로, 네트워크 공유는 잠자기 후 자동으로 다시 연결되고 7z와 RAR 압축을 다루며 macFUSE 없이 USB로 Android 휴대폰을 열 수 있음. 개인 및 비상업적 이용은 무료. ![][NAT]

@@ -1841,6 +1841,7 @@ Awesome Mac
 
 ### ファイル管理ツール
 
+* [7-Zip for Mac](https://github.com/marekkijo/7zip-mac) - 7-Zip ファイルマネージャーのネイティブ移植版。展開前にアーカイブの中身を閲覧でき、Finder メニューとチェックサムにも対応。 [![][OSS]](https://github.com/marekkijo/7zip-mac) ![][FREE] ![][NAT]
 * [Archivator](https://github.com/davidpraznik/Archivator) - ドラッグしたファイルをホイールにドロップして圧縮・展開する、メニューバーのアーカイブツール。 [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [BetterZip](https://macitbetter.com/) - ZIP、TAR、TGZ、TBZ、TXZ（新規）、7-ZIP、RARをサポートするアーカイブツール。
 * [Dazzi](https://dazziapp.com/) - ドキュメント、チャット、メールの中身を検索し、出典付きで回答し、同じファイルの複数バージョンをまとめて表示するAIファイルマネージャー。
