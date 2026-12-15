@@ -1441,6 +1441,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [WhisPaste](https://whispaste.de/en/) - Push-to-talk dictation for macOS, Windows and Linux that transcribes on-device with Whisper or Parakeet and pastes the text at the cursor in any app. [![][OSS]](https://github.com/whispaste/whispaste) ![][FREE]
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - Open-source local transcription for audio, video, YouTube, and meetings, with dictation into any app. [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Whispering](https://epicenter.md/whispering/) - Multi-provider speech-to-text with AI transformations and keyboard shortcuts. [![][OSS]](https://github.com/EpicenterHQ/epicenter/tree/main/apps/whispering) ![][FREE]
+* [WhiteDictate](https://github.com/AnbumathiVendan/WhiteDictate) - Private, open-source macOS voice dictation and Markdown notetaker powered by local Apple Metal models or Apple Built-in Speech. [![][OSS]](https://github.com/AnbumathiVendan/WhiteDictate) ![][FREE]
 * [Willow Voice](https://willowvoice.com/) - AI dictation with automatic editing, style-matching, and noise optimization.
 
 ## Browsers
