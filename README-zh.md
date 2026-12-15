@@ -1648,7 +1648,7 @@ Awesome Mac
 * [RescueTime](https://www.rescuetime.com/) - 记录时间使用情况并生成效率报告。
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - 为 Finder 右键菜单增加更多常用操作。 [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
 * [Rize](https://rize.io/) - 用 AI 自动追踪时间并帮助改善专注习惯。
-* [Screencap](https://screencaping.com) - 自动将截图整理成时间线，输入屏幕上出现过的文字即可找回网页或文档。 [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE]
+* [Screencap](https://screencaping.com) - 查找在 Mac 屏幕上看过的内容，也可以问问你的智能体昨天做了什么。 [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - 开源菜单栏工具，只反转外接鼠标的滚动方向，触控板保持自然滚动，并可为每个鼠标单独开关。 [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - 菜单栏应用，可在设定时间前锁定分心网站和应用，提前退出需要等待。 [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Seodisias](https://seodisias.com) - 用于扫描站点技术 SEO 问题的网站分析工具。 [![][FREE]](https://seodisias.com)
