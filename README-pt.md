@@ -1821,6 +1821,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [CursorSense](https://www.plentycom.jp/en/cursorsense/index.html) - Driver de mouse e trackpad que permite ajustar a curva de aceleração e muito mais.
 * [Day Progress](https://sindresorhus.com/day-progress) - Tempo restante do dia na sua barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450280202?platform=mac)
 * [Dayslats](https://github.com/stefankommm/dayslats) - Widgets de contagem regressiva de código aberto para a mesa, que mostram os dias que faltam para cada prazo e quanto da espera já passou. [![][OSS]](https://github.com/stefankommm/dayslats) ![][FREE] ![][NAT]
+* [Deckloud Calendar](https://deckloud.com/calendar/) - Aplicativo de calendário e tarefas CalDAV offline-first para Nextcloud, Radicale, Baïkal, Stalwart e outros servidores auto-hospedados, com cartões datados do Nextcloud Deck e indicador da próxima reunião na barra de menus. ![][FREE]
 * [Dropzone](https://aptonic.com) - Crie uma grade pop-up de ações personalizáveis. Programável em Ruby e Python.
 * [escrcpy](https://github.com/viarotel-org/escrcpy) -📱 Scrcpy com interface gráfica para exibir e controlar dispositivos Android, desenvolvido com Electron.[![][OSS]](https://github.com/viarotel-org/escrcpy) ![][FREE]
 * [Ferrocast](https://ferrocast.app) - Lançador de teclado rápido escrito em Rust, com histórico da área de transferência, snippets, gerenciamento de janelas e 275 conversões de arquivos locais. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]

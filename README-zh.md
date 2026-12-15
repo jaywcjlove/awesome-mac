@@ -1923,6 +1923,7 @@ Awesome Mac
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Dayslats](https://github.com/stefankommm/dayslats) - 开源的桌面倒计时小组件，显示距离每个截止日期还剩多少天，以及等待已经过去了多少。 [![][OSS]](https://github.com/stefankommm/dayslats) ![][FREE] ![][NAT]
+* [Deckloud Calendar](https://deckloud.com/calendar/) - 离线优先的 CalDAV 日历与任务应用，支持 Nextcloud、Radicale、Baïkal、Stalwart 等自托管服务器，集成带日期的 Nextcloud Deck 卡片与菜单栏下一场会议提醒。 ![][FREE]
 
 ### 清理卸载
 
