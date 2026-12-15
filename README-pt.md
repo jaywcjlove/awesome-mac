@@ -1890,6 +1890,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TimeScribe](https://timescribe.app/) - Registro de tempo de trabalho simples e gratuito. [![][OSS] ![][FREE]](https://github.com/WINBIGFOX/TimeScribe)
 * [Timing](https://timingapp.com/) - Rastreamento automático de tempo com insights de produtividade e registros prontos para faturamento.
 * [Textream](https://textream.fka.dev) - Teleprompter gratuito com acompanhamento de palavras em tempo real e rolagem ativada por voz. [![][OSS]](https://github.com/f/textream) ![][FREE]
+* [TotalFocus](https://github.com/Reinaldoking147/TotalFocus-Releases) - Escurece e desfoca tudo, exceto a janela ativa, com bordas de janela proporcionais e um timer Pomodoro integrado.
 * [Trace](https://trace.techulus.xyz) - Alternativa de código aberto ao Spotlight e kit de atalhos. [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - Rastreador automático de tempo que registra apps, janelas, arquivos e páginas web, com todos os dados mantidos no seu Mac. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [Trello](https://trello.com) - Uma ferramenta de colaboração que organiza seus projetos em quadros Kanban.![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
