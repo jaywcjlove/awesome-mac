@@ -1874,6 +1874,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Dazzi](https://dazziapp.com/) - AI file manager that searches inside documents, chats and mail, answers with cited sources, and stacks versions of the same file.
 * [DropKeeper](https://direcat.net/dropkeeper/) - Open-source app that gives every new download an expiry and moves expired files to the Trash, with Undo. [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [eZip](https://ezip.awehunt.com) - Lightweight archive tool for ZIP, RAR, 7Z, and other common formats. ![][FREE]
+* [Files Magic AI](https://1dot.ai/files-magic-ai) - AI file organizer and renamer that previews folder changes before moving anything and names unclear files from their contents, with OCR.
 * [Fileside](https://www.fileside.app) - A modern, tiling file manager with unlimited panes.
 * [Folders File Manager](https://foldersapp.dev) - A file manager with an expandable folder tree, similar to that of Windows Explorer.
 * [Hazel](https://www.noodlesoft.com) - Automated file organization for your Mac. Responsibly and beautifully designed.
