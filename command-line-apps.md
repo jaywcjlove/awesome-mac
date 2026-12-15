@@ -163,6 +163,7 @@ A curated list of useful command line apps
 * [archey-osx](http://obihann.github.io/archey-osx/) - An archey script for OS X. [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - Easily record terminal sessions and replay them in a terminal as well as in a web browser. [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - Replace `cd` with intelligent autojump. [![][OSS]](https://github.com/wting/autojump) ![][FREE]
+* [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Command-line interface for the Autotouch AI B2B sales engagement platform, installable via Homebrew, to search and manage leads, companies, and outreach workflows. [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - Shameless ripoff of oh-my-zsh for bash. ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - A `cat(1)` clone with syntax highlighting and Git integration. [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - macOS command-line utility to limit max battery charge. [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
