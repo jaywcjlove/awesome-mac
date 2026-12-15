@@ -1052,6 +1052,7 @@ Awesome Mac
 * [Rapid-MLX](https://rapidmlx.com/) - Appleシリコン向けのオープンソースLLMサーバー兼Macアプリで、OpenAIとAnthropic互換のAPIを提供。 [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
 * [RecurseChat](https://recurse.chat) - カスタマイズ可能なローカルファーストのAIチャットアプリ。
 * [Relay](https://github.com/ahmetcankacar54/relay) - Claudeアプリを複数のアカウント間で切り替え、すべてのアカウントでClaude Codeの履歴を保ち、各アカウントの5時間・週間の上限を表示。 [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
+* [Repertoire](https://tryrepertoire.com) - Claude Code、Codex、Cursor 向けのプロンプト管理ツール。プロンプト履歴を集め、うまくいったプロンプトを記録し、良いものを Claude Code のコマンドに変換する。14日間の試用後は買い切りの有料ライセンス。 ![][NAT]
 * [Rota](https://github.com/psardana/rota) - Claude Code や Codex などのコーディングエージェントに、Mac の CPU・メモリ・GPU をいつ使ってよいかを伝え、あなたが確保した時間を避けて作業を動かす、メニューバーアプリ付きのオープンソースのゲートキーパー。 [![][OSS]](https://github.com/psardana/rota) ![][FREE] ![][NAT]
 * [Runtime](https://github.com/runtime-org/runtime) - AIタスクメイトでWebとオフィスツールをコントロール。
 * [Sesame](https://github.com/qiwei66/sesame) - Claude Code や Codex が納品したダッシュボード、レポート、サイト、PR、ファイルをローカルに収録し、数文字入力するか一言話すだけで開き直せるオープンソースアプリ。 [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
