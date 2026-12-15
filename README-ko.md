@@ -1778,6 +1778,7 @@ Awesome Mac
 
 ## 서드파티 앱 마켓
 
+* [Brasseur](https://brasseur.0xdba.dev/) - Homebrew로 설치한 앱과 패키지를 자동으로 최신 상태로 유지하고, 사용 중인 항목은 사용이 끝난 뒤 업데이트하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/dorianbayart/brasseur) ![][FREE] ![][NAT]
 * [Homebrew](https://brew.sh/index_ko) - macOS용 패키지 관리자. [![][OSS]](https://github.com/Homebrew/brew) ![][FREE]
 * [MacPorts](https://www.macports.org/) - 오픈 소스 소프트웨어를 설치하고 관리하는 패키지 관리자. ![][FREE] [![][OSS]](https://github.com/macports/)
 * [OpenNavo](https://opennavo.com) - 앱을 원클릭으로 설치·업데이트하고 설치 전에 악성 코드를 검사하는 오픈 소스 Homebrew GUI. [![][OSS]](https://github.com/opennavo/OpenNavo) ![][FREE]

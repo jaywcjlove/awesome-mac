@@ -2317,6 +2317,7 @@ Awesome Mac
 *主要なソフトウェアダウンロードサイトをいくつか紹介します。OSX Macソフトウェアサイトは多数あります*
 
 * [Applite](https://aerolite.dev/applite) - Homebrew Cask用のユーザーフレンドリーなGUIアプリ。ワンクリックでアプリのインストール、更新、アンインストールが可能。 ![][FREE] [![][OSS]](https://github.com/milanvarady/Applite)
+* [Brasseur](https://brasseur.0xdba.dev/) - Homebrewで入れたアプリやパッケージを自動で最新に保ち、使用中のものは使い終わってから更新するオープンソースのメニューバーアプリ。 ![][FREE] [![][OSS]](https://github.com/dorianbayart/brasseur) ![][NAT]
 * [Cork](https://corkmac.app) - Homebrewのすべての機能をサポートするSwiftUIで書かれた直感的で完全なHomebrew GUI。 [![][OSS]](https://github.com/buresdv/cork)
 * [Homebrew](https://brew.sh/) - macOSに欠けていたパッケージマネージャー。 ![][FREE] [![][OSS]](https://github.com/Homebrew/brew/)
 * [MacPorts](https://www.macports.org/) - オープンソースソフトウェアの導入と管理を行うパッケージマネージャー。 ![][FREE] [![][OSS]](https://github.com/macports/)
