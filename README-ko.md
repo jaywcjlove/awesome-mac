@@ -1259,6 +1259,7 @@ Awesome Mac
 * [AI Access Auditor](https://dirmedmr-alt.github.io/ai-access-auditor/) - Claude Code, Codex, Cursor 같은 AI 코딩 에이전트가 Mac에서 접근할 수 있는 권한을 확인하고 철회하는 도구. [![][OSS]](https://github.com/dirmedmr-alt/ai-access-auditor) ![][FREE]
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/) - 악성코드, 애드웨어, 웹 위협을 검사하는 보안 도구. ![][FREE]
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 영구적인 설치가 발생할 때 경고. [![][OSS]](https://github.com/objective-see/BlockBlock)
+* [BTC Migration Kit](https://btcmigrationkit.com) - 공개키가 이미 체인에 드러난 비트코인 출력(BIP 362)을 찾아, 지금 쓰는 서명 장치로 옮길 수 있도록 서명되지 않은 PSBT를 만드는 오픈 소스 도구. [![][OSS]](https://github.com/btcmigrationkit/btc-migration-kit)
 * [ClearanceKit](https://craigjbass.github.io/clearancekit/) - 보호 경로용 정책 기반 파일 접근 제어 도구. [![][OSS]](https://github.com/craigjbass/clearancekit) ![][NAT]
 * [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - dylib 하이재킹 위험이 있는 앱을 검사하는 도구. ![][FREE]
 * [fob](https://getfob.app) - SSH 키를 Secure Enclave에 저장하고 사용할 때마다 Touch ID로 인증하는 메뉴 막대 SSH 에이전트. [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
