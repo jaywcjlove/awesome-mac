@@ -1452,6 +1452,7 @@ Awesome Mac
 * [Meridian](https://undermove.github.io/meridian-browser/) - Chromiumベースのオープンソース Arc スタイルブラウザ。スペース、ピン留めタブ、コマンドバー、Arc と Chrome からのワンクリックインポート、AIエージェント向けの内蔵MCPサーバーを備える。 [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
 * [Microsoft Edge](https://www.microsoft.com/edge) - Chromiumベースだが、Microsoftが構築したMicrosoft Edge ![][FREE]
 * [Min](https://minbrowser.org/) - プライバシーを保護する高速でミニマルなブラウザ。 [![][OSS]](https://github.com/minbrowser/min) ![][FREE]
+* [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - 独立したローカルプロファイルで複数のアカウントに同時にログインし、Web アプリをテストできる Chromium ベースのブラウザ。 [![][OSS] ![][FREE]](https://github.com/yushui2022/Moltskin-Browser)
 * [Opera](https://www.opera.com) - 広告ブロック機能でより速く、集中できるブラウジングを体験し、プライベートに閲覧。 ![][FREE]
 * [Ora](https://github.com/the-ora/browser) - スペース、タブ管理、垂直サイドバーを備えたオープンソースブラウザ。 [![][OSS]](https://github.com/the-ora/browser) ![][FREE]
 * [Orion](https://browser.kagi.com/) - ChromeおよびFirefox拡張機能をサポートする軽量WebKitベースのブラウザ。 ![][FREE]

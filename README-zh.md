@@ -1410,6 +1410,7 @@ Awesome Mac
 * [Lun](https://lunbrowser.com/) - 小巧安静的 WebKit 浏览器，提供侧边栏标签页、空间、分屏视图、Chrome 扩展以及从 Arc 导入。 [![][OSS]](https://github.com/petterblaasmo/lun) ![][FREE]
 * [Meridian](https://undermove.github.io/meridian-browser/) - 基于 Chromium 的开源 Arc 风格浏览器，提供空间、固定标签页、命令栏、一键从 Arc 和 Chrome 导入，以及供 AI 代理使用的内置 MCP 服务器。 [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
 * [Microsoft Edge](https://www.microsoft.com/zh-cn/edge) - Edge 浏览器微软出品，相比于 Chrome 青出于蓝胜于蓝 ![][FREE]
+* [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - 基于 Chromium 的浏览器，使用相互独立的本地环境，同时测试不同账号下的网页功能。 [![][OSS] ![][FREE]](https://github.com/yushui2022/Moltskin-Browser)
 * [Opera](http://www.opera.com/zh-cn) - Opera 浏览器。![][FREE]
 * [Pilion](https://pilion.echovic.com/) - 开源浏览器，让 Claude Code、Codex 等 ACP Agent 通过 MCP 操作你已登录的标签页，可审批、随时接管。 [![][OSS]](https://github.com/echoVic/pilion-browser) ![][FREE]
 * [QQ浏览器](http://browser.qq.com/mac/) - QQ 浏览器－腾讯出品。![][FREE]
