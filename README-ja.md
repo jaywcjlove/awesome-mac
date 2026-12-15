@@ -751,6 +751,7 @@ Awesome Mac
 
 ## ターミナルアプリ
 
+* [0xTerm](https://0xterm.org) - シェルに追従するファイルツリー、フォルダ検索、MarkdownとMermaidのビューアを備えた、GPU描画のミニマルなターミナル。 [![][OSS]](https://github.com/allocmemory/0xTerm) ![][FREE] ![][NAT]
 * [alacritty](https://github.com/jwilm/alacritty) - クロスプラットフォームでGPUアクセラレーションに対応したターミナルエミュレーター。 [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [Aster](https://aster.foo/) - Ghostty を使用したオープンソースの AppKit ターミナルワークスペースで、分割ペイン、ファイル閲覧、Markdown プレビューに対応。 [![][OSS]](https://github.com/OpenFabrica/aster) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - 複数プロバイダープロファイルと音声入力に対応したAIネイティブのターミナルエミュレーター。 [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
