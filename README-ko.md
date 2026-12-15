@@ -451,6 +451,7 @@ Awesome Mac
 
 * [AGASTHY](https://github.com/HMAKT99/Agasthy) - 저장소, 런타임, 패키지, AI 코딩 에이전트를 하나의 지식 그래프로 연결하고 토큰 사용량, 영향 분석, 안전한 디스크 정리를 제공하는 오픈 소스 앱. [![][OSS]](https://github.com/HMAKT99/Agasthy) ![][FREE]
 * [Agent Monitor](https://github.com/paveler/agent-monitor) - Claude Code와 Codex 중 어떤 세션이 사용자를 기다리고 있는지 보여 주고, 클릭하면 해당 세션을 열며, 사용량 한도도 추적하는 오픈 소스 데스크톱 위젯 및 메뉴 막대 앱입니다. [![][OSS]](https://github.com/paveler/agent-monitor) ![][FREE] ![][NAT]
+* [Awesome Scarcity Drop Radar](https://github.com/Domainsun/awesome-scarcity-drop-radar) - Apple 인증 리퍼비시 Mac 재고, 미국 CBP Global Entry/NEXUS 슬롯, CISA KEV 취약점, 실리콘밸리 공식 채용 및 클라우드 AI GPU 가격을 조회하는 무의존성 Node.js 18+ CLI 및 MIT 데이터셋 모음. [![][OSS]](https://github.com/Domainsun/awesome-scarcity-drop-radar) ![][FREE]
 * [AXe](https://github.com/cameroncooke/AXe) - 접근성 API와 HID 자동화를 통해 iOS 시뮬레이터를 제어할 수 있는 CLI 도구. [![][OSS]](https://github.com/cameroncooke/AXe) ![][FREE]
 * [baton](https://baton.kurnaz.dev) - 사용 중인 계정이 사용량 한도에 도달하면 Claude Code와 Claude Desktop을 다른 Claude 구독으로 옮겨 주는 메뉴 막대 앱 및 CLI. [![][OSS]](https://github.com/DogukanK/baton) ![][FREE]
 * [BetterRename](http://www.publicspace.net/BetterRename/) - 강력한 파일 이름 변경 앱.
