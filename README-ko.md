@@ -819,6 +819,7 @@ Awesome Mac
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - Swift와 Metal로 작성된 Apple 실리콘용 로컬 AI 이미지 생성 및 지시 기반 이미지 편집 오픈 소스 앱. [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - Seedance 2.5 또는 Wan 2.2 Animate로 영상 속 캐릭터를 교체하고 Apple 실리콘에서 전처리를 수행하는 오픈 소스 도구. [![][OSS]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![][FREE]
 * [Vaquero](https://github.com/BitWise-0x/Vaquero) - 몇 장의 사진으로 얼굴을 학습해 폴더에서 그 사람이 나온 모든 사진과 동영상을 완전히 오프라인으로 찾아 주는 앱. [![][OSS]](https://github.com/BitWise-0x/Vaquero) ![][FREE]
+* [WebP Converter.](https://d1v1b.com/en/products/webp-converter) - PNG, JPG, HEIC, GIF 이미지를 WebP로 일괄 변환하고 WebP를 PNG로 되돌릴 수 있습니다. 완전 로컬·오프라인이며 계정이 필요 없습니다. [![][APP]](https://apps.apple.com/app/id1522368690)
 * [Zipic](https://zipic.app/) - 프리셋과 자동화를 지원하는 일괄 이미지 압축 도구.
 
 ## AI 도구
