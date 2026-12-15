@@ -1920,6 +1920,7 @@ Awesome Mac
 * [Zapthen](https://zapthen.com) - 按住右键叫出面板的菜单栏工具，可搜 App、算算式、跳系统设置，选中文字旁边有翻译等操作小条，剪贴板历史和笔记只存本机。 [![Open-Source Software][OSS Icon]](https://github.com/depthsky2016/zapthen) ![Freeware][Freeware Icon]
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
+* [Dayslats](https://github.com/stefankommm/dayslats) - 开源的桌面倒计时小组件，显示距离每个截止日期还剩多少天，以及等待已经过去了多少。 [![][OSS]](https://github.com/stefankommm/dayslats) ![][FREE] ![][NAT]
 
 ### 清理卸载
 
