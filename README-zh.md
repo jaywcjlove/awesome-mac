@@ -1769,6 +1769,7 @@ Awesome Mac
 * [Konverter](https://github.com/davidpraznik/Konverter) - 菜单栏文件转换和图片压缩工具，拖动文件到转盘上即可操作。 [![][OSS]](https://github.com/davidpraznik/Konverter) ![][FREE] ![][NAT]
 * [Kumquat](https://github.com/TheAlexRay/kumquat) - 菜单栏文件转换工具：拖动文件时按一下 Shift，把文件放到转盘上即可转换图片、音频、视频和文档，还支持压缩、OCR、剪辑和标注。 [![][OSS]](https://github.com/TheAlexRay/kumquat) ![][FREE]
 * [Lafz Prompter](https://lafz.waqasrana.space/) - 位于 MacBook 刘海下方的提词器，可在屏幕共享中隐藏，随你说话自动滚动，并以波斯体（Nastaliq）显示乌尔都语。 [![][OSS]](https://github.com/ranawaqas-ai/lafz-prompter) ![][FREE] ![][NAT]
+* [MacNotch](https://github.com/aashrithchittamuru/MacNotch) - 将 MacBook 刘海变成动态岛，显示带专辑封面的音乐控制、时钟计时器、AirPods 电量、充电、音量与亮度，并可同时显示两项活动。 [![][OSS]](https://github.com/aashrithchittamuru/MacNotch) ![][FREE] ![][NAT]
 * [Nook](https://github.com/siliconile/Nook) - 开源刘海应用，提供支持任意播放器（包括浏览器）的正在播放控制、音量与亮度 HUD、专注计时器、提醒事项、任务、Markdown 笔记和文件暂存架。 [![][OSS]](https://github.com/siliconile/Nook) ![][FREE] ![][NAT]
 * [Notch Studio](https://dark-shaun.github.io/NotchStudio/) - 开源刘海岛设计工具，可拖入专注计时器、正在播放、下一场会议和字数目标等小组件，并发布到真实的刘海中。 [![][OSS]](https://github.com/Dark-Shaun/NotchStudio) ![][FREE] ![][NAT]
 * [Openbar](https://openbar.run) - 在刘海中列出 Claude Code、Codex 等 31 种编程代理的会话，可查看完整命令或差异后批准工具调用、回答问题并发送回复，另附菜单栏工具集。 [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
