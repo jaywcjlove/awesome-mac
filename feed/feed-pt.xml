@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:09:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:55:37 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Dayslats</title>
+      <link>https://github.com/stefankommm/dayslats</link>
+      <guid isPermaLink="false">c3bf7951569d213efad0f484123f39c88fd4140a:Dayslats</guid>
+      <pubDate>Tue, 15 Dec 2026 08:55:37 GMT</pubDate>
+      <category>Utilitários / Produtividade</category>
+      <description>Category: Utilitários / Produtividade
+App: Dayslats
+Description: Widgets de contagem regressiva de código aberto para a mesa, que mostram os dias que faltam para cada prazo e quanto da espera já passou.
+Open Source: https://github.com/stefankommm/dayslats
+Commit: Add Dayslats (#5898)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c3bf7951569d213efad0f484123f39c88fd4140a</description>
+      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: Dayslats<br/>Description: Widgets de contagem regressiva de código aberto para a mesa, que mostram os dias que faltam para cada prazo e quanto da espera já passou.<br/>Open Source: https://github.com/stefankommm/dayslats<br/>Commit: Add Dayslats (#5898)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c3bf7951569d213efad0f484123f39c88fd4140a]]></content:encoded>
+    </item>
     <item>
       <title>PurrCore</title>
       <link>https://github.com/aliaksandryasiukatsis/purrcore</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/rgdevment/LinkUnbound
 Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3</description>
       <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: TaBear<br/>Description: Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link.<br/>Website: https://www.tabear.app/<br/>Open Source: https://github.com/rgdevment/LinkUnbound<br/>Commit: Rename LinkUnbound to TaBear (EN/ZH/JA/KO/PT) (#5629)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/062e9aa5edf29fefe1a36194541e886c72e36dd3]]></content:encoded>
-    </item>
-    <item>
-      <title>Tisty</title>
-      <link>https://www.tisty.app/</link>
-      <guid isPermaLink="false">99e83a1cd420caf03914828021aa394eabc69bac:Tisty</guid>
-      <pubDate>Tue, 08 Dec 2026 06:50:22 GMT</pubDate>
-      <category>Ferramentas de Leitura e Escrita / Anotações</category>
-      <description>Category: Ferramentas de Leitura e Escrita / Anotações
-App: Tisty
-Description: Espaço de trabalho local-first e de código aberto para notas, documentos e tarefas em Markdown puro, com sincronização criptografada opcional e servidor MCP local.
-Website: https://www.tisty.app/
-Open Source: https://github.com/rgdevment/Tisty
-Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Anotações<br/>App: Tisty<br/>Description: Espaço de trabalho local-first e de código aberto para notas, documentos e tarefas em Markdown puro, com sincronização criptografada opcional e servidor MCP local.<br/>Website: https://www.tisty.app/<br/>Open Source: https://github.com/rgdevment/Tisty<br/>Commit: Add Tisty to Note-taking (EN/ZH/JA/KO/PT) (#5628)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99e83a1cd420caf03914828021aa394eabc69bac]]></content:encoded>
     </item>
   </channel>
 </rss>
