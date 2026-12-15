@@ -1720,6 +1720,7 @@ Awesome Mac
 * [Mask This](https://github.com/tseylerd/MaskThis) - 在剪贴板中自动遮蔽敏感信息的菜单栏工具。 [![][OSS]](https://github.com/tseylerd/MaskThis) ![][FREE]
 * [Nimclip](https://hukdoesn.github.io/Nimclip/) - 本地优先的剪贴板历史管理工具，支持搜索、标签和图片记录。 [![][OSS]](https://github.com/hukdoesn/Nimclip) ![][FREE] ![][NAT]
 * [OneClip](https://github.com/Wcowin/OneClip) - 简单专业的 macOS 剪贴板管理工具。 [![][OSS]](https://github.com/Wcowin/OneClip) ![][FREE]
+* [Pano](https://getpano.app/) - 适用于 Mac 和 Windows 的剪贴板管理器，历史记录加密保存在本地，默认以纯文本粘贴，从网页复制的命令粘贴到终端前会发出警告。
 * [Paste Quick](https://wangchujiang.com/paste-quick/) - 简洁、注重隐私的剪贴板管理工具。 [![][APP]](https://apps.apple.com/app/paste-quick/6723903021?platform=mac)
 * [Paste](http://pasteapp.me) - 智能剪贴板历史片段管理。 [![][APP]](https://apps.apple.com/cn/app/paste-clipboard-history-manager/id967805235?platform=mac)
 * [Paste It!](https://paste-it.app) - 本地优先的原生剪贴板管理工具，支持视觉卡片、Apple Vision 截图 OCR 检索、自定义文件夹、顺序粘贴队列与可选的只读本地 MCP 服务。 [![][OSS]](https://github.com/yipeng-git/paste-it) ![][FREE] ![][NAT]
