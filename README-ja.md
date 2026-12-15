@@ -1359,6 +1359,7 @@ Awesome Mac
 
 *Macクライアントのあるオンラインストレージの使用をお勧めします*
 
+* [AnyMount X](https://1dot.ai/anymountx) - Google Drive、OneDrive、Dropbox、S3、SFTP、SMB、WebDAV などを Finder のオンデマンドドライブとしてマウント。
 * [Arq](https://www.arqbackup.com/) - AWS、GCP、DropBoxなどをサポートするクラウドストレージバックアップクライアント。
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - Carboniteは最も一般的なデータ損失からMacを保護できる。
 * [Dropbox](https://www.dropbox.com/) - クラウドストレージとファイル同期サービス。 ![][FREE]

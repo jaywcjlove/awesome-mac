@@ -1371,6 +1371,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 *I recommend using online storage with Mac clients*
 
+* [AnyMount X](https://1dot.ai/anymountx) - Mounts Google Drive, OneDrive, Dropbox, S3, SFTP, SMB, WebDAV and other storage as on-demand drives in Finder.
 * [Arq](https://www.arqbackup.com/) - Cloud storage backup client that supports AWS, GCP, DropBox, and more.
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - Carbonite can protect your Mac from all of the most common forms of data loss.
 * [Dropbox](https://www.dropbox.com/) - Cloud storage and file synchronization service. ![][FREE]
