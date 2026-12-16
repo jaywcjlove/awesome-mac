@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:22:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:29:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Peel Good Inc.</title>
+      <link>https://fermium.ltd.uk/apps/peel-good-inc/</link>
+      <guid isPermaLink="false">11c7a21397c77dd71373f1d9af95466beffd7144:Peel Good Inc.</guid>
+      <pubDate>Wed, 16 Dec 2026 09:29:15 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Peel Good Inc.
+Description: 将任意 PDF、截图或 SVG 打印为热敏打印机标签的菜单栏应用，原生支持 Zebra ZPL。
+Website: https://fermium.ltd.uk/apps/peel-good-inc/
+Open Source: https://github.com/Fermium/peel-good-inc
+Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Peel Good Inc.<br/>Description: 将任意 PDF、截图或 SVG 打印为热敏打印机标签的菜单栏应用，原生支持 Zebra ZPL。<br/>Website: https://fermium.ltd.uk/apps/peel-good-inc/<br/>Open Source: https://github.com/Fermium/peel-good-inc<br/>Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144]]></content:encoded>
+    </item>
     <item>
       <title>Hyperbox</title>
       <link>https://hyperbox.email</link>
@@ -719,21 +734,6 @@ Open Source: https://github.com/Fanzzzd/agent-screen
 Commit: Add Agent Screen (#5715)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/05190908601568b7e26eb7deb744c30758e11447</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: Agent Screen<br/>Description: 给 AI agent 单开独立 Mac 虚拟屏并支持一键接手与手机实时画面的菜单栏工具，不抢鼠标，需要 macOS 15 或更高版本。[![][OSS]](https://github.com/Fanzzzd/agent-screen)<br/>Website: https://agentscreen.app<br/>Open Source: https://github.com/Fanzzzd/agent-screen<br/>Commit: Add Agent Screen (#5715)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/05190908601568b7e26eb7deb744c30758e11447]]></content:encoded>
-    </item>
-    <item>
-      <title>Ditto</title>
-      <link>https://jaydev-27.github.io/claude-desktop-ditto/</link>
-      <guid isPermaLink="false">1df1280fa30533359997abb5d53ab6a759ea78ec:Ditto</guid>
-      <pubDate>Sat, 12 Dec 2026 08:42:49 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Ditto
-Description: 开源 AI 工作区，可在免费、本地或自有模型上运行 Claude Code、Codex、OpenCode 等编程代理。
-Website: https://jaydev-27.github.io/claude-desktop-ditto/
-Open Source: https://github.com/JayDev-27/claude-desktop-ditto
-Commit: Add Ditto to AI Tools (#5712)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Ditto<br/>Description: 开源 AI 工作区，可在免费、本地或自有模型上运行 Claude Code、Codex、OpenCode 等编程代理。<br/>Website: https://jaydev-27.github.io/claude-desktop-ditto/<br/>Open Source: https://github.com/JayDev-27/claude-desktop-ditto<br/>Commit: Add Ditto to AI Tools (#5712)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec]]></content:encoded>
     </item>
   </channel>
 </rss>
