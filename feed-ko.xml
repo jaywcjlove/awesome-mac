@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:52:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:24:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>InputBridge</title>
+      <link>https://fourques.github.io/InputBridge/</link>
+      <guid isPermaLink="false">bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200:InputBridge</guid>
+      <pubDate>Wed, 16 Dec 2026 06:24:17 GMT</pubDate>
+      <category>유틸리티 / 생산성</category>
+      <description>Category: 유틸리티 / 생산성
+App: InputBridge
+Description: Mac의 키보드와 마우스로 Linux X11을 제어하고 Finder와 Nautilus 간에 파일을 끌어다 놓을 수 있는 도구.
+Website: https://fourques.github.io/InputBridge/
+Open Source: https://github.com/Fourques/InputBridge
+Commit: Add InputBridge for Mac and Linux keyboard and mouse sharing (#5929)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: InputBridge<br/>Description: Mac의 키보드와 마우스로 Linux X11을 제어하고 Finder와 Nautilus 간에 파일을 끌어다 놓을 수 있는 도구.<br/>Website: https://fourques.github.io/InputBridge/<br/>Open Source: https://github.com/Fourques/InputBridge<br/>Commit: Add InputBridge for Mac and Linux keyboard and mouse sharing (#5929)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200]]></content:encoded>
+    </item>
     <item>
       <title>Adar</title>
       <link>https://adargit.com/</link>
@@ -718,21 +733,6 @@ Open Source: https://github.com/FMDigitech/WireTunnels
 Commit: Add WireTunnels to Proxy and VPN Tools (#5591)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f6e2cbd6fdf764409a85e63ebe64c7080be0a74</description>
       <content:encoded><![CDATA[Category: 프록시 및 VPN 도구<br/>App: WireTunnels<br/>Description: 킬 스위치, 멀티홉, 네트워크 프로필과 선택형 자체 호스팅 서버를 갖춘 오픈 소스 WireGuard 클라이언트.<br/>Website: https://fmdigitech.com/en/wiretunnels<br/>Open Source: https://github.com/FMDigitech/WireTunnels<br/>Commit: Add WireTunnels to Proxy and VPN Tools (#5591)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f6e2cbd6fdf764409a85e63ebe64c7080be0a74]]></content:encoded>
-    </item>
-    <item>
-      <title>Nightingale</title>
-      <link>https://nightingale.cafe</link>
-      <guid isPermaLink="false">d6aad368d46dfc41c526bf7d7c4a4b08f0be3def:Nightingale</guid>
-      <pubDate>Sat, 12 Dec 2026 04:59:06 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: Nightingale
-Description: 보유한 음악 라이브러리에서 보컬을 분리하고 가사 싱크를 맞춘 뒤 음정을 채점하는 오픈소스 노래방 플레이어.
-Website: https://nightingale.cafe
-Open Source: https://github.com/rzru/nightingale
-Commit: Add Nightingale to Audio and Video Tools (#5810)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d6aad368d46dfc41c526bf7d7c4a4b08f0be3def</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Nightingale<br/>Description: 보유한 음악 라이브러리에서 보컬을 분리하고 가사 싱크를 맞춘 뒤 음정을 채점하는 오픈소스 노래방 플레이어.<br/>Website: https://nightingale.cafe<br/>Open Source: https://github.com/rzru/nightingale<br/>Commit: Add Nightingale to Audio and Video Tools (#5810)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d6aad368d46dfc41c526bf7d7c4a4b08f0be3def]]></content:encoded>
     </item>
   </channel>
 </rss>
