@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:22:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:29:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Peel Good Inc.</title>
+      <link>https://fermium.ltd.uk/apps/peel-good-inc/</link>
+      <guid isPermaLink="false">11c7a21397c77dd71373f1d9af95466beffd7144:Peel Good Inc.</guid>
+      <pubDate>Wed, 16 Dec 2026 09:29:15 GMT</pubDate>
+      <category>Utilities / Menu Bar Tools</category>
+      <description>Category: Utilities / Menu Bar Tools
+App: Peel Good Inc.
+Description: Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support.
+Website: https://fermium.ltd.uk/apps/peel-good-inc/
+Open Source: https://github.com/Fermium/peel-good-inc
+Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144</description>
+      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Peel Good Inc.<br/>Description: Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support.<br/>Website: https://fermium.ltd.uk/apps/peel-good-inc/<br/>Open Source: https://github.com/Fermium/peel-good-inc<br/>Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144]]></content:encoded>
+    </item>
     <item>
       <title>Hyperbox</title>
       <link>https://hyperbox.email</link>
@@ -719,21 +734,6 @@ Open Source: https://github.com/Fanzzzd/agent-screen
 Commit: Add Agent Screen (#5715)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/05190908601568b7e26eb7deb744c30758e11447</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: Agent Screen<br/>Description: Menu bar app that gives AI agents dedicated virtual Mac displays, 1-click Takeover, and live Android/iOS phone screens while keeping your mouse free (macOS 15+).<br/>Website: https://agentscreen.app<br/>Open Source: https://github.com/Fanzzzd/agent-screen<br/>Commit: Add Agent Screen (#5715)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/05190908601568b7e26eb7deb744c30758e11447]]></content:encoded>
-    </item>
-    <item>
-      <title>Ditto</title>
-      <link>https://jaydev-27.github.io/claude-desktop-ditto/</link>
-      <guid isPermaLink="false">1df1280fa30533359997abb5d53ab6a759ea78ec:Ditto</guid>
-      <pubDate>Sat, 12 Dec 2026 08:42:49 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Ditto
-Description: Open-source AI workspace that runs Claude Code, Codex, OpenCode and other coding agents on free, local, or your own models.
-Website: https://jaydev-27.github.io/claude-desktop-ditto/
-Open Source: https://github.com/JayDev-27/claude-desktop-ditto
-Commit: Add Ditto to AI Tools (#5712)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Ditto<br/>Description: Open-source AI workspace that runs Claude Code, Codex, OpenCode and other coding agents on free, local, or your own models.<br/>Website: https://jaydev-27.github.io/claude-desktop-ditto/<br/>Open Source: https://github.com/JayDev-27/claude-desktop-ditto<br/>Commit: Add Ditto to AI Tools (#5712)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec]]></content:encoded>
     </item>
   </channel>
 </rss>
