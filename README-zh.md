@@ -1259,6 +1259,7 @@ Awesome Mac
 * [BookShelves](https://getbookshelves.app/) - 集电子书阅读与书库管理于一体的应用，提供公共领域书籍与同步功能。 ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - 漫画库浏览器和阅读器，支持 CBZ、CBR、CB7、CBT 和 PDF 文件。 [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [Comic2Books](https://github.com/manueldidonna/comic2books) - 将漫画转换为电子书的工具。[![][OSS]](https://github.com/manueldidonna/comic2books) ![][FREE]
+* [Glava](https://getglava.app) - 将 Word 书稿排版为印刷版和 EPUB 电子书，并根据页数生成尺寸合适的封面。
 * [Jane Reader](https://janereader.com/) - 阅读你的epub文件。无干扰阅读。 ![][FREE]
 * [Kindle App](https://apps.apple.com/cn/app/kindle-%E7%94%B5%E5%AD%90%E9%98%85%E8%AF%BB%E5%99%A8/id302584613?platform=mac) - 亚马逊 Kindle App 电子书阅读器。
 * [Klib](http://klib.me/cn/) - 全新的 Kindle、Apple Books 标注管理工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/klib-%E6%A0%87%E6%B3%A8-%E7%AC%94%E8%AE%B0%E7%AE%A1%E7%90%86/id1196268448?platform=mac)
