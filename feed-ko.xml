@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:41:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:46:40 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Plugin Organizer</title>
+      <link>https://github.com/Retromadee/plugin-organizer</link>
+      <guid isPermaLink="false">a206ddff990126b1331c19fd381805862e0db5b7:Plugin Organizer</guid>
+      <pubDate>Wed, 16 Dec 2026 11:46:40 GMT</pubDate>
+      <category>오디오 및 비디오 도구</category>
+      <description>Category: 오디오 및 비디오 도구
+App: Plugin Organizer
+Description: FL Studio의 플러그인 목록을 카테고리와 제조사별 폴더로 정리하고, 곡에서 사용하는 플러그인을 보여 줌.
+Open Source: https://github.com/Retromadee/plugin-organizer
+Commit: Add Plugin Organizer (#5954)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a206ddff990126b1331c19fd381805862e0db5b7</description>
+      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Plugin Organizer<br/>Description: FL Studio의 플러그인 목록을 카테고리와 제조사별 폴더로 정리하고, 곡에서 사용하는 플러그인을 보여 줌.<br/>Open Source: https://github.com/Retromadee/plugin-organizer<br/>Commit: Add Plugin Organizer (#5954)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a206ddff990126b1331c19fd381805862e0db5b7]]></content:encoded>
+    </item>
     <item>
       <title>PanelBar</title>
       <link>https://github.com/Retromadee/PanelBar</link>
@@ -719,20 +733,6 @@ Open Source: https://github.com/onekapisch/easy-write
 Commit: Add Easy Write to Translation Tools (#4356)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
       <content:encoded><![CDATA[Category: 번역 도구<br/>App: Easy Write<br/>Description: 기기 내 Apple Intelligence로 선택한 텍스트를 그 자리에서 번역하거나 다시 쓰며, 격식체 또는 비격식체 어조를 고를 수 있습니다.<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
-    </item>
-    <item>
-      <title>HacBox</title>
-      <link>https://github.com/hacrubin/HacBox</link>
-      <guid isPermaLink="false">ed534c47e9147b40524d8a9dcd537c5f76cf6dd2:HacBox</guid>
-      <pubDate>Sun, 13 Dec 2026 03:08:53 GMT</pubDate>
-      <category>프록시 및 VPN 도구</category>
-      <description>Category: 프록시 및 VPN 도구
-App: HacBox
-Description: macOS, Windows, Android용 sing-box 기반 크로스플랫폼 프록시 클라이언트. VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, Clash/Mihomo YAML 가져오기, 앱별 TUN 라우팅 및 AES-256 WebDAV 동기화를 지원합니다.
-Open Source: https://github.com/hacrubin/HacBox
-Commit: Add HacBox to Proxy and VPN Tools (#5754)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2</description>
-      <content:encoded><![CDATA[Category: 프록시 및 VPN 도구<br/>App: HacBox<br/>Description: macOS, Windows, Android용 sing-box 기반 크로스플랫폼 프록시 클라이언트. VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, Clash/Mihomo YAML 가져오기, 앱별 TUN 라우팅 및 AES-256 WebDAV 동기화를 지원합니다.<br/>Open Source: https://github.com/hacrubin/HacBox<br/>Commit: Add HacBox to Proxy and VPN Tools (#5754)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2]]></content:encoded>
     </item>
   </channel>
 </rss>
