@@ -1587,6 +1587,7 @@ Awesome Mac
 * [Earth Now](https://hensobo.github.io/earth-now/) - 将实时 3D 地球设为桌面壁纸，呈现真实的太阳位置、城市灯光和卫星云图。 [![][OSS]](https://github.com/Hensobo/earth-now) ![][FREE]
 * [escrcpy](https://github.com/viarotel-org/escrcpy) - 使用图形化的 Scrcpy 显示和控制您的 Android 设备，由 Electron 驱动。[![][OSS]](https://github.com/viarotel-org/escrcpy) ![][FREE]
 * [eZip](http://ezip.awehunt.com) - 轻量压缩解压工具，支持 ZIP、RAR、7Z 等常见格式。 ![][FREE]
+* [Fidget](https://omesser.github.io/fidget/) - 一款桌面宠物，你可以戳它、扔它，或者附身并像平台跳跃游戏一样在桌面上操控它，还可以通过你已经在用的 AI 代理，用角色的口吻和你聊天。 [![][OSS]](https://github.com/omesser/fidget) ![][FREE]
 * [Final2x](https://github.com/Tohrusky/Final2x) - 这是一个强大的工具，允许使用多种模型对图像进行任意大小的超分辨率处理，旨在提高图像的分辨率和质量，使其更加清晰和详细。[![][OSS]](https://github.com/Tohrusky/Final2x) ![][FREE]
 * [f.lux](https://justgetflux.com/) - 自动调整您的电脑屏幕，以匹配亮度。![][FREE]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - 通过菜单栏或快捷键快速切换灰度显示。 [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
