@@ -1609,6 +1609,7 @@ Awesome Mac
 * [ClipMenu](http://www.clipmenu.com) - Mac OS X用クリップボードマネージャー。 [![][OSS]](https://github.com/naotaka/ClipMenu) ![][FREE]
 * [Clippy](https://github.com/yarasaa/Clippy) - コンテンツ認識プレビュー、AI変換、内蔵スクリーンショットエディター、ファイルコンバーターを備えたスマートなクリップボードマネージャー。 [![][OSS]](https://github.com/yarasaa/Clippy) ![][FREE]
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - 検索、ピン留め、⌘⇧V での復元に対応した無料のクリップボード履歴ツール。テキスト、リンク、画像、ファイルをローカルに保存。 [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]
+* [Cliphoard](https://cliphoard.dev/) - Secure Enclave 暗号化、テキスト・PDF・スクリーンショット・音声動画のローカル AI 検索、Touch ID 保護と集中モード NSFW フィルター、履歴インポート、安全なローカル MCP を備えたネイティブクリップボードマネージャー。 [![][OSS]](https://github.com/AntreasAntoniou/cliphoard) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6826053514?platform=mac)
 * [ClipHistory](https://github.com/weiykong/ClipHistory) - ホットキー即時表示、検索、ピン留め、テキスト/画像履歴に対応した軽量なネイティブクリップボードマネージャー。 [![][OSS]](https://github.com/weiykong/ClipHistory) ![][FREE]
 * [Clipivo](https://clipivo.jishnumahanta.in) - クリップボード履歴を検索しやすく整理し、プライベートに保つローカルファーストのネイティブクリップボードマネージャー。 ![][FREE] ![][NAT]
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - 入力しながら絞り込み、1キーで貼り付けできるキーボード重視のクリップボード履歴ポップアップ。 [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
