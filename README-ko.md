@@ -835,6 +835,7 @@ Awesome Mac
 * [AppuBot](https://appubot.com) - 각자 역할을 맡은 봇들이 서로 작업을 넘겨주며 실제 앱과 파일에서 일하는 오픈 소스(Apache 2.0) AI 봇 팀으로, 이미 쓰고 있는 Claude, ChatGPT, Cursor, Grok 또는 Copilot 요금제로 실행. [![][OSS]](https://github.com/sarthakguptadev/AppuBot) ![][FREE]
 * [AQBot](https://app.aqbot.top/) - 다중 제공자 채팅, 에이전트 워크플로, 지식 베이스, MCP 도구, OpenAI 호환 API 게이트웨이를 지원하는 오픈 소스 데스크톱 AI 작업 공간. [![][OSS]](https://github.com/AQBot-Desktop/AQBot) ![][FREE]
 * [Aris](https://arismac.app) - 말하거나 입력하면 이미 쓰는 AI로 앱에서 작업을 수행하고, 보내기·쓰기·삭제 전에는 먼저 확인하는 MacBook 노치 속 오픈 소스 AI 에이전트. [![][OSS]](https://github.com/LumenJSN/Aris) ![][FREE]
+* [AtAt](https://atatapp.com/) - 모든 텍스트 입력란에서 `@@`로 Claude Code, Codex, API 키, Ollama 또는 Siri AI를 호출하는 네이티브 Mac AI 어시스턴트로, 스크린샷, 스크롤 캡처, 클립보드 기록, TabTab 자동완성, 음성 입력 및 `atat` CLI를 포함합니다. ![][NAT]
 * [Atomic Agent](https://atomicagent.io/) - 오픈 웨이트 모델을 기기에서 완전히 실행하는 로컬 우선 CLI 및 TUI 코딩 에이전트. MCP와 56개의 기본 제공 도구 지원. [![][OSS]](https://github.com/AtomicBot-ai/atomic-agent) ![][FREE]
 * [Atomic Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - 로컬 및 클라우드 모델을 지원하는 MCP 기반 오픈 소스 AI 채팅 클라이언트. [![][OSS]](https://github.com/AtomicBot-ai/Atomic-Chat)
 * [Atticus](https://saarthurr.github.io/atticus-mac/) - Claude 요금제로 실행되는 오픈 소스 음성 비서. 한 번 수행한 작업을 학습하며 받아쓰기, 화면 안내, 백그라운드 에이전트를 지원. [![][OSS]](https://github.com/SaarthurR/atticus-mac) ![][FREE]
