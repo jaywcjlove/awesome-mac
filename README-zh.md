@@ -1230,6 +1230,7 @@ Awesome Mac
 * [Notion](https://www.notion.so/zh-cn) - 富文本云笔记管理软件，支持多平台客户端。![][FREE]
 * [OATS](https://github.com/ariso-ai/oats) - 开源本地优先会议笔记应用，支持实时转写、说话人标签、AI 摘要和完全离线的端侧模式。 [![][OSS]](https://github.com/ariso-ai/oats) ![][FREE]
 * [OneNote](https://www.onenote.com/) - 微软笔记应用。 ![][FREE]
+* [Pense-bête](https://apps.elpisia.com/en/pensebete) - 悬浮在 MacBook 刘海正下方的便签和清单，在每个桌面上都可见。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6827675585?platform=mac)
 * [Pinto Notes](https://pintonotes.com/) - 开源笔记应用，ChatGPT、Claude 等 AI 助手可通过 MCP 搜索和编辑笔记，每处 AI 修改都会高亮显示并可撤销。 [![][OSS]](https://github.com/pinto-notes/pinto-notes) ![][FREE] ![][NAT]
 * [Quiver](http://happenapps.com/#quiver) - 程序猿的笔记本。
 * [Revu](https://revu.cards/) - 本地优先的间隔重复学习应用，支持 FSRS 排程和 Anki 导入。 [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]
