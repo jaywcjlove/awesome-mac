@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:45:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:46:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sail</title>
+      <link>https://github.com/unreadcode/sail</link>
+      <guid isPermaLink="false">3d21235ae2e2772709d8f9ca3d69eb2ca1eec913:Sail</guid>
+      <pubDate>Wed, 16 Dec 2026 09:46:26 GMT</pubDate>
+      <category>Proxy and VPN Tools</category>
+      <description>Category: Proxy and VPN Tools
+App: Sail
+Description: Native sing-box proxy client with system proxy and TUN modes, subscriptions, rule-based routing, and live traffic monitoring.
+Open Source: https://github.com/unreadcode/sail
+Commit: Add Sail to Proxy and VPN Tools (#5950)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d21235ae2e2772709d8f9ca3d69eb2ca1eec913</description>
+      <content:encoded><![CDATA[Category: Proxy and VPN Tools<br/>App: Sail<br/>Description: Native sing-box proxy client with system proxy and TUN modes, subscriptions, rule-based routing, and live traffic monitoring.<br/>Open Source: https://github.com/unreadcode/sail<br/>Commit: Add Sail to Proxy and VPN Tools (#5950)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d21235ae2e2772709d8f9ca3d69eb2ca1eec913]]></content:encoded>
+    </item>
     <item>
       <title>DualSenseMac</title>
       <link>https://github.com/samuelsluiter-cyber/DualSenseMac</link>
@@ -720,20 +734,6 @@ Open Source: https://github.com/Vjex/SafeLock
 Commit: Add Safe Lock to Security Tools (#5747)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d</description>
       <content:encoded><![CDATA[Category: Security Tools<br/>App: Safe Lock<br/>Description: Locks your Mac when someone else opens your Slack or when you walk away, using on-device face checks.<br/>Open Source: https://github.com/Vjex/SafeLock<br/>Commit: Add Safe Lock to Security Tools (#5747)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d]]></content:encoded>
-    </item>
-    <item>
-      <title>DockFixer</title>
-      <link>https://reppden.github.io/dockfixer/</link>
-      <guid isPermaLink="false">f478b20e24b05d6fd5f5daeeb94efc1ac3621be1:DockFixer</guid>
-      <pubDate>Sat, 12 Dec 2026 12:05:19 GMT</pubDate>
-      <category>Utilities / Window Management</category>
-      <description>Category: Utilities / Window Management
-App: DockFixer
-Description: Keeps your windows right at the edge of the Dock, never under it, even as the Dock grows, shrinks or moves to another monitor.
-Website: https://reppden.github.io/dockfixer/
-Commit: Add DockFixer (#5749)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f478b20e24b05d6fd5f5daeeb94efc1ac3621be1</description>
-      <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: DockFixer<br/>Description: Keeps your windows right at the edge of the Dock, never under it, even as the Dock grows, shrinks or moves to another monitor.<br/>Website: https://reppden.github.io/dockfixer/<br/>Commit: Add DockFixer (#5749)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f478b20e24b05d6fd5f5daeeb94efc1ac3621be1]]></content:encoded>
     </item>
   </channel>
 </rss>
