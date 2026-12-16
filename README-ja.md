@@ -1758,6 +1758,7 @@ Awesome Mac
 * [One Switch](https://fireball.studio/oneswitch) - Macのメニューバーにさまざまなスイッチを追加するメニューバーアプリ。
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - オールインワンのメニューバーアプリ。MacBook Proのノッチ非表示、ダークモード、AirPods、ショートカットなど[![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
 * [Pandan](https://sindresorhus.com/pandan) - メニューバーでの時間認識。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1569600264?platform=mac)
+* [PanelBar](https://github.com/Retromadee/PanelBar) - macOS 13〜15向けのメニューバー用コントロールパネル。コントロールの移動、サイズ変更、追加、削除ができ、自分のショートカットやアプリも追加可能。 [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
 * [Peninsula](https://github.com/Celve/Peninsula) - ウィンドウ切り替え、通知、ファイルストレージに焦点を当てたmacOS用ダイナミックペニンシュラ。 [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
 * [PowerMeister](https://naden.co) - MacBookのエネルギーを節約し、バッテリー寿命を改善。
 * [Profisor](https://github.com/yefga/Profisor) - メニューバーから現在のプロジェクトの Xcode プロビジョニングプロファイルを切り替え。 [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
