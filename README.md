@@ -1588,6 +1588,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Mullvad VPN](https://mullvad.net) - Privacy-focused VPN service with anonymous accounts and flat-rate access. [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
 * [Outline](https://getoutline.org/) - Outline makes it easy to create a VPN server, giving anyone access to the free and open internet. [![][OSS]](https://github.com/Jigsaw-Code) ![][FREE]
 * [Pax Connect](https://paxproxy.org/) - Native Pure AppKit sing-box proxy client with per-executable TUN routing, fail-closed pinned routes, local AI CLI usage analysis, and 59 local MCP tools. [![][OSS]](https://github.com/Moore-developers/pax-connect-app) ![][FREE] ![][NAT]
+* [Rayfish](https://rayfish.xyz/) - Open-source peer-to-peer mesh VPN over iroh that connects devices without an account or control server. [![][OSS]](https://github.com/rayfish/rayfish) ![][FREE] ![][NAT]
 * [RerouteMe](https://nadenco.gumroad.com/l/rerouteme) - An easy one-click macOS Proxy Configuration app. ![][FREE]
 * [Sail](https://github.com/unreadcode/sail) - Native sing-box proxy client with system proxy and TUN modes, subscriptions, rule-based routing, and live traffic monitoring. [![][OSS]](https://github.com/unreadcode/sail) ![][FREE] ![][NAT]
 * [ShadowsocksX-NG](https://github.com/qiuyuzhou/ShadowsocksX-NG) - Next generation of ShadowsocksX. [![][OSS] ![][FREE]](https://github.com/qiuyuzhou/ShadowsocksX-NG)
