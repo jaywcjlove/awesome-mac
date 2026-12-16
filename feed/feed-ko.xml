@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:45:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:46:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sail</title>
+      <link>https://github.com/unreadcode/sail</link>
+      <guid isPermaLink="false">3d21235ae2e2772709d8f9ca3d69eb2ca1eec913:Sail</guid>
+      <pubDate>Wed, 16 Dec 2026 09:46:26 GMT</pubDate>
+      <category>프록시 및 VPN 도구</category>
+      <description>Category: 프록시 및 VPN 도구
+App: Sail
+Description: 시스템 프록시와 TUN 모드, 구독, 규칙 기반 라우팅, 실시간 트래픽 모니터링을 지원하는 sing-box 기반 네이티브 프록시 클라이언트.
+Open Source: https://github.com/unreadcode/sail
+Commit: Add Sail to Proxy and VPN Tools (#5950)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d21235ae2e2772709d8f9ca3d69eb2ca1eec913</description>
+      <content:encoded><![CDATA[Category: 프록시 및 VPN 도구<br/>App: Sail<br/>Description: 시스템 프록시와 TUN 모드, 구독, 규칙 기반 라우팅, 실시간 트래픽 모니터링을 지원하는 sing-box 기반 네이티브 프록시 클라이언트.<br/>Open Source: https://github.com/unreadcode/sail<br/>Commit: Add Sail to Proxy and VPN Tools (#5950)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d21235ae2e2772709d8f9ca3d69eb2ca1eec913]]></content:encoded>
+    </item>
     <item>
       <title>DualSenseMac</title>
       <link>https://github.com/samuelsluiter-cyber/DualSenseMac</link>
@@ -719,21 +733,6 @@ Open Source: https://github.com/plan-teddy/QuickFaceBlur
 Commit: Add QuickFaceBlur to Design and Product &gt; Other Tools (#4734)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7</description>
       <content:encoded><![CDATA[Category: 디자인 및 제품 / 기타 도구<br/>App: QuickFaceBlur<br/>Description: 선택적 블러 해제, 일괄 내보내기, EXIF/GPS 자동 제거를 지원하는 오픈 소스 오프라인 얼굴·번호판 블러 앱.<br/>Open Source: https://github.com/plan-teddy/QuickFaceBlur<br/>Commit: Add QuickFaceBlur to Design and Product &gt; Other Tools (#4734)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7]]></content:encoded>
-    </item>
-    <item>
-      <title>Ditto</title>
-      <link>https://jaydev-27.github.io/claude-desktop-ditto/</link>
-      <guid isPermaLink="false">1df1280fa30533359997abb5d53ab6a759ea78ec:Ditto</guid>
-      <pubDate>Sat, 12 Dec 2026 08:42:49 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: Ditto
-Description: Claude Code, Codex, OpenCode 등 코딩 에이전트를 무료, 로컬 또는 자체 모델로 실행하는 오픈 소스 AI 워크스페이스.
-Website: https://jaydev-27.github.io/claude-desktop-ditto/
-Open Source: https://github.com/JayDev-27/claude-desktop-ditto
-Commit: Add Ditto to AI Tools (#5712)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: Ditto<br/>Description: Claude Code, Codex, OpenCode 등 코딩 에이전트를 무료, 로컬 또는 자체 모델로 실행하는 오픈 소스 AI 워크스페이스.<br/>Website: https://jaydev-27.github.io/claude-desktop-ditto/<br/>Open Source: https://github.com/JayDev-27/claude-desktop-ditto<br/>Commit: Add Ditto to AI Tools (#5712)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec]]></content:encoded>
     </item>
   </channel>
 </rss>
