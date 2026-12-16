@@ -387,6 +387,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Paste** - Keep track of your clipboard.
   * Website: [pasteapp.me](http://pasteapp.me/)
   * Download: [Download](https://pasteapp.io/download)
+* **Reroute** - Link router that acts as the default browser and opens each link in the browser its per-site rule picks; links with no rule bring up a small picker. $1.99 once.
+  * Website: [reroute.korchasa.dev](https://reroute.korchasa.dev/)
+  * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6781828998?mt=12)
 * **Scry** - Personal remote desktop for the Macs, PCs and Linux boxes you own. Works at the lock screen, sends files mid-session and copies and pastes both ways. From $9.99/month.
   * Website: [bravely.dev/scry](https://bravely.dev/scry)
   * Download: [Download](https://bravely.dev/downloads/Scry.dmg)
