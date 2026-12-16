@@ -2003,7 +2003,7 @@ Awesome Mac
 * [Fannic](https://github.com/HanryYu/Fannic) - 解决 Mac 高负载散热不可控问题的原生风扇控制工具：自定义温度-转速曲线、随温度变色的菜单栏控制面板、定时定速及防失控 XPC 辅助服务。 [![][OSS]](https://github.com/HanryYu/Fannic) ![][FREE] ![][NAT]
 * [FanPilot](https://github.com/zyvren/FanPilot) - Apple Silicon Mac 的风扇控制与温度监控：菜单栏温度，手动、最大、自动加速规则或自定义曲线，带安全保护的辅助进程和命令行工具。 [![][OSS]](https://github.com/zyvren/FanPilot) ![][FREE] ![][NAT]
 * [FanShift](https://github.com/KrisWonka/FanShift) - 适用于 Apple Silicon Mac 的菜单栏风扇控制工具，用一个全局快捷键在自己设定的几条温度曲线之间切换。 [![][OSS]](https://github.com/KrisWonka/FanShift) ![][FREE] ![][NAT]
-* [FixStat](https://github.com/BurakFixLab/fixstat) - 面向 Mac 维修的菜单栏监控与诊断工具：按机型命名的传感器、电池电芯数据、SSD SMART（含 USB 外接硬盘）、内核崩溃记录和引导式硬件测试。 [![][OSS]](https://github.com/BurakFixLab/fixstat) ![][FREE] ![][NAT]
+* [FixStat](https://github.com/Lapsely/fixstat) - 面向 Mac 维修的菜单栏监控与诊断工具：按机型命名的传感器、电池电芯数据、SSD SMART（含 USB 外接硬盘）、内核崩溃记录和引导式硬件测试。 [![][OSS]](https://github.com/Lapsely/fixstat) ![][FREE] ![][NAT]
 * [Freshen](https://freshen.gatheon.com) - 更新「应用程序」里所有 App，新版本取自各 App 自己的更新源、Homebrew、GitHub 或 App Store，旧版本保留 3 天可还原，还带一份核对过开发者签名的 App 目录。 [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]
 * [ftop](https://github.com/Nongfsq/ftop) - 可任意缩放的 Apple Silicon 浮动系统监视器，显示每个核心的占用与频率、GPU、内存压力和网络。 [![][OSS]](https://github.com/Nongfsq/ftop) ![][FREE] ![][NAT]
 * [gfxCardStatus](https://gfx.io/) - 控制Mac独立显卡与集成显卡之间的切换。![][FREE]
