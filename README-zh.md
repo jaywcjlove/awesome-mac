@@ -1462,6 +1462,7 @@ Awesome Mac
 
 ## 教育
 
+* [Alopo](https://tryalopo.com/) - 大声练习英语口语：AI 像打电话一样回应你，完全在 Mac 本地运行，无需账号。需要 Apple 芯片和 macOS 15。 ![][FREE]
 * [Bento](https://takeitapart.app/) - 学习软件是如何运作的：提问即可得到代码能直接运行的课程，或粘贴 GitHub 仓库，用一张图和通俗的语言看懂整个应用。 [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - 住在刘海里的学习助手，一边朗读讲解屏幕上的内容，一边在上面画图标注。 [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - 用 ⌥A 查询屏幕上的任意单词，支持 PDF 和图片，并保存到可搜索的本地词库。 ![][FREE]
