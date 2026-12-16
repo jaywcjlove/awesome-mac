@@ -1158,6 +1158,7 @@ Awesome Mac
 * [CanaryMail](https://canarymail.io/) - PGPサポートとAIアシスタンスが内蔵されたMacおよびiPhone用のセキュアなメールアプリ。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/canary-mail-email-meet-ai/id1236045954?platform=mac)
 * [ElectronMail](https://github.com/vladimiry/ElectronMail) - Electronベースの非公式ProtonMailデスクトップクライアント。 [![][OSS]](https://github.com/vladimiry/ElectronMail) ![][FREE]
 * [Foxmail](http://www.foxmail.com/mac/en) - 高速メールクライアント。 ![][FREE]
+* [Hyperbox](https://hyperbox.email) - オフライン検索を備え、HTML メールを Web ビューなしで描画する、Rust と Qt で書かれたオープンソースのメール・カレンダークライアント。 [![][OSS]](https://github.com/daedlock/hyperbox) ![][FREE]
 * [MailTags](https://smallcubed.com/) - タグを使用してメールを整理し、スケジュールを管理。
 * [Mailspring](https://getmailspring.com/) - 美しく、高速で、完全にオープンソースのメールクライアント。 [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]
 * [N1](https://www.nylas.com/) - 拡張可能なオープンソースのメールアプリ。開発者は無料、Proは月額$7。 ![][OSS]
