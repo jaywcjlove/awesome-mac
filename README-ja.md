@@ -354,6 +354,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 最小限のMarkdown風構文で小説を書くためのオープンソースプレーンテキストエディタ。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - ライターのための定番ワードプロセッサ。
 * [THORN](https://thorn.so) - パーソナルライティングとWebサイト構築に必要なすべてを。
+* [QuillPress](https://wpoid.com/quillpress-pro/) - Gutenbergブロック、メディアライブラリ検索、SEO/AEO/GEOチェック、BYOK・ローカルOllama AIを備えた3.7 MBのネイティブSwiftUI製macOS向けWordPress執筆スタジオ。[![][OSS]](https://github.com/arunpd/quillpress) ![][FREE] ![][NAT]
 
 ### 電子書籍
 

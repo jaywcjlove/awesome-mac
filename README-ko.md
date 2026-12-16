@@ -327,6 +327,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 소설 작성을 위한 오픈 소스 일반 텍스트 편집기. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - 작가를 위한 전형적인 워드 프로세서.
 * [THORN](https://thorn.so) - 개인 쓰기 및 웹사이트 구축을 위한 모든 것.
+* [QuillPress](https://wpoid.com/quillpress-pro/) - Gutenberg 블록, 미디어 라이브러리 검색, SEO/AEO/GEO 체크리스트 및 BYOK/로컬 Ollama AI를 지원하는 3.7 MB 네이티브 SwiftUI macOS WordPress 글쓰기 스튜디오. [![][OSS]](https://github.com/arunpd/quillpress) ![][FREE] ![][NAT]
 
 ### 전자책
 
