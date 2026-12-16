@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:49:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:50:58 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DockTwin</title>
+      <link>https://github.com/docktwin356/DockTwin</link>
+      <guid isPermaLink="false">9117838b710062760a92616dc8db72135eb3d218:DockTwin</guid>
+      <pubDate>Wed, 16 Dec 2026 09:50:58 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: DockTwin
+Description: 开源应用，在第二块显示器上实时镜像程序坞，包含相同的应用、放大效果、浅色/深色模式，并支持触摸屏。
+Open Source: https://github.com/docktwin356/DockTwin
+Commit: Add DockTwin to Quality of Life Improvements (#5951)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9117838b710062760a92616dc8db72135eb3d218</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: DockTwin<br/>Description: 开源应用，在第二块显示器上实时镜像程序坞，包含相同的应用、放大效果、浅色/深色模式，并支持触摸屏。<br/>Open Source: https://github.com/docktwin356/DockTwin<br/>Commit: Add DockTwin to Quality of Life Improvements (#5951)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9117838b710062760a92616dc8db72135eb3d218]]></content:encoded>
+    </item>
     <item>
       <title>Refbin</title>
       <link>https://github.com/unreadcode/refbin</link>
@@ -720,20 +734,6 @@ Open Source: https://github.com/onekapisch/easy-write
 Commit: Add Easy Write to Translation Tools (#4356)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
       <content:encoded><![CDATA[Category: 翻译工具<br/>App: Easy Write<br/>Description: 使用设备端 Apple Intelligence 就地翻译或改写所选文本，可选正式或非正式语气。<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
-    </item>
-    <item>
-      <title>HacBox</title>
-      <link>https://github.com/hacrubin/HacBox</link>
-      <guid isPermaLink="false">ed534c47e9147b40524d8a9dcd537c5f76cf6dd2:HacBox</guid>
-      <pubDate>Sun, 13 Dec 2026 03:08:53 GMT</pubDate>
-      <category>科学上网</category>
-      <description>Category: 科学上网
-App: HacBox
-Description: 基于 sing-box 的跨平台代理客户端（支持 macOS、Windows 与 Android），支持 VLESS (XHTTP/ECH)、Hysteria2、TUIC、TrustTunnel、NaiveProxy、MASQUE、Clash/Mihomo 订阅导入、分应用 TUN 路由与 AES-256 WebDAV 同步。
-Open Source: https://github.com/hacrubin/HacBox
-Commit: Add HacBox to Proxy and VPN Tools (#5754)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2</description>
-      <content:encoded><![CDATA[Category: 科学上网<br/>App: HacBox<br/>Description: 基于 sing-box 的跨平台代理客户端（支持 macOS、Windows 与 Android），支持 VLESS (XHTTP/ECH)、Hysteria2、TUIC、TrustTunnel、NaiveProxy、MASQUE、Clash/Mihomo 订阅导入、分应用 TUN 路由与 AES-256 WebDAV 同步。<br/>Open Source: https://github.com/hacrubin/HacBox<br/>Commit: Add HacBox to Proxy and VPN Tools (#5754)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2]]></content:encoded>
     </item>
   </channel>
 </rss>
