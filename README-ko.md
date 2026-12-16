@@ -1264,6 +1264,7 @@ Awesome Mac
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/) - 악성코드, 애드웨어, 웹 위협을 검사하는 보안 도구. ![][FREE]
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 영구적인 설치가 발생할 때 경고. [![][OSS]](https://github.com/objective-see/BlockBlock)
 * [ClearanceKit](https://craigjbass.github.io/clearancekit/) - 보호 경로용 정책 기반 파일 접근 제어 도구. [![][OSS]](https://github.com/craigjbass/clearancekit) ![][NAT]
+* [Curtain](https://clydetools.com/) - OpenAI Skydive, Claude CUA 등 AI 스크린 에이전트와 화면 공유를 위한 화면 녹화 권한 불필요 네이티브 Swift 6 프라이버시 블랙아웃 및 오클릭 차단 도구. ![][NAT]
 * [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - dylib 하이재킹 위험이 있는 앱을 검사하는 도구. ![][FREE]
 * [fob](https://getfob.app) - SSH 키를 Secure Enclave에 저장하고 사용할 때마다 Touch ID로 인증하는 메뉴 막대 SSH 에이전트. [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
 * [Hey Mac](https://heymacapp.com/) - 기기 내 얼굴 인식으로 잠금 화면을 해제하고 선택한 앱에 프라이버시 보호막을 제공하는 도구. [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]
