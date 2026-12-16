@@ -334,6 +334,7 @@ Awesome Mac
 * [BookShelves](https://getbookshelves.app/) - 퍼블릭 도메인 도서와 동기화를 지원하는 전자책 리더 및 라이브러리 관리자. ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - PDF, EPUB, CHM, MOBI를 위한 탭 스타일 전자책 리더. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - CBZ, CBR, CB7, CBT, PDF 파일을 위한 만화 라이브러리 브라우저 및 리더. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
+* [Glava](https://getglava.app) - Word 원고를 인쇄용 PDF와 EPUB으로 조판하고 페이지 수에 맞춰 표지를 만드는 도구.
 * [iChm](https://github.com/NSGod/ichm) - CHM 파일용 전자책 리더. [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
 * [Kindle App](https://www.amazon.com/l/16571048011) - Amazon Kindle 공식 앱.
 * [Klib](http://klib.me/) - Kindle 및 iBooks의 하이라이트를 관리하는 새로운 방법. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?at=1000lv4R&ct=klib_me&platform=mac)
