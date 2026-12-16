@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:52:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:24:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>InputBridge</title>
+      <link>https://fourques.github.io/InputBridge/</link>
+      <guid isPermaLink="false">bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200:InputBridge</guid>
+      <pubDate>Wed, 16 Dec 2026 06:24:17 GMT</pubDate>
+      <category>ユーティリティ / 生産性ツール</category>
+      <description>Category: ユーティリティ / 生産性ツール
+App: InputBridge
+Description: Mac のキーボードとマウスで Linux X11 を操作し、Finder と Nautilus の間でファイルをドラッグ＆ドロップできるツール。
+Website: https://fourques.github.io/InputBridge/
+Open Source: https://github.com/Fourques/InputBridge
+Commit: Add InputBridge for Mac and Linux keyboard and mouse sharing (#5929)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: InputBridge<br/>Description: Mac のキーボードとマウスで Linux X11 を操作し、Finder と Nautilus の間でファイルをドラッグ＆ドロップできるツール。<br/>Website: https://fourques.github.io/InputBridge/<br/>Open Source: https://github.com/Fourques/InputBridge<br/>Commit: Add InputBridge for Mac and Linux keyboard and mouse sharing (#5929)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200]]></content:encoded>
+    </item>
     <item>
       <title>Adar</title>
       <link>https://adargit.com/</link>
@@ -718,21 +733,6 @@ Open Source: https://github.com/FMDigitech/WireTunnels
 Commit: Add WireTunnels to Proxy and VPN Tools (#5591)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f6e2cbd6fdf764409a85e63ebe64c7080be0a74</description>
       <content:encoded><![CDATA[Category: プロキシ・VPNツール<br/>App: WireTunnels<br/>Description: キルスイッチ、マルチホップ、ネットワークプロファイル、任意のセルフホストサーバーを備えたオープンソースの WireGuard クライアント。<br/>Website: https://fmdigitech.com/en/wiretunnels<br/>Open Source: https://github.com/FMDigitech/WireTunnels<br/>Commit: Add WireTunnels to Proxy and VPN Tools (#5591)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2f6e2cbd6fdf764409a85e63ebe64c7080be0a74]]></content:encoded>
-    </item>
-    <item>
-      <title>Nightingale</title>
-      <link>https://nightingale.cafe</link>
-      <guid isPermaLink="false">d6aad368d46dfc41c526bf7d7c4a4b08f0be3def:Nightingale</guid>
-      <pubDate>Sat, 12 Dec 2026 04:59:06 GMT</pubDate>
-      <category>オーディオ・ビデオツール</category>
-      <description>Category: オーディオ・ビデオツール
-App: Nightingale
-Description: 手持ちの音楽ライブラリからボーカルを分離して歌詞を同期し、音程を採点するオープンソースのカラオケプレイヤー。
-Website: https://nightingale.cafe
-Open Source: https://github.com/rzru/nightingale
-Commit: Add Nightingale to Audio and Video Tools (#5810)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d6aad368d46dfc41c526bf7d7c4a4b08f0be3def</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Nightingale<br/>Description: 手持ちの音楽ライブラリからボーカルを分離して歌詞を同期し、音程を採点するオープンソースのカラオケプレイヤー。<br/>Website: https://nightingale.cafe<br/>Open Source: https://github.com/rzru/nightingale<br/>Commit: Add Nightingale to Audio and Video Tools (#5810)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d6aad368d46dfc41c526bf7d7c4a4b08f0be3def]]></content:encoded>
     </item>
   </channel>
 </rss>
