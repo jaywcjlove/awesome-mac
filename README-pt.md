@@ -1931,6 +1931,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Loop](https://github.com/MrKai77/Loop) - Gerenciamento de janelas com elegância. ![][FREE] [![][OSS]](https://github.com/MrKai77/Loop)
 * [LumaRing](https://github.com/potatoQi/LumaRing) - Menu radial para alternar entre apps, janelas e abas do navegador. [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
 * [MacsyZones](https://macsyzones.com/) - Organize suas janelas com facilidade e aumente sua produtividade. [![][OSS]](https://github.com/rohanrhu/MacsyZones) ![][FREE]
+* [MacZones](https://maczones.app/) - Gerenciador de janelas para desenhar suas próprias zonas e encaixar janelas nelas, com um layout para cada monitor. ![][NAT]
 * [Lasso](https://thelasso.app) - Gerenciador de janelas intuitivo e fácil de usar, baseado em grade.
 * [Magnet](https://magnet.crowdcafe.com/) - Gerenciador de janelas que mantém seu espaço de trabalho organizado. [![][APP]](https://apps.apple.com/us/app/id441258766?platform=mac)
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - Lançador controlado pelo ponteiro para ações rápidas nas bordas da tela e troca de apps. ![][OSS] [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
