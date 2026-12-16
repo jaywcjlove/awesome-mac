@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:24:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:22:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Hyperbox</title>
+      <link>https://hyperbox.email</link>
+      <guid isPermaLink="false">ab3d575f5a9a7d02addb4e4c27298a91407f75fc:Hyperbox</guid>
+      <pubDate>Wed, 16 Dec 2026 09:22:15 GMT</pubDate>
+      <category>通信 / Email</category>
+      <description>Category: 通信 / Email
+App: Hyperbox
+Description: 使用 Rust 和 Qt 编写的开源邮件和日历客户端，支持离线搜索，HTML 邮件不经网页视图直接绘制。
+Website: https://hyperbox.email
+Open Source: https://github.com/daedlock/hyperbox
+Commit: Add Hyperbox to Email Clients (#5939)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc</description>
+      <content:encoded><![CDATA[Category: 通信 / Email<br/>App: Hyperbox<br/>Description: 使用 Rust 和 Qt 编写的开源邮件和日历客户端，支持离线搜索，HTML 邮件不经网页视图直接绘制。<br/>Website: https://hyperbox.email<br/>Open Source: https://github.com/daedlock/hyperbox<br/>Commit: Add Hyperbox to Email Clients (#5939)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc]]></content:encoded>
+    </item>
     <item>
       <title>InputBridge</title>
       <link>https://fourques.github.io/InputBridge/index-zh.html</link>
@@ -719,20 +734,6 @@ Open Source: https://github.com/JayDev-27/claude-desktop-ditto
 Commit: Add Ditto to AI Tools (#5712)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: Ditto<br/>Description: 开源 AI 工作区，可在免费、本地或自有模型上运行 Claude Code、Codex、OpenCode 等编程代理。<br/>Website: https://jaydev-27.github.io/claude-desktop-ditto/<br/>Open Source: https://github.com/JayDev-27/claude-desktop-ditto<br/>Commit: Add Ditto to AI Tools (#5712)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec]]></content:encoded>
-    </item>
-    <item>
-      <title>agy-switcher</title>
-      <link>https://github.com/ParsifalC/agy-switcher</link>
-      <guid isPermaLink="false">711b027b065f645a7095e6aeeabfa76048136343:agy-switcher</guid>
-      <pubDate>Sat, 12 Dec 2026 08:32:32 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: agy-switcher
-Description: 面向 Google Antigravity Desktop 的纯本地 Swift 多账号切换命令行工具，零网络请求、无号池不分发，支持无损添号（不吊销旧 Token）、告别 macOS 钥匙串连环弹窗、事务自动回滚及跨设备加密迁移。
-Open Source: https://github.com/ParsifalC/agy-switcher
-Commit: Add agy-switcher to AI Tools (#5705)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: agy-switcher<br/>Description: 面向 Google Antigravity Desktop 的纯本地 Swift 多账号切换命令行工具，零网络请求、无号池不分发，支持无损添号（不吊销旧 Token）、告别 macOS 钥匙串连环弹窗、事务自动回滚及跨设备加密迁移。<br/>Open Source: https://github.com/ParsifalC/agy-switcher<br/>Commit: Add agy-switcher to AI Tools (#5705)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343]]></content:encoded>
     </item>
   </channel>
 </rss>
