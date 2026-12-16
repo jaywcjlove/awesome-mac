@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:49:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:50:58 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DockTwin</title>
+      <link>https://github.com/docktwin356/DockTwin</link>
+      <guid isPermaLink="false">9117838b710062760a92616dc8db72135eb3d218:DockTwin</guid>
+      <pubDate>Wed, 16 Dec 2026 09:50:58 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: DockTwin
+Description: 두 번째 디스플레이에 Dock을 실시간으로 복제하는 오픈 소스 앱으로, 같은 앱, 확대 효과, 라이트/다크 모드, 터치 모니터를 지원합니다.
+Open Source: https://github.com/docktwin356/DockTwin
+Commit: Add DockTwin to Quality of Life Improvements (#5951)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9117838b710062760a92616dc8db72135eb3d218</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: DockTwin<br/>Description: 두 번째 디스플레이에 Dock을 실시간으로 복제하는 오픈 소스 앱으로, 같은 앱, 확대 효과, 라이트/다크 모드, 터치 모니터를 지원합니다.<br/>Open Source: https://github.com/docktwin356/DockTwin<br/>Commit: Add DockTwin to Quality of Life Improvements (#5951)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9117838b710062760a92616dc8db72135eb3d218]]></content:encoded>
+    </item>
     <item>
       <title>Refbin</title>
       <link>https://github.com/unreadcode/refbin</link>
@@ -719,20 +733,6 @@ Open Source: https://github.com/Vjex/SafeLock
 Commit: Add Safe Lock to Security Tools (#5747)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d</description>
       <content:encoded><![CDATA[Category: 보안 도구<br/>App: Safe Lock<br/>Description: 다른 사람이 내 Slack을 열거나 자리를 비우면 Mac을 잠급니다. 얼굴 확인은 모두 기기 안에서 처리됩니다.<br/>Open Source: https://github.com/Vjex/SafeLock<br/>Commit: Add Safe Lock to Security Tools (#5747)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d]]></content:encoded>
-    </item>
-    <item>
-      <title>DockFixer</title>
-      <link>https://reppden.github.io/dockfixer/</link>
-      <guid isPermaLink="false">f478b20e24b05d6fd5f5daeeb94efc1ac3621be1:DockFixer</guid>
-      <pubDate>Sat, 12 Dec 2026 12:05:19 GMT</pubDate>
-      <category>유틸리티 / 창 관리</category>
-      <description>Category: 유틸리티 / 창 관리
-App: DockFixer
-Description: Dock이 커지거나 작아지거나 다른 모니터로 옮겨 가도 창을 항상 Dock 가장자리에 딱 맞춰 두고, 절대 Dock 아래로 가려지지 않게 합니다.
-Website: https://reppden.github.io/dockfixer/
-Commit: Add DockFixer (#5749)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f478b20e24b05d6fd5f5daeeb94efc1ac3621be1</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 창 관리<br/>App: DockFixer<br/>Description: Dock이 커지거나 작아지거나 다른 모니터로 옮겨 가도 창을 항상 Dock 가장자리에 딱 맞춰 두고, 절대 Dock 아래로 가려지지 않게 합니다.<br/>Website: https://reppden.github.io/dockfixer/<br/>Commit: Add DockFixer (#5749)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f478b20e24b05d6fd5f5daeeb94efc1ac3621be1]]></content:encoded>
     </item>
   </channel>
 </rss>
