@@ -1661,6 +1661,7 @@ Awesome Mac
 * [SuperCorners](https://supercorners.vercel.app/) - 把屏幕热角变成自定义工作流触发器。 [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
 * [scrcpy](https://github.com/Genymobile/scrcpy) - 可镜像通过 USB 或 TCP/IP 连接的 Android 设备（视频和音频），并允许使用电脑的键盘和鼠标控制设备。无需 root 权限，适用于 Linux、Windows 和 macOS 系统。[![][OSS]](https://github.com/Genymobile/scrcpy) ![][FREE]
 * [Sideloadly](https://sideloadly.io/) - 将你喜欢的游戏和应用程序侧载到 iOS 设备、Apple Silicon Mac 或 Apple TV 的全新最佳方式！ ![][FREE]
+* [SideScreen](https://sidescrn.com/zh/) - 在同一局域网内，通过手机或平板的浏览器为搭载 Apple 芯片的 Mac 扩展副屏。
 * [Snap](http://indragie.com/snap) - 一款可以给 Dock 上的程序添加快捷键的小工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/id418073146?platform=mac)
 * [Streaker](https://github.com/jamieweavis/streaker) - GitHub贡献和统计跟踪菜单栏应用程序。 [![][OSS] ![][FREE]](https://github.com/jamieweavis/streaker)
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - 带可定制工具栏和 AI 扩展的文本效率工具。 [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
