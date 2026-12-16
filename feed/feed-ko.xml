@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:31:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:45:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DualSenseMac</title>
+      <link>https://github.com/samuelsluiter-cyber/DualSenseMac</link>
+      <guid isPermaLink="false">09bddaee7e65b2ac852fb69a584e1814f65b3a1e:DualSenseMac</guid>
+      <pubDate>Wed, 16 Dec 2026 09:45:01 GMT</pubDate>
+      <category>게임 소프트웨어</category>
+      <description>Category: 게임 소프트웨어
+App: DualSenseMac
+Description: PS5 DualSense 및 DualShock 4 컨트롤러용 네이티브 Swift 6 macOS 앱. 커스텀 어댑티브 트리거, USB-C 실시간 Audio-to-Haptics(BlackHole 불필요), 전체 Mac 데스크톱 제어 및 Wine/CrossOver UDP 브리지를 지원합니다.
+Open Source: https://github.com/samuelsluiter-cyber/DualSenseMac
+Commit: Add DualSenseMac to Gaming Software (#5948)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09bddaee7e65b2ac852fb69a584e1814f65b3a1e</description>
+      <content:encoded><![CDATA[Category: 게임 소프트웨어<br/>App: DualSenseMac<br/>Description: PS5 DualSense 및 DualShock 4 컨트롤러용 네이티브 Swift 6 macOS 앱. 커스텀 어댑티브 트리거, USB-C 실시간 Audio-to-Haptics(BlackHole 불필요), 전체 Mac 데스크톱 제어 및 Wine/CrossOver UDP 브리지를 지원합니다.<br/>Open Source: https://github.com/samuelsluiter-cyber/DualSenseMac<br/>Commit: Add DualSenseMac to Gaming Software (#5948)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09bddaee7e65b2ac852fb69a584e1814f65b3a1e]]></content:encoded>
+    </item>
     <item>
       <title>Holler</title>
       <link>https://fermium.ltd.uk/apps/holler/</link>
@@ -720,20 +734,6 @@ Open Source: https://github.com/JayDev-27/claude-desktop-ditto
 Commit: Add Ditto to AI Tools (#5712)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: Ditto<br/>Description: Claude Code, Codex, OpenCode 등 코딩 에이전트를 무료, 로컬 또는 자체 모델로 실행하는 오픈 소스 AI 워크스페이스.<br/>Website: https://jaydev-27.github.io/claude-desktop-ditto/<br/>Open Source: https://github.com/JayDev-27/claude-desktop-ditto<br/>Commit: Add Ditto to AI Tools (#5712)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1df1280fa30533359997abb5d53ab6a759ea78ec]]></content:encoded>
-    </item>
-    <item>
-      <title>agy-switcher</title>
-      <link>https://github.com/ParsifalC/agy-switcher</link>
-      <guid isPermaLink="false">711b027b065f645a7095e6aeeabfa76048136343:agy-switcher</guid>
-      <pubDate>Sat, 12 Dec 2026 08:32:32 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: agy-switcher
-Description: 네트워크 요청 없이 Google Antigravity Desktop 계정을 로컬에서 전환하는 네이티브 Swift CLI. 이전 리프레시 토큰 무효화와 macOS 키체인 반복 팝업을 방지하며, 트랜잭션 자동 롤백과 암호화된 기기 간 내보내기/가져오기를 지원.
-Open Source: https://github.com/ParsifalC/agy-switcher
-Commit: Add agy-switcher to AI Tools (#5705)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: agy-switcher<br/>Description: 네트워크 요청 없이 Google Antigravity Desktop 계정을 로컬에서 전환하는 네이티브 Swift CLI. 이전 리프레시 토큰 무효화와 macOS 키체인 반복 팝업을 방지하며, 트랜잭션 자동 롤백과 암호화된 기기 간 내보내기/가져오기를 지원.<br/>Open Source: https://github.com/ParsifalC/agy-switcher<br/>Commit: Add agy-switcher to AI Tools (#5705)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343]]></content:encoded>
     </item>
   </channel>
 </rss>
