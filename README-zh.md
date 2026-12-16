@@ -330,6 +330,7 @@ Awesome Mac
 * [Localname](http://localname.io/) - 提供对本地开发服务器的访问权限。 ![][FREE]
 * [Loupe](https://github.com/britchie4/Loupe) - 生成AI代理就绪输出的可访问性检查器。[![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
 * [Medio](https://github.com/nuance-dev/medio) - 原生文本对比工具，界面简洁，实时高亮差异，快速又轻量。[![][OSS] ![][FREE]](https://github.com/nuance-dev/medio)
+* [MerPlant](https://merplant.xyz) - Mac 上的离线 Mermaid、PlantUML 和 Graphviz 图表工作台，全部在设备本地渲染，可导出 PNG、SVG 和 PDF。 [![][APP]](https://apps.apple.com/app/id6837908316?platform=mac) ![][NAT]
 * [mirroir-mcp](https://mirroir.dev) - 开源 MCP 服务器和命令行工具，让 AI 代理通过 iPhone 镜像查看、点按、滑动并输入真实 iPhone，无需开发者模式或 Xcode。 [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
 * [MJML](https://mjmlio.github.io/mjml-app/) - 简化设计回应电子邮件的方式。[![][OSS] ![][FREE]](https://github.com/mjmlio/mjml)
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - 本地 Web 开发环境，提供 Apache、按站点设置的 PHP 版本、数据库和本地 HTTPS。 [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
