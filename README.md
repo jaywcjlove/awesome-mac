@@ -203,6 +203,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CamSwitch** - Record and stream with multiple cameras, capture your screen, and edit recordings on Mac.
   * Website: [camswitch.app](https://camswitch.app/)
   * Download: [camswitch.app/download](https://camswitch.app/download/)
+* **DESIGN:OS Studio** - Free native design editor written in Rust that opens and saves .fig files on your Mac, with a local MCP server so coding agents can edit the open file. Source-available (PolyForm Shield).
+  * Website: [jangtrinh.github.io/design-os-studio](https://jangtrinh.github.io/design-os-studio/)
+  * Releases: [github.com/jangtrinh/design-os-studio/releases](https://github.com/jangtrinh/design-os-studio/releases)
 * **Kite** - Design app where your team and AI agents (Claude, ChatGPT, Cursor, Codex) edit the same file, with agents drawing editable layers through a hosted MCP server. Free plan available.
   * Website: [kite.new](https://kite.new/)
   * Download: [kite.new/download](https://kite.new/download)
