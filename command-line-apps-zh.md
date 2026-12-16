@@ -185,6 +185,7 @@
 * [OpenRecall](https://github.com/openrecall/openrecall) - 使用 OpenRecall，您可以轻松访问您的数字历史，增强您的记忆和生产力，同时不影响您的隐私。 [![][OSS]](https://github.com/openrecall/openrecall) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - 终端磁盘清理工具，扫描可再生的构建产物、缓存和 Xcode DerivedData，只删除你在交互式清单中勾选的内容。 [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - 跨平台网络监控 TUI，支持进程识别和深度包检测。 [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
+* [sashko-bash](https://github.com/strtp-org/sashko-bash) - 开源的 zsh 和 bash 配置，提供简短别名、可搜索的命令菜单、15 种主题，以及用本地或命令行 AI 模型解释命令输出的 ask 命令。 [![][OSS]](https://github.com/strtp-org/sashko-bash) ![][FREE]
 * [silver searcher (ag)](https://github.com/ggreer/the_silver_searcher) - 类似于ack的代码搜索工具，专注于速度。 [![][OSS]](https://github.com/ggreer/the_silver_searcher) ![][FREE]
 * [Serial](https://www.decisivetactics.com/products/serial/) - 为工程师和系统管理员嵌入式硬件更容易。
 * [spaceship](https://github.com/denysdovhan/spaceship-prompt) - 一个简约，功能强大且极易定制的Zsh提示。 [![][OSS]](https://github.com/denysdovhan/spaceship-prompt) ![][FREE]
