@@ -1056,6 +1056,7 @@ Awesome Mac
 * [Playback](https://mafintosh.github.io/playback/) - 实验性质的视频播放器。 ![][FREE] [![][OSS]](https://github.com/mafintosh/playback)
 * [Plays](https://github.com/velocityzen/Plays) - 开源的视频和音频播放器，可同时并排播放多个文件，每个文件各占一个区块。[![][OSS]](https://github.com/velocityzen/Plays) ![][FREE]
 * [Plug](https://plugformac.com) - 发现并聆听来自Hype Machine的音乐。 [![][OSS]](https://github.com/wulkano/Plug) ![][FREE] [![][APP]](https://apps.apple.com/app/id1514182074?platform=mac)
+* [Plugin Organizer](https://github.com/Retromadee/plugin-organizer) - 按类别和制造商将 FL Studio 的插件列表整理到文件夹中，并显示你的歌曲使用了哪些插件。 [![][OSS]](https://github.com/Retromadee/plugin-organizer) ![][FREE]
 * [Petrichor](https://github.com/kushalpandya/Petrichor) - 离线音乐播放器，支持多种音频格式、歌词、播放列表与播放队列管理。 [![][OSS]](https://github.com/kushalpandya/Petrichor) ![][FREE]
 * [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) - 跟随 Mac 正在播放音乐的节拍同步的音乐节灯光秀，包含舞台灯光、激光和 MilkDrop 预设。 [![][OSS]](https://github.com/jedbrnth-eng/rave-live) ![][FREE]
 * [Recordia](https://sindresorhus.com/recordia) - 直接从菜单栏或使用全局键盘快捷键录制音频。 [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
