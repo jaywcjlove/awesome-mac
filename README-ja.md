@@ -2163,6 +2163,7 @@ Awesome Mac
 * [ForkLift](http://binarynights.com/forklift/) - macOS向けの最も先進的なデュアルペインファイルマネージャー＆ファイル転送クライアント。
 * [Path Finder](http://www.cocoatech.com/pathfinder/) - ファイル管理アプリ。
 * [PC Mode](https://github.com/getguruhat/PCMode) - Windowsの操作感をMacに持ち込む無料アプリ。Deleteキーで Finder から削除、⌘X と ⌘V でファイルを切り取り・移動、⌘Tab でウィンドウごとに切り替え。 [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
+* [PowerClick](https://getpowerclick.app) - Finder の右クリックメニューからファイルの変換、圧縮、新規作成、一括リネームができるツール。 [![][APP]](https://apps.apple.com/us/app/id6762026455?platform=mac)
 * [QSpace](https://qspace.awehunt.com) - クリーンで効率的なマルチビューファイルマネージャー。 [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - macOS Finderのコンテキストメニューに新しい機能を追加。 [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
 * [Strata Files](https://stratafiles.app) - インスタント検索、リアルタイムのフォルダサイズ、ディスク使用量マップ、デュアルペインを備えたオープンソースのファイルマネージャー兼 Finder 代替。 [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]

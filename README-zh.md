@@ -2150,6 +2150,7 @@ Awesome Mac
 * [Path Finder](http://www.cocoatech.com/pathfinder/) - 强大的 Finder 替代者，拥有很多特性。
 * [PC Mode](https://github.com/getguruhat/PCMode) - 免费应用，把 Windows 习惯带到 Mac：用 Delete 键在 Finder 中删除文件，用 ⌘X 和 ⌘V 剪切并移动文件，用 ⌘Tab 切换单个窗口。 [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [Quicklook-Plugins](https://github.com/sindresorhus/quick-look-plugins) - Finder 快速预览文件插件。
+* [PowerClick](https://getpowerclick.app) - 在 Finder 右键菜单中转换、压缩、新建和批量重命名文件。 [![][APP]](https://apps.apple.com/us/app/id6762026455?platform=mac)
 * [QSpace](https://qspace.awehunt.com) - 一款简洁高效的多视图文件管理器。 [![][APP]](https://apps.apple.com/cn/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - 一款简洁实用的 Finder 右键菜单增强工具 [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
 * [SaneClick](https://saneclick.com) - 为 Finder 右键菜单增加文件处理、转换和开发者操作。 [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]

@@ -1991,6 +1991,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [fman](https://fman.io) - O primeiro gerenciador de arquivos de painel duplo a integrar recursos do Sublime Text.
 * [ForkLift](https://binarynights.com/forklift/) - O gerenciador de arquivos de painel duplo e cliente de transferência mais avançado para macOS.
 * [Path Finder](https://www.cocoatech.com/) - App de gerenciamento de arquivos.
+* [PowerClick](https://getpowerclick.app) - Converte, comprime, cria e renomeia arquivos em lote pelo menu do botão direito do Finder. [![][APP]](https://apps.apple.com/us/app/id6762026455?platform=mac)
 * [QSpace](https://qspace.awehunt.com) - Um gerenciador de arquivos com múltiplas visualizações, limpo e eficiente. [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - Adiciona novas funções ao menu de contexto do Finder do macOS.  [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
 * [Strata Files](https://stratafiles.app) - Gerenciador de arquivos de código aberto e alternativa ao Finder, com busca instantânea, tamanho de pastas em tempo real, mapa de uso do disco e painel duplo. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]

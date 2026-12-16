@@ -1547,6 +1547,7 @@ Awesome Mac
 * [SaneClick](https://saneclick.com) - Finder 우클릭 메뉴에 파일 작업, 변환, 개발자 액션을 추가하는 확장. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [Shuffle](https://shuffleapp.co) - Rust로 개발된 GPU 렌더링 고속 파일 관리자이자 Finder 대안. [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
 * [Strata Files](https://stratafiles.app) - 즉시 검색, 실시간 폴더 크기, 디스크 사용량 맵, 듀얼 패널을 갖춘 오픈 소스 파일 관리자이자 Finder 대안. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
+* [PowerClick](https://getpowerclick.app) - Finder 오른쪽 클릭 메뉴에서 파일을 변환, 압축, 생성하고 이름을 일괄 변경하는 앱. [![][APP]](https://apps.apple.com/us/app/id6762026455?platform=mac)
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - 선택한 파일이나 폴더를 지정 앱으로 빠르게 여는 Finder 확장.
 * [Keka](https://www.keka.io/) - 다양한 포맷을 지원하는 오픈 소스 압축/해제 도구. [![][OSS]](https://github.com/aonez/Keka) ![][FREE]
 * [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) - 파일 종류별로 압축 방식을 고르고 모든 파일을 검증한 뒤 폴더와 압축 파일을 더 작은 7z 파일로 다시 압축하는 오픈 소스 도구. [![][OSS]](https://github.com/Camponotus-vagus/Squeeze7z) ![][FREE] ![][NAT]
