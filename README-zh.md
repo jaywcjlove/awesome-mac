@@ -838,6 +838,7 @@ Awesome Mac
 * [Off Grid AI Desktop](https://getoffgridai.co/desktop) - 私密的本地优先 AI 工具，支持本地大模型对话、图像生成、语音听写和记忆搜索，全部在端侧运行。 [![][OSS]](https://github.com/off-grid-ai/off-grid-ai-desktop) ![][FREE]
 * [Olympus Coder](https://github.com/martianacademy/olympus-coder) - 开源桌面工作台与无界面服务器，统一管理 Claude Code、Codex、Antigravity 及 18+ 款 ACP 编程智能体，支持共享项目记忆、多智能体并行编排、Git worktree、分块 Diff 审查、内置终端与端到端加密手机远程访问。 [![][OSS]](https://github.com/martianacademy/olympus-coder) ![][FREE]
 * [OmegaStar](https://github.com/itsfutsy/OmegaStar) - 把你已经在用的 Claude Code，连同它的浏览器、模型和登录，变成一支 AI 员工团队，每个员工有明确的目标，用对话教它，每一课都存成 skill。 [![][OSS]](https://github.com/itsfutsy/OmegaStar) ![][FREE]
+* [OpenDive](https://elreco.github.io/opendive/) - 开源桌面智能体，可通过语音或文字控制应用，支持本地和云端 AI 模型。 [![][OSS]](https://github.com/elreco/opendive) ![][FREE]
 * [Openpals](https://github.com/borjasolerme/Openpals) - 开源、可自托管的聊天应用，每个联系人都是一个 AI 机器人，各有自己的记忆、技能、自动化和已连接的应用，使用你已有的 Claude Code 或 Codex 订阅运行。 [![][OSS]](https://github.com/borjasolerme/Openpals) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - 用于连接 AI 助手与 Apple 应用的 MCP 服务。
 * [Orchbee](https://orchbee.com) - 开源应用，让 Claude Code、Codex、Antigravity CLI 等 33 个编程智能体并排运行，各自在独立的终端中，关闭窗口后仍继续工作。 [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
