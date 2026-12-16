@@ -1187,6 +1187,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [LocalSend](https://localsend.org/) - An open-source cross-platform alternative to AirDrop. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - Independent macOS menu-bar app for two-way Google Quick Share transfers with compatible Android devices, plus USB MTP, Finder sharing, QR tools, and experimental Windows interoperability. ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - An unofficial Google Nearby Share/Quick Share app for macOS. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
+* [P-Pass](https://p-pass.hawkeye-xb.com/) - Open-source local photo backup from iPhone and Android straight to plain folders on your Mac over local Wi-Fi, with no cloud or account. [![][OSS]](https://github.com/hawkeye-xb/P-Pass) ![][FREE]
 * [Rclone UI](https://rcloneui.com/) - The GUI for Rclone & S3. [![][APP]](https://apps.apple.com/app/rclone-ui/id6756127598?platform=mac) [![][OSS]](https://github.com/rclone-ui/rclone-ui) ![][FREE]
 * [Transmit](https://panic.com/transmit/) - Highly flexible and intuitive FTP client, supports SFTP, S3 and iDisk/WebDAV.
 
