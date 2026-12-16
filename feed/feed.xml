@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:46:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:49:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Refbin</title>
+      <link>https://github.com/unreadcode/refbin</link>
+      <guid isPermaLink="false">592ed88b4a472900cec671f42fe6fe129b0769b6:Refbin</guid>
+      <pubDate>Wed, 16 Dec 2026 09:49:19 GMT</pubDate>
+      <category>Design and Product / Other Tools</category>
+      <description>Category: Design and Product / Other Tools
+App: Refbin
+Description: Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search.
+Open Source: https://github.com/unreadcode/refbin
+Commit: Add Refbin to Other Tools (#5949)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592ed88b4a472900cec671f42fe6fe129b0769b6</description>
+      <content:encoded><![CDATA[Category: Design and Product / Other Tools<br/>App: Refbin<br/>Description: Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search.<br/>Open Source: https://github.com/unreadcode/refbin<br/>Commit: Add Refbin to Other Tools (#5949)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592ed88b4a472900cec671f42fe6fe129b0769b6]]></content:encoded>
+    </item>
     <item>
       <title>Sail</title>
       <link>https://github.com/unreadcode/sail</link>
@@ -720,20 +734,6 @@ Open Source: https://github.com/hacrubin/HacBox
 Commit: Add HacBox to Proxy and VPN Tools (#5754)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2</description>
       <content:encoded><![CDATA[Category: Proxy and VPN Tools<br/>App: HacBox<br/>Description: Cross-platform sing-box proxy client for macOS, Windows, and Android supporting VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, NaiveProxy, MASQUE, Clash/Mihomo YAML import, per-app TUN routing, and AES-256 WebDAV sync.<br/>Open Source: https://github.com/hacrubin/HacBox<br/>Commit: Add HacBox to Proxy and VPN Tools (#5754)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed534c47e9147b40524d8a9dcd537c5f76cf6dd2]]></content:encoded>
-    </item>
-    <item>
-      <title>Safe Lock</title>
-      <link>https://github.com/Vjex/SafeLock</link>
-      <guid isPermaLink="false">c79e3a6d47e139698841327a90994f60d289538d:Safe Lock</guid>
-      <pubDate>Sat, 12 Dec 2026 12:40:18 GMT</pubDate>
-      <category>Security Tools</category>
-      <description>Category: Security Tools
-App: Safe Lock
-Description: Locks your Mac when someone else opens your Slack or when you walk away, using on-device face checks.
-Open Source: https://github.com/Vjex/SafeLock
-Commit: Add Safe Lock to Security Tools (#5747)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d</description>
-      <content:encoded><![CDATA[Category: Security Tools<br/>App: Safe Lock<br/>Description: Locks your Mac when someone else opens your Slack or when you walk away, using on-device face checks.<br/>Open Source: https://github.com/Vjex/SafeLock<br/>Commit: Add Safe Lock to Security Tools (#5747)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c79e3a6d47e139698841327a90994f60d289538d]]></content:encoded>
     </item>
   </channel>
 </rss>
