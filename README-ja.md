@@ -1571,6 +1571,7 @@ Awesome Mac
 * [Mullvad VPN](https://mullvad.net) - 匿名アカウントと強いプライバシー保護を重視したVPNサービス。 [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
 * [Outline](https://getoutline.org/) - VPNサーバーの作成を簡単にし、誰でも自由でオープンなインターネットにアクセスできるようにする。 [![][OSS]](https://github.com/Jigsaw-Code) ![][FREE]
 * [RerouteMe](https://nadenco.gumroad.com/l/rerouteme) - 簡単ワンクリックのmacOSプロキシ設定アプリ。 ![][FREE]
+* [Sail](https://github.com/unreadcode/sail) - システムプロキシと TUN モード、サブスクリプション、ルールベースのルーティング、リアルタイムのトラフィック表示に対応した sing-box ネイティブプロキシクライアント。 [![][OSS]](https://github.com/unreadcode/sail) ![][FREE] ![][NAT]
 * [ShadowsocksX-NG](https://github.com/qiuyuzhou/ShadowsocksX-NG) - 次世代のShadowsocksX。 [![][OSS] ![][FREE]](https://github.com/qiuyuzhou/ShadowsocksX-NG)
 * [ShadowsocksX](http://shadowsocks.org/) - インターネットトラフィックを保護するために設計されたセキュアなsocks5プロキシ。 [![][OSS] ![][FREE]](https://github.com/shadowsocks/shadowsocks)
 * [Shimo](https://www.shimovpn.com/) - Mac用VPNクライアント。
