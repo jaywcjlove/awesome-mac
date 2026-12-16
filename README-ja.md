@@ -298,6 +298,7 @@ Awesome Mac
 * [EdgeEver](https://edgeever.org/) - セルフホスティング、マルチデバイス同期、MCP 連携に対応したオープンソースのノート・知識管理ワークスペース。 [![][OSS]](https://github.com/tianma-if/edgeever) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - ワンタップで自分にメール。macOS、iOS、WatchOSにネイティブ対応。 [![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - 多くのプラットフォームで利用可能な有名なメモアプリ。 ![][FREE]
+* [Ferry](https://ferrynotes.com/) - デスクトップに浮かぶ付箋。iPhone や Android のウィジェット、ほかのパソコンと同期します。
 * [Flow Notes](https://inchigor.com/flow-notes/) - 自分とのチャットのように記録するローカルファーストのメモアプリ。macOSとAndroid間の暗号化同期は任意で利用できます。 [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
 * [FSNotes](https://fsnot.es/) - macOSとiOSにネイティブ対応したモダンなメモ管理アプリ。 [![][OSS]](https://github.com/glushchenko/fsnotes) [![][APP]](https://apps.apple.com/gb/app/fsnotes/id1277179284?platform=mac)
 * [Gooba](https://goobapp.com/) - シンプルでインタラクティブなデザインのライティングアプリ兼タスクマネージャー。
