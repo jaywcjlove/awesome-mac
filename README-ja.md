@@ -1674,6 +1674,7 @@ Awesome Mac
 * [Openbar](https://openbar.run) - Claude Code、Codex など31種類のコーディングエージェントのセッションをノッチに一覧表示し、コマンドや差分を確認しながらツール実行の許可、質問への回答、返信ができるアプリ。メニューバーツール集付き。 [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
 * [OSX Stats Nano](https://hefeicoder.github.io/osx_stats_nano/) - CPU、メモリ、GPU の使用率とネットワークの送受信速度をメニューバーの1か所に表示する超軽量システムモニター。 [![][OSS]](https://github.com/hefeicoder/osx_stats_nano) ![][FREE] ![][NAT]
 * [Out to Sea](https://sea.cwdx.md) - メニューバーの休憩リマインダー。休憩の時間になるとリアルタイムに描画された海が画面に広がり、遠くを見るよう促し、1分間のゆっくりした呼吸を案内します。 [![][OSS]](https://github.com/cwdx/out-to-sea) ![][FREE]
+* [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - PDF、スクリーンショット、SVG をサーマルプリンターのラベルとして印刷するメニューバーアプリで、Zebra ZPL にネイティブ対応。 [![][OSS]](https://github.com/Fermium/peel-good-inc) ![][FREE] ![][NAT]
 * [Perch](https://perchapp.dev) - Claude Code・Codex・OpenCode・piのセッションをまとめて扱うキーボード操作中心のMacBookノッチアプリで、各セッションの状況確認、ノッチからの返答、該当するウィンドウやターミナルペインへの移動ができる。 [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
 * [Polka](https://romabmstu.github.io/polka/) - MacBookのノッチを、VPN接続、各ブラウザのタブグループ、再生中のメディア、カレンダー、オンデバイス翻訳、クリップボード履歴をまとめたコントロールセンターに変える。 [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
 * [Relaycat](https://github.com/krutikJain/relaycat) - 複数の Claude デスクトップアカウントを使い分け、ワンクリックで切り替えてチャットを引き継ぎ、各アカウントのセッションと週間の使用上限を表示します。 [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
