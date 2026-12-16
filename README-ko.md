@@ -1708,6 +1708,7 @@ Awesome Mac
 * [contexts](https://contexts.co/) - 여러 화면 환경에서 앱과 창을 빠르게 전환하는 앱 스위처.
 * [Defi](https://getdefi.app/) - Niri에서 영감을 받은 빠르고 네이티브한 스크롤형 타일링 창 관리자. [![][OSS]](https://github.com/qeude/Defi) ![][FREE] ![][NAT]
 * [Dimsum](https://github.com/nshi/dimsum) - 비활성 창을 어둡게 만들어 포커스된 창을 강조하는 미니멀 메뉴 막대 유틸리티. [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
+* [DockDart](https://www.dockdart.com) - 앱, 브라우저 탭, AI 채팅, Notion 노트, 창 미리보기 및 일상적인 Mac 유틸리티에 원클릭으로 접근하는 네이티브 Dock 사이드바. ![][FREE] ![][NAT]
 * [DockFixer](https://reppden.github.io/dockfixer/) - Dock이 커지거나 작아지거나 다른 모니터로 옮겨 가도 창을 항상 Dock 가장자리에 딱 맞춰 두고, 절대 Dock 아래로 가려지지 않게 합니다. [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - 브라우저 탭까지 보여 주는 Dock 창 목록, Flip 3D 스타일의 ⌘Tab 창 전환, Windows식 창 스냅을 하나로 묶은 앱. [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
 * [Docklane](https://github.com/mertdurukan/docklane) - 모든 데스크톱의 모든 창을 실시간 썸네일로 보여 주고 ⌘Tab 창 전환기를 제공하는 오픈 소스 메뉴 막대 앱. [![][OSS] ![][FREE]](https://github.com/mertdurukan/docklane)
