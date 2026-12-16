@@ -689,6 +689,7 @@ Awesome Mac
 * [Mocker](https://github.com/us/mocker) - AppleのContainerization framework上に構築されたコンテナ管理ツール。 [![][OSS]](https://github.com/us/mocker) ![][FREE]
 * [Multipass](https://multipass.run/) - あらゆるワークステーションでオンデマンドのUbuntu VM。 [![][OSS]](https://github.com/canonical/multipass)
 * [OrbStack](https://orbstack.dev/) - macOSでDockerコンテナとLinuxマシンを実行する、高速で軽量かつシンプルな方法。 ![][FREE]
+* [OSMates](https://osmates.com/) - Apple シリコン搭載 Mac で Windows 11、Linux、macOS の仮想マシンを動かすアプリで、コマンドラインツールと AI エージェント向けの MCP サーバーに対応。 [![][OSS]](https://github.com/osmates/osmates) ![][FREE] ![][NAT]
 * [Parallels](http://www.parallels.com/) - 強力で使いやすいVM。新しいMac OSごとの無料アップグレードはなし。
 * [Podman Desktop](https://podman-desktop.io/) - コンテナとKubernetesを管理するオープンソースのグラフィカルツール。 [![][OSS]](https://github.com/containers/podman-desktop) ![][FREE]
 * [Rancher Desktop](https://rancherdesktop.io) - デスクトップ上でのコンテナ管理とKubernetes。 [![][OSS]](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)

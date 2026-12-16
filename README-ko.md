@@ -618,6 +618,7 @@ Awesome Mac
 * [Mac Android Subsystem](https://harkhowalia-1.github.io/MacSubsystemForAndroid/) - Apple Silicon에서 Android 앱을 실행하며, 각 앱이 별도의 Mac 창과 Dock 아이콘을 가집니다. [![][OSS]](https://github.com/harkhowalia-1/MacSubsystemForAndroid) ![][FREE]
 * [Mocker](https://github.com/us/mocker) - Apple Containerization framework 기반 컨테이너 관리 도구. [![][OSS]](https://github.com/us/mocker) ![][FREE]
 * [OrbStack](https://orbstack.dev/) - 빠르고 가벼운 Docker 및 Linux 머신 관리. ![][FREE]
+* [OSMates](https://osmates.com/) - Apple Silicon Mac에서 Windows 11, Linux, macOS 가상 머신을 실행하며, 명령줄 도구와 AI 에이전트용 MCP 서버를 제공합니다. [![][OSS]](https://github.com/osmates/osmates) ![][FREE] ![][NAT]
 * [Parallels](http://www.parallels.com/) - 강력하고 사용하기 쉬운 VM.
 * [Podman Desktop](https://podman-desktop.io/) - 컨테이너 및 Kubernetes 관리를 위한 오픈 소스 도구. [![][OSS]](https://github.com/containers/podman-desktop) ![][FREE]
 * [UTM](https://mac.getutm.app/) - M1 Mac에서 VM을 실행하기 위한 GUI. [![][OSS]](https://github.com/utmapp/UTM)

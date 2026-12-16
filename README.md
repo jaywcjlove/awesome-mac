@@ -689,6 +689,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Mocker](https://github.com/us/mocker) - Container manager built on Apple's Containerization framework. [![][OSS]](https://github.com/us/mocker) ![][FREE]
 * [Multipass](https://multipass.run/) - Ubuntu VMs on demand for any workstation. [![][OSS]](https://github.com/canonical/multipass)
 * [OrbStack](https://orbstack.dev/) - Fast, light, and simple way to run Docker containers and Linux machines on macOS. ![][FREE]
+* [OSMates](https://osmates.com/) - Virtual machine manager for Windows 11, Linux and macOS guests on Apple silicon, with a command line and an MCP server for AI agents. [![][OSS]](https://github.com/osmates/osmates) ![][FREE] ![][NAT]
 * [Parallels](https://www.parallels.com/) - Powerful, easy-to-use VM. No free upgrade for each new Mac OS.
 * [Podman Desktop](https://podman-desktop.io/) - Open-source graphical tool for managing containers and Kubernetes. [![][OSS]](https://github.com/containers/podman-desktop) ![][FREE]
 * [Rancher Desktop](https://rancherdesktop.io) - Container management and Kubernetes on the desktop. [![][OSS]](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)
