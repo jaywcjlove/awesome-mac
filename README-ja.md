@@ -1865,6 +1865,7 @@ Awesome Mac
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - RARやパスワード付きアーカイブに対応した圧縮・解凍ツール。 [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
 * [PDF Archiver](https://github.com/JulianKahnert/PDF-Archiver) - タグ付けとアーカイブ作業に便利なツール。 [![][OSS]](https://github.com/JulianKahnert/PDF-Archiver) [![][APP]](https://apps.apple.com/app/pdf-archiver/id1433801905?platform=mac)
 * [Rapidmg](https://rapidmg.branchseer.com/) ワンクリックでDMGイメージからアプリを「アプリケーション」フォルダに展開。 [![][APP]](https://apps.apple.com/app/rapidmg/id6451349778?platform=mac)
+* [RenameClick](https://rename.click/) - 文書、写真、音声、動画の内容に合わせて新しいファイル名と移動先のフォルダを提案し、適用前にプレビューできる整理ツール（端末上でのAI処理にも対応）。 [![App Store][app-store Icon]](https://apps.apple.com/app/id6766066303?platform=mac)
 * [Shuffle](https://shuffleapp.co) - Rustで開発されたGPUレンダリングの高速ファイルマネージャー、Finderの代替。 [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
 * [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) - ファイルの種類ごとに圧縮方式を選び、全ファイルを検証したうえで、フォルダやアーカイブをより小さな 7z ファイルに再圧縮するオープンソースツール。 [![][OSS]](https://github.com/Camponotus-vagus/Squeeze7z) ![][FREE] ![][NAT]
 * [The Unarchiver](https://theunarchiver.com/) - 様々な種類のアーカイブファイルを解凍。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/the-unarchiver/id425424353?platform=mac)
