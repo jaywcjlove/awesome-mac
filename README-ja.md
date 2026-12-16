@@ -2305,6 +2305,7 @@ Awesome Mac
 * [QLMarkdown](https://github.com/sbarex/QLMarkdown) - Markdownファイル用のクイックルック拡張機能。 - ![][FREE] ![][OSS]
 * [FluxMarkdown](https://github.com/xykong/flux-markdown) - Mermaid や KaTeX にも対応した Markdown 用 Quick Look 拡張。 [![][OSS]](https://github.com/xykong/flux-markdown) ![][FREE]
 * [Folderglass](https://dev.adityarajsingh.com/folderglass/) - フォルダ用の Quick Look 拡張。サブフォルダを含む実サイズ、ファイル種別の内訳、最大・最新のファイル、Git のブランチと変更状況を表示し、README をその場でレンダリング。zip の中身と Markdown のプレビューにも対応。 [![][OSS]](https://github.com/justadityaraj/folderglass) ![][FREE] ![][NAT]
+* [GeoPeek](https://geopeek.app) - GeoJSON、KML、KMZ、GPX ファイルを地図上でプレビューでき、属性テーブルと統計も備えたオープンソースの macOS アプリ兼 Quick Look 拡張。 [![][OSS]](https://github.com/serifsadi/geopeek) ![][FREE]
 * [markdown-quicklook](https://github.com/ruspg/markdown-quicklook) - レンダリング済み Markdown を表示する Quick Look プラグイン。 [![][OSS]](https://github.com/ruspg/markdown-quicklook) ![][FREE]
 * [MD QuickLook](https://github.com/armamut/md-quicklook) - シンタックスハイライト、数式、Mermaid 図に対応した、Web エンジンを使わないネイティブな Markdown 用 Quick Look 拡張機能。 [![][OSS]](https://github.com/armamut/md-quicklook) ![][FREE]
 * [Torrent Preview](https://github.com/sveinbjornpalsson/torrentpreview/) - `.torrent` の中身とメタデータを確認できる Quick Look 拡張。 [![][OSS]](https://github.com/sveinbjornpalsson/torrentpreview/) ![][FREE]
