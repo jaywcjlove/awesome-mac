@@ -1618,6 +1618,7 @@ Awesome Mac
 * [Keyly](https://keyly-docs.com) - 双击 Caps Lock 即可查看当前应用的全部键盘快捷键，直接从菜单栏读取。 [![][OSS]](https://github.com/hoaiphongdev/keyly) ![][FREE] ![][NAT]
 * [Keytty](http://keytty.com) - 让你通过键盘使用鼠标。
 * [Keka](https://github.com/aonez/Keka) - 开源压缩解压工具，支持多种压缩格式。 [![][OSS]](https://github.com/aonez/Keka) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/keka/id470158793?platform=mac)
+* [Kumori](https://github.com/lius24/kumori) - 开源工具，拖动文件时轻点一下 Shift 就会弹出一圈操作，可以转换图片和 Word 文件、从图片和 PDF 中复制文字、压缩、隔空投送等。 [![][OSS]](https://github.com/lius24/kumori) ![][FREE] ![][NAT]
 * [Liftoff](https://github.com/firstfu/Liftoff) - 开源的 Launchpad 替代品，支持窗口实时预览、窗口标题搜索和一键整理文件夹。 [![][OSS]](https://github.com/firstfu/Liftoff) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - 开源应用，使用本地 AI 模型对照片和视频进行超分、降噪和修复。 [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
 * [lostSomething](https://venkat-rj.github.io/lostSomething/) - 开源蓝牙寻物工具，利用 Mac 自带的蓝牙显示丢失设备的距离，并引导你找到它。 [![][OSS]](https://github.com/Venkat-RJ/lostSomething) ![][FREE]
