@@ -1547,6 +1547,7 @@ Awesome Mac
 * [Safe Lock](https://github.com/Vjex/SafeLock) - 他の人があなたの Slack を開いたときや席を離れたときに Mac をロック。顔の確認はすべてデバイス上で行います。 [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
 * [Santa](https://northpole.security/) - バイナリとファイルアクセスを制御する認可システム。 [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Macのセキュリティ設定をわかりやすい言葉でチェックし、Wi-Fi上のデバイスを一覧表示するツール。 ![][FREE]
+* [SpyAlert](https://spyalert.acgao.com/?ref=ghlists&utm_source=ghlists) - 接続中の Wi-Fi ネットワークをスキャンしてカメラらしきデバイスを探し、各結果の根拠を表示します。 [![][APP]](https://apps.apple.com/us/app/spyalert-keep-your-privacy/id6754781873?platform=mac)
 * [stronghold](https://github.com/alichtman/stronghold) - ターミナルからmacOSのセキュリティ設定を簡単に構成。 [![][OSS]](https://github.com/alichtman/stronghold) ![][FREE]
 * [Suspicious Package](https://www.mothersruin.com/software/SuspiciousPackage/) - macOSインストーラーパッケージを検査するためのアプリケーション。 ![][FREE]
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - USBポートを不正アクセスから保護するツール。 [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]

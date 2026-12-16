@@ -1562,6 +1562,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Safe Lock](https://github.com/Vjex/SafeLock) - Locks your Mac when someone else opens your Slack or when you walk away, using on-device face checks. [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
 * [Santa](https://northpole.security/) - Binary and file access authorization system. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Plain-language Mac security-settings check with a Wi-Fi device list. ![][FREE]
+* [SpyAlert](https://spyalert.acgao.com/?ref=ghlists&utm_source=ghlists) - Scans the Wi-Fi network you are on for devices that look like cameras and shows the evidence behind each result. [![][APP]](https://apps.apple.com/us/app/spyalert-keep-your-privacy/id6754781873?platform=mac)
 * [stronghold](https://github.com/alichtman/stronghold) - Easily configure MacOS security settings from the terminal. [![][OSS]](https://github.com/alichtman/stronghold) ![][FREE]
 * [Suspicious Package](https://www.mothersruin.com/software/SuspiciousPackage/) - An application for inspecting macOS installer packages. ![][FREE]
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - Tool for protecting USB ports from unauthorized access. [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
