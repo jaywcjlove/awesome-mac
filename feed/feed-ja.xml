@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:29:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:31:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Holler</title>
+      <link>https://fermium.ltd.uk/apps/holler/</link>
+      <guid isPermaLink="false">302c002aeb824606ac1a440ca88c9c1776ea5c98:Holler</guid>
+      <pubDate>Wed, 16 Dec 2026 09:31:55 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Holler
+Description: チャイム、読み上げ、画面いっぱいの大きな文字で知らせる AI エージェント向けの通知アプリで、ローカルの MCP サーバーまたは HTTP API から使える。
+Website: https://fermium.ltd.uk/apps/holler/
+Open Source: https://github.com/Fermium/holler
+Commit: Add Holler to AI Tools (#5943)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/302c002aeb824606ac1a440ca88c9c1776ea5c98</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Holler<br/>Description: チャイム、読み上げ、画面いっぱいの大きな文字で知らせる AI エージェント向けの通知アプリで、ローカルの MCP サーバーまたは HTTP API から使える。<br/>Website: https://fermium.ltd.uk/apps/holler/<br/>Open Source: https://github.com/Fermium/holler<br/>Commit: Add Holler to AI Tools (#5943)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/302c002aeb824606ac1a440ca88c9c1776ea5c98]]></content:encoded>
+    </item>
     <item>
       <title>Peel Good Inc.</title>
       <link>https://fermium.ltd.uk/apps/peel-good-inc/</link>
@@ -719,20 +734,6 @@ Open Source: https://github.com/ParsifalC/agy-switcher
 Commit: Add agy-switcher to AI Tools (#5705)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: agy-switcher<br/>Description: ネットワーク通信ゼロで Google Antigravity Desktop の複数アカウントをローカル切り替えできるネイティブ Swift CLI。旧トークンの失効やキーチェーン連続ポップアップを防ぎ、トランザクション自動ロールバックと暗号化エクスポート/インポートに対応。<br/>Open Source: https://github.com/ParsifalC/agy-switcher<br/>Commit: Add agy-switcher to AI Tools (#5705)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/711b027b065f645a7095e6aeeabfa76048136343]]></content:encoded>
-    </item>
-    <item>
-      <title>AgentEd</title>
-      <link>https://agentedapp.com/</link>
-      <guid isPermaLink="false">f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4:AgentEd</guid>
-      <pubDate>Sat, 12 Dec 2026 07:27:00 GMT</pubDate>
-      <category>読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
-      <description>Category: 読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
-App: AgentEd
-Description: YAMLフロントマターの編集とリアルタイムのトークン数見積もりに対応した、オープンソースのビジュアルMarkdownエディタ（Apple Silicon向け）。
-Website: https://agentedapp.com/
-Commit: Adds AgentEd to the Markdown Tools section (#4742)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: AgentEd<br/>Description: YAMLフロントマターの編集とリアルタイムのトークン数見積もりに対応した、オープンソースのビジュアルMarkdownエディタ（Apple Silicon向け）。<br/>Website: https://agentedapp.com/<br/>Commit: Adds AgentEd to the Markdown Tools section (#4742)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4]]></content:encoded>
     </item>
   </channel>
 </rss>

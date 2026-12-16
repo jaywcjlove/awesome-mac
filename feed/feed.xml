@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:29:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:31:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Holler</title>
+      <link>https://fermium.ltd.uk/apps/holler/</link>
+      <guid isPermaLink="false">302c002aeb824606ac1a440ca88c9c1776ea5c98:Holler</guid>
+      <pubDate>Wed, 16 Dec 2026 09:31:55 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: Holler
+Description: Big, loud notifications for AI agents: a chime, then the message spoken aloud and shown big on screen, through a local MCP server or HTTP API.
+Website: https://fermium.ltd.uk/apps/holler/
+Open Source: https://github.com/Fermium/holler
+Commit: Add Holler to AI Tools (#5943)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/302c002aeb824606ac1a440ca88c9c1776ea5c98</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: Holler<br/>Description: Big, loud notifications for AI agents: a chime, then the message spoken aloud and shown big on screen, through a local MCP server or HTTP API.<br/>Website: https://fermium.ltd.uk/apps/holler/<br/>Open Source: https://github.com/Fermium/holler<br/>Commit: Add Holler to AI Tools (#5943)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/302c002aeb824606ac1a440ca88c9c1776ea5c98]]></content:encoded>
+    </item>
     <item>
       <title>Peel Good Inc.</title>
       <link>https://fermium.ltd.uk/apps/peel-good-inc/</link>
@@ -719,21 +734,6 @@ Open Source: https://github.com/plan-teddy/QuickFaceBlur
 Commit: Add QuickFaceBlur to Design and Product &gt; Other Tools (#4734)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7</description>
       <content:encoded><![CDATA[Category: Design and Product / Other Tools<br/>App: QuickFaceBlur<br/>Description: Open-source offline face and license plate blurring app with selective unblur, batch export, and automatic EXIF/GPS removal.<br/>Open Source: https://github.com/plan-teddy/QuickFaceBlur<br/>Commit: Add QuickFaceBlur to Design and Product &gt; Other Tools (#4734)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2c5c9b8ceb1dd1c94d3e29e01eb40ab0c94964e7]]></content:encoded>
-    </item>
-    <item>
-      <title>Agent Screen</title>
-      <link>https://agentscreen.app</link>
-      <guid isPermaLink="false">05190908601568b7e26eb7deb744c30758e11447:Agent Screen</guid>
-      <pubDate>Sat, 12 Dec 2026 08:50:12 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Agent Screen
-Description: Menu bar app that gives AI agents dedicated virtual Mac displays, 1-click Takeover, and live Android/iOS phone screens while keeping your mouse free (macOS 15+).
-Website: https://agentscreen.app
-Open Source: https://github.com/Fanzzzd/agent-screen
-Commit: Add Agent Screen (#5715)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/05190908601568b7e26eb7deb744c30758e11447</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Agent Screen<br/>Description: Menu bar app that gives AI agents dedicated virtual Mac displays, 1-click Takeover, and live Android/iOS phone screens while keeping your mouse free (macOS 15+).<br/>Website: https://agentscreen.app<br/>Open Source: https://github.com/Fanzzzd/agent-screen<br/>Commit: Add Agent Screen (#5715)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/05190908601568b7e26eb7deb744c30758e11447]]></content:encoded>
     </item>
   </channel>
 </rss>
