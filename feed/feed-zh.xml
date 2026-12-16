@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:50:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:41:25 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>PanelBar</title>
+      <link>https://github.com/Retromadee/PanelBar</link>
+      <guid isPermaLink="false">c78cf83322556e0afe07168423945af400b0929e:PanelBar</guid>
+      <pubDate>Wed, 16 Dec 2026 11:41:25 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: PanelBar
+Description: 适用于 macOS 13 至 15 的菜单栏控制面板，可移动、缩放、添加和移除控件，并可加入自己的快捷指令和应用。
+Open Source: https://github.com/Retromadee/PanelBar
+Commit: Add PanelBar (#5953)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c78cf83322556e0afe07168423945af400b0929e</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: PanelBar<br/>Description: 适用于 macOS 13 至 15 的菜单栏控制面板，可移动、缩放、添加和移除控件，并可加入自己的快捷指令和应用。<br/>Open Source: https://github.com/Retromadee/PanelBar<br/>Commit: Add PanelBar (#5953)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c78cf83322556e0afe07168423945af400b0929e]]></content:encoded>
+    </item>
     <item>
       <title>DockTwin</title>
       <link>https://github.com/docktwin356/DockTwin</link>
@@ -719,21 +733,6 @@ Open Source: https://github.com/Genesius001/touchbar-layers
 Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: TouchBar Layers<br/>Description: 开源 Touch Bar 应用，显示 Claude 与 Codex 的用量限额和重置时间，并可通过 Fn 切换到状态和应用坞图层。<br/>Open Source: https://github.com/Genesius001/touchbar-layers<br/>Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11]]></content:encoded>
-    </item>
-    <item>
-      <title>Easy Write</title>
-      <link>https://www.onekapisch.com/products/easy-write/</link>
-      <guid isPermaLink="false">53af2c059ae9b83024bfd81e82d06a383d580722:Easy Write</guid>
-      <pubDate>Sun, 13 Dec 2026 03:40:26 GMT</pubDate>
-      <category>翻译工具</category>
-      <description>Category: 翻译工具
-App: Easy Write
-Description: 使用设备端 Apple Intelligence 就地翻译或改写所选文本，可选正式或非正式语气。
-Website: https://www.onekapisch.com/products/easy-write/
-Open Source: https://github.com/onekapisch/easy-write
-Commit: Add Easy Write to Translation Tools (#4356)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
-      <content:encoded><![CDATA[Category: 翻译工具<br/>App: Easy Write<br/>Description: 使用设备端 Apple Intelligence 就地翻译或改写所选文本，可选正式或非正式语气。<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
     </item>
   </channel>
 </rss>
