@@ -569,6 +569,7 @@ Awesome Mac
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - 开源实时放大镜，在独立窗口中按像素精确地放大显示屏幕的任意区域。[![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [ScreenToLayers](https://github.com/duyquoc/ScreenToLayers) - 轻松导出桌面分层文件 PSD 文件。[![][OSS]](https://github.com/duyquoc/ScreenToLayers) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/screentolayers/id1077317077?platform=mac)
 * [Sculptris](http://pixologic.com/sculptris/#) - 所见所得的 3D 建模。![][FREE]
+* [Silt](https://silt.app/) - 在画布上为运行中的 Next.js 或 Vite React 应用做设计，编程智能体编辑真实代码并打开 GitHub 拉取请求。 ![][FREE]
 * [Sketch](https://www.sketchapp.com/) - 混合矢量/位图布局应用，特别适用于用户界面，Web 和移动设计。
     * [Sketch Cache Cleaner](https://yo-op.github.io/sketchcachecleaner/) - 清理 Sketch 历史文件，释放磁盘空间。 [![][OSS]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
     * [Measure Plugin](https://github.com/utom/sketch-measure) - 设计稿标注、测量工具。 [![][OSS]](https://github.com/utom/sketch-measure) ![][FREE]

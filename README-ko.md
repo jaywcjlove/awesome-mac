@@ -712,6 +712,7 @@ Awesome Mac
 * [Pika](https://superhighfives.com/pika) - 오픈 소스 색상 선택 앱. [![][OSS]](https://github.com/superhighfives/pika)
 * [Redlamp](https://redlamp.app) - Lightroom Classic의 현상 워크플로를 그대로 유지하는 네이티브 오픈 소스 RAW 사진 편집기. [![][OSS]](https://github.com/pdcgomes/redlamp) ![][FREE]
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - 화면의 원하는 영역을 별도 창에서 픽셀 단위로 정확하게 실시간 확대해 보여주는 오픈 소스 돋보기. [![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
+* [Silt](https://silt.app/) - 실행 중인 Next.js 또는 Vite React 앱을 캔버스에서 디자인하고, 코딩 에이전트가 실제 코드를 편집해 GitHub 풀 리퀘스트를 엽니다. ![][FREE]
 * [Sketch](http://www.sketchapp.com/) - 전문적인 네이티브 디지털 디자인 도구.
 * [SketchBook](https://www.sketchbook.com/) - 드로잉 및 페인팅 소프트웨어. ![][FREE]
 * [System Color Picker](https://github.com/sindresorhus/System-Color-Picker) - 향상된 기능을 제공하는 macOS 색상 선택기 앱. [![][OSS]](https://github.com/sindresorhus/System-Color-Picker) ![][FREE]

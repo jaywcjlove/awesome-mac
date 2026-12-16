@@ -788,6 +788,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Redlamp](https://redlamp.app) - Editor nativo e de código aberto de fotos RAW que mantém o fluxo de trabalho Develop do Lightroom Classic. [![][OSS]](https://github.com/pdcgomes/redlamp) ![][FREE]
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - Lupa ao vivo de código aberto que mostra qualquer parte da tela ampliada, com pixels precisos, em uma janela separada. [![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [ScreenToLayers](https://github.com/duyquoc/ScreenToLayers) - Exporte facilmente sua tela para um arquivo PSD em camadas. [![][OSS]](https://github.com/duyquoc/ScreenToLayers) ![][FREE] [![][APP]](https://apps.apple.com/app/screentolayers/id1077317077?platform=mac)
+* [Silt](https://silt.app/) - Canvas para o seu app React em Next.js ou Vite em execução, onde agentes de código editam o código real e abrem um pull request no GitHub. ![][FREE]
 * [Sketch](https://www.sketchapp.com/) - Design digital profissional para Mac.
     * [Sketch Cache Cleaner](https://yo-op.github.io/sketchcachecleaner/) - Exclui arquivos ocultos de histórico do Sketch. [![][OSS]](https://github.com/yo-op/sketchcachecleaner) ![][FREE]
     * [Measure Plugin](https://github.com/utom/sketch-measure) - Torne divertido criar especificações para desenvolvedores e colegas de equipe. [![][OSS]](https://github.com/utom/sketch-measure) ![][FREE]
