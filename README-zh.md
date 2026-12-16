@@ -1776,6 +1776,7 @@ Awesome Mac
 * [Openbar](https://openbar.run) - 在刘海中列出 Claude Code、Codex 等 31 种编程代理的会话，可查看完整命令或差异后批准工具调用、回答问题并发送回复，另附菜单栏工具集。 [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
 * [OSX Stats Nano](https://hefeicoder.github.io/osx_stats_nano/) - 超轻量级系统监视器，在同一个菜单栏项目中显示 CPU、内存和 GPU 使用率及网络上下行速度。 [![][OSS]](https://github.com/hefeicoder/osx_stats_nano) ![][FREE] ![][NAT]
 * [Out to Sea](https://sea.cwdx.md) - 菜单栏休息提醒应用：休息时间到时，实时渲染的海面铺满屏幕，提示你远眺，并引导一分钟的缓慢呼吸。 [![][OSS]](https://github.com/cwdx/out-to-sea) ![][FREE]
+* [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - 将任意 PDF、截图或 SVG 打印为热敏打印机标签的菜单栏应用，原生支持 Zebra ZPL。 [![][OSS]](https://github.com/Fermium/peel-good-inc) ![][FREE] ![][NAT]
 * [Perch](https://perchapp.dev) - 键盘优先的 MacBook 刘海应用，集中管理 Claude Code、Codex、OpenCode 与 pi 会话：查看每个会话的进展、直接在刘海中回复，并一键跳回对应的窗口或终端窗格。 [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
 * [Polka](https://romabmstu.github.io/polka/) - 把 MacBook 刘海变成控制中心，集中管理 VPN 连接、任意浏览器的标签页分组、正在播放、日历、本地翻译和剪贴板历史。 [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
 * [Relaycat](https://github.com/krutikJain/relaycat) - 运行多个 Claude 桌面账号，一键切换并带上聊天记录，同时显示每个账号的会话和每周用量限制。 [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
