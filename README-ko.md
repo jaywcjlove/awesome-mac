@@ -1535,6 +1535,7 @@ Awesome Mac
 * [neatly](https://alpozaydin.github.io/neatly/) - 다운로드, 스크린샷, 사진의 내용을 보고 자동으로 이름을 붙이는 AI 파일 이름 변경 도구. Apple Intelligence로 기기에서 실행. [![][OSS]](https://github.com/alpozaydin/neatly) ![][FREE] ![][NAT]
 * [cmd+x](https://apps.apple.com/app/cmd-x/id6754665762?platform=mac) - Ctrl+Opt+Delete로 활동 모니터를 실행하고 Finder에서 Cmd+X로 파일을 잘라 이동.
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - RAR와 암호 보호 압축 파일까지 다루는 압축 해제 도구. [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
+* [Outvolt](https://outvolt.app) - ZIP, 7z, RAR 압축 파일을 폴더처럼 열고, 되돌릴 수 있는 APFS 압축으로 디스크 공간을 확보하는 듀얼 패인 파일 관리자. ![][NAT]
 * [PC Mode](https://github.com/getguruhat/PCMode) - Windows 사용 습관을 Mac으로 가져오는 무료 앱. Delete 키로 Finder에서 삭제하고, ⌘X와 ⌘V로 파일을 잘라 이동하며, ⌘Tab으로 창 단위로 전환. [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [SaneClick](https://saneclick.com) - Finder 우클릭 메뉴에 파일 작업, 변환, 개발자 액션을 추가하는 확장. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [Shuffle](https://shuffleapp.co) - Rust로 개발된 GPU 렌더링 고속 파일 관리자이자 Finder 대안. [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
