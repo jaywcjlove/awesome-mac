@@ -1641,6 +1641,7 @@ Awesome Mac
 * [Hourmint](https://hourmint.abdur.tech) - 프리랜서를 위한 메뉴 막대 시간 기록 앱으로, 작업 로그, 타임시트, PDF 청구서를 제공합니다. [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Hungrymark](https://zhengying.github.io/hungrymark) - 파일, 폴더, 링크를 북마크하고 메뉴 막대에서 여는 도구.
 * [Hyperkey](https://hyperkey.app/) - Caps Lock이나 다른 보조 키를 Hyper 키로 바꾸는 도구. ![][FREE]
+* [Hypermouse](https://github.com/Dazfasta/hypermouse) - 어떤 마우스든 앱별로 모든 버튼을 다시 지정하는 도구. 매크로, 연사, 탭/길게 누르기를 지원하고 누른 버튼을 실시간으로 표시. [![][OSS]](https://github.com/Dazfasta/hypermouse) ![][FREE] ![][NAT]
 * [iCMD](https://icmd.app) - 전역 퍼지 메뉴 검색과 Vim 스타일 탐색을 제공하는 도구.
 * [InputBridge](https://fourques.github.io/InputBridge/) - Mac의 키보드와 마우스로 Linux X11을 제어하고 Finder와 Nautilus 간에 파일을 끌어다 놓을 수 있는 도구. [![][OSS]](https://github.com/Fourques/InputBridge) ![][FREE]
 * [Journey Navigation](https://gowithjourney.com) - 날씨와 교통 정보를 함께 보여주는 경로 계획 도구. [![][APP]](https://apps.apple.com/us/app/journey-navigation/id1662059644?platform=mac)

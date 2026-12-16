@@ -2018,6 +2018,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Hourmint](https://hourmint.abdur.tech) - Menu bar time tracker for freelancers with a work log, timesheets and PDF invoices. [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Hungrymark](https://zhengying.github.io/hungrymark) - Bookmark files, folders, and links for quick menu bar access.
 * [Hyperkey](https://hyperkey.app/) - Turn Caps Lock or another modifier into a Hyper key. ![][FREE]
+* [Hypermouse](https://github.com/Dazfasta/hypermouse) - Remap every button on any mouse per app, with macros, turbo, tap/hold and a live view of which button you press. [![][OSS]](https://github.com/Dazfasta/hypermouse) ![][FREE] ![][NAT]
 * [iCMD](https://icmd.app) - Global fuzzy menu search with Vim-style navigation.
 * [InputBridge](https://fourques.github.io/InputBridge/) - Share a Mac’s keyboard and mouse with a Linux X11 desktop and drag files between Finder and Nautilus. [![][OSS]](https://github.com/Fourques/InputBridge) ![][FREE]
 * [JUMP](https://alvaldes.github.io/jump/) - Open-source tool that labels every clickable element so you can click, scroll and search any app from the keyboard. [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
