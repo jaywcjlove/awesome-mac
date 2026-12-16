@@ -1794,6 +1794,7 @@ Awesome Mac
 * [CablePeek](https://cablepeek.pages.dev) - 插入设备时在对应 USB-C 端口旁的屏幕边缘显示连接速度，悬停可弹出磁盘。 [![][OSS]](https://github.com/diegobruegger-prog/cablepeek) ![][FREE]
 * [Daily Wallpaper](https://itsnajam.github.io/daily-wallpaper/) - 将必应每日图片设为桌面和锁屏壁纸的菜单栏应用。 [![][OSS]](https://github.com/itsnajam/daily-wallpaper) ![][FREE]
 * [DayBar](https://wangchujiang.com/daybar/) - 菜单栏本地日历(农历)和提醒事件应用。 [![][APP]](https://apps.apple.com/app/daybar/6739052447?platform=mac)
+* [Deckle](https://kelvanic.com/products/deckle/) - 为 Mac 屏幕叠加纸张纹理且不影响鼠标点击的菜单栏应用。 [![][OSS]](https://github.com/Kelvanic/deckle) ![][FREE] ![][NAT]
 * [Deskbridge](https://getdeskbridge.com) - 菜单栏应用，通过 USB 或 Wi-Fi 在 Mac 窗口中打开三星 Galaxy 手机的 DeX 桌面，并支持手机应用独立窗口、来电横幅和通知。
 * [DetectRadarBar](https://detectradar.com/macos/) - 原生菜单栏网络出口伴侣，实时显示出口 IP 与网络类型（DCH / RES / ISP）、TUN/PAC/系统代理状态、IPv6 泄露提醒及按需 AI 接口连通性。 [![][OSS]](https://github.com/harrisonwang/detect-radar) ![][FREE] ![][NAT]
 * [Dimble](https://dimble.fif7y.com) - 为 macOS 27 全新菜单栏打造的菜单栏管理工具，隐藏不需要的图标，需要时再显示。 [![][OSS]](https://github.com/fif7y/dimble) ![][FREE] ![][NAT]
