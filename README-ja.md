@@ -329,6 +329,7 @@ Awesome Mac
 * [SideNotes](https://www.apptorium.com/sidenotes) - Markdownサポート付きの画面サイドクイックメモ。
 * [Standard Notes](https://standardnotes.com/) - デジタリストとプロフェッショナルのためのエンドツーエンド暗号化メモアプリ。 [![][OSS]](https://github.com/standardnotes/app) ![][FREE] [![][AL]](https://github.com/jonhadfield/awesome-standard-notes#readme)
 * [Stik](https://github.com/0xMassi/stik_app) - グローバルホットキーとAIセマンティック検索を備えた高速Markdownノートアプリ。 [![][OSS]](https://github.com/0xMassi/stik_app) ![][FREE]
+* [Sumi](https://sumi.mikaili.io/) - Logseq のグラフや Obsidian の保管庫をその場で開き、プレーンな Markdown ファイルのまま扱えるネイティブのアウトライナー。 [![][APP]](https://apps.apple.com/app/id6820425374?platform=mac) ![][NAT]
 * [QOwnNotes](http://www.qownnotes.org/) - Markdownサポートとタスク管理機能を備えたオープンソースメモアプリ。 [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
 * [Quick Note](https://quicknoteapp.com) - メニューバーのカラフルな付箋。 [![][APP]](https://apps.apple.com/in/app/quick-note-in-the-menu/id1472935217?platform=mac)
 * [Quiver](http://happenapps.com/#quiver) - テキスト、コード、Markdown、LaTeXをライブプレビュー付きで1つのノートに統合。
