@@ -291,6 +291,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Anytype](https://anytype.io/) - Local-first note-taking and knowledge management app. ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Open-source alternative to Notion. [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](https://www.bear-writer.com/) - Beautiful, flexible writing app for crafting notes and prose. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
+* [Beyond Notes](https://beyondbeyond.se/beyond-notes) - Writing and notes app that keeps each note as a plain Markdown file in your iCloud Drive, formatted as you type, also on iPhone and iPad. [![][APP]](https://apps.apple.com/app/apple-store/id6825360841?pt=308053&ct=awesome-mac&mt=12&platform=mac) ![][NAT]
 * [Boostnote](https://boostnote.io/) - Note-taking app made for programmers. [![][OSS]](https://github.com/BoostIO/Boostnote)
 * [Craft](https://www.craft.do/) - Notetaking and writing made beautiful. [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
 * [Devot](https://devot.online) - Local-first Markdown notes app with end-to-end encrypted sync and a two-way Markdown folder for external editors.

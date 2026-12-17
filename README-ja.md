@@ -291,6 +291,7 @@ Awesome Mac
 * [Anytype](https://anytype.io/) - ローカルファーストのノート・知識管理アプリ。 ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Notionのオープンソース代替。 [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](http://www.bear-writer.com/) - ノートと散文を作成するための美しく柔軟なライティングアプリ。 [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
+* [Beyond Notes](https://beyondbeyond.se/beyond-notes) - ネイティブの執筆・メモアプリ。メモはすべて自分の iCloud Drive にあるプレーンな Markdown ファイルで、入力しながら整形され、iPhone と iPad でも使える。 [![][APP]](https://apps.apple.com/app/apple-store/id6825360841?pt=308053&ct=awesome-mac&mt=12&platform=mac) ![][NAT]
 * [Boostnote](https://boostnote.io/) - プログラマー向けのメモアプリ。 [![][OSS]](https://github.com/BoostIO/Boostnote)
 * [Craft](https://www.craft.do/) - 美しいノートテイキングとライティング。 [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
 * [Devot](https://devot.online) - エンドツーエンド暗号化同期と外部エディタ向けの双方向 Markdown フォルダを備えた、ローカルファーストの Markdown ノートアプリ。
