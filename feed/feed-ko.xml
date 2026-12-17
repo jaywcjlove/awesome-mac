@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:46:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:37:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>NovaCast</title>
+      <link>https://app.needai.top/app/novacast</link>
+      <guid isPermaLink="false">4f7fcb361298408ec0f0493e4633c87607af1b1c:NovaCast</guid>
+      <pubDate>Thu, 17 Dec 2026 03:37:11 GMT</pubDate>
+      <category>개발 도구 / 개발자 유틸리티</category>
+      <description>Category: 개발 도구 / 개발자 유틸리티
+App: NovaCast
+Description: Tailscale, Netbird, ZeroTier를 통해 다른 네트워크 간에도 Xcode 무선 iPhone 실기기 디버깅을 연결해 주는 메뉴 막대 브리지.
+Website: https://app.needai.top/app/novacast
+Commit: Add NovaCast to Developer Utilities (#5955)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: NovaCast<br/>Description: Tailscale, Netbird, ZeroTier를 통해 다른 네트워크 간에도 Xcode 무선 iPhone 실기기 디버깅을 연결해 주는 메뉴 막대 브리지.<br/>Website: https://app.needai.top/app/novacast<br/>Commit: Add NovaCast to Developer Utilities (#5955)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c]]></content:encoded>
+    </item>
     <item>
       <title>Plugin Organizer</title>
       <link>https://github.com/Retromadee/plugin-organizer</link>
@@ -718,21 +732,6 @@ Open Source: https://github.com/Genesius001/touchbar-layers
 Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: TouchBar Layers<br/>Description: Claude와 Codex의 사용 한도와 초기화 시간을 보여 주고, Fn으로 상태 및 앱 독 레이어로 전환할 수 있는 오픈 소스 Touch Bar 앱.<br/>Open Source: https://github.com/Genesius001/touchbar-layers<br/>Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11]]></content:encoded>
-    </item>
-    <item>
-      <title>Easy Write</title>
-      <link>https://www.onekapisch.com/products/easy-write/</link>
-      <guid isPermaLink="false">53af2c059ae9b83024bfd81e82d06a383d580722:Easy Write</guid>
-      <pubDate>Sun, 13 Dec 2026 03:40:26 GMT</pubDate>
-      <category>번역 도구</category>
-      <description>Category: 번역 도구
-App: Easy Write
-Description: 기기 내 Apple Intelligence로 선택한 텍스트를 그 자리에서 번역하거나 다시 쓰며, 격식체 또는 비격식체 어조를 고를 수 있습니다.
-Website: https://www.onekapisch.com/products/easy-write/
-Open Source: https://github.com/onekapisch/easy-write
-Commit: Add Easy Write to Translation Tools (#4356)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
-      <content:encoded><![CDATA[Category: 번역 도구<br/>App: Easy Write<br/>Description: 기기 내 Apple Intelligence로 선택한 텍스트를 그 자리에서 번역하거나 다시 쓰며, 격식체 또는 비격식체 어조를 고를 수 있습니다.<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:46:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:37:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>NovaCast</title>
+      <link>https://app.needai.top/app/novacast</link>
+      <guid isPermaLink="false">4f7fcb361298408ec0f0493e4633c87607af1b1c:NovaCast</guid>
+      <pubDate>Thu, 17 Dec 2026 03:37:11 GMT</pubDate>
+      <category>開発ツール / 開発者ユーティリティ</category>
+      <description>Category: 開発ツール / 開発者ユーティリティ
+App: NovaCast
+Description: Tailscale、Netbird、ZeroTier経由で異なるネットワーク間でもXcodeのワイヤレスiPhone実機デバッグを維持できるメニューバーブリッジ。
+Website: https://app.needai.top/app/novacast
+Commit: Add NovaCast to Developer Utilities (#5955)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: NovaCast<br/>Description: Tailscale、Netbird、ZeroTier経由で異なるネットワーク間でもXcodeのワイヤレスiPhone実機デバッグを維持できるメニューバーブリッジ。<br/>Website: https://app.needai.top/app/novacast<br/>Commit: Add NovaCast to Developer Utilities (#5955)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c]]></content:encoded>
+    </item>
     <item>
       <title>Plugin Organizer</title>
       <link>https://github.com/Retromadee/plugin-organizer</link>
@@ -718,21 +732,6 @@ Open Source: https://github.com/Genesius001/touchbar-layers
 Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: TouchBar Layers<br/>Description: Claude と Codex の利用上限とリセットまでの時間を表示し、Fn でステータスやアプリドックのレイヤーに切り替えられるオープンソースの Touch Bar アプリ。<br/>Open Source: https://github.com/Genesius001/touchbar-layers<br/>Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11]]></content:encoded>
-    </item>
-    <item>
-      <title>Easy Write</title>
-      <link>https://www.onekapisch.com/products/easy-write/</link>
-      <guid isPermaLink="false">53af2c059ae9b83024bfd81e82d06a383d580722:Easy Write</guid>
-      <pubDate>Sun, 13 Dec 2026 03:40:26 GMT</pubDate>
-      <category>翻訳ツール</category>
-      <description>Category: 翻訳ツール
-App: Easy Write
-Description: 端末上の Apple Intelligence で、選択したテキストをその場で翻訳または書き直し。フォーマルかカジュアルな口調を選べます。
-Website: https://www.onekapisch.com/products/easy-write/
-Open Source: https://github.com/onekapisch/easy-write
-Commit: Add Easy Write to Translation Tools (#4356)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
-      <content:encoded><![CDATA[Category: 翻訳ツール<br/>App: Easy Write<br/>Description: 端末上の Apple Intelligence で、選択したテキストをその場で翻訳または書き直し。フォーマルかカジュアルな口調を選べます。<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
     </item>
   </channel>
 </rss>
