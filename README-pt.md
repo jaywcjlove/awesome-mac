@@ -317,6 +317,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [OATS](https://github.com/ariso-ai/oats) - Aplicativo de código aberto, local-first, para anotações de reuniões no macOS, com transcrição ao vivo, identificação de falantes, resumos com IA e um modo totalmente offline no dispositivo. [![][OSS]](https://github.com/ariso-ai/oats) ![][FREE]
 * [OneNote](https://www.onenote.com/) - Aplicativo de anotações da Microsoft. ![][FREE]
 * [OutlineEdit 3](https://outlineedit.com) - Editor de tópicos com todos os recursos, para quem adora notas estruturadas.
+* [OwnNotes](https://github.com/nks-hub/ownnotes) - Cliente do Nextcloud Notes que mantém as notas disponíveis offline e as sincroniza como arquivos Markdown. [![][OSS]](https://github.com/nks-hub/ownnotes) ![][FREE]
 * [Revu](https://revu.cards/) - Aplicativo local-first de repetição espaçada com agendamento FSRS e importação do Anki. [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]
 * [Saber](https://saber.adil.hanney.org/) - Aplicativo multiplataforma de anotações com caneta stylus e texto. Suporta importação de imagens e PDFs e pode sincronizar. [![][APP]](https://apps.apple.com/us/app/saber/id1671523739?platform=mac) [![][OSS]](https://github.com/adil192/saber)
 * [SideNotes](https://www.apptorium.com/sidenotes) - Notas rápidas na tela, com suporte a Markdown.
