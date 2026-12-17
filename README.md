@@ -248,6 +248,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Orkas** - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
   * Website: [orkas.ai?source=gh_xynnn](https://orkas.ai/?source=gh_xynnn)
   * Download: [Download](https://orkas.ai/download/)
+* **Can** - Local-first infinite canvas for macOS and web to organize notes, images, mind maps, and flowcharts with built-in MCP and SDK support.
+  * Website: [can.zeeland.studio](https://can.zeeland.studio/)
 * **MacMD Viewer** - A read-only Markdown viewer with Quick Look previews, Mermaid diagrams and PDF export.
   * Website: [macmdviewer.com](https://macmdviewer.com)
   * Download: [Download](https://macmdviewer.com/download)
