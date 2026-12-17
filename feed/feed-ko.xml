@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:44:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:51:00 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SnipToss</title>
+      <link>https://github.com/Moy339339/SnipToss</link>
+      <guid isPermaLink="false">24580bb70e9ce51022ef5c682ebed793e522d25d:SnipToss</guid>
+      <pubDate>Thu, 17 Dec 2026 03:51:00 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: SnipToss
+Description: 이미지, 동영상 등 화면에 보이는 모든 것에 메모를 달아 한 장의 이미지나 Claude Code와 Codex가 읽을 수 있는 파일로 AI에 전달하는 오픈 소스 앱.
+Open Source: https://github.com/Moy339339/SnipToss
+Commit: Add SnipToss to AI Tools (#4198)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: SnipToss<br/>Description: 이미지, 동영상 등 화면에 보이는 모든 것에 메모를 달아 한 장의 이미지나 Claude Code와 Codex가 읽을 수 있는 파일로 AI에 전달하는 오픈 소스 앱.<br/>Open Source: https://github.com/Moy339339/SnipToss<br/>Commit: Add SnipToss to AI Tools (#4198)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d]]></content:encoded>
+    </item>
     <item>
       <title>Pi Bot</title>
       <link>https://pibot.space</link>
@@ -719,20 +733,6 @@ Open Source: https://github.com/zalewskigrzegorz/gzyms
 Commit: Add Gzyms to Menu Bar Tools (#5800)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Gzyms<br/>Description: 개발자를 위한 상태 바로, 알림을 배너 하나씩 보여주며 단축키로 열거나 닫거나 나중으로 미룰 수 있다.<br/>Website: https://gzyms.dev<br/>Open Source: https://github.com/zalewskigrzegorz/gzyms<br/>Commit: Add Gzyms to Menu Bar Tools (#5800)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658]]></content:encoded>
-    </item>
-    <item>
-      <title>UsageSwitch</title>
-      <link>https://github.com/deximple/usageswitch</link>
-      <guid isPermaLink="false">65a039d4e7eccc044db4c7bfc754681bc1e9ae47:UsageSwitch</guid>
-      <pubDate>Sun, 13 Dec 2026 05:02:59 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: UsageSwitch
-Description: 리셋 전에 한도가 바닥날 수 있는 Claude나 Codex 계정을 알려 주고, 다음에 쓸 계정을 추천하는 메뉴 바 앱.
-Open Source: https://github.com/deximple/usageswitch
-Commit: Add UsageSwitch to AI Tools (#5796)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: UsageSwitch<br/>Description: 리셋 전에 한도가 바닥날 수 있는 Claude나 Codex 계정을 알려 주고, 다음에 쓸 계정을 추천하는 메뉴 바 앱.<br/>Open Source: https://github.com/deximple/usageswitch<br/>Commit: Add UsageSwitch to AI Tools (#5796)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47]]></content:encoded>
     </item>
   </channel>
 </rss>

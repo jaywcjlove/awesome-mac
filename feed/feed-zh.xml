@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:44:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:51:00 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SnipToss</title>
+      <link>https://github.com/Moy339339/SnipToss</link>
+      <guid isPermaLink="false">24580bb70e9ce51022ef5c682ebed793e522d25d:SnipToss</guid>
+      <pubDate>Thu, 17 Dec 2026 03:51:00 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: SnipToss
+Description: 开源工具，在图片、视频或屏幕上的任何内容上钉批注，以一张图或 Claude Code、Codex 能直接读取的文件交给 AI。
+Open Source: https://github.com/Moy339339/SnipToss
+Commit: Add SnipToss to AI Tools (#4198)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: SnipToss<br/>Description: 开源工具，在图片、视频或屏幕上的任何内容上钉批注，以一张图或 Claude Code、Codex 能直接读取的文件交给 AI。<br/>Open Source: https://github.com/Moy339339/SnipToss<br/>Commit: Add SnipToss to AI Tools (#4198)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d]]></content:encoded>
+    </item>
     <item>
       <title>Pi Bot</title>
       <link>https://pibot.space</link>
@@ -719,20 +733,6 @@ Open Source: https://github.com/TabularisDB/tabularis
 Commit: Add Tabularis to Databases (#5815)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 数据库<br/>App: Tabularis<br/>Description: 开源 SQL 客户端，支持 MySQL、PostgreSQL 和 SQLite，可通过驱动插件扩展更多数据库，并提供 SQL 笔记本和可视化 EXPLAIN。<br/>Website: https://tabularis.dev<br/>Open Source: https://github.com/TabularisDB/tabularis<br/>Commit: Add Tabularis to Databases (#5815)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269]]></content:encoded>
-    </item>
-    <item>
-      <title>VoiceBridge</title>
-      <link>https://github.com/diegoyleowu/VoiceBridge</link>
-      <guid isPermaLink="false">324efe504a6270d71d9b4c2dfd29c5bf54a15f31:VoiceBridge</guid>
-      <pubDate>Sun, 13 Dec 2026 08:12:00 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: VoiceBridge
-Description: 用手机输入法的语音输入，通过局域网把文字打进 Mac 上当前的输入框，手机不用装 App，无需账号、不上云。
-Open Source: https://github.com/diegoyleowu/VoiceBridge
-Commit: Add VoiceBridge to Voice-to-Text (#5813)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/324efe504a6270d71d9b4c2dfd29c5bf54a15f31</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: VoiceBridge<br/>Description: 用手机输入法的语音输入，通过局域网把文字打进 Mac 上当前的输入框，手机不用装 App，无需账号、不上云。<br/>Open Source: https://github.com/diegoyleowu/VoiceBridge<br/>Commit: Add VoiceBridge to Voice-to-Text (#5813)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/324efe504a6270d71d9b4c2dfd29c5bf54a15f31]]></content:encoded>
     </item>
   </channel>
 </rss>

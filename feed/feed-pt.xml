@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:44:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:51:00 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SnipToss</title>
+      <link>https://github.com/Moy339339/SnipToss</link>
+      <guid isPermaLink="false">24580bb70e9ce51022ef5c682ebed793e522d25d:SnipToss</guid>
+      <pubDate>Thu, 17 Dec 2026 03:51:00 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: SnipToss
+Description: App de código aberto para fixar notas em imagens, vídeos ou qualquer coisa na tela e entregá-las à IA como uma única imagem ou como arquivos que o Claude Code e o Codex conseguem ler.
+Open Source: https://github.com/Moy339339/SnipToss
+Commit: Add SnipToss to AI Tools (#4198)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: SnipToss<br/>Description: App de código aberto para fixar notas em imagens, vídeos ou qualquer coisa na tela e entregá-las à IA como uma única imagem ou como arquivos que o Claude Code e o Codex conseguem ler.<br/>Open Source: https://github.com/Moy339339/SnipToss<br/>Commit: Add SnipToss to AI Tools (#4198)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d]]></content:encoded>
+    </item>
     <item>
       <title>Pi Bot</title>
       <link>https://pibot.space</link>
@@ -719,21 +733,6 @@ Open Source: https://github.com/migsilva89/miolo
 Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Miolo<br/>Description: App de código aberto para agentes pessoais de IA, em que cada um cuida de uma parte do seu trabalho, pergunta antes de agir e compartilha o que aprende em uma única memória.<br/>Website: https://miolo.migsilva.dev<br/>Open Source: https://github.com/migsilva89/miolo<br/>Commit: Add Miolo to AI Tools (EN/ZH/JA/KO/PT) (#5664)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d516110e0d53ed3946b0f08ec92f0c0334d44264]]></content:encoded>
-    </item>
-    <item>
-      <title>Autark</title>
-      <link>https://openautark.com/</link>
-      <guid isPermaLink="false">0a42542680a5bd8939d873c3a012b0ddf69cd8eb:Autark</guid>
-      <pubDate>Wed, 09 Dec 2026 04:57:15 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: Autark
-Description: App de desktop de código aberto em que um agente gerente monta uma equipe de agentes de IA que passam tarefas entre si e trabalham por agendamento, usando o plano Claude ou ChatGPT que você já tem.
-Website: https://openautark.com/
-Open Source: https://github.com/teydra/OpenAutark
-Commit: Add Autark to AI Tools (#5691)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a42542680a5bd8939d873c3a012b0ddf69cd8eb</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Autark<br/>Description: App de desktop de código aberto em que um agente gerente monta uma equipe de agentes de IA que passam tarefas entre si e trabalham por agendamento, usando o plano Claude ou ChatGPT que você já tem.<br/>Website: https://openautark.com/<br/>Open Source: https://github.com/teydra/OpenAutark<br/>Commit: Add Autark to AI Tools (#5691)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0a42542680a5bd8939d873c3a012b0ddf69cd8eb]]></content:encoded>
     </item>
   </channel>
 </rss>
