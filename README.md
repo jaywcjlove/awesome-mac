@@ -302,6 +302,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Pine Shortcut** - Text expander for Mac and Windows. Type a short trigger like /thanks and it turns into your full reply in any app, with fill-in fields and team folders. Free plan, paid Pro.
   * Website: [pineshortcut.com](https://pineshortcut.com/en)
   * Download: [Download](https://pineshortcut.com/en/download)
+* **LofiHood** - Lofi player in the menu bar with seven painted places that follow your Mac's clock; click the scene to add rain, vinyl, candle or wind under the music, or start a 25-minute focus session. Free to try, Pro is a one-time purchase.
+  * Website: [lofihood.com](https://lofihood.com/)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
