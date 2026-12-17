@@ -1195,6 +1195,7 @@ Awesome Mac
 * [VoxtMini](https://actnow.dev/voxtmini) - 로컬 모델로 동작하는 음성 입력 앱으로, 어떤 앱에서든 받아쓰기·번역·다시 쓰기를 할 수 있고 영어·중국어·일본어를 지원합니다. [![][OSS]](https://github.com/hehehai/VoxtMini) ![][FREE]
 * [Wavo](https://github.com/vladkens/wavo-app) - Mac을 느려지게 하지 않는 받아쓰기 도구로, Neural Engine에서 실행되고 음성을 클라우드로 보내지 않으며, 말한 내용을 지금 입력 중인 곳 어디에든 입력합니다. [![][OSS]](https://github.com/vladkens/wavo-app) ![][FREE] ![][NAT]
 * [WhisPaste](https://whispaste.de/en/) - macOS, Windows, Linux용 푸시투톡 받아쓰기 도구로, Whisper 또는 Parakeet로 기기에서 전사하고 어떤 앱이든 커서 위치에 텍스트를 붙여 넣습니다. [![][OSS]](https://github.com/whispaste/whispaste) ![][FREE]
+* [Whisper Transcriber Suite](https://whisper-transcriber-suite.com/) - 녹음 파일을 로컬에서 텍스트로 변환하고 화자를 구분하며 SRT 또는 VTT 자막을 일괄 내보냅니다. [![][OSS]](https://github.com/Milomilo777/whisper-transcriber-suite) ![][FREE]
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - 오디오, 동영상, YouTube, 회의를 로컬에서 전사하고 다른 앱에 받아쓰기도 할 수 있는 오픈 소스 도구. [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Whispering](https://epicenter.md/whispering/) - AI 변환 및 키보드 단축키를 지원하는 음성 텍스트 변환 도구. [![][OSS]](https://github.com/EpicenterHQ/epicenter) ![][FREE]
 
