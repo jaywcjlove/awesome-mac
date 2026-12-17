@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:47:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:12:36 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenBot</title>
+      <link>https://open.bot</link>
+      <guid isPermaLink="false">19f7ec10a56227a527bc54a75f966681537aa1c8:OpenBot</guid>
+      <pubDate>Thu, 17 Dec 2026 14:12:36 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: OpenBot
+Description: AI 同僚のためのデスクトップワークスペース。同僚ごとに専用のコンピューターとブラウザを持ち、モデルを自由に選べて、MCP ツールやエージェントを使える。
+Website: https://open.bot
+Open Source: https://github.com/CopilotKit/OpenBot
+Commit: Add OpenBot by CopilotKit (#5967)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: OpenBot<br/>Description: AI 同僚のためのデスクトップワークスペース。同僚ごとに専用のコンピューターとブラウザを持ち、モデルを自由に選べて、MCP ツールやエージェントを使える。<br/>Website: https://open.bot<br/>Open Source: https://github.com/CopilotKit/OpenBot<br/>Commit: Add OpenBot by CopilotKit (#5967)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8]]></content:encoded>
+    </item>
     <item>
       <title>PianoFlow</title>
       <link>https://github.com/samuelsluiter-cyber/PianoFlow</link>
@@ -717,20 +732,6 @@ Open Source: https://github.com/Osama-Yusuf/devdock
 Commit: Add DevDock to Developer Utilities (#5819)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61</description>
       <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: DevDock<br/>Description: Mac で動いている開発サーバーが、どのプロジェクトとターミナルセッションのものかを表示する開発サーバー・ポートモニター。<br/>Open Source: https://github.com/Osama-Yusuf/devdock<br/>Commit: Add DevDock to Developer Utilities (#5819)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61]]></content:encoded>
-    </item>
-    <item>
-      <title>TouchBar Studio</title>
-      <link>https://github.com/csmunozgonzalez/touchbar-studio</link>
-      <guid isPermaLink="false">c48f0b0b41e1fb7891ef072dd817da4b528734f9:TouchBar Studio</guid>
-      <pubDate>Sun, 13 Dec 2026 08:22:45 GMT</pubDate>
-      <category>ユーティリティ / システム関連ツール</category>
-      <description>Category: ユーティリティ / システム関連ツール
-App: TouchBar Studio
-Description: プロファイル、カスタムピクセル幅、3-in-1明るさ調整（ディスプレイ/OLED/キーボード）、6つの内蔵ミニアプリ、アイドルアニメーション、ウィンドウスナップを備えたSwiftUI/AppKit製ネイティブTouch Barカスタマイズツール。
-Open Source: https://github.com/csmunozgonzalez/touchbar-studio
-Commit: Add TouchBar Studio to System Related Tools (#5818)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / システム関連ツール<br/>App: TouchBar Studio<br/>Description: プロファイル、カスタムピクセル幅、3-in-1明るさ調整（ディスプレイ/OLED/キーボード）、6つの内蔵ミニアプリ、アイドルアニメーション、ウィンドウスナップを備えたSwiftUI/AppKit製ネイティブTouch Barカスタマイズツール。<br/>Open Source: https://github.com/csmunozgonzalez/touchbar-studio<br/>Commit: Add TouchBar Studio to System Related Tools (#5818)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9]]></content:encoded>
     </item>
   </channel>
 </rss>
