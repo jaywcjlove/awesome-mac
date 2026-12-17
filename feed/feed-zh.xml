@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:02:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:18:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Supermessage</title>
+      <link>https://github.com/tairabun/supermessage</link>
+      <guid isPermaLink="false">8d577bc69df7760d8cc8c3405c851217759d1a10:Supermessage</guid>
+      <pubDate>Thu, 17 Dec 2026 04:18:42 GMT</pubDate>
+      <category>通信</category>
+      <description>Category: 通信
+App: Supermessage
+Description: 键盘优先的 Apple 信息（iMessage）客户端，提供快速的本地搜索和可选的自带模型 AI 助手。
+Open Source: https://github.com/tairabun/supermessage
+Commit: Add Supermessage to Communication (#5961)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d577bc69df7760d8cc8c3405c851217759d1a10</description>
+      <content:encoded><![CDATA[Category: 通信<br/>App: Supermessage<br/>Description: 键盘优先的 Apple 信息（iMessage）客户端，提供快速的本地搜索和可选的自带模型 AI 助手。<br/>Open Source: https://github.com/tairabun/supermessage<br/>Commit: Add Supermessage to Communication (#5961)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d577bc69df7760d8cc8c3405c851217759d1a10]]></content:encoded>
+    </item>
     <item>
       <title>Lighter</title>
       <link>https://github.com/416rehman/Lighter</link>
@@ -718,20 +732,6 @@ Open Source: https://github.com/Osama-Yusuf/devdock
 Commit: Add DevDock to Developer Utilities (#5819)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: DevDock<br/>Description: 开发服务器与端口监视器，显示 Mac 上运行的开发服务器分别属于哪个项目和终端会话。<br/>Open Source: https://github.com/Osama-Yusuf/devdock<br/>Commit: Add DevDock to Developer Utilities (#5819)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61]]></content:encoded>
-    </item>
-    <item>
-      <title>TouchBar Studio</title>
-      <link>https://github.com/csmunozgonzalez/touchbar-studio</link>
-      <guid isPermaLink="false">c48f0b0b41e1fb7891ef072dd817da4b528734f9:TouchBar Studio</guid>
-      <pubDate>Sun, 13 Dec 2026 08:22:45 GMT</pubDate>
-      <category>其它实用工具 / 系统相关工具</category>
-      <description>Category: 其它实用工具 / 系统相关工具
-App: TouchBar Studio
-Description: 基于 SwiftUI 和 AppKit 的原生 macOS Touch Bar 定制中心，支持多配置文件、自定义像素宽度、三合一亮度控制（屏幕/OLED/键盘）、6 款内置迷你应用、待机动画与窗口分屏。
-Open Source: https://github.com/csmunozgonzalez/touchbar-studio
-Commit: Add TouchBar Studio to System Related Tools (#5818)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: TouchBar Studio<br/>Description: 基于 SwiftUI 和 AppKit 的原生 macOS Touch Bar 定制中心，支持多配置文件、自定义像素宽度、三合一亮度控制（屏幕/OLED/键盘）、6 款内置迷你应用、待机动画与窗口分屏。<br/>Open Source: https://github.com/csmunozgonzalez/touchbar-studio<br/>Commit: Add TouchBar Studio to System Related Tools (#5818)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9]]></content:encoded>
     </item>
   </channel>
 </rss>
