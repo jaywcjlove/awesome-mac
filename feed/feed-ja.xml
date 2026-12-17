@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:39:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:44:50 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Pi Bot</title>
+      <link>https://pibot.space</link>
+      <guid isPermaLink="false">cc3d506a692e7adea33ee83cf4b8c239710f0d6b:Pi Bot</guid>
+      <pubDate>Thu, 17 Dec 2026 03:44:50 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Pi Bot
+Description: OS サンドボックス内で Claude Code、Codex、Cursor、Ollama や自分の API キーを動かせるオープンソースのローカルファースト AI エージェントチームアプリ。変化検知のみの 0 トークン定期実行、MCP、モバイル承認に対応。
+Website: https://pibot.space
+Open Source: https://github.com/w01fb0ss/PiBot
+Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Pi Bot<br/>Description: OS サンドボックス内で Claude Code、Codex、Cursor、Ollama や自分の API キーを動かせるオープンソースのローカルファースト AI エージェントチームアプリ。変化検知のみの 0 トークン定期実行、MCP、モバイル承認に対応。<br/>Website: https://pibot.space<br/>Open Source: https://github.com/w01fb0ss/PiBot<br/>Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b]]></content:encoded>
+    </item>
     <item>
       <title>BlueNap</title>
       <link>https://app.needai.top/app/bluenap</link>
@@ -718,21 +733,6 @@ Open Source: https://github.com/deximple/usageswitch
 Commit: Add UsageSwitch to AI Tools (#5796)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: UsageSwitch<br/>Description: リセット前に上限に達しそうなClaudeやCodexのアカウントを知らせ、次に使うアカウントを提案するメニューバーアプリ。<br/>Open Source: https://github.com/deximple/usageswitch<br/>Commit: Add UsageSwitch to AI Tools (#5796)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47]]></content:encoded>
-    </item>
-    <item>
-      <title>ShellLeap</title>
-      <link>https://shellleap.com</link>
-      <guid isPermaLink="false">c8bf1630070b2121d1e6f415222a9dbd5ac48e17:ShellLeap</guid>
-      <pubDate>Sun, 13 Dec 2026 04:53:33 GMT</pubDate>
-      <category>ターミナルアプリ</category>
-      <description>Category: ターミナルアプリ
-App: ShellLeap
-Description: グループで保存できるホスト、タブ、分割ペイン、2 ペインのファイルブラウザー、ジャンプホスト、ポートフォワーディング、暗号化されたローカル保管庫を備えたオープンソースの SSH・SFTP クライアント。
-Website: https://shellleap.com
-Open Source: https://github.com/shareefsakk2/shellleap
-Commit: Add ShellLeap to Terminal Apps (#5794)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c8bf1630070b2121d1e6f415222a9dbd5ac48e17</description>
-      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: ShellLeap<br/>Description: グループで保存できるホスト、タブ、分割ペイン、2 ペインのファイルブラウザー、ジャンプホスト、ポートフォワーディング、暗号化されたローカル保管庫を備えたオープンソースの SSH・SFTP クライアント。<br/>Website: https://shellleap.com<br/>Open Source: https://github.com/shareefsakk2/shellleap<br/>Commit: Add ShellLeap to Terminal Apps (#5794)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c8bf1630070b2121d1e6f415222a9dbd5ac48e17]]></content:encoded>
     </item>
   </channel>
 </rss>
