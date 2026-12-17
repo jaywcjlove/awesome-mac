@@ -811,6 +811,7 @@ Awesome Mac
 * [Figma](https://www.figma.com/) - ベクターグラフィックスとUIプロトタイピングのための協調的インターフェースデザインツール。 ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 無料でオープンソースのフォントエディター。 [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - GNU画像操作プログラム。 [![][OSS]](https://www.gimp.org/source/#gimp-source-code)
+* [#HEX](https://geragaraza.com/apps/hex/) - 任意のピクセルをクリックすると、その HEX コードをコピーするカラーピッカー。 [![][OSS]](https://github.com/geragarazagh/hex) ![][FREE] ![][NAT]
 * [inklet](https://tenonedesign.com/inklet.php) - Macのトラックパッドを描画ボードに変換。
 * [Inkscape](https://inkscape.org/en/) - プロフェッショナルなベクターグラフィックスエディター。 [![][OSS]](https://launchpad.net/inkscape)
 * [ItsPaint](https://itspaintmac.com/) - ネイティブのペイントとスクリーンショット注釈。ステップバッジ、ピクセル化、インスタントアルファ。アカウントもテレメトリも不要。 [![][OSS]](https://github.com/joshlin2201/itspaint) ![][FREE]
