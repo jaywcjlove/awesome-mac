@@ -1505,6 +1505,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [iTranslate](https://www.itranslate.com/) - Translation app for text and web pages in multiple languages. ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Real-time on-screen translation of any system audio (YouTube, podcasts, meetings) using OpenAI or Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - Linguistic search engine that helps you to write better in English.
+* [Luna Translator](https://simultrans.vuilabs.ai/welcome/en/) - Real-time speech-to-speech simultaneous interpreting app with native ScreenCaptureKit system audio capture (no virtual cables), floating bilingual captions, optional voice-preserving audio, SRT/WebVTT export, and OBS overlay. [![][OSS]](https://github.com/VUILabsAI/Luna-Translator) ![][FREE] ![][NAT]
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Translate in Safari and any app on macOS between 103 languages.
 * [MoePeek](https://github.com/cosZone/MoePeek) - Translation tool with text selection, OCR, clipboard, and manual input support. [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - Fast AI translation with explanations.

@@ -1491,6 +1491,7 @@ Awesome Mac
 * [iTranslate](http://www.itranslate.com/) - テキストやWebページを多言語に翻訳できるアプリ。 ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - OpenAI または Gemini を使って、任意のシステム音声を画面上でリアルタイム翻訳。 [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - より良い英語を書くための言語検索エンジン。
+* [Luna Translator](https://simultrans.vuilabs.ai/welcome/en/) - ネイティブ ScreenCaptureKit によるシステム音声直接キャプチャ（仮想オーディオドライバ不要）、フローティング二言語字幕、声質を保ったリアルタイム音声翻訳、SRT/WebVTT 出力、OBS オーバーレイに対応したオープンソース同時通訳アプリ。 [![][OSS]](https://github.com/VUILabsAI/Luna-Translator) ![][FREE] ![][NAT]
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Safariおよびすべてのmacosアプリで103言語間の翻訳。
 * [MoePeek](https://github.com/cosZone/MoePeek) - 選択テキスト、OCR、クリップボード、手入力に対応した翻訳ツール。 [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - 解説付きの高速AI翻訳。

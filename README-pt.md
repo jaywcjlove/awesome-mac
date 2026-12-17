@@ -1381,6 +1381,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [iTranslate](https://www.itranslate.com/) - Aplicativo de tradução de textos e páginas web em vários idiomas. ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Tradução em tempo real na tela de qualquer áudio do sistema (YouTube, podcasts, reuniões) usando OpenAI ou Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - Mecanismo de busca linguístico que ajuda você a escrever melhor em inglês.
+* [Luna Translator](https://simultrans.vuilabs.ai/welcome/en/) - Aplicativo de código aberto de interpretação simultânea de fala em tempo real com captura nativa de áudio do sistema via ScreenCaptureKit (sem cabos virtuais), legendas bilíngues flutuantes, áudio traduzido com preservação de voz, exportação SRT/WebVTT e overlay para OBS. [![][OSS]](https://github.com/VUILabsAI/Luna-Translator) ![][FREE] ![][NAT]
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Traduza no Safari e em qualquer app no macOS entre 103 idiomas.
 * [MoePeek](https://github.com/cosZone/MoePeek) - Ferramenta de tradução com seleção de texto, OCR, área de transferência e entrada manual. [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - Tradução rápida com IA e explicações.
