@@ -1600,6 +1600,7 @@ Awesome Mac
 * [Dropshelf](https://pilotmoon.com/dropshelf/) - macOS用のドラッグ＆ドロップヘルパーアプリ。 ![][FREE]
 * [Dropover](https://dropoverapp.com/) - ドラッグしたファイル、テキスト、リンクを一時的に集めて移動できるシェルフ。 [![][APP]](https://apps.apple.com/us/app/dropover-easier-drag-drop/id1355679052?platform=mac)
 * [cmd+x](https://apps.apple.com/app/cmd-x/id6754665762?platform=mac) - Ctrl+Opt+Deleteでアクティビティモニタを起動し、Cmd+XでFinderのファイルをカット＆移動。
+* [OCR](https://geragaraza.com/apps/ocr/) - 選択した範囲のテキストをクリップボードにコピーする画面文字認識ツール。 [![][OSS]](https://github.com/geragarazagh/ocr) ![][FREE] ![][NAT]
 
 ### クリップボードツール
 
