@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:02:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:18:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Supermessage</title>
+      <link>https://github.com/tairabun/supermessage</link>
+      <guid isPermaLink="false">8d577bc69df7760d8cc8c3405c851217759d1a10:Supermessage</guid>
+      <pubDate>Thu, 17 Dec 2026 04:18:42 GMT</pubDate>
+      <category>Communication / Collaboration and Team Tools</category>
+      <description>Category: Communication / Collaboration and Team Tools
+App: Supermessage
+Description: Keyboard-first client for Apple Messages with fast local search and an optional bring-your-own-model AI assistant.
+Open Source: https://github.com/tairabun/supermessage
+Commit: Add Supermessage to Communication (#5961)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d577bc69df7760d8cc8c3405c851217759d1a10</description>
+      <content:encoded><![CDATA[Category: Communication / Collaboration and Team Tools<br/>App: Supermessage<br/>Description: Keyboard-first client for Apple Messages with fast local search and an optional bring-your-own-model AI assistant.<br/>Open Source: https://github.com/tairabun/supermessage<br/>Commit: Add Supermessage to Communication (#5961)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d577bc69df7760d8cc8c3405c851217759d1a10]]></content:encoded>
+    </item>
     <item>
       <title>Lighter</title>
       <link>https://github.com/416rehman/Lighter</link>
@@ -718,20 +732,6 @@ Open Source: https://github.com/Osama-Yusuf/devdock
 Commit: Add DevDock to Developer Utilities (#5819)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61</description>
       <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: DevDock<br/>Description: Dev server and port monitor that shows which projects and terminal sessions own the servers running on your Mac.<br/>Open Source: https://github.com/Osama-Yusuf/devdock<br/>Commit: Add DevDock to Developer Utilities (#5819)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61]]></content:encoded>
-    </item>
-    <item>
-      <title>TouchBar Studio</title>
-      <link>https://github.com/csmunozgonzalez/touchbar-studio</link>
-      <guid isPermaLink="false">c48f0b0b41e1fb7891ef072dd817da4b528734f9:TouchBar Studio</guid>
-      <pubDate>Sun, 13 Dec 2026 08:22:45 GMT</pubDate>
-      <category>Utilities / System Related Tools</category>
-      <description>Category: Utilities / System Related Tools
-App: TouchBar Studio
-Description: Native SwiftUI/AppKit Touch Bar customization studio with profiles, custom pixel widths, 3-in-1 brightness (Display/OLED/Keyboard), 6 built-in mini-apps, idle animations, and window snapping.
-Open Source: https://github.com/csmunozgonzalez/touchbar-studio
-Commit: Add TouchBar Studio to System Related Tools (#5818)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9</description>
-      <content:encoded><![CDATA[Category: Utilities / System Related Tools<br/>App: TouchBar Studio<br/>Description: Native SwiftUI/AppKit Touch Bar customization studio with profiles, custom pixel widths, 3-in-1 brightness (Display/OLED/Keyboard), 6 built-in mini-apps, idle animations, and window snapping.<br/>Open Source: https://github.com/csmunozgonzalez/touchbar-studio<br/>Commit: Add TouchBar Studio to System Related Tools (#5818)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9]]></content:encoded>
     </item>
   </channel>
 </rss>
