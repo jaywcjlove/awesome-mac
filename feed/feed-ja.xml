@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:26:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:13:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>EdgeDock</title>
+      <link>https://github.com/z5396120-maker/edgedock</link>
+      <guid isPermaLink="false">0081bf57ed890c4734d905ad6bd9b4597bddb71a:EdgeDock</guid>
+      <pubDate>Thu, 17 Dec 2026 17:13:22 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: EdgeDock
+Description: 画面端にレールを表示し、Claude Code・Codex・Antigravity の各セッションの進捗確認、権限リクエストの承認、各社の使用量確認ができる Mac アプリ。
+Open Source: https://github.com/z5396120-maker/edgedock
+Commit: Add EdgeDock to AI Tools (#5977)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: EdgeDock<br/>Description: 画面端にレールを表示し、Claude Code・Codex・Antigravity の各セッションの進捗確認、権限リクエストの承認、各社の使用量確認ができる Mac アプリ。<br/>Open Source: https://github.com/z5396120-maker/edgedock<br/>Commit: Add EdgeDock to AI Tools (#5977)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a]]></content:encoded>
+    </item>
     <item>
       <title>7-Zip for Mac</title>
       <link>https://github.com/marekkijo/7zip-mac</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/i-need-token/orchbee
 Commit: Add Orchbee to AI Tools (#5824)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3d8f36d58419ce6e50a23c74e220da9f385c10</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: Orchbee<br/>Description: Claude Code、Codex、Antigravity CLI など 33 のコーディングエージェントをそれぞれ専用のターミナルで並べて実行し、ウィンドウを閉じても動かし続けるオープンソースアプリ。<br/>Website: https://orchbee.com<br/>Open Source: https://github.com/i-need-token/orchbee<br/>Commit: Add Orchbee to AI Tools (#5824)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3d8f36d58419ce6e50a23c74e220da9f385c10]]></content:encoded>
-    </item>
-    <item>
-      <title>lostSomething</title>
-      <link>https://venkat-rj.github.io/lostSomething/</link>
-      <guid isPermaLink="false">d77f2785c7bba1f4421c720d3fa380079848d031:lostSomething</guid>
-      <pubDate>Sun, 13 Dec 2026 08:55:33 GMT</pubDate>
-      <category>ユーティリティ / 一般ツール</category>
-      <description>Category: ユーティリティ / 一般ツール
-App: lostSomething
-Description: Mac 内蔵の Bluetooth で紛失したデバイスまでの距離を表示し、その場所まで案内するオープンソースの探索ツール。
-Website: https://venkat-rj.github.io/lostSomething/
-Open Source: https://github.com/Venkat-RJ/lostSomething
-Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: lostSomething<br/>Description: Mac 内蔵の Bluetooth で紛失したデバイスまでの距離を表示し、その場所まで案内するオープンソースの探索ツール。<br/>Website: https://venkat-rj.github.io/lostSomething/<br/>Open Source: https://github.com/Venkat-RJ/lostSomething<br/>Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031]]></content:encoded>
     </item>
   </channel>
 </rss>
