@@ -146,6 +146,7 @@ A curated list of useful command line apps
 * [aisw](https://aiswitcher.dev) - Switch Claude Code, Codex, Gemini and Antigravity CLI accounts with named profiles and per-repository account guards. [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - Terminal session manager to run Claude Code, Codex, OpenCode, and Cursor side by side in tmux and continue from iPhone or Mac. [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Docker Compose-compatible CLI for Apple's native container runtime on Apple silicon. [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
+* [hSUM](https://hsum.burkankale.com) - Local code search CLI and read-only MCP server that reopens the exact passage an AI agent cited after file edits. [![][OSS]](https://github.com/burkan2/hSUM) ![][FREE]
 * [httpie](https://httpie.org) - Modern command line HTTP client. [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Fast, DAG-parallel macOS update orchestrator for Homebrew, toolchains, editor extensions, and apps with a Bubble Tea TUI, silent launchd Autopilot, and offline rollback. [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
