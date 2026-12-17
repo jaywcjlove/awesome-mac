@@ -1796,6 +1796,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) -  Simple macOS menu bar app to view and interact with reminders. [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
 * [RewriteBar](https://rewritebar.com/) - A macOS menu bar app that helps you write your text with the assistance of AI.
 * [Second Clock](https://sindresorhus.com/second-clock) - Show a second clock for a different time zone in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
+* [Septem](https://github.com/zetasax/septem) - Notch app for students and developers with music from any app, a class timetable with a lesson countdown, ManageBac deadlines, a focus timer, and Claude and GitHub status, installed without an admin password. ![][FREE] ![][NAT]
 * [Sheer](https://github.com/AzurLiu/sheer) - Brings the macOS 26-style transparent menu bar to macOS 15, letting the wallpaper show through with a faint legibility gradient. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
 * [SIAM.AI GPU Watch](https://github.com/siamaicorp/GPUWatch) - Menu bar app for monitoring NVIDIA GPUs across remote servers over SSH. [![][OSS]](https://github.com/siamaicorp/GPUWatch) ![][FREE] ![][NAT]
 * [Stash](https://github.com/brentc22/stash) - Open-source menu bar icon hider for macOS 27 that collapses status items behind a single arrow. [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]

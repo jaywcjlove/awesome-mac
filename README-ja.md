@@ -1776,6 +1776,7 @@ Awesome Mac
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) - リマインダーを表示・操作するシンプルなmacOSメニューバーアプリ。 [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
 * [RewriteBar](https://rewritebar.com/) - AIの支援でテキストを書くのを助けるmacOSメニューバーアプリ。
 * [Second Clock](https://sindresorhus.com/second-clock) - メニューバーに別のタイムゾーンの時計を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
+* [Septem](https://github.com/zetasax/septem) - 学生と開発者向けのノッチアプリ。あらゆるアプリの音楽、授業終了までのカウントダウン付き時間割、ManageBac の締め切り、集中タイマー、Claude と GitHub のステータスを表示し、管理者パスワードなしでインストールできます。 ![][FREE] ![][NAT]
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15 に macOS 26 風の透明なメニューバーをもたらし、壁紙を透かして表示します。 [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
 * [SIAM.AI GPU Watch](https://github.com/siamaicorp/GPUWatch) - SSH 経由で複数のリモートサーバー上の NVIDIA GPU を監視するメニューバーアプリ。 [![][OSS]](https://github.com/siamaicorp/GPUWatch) ![][FREE] ![][NAT]
 * [Stash](https://github.com/brentc22/stash) - macOS 27 向けのオープンソースのメニューバーアイコン非表示ツールで、ステータス項目を1つの矢印の後ろにまとめます。 [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]
