@@ -3,6 +3,15 @@
   <br>
   <br>
 
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - 完全由 GPU 渲染的专业 Git 客户端。</a><br/>
+  <a href="https://geetree.app">专为超大型代码仓库打造：数百万条提交记录一秒打开，搜索即时响应，并提供 JetBrains 级别的差异对比与合并功能。免费使用。</a>
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -128,6 +137,7 @@
 ## 媒体
 
 * [cmus](https://cmus.github.io/) - 命令行播放音乐应用。 [![][OSS]](https://github.com/cmus) ![][FREE]
+* [murmurs](https://github.com/thoughtpunch/murmurs) - 只读 CLI、零依赖 Python 库与 MCP 服务器，用于搜索并导出 Apple 语音备忘录及其设备端自带转录文本（支持 Markdown、SRT、VTT 和 JSON）。 [![][OSS]](https://github.com/thoughtpunch/murmurs) ![][FREE]
 * [trackmend](https://github.com/Bouliw/trackmend) - 修复由本地文件组成的音乐资料库：清理标题，从 Deezer 获取封面和专辑信息，从 LRCLIB 添加歌词，删除重复歌曲，并将整张专辑拆分为单曲。 [![][OSS]](https://github.com/Bouliw/trackmend) ![][FREE]
 * [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - 从 YouTube.com 及其他一些网站下载视频。 [![][OSS]](https://github.com/ytdl-org/youtube-dl)
 
@@ -142,6 +152,7 @@
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - 快速、基于 DAG 并行的 macOS 更新编排工具，支持 Homebrew、开发工具链、编辑器扩展与桌面应用，提供 Bubble Tea 终端界面、静默 launchd 自动更新和离线回滚。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - 一个用于处理 Markdown 文件的命令行工具。下载图片、翻译文件等。 ![][OSS] ![][FREE]
+* [Mercury CLI](https://mercury-cli.ai) - 适用于 macOS、Linux 和 Windows 的开源终端 AI 编程代理，支持并行会话、隔离 git worktree 子代理、80 多家模型提供商、跨会话项目记忆、LSP 与 DAP 调试器。 [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - 在终端中检查和清理通过 USB 连接的 iPhone：存储、应用、媒体和实时系统日志查看器。无需越狱。 [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - 朗读开发者术语的正确发音 — 社区发音词典，收录 1650+ 带出处的词条（kubectl、nginx、GIF、JSON），基于 macOS say 命令。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
@@ -170,6 +181,7 @@
 * [ngrrram](https://github.com/wintermute-cell/ngrrram) - 一个帮助你提高打字速度并学习新布局的 TUI 工具，附赠一只免费的小猫。[![][OSS] ![][FREE]](https://github.com/wintermute-cell/ngrrram)
 * [Mole](https://github.com/tw93/Mole) - 从终端清理、卸载、分析、优化并监控你的 Mac。 [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [ndm](https://720kb.github.io/ndm/) - 查看本地[NPM](http://npmjs.org/)安装的包客户端软件。摆脱命令方便安装、查看、卸载软件。[![][OSS]](https://github.com/720kb/ndm) ![][FREE]
+* [nfd2nfc](https://github.com/elgar328/nfd2nfc) - 监控指定文件夹，在后台将 NFD 文件名转换为 NFC 的工具（提供 TUI 和 CLI）。 [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
 * [OpenRecall](https://github.com/openrecall/openrecall) - 使用 OpenRecall，您可以轻松访问您的数字历史，增强您的记忆和生产力，同时不影响您的隐私。 [![][OSS]](https://github.com/openrecall/openrecall) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - 终端磁盘清理工具，扫描可再生的构建产物、缓存和 Xcode DerivedData，只删除你在交互式清单中勾选的内容。 [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - 跨平台网络监控 TUI，支持进程识别和深度包检测。 [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
