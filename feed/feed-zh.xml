@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:26:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:13:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>EdgeDock</title>
+      <link>https://github.com/z5396120-maker/edgedock</link>
+      <guid isPermaLink="false">0081bf57ed890c4734d905ad6bd9b4597bddb71a:EdgeDock</guid>
+      <pubDate>Thu, 17 Dec 2026 17:13:22 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: EdgeDock
+Description: 停靠在屏幕边缘的侧栏，显示 Claude Code、Codex、Antigravity 每个会话的进度，可直接批准它们的权限请求，并显示各家额度。
+Open Source: https://github.com/z5396120-maker/edgedock
+Commit: Add EdgeDock to AI Tools (#5977)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: EdgeDock<br/>Description: 停靠在屏幕边缘的侧栏，显示 Claude Code、Codex、Antigravity 每个会话的进度，可直接批准它们的权限请求，并显示各家额度。<br/>Open Source: https://github.com/z5396120-maker/edgedock<br/>Commit: Add EdgeDock to AI Tools (#5977)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a]]></content:encoded>
+    </item>
     <item>
       <title>7-Zip for Mac</title>
       <link>https://github.com/marekkijo/7zip-mac</link>
@@ -716,21 +730,6 @@ Open Source: https://github.com/mrahmadt/footbridge
 Commit: Add Footbridge to AI Tools (#5827)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d60ac6ab510c13625519c2ba64c54ff52a3a650c</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: Footbridge<br/>Description: 开源菜单栏应用，让 Claude、ChatGPT 等 MCP 客户端按客户端授权访问 Mac 上的信息、iCloud 云盘、提醒事项、备忘录、邮件、日历和通讯录。<br/>Open Source: https://github.com/mrahmadt/footbridge<br/>Commit: Add Footbridge to AI Tools (#5827)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d60ac6ab510c13625519c2ba64c54ff52a3a650c]]></content:encoded>
-    </item>
-    <item>
-      <title>Sondine</title>
-      <link>https://sondine.app</link>
-      <guid isPermaLink="false">078897fee9feb99b13be61d58563076e192fbb5f:Sondine</guid>
-      <pubDate>Mon, 14 Dec 2026 05:12:45 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: Sondine
-Description: 开源的听觉记忆应用，在本地转写所有应用的音频和麦克风并区分每位说话人，还提供听写和本地只读 MCP 服务器。
-Website: https://sondine.app
-Open Source: https://github.com/Synapsr/sondine
-Commit: Add Sondine to Voice-to-Text (#5825)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Sondine<br/>Description: 开源的听觉记忆应用，在本地转写所有应用的音频和麦克风并区分每位说话人，还提供听写和本地只读 MCP 服务器。<br/>Website: https://sondine.app<br/>Open Source: https://github.com/Synapsr/sondine<br/>Commit: Add Sondine to Voice-to-Text (#5825)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f]]></content:encoded>
     </item>
   </channel>
 </rss>
