@@ -935,6 +935,7 @@ Awesome Mac
 * [Spark](https://sparkmailapp.com/) - 新推出的快速邮件客户端支持 Mac 和 iPhone。![][FREE]
 * [Spool](https://joedesigns.com/spool) - 键盘驱动的邮件客户端，使用 Rust 基于 Zed 的 GPU 界面框架 gpui 编写。 [![][OSS]](https://github.com/wes/spool) ![][FREE]
 * [ThunderBird](https://www.mozilla.org/zh-CN/thunderbird/) - Mozilla 公司出品的强大的 Email 客户端程序。![][FREE]
+* [Zora](https://zoramail.app) - 支持 Gmail 和任意 IMAP/SMTP 账户的安静邮件客户端，使用 Rust 和 Tauri 构建，邮件保存在你的 Mac 上，一次购买，无需订阅。
 
 ### 文件共享
 
