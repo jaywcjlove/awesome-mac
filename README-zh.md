@@ -1692,6 +1692,7 @@ Awesome Mac
 * [MagicWall](https://github.com/davidullo/magicwall) - 将本地视频设为桌面壁纸。 [![][OSS]](https://github.com/davidullo/magicwall)
 * [Velvane](https://github.com/aonetimeusername/velvane) - 动态壁纸、用于音乐和文件的刘海岛，以及放在桌面上的时钟、文字和图片。 [![][OSS]](https://github.com/aonetimeusername/velvane) ![][FREE] ![][NAT]
 * [Verticar](https://github.com/sarogreco/Verticar) - 通过随航（Sidecar）将 iPad 用作竖屏副显示器的开源应用。 [![][OSS]](https://github.com/sarogreco/Verticar) ![][FREE] ![][NAT]
+* [Verve](https://www.parthjadhav.com/products/verve) - 通过快捷键打开启动器，搜索应用、文件和文件夹，或直接计算表达式。 [![][OSS]](https://github.com/ParthJadhav/Verve) ![][FREE]
 * [Vidwall](https://apps.apple.com/app/Vidwall/6747587746?platform=mac) - 支持将 4K 视频（MP4、MOV 格式）设置为动态壁纸。 [![][OSS]](https://github.com/jaywcjlove/vidwall) ![][FREE]
 * [Vidwall Hub](https://wangchujiang.com/vidwall-hub/) - 轻松将 MP4/MOV 视频导入系统壁纸并用作锁屏动画。 ![][FREE]
 * [Volant](https://usevolant.com) - 注重隐私的开源启动器，可快速打开应用和文件，并支持计算、笔记、剪贴板历史和编程智能体。 [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
