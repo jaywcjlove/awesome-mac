@@ -1305,6 +1305,7 @@ Awesome Mac
 * [TabType](https://github.com/nilava/TabType) - 免费开源的 AI 输入自动补全工具，基于本地大模型在输入时提供幽灵文本建议，完全本地运行。 [![][OSS]](https://github.com/nilava/TabType) ![][FREE]
 * [SwifDoo PDF](https://www.swifdoo.com/) - 最好的 PDF 编辑器/转换器，只需几个简单的步骤即可帮助您转换、编辑、压缩或密码保护 PDF 文件
 * [texifier](https://www.texifier.com/) - Mac 下非常棒的 LaTeX 编辑器。 支持自动编译预览，自动补全等。
+* [TeXline](https://texline.dev) - 原生本地优先 LaTeX 编辑器，支持源码行内 AI 审阅差异、编译前后 PDF 叠影对比、SyncTeX 与 iPad/iPhone 联动批注。 ![][FREE] ![][NAT]
 
 ## 软件打包工具
 

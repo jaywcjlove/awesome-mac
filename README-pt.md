@@ -405,6 +405,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TabType](https://github.com/nilava/TabType) - Autocompletar com IA gratuito e de código aberto para todos os apps do Mac: sugestões de texto fantasma no dispositivo, com um LLM local (MLX); nada sai do seu Mac. [![][OSS]](https://github.com/nilava/TabType) ![][FREE]
 * [Tad](https://www.tadviewer.com) - Aplicativo para visualizar e analisar dados tabulares, como arquivos CSV. [![][OSS]](https://github.com/antonycourtney/tad) ![][FREE]
 * [texifier](https://www.texifier.com/) - Ótimo editor de LaTeX para Mac, com atualização automática do PDF e autocompletar de comandos LaTeX.
+* [TeXline](https://texline.dev) - Editor LaTeX nativo local-first com revisão de diffs de IA no código, comparação de sobreposição de PDF após compilação, SyncTeX e integração com iPad/iPhone. ![][FREE] ![][NAT]
 * [UPDF](https://updf.com/) - Editor de PDF gratuito para ler, anotar e editar PDFs. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
 * [Zotero](https://www.zotero.org/) - Ferramenta gratuita para coletar, organizar, anotar, citar e compartilhar pesquisas. [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
 * [Collate](https://collate.one/get-started) - Ferramenta gratuita para coletar, resumir e consultar PDFs com IA. Tudo offline e gratuito. [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac) ![][FREE]

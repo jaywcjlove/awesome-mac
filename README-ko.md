@@ -389,6 +389,7 @@ Awesome Mac
 * [TabType](https://github.com/nilava/TabType) - 로컬 LLM 기반의 무료 오픈소스 AI 입력 자동완성 도구. 완전 온디바이스로 실행되어 데이터 유출이 없음. [![][OSS]](https://github.com/nilava/TabType) ![][FREE]
 * [Tad](https://www.tadviewer.com) - CSV와 같은 표 데이터를 시각화하는 도구. [![][OSS]](https://github.com/antonycourtney/tad) ![][FREE]
 * [texifier](https://www.texifier.com/) - 자동 업데이트를 지원하는 LaTeX 편집기.
+* [TeXline](https://texline.dev) - 인라인 AI 변경 사항 검토, 컴파일 전후 PDF 오버레이 비교, SyncTeX 및 iPad/iPhone 연동을 지원하는 네이티브 로컬 우선 LaTeX 편집기. ![][FREE] ![][NAT]
 * [UPDF](https://updf.com/) - PDF 읽기 및 편집을 위한 무료 편집기. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
 * [Zotero](https://www.zotero.org/) - 연구 자료 수집 및 관리 도구. [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
 * [Collate](https://collate.one/get-started) - AI를 사용하여 PDF를 요약하고 쿼리하는 무료 도구. ![][FREE] [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac)
