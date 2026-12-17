@@ -310,6 +310,7 @@ Awesome Mac
 * [Lydie](https://lydie.co/) - Markdownファイルのフォルダをそのまま編集できる、Notion風のブロックとデータベースを備えたオープンソースの執筆アプリ。 [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://marginnote.com/) - PDFとEPUBの深い読書、学習、管理、メモ取りアプリ。
 * [massCode](https://masscode.io/) - コードスニペット、Markdownノート、HTTPリクエストをまとめたオープンソースの開発者向けワークスペース。データはローカルのMarkdownファイルとして保存。 [![][OSS]](https://github.com/massCodeIO/massCode) ![][FREE]
+* [Merum](https://geragaraza.com/apps/merum/) - ホットキーでどのアプリの上にも表示でき、貼り付けたものはすべてテキストになるプレーンテキストのメモ。 [![][OSS]](https://github.com/geragarazagh/merum) ![][FREE] [![][APP]](https://apps.apple.com/app/id6839201907?platform=mac) ![][NAT]
 * [MiaoYan](https://miaoyan.app/) - ネイティブのMarkdownノート。ノートは自分で選んだフォルダにあるMarkdownファイルで、分割プレビュー、LaTeX、Mermaid、スライド表示に対応し、iPhoneとiPadでも使える。 [![][OSS]](https://github.com/tw93/MiaoYan) ![][FREE]
 * [Notable](https://github.com/notable/notable) - 優れたMarkdownベースのメモアプリ。
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) - メモ取りアプリ。 ![][FREE]
