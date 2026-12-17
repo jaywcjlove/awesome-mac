@@ -1565,6 +1565,7 @@ Awesome Mac
 * [12306ForMac](https://github.com/fancymax/12306ForMac) - Mac 版 12306 订票/检票助手。[![][OSS]](https://github.com/fancymax/12306ForMac) ![][FREE]
 * [1440 Minutes Left Today](https://1440app.com/) - 在菜单栏显示今天还剩多少分钟。![][FREE] [![][APP]](https://apps.apple.com/cn/app/1440/id1483764819?platform=mac)
 * [360压缩](https://yasuo.360.cn/mac/index.html) - 简单易用，免费无广告的压缩工具。![][FREE]
+* [7-Zip for Mac](https://github.com/marekkijo/7zip-mac) - 7-Zip 文件管理器的原生移植版，解压前即可浏览压缩包内容，支持 Finder 右键菜单和校验和。 [![][OSS]](https://github.com/marekkijo/7zip-mac) ![][FREE] ![][NAT]
 * [Actions](https://sindresorhus.com/actions) - 为快捷指令应用提供了许多实用操作。![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - 将任意视频变成锁屏和桌面使用的原生 Aerial 壁纸，并在“系统设置”中显示为独立分组。 [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [AI Actions](https://sindresorhus.com/ai-actions) - 快捷指令应用的AI操作。![][FREE] [![][APP]](https://apps.apple.com/app/id6465250302)
