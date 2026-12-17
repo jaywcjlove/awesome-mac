@@ -1578,6 +1578,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - Explore all processes running on your Mac with TaskExplorer. [![][OSS]](https://github.com/objective-see/TaskExplorer)
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - Authenticate with your phone's fingerprint as a free Touch ID keyboard alternative. [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - Open-source blue team tool that runs Sigma detection rules on the macOS unified log, Windows event logs and Linux auth.log, live or on collected files, and writes a report mapped to MITRE ATT&CK. [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
+* [Wardlume](https://wardlume.shipronin.com) - Input lock that blocks the keyboard, mouse, and trackpad while the screen stays visible, so AI coding agents keep working, with Touch ID and Apple Watch unlock. ![][NAT]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - Finder extension for viewing a file's code-signing information. [![][OSS]](https://github.com/objective-see/WhatsYourSign) ![][FREE]
 
 ## Proxy and VPN Tools

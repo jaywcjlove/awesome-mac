@@ -1563,6 +1563,7 @@ Awesome Mac
 * [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - Mac上で実行中のすべてのプロセスを探索。 [![][OSS]](https://github.com/objective-see/TaskExplorer)
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - スマホの指紋で認証できるオープンソースツール。 [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - macOSの統合ログ、Windowsイベントログ、Linuxのauth.log（リアルタイムまたは収集済みファイル）にSigma検知ルールを適用し、MITRE ATT&CKに対応付けたレポートを作成するオープンソースのブルーチーム向けツール。 [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
+* [Wardlume](https://wardlume.shipronin.com) - 画面を表示したままキーボード・マウス・トラックパッドをロックし、AIコーディングエージェントの作業を続けさせる入力ロックツールで、Touch IDとApple Watchで解除できる。 ![][NAT]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - ファイルのコード署名情報を表示するFinder拡張。 [![][OSS]](https://github.com/objective-see/WhatsYourSign) ![][FREE]
 
 ## プロキシ・VPNツール
