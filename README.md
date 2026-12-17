@@ -398,7 +398,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Capd](https://capd.jxd.dev) - Open-source capture and bookmarking app for saving links, text, notes, and images with full-text search. [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](https://www.hewbo.com/chm-reader.html) - Read Compiled HTML (.chm) documents on your Mac. ![][FREE]
 * [Chmox](https://chmox.sourceforge.net/) - Read CHM documents on your Mac. ![][FREE]
-* [Eno PDF](https://enopdf.com/) - PDF and Word reader with folder-wide search, built-in OCR, and PDF table export to Excel. ![][FREE]
+* [Eno PDF](https://enopdf.com/) - PDF and Word reader with folder-wide search, AI question & answer with visual citations, built-in OCR, PDF table export to Excel, and more. ![][FREE]
 * [Garnet PDF](https://garnetpdf.com/) - Open-source offline PDF editor for editing the text and pictures in a PDF, rearranging pages, filling in forms, signing and blacking out private details. [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
 * [Highlights](https://highlightsapp.net) - The PDF Reader for Research on Mac, iPad & iPhone. ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - Open-source bibliometric analysis and citation network visualization for Web of Science exports. [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
