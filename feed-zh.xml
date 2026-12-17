@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:46:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:37:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>NovaCast</title>
+      <link>https://app.needai.top/app/novacast</link>
+      <guid isPermaLink="false">4f7fcb361298408ec0f0493e4633c87607af1b1c:NovaCast</guid>
+      <pubDate>Thu, 17 Dec 2026 03:37:11 GMT</pubDate>
+      <category>开发者工具 / 开发者实用工具</category>
+      <description>Category: 开发者工具 / 开发者实用工具
+App: NovaCast
+Description: 菜单栏无线调试网桥，支持通过 Tailscale、Netbird 或 ZeroTier 跨网段进行 Xcode 远程 iPhone 真机调试。
+Website: https://app.needai.top/app/novacast
+Commit: Add NovaCast to Developer Utilities (#5955)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: NovaCast<br/>Description: 菜单栏无线调试网桥，支持通过 Tailscale、Netbird 或 ZeroTier 跨网段进行 Xcode 远程 iPhone 真机调试。<br/>Website: https://app.needai.top/app/novacast<br/>Commit: Add NovaCast to Developer Utilities (#5955)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c]]></content:encoded>
+    </item>
     <item>
       <title>Plugin Organizer</title>
       <link>https://github.com/Retromadee/plugin-organizer</link>
@@ -718,21 +732,6 @@ Open Source: https://github.com/deximple/usageswitch
 Commit: Add UsageSwitch to AI Tools (#5796)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: UsageSwitch<br/>Description: 菜单栏应用，显示哪个 Claude 或 Codex 账号的额度可能在重置前耗尽，并建议接下来使用哪个账号。<br/>Open Source: https://github.com/deximple/usageswitch<br/>Commit: Add UsageSwitch to AI Tools (#5796)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47]]></content:encoded>
-    </item>
-    <item>
-      <title>ShellLeap</title>
-      <link>https://shellleap.com</link>
-      <guid isPermaLink="false">c8bf1630070b2121d1e6f415222a9dbd5ac48e17:ShellLeap</guid>
-      <pubDate>Sun, 13 Dec 2026 04:53:33 GMT</pubDate>
-      <category>开发者工具 / 命令行应用</category>
-      <description>Category: 开发者工具 / 命令行应用
-App: ShellLeap
-Description: 开源 SSH 和 SFTP 客户端，支持分组保存主机、标签页、分屏、双栏文件浏览器、跳板机、端口转发和加密的本地保险库。
-Website: https://shellleap.com
-Open Source: https://github.com/shareefsakk2/shellleap
-Commit: Add ShellLeap to Terminal Apps (#5794)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c8bf1630070b2121d1e6f415222a9dbd5ac48e17</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: ShellLeap<br/>Description: 开源 SSH 和 SFTP 客户端，支持分组保存主机、标签页、分屏、双栏文件浏览器、跳板机、端口转发和加密的本地保险库。<br/>Website: https://shellleap.com<br/>Open Source: https://github.com/shareefsakk2/shellleap<br/>Commit: Add ShellLeap to Terminal Apps (#5794)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c8bf1630070b2121d1e6f415222a9dbd5ac48e17]]></content:encoded>
     </item>
   </channel>
 </rss>
