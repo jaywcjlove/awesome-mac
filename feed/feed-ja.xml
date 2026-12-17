@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:51:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:02:36 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Lighter</title>
+      <link>https://github.com/416rehman/Lighter</link>
+      <guid isPermaLink="false">3310266ef736d35314caa122e28b6a5a5caf078b:Lighter</guid>
+      <pubDate>Thu, 17 Dec 2026 04:02:36 GMT</pubDate>
+      <category>ユーティリティ / Finderツール</category>
+      <description>Category: ユーティリティ / Finderツール
+App: Lighter
+Description: 136 種類のファイルをオフラインで圧縮・変換できる、Rust 製のオープンソースネイティブアプリ、Finder クイックアクション、CLI、ローカル Web UI。
+Open Source: https://github.com/416rehman/Lighter
+Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / Finderツール<br/>App: Lighter<br/>Description: 136 種類のファイルをオフラインで圧縮・変換できる、Rust 製のオープンソースネイティブアプリ、Finder クイックアクション、CLI、ローカル Web UI。<br/>Open Source: https://github.com/416rehman/Lighter<br/>Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b]]></content:encoded>
+    </item>
     <item>
       <title>SnipToss</title>
       <link>https://github.com/Moy339339/SnipToss</link>
@@ -718,21 +732,6 @@ Open Source: https://github.com/diegoyleowu/VoiceBridge
 Commit: Add VoiceBridge to Voice-to-Text (#5813)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/324efe504a6270d71d9b4c2dfd29c5bf54a15f31</description>
       <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: VoiceBridge<br/>Description: スマホのキーボードの音声入力で、ローカルネットワーク経由で Mac のフォーカス中の入力欄に文字を入力できるツール。スマホアプリ、アカウント、クラウドは不要。<br/>Open Source: https://github.com/diegoyleowu/VoiceBridge<br/>Commit: Add VoiceBridge to Voice-to-Text (#5813)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/324efe504a6270d71d9b4c2dfd29c5bf54a15f31]]></content:encoded>
-    </item>
-    <item>
-      <title>Gzyms</title>
-      <link>https://gzyms.dev</link>
-      <guid isPermaLink="false">ac817b798b342ce56a53e52d8935863019f5e658:Gzyms</guid>
-      <pubDate>Sun, 13 Dec 2026 08:02:30 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: Gzyms
-Description: 開発者向けのステータスバー。通知を1件ずつバナーで表示し、キー操作で開く、閉じる、スヌーズができる。
-Website: https://gzyms.dev
-Open Source: https://github.com/zalewskigrzegorz/gzyms
-Commit: Add Gzyms to Menu Bar Tools (#5800)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Gzyms<br/>Description: 開発者向けのステータスバー。通知を1件ずつバナーで表示し、キー操作で開く、閉じる、スヌーズができる。<br/>Website: https://gzyms.dev<br/>Open Source: https://github.com/zalewskigrzegorz/gzyms<br/>Commit: Add Gzyms to Menu Bar Tools (#5800)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658]]></content:encoded>
     </item>
   </channel>
 </rss>
