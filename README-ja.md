@@ -1083,6 +1083,7 @@ Awesome Mac
 * [kwant](https://kwant.si) - 1つのRustバイナリで動くセルフホストのAIボットチーム。スペース、ローカルモデル、引き継ぎ、承認に対応。 [![][OSS]](https://github.com/alexsergivan/kwant) ![][FREE]
 * [Linggen](https://linggen.dev) - 音楽、お金、健康、遊びを見守るローカルファーストの個人向けAIアシスタント。すべてにわたって1つの記憶を共有し、選んだモデルでMac上で動作します。 [![][OSS]](https://github.com/linggen/linggen)
 * [LingShu](https://royzhao1991.github.io/LingShu/) - オープンソースでモデル非依存のmacOSエージェント。検証済みのコード、文書、スライド、コンピュータ操作を提供します。 [![][OSS]](https://github.com/RoyZhao1991/LingShu) ![][FREE]
+* [LiveBridge](https://getlivebridge.com) - 音声で Claude Code と話せるオープンソースのメニューバーアプリで、会話は ChatGPT プランの GPT-Live が受け持ち、作業は開いている Claude Code セッションが行います。 [![][OSS]](https://github.com/getLiveBridge/LiveBridge) ![][FREE] ![][NAT]
 * [LokalBot](https://www.lokalbot.com/) - macOS向けのオンデバイス会議ノート、音声入力、インライン自動補完、検索可能な仕事の記憶。 [![][OSS]](https://github.com/stevyhacker/lokalbot) ![][FREE]
 * [Loadout](https://loadout.migsilva.dev) - コーディングアシスタントが読み込む内容を確認・管理 — Claude Codeのスキル、サブエージェント、スラッシュコマンド、プラグイン、MCPサーバーを実際の使用回数付きで表示。 [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
 * [Lumilo](https://github.com/kotuke/lumilo) - Splash または llama.cpp サーバーを起動し、メモリと生成速度を表示し、Hugging Face からモデルをダウンロードするオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
