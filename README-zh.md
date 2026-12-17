@@ -527,6 +527,7 @@ Awesome Mac
 * [Termius](https://www.termius.com/) - 免费的终端工具，可以与 windows 平台的 xshell 媲美。 ![][FREE]
 * [Termstead](https://khorenyan.com/termstead/) - 原生 SSH 客户端，支持会话树、跳板机，终端旁即有 SFTP。 [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - 在一个窗口里管理多个项目及其中编程代理的终端工作区，会显示哪个代理正在等你。 [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
+* [Tmuxer](https://github.com/ParthJadhav/Tmuxer) - 通过快捷键搜索 tmux 会话，并在常用的终端中打开。 [![][OSS]](https://github.com/ParthJadhav/Tmuxer) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - 使用纯 Rust 编写、GPU 渲染、由守护进程托管的终端，无需 tmux 即可保持会话持久。 [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]
 * [Vesta](https://github.com/vestaterm/Vesta) - 基于 libghostty 构建的原生 macOS 终端，用于并行运行编码 agent。 [![][OSS]](https://github.com/vestaterm/Vesta) ![][FREE]
 * [Warp](https://www.warp.dev) - Warp is a blazingly fast, rust-based terminal reimagined from the ground up to work like a modern app. [![][OSS]](https://www.github.com/warpdotdev/warp)

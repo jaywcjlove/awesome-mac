@@ -788,6 +788,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Termius](https://www.termius.com/) - A beautiful SSH and SFTP client for Mac. It is also available for mobile. ![][FREE] [![][APP]](https://apps.apple.com/us/app/termius-terminal-ssh-client/id549039908?platform=mac)
 * [Termstead](https://khorenyan.com/termstead/) - Native SSH client with a session tree, jump hosts and SFTP beside the terminal. [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - Terminal workspace for many projects and the coding agents in them that shows which agent is waiting for you. [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
+* [Tmuxer](https://github.com/ParthJadhav/Tmuxer) - Keyboard launcher for finding and opening tmux sessions in your preferred terminal. [![][OSS]](https://github.com/ParthJadhav/Tmuxer) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - A GPU-rendered, daemon-backed terminal in pure Rust with sessions that stay alive without tmux. [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]
 * [Vesta](https://github.com/vestaterm/Vesta) - Native macOS terminal built on libghostty for running coding agents in parallel. [![][OSS]](https://github.com/vestaterm/Vesta) ![][FREE]
 * [Warp](https://www.warp.dev) - Warp is a blazingly fast, rust-based terminal reimagined from the ground up to work like a modern app. [![][OSS]](https://www.github.com/warpdotdev/warp)
