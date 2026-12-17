@@ -813,6 +813,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Figma](https://www.figma.com/) - The collaborative interface design tool, for vector graphics and UI prototyping. ![][FREE]
 * [FontForge](https://fontforge.github.io/) - Free, open-source font editor. [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - The GNU Image Manipulation Program. [![][OSS]](https://www.gimp.org/source/#gimp-source-code)
+* [Grids](https://geragaraza.com/apps/grids/) - Grid overlay: halves, quarters, thirds, the golden ratio and an 8-pt grid over the screen; clicks pass through. [![][OSS]](https://github.com/geragarazagh/grids) ![][FREE] ![][NAT]
 * [inklet](https://tenonedesign.com/inklet.php) - Turn your Mac trackpad into drawing board.
 * [Inkscape](https://inkscape.org/en/) - Professional vector graphics editor. [![][OSS]](https://launchpad.net/inkscape)
 * [ItsPaint](https://itspaintmac.com/) - Native paint and screenshot markup: step badges, pixelate, Instant Alpha. No account or telemetry. [![][OSS]](https://github.com/joshlin2201/itspaint) ![][FREE]
