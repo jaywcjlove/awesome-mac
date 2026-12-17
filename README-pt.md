@@ -1939,6 +1939,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - Lançador controlado pelo ponteiro para ações rápidas nas bordas da tela e troca de apps. ![][OSS] [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
 * [mFix](https://github.com/Zingzy/mFix) - Gerenciador de janelas de código aberto com encaixe por teclado e arrastar, layouts de encaixe, um alternador de janelas Cmd+Tab com visualizações ao vivo e prévias das janelas no Dock. [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
 * [Moom](https://manytricks.com/moom/) - Ferramenta de gerenciamento de janelas para mover, redimensionar e salvar layouts.
+* [NimbleTab](https://github.com/zzzziqi/nimbletab) - Alternador de janelas de código aberto com prévias ao vivo e uma linha de comando que agentes de programação podem usar. [![][OSS]](https://github.com/zzzziqi/nimbletab) ![][FREE] ![][NAT]
 * [Nudge](https://nudge.run) - Gerenciador de janelas com atalhos de teclado e encaixe arrastando até a borda. [![][OSS]](https://github.com/mikusnuz/nudge) ![][FREE]
 * [Omni](https://github.com/BarutSRB/OmniWM) - Gerenciador de janelas em mosaico inspirado em Niri e Hyprland, com animações. [![][OSS]](https://github.com/BarutSRB/OmniWM) ![][FREE]
 * [Open Contexts](https://opencontexts.app/) - Alternador de janelas de código aberto com uma barra de apps persistente e grupos de janelas salvos. [![][OSS]](https://github.com/zshnb/open-contexts) ![][FREE]
