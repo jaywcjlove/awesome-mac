@@ -519,6 +519,7 @@ Awesome Mac
 * [iHosts](https://en.toolinbox.net/iHosts/) - Mac App Store唯一の `/etc/hosts` エディター。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1102004240?platform=mac)
 * [Itsyconnect](https://github.com/nickustinov/itsyconnect-macos) - メタデータ、TestFlight、レビュー、分析、ローカライズを管理できるApp Store Connectツール。 [![][OSS]](https://github.com/nickustinov/itsyconnect-macos)
 * [SaneHosts](https://sanehosts.com) - hostsベースの広告・トラッカーブロッカー。 [![][OSS]](https://github.com/sane-apps/SaneHosts)
+* [Shipyard Connect for ASC](https://apps.apple.com/us/app/shipyard-connect-for-asc/id6820384178) - App Store Connectのリリース、TestFlightビルド、メタデータ、レビューを管理するネイティブアプリ。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/shipyard-connect-for-asc/id6820384178) ![][NAT]
 * [ILLA Cloud](https://www.illacloud.com/) - ローコードの社内ツールビルダー。 [![][OSS]](https://github.com/illacloud/illa-builder)
 * [ImHex](https://imhex.werwolv.net/) - リバースエンジニアやプログラマー向けのHexエディター。 [![][OSS]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [Integrity](http://peacockmedia.software/mac/integrity/free.html) - Mac用の無料ウェブサイトリンクチェッカー。 ![][FREE]
