@@ -514,6 +514,7 @@ Awesome Mac
 * [Qubit](https://usequbit.app) - 오픈 소스 네이티브 Kubernetes·SSH 앱. 모든 클러스터 리소스 탐색, 로그 스트리밍, 컨테이너 exec, SSH 호스트·키·SFTP·포트 포워딩 관리를 지원합니다. [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - 반응형 웹 개발 도구. [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
 * [Runjs](https://runjs.app/) - JavaScript 플레이그라운드. ![][FREE]
+* [Robosled](https://github.com/robosled/robosled) - 코딩 에이전트가 병렬로 실행하는 테스트와 빌드를 메모리에 여유가 생길 때 시작해 기기가 멈추지 않게 하는 오픈 소스 큐로, 실행 중인 작업과 대기 중인 작업을 보여 주는 [메뉴 막대 앱](https://github.com/robosled/robosled-menubar)도 제공합니다. [![][OSS]](https://github.com/robosled/robosled) ![][FREE]
 * [Runner](https://github.com/yicheng47/runner) - Claude Code, Codex, Copilot CLI, pi 같은 CLI 코딩 에이전트가 하나의 작업을 크루로 함께 수행하고, 각 에이전트가 자신의 실제 터미널에서 실행되는 오픈 소스 워크스페이스. [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - Git 인터랙션 강화 쉘 스크립트. ![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
 * [SaneHosts](https://sanehosts.com) - hosts 기반 광고 및 추적기 차단 도구. [![][OSS]](https://github.com/sane-apps/SaneHosts)
