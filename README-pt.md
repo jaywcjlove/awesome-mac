@@ -1538,6 +1538,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [AI Meter](https://github.com/getguruhat/ai-meter) - Mostra o uso restante do Claude Code ou Codex e o horário de reinício na barra de menus. [![][OSS]](https://github.com/getguruhat/ai-meter) ![][FREE]
 * [AirPoise](https://airpoise.vercel.app/) - App da barra de menus que usa os sensores de movimento dos AirPods para lembretes de postura da cabeça e atalhos configuráveis por gestos da cabeça. [![][OSS]](https://github.com/jaskirat1616/AirPoise) ![][FREE]
 * [Anvil](https://anvilformac.com/) - Ferramenta para servir sites estáticos locais e apps Rack com URLs simples. ![][FREE]
+* [AtoBar](https://loc-dp.github.io/atobar/) - App de barra de menus que mostra qual projeto ou contêiner está ocupando uma porta, além de estatísticas do sistema, limite de carga da bateria e controle das ventoinhas. [![][OSS]](https://github.com/loc-dp/atobar) ![][FREE] ![][NAT]
 * [Atoll](https://github.com/Ebullioscopic/Atoll) - Transforma o notch em um hub estilo Dynamic Island para controles de mídia, atividades ao vivo e utilitários rápidos. [![][OSS]](https://github.com/Ebullioscopic/Atoll)
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - Gerenciador da barra de menus para macOS 27 que oculta ícones por app e os exibe com um clique, passagem do mouse ou atalho. [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
 * [Bartender](https://www.macbartender.com) - Organize ou oculte ícones da barra de menus no seu Mac.
