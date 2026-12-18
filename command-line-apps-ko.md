@@ -148,6 +148,7 @@
 * [aisw](https://aiswitcher.dev) - 이름이 지정된 프로필로 Claude Code, Codex, Gemini, Antigravity CLI 계정을 전환하고 저장소별로 사용할 계정을 고정. [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - 터미널에서 Claude Code, Codex, OpenCode, Cursor를 나란히 실행하고 iPhone이나 Mac에서 이어서 작업하는 세션 관리자. [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple silicon의 기본 container 런타임을 위한 Docker Compose 호환 CLI. [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
+* [hSUM](https://hsum.burkankale.com) - 파일 편집 후에도 AI 에이전트가 인용한 정확한 코드 구간을 다시 열 수 있는 로컬 코드 검색 CLI 및 읽기 전용 MCP 서버. [![][OSS]](https://github.com/burkan2/hSUM) ![][FREE]
 * [httpie](https://httpie.org) - 당신을 미소 짓게 할 명령줄 HTTP 클라이언트. [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON 스키마 작업을 위한 CLI. 포맷팅, 린팅, 테스트, 번들링 등을 지원하며 로컬 개발 및 CI/CD 파이프라인에서 사용 가능. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Homebrew, 개발 툴체인, 에디터 확장 및 macOS 앱을 빠르게 병렬 업데이트하는 DAG 오케스트레이터. Bubble Tea TUI, 조용한 launchd 오토파일럿 및 오프라인 롤백 지원. [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]

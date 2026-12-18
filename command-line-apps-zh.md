@@ -148,6 +148,7 @@
 * [aisw](https://aiswitcher.dev) - 用命名配置切换 Claude Code、Codex、Gemini 和 Antigravity CLI 账号，并可按仓库限定所用账号。 [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - 在终端分屏并排运行 Claude Code、Codex、OpenCode 与 Cursor 的会话管理器，支持从 iPhone 或 Mac 远程接力。 [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - 适用于 Apple silicon 原生 container 运行时、兼容 Docker Compose 的 CLI。 [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
+* [hSUM](https://hsum.burkankale.com) - 本地代码搜索 CLI 与只读 MCP 服务器，可在文件修改后重新打开 AI 代理引用的原始代码片段。 [![][OSS]](https://github.com/burkan2/hSUM) ![][FREE]
 * [httpie](https://httpie.org) - HTTPie 是一个让你微笑的命令行 HTTP 客户端。 [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - 快速、基于 DAG 并行的 macOS 更新编排工具，支持 Homebrew、开发工具链、编辑器扩展与桌面应用，提供 Bubble Tea 终端界面、静默 launchd 自动更新和离线回滚。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
