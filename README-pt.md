@@ -630,6 +630,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Heres](https://github.com/trenchrun/heres) - Cliente Git leve para trabalhar ao lado de agentes de programação com IA, com visão geral de worktrees, notas dos agentes e revisões de diffs. [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [Hub](https://hub.github.com/) - Wrapper de linha de comando para Git que faz você ficar melhor no GitHub. [![][OSS]](https://github.com/github/hub) ![][FREE]
 * [PullBull](https://github.com/rustycamper/pullbull) - Pull requests, issues e quadros de Projects do GitHub na barra de menus. [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
+* [Ramo](https://ramogit.app) - Cliente Git nativo em Swift para macOS com linha do tempo de Undo de 30 dias, simulação de merge/rebase e resolução visual de conflitos.
 * [RelaGit](https://rela.dev/) - A solução elegante para controle de versão gráfico. Criado por desenvolvedores, para desenvolvedores. [![][OSS]](https://github.com/relagit/relagit) ![][FREE]
 * [SmartGit](https://www.syntevo.com/smartgit/) - Cliente Git com suporte.
 * [SourceTree](https://www.sourcetreeapp.com/) - Cliente Git e Mercurial gratuito para Windows ou Mac. ![][FREE]

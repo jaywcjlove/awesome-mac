@@ -665,6 +665,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Heres](https://github.com/trenchrun/heres) - Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews. [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [Hub](https://hub.github.com/) - Command-line wrapper for Git that makes you better at GitHub. [![][OSS]](https://github.com/github/hub) ![][FREE]
 * [PullBull](https://github.com/rustycamper/pullbull) - GitHub pull requests, issues and Projects boards in the menu bar. [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
+* [Ramo](https://ramogit.app) - Native Swift Git client for macOS with a 30-day undo timeline, merge/rebase dry-runs, and visual conflict resolution.
 * [RelaGit](https://rela.dev/) - The elegant solution to graphical version control. Built by developers, for developers. [![][OSS]](https://github.com/relagit/relagit) ![][FREE]
 * [SmartGit](https://www.syntevo.com/smartgit/) - Git client with support.
 * [SourceTree](https://www.sourcetreeapp.com/) - Free Git & Mercurial client for Windows or Mac. ![][FREE]
