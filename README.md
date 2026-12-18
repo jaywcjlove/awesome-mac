@@ -1998,6 +1998,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [1440 Minutes Left Today](https://1440app.com/) - Show how many minutes are left in the day from your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/us/app/1440/id1483764819?platform=mac)
 * [ActivityWatch](https://activitywatch.net/) - Cross-platform, extensible, and privacy-focused time-tracker. [![][OSS]](https://github.com/ActivityWatch/activitywatch) ![][FREE]
 * [Alfred](https://www.alfredapp.com/) - Launcher and automation tool with hotkeys, snippets, and search. [![][AL]](https://github.com/learn-anything/alfred-workflows#readme)
+* [AppPad](https://apppad.app/) - Native Launchpad replacement for macOS 26+: a cursor-side panel and a full-screen app grid with folders, drag-to-reorder and gestures. Developer ID signed and notarized, no account required. Free tier; Pro is a one-time purchase. ![][NAT]
 * [Better Launchpad](https://github.com/rewhex/better-launchpad) - Customizable app launcher with fast search.
 * [Better Wacom](https://github.com/myyccccc/Better-Wacom) - Per-app ExpressKeys, long-press actions and multi-mode dials for the Wacom Intuos Pro M (2025, PTK-670), running next to the official driver. [![][OSS]](https://github.com/myyccccc/Better-Wacom) ![][FREE] ![][NAT]
 * [BetterMouse](https://better-mouse.com) - Customize scrolling, acceleration, buttons, and gestures for third-party mice.
