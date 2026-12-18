@@ -1442,6 +1442,7 @@ Awesome Mac
 * [DockTwin](https://github.com/docktwin356/DockTwin) - 두 번째 디스플레이에 Dock을 실시간으로 복제하는 오픈 소스 앱으로, 같은 앱, 확대 효과, 라이트/다크 모드, 터치 모니터를 지원합니다. [![][OSS]](https://github.com/docktwin356/DockTwin) ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - 색상 필터, 밝기, 라이트/다크 모드를 일정에 따라 조절하고 밤에는 화면을 짙은 빨간색으로 바꾸는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [StableBar](https://stablebar.app) - 테마, 위젯, 팝업과 AeroSpace, yabai, OmniWM 워크스페이스를 지원하는 커스터마이즈 가능한 메뉴 바 대체 도구. [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]
+* [Septem](https://github.com/zetasax/septem) - 학생과 개발자를 위한 노치 앱으로, 모든 앱의 음악, 수업 종료 카운트다운이 있는 시간표, ManageBac 마감일, 집중 타이머, Claude 및 GitHub 상태를 보여준다. 관리자 비밀번호 없이 설치된다. ![][FREE] ![][NAT]
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15에 macOS 26 스타일의 투명한 메뉴 막대를 제공하여 배경화면이 비쳐 보이게 합니다. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
 * [SIAM.AI GPU Watch](https://github.com/siamaicorp/GPUWatch) - SSH를 통해 여러 원격 서버의 NVIDIA GPU를 모니터링하는 메뉴 막대 앱. [![][OSS]](https://github.com/siamaicorp/GPUWatch) ![][FREE] ![][NAT]
 * [SoundLadder](https://github.com/dirkkredinger/SoundLadder) - 우선순위 목록에 따라 오디오 출력을 선택하고, 선호 기기가 연결되어 있지 않으면 다음 연결된 기기로 자동 전환하는 메뉴 막대 앱. [![][OSS]](https://github.com/dirkkredinger/SoundLadder) ![][FREE] ![][NAT]

@@ -1879,6 +1879,7 @@ Awesome Mac
 * [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) - 轻量级菜单栏监视器，用自家宠物的奔跑速度反映 CPU 负载，同时显示 GPU、内存和交换空间的使用情况。 [![][OSS]](https://github.com/aliaksandryasiukatsis/purrcore) ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - 开源菜单栏应用，按时间表调整颜色滤镜、亮度和浅色/深色外观，夜间将屏幕渐变为深红色。 [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [Shifty](http://shifty.natethompson.io) - 一款 macOS 菜单栏应用，让你更灵活地控制夜间模式。 [![][OSS]](https://github.com/thompsonate/Shifty)![][FREE]
+* [Septem](https://github.com/zetasax/septem) - 面向学生和开发者的刘海应用：显示任意应用的音乐、带下课倒计时的课程表、ManageBac 截止日期、专注计时器以及 Claude 和 GitHub 状态，无需管理员密码即可安装。 ![][FREE] ![][NAT]
 * [Sheer](https://github.com/AzurLiu/sheer) - 让 macOS 15 也拥有 macOS 26 风格的透明菜单栏：直接透出壁纸，并加一层淡淡的渐变保证文字清晰。 [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
 * [SIAM.AI GPU Watch](https://github.com/siamaicorp/GPUWatch) - 通过 SSH 监控多台远程服务器上 NVIDIA GPU 的菜单栏应用。 [![][OSS]](https://github.com/siamaicorp/GPUWatch) ![][FREE] ![][NAT]
 * [Stash](https://github.com/brentc22/stash) - 适用于 macOS 27 的开源菜单栏图标隐藏工具，将状态栏图标收进一个箭头后面。 [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]
