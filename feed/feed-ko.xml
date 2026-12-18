@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:58:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:59:38 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Cydeck</title>
+      <link>https://github.com/oozoofrog/cydeck</link>
+      <guid isPermaLink="false">e6a8f9924faf7136cfaba01bc162f2ad5122a010:Cydeck</guid>
+      <pubDate>Fri, 18 Dec 2026 15:59:38 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Cydeck
+Description: 기종별 내부 기판 도면, 권한 팝업 없는 외장 I/O 슬롯, AI 코딩 에이전트용 4 KiB 이내 로컬 MCP 서버를 갖춘 Swift Metal macOS 메뉴바 하드웨어 모니터.
+Open Source: https://github.com/oozoofrog/cydeck
+Commit: Add Cydeck to Menu Bar Tools in five languages (#5995)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6a8f9924faf7136cfaba01bc162f2ad5122a010</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Cydeck<br/>Description: 기종별 내부 기판 도면, 권한 팝업 없는 외장 I/O 슬롯, AI 코딩 에이전트용 4 KiB 이내 로컬 MCP 서버를 갖춘 Swift Metal macOS 메뉴바 하드웨어 모니터.<br/>Open Source: https://github.com/oozoofrog/cydeck<br/>Commit: Add Cydeck to Menu Bar Tools in five languages (#5995)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6a8f9924faf7136cfaba01bc162f2ad5122a010]]></content:encoded>
+    </item>
     <item>
       <title>HyperFrames Studio</title>
       <link>https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac</link>
@@ -716,21 +730,6 @@ Open Source: https://github.com/Davin-X/project-purge
 Commit: Add Project Purge to Developer Utilities (#5842)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/329a928c22783021137e8e4bb4da2cb90aa82ec8</description>
       <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: Project Purge<br/>Description: 빌드 폴더, 패키지 캐시, Xcode 데이터를 찾아 선택한 항목을 휴지통으로 옮기는 오픈 소스 앱 및 CLI.<br/>Open Source: https://github.com/Davin-X/project-purge<br/>Commit: Add Project Purge to Developer Utilities (#5842)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/329a928c22783021137e8e4bb4da2cb90aa82ec8]]></content:encoded>
-    </item>
-    <item>
-      <title>MirrorAct</title>
-      <link>https://mirroract.com</link>
-      <guid isPermaLink="false">3d23e348ba25163e0844786599c4c90d222329be:MirrorAct</guid>
-      <pubDate>Mon, 14 Dec 2026 06:46:50 GMT</pubDate>
-      <category>유틸리티 / 시스템 도구</category>
-      <description>Category: 유틸리티 / 시스템 도구
-App: MirrorAct
-Description: iPhone, iPad, Android 휴대폰을 케이블 또는 무선으로 미러링하고 기기 프레임을 씌워 녹화할 수 있는 오픈 소스 앱입니다.
-Website: https://mirroract.com
-Open Source: https://github.com/sopitz/MirrorAct
-Commit: Add MirrorAct to General Tools (#5840)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d23e348ba25163e0844786599c4c90d222329be</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 시스템 도구<br/>App: MirrorAct<br/>Description: iPhone, iPad, Android 휴대폰을 케이블 또는 무선으로 미러링하고 기기 프레임을 씌워 녹화할 수 있는 오픈 소스 앱입니다.<br/>Website: https://mirroract.com<br/>Open Source: https://github.com/sopitz/MirrorAct<br/>Commit: Add MirrorAct to General Tools (#5840)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d23e348ba25163e0844786599c4c90d222329be]]></content:encoded>
     </item>
   </channel>
 </rss>
