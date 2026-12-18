@@ -2328,6 +2328,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OpenEmu](https://openemu.org/) - Retro game emulator frontend for multiple console systems. [![][OSS] ![][FREE]](https://github.com/OpenEmu/OpenEmu)
 * [Pause Anything](https://hollowbit.dev/pause-anything/) - Pause any game, including cutscenes and Windows games running through Wine, by tapping one key. The window freezes over with ice and shatters when you resume. [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/pause-anything)
 * [PlayCover](https://github.com/PlayCover/PlayCover) - Run iOS apps and games on Apple Silicon Macs with mouse, keyboard and controller support. [![][OSS] ![][FREE]](https://github.com/PlayCover/PlayCover)
+* [Polymerium](https://polymerium.dearain.dev) - Minecraft Java Edition launcher for Apple Silicon Macs with isolated instances, modpack management, and built-in support for Modrinth and CurseForge. [![][OSS]](https://github.com/d3ara1n/Polymerium) ![][FREE]
 * [Porting Kit](https://portingkit.com/) - Install Windows® Games inside your Mac. ![][FREE]
 * [PPSSPP](https://www.ppsspp.org) - A awesome PSP emulator for any OS you can dream of! [![][OSS] ![][FREE]](https://github.com/hrydgard/ppsspp)
 * [RPCS3](https://rpcs3.net) - The Open-source PlayStation 3 Emulator [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
