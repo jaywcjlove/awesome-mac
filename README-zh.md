@@ -795,6 +795,7 @@ Awesome Mac
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - 基于 DeepSeek Harness 的桌面 AI 工作区，可为网站任务创建并复用 WebMCP 工具。 [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
 * [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - 开源 AI 工作区，可在免费、本地或自有模型上运行 Claude Code、Codex、OpenCode 等编程代理。 [![][OSS]](https://github.com/JayDev-27/claude-desktop-ditto) ![][FREE]
 * [Doan](https://doan.design) - 开源应用和 CLI，让 Claude Code、Codex 等编程代理在你的代码仓库中以 HTML 画布绘制设计稿，你可以指向画框和元素与代理讨论。 [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
+* [Dotislash](https://dotislash.app/zh/) - 运行在 Apple Silicon Mac 和 iPhone 本地的离线隐私 AI 助理，支持最高 35B 离线模型、本地阅读 PDF/Office 文档、生成可编辑 PPT 和 Word，以及本机 Python 算术。 [![][APP]](https://apps.apple.com/app/id6830996469) ![][NAT]
 * [EdgeDock](https://github.com/z5396120-maker/edgedock) - 停靠在屏幕边缘的侧栏，显示 Claude Code、Codex、Antigravity 每个会话的进度，可直接批准它们的权限请求，并显示各家额度。 [![][FREE]](https://github.com/z5396120-maker/edgedock)
 * [Enconvo](https://www.enconvo.com/zh-CN) - 能看懂屏幕并在各类应用中执行任务的 AI 智能体。
 * [Even](https://even.dev) - 在真实终端窗格中运行 Claude Code、Codex、opencode 和 Grok 的桌面工作区，每个代理使用独立的 Git worktree，并内置可由代理通过 MCP 操控的浏览器。 ![][FREE]
