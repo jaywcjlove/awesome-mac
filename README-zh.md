@@ -1704,6 +1704,7 @@ Awesome Mac
 * [Wallpaper Player](https://github.com/haren724/wallpaper-player-mac) - 一款强大的开源 Mac 动态壁纸应用，支持导入 Wallpaper Engine 上的壁纸。 [![][OSS]](https://github.com/haren724/wallpaper-player-mac) ![][FREE]
 * [WaifuX](https://jipika.github.io/WaifuX) - 集壁纸、动态背景和动漫视频于一体的开源 ACG 应用。 [![][OSS]](https://github.com/jipika/WaifuX) ![][FREE]
 * [Yado](https://yado.house/zh/) - 在 Mac 上管理 iPhone 的原生 App，清理重复照片、大视频和不用的 App，整理主屏幕，传文件，备份留在 Mac 上。 ![][NAT]
+* [Windsify](https://windsify.com/zh/) - 让从 Windows 转到 Mac 的用户在 Mac 上继续用 Windows 快捷键的菜单栏应用，支持 Ctrl+C/V 复制粘贴、Alt+Tab、Alt+F4 和 Home/End，付费 Pro 版加入 Win+方向键窗口分屏，免费版开源。 [![][OSS]](https://github.com/Fuzzy-and-Fluffy/windsify-free) ![][NAT]
 * [WWDC](https://github.com/insidegui/WWDC) - 非官方的 WWDC Mac APP。[![][OSS]](https://github.com/insidegui/WWDC) ![][FREE]
 * [Wox](https://wox-launcher.github.io/Wox/) - 开源跨平台启动器，支持快速本地搜索和插件扩展。 [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 用于测量、检查和测试屏幕布局的工具集。

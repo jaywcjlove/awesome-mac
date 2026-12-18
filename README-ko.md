@@ -1708,6 +1708,7 @@ Awesome Mac
 * [Veil](https://yorben.me/veil/) - 작업 중인 한두 개의 앱만 남기고 화면 전체를 서리로 덮는 집중 도구. [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Volant](https://usevolant.com) - 앱, 파일, 계산, 메모, 클립보드 기록과 코딩 에이전트를 한곳에서 다루는 프라이버시 중심의 오픈소스 런처. [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - 움직이는 우크라이나 자수, 날씨 예보, 시스템 제어를 갖춘 오픈 소스 Touch Bar 대체 도구. [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]
+* [Windsify](https://windsify.com/ko/) - Windows에서 Mac으로 넘어온 사용자가 Ctrl+C/V 복사·붙여넣기, Alt+Tab, Alt+F4, Home/End 같은 Windows 단축키를 Mac에서 그대로 쓸 수 있게 해 주는 메뉴 막대 앱으로, 유료 Pro 버전은 Win+화살표 창 분할을 지원하고 Free 버전은 오픈 소스입니다. [![][OSS]](https://github.com/Fuzzy-and-Fluffy/windsify-free) ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - 빠른 로컬 검색과 플러그인 확장을 제공하는 오픈소스 크로스 플랫폼 런처. [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 화면 레이아웃과 그래픽을 측정하고 검사하는 도구 모음.
 * [Z](https://github.com/rupa/z) - 경로 일부만 입력해 자주 쓰는 디렉터리로 이동하는 도구.
