@@ -2154,6 +2154,7 @@ Awesome Mac
 * [FlowVision](https://flowvision.app) - 瀑布流式图像与视频查看器。 [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lighter](https://github.com/416rehman/Lighter) - 基于 Rust 的开源本地文件压缩与格式转换桌面应用、访达快捷操作、CLI 与本地 Web UI，离线支持 136 种格式。 [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
 * [Lokii](https://lokii.huangy.top) - 基于 Rust 与 AppKit 的原生 macOS 极速即时文件搜索工具，带来 Everything 级的检索体验。 [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
+* [NewFile](https://newfile.dev) - Finder 扩展，在右键菜单和工具栏中添加“新建文件”，支持自定义文件类型和起始模板。 [![][OSS]](https://github.com/mariusgm/newfile) ![][FREE] ![][NAT]
 * [Hazel](https://www.noodlesoft.com) - 设计精美的自动文件管理软件。
 * [Marta](https://marta.sh) - 完全用 Swift 编写的 macOS 文件管理器 ![][FREE]
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - 支持 RAR、批量解压和加密压缩包的归档工具。 [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
