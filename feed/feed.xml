@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:59:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:17:39 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Screencap</title>
+      <link>https://screencaping.com</link>
+      <guid isPermaLink="false">c15e082c372fcfb525c9443ad6e359ed9167a2a3:Screencap</guid>
+      <pubDate>Fri, 18 Dec 2026 13:17:39 GMT</pubDate>
+      <category>Utilities / General Tools</category>
+      <description>Category: Utilities / General Tools
+App: Screencap
+Description: Find anything you saw on your Mac, or ask your agent what you did yesterday.
+Website: https://screencaping.com
+Open Source: https://github.com/yahorbarkouski/screencap
+Commit: Add Screencap (#5999)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c15e082c372fcfb525c9443ad6e359ed9167a2a3</description>
+      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Screencap<br/>Description: Find anything you saw on your Mac, or ask your agent what you did yesterday.<br/>Website: https://screencaping.com<br/>Open Source: https://github.com/yahorbarkouski/screencap<br/>Commit: Add Screencap (#5999)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c15e082c372fcfb525c9443ad6e359ed9167a2a3]]></content:encoded>
+    </item>
     <item>
       <title>Ramo</title>
       <link>https://ramogit.app</link>
@@ -717,20 +732,6 @@ Open Source: https://github.com/LingyiChen-AI/huiyi
 Commit: Add HuiYi to Voice-to-Text (#5836)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087</description>
       <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: HuiYi<br/>Description: Free open-source local-first AI meeting assistant with driver-free Core Audio capture, offline 99-language transcription, live bilingual captions, speaker diarization, AI notes, and push-to-talk simultaneous interpretation.<br/>Website: https://huiyi.cturing.cn/?lang=en<br/>Open Source: https://github.com/LingyiChen-AI/huiyi<br/>Commit: Add HuiYi to Voice-to-Text (#5836)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087]]></content:encoded>
-    </item>
-    <item>
-      <title>Zapthen</title>
-      <link>https://zapthen.com</link>
-      <guid isPermaLink="false">bdb3507645d9084adc4911c3ed261073cda1252c:Zapthen</guid>
-      <pubDate>Mon, 14 Dec 2026 06:12:13 GMT</pubDate>
-      <category>Utilities / Productivity</category>
-      <description>Category: Utilities / Productivity
-App: Zapthen
-Description: Menu bar tool that opens a launcher panel when you hold the right mouse button, with a text-selection action bar, clipboard history and notes stored locally.
-Website: https://zapthen.com
-Commit: Add Zapthen to Productivity Tools (#5162)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdb3507645d9084adc4911c3ed261073cda1252c</description>
-      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Zapthen<br/>Description: Menu bar tool that opens a launcher panel when you hold the right mouse button, with a text-selection action bar, clipboard history and notes stored locally.<br/>Website: https://zapthen.com<br/>Commit: Add Zapthen to Productivity Tools (#5162)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdb3507645d9084adc4911c3ed261073cda1252c]]></content:encoded>
     </item>
   </channel>
 </rss>
