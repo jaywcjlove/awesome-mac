@@ -1501,6 +1501,7 @@ Awesome Mac
 ### 정리 및 제거
 
 * [AppCleaner](https://freemacsoft.net/appcleaner/) - 설치된 앱을 완전히 제거. ![][FREE]
+* [App Cleaner & Uninstaller](https://nektony.com/mac-app-cleaner) - 앱을 남은 파일까지 완전히 제거하는 Mac 앱 제거 및 업데이트 도구.
 * [App Uninstaller](https://github.com/kamjin3086/AppUninstaller) - 드래그 앤 드롭을 지원하는 가벼운 앱 제거 도구. [![][OSS]](https://github.com/kamjin3086/AppUninstaller) ![][FREE]
 * [App Vanish](https://appvanish.pages.dev) - 앱을 휴지통에 끌어다 놓으면 앱과 남은 파일을 함께 제거하는 도구. 확실하지 않은 파일은 선택 해제된 상태로 표시되며, 모든 항목은 휴지통으로 이동됩니다. App Store 버전은 이미 삭제한 앱의 남은 파일을 찾아 줍니다. [![][OSS]](https://github.com/heysidhant/appvanish) ![][FREE] [![][APP]](https://apps.apple.com/app/app-vanish/id6831544178?platform=mac) ![][NAT]
 * [Boost](https://github.com/Kernel-Hunter/boost) - 앱을 닫지 않고 메모리를 확보하고, 앱을 일시 정지했다가 그대로 복원하며, 안전하게 정리할 수 있는 디스크 공간을 찾아 주는 도구. [![][OSS]](https://github.com/Kernel-Hunter/boost) ![][FREE]

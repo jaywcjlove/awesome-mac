@@ -1844,6 +1844,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### Cleanup and Uninstall
 
 * [AppCleaner](https://freemacsoft.net/appcleaner/) - Thoroughly uninstall apps. ![][FREE]
+* [App Cleaner & Uninstaller](https://nektony.com/mac-app-cleaner) - Mac app uninstaller and updater that removes apps completely, including their leftover files.
 * [App Uninstaller](https://github.com/kamjin3086/AppUninstaller) - Lightweight app uninstaller with drag-and-drop support. Built with Swift and SwiftUI. [![][OSS]](https://github.com/kamjin3086/AppUninstaller) ![][FREE]
 * [App Vanish](https://appvanish.pages.dev) - Drop an app on the bin to remove it and the files it left behind. Unsure files start unticked and everything goes to the Trash. The App Store edition finds leftovers of apps you already deleted. [![][OSS]](https://github.com/heysidhant/appvanish) ![][FREE] [![][APP]](https://apps.apple.com/app/app-vanish/id6831544178?platform=mac) ![][NAT]
 * [Boost](https://github.com/Kernel-Hunter/boost) - Free memory without closing apps, freeze apps and restore them exactly as they were, and find disk space that's genuinely safe to reclaim. [![][OSS]](https://github.com/Kernel-Hunter/boost) ![][FREE]
