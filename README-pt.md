@@ -304,6 +304,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Lydie](https://lydie.co/) - Aplicativo de escrita de código aberto para uma pasta de arquivos Markdown, com blocos e bancos de dados no estilo do Notion. [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://marginnote.com/) - Aplicativo para leitura aprofundada, aprendizado, gerenciamento e anotações de PDFs e EPUBs.
 * [massCode](https://masscode.io/) - Workspace de código aberto para desenvolvedores, com trechos de código, notas em Markdown e requisições HTTP, armazenados como arquivos Markdown locais. [![][OSS]](https://github.com/massCodeIO/massCode) ![][FREE]
+* [Merum](https://geragaraza.com/apps/merum/) - Notas em texto simples: um atalho as mostra sobre qualquer app, e tudo o que é colado vira texto. [![][OSS]](https://github.com/geragarazagh/merum) ![][FREE] [![][APP]](https://apps.apple.com/app/id6839201907?platform=mac) ![][NAT]
 * [MiaoYan](https://miaoyan.app/) - Aplicativo nativo de notas em Markdown que mantém as notas como arquivos simples em uma pasta de sua escolha, com visualização dividida, LaTeX, Mermaid e modo de apresentação, também para iPhone e iPad. [![][OSS]](https://github.com/tw93/MiaoYan) ![][FREE]
 * [Notable](https://github.com/notable/notable) - O aplicativo de anotações baseado em Markdown que não decepciona.
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) - Aplicativo de anotações. ![][FREE]
