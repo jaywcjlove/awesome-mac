@@ -1622,6 +1622,7 @@ Awesome Mac
 * [iStat pro](https://bjango.com/mac/istatmenus/) - Mac OS 电脑硬件信息检测软件。
 * [Itsycal](https://www.mowglii.com/itsycal/) - 一款简洁实用的开源日历工具。[![][OSS]](https://github.com/sfsam/itsycal) ![][FREE]
 * [JUMP](https://alvaldes.github.io/jump/) - 开源工具，为每个可点击元素加上标签，让你用键盘在任意应用中点击、滚动和搜索。 [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
+* [KaidoPlan](https://kaidoplan.cygnusyang.top/?utm_source=awesome-mac) - 本地优先的项目管理工具，提供 WBS、关键路径，以及面向 AI 代理的 MCP 工具。 ![Freeware][Freeware Icon]
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - 在 macOS 上重映射按键并自定义键盘行为。 [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Maestro](http://www.keyboardmaestro.com) - 用触发器和宏自动执行重复操作。
 * [Keylane](https://github.com/Acckion/Keylane) - 面向 macOS 26 及以上版本的源码公开键盘启动器，支持应用与文件搜索、剪贴板历史和系统操作。
