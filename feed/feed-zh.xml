@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:08:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:59:40 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Ramo</title>
+      <link>https://ramogit.app</link>
+      <guid isPermaLink="false">2cd242d4dfbd2e91d1f58b853320fc78a362ab4f:Ramo</guid>
+      <pubDate>Fri, 18 Dec 2026 11:59:40 GMT</pubDate>
+      <category>开发者工具 / 版本控制 GUI</category>
+      <description>Category: 开发者工具 / 版本控制 GUI
+App: Ramo
+Description: 专为 macOS 打造的原生 Swift Git 客户端，支持 30 天撤销时间线、合并与变基模拟预览以及可视化冲突解决。
+Website: https://ramogit.app
+Commit: Add Ramo to Version Control (#5140)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: Ramo<br/>Description: 专为 macOS 打造的原生 Swift Git 客户端，支持 30 天撤销时间线、合并与变基模拟预览以及可视化冲突解决。<br/>Website: https://ramogit.app<br/>Commit: Add Ramo to Version Control (#5140)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f]]></content:encoded>
+    </item>
     <item>
       <title>TidyLeft</title>
       <link>https://github.com/seanay-sys/tidyleft</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/FernandoWahl/deskweb
 Commit: Add DeskWeb to General Tools (#5832)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: DeskWeb<br/>Description: 把任意网页设为桌面壁纸，每个显示器可设置不同网址，并支持用 Vue 编写的实时小组件。<br/>Open Source: https://github.com/FernandoWahl/deskweb<br/>Commit: Add DeskWeb to General Tools (#5832)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220]]></content:encoded>
-    </item>
-    <item>
-      <title>Defi</title>
-      <link>https://getdefi.app/</link>
-      <guid isPermaLink="false">be4480ae67537ce0a8c0f37a63561e9bf65c23ab:Defi</guid>
-      <pubDate>Mon, 14 Dec 2026 05:53:22 GMT</pubDate>
-      <category>其它实用工具 / 窗口管理</category>
-      <description>Category: 其它实用工具 / 窗口管理
-App: Defi
-Description: 受 Niri 启发的快速原生滚动平铺式窗口管理器。
-Website: https://getdefi.app/
-Open Source: https://github.com/qeude/Defi
-Commit: Add Defi to Window Management (#5831)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 窗口管理<br/>App: Defi<br/>Description: 受 Niri 启发的快速原生滚动平铺式窗口管理器。<br/>Website: https://getdefi.app/<br/>Open Source: https://github.com/qeude/Defi<br/>Commit: Add Defi to Window Management (#5831)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab]]></content:encoded>
     </item>
   </channel>
 </rss>

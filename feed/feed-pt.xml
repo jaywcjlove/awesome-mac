@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:08:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:59:40 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Ramo</title>
+      <link>https://ramogit.app</link>
+      <guid isPermaLink="false">2cd242d4dfbd2e91d1f58b853320fc78a362ab4f:Ramo</guid>
+      <pubDate>Fri, 18 Dec 2026 11:59:40 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Controle de Versão</category>
+      <description>Category: Ferramentas para Desenvolvedores / Controle de Versão
+App: Ramo
+Description: Cliente Git nativo em Swift para macOS com linha do tempo de Undo de 30 dias, simulação de merge/rebase e resolução visual de conflitos.
+Website: https://ramogit.app
+Commit: Add Ramo to Version Control (#5140)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: Ramo<br/>Description: Cliente Git nativo em Swift para macOS com linha do tempo de Undo de 30 dias, simulação de merge/rebase e resolução visual de conflitos.<br/>Website: https://ramogit.app<br/>Commit: Add Ramo to Version Control (#5140)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f]]></content:encoded>
+    </item>
     <item>
       <title>TidyLeft</title>
       <link>https://github.com/seanay-sys/tidyleft</link>
@@ -715,20 +729,6 @@ Open Source: https://github.com/DogukanK/baton
 Commit: Add baton to Developer Utilities (#5722)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c</description>
       <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: baton<br/>Description: App de barra de menus e CLI que move o Claude Code e o Claude Desktop para outra das suas assinaturas do Claude quando a atual atinge o limite de uso.<br/>Website: https://baton.kurnaz.dev<br/>Open Source: https://github.com/DogukanK/baton<br/>Commit: Add baton to Developer Utilities (#5722)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2fe10d5042b678ebd6e2b9159731f405689b1c4c]]></content:encoded>
-    </item>
-    <item>
-      <title>Velvane</title>
-      <link>https://github.com/aonetimeusername/velvane</link>
-      <guid isPermaLink="false">55505a893a810defa085cfd45bc5ecb54cadc016:Velvane</guid>
-      <pubDate>Thu, 10 Dec 2026 06:49:38 GMT</pubDate>
-      <category>Utilitários / Ferramentas gerais</category>
-      <description>Category: Utilitários / Ferramentas gerais
-App: Velvane
-Description: Papel de parede animado, uma ilha no notch para música e arquivos, e relógios, textos e imagens na mesa.
-Open Source: https://github.com/aonetimeusername/velvane
-Commit: Add Velvane to General Tools (#5721)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Velvane<br/>Description: Papel de parede animado, uma ilha no notch para música e arquivos, e relógios, textos e imagens na mesa.<br/>Open Source: https://github.com/aonetimeusername/velvane<br/>Commit: Add Velvane to General Tools (#5721)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/55505a893a810defa085cfd45bc5ecb54cadc016]]></content:encoded>
     </item>
   </channel>
 </rss>
