@@ -221,6 +221,7 @@ Awesome Mac
 * [CresoEdit](https://github.com/cresohq/cresoedit) - 使用 Rust 构建的原生 GPU 渲染代码编辑器，内置 Git、终端和编程智能体聊天。 [![][OSS]](https://github.com/cresohq/cresoedit) ![][FREE] ![][NAT]
 * [Cursor](https://www.cursor.com/) - 支持自动补全、聊天和智能体能力的 AI 代码编辑器。 ![][FREE]
 * [Deco IDE](https://www.decosoftware.com/) - React Native IDE 支持控件拖拽界面实时变更。[![][OSS] ![][FREE]](https://github.com/decosoftware/deco-ide)
+* [Dockazor](https://www.dockazor.com/) - 在 Mac 上并排运行 Claude Code、Codex、OpenCode、Grok Build 和 Antigravity，每项改动使用独立的 git worktree，并在合并前标出修改了同一行的两个 worktree。
 * [Espresso](http://espressoapp.com/) - Web 编程利器，具备了快速且强大的编辑功能、专业检查与分类、即时预览编辑成果、发布与同步功能等。
 * [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) - 开源的 Rust IDE，内置 SQL 客户端，并将其操作作为 MCP 工具提供给你自带的 AI 代理。 [![][OSS]](https://github.com/DamienDrash/ferris-idea) ![][FREE]
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - 面向 AI 编程代理的原生 IDE，为每个代理提供仓库的沙盒化克隆以及共享的符号与调用图索引，合并前可进行差异审查。 [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
