@@ -1914,7 +1914,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - Turn any video into a native Aerial wallpaper for the lock screen and desktop, in its own group in System Settings. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [AirServer](https://www.airserver.com/Download) - Most advanced screen mirroring software receiver for Mac, PC and Xbox One.
 * [Cadran](https://cadranapp.com) - Renders 22 customizable clock faces on your Mac desktop wallpaper and screensaver.
-* [Corbase](https://github.com/apogex/corbase) - Local-first desktop app for Apple Health recovery, sleep, and endurance analytics powered by embedded DuckDB. [![][OSS]](https://github.com/apogex/corbase) ![][FREE]
+* [Corbase](https://corbase.app) - Local-first desktop app for Apple Health recovery, sleep, and endurance analytics powered by embedded DuckDB. [![][OSS]](https://github.com/apogex/corbase) ![][FREE]
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - A DNS changer and performance‑benchmarking tool for Apple devices (macOS & iOS). ![][FREE] [![][APP]](https://apps.apple.com/us/app/dns-optimizer/id6741016224?platform=mac)
 * [DeskWeb](https://github.com/FernandoWahl/deskweb) - Use any web page as your desktop wallpaper, with one URL per display and live widgets written in Vue. ![][FREE]
 * [DevKnife](https://devknife.app) - A native Mac app for dozens of daily dev tasks, from network scans to JSON formatting.
