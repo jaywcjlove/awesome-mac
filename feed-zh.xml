@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:48:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:27:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Brasseur</title>
+      <link>https://brasseur.0xdba.dev/</link>
+      <guid isPermaLink="false">4343fa498caff5b29926c38dd14f6b6d4db77158:Brasseur</guid>
+      <pubDate>Fri, 18 Dec 2026 15:27:22 GMT</pubDate>
+      <category>第三方应用市场APP / 正版</category>
+      <description>Category: 第三方应用市场APP / 正版
+App: Brasseur
+Description: 开源菜单栏应用，自动更新通过 Homebrew 安装的 App 和软件包，正在使用的会等到不再使用时再更新。
+Website: https://brasseur.0xdba.dev/
+Open Source: https://github.com/dorianbayart/brasseur
+Commit: Add Brasseur to Package Managers (#6007)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158</description>
+      <content:encoded><![CDATA[Category: 第三方应用市场APP / 正版<br/>App: Brasseur<br/>Description: 开源菜单栏应用，自动更新通过 Homebrew 安装的 App 和软件包，正在使用的会等到不再使用时再更新。<br/>Website: https://brasseur.0xdba.dev/<br/>Open Source: https://github.com/dorianbayart/brasseur<br/>Commit: Add Brasseur to Package Managers (#6007)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158]]></content:encoded>
+    </item>
     <item>
       <title>openSolid</title>
       <link>https://github.com/winterlzd/openSolid</link>
@@ -717,20 +732,6 @@ Open Source: https://github.com/sopitz/MirrorAct
 Commit: Add MirrorAct to General Tools (#5840)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d23e348ba25163e0844786599c4c90d222329be</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: MirrorAct<br/>Description: 开源应用，通过数据线或无线方式镜像 iPhone、iPad 或 Android 手机的屏幕，并为其添加设备外框和录制。<br/>Website: https://mirroract.com<br/>Open Source: https://github.com/sopitz/MirrorAct<br/>Commit: Add MirrorAct to General Tools (#5840)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d23e348ba25163e0844786599c4c90d222329be]]></content:encoded>
-    </item>
-    <item>
-      <title>Glide</title>
-      <link>https://github.com/Vatsal057/Glide</link>
-      <guid isPermaLink="false">b174f8123e0c1777d4ddba211f398c2f0aed2c59:Glide</guid>
-      <pubDate>Mon, 14 Dec 2026 06:34:20 GMT</pubDate>
-      <category>其它实用工具</category>
-      <description>Category: 其它实用工具
-App: Glide
-Description: 免费、轻量的触控板手势、物理边缘滑块、TrackPoint 模式与全局快捷键工具。
-Open Source: https://github.com/Vatsal057/Glide
-Commit: Add Glide (#5839)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b174f8123e0c1777d4ddba211f398c2f0aed2c59</description>
-      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Glide<br/>Description: 免费、轻量的触控板手势、物理边缘滑块、TrackPoint 模式与全局快捷键工具。<br/>Open Source: https://github.com/Vatsal057/Glide<br/>Commit: Add Glide (#5839)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b174f8123e0c1777d4ddba211f398c2f0aed2c59]]></content:encoded>
     </item>
   </channel>
 </rss>
