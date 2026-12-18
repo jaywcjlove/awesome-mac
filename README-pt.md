@@ -1995,6 +1995,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SaneClick](https://saneclick.com) - Extensão do Finder que adiciona ações do botão direito para tarefas com arquivos, conversão e ferramentas de desenvolvedor. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [FlowVision](https://github.com/netdcy/FlowVision) - Visualizador de imagens no estilo Waterfall para macOS. [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lighter](https://github.com/416rehman/Lighter) - Aplicativo nativo em Rust de código aberto com ação no Finder, CLI e interface web local para comprimir e converter 136 formatos offline. [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
+* [MergeFolders](https://github.com/Davin-X/mergefolders) - Extensão do Finder e CLI de código aberto que mescla pastas e mantém arquivos com o mesmo nome em vez de sobrescrevê-los. [![][OSS]](https://github.com/Davin-X/mergefolders) ![][FREE]
 * [fman](https://fman.io) - O primeiro gerenciador de arquivos de painel duplo a integrar recursos do Sublime Text.
 * [ForkLift](https://binarynights.com/forklift/) - O gerenciador de arquivos de painel duplo e cliente de transferência mais avançado para macOS.
 * [Path Finder](https://www.cocoatech.com/) - App de gerenciamento de arquivos.
