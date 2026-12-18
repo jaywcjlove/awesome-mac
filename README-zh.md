@@ -2119,6 +2119,7 @@ Awesome Mac
 * [Swift Shift](https://swiftshift.app) - 通过快捷键和鼠标快速移动、调整窗口大小。 [![][OSS] ![][FREE]](https://github.com/pablopunk/swiftshift)
 * [StreamWindow](https://macdev.cn/) - 带 3D 动画和直观视图的窗口管理工具。
 * [Switch](https://switch-dev.sanyamgarg.com) - 键盘窗口切换工具，列出所有空间中打开的窗口，输入即可筛选。 ![][FREE]
+* [TideBar](https://tidebar.dearain.dev/) - 程序坞替代工具，闲置时收起为一条细线，指针靠近时展开，显示各个窗口的状态，支持一键切换窗口。 [![][OSS] ![][FREE]](https://github.com/d3ara1n/TideBar)
 * [Tiles](https://freemacsoft.net/tiles/) - 通过贴边、快捷键或菜单栏整理窗口。 ![][FREE]
 * [SizeUp](http://www.irradiatedsoftware.com/sizeup/) - 强大的，以键盘为中心的窗口管理。
 * [Topit](https://github.com/lihaoyun6/Topit) - 在Mac上将你的任何窗口强制置顶 [![][OSS] ![][FREE]](https://github.com/lihaoyun6/Topit)

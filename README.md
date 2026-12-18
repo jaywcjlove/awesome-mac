@@ -2163,6 +2163,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Swift Shift](https://swiftshift.app) - Move and resize windows with keyboard shortcuts and mouse gestures. [![][OSS] ![][FREE]](https://github.com/pablopunk/swiftshift)
 * [StreamWindow](https://macdev.cn/) - 3D window manager with intuitive views and fluid transitions.
 * [Switch](https://switch-dev.sanyamgarg.com) - Keyboard window switcher that lists every open window across Spaces and filters as you type. ![][FREE]
+* [TideBar](https://tidebar.dearain.dev/) - Dock replacement that collapses to a thin line and expands as the pointer approaches, showing the state of each window and letting you switch with a click. [![][OSS] ![][FREE]](https://github.com/d3ara1n/TideBar)
 * [Tiles](https://freemacsoft.net/tiles/) - Snap and rearrange windows with screen edges, shortcuts, or the menu bar. ![][FREE]
 * [Topit](https://github.com/lihaoyun6/Topit) - Pin any window to the top of your screen [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](https://totalspaces.binaryage.com/) - Workspace manager with hotkeys and spatial overview.
