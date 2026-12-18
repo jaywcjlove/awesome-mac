@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:27:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:58:30 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>HyperFrames Studio</title>
+      <link>https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac</link>
+      <guid isPermaLink="false">65318e63c34208f6e06e0a61e600f5f3e166df94:HyperFrames Studio</guid>
+      <pubDate>Fri, 18 Dec 2026 15:58:30 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo</category>
+      <description>Category: Ferramentas de Áudio e Vídeo
+App: HyperFrames Studio
+Description: Editor de vídeo com IA que cria, edita e refaz vídeos a partir de um prompt, das suas próprias gravações ou de qualquer vídeo que você queira refazer, com legendas animadas e o seu próprio Claude Code ou Codex, baseado no framework open source HyperFrames.
+Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac
+Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: HyperFrames Studio<br/>Description: Editor de vídeo com IA que cria, edita e refaz vídeos a partir de um prompt, das suas próprias gravações ou de qualquer vídeo que você queira refazer, com legendas animadas e o seu próprio Claude Code ou Codex, baseado no framework open source HyperFrames.<br/>Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac<br/>Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94]]></content:encoded>
+    </item>
     <item>
       <title>Brasseur</title>
       <link>https://brasseur.0xdba.dev/</link>
@@ -715,20 +729,6 @@ App Store: https://apps.apple.com/app/id6820548922?platform=mac
 Commit: Add OpenCaptions to Audio and Video Tools (#5760)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b962d782a8506df8eeed9f51ef70ad0143b9a8f8</description>
       <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: OpenCaptions<br/>Description: Legendas animadas palavra por palavra para seus vídeos, de código aberto, com a transcrição feita no próprio dispositivo, sem enviar nada. Também no iPhone e no iPad.<br/>Website: https://opencaptions.app<br/>Open Source: https://github.com/leogaudin/opencaptions<br/>App Store: https://apps.apple.com/app/id6820548922?platform=mac<br/>Commit: Add OpenCaptions to Audio and Video Tools (#5760)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b962d782a8506df8eeed9f51ef70ad0143b9a8f8]]></content:encoded>
-    </item>
-    <item>
-      <title>YUI</title>
-      <link>https://github.com/yw0nam/YUI</link>
-      <guid isPermaLink="false">e1dc06018a7337f1fb70ac18f03cc3527ca9a19a:YUI</guid>
-      <pubDate>Thu, 10 Dec 2026 12:18:05 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: YUI
-Description: App de desktop em que um personagem VRM vive na sua tela como o corpo do agente de IA que você já usa (OpenClaw, Hermes Agent ou qualquer modelo compatível com a OpenAI), conversando com a própria voz.
-Open Source: https://github.com/yw0nam/YUI
-Commit: Add YUI to AI Tools (#5732)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dc06018a7337f1fb70ac18f03cc3527ca9a19a</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: YUI<br/>Description: App de desktop em que um personagem VRM vive na sua tela como o corpo do agente de IA que você já usa (OpenClaw, Hermes Agent ou qualquer modelo compatível com a OpenAI), conversando com a própria voz.<br/>Open Source: https://github.com/yw0nam/YUI<br/>Commit: Add YUI to AI Tools (#5732)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1dc06018a7337f1fb70ac18f03cc3527ca9a19a]]></content:encoded>
     </item>
   </channel>
 </rss>
