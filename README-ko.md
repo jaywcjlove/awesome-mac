@@ -750,6 +750,7 @@ Awesome Mac
 * [Scap](https://wangchujiang.com/scap/) - 블러, 모자이크, 워터마크를 지원하는 스크린샷 주석 및 캔버스 도구. [![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - 스크롤 캡처, OCR, 주석, 고정, MP4 또는 GIF 화면 녹화를 지원하며 네트워크 코드가 없는 오픈 소스 메뉴 막대 스크린샷 도구. [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
 * [Shottr](https://shottr.cc/) - 스크롤 캡처, OCR 등 기능을 갖춘 캡처 앱.
+* [Shotty](https://sanyyxx.github.io/Shotty/) - 캡처를 바로 클립보드로 보내고, 드래그로 꺼낼 수 있는 떠 있는 기록, 스크롤 캡처, 흐림, OCR, GIF 또는 MP4 녹화를 지원하는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/sanyyxx/Shotty) ![][FREE] ![][NAT]
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 스타일 스크린샷 도구. ⌘C로 클립보드에 바로 복사, 캡처 후 작업 자동 실행, 마지막 영역 다시 캡처, 스크롤 캡처 지원. [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - 테이퍼드 화살표, 블러, 모자이크를 지원하며 완전히 오프라인으로 동작하는 Skitch 스타일 스크린샷 주석 도구. [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
 * [SnapApp](https://snapapp.im/) - Windows 캡처 도구처럼 쓰는 무료 화면 캡처 도구로, 캡처한 이미지를 바로 편집기에서 화살표, 도형, 텍스트, 형광펜으로 표시할 수 있습니다(흐림, 가리기, OCR은 Pro). [![][APP]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![][NAT]
