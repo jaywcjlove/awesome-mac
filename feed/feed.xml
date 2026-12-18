@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:33:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:48:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>openSolid</title>
+      <link>https://github.com/winterlzd/openSolid</link>
+      <guid isPermaLink="false">d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0:openSolid</guid>
+      <pubDate>Fri, 18 Dec 2026 14:48:41 GMT</pubDate>
+      <category>Design and Product / Design Tools</category>
+      <description>Category: Design and Product / Design Tools
+App: openSolid
+Description: Parametric CAD prototype for modeling parts from sketches and generating engineering drawings.
+Open Source: https://github.com/winterlzd/openSolid
+Commit: Add openSolid to Design Tools (#6010)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0</description>
+      <content:encoded><![CDATA[Category: Design and Product / Design Tools<br/>App: openSolid<br/>Description: Parametric CAD prototype for modeling parts from sketches and generating engineering drawings.<br/>Open Source: https://github.com/winterlzd/openSolid<br/>Commit: Add openSolid to Design Tools (#6010)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0]]></content:encoded>
+    </item>
     <item>
       <title>MacQoL</title>
       <link>https://github.com/ThiloICNS/MacQoL</link>
@@ -717,20 +731,6 @@ Open Source: https://github.com/sopitz/MirrorAct
 Commit: Add MirrorAct to General Tools (#5840)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d23e348ba25163e0844786599c4c90d222329be</description>
       <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: MirrorAct<br/>Description: Open-source app for mirroring, framing and recording an iPhone, iPad or Android phone over a cable or wirelessly.<br/>Website: https://mirroract.com<br/>Open Source: https://github.com/sopitz/MirrorAct<br/>Commit: Add MirrorAct to General Tools (#5840)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d23e348ba25163e0844786599c4c90d222329be]]></content:encoded>
-    </item>
-    <item>
-      <title>Glide</title>
-      <link>https://github.com/Vatsal057/Glide</link>
-      <guid isPermaLink="false">b174f8123e0c1777d4ddba211f398c2f0aed2c59:Glide</guid>
-      <pubDate>Mon, 14 Dec 2026 06:34:20 GMT</pubDate>
-      <category>Utilities / Productivity</category>
-      <description>Category: Utilities / Productivity
-App: Glide
-Description: Free, lightweight trackpad gestures, physical edge sliders, TrackPoint mode, and global shortcuts for macOS.
-Open Source: https://github.com/Vatsal057/Glide
-Commit: Add Glide (#5839)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b174f8123e0c1777d4ddba211f398c2f0aed2c59</description>
-      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Glide<br/>Description: Free, lightweight trackpad gestures, physical edge sliders, TrackPoint mode, and global shortcuts for macOS.<br/>Open Source: https://github.com/Vatsal057/Glide<br/>Commit: Add Glide (#5839)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b174f8123e0c1777d4ddba211f398c2f0aed2c59]]></content:encoded>
     </item>
   </channel>
 </rss>

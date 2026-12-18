@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:33:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:48:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>openSolid</title>
+      <link>https://github.com/winterlzd/openSolid</link>
+      <guid isPermaLink="false">d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0:openSolid</guid>
+      <pubDate>Fri, 18 Dec 2026 14:48:41 GMT</pubDate>
+      <category>设计和产品 / 设计工具</category>
+      <description>Category: 设计和产品 / 设计工具
+App: openSolid
+Description: 参数化 CAD 原型，可从草图创建零件并生成工程图。
+Open Source: https://github.com/winterlzd/openSolid
+Commit: Add openSolid to Design Tools (#6010)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0</description>
+      <content:encoded><![CDATA[Category: 设计和产品 / 设计工具<br/>App: openSolid<br/>Description: 参数化 CAD 原型，可从草图创建零件并生成工程图。<br/>Open Source: https://github.com/winterlzd/openSolid<br/>Commit: Add openSolid to Design Tools (#6010)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0]]></content:encoded>
+    </item>
     <item>
       <title>MacQoL</title>
       <link>https://github.com/ThiloICNS/MacQoL</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/Vatsal057/Glide
 Commit: Add Glide (#5839)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b174f8123e0c1777d4ddba211f398c2f0aed2c59</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Glide<br/>Description: 免费、轻量的触控板手势、物理边缘滑块、TrackPoint 模式与全局快捷键工具。<br/>Open Source: https://github.com/Vatsal057/Glide<br/>Commit: Add Glide (#5839)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b174f8123e0c1777d4ddba211f398c2f0aed2c59]]></content:encoded>
-    </item>
-    <item>
-      <title>HuiYi</title>
-      <link>https://huiyi.cturing.cn/</link>
-      <guid isPermaLink="false">01ca3ad39f2a320e604dc3f0f9b4275933692087:HuiYi</guid>
-      <pubDate>Mon, 14 Dec 2026 06:20:08 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: HuiYi
-Description: 免费开源的本地优先 AI 会议助手，支持 Core Audio 免虚拟声卡直录会议、99 语种离线/云端识别、实时双语字幕、声纹区分、AI 纪要追问与同声传译。
-Website: https://huiyi.cturing.cn/
-Open Source: https://github.com/LingyiChen-AI/huiyi
-Commit: Add HuiYi to Voice-to-Text (#5836)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: HuiYi<br/>Description: 免费开源的本地优先 AI 会议助手，支持 Core Audio 免虚拟声卡直录会议、99 语种离线/云端识别、实时双语字幕、声纹区分、AI 纪要追问与同声传译。<br/>Website: https://huiyi.cturing.cn/<br/>Open Source: https://github.com/LingyiChen-AI/huiyi<br/>Commit: Add HuiYi to Voice-to-Text (#5836)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087]]></content:encoded>
     </item>
   </channel>
 </rss>
