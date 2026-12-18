@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:33:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:48:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>openSolid</title>
+      <link>https://github.com/winterlzd/openSolid</link>
+      <guid isPermaLink="false">d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0:openSolid</guid>
+      <pubDate>Fri, 18 Dec 2026 14:48:41 GMT</pubDate>
+      <category>デザインとプロダクト / デザインツール</category>
+      <description>Category: デザインとプロダクト / デザインツール
+App: openSolid
+Description: スケッチから部品をモデリングし、図面を作成できるパラメトリック CAD の試作版。
+Open Source: https://github.com/winterlzd/openSolid
+Commit: Add openSolid to Design Tools (#6010)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / デザインツール<br/>App: openSolid<br/>Description: スケッチから部品をモデリングし、図面を作成できるパラメトリック CAD の試作版。<br/>Open Source: https://github.com/winterlzd/openSolid<br/>Commit: Add openSolid to Design Tools (#6010)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0]]></content:encoded>
+    </item>
     <item>
       <title>MacQoL</title>
       <link>https://github.com/ThiloICNS/MacQoL</link>
@@ -717,20 +731,6 @@ Website: https://zapthen.com
 Commit: Add Zapthen to Productivity Tools (#5162)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdb3507645d9084adc4911c3ed261073cda1252c</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Zapthen<br/>Description: 右クリック長押しでランチャーパネルを開くメニューバーツール。テキスト選択時のアクションバー、クリップボード履歴、ノートを備え、データはローカルに保存されます。<br/>Website: https://zapthen.com<br/>Commit: Add Zapthen to Productivity Tools (#5162)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bdb3507645d9084adc4911c3ed261073cda1252c]]></content:encoded>
-    </item>
-    <item>
-      <title>DeskWeb</title>
-      <link>https://github.com/FernandoWahl/deskweb</link>
-      <guid isPermaLink="false">913ceb882c5ff795d65147a69dc853e3861a4220:DeskWeb</guid>
-      <pubDate>Mon, 14 Dec 2026 05:59:03 GMT</pubDate>
-      <category>ユーティリティ / 一般ツール</category>
-      <description>Category: ユーティリティ / 一般ツール
-App: DeskWeb
-Description: 任意の Web ページをデスクトップの壁紙にします。ディスプレイごとに URL を設定でき、Vue で書くライブウィジェットも置けます。
-Open Source: https://github.com/FernandoWahl/deskweb
-Commit: Add DeskWeb to General Tools (#5832)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: DeskWeb<br/>Description: 任意の Web ページをデスクトップの壁紙にします。ディスプレイごとに URL を設定でき、Vue で書くライブウィジェットも置けます。<br/>Open Source: https://github.com/FernandoWahl/deskweb<br/>Commit: Add DeskWeb to General Tools (#5832)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220]]></content:encoded>
     </item>
   </channel>
 </rss>
