@@ -1038,6 +1038,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Desktop Control](https://github.com/yaroshevych/desktopctl) - GPU-accelerated CLI for AI agents to control any macOS app via screen, mouse, and keyboard.
 * [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - Open-source AI workspace that runs Claude Code, Codex, OpenCode and other coding agents on free, local, or your own models. [![][OSS]](https://github.com/JayDev-27/claude-desktop-ditto) ![][FREE]
 * [Doan](https://doan.design) - Open-source app and CLI where coding agents like Claude Code and Codex draw design drafts as HTML canvases in your repo, and you point at frames and elements to talk with the agent about them. [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
+* [EdgeDock](https://github.com/z5396120-maker/edgedock) - Mac app that docks a rail at the screen edge showing every Claude Code, Codex and Antigravity session's progress, lets you approve their permission requests from it, and shows each vendor's quota. [![][FREE]](https://github.com/z5396120-maker/edgedock)
 * [Enconvo](https://www.enconvo.com/) - AI agent that understands your screen and completes tasks across apps.
 * [Even](https://even.dev) - Desktop workspace that runs Claude Code, Codex, opencode and Grok in real terminal panes, each in its own git worktree, with a built-in browser agents drive over MCP. ![][FREE]
 * [Fazm](https://fazm.ai) - Open-source voice-controlled AI agent for apps, files, and workflows. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
@@ -1054,6 +1055,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Grux](https://gruxai.com) - Menu bar assistant that reads your active window and reaches local mail, calendar, notes, and files, using your own API key or a local model. [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
 * [Holler](https://fermium.ltd.uk/apps/holler/) - Big, loud notifications for AI agents: a chime, then the message spoken aloud and shown big on screen, through a local MCP server or HTTP API. [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - Open-source CLI and MCP server that lets AI agents drive any Mac app in the background at about 178 ms per action, without taking focus or moving your pointer. [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
+* [Installory](https://installory.app/) - Read-only checkup for what your AI coding tools installed and changed, with MCP and agent permission audits and safe cleanup verdicts. [![][OSS]](https://github.com/william-ricchiuti/Installory) ![][FREE] [![][APP]](https://apps.apple.com/us/app/installory/id6772879429?mt=12) ![][NAT]
 * [o8](https://o8.run) - Open-source desktop app that reviews coding agents' work, sends it back until it passes, and merges it. [![][OSS]](https://github.com/o8-run/o8)
 * [Rakazo](https://rakazo.com) - Open-source app for running self-hosted AI agents with their own computers, memory, and scheduled tasks. [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
 * [Rapid-MLX](https://rapidmlx.com/) - Open-source local LLM server and Mac app for Apple Silicon, with OpenAI- and Anthropic-compatible APIs. [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
@@ -1102,6 +1104,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Off Grid AI Desktop](https://getoffgridai.co/desktop) - Private, local-first AI for your Mac: local LLM chat, image generation, voice dictation, and memory search, all on-device. [![][OSS]](https://github.com/off-grid-ai/off-grid-ai-desktop) ![][FREE]
 * [Olympus Coder](https://github.com/martianacademy/olympus-coder) - Open-source desktop workbench and headless server for Claude Code, Codex, Antigravity, and 18+ ACP coding agents with shared project memory, parallel sub-sessions, Git worktrees, per-hunk diff review, embedded terminals, and E2E-encrypted phone access. [![][OSS]](https://github.com/martianacademy/olympus-coder) ![][FREE]
 * [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Turns the Claude Code you already use, with its browser, models and logins, into a team of AI employees with scoped objectives, who learn by talking and keep each lesson as a skill. [![][OSS]](https://github.com/itsfutsy/OmegaStar) ![][FREE]
+* [OpenBot](https://open.bot) - Desktop workspace for AI coworkers that each get their own computer and browser, with your choice of models, MCP tools and agents. [![][OSS]](https://github.com/CopilotKit/OpenBot) ![][FREE]
 * [OpenDive](https://tony-sha.github.io/opendive/) - Native macOS AI desktop agent and open-source Skydive alternative with 4-channel hybrid acceleration (359ms fast-path, Chrome/Arc CDP, streaming batch DSL), Apple Liquid Glass HUD, in-place Confirm Ring, Privacy Shield, local SQLite memory, MCP and optional Live voice companion. [![][OSS]](https://github.com/tony-sha/opendive) ![][FREE] ![][NAT]
 * [Openpals](https://github.com/borjasolerme/Openpals) - Open-source, self-hosted chat app where every contact is an AI bot with its own memory, skills, automations and connected apps, running on the Claude Code or Codex plan you already have. [![][OSS]](https://github.com/borjasolerme/Openpals) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - MCP server that connects AI assistants to Apple apps.
@@ -1524,6 +1527,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Bento](https://takeitapart.app/) - Learn how software works: ask anything and get a lesson whose code runs, or paste a GitHub repo to see the whole app as one picture in plain words. [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - Study helper in the notch that explains what is on your screen out loud while drawing on it. [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - Look up any word on screen with ⌥A, including in PDFs and images, and save it to a searchable local library. ![][FREE]
+* [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - Zero-dependency SwiftUI piano learning app for macOS with vector sheet music engraving, waterfall view, MIDI keyboard & acoustic microphone pitch detection, and a free Mutopia song catalog. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
 * [Wokabulary](https://wokabulary.com/) - Collect, practice, and organize your individual foreign language vocabulary. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
 ## Finance
@@ -1672,6 +1676,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Iris](https://harshwardhangalande.github.io/Iris/) - Native 20-20-20 rule eye-care & break reminder with liquid glass UI, planned routines and Force Touch trackpad haptics. [![][OSS]](https://github.com/harshwardhangalande/Iris) ![][FREE] ![][NAT]
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory and temperature, a tab to close unused apps, and manual fan control. [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
+* [adb-ble](https://github.com/ShubhamJ010/adb-ble) - macOS menu bar app that uses Bluetooth LE to sync clipboard and images, forward notifications, control calls and media, open wireless ADB on demand, and mount phone storage in Finder. It also mirrors and controls the phone screen from the Mac and installs APKs from Finder. [![][OSS]](https://github.com/ShubhamJ010/adb-ble) ![][FREE] ![][NAT]
 * [AgentBar](https://github.com/michalstrnadel/AgentBar) - Menu bar and notch status for AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI), with one-click Allow or Deny for Claude Code, Codex and Copilot permission requests. [![][OSS]](https://github.com/michalstrnadel/AgentBar) ![][FREE]
 * [AI Footprint](https://stanczykwyatt.github.io/ai-footprint/) - Read-only menu bar app that shows the disk space, background processes, MCP servers and login items AI coding tools leave on your Mac, with a receipt for every update. [![][OSS]](https://github.com/stanczykwyatt/ai-footprint) ![][FREE] ![][NAT]
 * [AI Meter](https://github.com/getguruhat/ai-meter) - Shows your remaining Claude Code or Codex usage and reset time in the menu bar. [![][OSS]](https://github.com/getguruhat/ai-meter) ![][FREE]
@@ -1886,6 +1891,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### File Organization Tools
 
+* [7-Zip for Mac](https://github.com/marekkijo/7zip-mac) - Native port of the 7-Zip File Manager that lets you browse archives before extracting, with Finder menu and checksums. [![][OSS]](https://github.com/marekkijo/7zip-mac) ![][FREE] ![][NAT]
 * [AppPorts](https://github.com/wzh4869/AppPorts) - Move apps to external storage while keeping working launch links in `/Applications`. [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
 * [Archivator](https://github.com/davidpraznik/Archivator) - Menu bar archive tool that compresses and extracts files by dragging them onto a radial wheel. [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [BetterZip](https://macitbetter.com/) - Archive tool supports ZIP, TAR, TGZ, TBZ, TXZ (new), 7-ZIP, RAR.

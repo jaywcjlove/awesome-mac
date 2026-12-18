@@ -5,9 +5,96 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:18:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:59:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Installory</title>
+      <link>https://installory.app/</link>
+      <guid isPermaLink="false">d9648eda33b6469d1702f522fc8cbf8a860e76cb:Installory</guid>
+      <pubDate>Fri, 18 Dec 2026 08:59:19 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: Installory
+Description: Read-only checkup for what your AI coding tools installed and changed, with MCP and agent permission audits and safe cleanup verdicts.
+Website: https://installory.app/
+Open Source: https://github.com/william-ricchiuti/Installory
+App Store: https://apps.apple.com/us/app/installory/id6772879429?mt=12
+Commit: Add Installory to AI Tools (#5984)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d9648eda33b6469d1702f522fc8cbf8a860e76cb</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: Installory<br/>Description: Read-only checkup for what your AI coding tools installed and changed, with MCP and agent permission audits and safe cleanup verdicts.<br/>Website: https://installory.app/<br/>Open Source: https://github.com/william-ricchiuti/Installory<br/>App Store: https://apps.apple.com/us/app/installory/id6772879429?mt=12<br/>Commit: Add Installory to AI Tools (#5984)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d9648eda33b6469d1702f522fc8cbf8a860e76cb]]></content:encoded>
+    </item>
+    <item>
+      <title>EdgeDock</title>
+      <link>https://github.com/z5396120-maker/edgedock</link>
+      <guid isPermaLink="false">0081bf57ed890c4734d905ad6bd9b4597bddb71a:EdgeDock</guid>
+      <pubDate>Thu, 17 Dec 2026 17:13:22 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: EdgeDock
+Description: Mac app that docks a rail at the screen edge showing every Claude Code, Codex and Antigravity session&apos;s progress, lets you approve their permission requests from it, and shows each vendor&apos;s quota.
+Open Source: https://github.com/z5396120-maker/edgedock
+Commit: Add EdgeDock to AI Tools (#5977)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: EdgeDock<br/>Description: Mac app that docks a rail at the screen edge showing every Claude Code, Codex and Antigravity session&apos;s progress, lets you approve their permission requests from it, and shows each vendor&apos;s quota.<br/>Open Source: https://github.com/z5396120-maker/edgedock<br/>Commit: Add EdgeDock to AI Tools (#5977)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a]]></content:encoded>
+    </item>
+    <item>
+      <title>7-Zip for Mac</title>
+      <link>https://github.com/marekkijo/7zip-mac</link>
+      <guid isPermaLink="false">bb234c8aad40d44da38346d96c80683959eabbbe:7-Zip for Mac</guid>
+      <pubDate>Thu, 17 Dec 2026 14:26:14 GMT</pubDate>
+      <category>Utilities / File Organization Tools</category>
+      <description>Category: Utilities / File Organization Tools
+App: 7-Zip for Mac
+Description: Native port of the 7-Zip File Manager that lets you browse archives before extracting, with Finder menu and checksums.
+Open Source: https://github.com/marekkijo/7zip-mac
+Commit: Add 7-Zip for Mac (#5976)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe</description>
+      <content:encoded><![CDATA[Category: Utilities / File Organization Tools<br/>App: 7-Zip for Mac<br/>Description: Native port of the 7-Zip File Manager that lets you browse archives before extracting, with Finder menu and checksums.<br/>Open Source: https://github.com/marekkijo/7zip-mac<br/>Commit: Add 7-Zip for Mac (#5976)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenBot</title>
+      <link>https://open.bot</link>
+      <guid isPermaLink="false">19f7ec10a56227a527bc54a75f966681537aa1c8:OpenBot</guid>
+      <pubDate>Thu, 17 Dec 2026 14:12:36 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: OpenBot
+Description: Desktop workspace for AI coworkers that each get their own computer and browser, with your choice of models, MCP tools and agents.
+Website: https://open.bot
+Open Source: https://github.com/CopilotKit/OpenBot
+Commit: Add OpenBot by CopilotKit (#5967)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: OpenBot<br/>Description: Desktop workspace for AI coworkers that each get their own computer and browser, with your choice of models, MCP tools and agents.<br/>Website: https://open.bot<br/>Open Source: https://github.com/CopilotKit/OpenBot<br/>Commit: Add OpenBot by CopilotKit (#5967)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8]]></content:encoded>
+    </item>
+    <item>
+      <title>adb-ble</title>
+      <link>https://github.com/ShubhamJ010/adb-ble</link>
+      <guid isPermaLink="false">906a6b9a6f95c7b2b56face496166a9543a41549:adb-ble</guid>
+      <pubDate>Thu, 17 Dec 2026 13:54:16 GMT</pubDate>
+      <category>Utilities / Menu Bar Tools</category>
+      <description>Category: Utilities / Menu Bar Tools
+App: adb-ble
+Description: macOS menu bar app that uses Bluetooth LE to sync clipboard and images, forward notifications, control calls and media, open wireless ADB on demand, and mount phone storage in Finder. It also mirrors and controls the phone screen from the Mac and installs APKs from Finder.
+Open Source: https://github.com/ShubhamJ010/adb-ble
+Commit: Add adb-ble under Menu Bar Tools (#5609)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/906a6b9a6f95c7b2b56face496166a9543a41549</description>
+      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: adb-ble<br/>Description: macOS menu bar app that uses Bluetooth LE to sync clipboard and images, forward notifications, control calls and media, open wireless ADB on demand, and mount phone storage in Finder. It also mirrors and controls the phone screen from the Mac and installs APKs from Finder.<br/>Open Source: https://github.com/ShubhamJ010/adb-ble<br/>Commit: Add adb-ble under Menu Bar Tools (#5609)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/906a6b9a6f95c7b2b56face496166a9543a41549]]></content:encoded>
+    </item>
+    <item>
+      <title>PianoFlow</title>
+      <link>https://github.com/samuelsluiter-cyber/PianoFlow</link>
+      <guid isPermaLink="false">64f7dbbe608e89dbc8f9dd430184d806e2256de5:PianoFlow</guid>
+      <pubDate>Thu, 17 Dec 2026 13:47:22 GMT</pubDate>
+      <category>Education</category>
+      <description>Category: Education
+App: PianoFlow
+Description: Zero-dependency SwiftUI piano learning app for macOS with vector sheet music engraving, waterfall view, MIDI keyboard &amp; acoustic microphone pitch detection, and a free Mutopia song catalog.
+Open Source: https://github.com/samuelsluiter-cyber/PianoFlow
+Commit: Add PianoFlow to Education (#5965)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5</description>
+      <content:encoded><![CDATA[Category: Education<br/>App: PianoFlow<br/>Description: Zero-dependency SwiftUI piano learning app for macOS with vector sheet music engraving, waterfall view, MIDI keyboard &amp; acoustic microphone pitch detection, and a free Mutopia song catalog.<br/>Open Source: https://github.com/samuelsluiter-cyber/PianoFlow<br/>Commit: Add PianoFlow to Education (#5965)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5]]></content:encoded>
+    </item>
     <item>
       <title>Supermessage</title>
       <link>https://github.com/tairabun/supermessage</link>
@@ -645,93 +732,6 @@ Open Source: https://github.com/qeude/Defi
 Commit: Add Defi to Window Management (#5831)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab</description>
       <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: Defi<br/>Description: Fast, native scrollable-tiling window manager inspired by Niri.<br/>Website: https://getdefi.app/<br/>Open Source: https://github.com/qeude/Defi<br/>Commit: Add Defi to Window Management (#5831)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab]]></content:encoded>
-    </item>
-    <item>
-      <title>Docklane</title>
-      <link>https://github.com/mertdurukan/docklane</link>
-      <guid isPermaLink="false">278b084361f865fc4753c7afb715661af351b5dd:Docklane</guid>
-      <pubDate>Mon, 14 Dec 2026 05:27:19 GMT</pubDate>
-      <category>Utilities / Window Management</category>
-      <description>Category: Utilities / Window Management
-App: Docklane
-Description: Open-source menu bar app with live thumbnails of every window on every desktop and a ⌘Tab window switcher.
-Open Source: https://github.com/mertdurukan/docklane
-Commit: Add Docklane to Window Management (#5829)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/278b084361f865fc4753c7afb715661af351b5dd</description>
-      <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: Docklane<br/>Description: Open-source menu bar app with live thumbnails of every window on every desktop and a ⌘Tab window switcher.<br/>Open Source: https://github.com/mertdurukan/docklane<br/>Commit: Add Docklane to Window Management (#5829)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/278b084361f865fc4753c7afb715661af351b5dd]]></content:encoded>
-    </item>
-    <item>
-      <title>Footbridge</title>
-      <link>https://github.com/mrahmadt/footbridge</link>
-      <guid isPermaLink="false">d60ac6ab510c13625519c2ba64c54ff52a3a650c:Footbridge</guid>
-      <pubDate>Mon, 14 Dec 2026 05:18:44 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Footbridge
-Description: Open-source menu bar app that gives MCP clients such as Claude and ChatGPT per-client access to Messages, iCloud Drive, Reminders, Notes, Mail, Calendar, and Contacts on your Mac.
-Open Source: https://github.com/mrahmadt/footbridge
-Commit: Add Footbridge to AI Tools (#5827)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d60ac6ab510c13625519c2ba64c54ff52a3a650c</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Footbridge<br/>Description: Open-source menu bar app that gives MCP clients such as Claude and ChatGPT per-client access to Messages, iCloud Drive, Reminders, Notes, Mail, Calendar, and Contacts on your Mac.<br/>Open Source: https://github.com/mrahmadt/footbridge<br/>Commit: Add Footbridge to AI Tools (#5827)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d60ac6ab510c13625519c2ba64c54ff52a3a650c]]></content:encoded>
-    </item>
-    <item>
-      <title>Sondine</title>
-      <link>https://sondine.app</link>
-      <guid isPermaLink="false">078897fee9feb99b13be61d58563076e192fbb5f:Sondine</guid>
-      <pubDate>Mon, 14 Dec 2026 05:12:45 GMT</pubDate>
-      <category>Voice-to-Text</category>
-      <description>Category: Voice-to-Text
-App: Sondine
-Description: Open-source auditory memory that transcribes the audio of every app and the microphone on-device, with who said what, plus dictation and a read-only local MCP server.
-Website: https://sondine.app
-Open Source: https://github.com/Synapsr/sondine
-Commit: Add Sondine to Voice-to-Text (#5825)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f</description>
-      <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: Sondine<br/>Description: Open-source auditory memory that transcribes the audio of every app and the microphone on-device, with who said what, plus dictation and a read-only local MCP server.<br/>Website: https://sondine.app<br/>Open Source: https://github.com/Synapsr/sondine<br/>Commit: Add Sondine to Voice-to-Text (#5825)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f]]></content:encoded>
-    </item>
-    <item>
-      <title>Orchbee</title>
-      <link>https://orchbee.com</link>
-      <guid isPermaLink="false">5a3d8f36d58419ce6e50a23c74e220da9f385c10:Orchbee</guid>
-      <pubDate>Sun, 13 Dec 2026 10:24:56 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Orchbee
-Description: Open-source app that runs Claude Code, Codex, Antigravity CLI and 30 more coding agents side by side, each in its own terminal, and keeps them working after you close the window.
-Website: https://orchbee.com
-Open Source: https://github.com/i-need-token/orchbee
-Commit: Add Orchbee to AI Tools (#5824)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3d8f36d58419ce6e50a23c74e220da9f385c10</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Orchbee<br/>Description: Open-source app that runs Claude Code, Codex, Antigravity CLI and 30 more coding agents side by side, each in its own terminal, and keeps them working after you close the window.<br/>Website: https://orchbee.com<br/>Open Source: https://github.com/i-need-token/orchbee<br/>Commit: Add Orchbee to AI Tools (#5824)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3d8f36d58419ce6e50a23c74e220da9f385c10]]></content:encoded>
-    </item>
-    <item>
-      <title>lostSomething</title>
-      <link>https://venkat-rj.github.io/lostSomething/</link>
-      <guid isPermaLink="false">d77f2785c7bba1f4421c720d3fa380079848d031:lostSomething</guid>
-      <pubDate>Sun, 13 Dec 2026 08:55:33 GMT</pubDate>
-      <category>Utilities / General Tools</category>
-      <description>Category: Utilities / General Tools
-App: lostSomething
-Description: Open-source Bluetooth finder that shows how far away a lost device is and guides you to it using the Mac&apos;s own radio.
-Website: https://venkat-rj.github.io/lostSomething/
-Open Source: https://github.com/Venkat-RJ/lostSomething
-Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031</description>
-      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: lostSomething<br/>Description: Open-source Bluetooth finder that shows how far away a lost device is and guides you to it using the Mac&apos;s own radio.<br/>Website: https://venkat-rj.github.io/lostSomething/<br/>Open Source: https://github.com/Venkat-RJ/lostSomething<br/>Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031]]></content:encoded>
-    </item>
-    <item>
-      <title>DevDock</title>
-      <link>https://github.com/Osama-Yusuf/devdock</link>
-      <guid isPermaLink="false">f11a07df6c0d3f37184ba83746b34c9030d1eb61:DevDock</guid>
-      <pubDate>Sun, 13 Dec 2026 08:27:55 GMT</pubDate>
-      <category>Developer Tools / Developer Utilities</category>
-      <description>Category: Developer Tools / Developer Utilities
-App: DevDock
-Description: Dev server and port monitor that shows which projects and terminal sessions own the servers running on your Mac.
-Open Source: https://github.com/Osama-Yusuf/devdock
-Commit: Add DevDock to Developer Utilities (#5819)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61</description>
-      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: DevDock<br/>Description: Dev server and port monitor that shows which projects and terminal sessions own the servers running on your Mac.<br/>Open Source: https://github.com/Osama-Yusuf/devdock<br/>Commit: Add DevDock to Developer Utilities (#5819)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61]]></content:encoded>
     </item>
   </channel>
 </rss>

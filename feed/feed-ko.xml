@@ -5,9 +5,82 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:18:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:59:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Installory</title>
+      <link>https://installory.app/</link>
+      <guid isPermaLink="false">d9648eda33b6469d1702f522fc8cbf8a860e76cb:Installory</guid>
+      <pubDate>Fri, 18 Dec 2026 08:59:19 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: Installory
+Description: AI 코딩 도구가 설치하고 변경한 내용을 읽기 전용으로 점검하고, MCP와 에이전트 권한을 감사해 안전한 정리 여부를 판정합니다.
+Website: https://installory.app/
+Open Source: https://github.com/william-ricchiuti/Installory
+App Store: https://apps.apple.com/us/app/installory/id6772879429?mt=12
+Commit: Add Installory to AI Tools (#5984)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d9648eda33b6469d1702f522fc8cbf8a860e76cb</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: Installory<br/>Description: AI 코딩 도구가 설치하고 변경한 내용을 읽기 전용으로 점검하고, MCP와 에이전트 권한을 감사해 안전한 정리 여부를 판정합니다.<br/>Website: https://installory.app/<br/>Open Source: https://github.com/william-ricchiuti/Installory<br/>App Store: https://apps.apple.com/us/app/installory/id6772879429?mt=12<br/>Commit: Add Installory to AI Tools (#5984)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d9648eda33b6469d1702f522fc8cbf8a860e76cb]]></content:encoded>
+    </item>
+    <item>
+      <title>EdgeDock</title>
+      <link>https://github.com/z5396120-maker/edgedock</link>
+      <guid isPermaLink="false">0081bf57ed890c4734d905ad6bd9b4597bddb71a:EdgeDock</guid>
+      <pubDate>Thu, 17 Dec 2026 17:13:22 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: EdgeDock
+Description: 화면 가장자리에 레일을 두고 Claude Code, Codex, Antigravity 각 세션의 진행 상황을 보여 주며, 권한 요청 승인과 업체별 사용량 확인을 지원하는 Mac 앱.
+Open Source: https://github.com/z5396120-maker/edgedock
+Commit: Add EdgeDock to AI Tools (#5977)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: EdgeDock<br/>Description: 화면 가장자리에 레일을 두고 Claude Code, Codex, Antigravity 각 세션의 진행 상황을 보여 주며, 권한 요청 승인과 업체별 사용량 확인을 지원하는 Mac 앱.<br/>Open Source: https://github.com/z5396120-maker/edgedock<br/>Commit: Add EdgeDock to AI Tools (#5977)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a]]></content:encoded>
+    </item>
+    <item>
+      <title>7-Zip for Mac</title>
+      <link>https://github.com/marekkijo/7zip-mac</link>
+      <guid isPermaLink="false">bb234c8aad40d44da38346d96c80683959eabbbe:7-Zip for Mac</guid>
+      <pubDate>Thu, 17 Dec 2026 14:26:14 GMT</pubDate>
+      <category>유틸리티 / 파일 정리 도구</category>
+      <description>Category: 유틸리티 / 파일 정리 도구
+App: 7-Zip for Mac
+Description: 압축을 풀기 전에 아카이브 내용을 볼 수 있는 7-Zip 파일 관리자의 네이티브 포팅. Finder 메뉴와 체크섬 지원.
+Open Source: https://github.com/marekkijo/7zip-mac
+Commit: Add 7-Zip for Mac (#5976)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: 7-Zip for Mac<br/>Description: 압축을 풀기 전에 아카이브 내용을 볼 수 있는 7-Zip 파일 관리자의 네이티브 포팅. Finder 메뉴와 체크섬 지원.<br/>Open Source: https://github.com/marekkijo/7zip-mac<br/>Commit: Add 7-Zip for Mac (#5976)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenBot</title>
+      <link>https://open.bot</link>
+      <guid isPermaLink="false">19f7ec10a56227a527bc54a75f966681537aa1c8:OpenBot</guid>
+      <pubDate>Thu, 17 Dec 2026 14:12:36 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: OpenBot
+Description: AI 동료를 위한 데스크톱 작업 공간으로, 동료마다 자체 컴퓨터와 브라우저를 갖고 원하는 모델, MCP 도구, 에이전트를 사용.
+Website: https://open.bot
+Open Source: https://github.com/CopilotKit/OpenBot
+Commit: Add OpenBot by CopilotKit (#5967)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: OpenBot<br/>Description: AI 동료를 위한 데스크톱 작업 공간으로, 동료마다 자체 컴퓨터와 브라우저를 갖고 원하는 모델, MCP 도구, 에이전트를 사용.<br/>Website: https://open.bot<br/>Open Source: https://github.com/CopilotKit/OpenBot<br/>Commit: Add OpenBot by CopilotKit (#5967)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8]]></content:encoded>
+    </item>
+    <item>
+      <title>PianoFlow</title>
+      <link>https://github.com/samuelsluiter-cyber/PianoFlow</link>
+      <guid isPermaLink="false">64f7dbbe608e89dbc8f9dd430184d806e2256de5:PianoFlow</guid>
+      <pubDate>Thu, 17 Dec 2026 13:47:22 GMT</pubDate>
+      <category>교육</category>
+      <description>Category: 교육
+App: PianoFlow
+Description: 벡터 악보 렌더링, 워터폴 뷰, MIDI 키보드 및 어쿠스틱 마이크 음정 인식, 무료 Mutopia 악보 카탈로그를 갖춘 의존성 제로 SwiftUI macOS 피아노 학습 앱.
+Open Source: https://github.com/samuelsluiter-cyber/PianoFlow
+Commit: Add PianoFlow to Education (#5965)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5</description>
+      <content:encoded><![CDATA[Category: 교육<br/>App: PianoFlow<br/>Description: 벡터 악보 렌더링, 워터폴 뷰, MIDI 키보드 및 어쿠스틱 마이크 음정 인식, 무료 Mutopia 악보 카탈로그를 갖춘 의존성 제로 SwiftUI macOS 피아노 학습 앱.<br/>Open Source: https://github.com/samuelsluiter-cyber/PianoFlow<br/>Commit: Add PianoFlow to Education (#5965)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5]]></content:encoded>
+    </item>
     <item>
       <title>Supermessage</title>
       <link>https://github.com/tairabun/supermessage</link>
@@ -659,79 +732,6 @@ Open Source: https://github.com/Synapsr/sondine
 Commit: Add Sondine to Voice-to-Text (#5825)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f</description>
       <content:encoded><![CDATA[Category: 음성 텍스트 변환 (Voice-to-Text)<br/>App: Sondine<br/>Description: 모든 앱의 오디오와 마이크를 기기에서 화자별로 전사하고 받아쓰기와 로컬 읽기 전용 MCP 서버도 제공하는 오픈 소스 청각 메모리 앱.<br/>Website: https://sondine.app<br/>Open Source: https://github.com/Synapsr/sondine<br/>Commit: Add Sondine to Voice-to-Text (#5825)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/078897fee9feb99b13be61d58563076e192fbb5f]]></content:encoded>
-    </item>
-    <item>
-      <title>Orchbee</title>
-      <link>https://orchbee.com</link>
-      <guid isPermaLink="false">5a3d8f36d58419ce6e50a23c74e220da9f385c10:Orchbee</guid>
-      <pubDate>Sun, 13 Dec 2026 10:24:56 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: Orchbee
-Description: Claude Code, Codex, Antigravity CLI 등 33개의 코딩 에이전트를 각자의 터미널에서 나란히 실행하고, 창을 닫아도 계속 작동하게 하는 오픈 소스 앱.
-Website: https://orchbee.com
-Open Source: https://github.com/i-need-token/orchbee
-Commit: Add Orchbee to AI Tools (#5824)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3d8f36d58419ce6e50a23c74e220da9f385c10</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: Orchbee<br/>Description: Claude Code, Codex, Antigravity CLI 등 33개의 코딩 에이전트를 각자의 터미널에서 나란히 실행하고, 창을 닫아도 계속 작동하게 하는 오픈 소스 앱.<br/>Website: https://orchbee.com<br/>Open Source: https://github.com/i-need-token/orchbee<br/>Commit: Add Orchbee to AI Tools (#5824)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5a3d8f36d58419ce6e50a23c74e220da9f385c10]]></content:encoded>
-    </item>
-    <item>
-      <title>lostSomething</title>
-      <link>https://venkat-rj.github.io/lostSomething/</link>
-      <guid isPermaLink="false">d77f2785c7bba1f4421c720d3fa380079848d031:lostSomething</guid>
-      <pubDate>Sun, 13 Dec 2026 08:55:33 GMT</pubDate>
-      <category>유틸리티 / 시스템 도구</category>
-      <description>Category: 유틸리티 / 시스템 도구
-App: lostSomething
-Description: Mac에 내장된 Bluetooth로 잃어버린 기기까지의 거리를 보여 주고 그 위치까지 안내하는 오픈소스 찾기 도구.
-Website: https://venkat-rj.github.io/lostSomething/
-Open Source: https://github.com/Venkat-RJ/lostSomething
-Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 시스템 도구<br/>App: lostSomething<br/>Description: Mac에 내장된 Bluetooth로 잃어버린 기기까지의 거리를 보여 주고 그 위치까지 안내하는 오픈소스 찾기 도구.<br/>Website: https://venkat-rj.github.io/lostSomething/<br/>Open Source: https://github.com/Venkat-RJ/lostSomething<br/>Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031]]></content:encoded>
-    </item>
-    <item>
-      <title>DevDock</title>
-      <link>https://github.com/Osama-Yusuf/devdock</link>
-      <guid isPermaLink="false">f11a07df6c0d3f37184ba83746b34c9030d1eb61:DevDock</guid>
-      <pubDate>Sun, 13 Dec 2026 08:27:55 GMT</pubDate>
-      <category>개발 도구 / 개발자 유틸리티</category>
-      <description>Category: 개발 도구 / 개발자 유틸리티
-App: DevDock
-Description: Mac에서 실행 중인 개발 서버가 어떤 프로젝트와 터미널 세션에 속하는지 보여주는 개발 서버 및 포트 모니터.
-Open Source: https://github.com/Osama-Yusuf/devdock
-Commit: Add DevDock to Developer Utilities (#5819)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: DevDock<br/>Description: Mac에서 실행 중인 개발 서버가 어떤 프로젝트와 터미널 세션에 속하는지 보여주는 개발 서버 및 포트 모니터.<br/>Open Source: https://github.com/Osama-Yusuf/devdock<br/>Commit: Add DevDock to Developer Utilities (#5819)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f11a07df6c0d3f37184ba83746b34c9030d1eb61]]></content:encoded>
-    </item>
-    <item>
-      <title>TouchBar Studio</title>
-      <link>https://github.com/csmunozgonzalez/touchbar-studio</link>
-      <guid isPermaLink="false">c48f0b0b41e1fb7891ef072dd817da4b528734f9:TouchBar Studio</guid>
-      <pubDate>Sun, 13 Dec 2026 08:22:45 GMT</pubDate>
-      <category>유틸리티 / 시스템 도구</category>
-      <description>Category: 유틸리티 / 시스템 도구
-App: TouchBar Studio
-Description: 프로필, 사용자 지정 픽셀 너비, 3-in-1 밝기 제어(디스플레이/OLED/키보드), 6가지 내장 미니 앱, 유휴 애니메이션, 창 스냅을 지원하는 SwiftUI/AppKit 기반 네이티브 Touch Bar 커스터마이징 도구.
-Open Source: https://github.com/csmunozgonzalez/touchbar-studio
-Commit: Add TouchBar Studio to System Related Tools (#5818)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 시스템 도구<br/>App: TouchBar Studio<br/>Description: 프로필, 사용자 지정 픽셀 너비, 3-in-1 밝기 제어(디스플레이/OLED/키보드), 6가지 내장 미니 앱, 유휴 애니메이션, 창 스냅을 지원하는 SwiftUI/AppKit 기반 네이티브 Touch Bar 커스터마이징 도구.<br/>Open Source: https://github.com/csmunozgonzalez/touchbar-studio<br/>Commit: Add TouchBar Studio to System Related Tools (#5818)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9]]></content:encoded>
-    </item>
-    <item>
-      <title>Tabularis</title>
-      <link>https://tabularis.dev</link>
-      <guid isPermaLink="false">136f837b5ab4e4b20c0d0bbf1a351088a3053269:Tabularis</guid>
-      <pubDate>Sun, 13 Dec 2026 08:16:04 GMT</pubDate>
-      <category>개발 도구 / 데이터베이스</category>
-      <description>Category: 개발 도구 / 데이터베이스
-App: Tabularis
-Description: MySQL, PostgreSQL, SQLite를 지원하고 드라이버 플러그인으로 더 많은 데이터베이스를 연결할 수 있으며 SQL 노트북과 시각적 EXPLAIN을 제공하는 오픈 소스 SQL 클라이언트.
-Website: https://tabularis.dev
-Open Source: https://github.com/TabularisDB/tabularis
-Commit: Add Tabularis to Databases (#5815)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 데이터베이스<br/>App: Tabularis<br/>Description: MySQL, PostgreSQL, SQLite를 지원하고 드라이버 플러그인으로 더 많은 데이터베이스를 연결할 수 있으며 SQL 노트북과 시각적 EXPLAIN을 제공하는 오픈 소스 SQL 클라이언트.<br/>Website: https://tabularis.dev<br/>Open Source: https://github.com/TabularisDB/tabularis<br/>Commit: Add Tabularis to Databases (#5815)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269]]></content:encoded>
     </item>
   </channel>
 </rss>
