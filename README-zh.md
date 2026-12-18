@@ -2107,6 +2107,7 @@ Awesome Mac
 * [Plonk](https://github.com/ostapondo/plonk) - 菜单栏窗口管理器，支持分区吸附、快捷键，以及可重新启动应用并把每个窗口放回原显示器的工作区；AI 助手也能通过 MCP 来驱动它。 [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
 * [rcmd](https://lowtechguys.com/rcmd/) - 使用 <kbd>⌘ Right Command</kbd> 键根据名称切换应用程序。 [![][APP]](https://apps.apple.com/cn/app/rcmd-app-switcher/id1596283165?platform=mac)
 * [Rectangle-app](https://github.com/rxhanson/Rectangle) - 基于 Spectacle 的窗口管理应用程序，使用键盘快捷键在 macOS 上移动和调整窗口大小。 [![][OSS] ![][FREE]](https://github.com/rxhanson/Rectangle)
+* [Restage](https://getrestage.app) - 菜单栏应用，在睡眠、锁屏、接驳扩展坞或更换显示器后，把每个窗口放回原来的显示器、桌面、位置和大小。
 * [ShiftIt](https://github.com/fikovnik/ShiftIt) - 窗口位置和大小管理软件。 [![][OSS]](https://github.com/fikovnik/ShiftIt) ![][FREE]
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - 按场景分组应用并用一个快捷键快速切换。 [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)
 * [Show Bar](https://rept0rix.github.io/show-bar/) - 支持窗口实时缩略图的 Command-Tab 切换器、程序坞悬停窗口预览、窗口分屏吸附、剪贴板历史和截图浮窗工具。 [![][OSS]](https://github.com/rept0rix/show-bar) ![][FREE] [![][APP]](https://apps.apple.com/app/id6818509447?platform=mac) ![][NAT]
