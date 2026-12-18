@@ -1013,6 +1013,7 @@ Awesome Mac
 * [Spark](https://sparkmailapp.com/) - 스마트한 이메일 클라이언트. ![][FREE]
 * [Spool](https://joedesigns.com/spool) - 키보드 중심의 이메일 클라이언트. Zed가 사용하는 GPU UI 프레임워크 gpui 위에 Rust로 작성되었습니다. [![][OSS]](https://github.com/wes/spool) ![][FREE]
 * [Thunderbird](https://www.thunderbird.net/) - 무료 오픈 소스 이메일 클라이언트. [![][OSS]](https://github.com/mozilla/thunderbird) ![][FREE]
+* [Zora](https://zoramail.app) - Gmail과 모든 IMAP/SMTP 계정을 지원하는 차분한 이메일 클라이언트로, Rust와 Tauri로 만들어졌고 메일을 Mac에 보관하며 구독 없이 한 번만 결제합니다.
 
 ### 파일 공유
 
