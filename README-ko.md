@@ -1146,6 +1146,7 @@ Awesome Mac
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Google Drive를 외장 디스크나 SMB NAS에 예약·읽기 전용·버전 기록과 함께 백업하는 앱으로, 복원 무결성 검증과 전환 가능한 Mac OS X 10.4 Tiger 테마를 지원합니다. [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
 * [Mega](https://mega.nz/) - 50GB의 무료 저장 공간을 제공하는 클라우드 서비스. ![][FREE]
 * [Nextcloud](https://nextcloud.com/) - 개인용 클라우드 서버 솔루션. [![][OSS]](https://github.com/nextcloud)
+* [Uncloud](https://www.tryuncloud.com) - iCloud Photos의 전체 해상도 원본(Live Photos 포함)을 외장 드라이브로 바로 복사하고 날짜와 위치 정보를 유지합니다. ![][NAT]
 
 ## 입력기
 

@@ -1365,6 +1365,7 @@ Awesome Mac
 * [Mega](https://mega.nz) - 免费的云服务，提供 50GB 的免费存储空间。![][FREE]
 * [Resilio Sync](https://www.resilio.com/individuals/) - P2P私有云盘，BitTorrent血统，支持`安卓`/`iOS`/`Windows`/`macOS`/`Linux`/`FreeBSD`/`NAS`等系统平台。注意：截止2021.7.20，macOS平台客户端存在休眠崩溃现象，除此之外可以正常使用。![][FREE]
 * [Seafile](https://www.seafile.com/) - 是由国内团队开发的国际化的开源云存储软件项目。![][FREE]
+* [Uncloud](https://www.tryuncloud.com) - 将 iCloud Photos 的全分辨率原始照片（包括实况照片）直接复制到外接硬盘，并保留日期和位置信息。 ![][NAT]
 * [Syncthing](https://syncthing.net/) - [Resilio Sync](https://www.resilio.com/individuals/)的开源竞争者，开源的实时文件同步。[![][OSS]](https://github.com/syncthing/) ![][FREE]
 * [ownCloud](https://owncloud.org) - 私有云网盘。
 * [百度网盘](http://pan.baidu.com/download?from=header#pan) - 百度网盘客户端。![][FREE]
