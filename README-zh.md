@@ -2210,6 +2210,7 @@ Awesome Mac
 * [Steam Link](https://apps.apple.com/cn/app/steam-link/id1246969117?platform=mac) - 通过局域网或互联网将您的 Steam 游戏串流到 Mac 上。[![][APP]](https://apps.apple.com/cn/app/steam-link/id1246969117?platform=mac) ![][FREE]
 * [Sunshine](https://github.com/LizardByte/Sunshine) - 自托管的游戏串流，用于 Moonlight。[![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com) - 用于远程协助和屏幕共享的工具。![][FREE]
+* [tether](https://github.com/p1e2r/tether) - 自托管的远程桌面，RustDesk 的替代品，带网页控制台、用户账户和单点登录。[![][OSS]](https://github.com/p1e2r/tether) ![][FREE]
 * [Windows App](https://apps.apple.com/cn/app/windows-app/id1295203466?platform=mac) - 微软官方的远程桌面连接工具 [![][APP]](https://apps.apple.com/cn/app/windows-app/id1295203466?platform=mac) [![][FREE]](https://go.microsoft.com/fwlink/?linkid=868963)
 
 ## QuickLook插件
