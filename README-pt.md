@@ -386,6 +386,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [SwifDoo PDF](https://www.swifdoo.com/) - Editor/conversor de PDF para editar, comprimir e proteger PDFs com senha.
 * [bindPDF](https://github.com/vishaltelangre/bindPDF) - Combine vários arquivos PDF em um único PDF usando uma interface amigável. [![][OSS]](https://github.com/vishaltelangre/bindPDF) ![][FREE]
+* [Bracemark](https://bracemark.com) - Extensão de código aberto para o Safari de um gerenciador de favoritos com criptografia de ponta a ponta, que salva links em listas e tags e os criptografa no seu Mac antes de sincronizá-los com os apps web, iOS e Android. [![][OSS]](https://github.com/stxapps/bracemark-monorepo) [![][APP]](https://apps.apple.com/app/id6814343506?platform=mac)
 * [Capd](https://capd.jxd.dev) - Aplicativo de captura e favoritos de código aberto para salvar links, textos, notas e imagens com busca em texto completo. [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](https://www.hewbo.com/chm-reader.html) - Leia documentos Compiled HTML (.chm) no seu Mac. ![][FREE]
 * [Chmox](https://chmox.sourceforge.net/) - Leia documentos CHM no seu Mac. ![][FREE]
