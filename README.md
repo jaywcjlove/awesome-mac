@@ -1960,6 +1960,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Panoply](https://github.com/anzal1/panoply) - Free file tools that run on your computer: PDF, images, video and audio, OCR, ID photos, instant file search and a disk map. [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]
 * [Phosphene](https://kagerou.glass/phosphene/) - Use any video as your macOS wallpaper on the desktop and the lock screen, picked directly from System Settings. [![][OSS]](https://github.com/kageroumado/phosphene) ![][FREE]
 * [MagicWall](https://github.com/davidullo/magicwall) - Set local videos as desktop wallpapers. [![][OSS]](https://github.com/davidullo/magicwall)
+* [Pixel Printer](https://apps.jamimo.se/pixel-printer/) - Pixel-art 3D printer screensaver that slices and prints models layer by layer, including your own STL, OBJ and 3MF files with Pro. ![][NAT]
 * [Plash](https://sindresorhus.com/plash) - Make any website your desktop wallpaper. [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
 * [rem](https://github.com/jasonjmcghee/rem) - An open source approach to locally record and enable searching everything you view on your Mac. [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]
 * [Rewind](https://www.rewind.ai/) - Searchable history of your screen and audio activity.
