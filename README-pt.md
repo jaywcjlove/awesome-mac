@@ -1423,6 +1423,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ClearanceKit](https://craigjbass.github.io/clearancekit/) - Ferramenta de controle de acesso a arquivos baseada em políticas para caminhos protegidos. [![][OSS]](https://github.com/craigjbass/clearancekit) ![][NAT]
 * [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - Utilitário para verificar apps vulneráveis a sequestro de dylib. [![][OSS]](https://github.com/objective-see/DylibHijackScanner) ![][FREE]
 * [fob](https://getfob.app) - Agente SSH na barra de menus que mantém as chaves no Secure Enclave e exige Touch ID para cada uso. [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
+* [HARD](https://hard.fyi) - Bloqueia sites de phishing e sites falsos, pausa pagamentos arriscados e verifica mensagens e ligações de golpe, para toda a família.
 * [Hey Mac](https://heymacapp.com/) - Desbloqueio facial no dispositivo para a tela de bloqueio e proteções de privacidade para apps selecionados. [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]
 * [KextViewer](https://objective-see.com/products/kextviewr.html) - Veja todos os módulos carregados no kernel do sistema operacional. [![][OSS]](https://github.com/objective-see/KextViewr)
 * [KnockKnock](https://objective-see.com/products/knockknock.html) - Veja o que está instalado de forma persistente no seu Mac. [![][OSS]](https://github.com/objective-see/KnockKnock)
