@@ -1787,6 +1787,7 @@ Awesome Mac
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 여러 프로토콜을 한곳에서 관리하는 원격 접속 클라이언트. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - 오픈 소스 원격 데스크톱 솔루션. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/) - 원격 지원과 화면 공유를 위한 도구. ![][FREE]
+* [tether](https://github.com/p1e2r/tether) - 웹 콘솔, 사용자 계정, 싱글 사인온을 갖춘 셀프 호스팅 원격 데스크톱, RustDesk 대안. [![][OSS]](https://github.com/p1e2r/tether) ![][FREE]
 
 ## QuickLook 플러그인
 
