@@ -1518,6 +1518,7 @@ Awesome Mac
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - 用通俗易懂的语言检查 Mac 安全设置，并列出 Wi-Fi 上的设备。 ![][FREE]
 * [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - 使用 TaskExplorer 探索在 Mac 上运行的所有任务（进程）。
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - 使用手机指纹完成身份验证的开源工具。 [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
+* [Vaultron](https://vaultronsoft.app/) - 本地离线 AES-256-GCM 加密照片、视频与 PDF 保险库，支持独立密码、纯内存预览与开源离线备份解密工具。 [![][APP]](https://apps.apple.com/app/id6832061157?platform=mac) ![][NAT]
 * [Vigie](https://github.com/Bouliw/vigie) - 开源蓝队工具，对 macOS 统一日志、Windows 事件日志和 Linux auth.log（实时或已收集的文件）运行 Sigma 检测规则，并生成映射到 MITRE ATT&CK 的报告。 [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
 * [Vulert](https://vulert.com) - 用于监控开源依赖漏洞的服务。
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - 用于保护 USB 端口免受未授权访问的工具。 [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
