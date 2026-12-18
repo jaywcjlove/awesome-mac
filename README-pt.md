@@ -1955,6 +1955,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SizeUp](https://www.irradiatedsoftware.com/sizeup/) - Gerenciamento de janelas poderoso e centrado no teclado.
 * [Slate](https://github.com/jigish/slate) - Gerenciador de janelas programável, configurado com JavaScript. [![][OSS] ![][FREE]](https://github.com/jigish/slate)
 * [Snapback](https://snapbackapp.com) - Salve e restaure layouts inteiros de janelas com um único atalho. ![][FREE]
+* [SnapState](https://getsnapstate.com) - Salva e restaura layouts de janelas, abas do navegador e configurações de monitores após o repouso, uma reinicialização ou uma troca de tela.
 * [Stage Manager](https://eugene-tea.github.io/stage-manager/) - Substituto do Stage Manager da Apple, escrito em Rust, com estágios que sobrevivem a reinicializações e troca com Ctrl-Option-1..9. [![][OSS] ![][FREE]](https://github.com/eugene-tea/stage-manager)
 * [Swift Shift](https://swiftshift.app) - Mova e redimensione janelas com atalhos de teclado e gestos do mouse. [![][OSS] ![][FREE]](https://github.com/pablopunk/swiftshift)
 * [StreamWindow](https://macdev.cn/) - Gerenciador de janelas 3D com visualizações intuitivas e transições fluidas.
