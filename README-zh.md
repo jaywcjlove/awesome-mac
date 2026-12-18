@@ -518,6 +518,7 @@ Awesome Mac
 * [Localix Terminal](https://terminal.localix.ai) - 为你和你的编程 agent 打造的原生终端，项目会话会按你离开时的样子恢复，旁边还有浏览器和看板。 [![][OSS]](https://github.com/localixai/localix-terminal) ![][FREE]
 * [MyXterm](https://myxterm.org) - 开源 SSH 客户端与连接管理器，支持标签页式 SSH、Telnet 和串口终端、SFTP 面板、隧道，并内置 RDP 和 VNC 标签页。 [![][OSS]](https://github.com/adramelech/MyXterm) ![][FREE]
 * [Lokyr](https://lokyr.dev) - 使用 Rust 编写的快速终端，标签页、分屏和搜索都是插件，第三方插件在 Luau 沙盒中运行。 [![][OSS]](https://github.com/sephiroth74/lokyr) ![][FREE] ![][NAT]
+* [OxideTerm](https://oxideterm.app) - 基于 Rust + GPUI 构建的一体化高性能原生 SSH 客户端与终端，以更低内存管理更多会话。 [![][OSS]](https://github.com/AnalyseDeCircuit/oxideterm) ![][FREE] ![][NAT]
 * [PzzaCode](https://code.pzza.works) - 开源网格终端管理器，在基于 tmux 的窗格中运行 shell 和编程智能体 CLI，支持 git worktree 任务、差异审查以及通过 SSH 连接的远程设备。 [![][OSS]](https://github.com/pzzaworks/pzza-code) ![][FREE]
 * [Qeepl](https://github.com/halinskiy/qeepl) - 在无限画布上摆放终端和编码代理（Claude Code、Codex），笔记作为代理的任务板，终端在重启后继续运行。 [![][OSS]](https://github.com/halinskiy/qeepl) ![][NAT]
 * [ShellLeap](https://shellleap.com) - 开源 SSH 和 SFTP 客户端，支持分组保存主机、标签页、分屏、双栏文件浏览器、跳板机、端口转发和加密的本地保险库。 [![][OSS]](https://github.com/shareefsakk2/shellleap) ![][FREE]
