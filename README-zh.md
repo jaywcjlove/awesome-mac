@@ -2099,6 +2099,7 @@ Awesome Mac
 * [Loop](https://github.com/MrKai77/Loop) - 一个优雅的窗口管理器，美观且强大  [![][OSS]](https://github.com/MrKai77/Loop) ![][FREE]
 * [LumaRing](https://github.com/potatoQi/LumaRing) - 通过环形菜单切换应用、窗口和浏览器标签页。 [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
 * [MacsyZones](https://macsyzones.com/) - 轻松整理窗口，提升你的工作效率。 [![][OSS]](https://github.com/rohanrhu/MacsyZones) ![][FREE]
+* [MacZones](https://maczones.app/) - 可自行绘制区域并将窗口吸附进去的窗口管理器，每台显示器各有一套布局。 ![][NAT]
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - 将屏幕边缘扩展为可用鼠标触发的快捷操作区。 [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
 * [mFix](https://github.com/Zingzy/mFix) - 开源窗口管理器，支持快捷键与拖拽贴靠、贴靠布局、带实时预览的 Cmd+Tab 窗口切换器，以及 Dock 窗口预览。 [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
 * [Moom](http://manytricks.com/moom/) - 用于移动、调整和保存窗口布局的工具。

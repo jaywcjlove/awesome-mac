@@ -2139,6 +2139,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Loop](https://github.com/MrKai77/Loop) - Window management made elegant. ![][FREE] [![][OSS]](https://github.com/MrKai77/Loop)
 * [LumaRing](https://github.com/potatoQi/LumaRing) - Radial menu for switching apps, windows, and browser tabs. [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
 * [MacsyZones](https://macsyzones.com/) - Organize your windows with ease and boost your productivity. [![][OSS]](https://github.com/rohanrhu/MacsyZones) ![][FREE]
+* [MacZones](https://maczones.app/) - Window manager for drawing your own zones and snapping windows into them, with a layout for each display. ![][NAT]
 * [Lasso](https://thelasso.app) - Intuitive and easy to use grid-based window manager.
 * [Magnet](https://magnet.crowdcafe.com/) - Window manager that keeps your workspace organized. [![][APP]](https://apps.apple.com/us/app/id441258766?platform=mac)
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - Pointer-driven launcher for screen-edge quick actions and app switching. ![][OSS] [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
