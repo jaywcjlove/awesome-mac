@@ -1383,6 +1383,7 @@ Awesome Mac
 * [NextCloud](https://nextcloud.com/) - ownCloudの活発にメンテナンスされたフォーク。より高速で完全にオープンソース [![][OSS]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - クラウドストレージ。
 * [Seafile](https://www.seafile.com/) - 信頼性が高く高速なファイル同期と共有。![][FREE]
+* [Uncloud](https://www.tryuncloud.com) - iCloud Photos のフル解像度のオリジナル（Live Photos を含む）を外付けドライブに直接コピーし、日付と位置情報を保持します。 ![][NAT]
 
 ## 入力方法
 

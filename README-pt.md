@@ -1282,6 +1282,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [NextCloud](https://nextcloud.com/) - Fork ativamente mantido do ownCloud, mais rápido e totalmente de código aberto [![][OSS]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - Armazenamento em nuvem.
 * [Seafile](https://www.seafile.com/) - Sincronização e compartilhamento de arquivos confiáveis e de alta velocidade.![][FREE]
+* [Uncloud](https://www.tryuncloud.com) - Copia os originais em resolução total do iCloud Photos, incluindo Live Photos, diretamente para um disco externo, mantendo datas e locais. ![][NAT]
 
 ## Métodos de Entrada
 

@@ -1395,6 +1395,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [NextCloud](https://nextcloud.com/) - Actively maintained fork of ownCloud, faster and completely open-source [![][OSS]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - Cloud storage.
 * [Seafile](https://www.seafile.com/) - Reliable and High Speed File Sync and Share.![][FREE]
+* [Uncloud](https://www.tryuncloud.com) - Copies full-resolution iCloud Photos originals, including Live Photos, straight to an external drive, keeping dates and places. ![][NAT]
 
 ## Input Methods
 
