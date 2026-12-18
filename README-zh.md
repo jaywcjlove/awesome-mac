@@ -1771,6 +1771,7 @@ Awesome Mac
 * [Bartender](https://www.macbartender.com) - 组织或隐藏Mac上的菜单栏图标。
 * [Bartu](https://github.com/bvrtu/bartu) - 开源的刘海动态岛，集中显示 macOS 和 iPhone 通知、正在播放、实时活动、文件暂存架、剪贴板历史以及编程代理的状态卡片。 [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
 * [Belay](https://perfectoweb.github.io/Belay/) - 仅在本地 AI 编程智能体工作时让 Mac 保持唤醒，工作一停，Mac 即可照常进入睡眠。 ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
+* [Cabinet](https://q1ngsong.github.io/Cabinet/zh.html) - 99+ 个图标，非得挤在一条小小的菜单栏里？把它们收纳进 Cabinet 的抽屉里，工作一屉，听歌一屉，打游戏一屉。用哪屉就拉开哪屉，用不上的图标就留在其他抽屉。（macOS 27，Apple 芯片） [![][OSS]](https://github.com/Q1ngSong/Cabinet) ![][FREE] ![][NAT]
 * [Candela](https://candela.fyi) - 照看外接显示器的菜单栏应用：OLED 防烧屏、面板健康记录，以及亮度、音量和对比度的日常控制。 [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
 * [CapyBar](https://github.com/stepn1k/CapyBar) - 适用于 macOS 27 的菜单栏管理工具，把图标（包括被刘海挡住的图标）收进点击水豚图标打开的面板。 [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
 * [cctop](https://cctop.app) - 在菜单栏实时显示 AI 编程会话(Claude Code、Codex、opencode、pi)状态的开源工具,可一键跳回对应的终端窗格或编辑器窗口。 [![][OSS]](https://github.com/st0012/cctop) ![][FREE]
