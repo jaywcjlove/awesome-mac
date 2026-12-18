@@ -329,6 +329,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Releases: [Releases](https://github.com/bucabay/breathing-room-app/releases)
 * **CafeSignal** - Free menu bar app that checks café and guest Wi-Fi really works, spots captive sign-in pages, ranks nearby open networks, and helps fill routine visitor sign-in forms.
   * Website: [cafesignal.com](https://cafesignal.com/)
+* **CineNotch** - Docks Safari and Chrome Picture in Picture into the MacBook notch so the video isn't over your work. Paid, open source (GPLv3).
+  * Website: [cinenotch.cam](https://cinenotch.cam)
+  * Releases: [Releases](https://github.com/NikOneZ1/cinenotch/releases)
 * **CleanBit** - Sandboxed Mac App Store disk space cleaner with per-item impact notes, Trash recovery, and developer/AI tool cache cleanup. Free scan and 2 free cleans, with subscription or one-time lifetime options.
   * Website: [getcleanbit.app](https://getcleanbit.app/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/apple-store/id6829159531?pt=127116872&ct=github-list&mt=8)
