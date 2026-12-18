@@ -1235,6 +1235,7 @@ Awesome Mac
 * [Easydict](https://github.com/tisfeng/Easydict) - 단어 검색과 텍스트 번역을 간편하게 해주는 사전·번역 도구. [![][OSS]](https://github.com/tisfeng/Easydict)
 * [iTranslate](http://www.itranslate.com/) - 텍스트와 웹페이지를 여러 언어로 번역하는 앱. ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - OpenAI 또는 Gemini를 사용해 시스템 오디오를 화면에서 실시간 번역하는 도구. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
+* [Luna Translator](https://simultrans.vuilabs.ai/welcome/en/) - 가상 오디오 드라이버 없이 네이티브 ScreenCaptureKit으로 시스템 오디오를 캡처해 실시간 이중 언어 플로팅 자막, 음색 유지 음성 통역, SRT/WebVTT 내보내기, OBS 오버레이를 제공하는 오픈소스 동시통역 앱. [![][OSS]](https://github.com/VUILabsAI/Luna-Translator) ![][FREE] ![][NAT]
 * [MoePeek](https://github.com/cosZone/MoePeek) - 선택 텍스트, OCR, 클립보드, 수동 입력을 지원하는 번역 도구. [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - AI 모델 기반 번역 앱과 브라우저 확장. [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
 * [Tlumach](https://github.com/jlab13/tlumach) - 키보드 중심의 메뉴바 번역 도구로, 어떤 앱에서든 선택한 텍스트를 Google, DeepL, Apple 온디바이스 엔진으로 번역. [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
