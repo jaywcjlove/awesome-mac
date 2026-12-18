@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:59:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:08:00 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TidyLeft</title>
+      <link>https://github.com/seanay-sys/tidyleft</link>
+      <guid isPermaLink="false">67f4c9ab0de60d695ebc3059e56e61069c1ec7fe:TidyLeft</guid>
+      <pubDate>Fri, 18 Dec 2026 09:08:00 GMT</pubDate>
+      <category>Utilities / Cleanup and Uninstall</category>
+      <description>Category: Utilities / Cleanup and Uninstall
+App: TidyLeft
+Description: Open-source cleaner that uninstalls apps with their files, finds leftovers of apps you already deleted, clears developer caches, shows disk usage and resets broken settings, moving everything to the Trash.
+Open Source: https://github.com/seanay-sys/tidyleft
+Commit: Add TidyLeft to Cleanup and Uninstall (#4820)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/67f4c9ab0de60d695ebc3059e56e61069c1ec7fe</description>
+      <content:encoded><![CDATA[Category: Utilities / Cleanup and Uninstall<br/>App: TidyLeft<br/>Description: Open-source cleaner that uninstalls apps with their files, finds leftovers of apps you already deleted, clears developer caches, shows disk usage and resets broken settings, moving everything to the Trash.<br/>Open Source: https://github.com/seanay-sys/tidyleft<br/>Commit: Add TidyLeft to Cleanup and Uninstall (#4820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/67f4c9ab0de60d695ebc3059e56e61069c1ec7fe]]></content:encoded>
+    </item>
     <item>
       <title>Installory</title>
       <link>https://installory.app/</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/FernandoWahl/deskweb
 Commit: Add DeskWeb to General Tools (#5832)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220</description>
       <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: DeskWeb<br/>Description: Use any web page as your desktop wallpaper, with one URL per display and live widgets written in Vue.<br/>Open Source: https://github.com/FernandoWahl/deskweb<br/>Commit: Add DeskWeb to General Tools (#5832)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220]]></content:encoded>
-    </item>
-    <item>
-      <title>Defi</title>
-      <link>https://getdefi.app/</link>
-      <guid isPermaLink="false">be4480ae67537ce0a8c0f37a63561e9bf65c23ab:Defi</guid>
-      <pubDate>Mon, 14 Dec 2026 05:53:22 GMT</pubDate>
-      <category>Utilities / Window Management</category>
-      <description>Category: Utilities / Window Management
-App: Defi
-Description: Fast, native scrollable-tiling window manager inspired by Niri.
-Website: https://getdefi.app/
-Open Source: https://github.com/qeude/Defi
-Commit: Add Defi to Window Management (#5831)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab</description>
-      <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: Defi<br/>Description: Fast, native scrollable-tiling window manager inspired by Niri.<br/>Website: https://getdefi.app/<br/>Open Source: https://github.com/qeude/Defi<br/>Commit: Add Defi to Window Management (#5831)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab]]></content:encoded>
     </item>
   </channel>
 </rss>
