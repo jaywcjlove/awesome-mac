@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:17:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:33:55 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacQoL</title>
+      <link>https://github.com/ThiloICNS/MacQoL</link>
+      <guid isPermaLink="false">ec22db2ba8392b081e0862a72f4279b5d0b394a8:MacQoL</guid>
+      <pubDate>Fri, 18 Dec 2026 13:33:55 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: MacQoL
+Description: ウィンドウのスナップとレイアウト、クリップボード履歴、OCR、ライブ更新できるスクリーンショットのピン留めをまとめたオープンソースのメニューバーツールキット。
+Open Source: https://github.com/ThiloICNS/MacQoL
+Commit: Add MacQoL to Menu Bar Tools (#6006)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec22db2ba8392b081e0862a72f4279b5d0b394a8</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: MacQoL<br/>Description: ウィンドウのスナップとレイアウト、クリップボード履歴、OCR、ライブ更新できるスクリーンショットのピン留めをまとめたオープンソースのメニューバーツールキット。<br/>Open Source: https://github.com/ThiloICNS/MacQoL<br/>Commit: Add MacQoL to Menu Bar Tools (#6006)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec22db2ba8392b081e0862a72f4279b5d0b394a8]]></content:encoded>
+    </item>
     <item>
       <title>Screencap</title>
       <link>https://screencaping.com</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/FernandoWahl/deskweb
 Commit: Add DeskWeb to General Tools (#5832)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: DeskWeb<br/>Description: 任意の Web ページをデスクトップの壁紙にします。ディスプレイごとに URL を設定でき、Vue で書くライブウィジェットも置けます。<br/>Open Source: https://github.com/FernandoWahl/deskweb<br/>Commit: Add DeskWeb to General Tools (#5832)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/913ceb882c5ff795d65147a69dc853e3861a4220]]></content:encoded>
-    </item>
-    <item>
-      <title>Defi</title>
-      <link>https://getdefi.app/</link>
-      <guid isPermaLink="false">be4480ae67537ce0a8c0f37a63561e9bf65c23ab:Defi</guid>
-      <pubDate>Mon, 14 Dec 2026 05:53:22 GMT</pubDate>
-      <category>ユーティリティ / ウィンドウ管理</category>
-      <description>Category: ユーティリティ / ウィンドウ管理
-App: Defi
-Description: Niri に着想を得た高速でネイティブなスクロール型タイリングウィンドウマネージャー。
-Website: https://getdefi.app/
-Open Source: https://github.com/qeude/Defi
-Commit: Add Defi to Window Management (#5831)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: Defi<br/>Description: Niri に着想を得た高速でネイティブなスクロール型タイリングウィンドウマネージャー。<br/>Website: https://getdefi.app/<br/>Open Source: https://github.com/qeude/Defi<br/>Commit: Add Defi to Window Management (#5831)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/be4480ae67537ce0a8c0f37a63561e9bf65c23ab]]></content:encoded>
     </item>
   </channel>
 </rss>
