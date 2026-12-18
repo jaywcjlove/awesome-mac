@@ -55,6 +55,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Releases: [Releases](https://github.com/gitemre/device-hub-pro/releases)
 * **Kilobat CLI** - macOS command-line network diagnostics and monitoring with JSON output and a local MCP server.
   * Website: [github.com/seifip/kilobat-cli](https://github.com/seifip/kilobat-cli)
+* **NKS WebDev Console** - Local web development environment that runs Apache, PHP, MySQL or MariaDB, SSL certificates and .test domains for each site.
+  * Website: [github.com/nks-hub/webdev-console](https://github.com/nks-hub/webdev-console)
+  * Releases: [Releases](https://github.com/nks-hub/webdev-console/releases)
 * **Oh My Android** - Free, open source control panel for the Android Emulator and adb devices, with an MCP server.
   * Website: [github.com/ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android)
   * Releases: [Releases](https://github.com/ateymoori/oh-my-android/releases)
@@ -167,6 +170,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Nimbus** - Standalone IRCCloud client for OS X.
   * Website: [github.com/jnordberg/irccloudapp](https://github.com/jnordberg/irccloudapp)
   * Releases: [Releases](https://github.com/jnordberg/irccloudapp/releases)
+* **OwnTalk** - Nextcloud Talk client for chat and calls, with accounts on several Nextcloud servers.
+  * Website: [github.com/nks-hub/nks-nextcloud-talk](https://github.com/nks-hub/nks-nextcloud-talk)
+  * Releases: [Releases](https://github.com/nks-hub/nks-nextcloud-talk/releases)
 * **Slack** - A messaging app for teams.
   * Website: [slack.com](https://slack.com/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/slack-for-desktop/id803453959?mt=12)
@@ -304,6 +310,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Download: [Download](https://pineshortcut.com/en/download)
 * **LofiHood** - Lofi player in the menu bar with seven painted places that follow your Mac's clock; click the scene to add rain, vinyl, candle or wind under the music, or start a 25-minute focus session. Free to try, Pro is a one-time purchase.
   * Website: [lofihood.com](https://lofihood.com/)
+* **OwnNotes** - Nextcloud Notes client that keeps notes available offline and syncs them as Markdown files.
+  * Website: [ownnotes.nks-hub.cz](https://ownnotes.nks-hub.cz/en/)
+  * Releases: [Releases](https://github.com/nks-hub/ownnotes/releases)
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
