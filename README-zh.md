@@ -1732,6 +1732,7 @@ Awesome Mac
 * [Copi](https://github.com/s1ntoneli/Copi) - 一个安全的 macOS 剪贴板替代方案。[![][OSS]](https://github.com/s1ntoneli/Copi) ![][FREE]
 * [Copia](https://geragaraza.com/apps/copia/) - 剪贴板管理工具，保存每一次复制，可一次粘贴多项或逐条粘贴。 [![][OSS]](https://github.com/geragarazagh/copia) ![][FREE] ![][NAT]
 * [CopyQ](https://hluk.github.io/CopyQ) - 高级功能剪贴板管理工具。 [![][OSS]](https://github.com/hluk/CopyQ) ![][FREE]
+* [Cross Clipboard](https://crossclipboard.chungxon.dev/) - 在 Mac、iPhone、Android 与 Windows 之间同步文字和图片剪贴板，端到端加密。
 * [Cue](https://cue.hridya.tech) - 读取当前输入框，只粘贴剪贴内容中合适部分（如邮箱地址或电话号码）的剪贴板工具。 [![][OSS]](https://github.com/hridaya423/cue) ![][FREE] ![][NAT]
 * [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop) - 在任意设备间复制粘贴，就像在同一台设备上操作一样自然流畅。 [![][OSS]](https://github.com/CrossPaste/crosspaste-desktop) ![][FREE]
 * [Deck](https://deckclip.app/) - 剪贴板管理工具，支持搜索本地历史记录、识别图片中的文字（OCR），以及将多个项目加入队列后依次粘贴。 ![][FREE] ![][NAT]
