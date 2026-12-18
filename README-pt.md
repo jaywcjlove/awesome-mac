@@ -269,6 +269,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MWeb](https://www.mweb.im/) - App de escrita profissional em Markdown e gerador de blogs estáticos.
 * [Obsidian](https://obsidian.md) - Um segundo cérebro, para você, para sempre.
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - Leitor de especificações, documentação e changelogs em Markdown gerados por ferramentas de IA. [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/app/id6758722045?platform=mac)
+* [Pyrus](https://insight4core.github.io/markdown_reader/en/) - Leitor de Markdown local-first com abas de leitura, busca na página, lightbox Mermaid, exportação em PDF e Knowledge Echoes no dispositivo. [![][OSS]](https://github.com/Insight4Core/markdown_reader) ![][FREE]
 * [Quill](https://quill.hridya.tech) - Editor de Markdown onde o Claude Code, o Codex ou o Cursor editam seu rascunho no próprio lugar, e você mantém ou desfaz cada alteração. [![][OSS]](https://github.com/hridaya423/quill) ![][FREE] ![][NAT]
 * [Scratch](https://www.ericli.io/scratch) - App de notas em Markdown leve, que funciona offline por padrão, com edição WYSIWYG e suporte a agentes de IA locais. [![][OSS]](https://github.com/erictli/scratch) ![][FREE]
 * [Splat](https://github.com/sventmueller/splat) - Editor de Markdown nativo para macOS, escrito em Rust, em que tanto o código-fonte quanto a pré-visualização ao vivo são editáveis. [![][OSS]](https://github.com/sventmueller/splat) ![][FREE] ![][NAT]
