@@ -1297,6 +1297,7 @@ Awesome Mac
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - 非公式の軽量な macOS 向け SoundCloud アプリ。 [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - 再生操作をすばやく行える軽量なSpotifyプレイヤー。 [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - メニューバーにSpotifyとiTunesを表示。 [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
+* [SpotRoute](https://xyzizm.github.io/spotroute-core/) - メニューバーのオーディオルーター。アプリごと、Chrome や Brave のタブごとに音声を別々の出力へ送り、アプリごとの EQ を備え、仮想オーディオドライバは不要です。 [![][OSS]](https://github.com/xyzizm/spotroute-core) ![][FREE]
 * [Spotube](https://spotube.org) - クロスプラットフォームのオープンソース音楽ストリーミングアプリ。プラグインで拡張でき、同期歌詞と曲のダウンロードに対応。 [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
 * [Stremio](https://www.stremio.com/) - 映画、テレビ、ライブ配信、各種ストリーミングソースをまとめて扱うメディアセンター。 ![][FREE]
 * [Stringed 2](http://stringed.buenosapps.com/) - ユーザーがお気に入りの曲の演奏を学ぶのを助けるために設計された音楽練習ソフトウェア。
