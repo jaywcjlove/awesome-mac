@@ -1300,6 +1300,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ScreenFlow](https://www.telestream.net/screenflow/) - Screencasting and video editing software.
 * [Shotcut](https://www.shotcut.org) - Free open-source video editor. [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - Turn videos into storyboard images with smart frame selection, manual refinement, and local PNG/JPG export. [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
+* [SilkPlayer](https://silkplayer.com) - Native macOS media player with Dolby Vision and HDR playback, poster-wall library and lossless audio mode. [![][OSS]](https://github.com/meowvia/SilkPlayer) ![][FREE]
 * [Smorza](https://smorza.app) - Menu bar volume mixer that gives each app its own volume, mute, and output device. [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - Native music player with synchronized lyrics and menu bar and notch playback controls. [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - Native YouTube Music app with an equalizer, visualizer and synced lyrics. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
