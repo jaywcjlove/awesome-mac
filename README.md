@@ -477,6 +477,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [AGASTHY](https://github.com/HMAKT99/Agasthy) - Open-source app that maps your repos, runtimes, packages and AI coding agents into one knowledge graph, with token usage, impact analysis and safe disk cleanup. [![][OSS]](https://github.com/HMAKT99/Agasthy) ![][FREE]
 * [Agent Monitor](https://github.com/paveler/agent-monitor) - Open-source desktop widgets and menu bar app that show which Claude Code and Codex sessions are waiting on you, open them on click, and track usage limits. [![][OSS]](https://github.com/paveler/agent-monitor) ![][FREE] ![][NAT]
+* [apksim](https://apksim.dev) - Open-source Android simulator that runs APKs and their UI tests on Apple Silicon as one process, with no emulator or virtual machine. [![][OSS]](https://github.com/aglose/apksim) ![][FREE]
 * [AXe](https://github.com/cameroncooke/AXe) - CLI tool for controlling iOS Simulators through Accessibility APIs and HID automation. [![][OSS]](https://github.com/cameroncooke/AXe) ![][FREE]
 * [baton](https://baton.kurnaz.dev) - Menu bar app and CLI that moves Claude Code and Claude Desktop to another of your Claude subscriptions when the one you're on hits its usage limit. [![][OSS]](https://github.com/DogukanK/baton) ![][FREE]
 * [BetterRename](https://www.publicspace.net/BetterRename/) - The most powerful and complete Mac file renaming application on the market. [![][APP]](https://apps.apple.com/us/app/better-rename-11/id1501308038?platform=mac)
