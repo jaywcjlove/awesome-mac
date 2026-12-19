@@ -1785,6 +1785,7 @@ Awesome Mac
 * [Quickgif](https://quickgif.app/) - GIFを素早く見つけて共有。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) - リマインダーを表示・操作するシンプルなmacOSメニューバーアプリ。 [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
 * [RewriteBar](https://rewritebar.com/) - AIの支援でテキストを書くのを助けるmacOSメニューバーアプリ。
+* [rubarb.bar](https://rubarb.bar) - 環境光ではなく画面に表示中のコンテンツに応じて内蔵および外部ディスプレイの明るさを自動調整する Apple Silicon Mac 向けネイティブメニューバーアプリ。アイコン上の2本指スクロールで輝度・音量を調整でき、外部モニター向け F1/F2 キーや XDR ピーク輝度にも対応。 ![][NAT]
 * [Second Clock](https://sindresorhus.com/second-clock) - メニューバーに別のタイムゾーンの時計を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15 に macOS 26 風の透明なメニューバーをもたらし、壁紙を透かして表示します。 [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
 * [SIAM.AI GPU Watch](https://github.com/siamaicorp/GPUWatch) - SSH 経由で複数のリモートサーバー上の NVIDIA GPU を監視するメニューバーアプリ。 [![][OSS]](https://github.com/siamaicorp/GPUWatch) ![][FREE] ![][NAT]

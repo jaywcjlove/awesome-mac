@@ -1804,6 +1804,7 @@ Awesome Mac
 * [Polka](https://romabmstu.github.io/polka/) - 把 MacBook 刘海变成控制中心，集中管理 VPN 连接、任意浏览器的标签页分组、正在播放、日历、本地翻译和剪贴板历史。 [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
 * [Relaycat](https://github.com/krutikJain/relaycat) - 运行多个 Claude 桌面账号，一键切换并带上聊天记录，同时显示每个账号的会话和每周用量限制。 [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
 * [Roomie](https://lesheess.github.io/small-living-things/) - 住在菜单栏里的一对卡通眼睛，会对你的操作做出反应，并从刘海中弹出，提醒你休息眼睛、起身走走和按时睡觉。 ![][FREE] ![][NAT]
+* [rubarb.bar](https://rubarb.bar) - 适用于 Apple Silicon Mac 的原生菜单栏应用，根据屏幕显示内容而非环境光自动调节内置和外接显示器亮度，支持在菜单栏图标上双指滚动调节亮度与音量、可选外接显示器 F1/F2 快捷键及 XDR 峰值亮度。 ![][NAT]
 * [SaneBar](https://sanebar.com) - 带隐藏区域和自动化能力的隐私优先菜单栏管理器。 [![][OSS]](https://github.com/sane-apps/SaneBar) ![][FREE]
 * [BeardedSpice](https://github.com/beardedspice/beardedspice) - 用媒体键控制网页播放器和部分应用播放。 [![][OSS]](https://github.com/beardedspice/beardedspice) ![][FREE]
 * [Blink](https://github.com/megootronic/Blink) - 菜单栏里的小机器人，盯着正在运行的开发服务器和 iOS 模拟器，无需回到终端即可重启服务器。 [![][OSS]](https://github.com/megootronic/Blink) ![][FREE] ![][NAT]
