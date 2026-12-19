@@ -260,6 +260,7 @@ Awesome Mac
 * [Downright](https://downright.cc/) - 普通のファイルをそのまま開ける、ネイティブでオープンソースのMarkdownリーダー兼エディタ。Quick LookプレビューとFinderサムネイルに対応し、他のアプリやエージェントがファイルを変更するとライブで更新。 [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Edmund](https://github.com/I7T5/Edmund) - ライブプレビュー付きのミニマルなMarkdownエディタ。既存ファイルをそのまま編集でき、保管庫不要。 [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE]
 * [EME](https://github.com/egoist/eme) - Chromeのようなインターフェースを持つオープンソースMarkdownエディタ。 ![][OSS]
+* [Glifa](https://glifa.app) - ライブプレビュー、数式、Mermaidに対応し、何でも頼めるMarkdownエディタ。Claude Code、Codex、Apple Intelligence、ローカルモデル、自分のAPIキーで動作。
 * [Glim](https://github.com/glimapp/glim) - Markdownの図表・数式、文書やデータのプレビュー、基本的なテキスト編集に対応したオープンソースのファイルビューア。 [![][OSS]](https://github.com/glimapp/glim) ![][FREE]
 * [iA Writer](https://ia.net/writer/) - シンプルさとデザインを重視したライティングアプリ。
 * [Imark](https://github.com/migsilva89/imark) - コメントをHTMLコメントとしてドキュメント自体に保存するオープンソースのMarkdownビューア。 [![][OSS]](https://github.com/migsilva89/imark) ![][FREE]

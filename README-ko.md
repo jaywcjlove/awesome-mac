@@ -234,6 +234,7 @@ Awesome Mac
 * [Downright](https://downright.cc/) - 일반 파일을 그대로 여는 네이티브 오픈 소스 마크다운 리더 겸 편집기. Quick Look 미리보기와 Finder 썸네일을 지원하며, 다른 앱이나 에이전트가 파일을 바꾸면 실시간으로 갱신. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Edmund](https://github.com/I7T5/Edmund) - 실시간 미리보기를 지원하는 미니멀 마크다운 편집기. 기존 파일을 바로 편집하며 별도 보관함 불필요. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE]
 * [EME](https://github.com/egoist/eme) - Chrome과 같은 인터페이스를 가진 오픈 소스 마크다운 편집기. ![][OSS]
+* [Glifa](https://glifa.app) - 실시간 미리보기, 수식, Mermaid를 지원하고 무엇이든 부탁할 수 있는 마크다운 편집기. Claude Code, Codex, Apple Intelligence, 로컬 모델 또는 자신의 API 키로 작동.
 * [Glim](https://github.com/glimapp/glim) - 마크다운 다이어그램과 수식, 문서 및 데이터 미리보기, 기본 텍스트 편집을 지원하는 오픈 소스 파일 뷰어. [![][OSS]](https://github.com/glimapp/glim) ![][FREE]
 * [iA Writer](https://ia.net/writer/) - 단순함과 디자인에 강조를 둔 쓰기 앱.
 * [Imark](https://github.com/migsilva89/imark) - 주석을 HTML 주석 형태로 문서 안에 직접 저장하는 오픈 소스 마크다운 뷰어. [![][OSS]](https://github.com/migsilva89/imark) ![][FREE]
