@@ -1893,7 +1893,7 @@ Awesome Mac
 * [The Unarchiver](https://theunarchiver.com/) - 様々な種類のアーカイブファイルを解凍。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/the-unarchiver/id425424353?platform=mac)
 * [Tidywise](https://github.com/floorianmb/tidywise) - Ollama を使って散らばったファイルを Markdown インデックス付きのトピックフォルダにローカルで整理するメニューバーアプリ。完全な元に戻す機能と読み取り専用 MCP サーバーを搭載。 [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 多くの一般的な形式に対応した圧縮・解凍ツール。 ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
-* [ZipGaga](https://www.catgaga.com/ja/zipgaga/zipgaga.html) - Finder の右クリックメニューから使えるアーカイブ＆ファイルツール。RAR、7z、VM ディスクイメージなど 50 形式の閲覧と展開に対応。
+* [ZipGaga](https://www.catgaga.com/ja/zipgaga/zipgaga.html) - Finderの右クリックメニュー用の圧縮ファイルとファイルのツールキット：RAR、7z、VMディスクイメージを含む50種類の形式を閲覧・展開でき、新規ファイル作成、カット＆ペースト、ターミナルで開くといった日常的なファイルツールも備え、メニューは完全にカスタマイズできます。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/apple-store/id6777594168?pt=128992310&ct=github&mt=12)
 * [Marta](https://marta.sh) - 完全にSwiftで書かれたmacOS用ファイルマネージャー。 ![][FREE]
 
 ### 一般ツール
