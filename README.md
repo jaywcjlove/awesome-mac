@@ -1366,6 +1366,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Arroxy](https://arroxy.com/) - Open-source yt-dlp GUI for downloading video, audio, playlists and subtitles from YouTube and other supported sites. [![][OSS]](https://github.com/antonio-orionus/Arroxy) ![][FREE]
 * [Convoy](https://thedynamicpunk.github.io) - Open-source download manager with segmented downloads, browser integration, and HLS and DASH stream support. [![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - Video downloader for macOS with support for YouTube and other 1200 sites.
+* [DownloadBuddy](https://downloadbuddy.myownsystems.org) - Native Apple Silicon download accelerator (Rust + SwiftUI) with 16-lane HTTP/3, remote ZIP peeking, expired-link resume, HLS/DASH recording, AI/GitHub Smart Packs, and BitTorrent with a VPN kill-switch. ![][NAT]
 * [Deluge](https://deluge-torrent.org/) - Deluge is a lightweight, Free Software, cross-platform BitTorrent client. [![][OSS]](https://dev.deluge-torrent.org/wiki/Development) ![][FREE]
 * [FOLX](https://mac.eltima.com/download-manager.html) - Free download manager for Mac OS X with a true Mac-style interface. ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - A powerful, easy-to-use, and completely free download accelerator and manager. ![][FREE]

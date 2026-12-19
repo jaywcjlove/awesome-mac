@@ -1340,6 +1340,7 @@ Awesome Mac
 * [Arroxy](https://arroxy.com/) - 基于 yt-dlp 的开源图形界面下载工具，可从 YouTube 及其他支持的网站下载视频、音频、播放列表和字幕。[![][OSS]](https://github.com/antonio-orionus/Arroxy) ![][FREE]
 * [Convoy](https://thedynamicpunk.github.io) - 支持分段下载、浏览器集成以及 HLS 和 DASH 流媒体的开源下载管理器。[![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - 支持多达近 1200 个视频站点的视频下载工具。
+* [DownloadBuddy](https://downloadbuddy.myownsystems.org) - 基于 Rust + SwiftUI 打造的 Apple 芯片原生下载加速器，支持 16 线程 HTTP/3、远程 ZIP 预览提取、失效链接一键续传、HLS/DASH 录制、HuggingFace/GitHub 智能资源包，以及带 VPN 断网保护的 BitTorrent。 ![][NAT]
 * [FDM](https://www.freedownloadmanager.org/) -一款跨平台的下载管理器 ![][FREE]
 * [FOLX](http://mac.eltima.com/download-manager.html) - 一个 Mac osx 系统风格界面的下载管理工具。 ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - 支持 HTTP(S)、磁力链接和 `.torrent` 文件的开源下载管理器。 [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]

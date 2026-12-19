@@ -1130,6 +1130,7 @@ Awesome Mac
 * [Arroxy](https://arroxy.com/) - YouTube 및 기타 지원 사이트에서 동영상, 오디오, 재생목록, 자막을 다운로드하는 yt-dlp 기반 오픈 소스 GUI. [![][OSS]](https://github.com/antonio-orionus/Arroxy) ![][FREE]
 * [Convoy](https://thedynamicpunk.github.io) - 분할 다운로드, 브라우저 연동, HLS 및 DASH 스트림을 지원하는 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - YouTube 등 1200개 이상의 사이트를 지원하는 macOS용 비디오 다운로더.
+* [DownloadBuddy](https://downloadbuddy.myownsystems.org) - Rust + SwiftUI 기반 Apple 실리콘 네이티브 다운로드 가속기. 16레인 HTTP/3, 원격 ZIP 미리보기 및 부분 추출, 만료 링크 원클릭 이어받기, HLS/DASH 녹화, AI/GitHub 스마트 팩, VPN 킬스위치 지원 BitTorrent 제공. ![][NAT]
 * [FOLX](https://mac.eltima.com/download-manager.html) - Mac 스타일 인터페이스를 갖춘 무료 다운로드 관리자. ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - 강력하고 사용하기 쉬운 무료 다운로드 가속기 및 관리자. ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - HTTP(S), 마그넷 링크, `.torrent` 파일을 지원하는 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
