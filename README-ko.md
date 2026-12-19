@@ -1571,6 +1571,7 @@ Awesome Mac
 * [The Unarchiver](https://theunarchiver.com/) - 모든 스타일의 압축 파일을 해제. ![][FREE]
 * [Tidywise](https://github.com/floorianmb/tidywise) - Ollama로 흩어진 파일을 Markdown 색인이 포함된 주제별 폴더로 로컬에서 정리하는 메뉴 막대 앱. 전체 실행 취소 및 AI 어시스턴트용 읽기 전용 MCP 서버 포함. [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 다양한 일반 압축 포맷을 압축하고 해제하는 도구. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
+* [ZipGaga](https://www.catgaga.com/ko/zipgaga/zipgaga.html) - Finder 우클릭 메뉴에서 사용하는 아카이브 및 파일 도구로, RAR, 7z, VM 디스크 이미지를 포함한 50가지 형식을 탐색하고 압축 해제할 수 있습니다.
 
 ### 시스템 도구
 
