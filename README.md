@@ -1509,6 +1509,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Dranslate](https://itchworks.net/en/dranslate) - Menu bar translator that shows the translation of selected text in a small window right next to it, using Apple Translation or, optionally, Gemini. [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - Translate or rewrite selected text in place with on-device Apple Intelligence, in a formal or informal tone. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - A concise dictionary and translator for looking up words and translating text. [![][OSS]](https://github.com/tisfeng/Easydict)
+* [Gramfix](https://gramfix.app/) - Fix grammar and spelling in selected text with a keyboard shortcut, using the built-in service or an optional OpenAI API key. ![][FREE]
 * [Grammarly](https://app.grammarly.com/) - Refine your english
 * [iTranslate](https://www.itranslate.com/) - Translation app for text and web pages in multiple languages. ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Real-time on-screen translation of any system audio (YouTube, podcasts, meetings) using OpenAI or Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]

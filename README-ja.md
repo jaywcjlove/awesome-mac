@@ -1495,6 +1495,7 @@ Awesome Mac
 * [Dranslate](https://itchworks.net/en/dranslate) - 選択したテキストの翻訳をすぐ横の小さなウィンドウに表示するメニューバー翻訳ツールで、Apple翻訳を使い、Geminiも選択可能。 [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - 端末上の Apple Intelligence で、選択したテキストをその場で翻訳または書き直し。フォーマルかカジュアルな口調を選べます。 [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - 単語検索とテキスト翻訳のための簡潔な辞書・翻訳ツール。 [![][OSS]](https://github.com/tisfeng/Easydict)
+* [Gramfix](https://gramfix.app/) - キーボードショートカットで選択したテキストの文法とスペルを修正し、内蔵サービスまたは自分の OpenAI API キーを使えます。 ![][FREE]
 * [Grammarly](https://app.grammarly.com/) - 英語を洗練させる
 * [iTranslate](http://www.itranslate.com/) - テキストやWebページを多言語に翻訳できるアプリ。 ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - OpenAI または Gemini を使って、任意のシステム音声を画面上でリアルタイム翻訳。 [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
