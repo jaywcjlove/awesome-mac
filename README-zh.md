@@ -507,6 +507,7 @@ Awesome Mac
 * [ClaudeTTY](https://github.com/aqilc/ClaudeTTY) - 用于同时运行大量 Claude Code 的原生 macOS 终端，应用退出后每个标签页仍会继续运行。 [![][OSS]](https://github.com/aqilc/ClaudeTTY) ![][FREE]
 * [Cue](https://cue.8starlabs.com) - 为 Apple Terminal 和 VS Code 集成终端中的 Zsh 提供类似 IDE 的命令、选项、Git 分支和文件补全。 [![][OSS]](https://github.com/8starlabs/cue) ![][FREE]
 * [Cyberdog](https://pickywawa.github.io/cyberdog/) - SSH 与 SFTP 客户端，内置终端和服务器健康仪表盘，并支持 FTP、S3 和 WebDAV。 [![][OSS]](https://github.com/pickywawa/cyberdog) ![][FREE]
+* [Detour](https://detourssh.com/) - SSH 和 SFTP 客户端，支持通过 Git 或共享文件夹加密同步，并为每台主机单独设置访问权限。 [![][OSS]](https://github.com/INotSleep/Detour) ![][FREE]
 * [electerm](https://electerm.github.io/electerm/) - 终端、SSH 和 SFTP 客户端。 [![][OSS]](https://github.com/electerm/electerm) ![][FREE]
 * [Escale](https://github.com/ATTILA-KRB/escale) - 原生 SSH 客户端，支持标签页、终端旁的 SFTP 浏览器、隧道、多主机执行和内置 X11 服务器。 [![][OSS]](https://github.com/ATTILA-KRB/escale) ![][FREE]
 * [Farol](https://github.com/snowztech/farol) - 基于 libghostty 构建的终端，显示每个编码 agent 正在工作、等待还是已完成。 [![][OSS]](https://github.com/snowztech/farol) ![][FREE]
