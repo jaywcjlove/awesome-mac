@@ -1296,6 +1296,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - Use seu iPhone como teclado sem fio, trackpad e entrada de voz para seu Mac ou PC com Windows pela rede Wi-Fi local. [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [Touch Emoji](https://github.com/lessmess-dev/touch-emoji) - Seletor de emojis para a Touch Bar do MacBook Pro. [![][OSS]](https://github.com/lessmess-dev/touch-emoji)
 * [Type2Phone](https://www.houdah.com/type2Phone/) - Use seu Mac como teclado para iPhone, iPad e Apple TV.
+* [TypePilot](https://github.com/Adonis0123/typepilot) - Alternador leve de método de entrada por aplicativo em Rust para macOS e Windows, com regras separadas para barra de endereço e páginas do Chrome sem extensão. [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - Método de entrada chinês com suporte a Pinyin e Zhuyin, com dicionários criados especificamente para isso. [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
 * [betterglobekey](https://github.com/Serpentiel/betterglobekey) - Faça a tecla Globe do macOS voltar a ser incrível! [![][OSS]](https://github.com/Serpentiel/betterglobekey) ![][FREE]
 * [InputSourcePro](https://inputsource.pro/) - Ferramenta para trocar automaticamente a fonte de entrada por app ou site. [![][OSS]](https://github.com/runjuu/InputSourcePro) ![][FREE]

@@ -1394,6 +1394,7 @@ Awesome Mac
 * [Rocket](http://matthewpalmer.net/rocket/) - 使用冒号快捷键可以更快捷地输入表情符号。![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - 把 iPhone 变成 Mac / Windows 电脑的无线键盘、触控板和语音输入，通过局域网 Wi-Fi 连接。 [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [Type2Phone](https://www.houdah.com/support/) - 把 Macbook 键盘变为 iPhone 的蓝牙键盘。 [![][APP]](https://apps.apple.com/cn/app/type2phone-bluetooth-keyboard/id472717129?platform=mac)
+* [TypePilot](https://github.com/Adonis0123/typepilot) - 使用 Rust 编写的轻量级跨平台输入法自动切换工具，支持按应用切换并免扩展区分 Chrome 地址栏与网页。 [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - 支持拼音与注音，配备简体中文和繁体中文专用词库的中文输入法。 [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
 * [字游 Zyo](https://github.com/owenuone/Zyo) - 边打字边翻译的拼音 / 双拼 / 五笔输入法，候选窗实时显示译文，可直接上屏外语，使用 Apple 离线翻译。 [![][OSS]](https://github.com/owenuone/Zyo) ![][FREE]
 * [WBIM](http://www.glamtime.com.cn/wbim) - 五笔输入法。[![][APP]](https://apps.apple.com/cn/app/wbim-%E5%86%99%E5%AD%97%E6%9D%BF/id929844708?platform=mac)
