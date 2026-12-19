@@ -2246,6 +2246,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### System Related Tools
 
 * [Adrafinil](https://kagerou.glass/adrafinil/) - Keep your Mac awake only while AI agents are still working, then let it sleep normally. [![][OSS]](https://github.com/kageroumado/adrafinil) ![][FREE]
+* [AdSkip](https://adskip.wherethingsbegin.com/) - Minimal Safari extension that skips YouTube ads by playing every video as an embed. [![][APP]](https://apps.apple.com/app/apple-store/id6782190165?pt=123501309&ct=awesome-mac&mt=8&platform=mac) ![][NAT]
 * [AlDente](https://apphousekitchen.com/) - Battery charge limiter for MacBooks. [![][OSS]](https://github.com/davidwernhart/AlDente)
 * [Aman Check](https://github.com/MidZai/aman_check) - Dated, honest condition report for a used Mac: locks, battery, SSD and guided hardware tests. [![][OSS]](https://github.com/MidZai/aman_check) ![][FREE] ![][NAT]
 * [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704?platform=mac) - Keep your Mac awake. ![][FREE] [![][APP]](https://apps.apple.com/us/app/amphetamine/id937984704?platform=mac)
