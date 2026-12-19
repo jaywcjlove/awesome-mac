@@ -1941,6 +1941,7 @@ Awesome Mac
 * [Plash](https://sindresorhus.com/plash) - 任意のWebサイトをデスクトップの壁紙に設定。 [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
 * [rem](https://github.com/jasonjmcghee/rem) - Macで表示したすべてをローカルに記録し、検索可能にするオープンソースのアプローチ。 [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]
 * [Rewind](https://www.rewind.ai/) - 画面と音声の履歴を記録して検索できるツール。
+* [RuleKeys](https://wskncode.github.io/rulekeys/) - Mac の任意のキーをホールド/タップのショートカット層に変換し、キーボードごとに別ルールを設定できます（1 ルール永久無料）。 ![][NAT]
 * [Screencap](https://screencaping.com) - Macの画面で見たものを検索したり、昨日何をしていたかエージェントに聞いたりできます。 [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
 * [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - Cmd-Qショートカットにグローバルな1秒の遅延を追加するOS Xアプリ。 [![][OSS] ![][FREE]](https://github.com/dteoh/SlowQuitApps)
 * [Speediness](https://sindresorhus.com/speediness) - インターネット速度を測定。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1596706466?platform=mac)
