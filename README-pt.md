@@ -2019,6 +2019,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dimly](https://feuerbacher.me/projects/dimly) - Controle o brilho de configurações mistas de monitores em um único app na barra de menus. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - App de código aberto na barra de menus para brilho, temperatura de cor e contraste por monitor, com predefinições, agendamentos e controle de monitores via DDC/CI. [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
 * [f.lux](https://justgetflux.com/) - Faz a cor da tela do seu computador se adaptar à hora do dia. ![][FREE]
+* [GlassReflex](https://glassreflex.app/) - Liquid Glass que responde a cliques, teclas e gestos, com um cursor de vidro que assume a forma do botão sob ele. ![][NAT]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - Ative ou desative um filtro de tela em escala de cinza pela barra de menus ou por um atalho. [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [Hyperduck](https://sindresorhus.com/hyperduck) - Receba links dos seus dispositivos iOS e visionOS. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [KeyCastr](https://github.com/keycastr/keycastr) - Visualizador de teclas pressionadas de código aberto.  [![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
