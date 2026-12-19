@@ -1155,6 +1155,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Muzzle](https://muzzleapp.com/) - A simple mac app to silence embarrassing notifications while screensharing.
 * [Presentify](https://presentify.compzets.com/) - A mac app to draw on your screen while on calls, highlight your cursor, and more. ![][APP]
 * [Rambox](https://rambox.pro/) - Messaging and emailing app that combines common web applications into one. [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
+* [Shyo](https://shyo.app/) - Screen-sharing privacy tool that shares a live copy of your screen without the private apps, notifications, desktop icons, or Dock you choose. ![][NAT]
 * [Signal Desktop](https://signal.org/download/) - Fast, simple, secure. Privacy that fits in your pocket. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/downloads/mac) - Awesome tool for team collaboration and communication. ![][FREE]
 * [Supermessage](https://github.com/tairabun/supermessage) - Keyboard-first client for Apple Messages with fast local search and an optional bring-your-own-model AI assistant. [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]
