@@ -1923,6 +1923,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tidywise](https://github.com/floorianmb/tidywise) - Local-first menu bar app that sorts loose Mac files into Markdown-indexed topic folders with Ollama, with full undo and a read-only MCP server for AI assistants. [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - Archive utility for extracting and compressing many common formats. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [WhimsyDesk](https://whimsydesk.art) - Real-feeling desktop objects (a fridge, a drawer, a post box, a vending machine) that hold your files and put them back where they were. [![][OSS]](https://github.com/Electrofist/WhimsyDesk) ![][FREE] ![][NAT]
+* [ZipWiz](https://batchrouter.github.io/ZipWiz/) - Open-source archive manager for browsing and extracting common archives or creating small, verified .zwz archives. [![][OSS]](https://github.com/BatchRouter/ZipWiz) ![][FREE]
 * [Marta](https://marta.sh) - File Manager for macOS written entirely in Swift ![][FREE]
 
 ### General Tools
