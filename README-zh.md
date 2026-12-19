@@ -2106,6 +2106,7 @@ Awesome Mac
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - 将屏幕边缘扩展为可用鼠标触发的快捷操作区。 [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
 * [mFix](https://github.com/Zingzy/mFix) - 开源窗口管理器，支持快捷键与拖拽贴靠、贴靠布局、带实时预览的 Cmd+Tab 窗口切换器，以及 Dock 窗口预览。 [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
 * [Moom](http://manytricks.com/moom/) - 用于移动、调整和保存窗口布局的工具。
+* [More Docks](https://moredocks.kitpear.com/zh-hans/?ref=awesome-mac) - 让 Mac 的每块显示器都有自己的 Dock，并支持分屏窗口切换。 ![][NAT]
 * [Nudge](https://nudge.run) - 键盘快捷键和拖拽手势窗口管理工具。[![][OSS]](https://github.com/mikusnuz/nudge) ![][FREE]
 * [Magnet](http://magnet.crowdcafe.com/) - 一个窗口管理器，可以保持工作空间的组织。 [![][APP]](https://apps.apple.com/cn/app/id441258766?platform=mac)
 * [Open Contexts](https://opencontexts.app/) - 开源窗口切换器，提供常驻应用栏和可保存的窗口分组。 [![][OSS]](https://github.com/zshnb/open-contexts) ![][FREE]
