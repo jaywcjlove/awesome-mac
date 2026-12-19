@@ -278,6 +278,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Quill](https://quill.hridya.tech) - Markdown editor where Claude Code, Codex or Cursor edits your draft in place, and you keep or revert each change. [![][OSS]](https://github.com/hridaya423/quill) ![][FREE] ![][NAT]
 * [Scratch](https://www.ericli.io/scratch) - Lightweight, offline-first markdown notes app with WYSIWYG editing and local AI agent support. [![][OSS]](https://github.com/erictli/scratch) ![][FREE]
 * [Splat](https://github.com/sventmueller/splat) - Native macOS Markdown editor in Rust where both the source and the live preview are editable. [![][OSS]](https://github.com/sventmueller/splat) ![][FREE] ![][NAT]
+* [Textend](https://textend.app/) - Text editor for the AI era with local Markdown files, AI discussion beside your draft, and in-place review of proposed revisions. [![][APP]](https://apps.apple.com/app/id6826006507?platform=mac)
 * [Textus](https://textus.md) - WYSIWYG Markdown editor with math, tables, Mermaid and an optional AI writing assistant that works with cloud or local models. [![][OSS]](https://github.com/CatVinci-Studio/Textus) ![][FREE]
 * [Typeset](https://typeset.md) - Native macOS Markdown reader that live-reloads as files change, with Finder Quick Look. [![][OSS]](https://github.com/deeflect/typeset) ![][FREE] ![][NAT]
 * [Typora](https://www.typora.io/) - Truly minimal Markdown editor featuring seamless live preview.
