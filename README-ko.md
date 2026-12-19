@@ -1743,6 +1743,7 @@ Awesome Mac
 * [Nudge](https://nudge.run) - 키보드 단축키와 드래그 제스처로 창을 관리하는 도구. [![][OSS]](https://github.com/mikusnuz/nudge) ![][FREE]
 * [Open Contexts](https://opencontexts.app/) - 상시 표시되는 앱 바와 저장 가능한 창 그룹을 제공하는 오픈 소스 창 전환 도구. [![][OSS]](https://github.com/zshnb/open-contexts) ![][FREE]
 * [ordino](https://ordino-app.github.io/ordino/) - 단축키 하나로 디스플레이의 모든 창을 정렬하는 메뉴 막대 앱으로, 창 개수와 화면 형태에 맞춰 레이아웃을 고릅니다. [![][OSS]](https://github.com/ordino-app/ordino) ![][FREE]
+* [Panely](https://purplelink.llc/panely/?utm_source=awesome-mac&utm_medium=social&utm_campaign=hub-panely-awesome-mac&utm_content=panely-awesome-mac-awesome-mac-261217) - 메뉴 바에서 단축키나 화면 가장자리로 드래그해 창을 2분의 1, 3분의 1, 4분의 1, 6분의 1로 맞추고 레이아웃을 저장하는 도구. ![][NAT]
 * [Plonk](https://github.com/ostapondo/plonk) - 스냅 영역, 단축키, 앱을 다시 실행해 각 창을 원래 디스플레이로 되돌리는 워크스페이스를 갖춘 메뉴 바 창 관리자. MCP를 통해 AI 에이전트도 조작할 수 있습니다. [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
 * [Rectangle](https://rectangleapp.com/) - 단축키 기반 창 위치 조절. [![][OSS]](https://github.com/rxhanson/Rectangle) ![][FREE]
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - 상황별로 묶은 앱 그룹을 단축키 하나로 전환하는 도구. [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)

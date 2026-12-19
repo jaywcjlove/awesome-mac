@@ -2107,6 +2107,7 @@ Awesome Mac
 * [Magnet](http://magnet.crowdcafe.com/) - 一个窗口管理器，可以保持工作空间的组织。 [![][APP]](https://apps.apple.com/cn/app/id441258766?platform=mac)
 * [Open Contexts](https://opencontexts.app/) - 开源窗口切换器，提供常驻应用栏和可保存的窗口分组。 [![][OSS]](https://github.com/zshnb/open-contexts) ![][FREE]
 * [ordino](https://ordino-app.github.io/ordino/) - 一键整理显示器上所有窗口的菜单栏应用，布局会根据窗口数量和屏幕形状自动调整。 [![][OSS]](https://github.com/ordino-app/ordino) ![][FREE]
+* [Panely](https://purplelink.llc/panely/?utm_source=awesome-mac&utm_medium=social&utm_campaign=hub-panely-awesome-mac&utm_content=panely-awesome-mac-awesome-mac-261217) - 在菜单栏中通过快捷键或拖动到屏幕边缘，把窗口贴靠为二分之一、三分之一、四分之一和六分之一，并可保存窗口布局。 ![][NAT]
 * [Plonk](https://github.com/ostapondo/plonk) - 菜单栏窗口管理器，支持分区吸附、快捷键，以及可重新启动应用并把每个窗口放回原显示器的工作区；AI 助手也能通过 MCP 来驱动它。 [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
 * [rcmd](https://lowtechguys.com/rcmd/) - 使用 <kbd>⌘ Right Command</kbd> 键根据名称切换应用程序。 [![][APP]](https://apps.apple.com/cn/app/rcmd-app-switcher/id1596283165?platform=mac)
 * [Rectangle-app](https://github.com/rxhanson/Rectangle) - 基于 Spectacle 的窗口管理应用程序，使用键盘快捷键在 macOS 上移动和调整窗口大小。 [![][OSS] ![][FREE]](https://github.com/rxhanson/Rectangle)
