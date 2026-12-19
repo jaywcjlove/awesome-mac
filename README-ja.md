@@ -2204,6 +2204,7 @@ Awesome Mac
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - ディスプレイごとに輝度、色温度、コントラストを調整でき、プリセット、スケジュール、DDC/CI によるモニター制御に対応したオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
 * [DockTwin](https://github.com/docktwin356/DockTwin) - 2台目のディスプレイに Dock をリアルタイムで複製するオープンソースアプリで、同じアプリ、拡大表示、ライト/ダークモード、タッチモニタに対応。 [![][OSS]](https://github.com/docktwin356/DockTwin) ![][FREE] ![][NAT]
 * [f.lux](https://justgetflux.com/) - コンピューターのディスプレイの色を時間帯に合わせて自動調整。 ![][FREE]
+* [GlassReflex](https://glassreflex.app/) - クリック、キー入力、ジェスチャーにリキッドグラスで応え、ガラスのカーソルが指したボタンの形に変わるアプリ。 ![][NAT]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - メニューバーやショートカットからグレースケール表示を切り替えるツール。 [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [Hyperduck](https://sindresorhus.com/hyperduck) - iOSおよびvisionOSデバイスからリンクを受信。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [KeyCastr](https://github.com/keycastr/keycastr) - オープンソースのキーストロークビジュアライザー。 [![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
