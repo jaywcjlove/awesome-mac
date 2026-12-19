@@ -905,6 +905,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Snapzy](https://snapzy.app/) - Free and open-source native macOS app for screenshots, screen recording, annotation, and video editing. [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
 * [Snip](https://snip.qq.com/) - Application for sharing captured images on QQ Mail. ![][FREE]
 * [Snipaste](https://www.snipaste.com) -  Simple but powerful snipping tool. ![][FREE]
+* [SnipMacaron](https://github.com/wangchaozhi/SnipMacaron) - Native C++ cross-platform screenshot, screen pinning, scrolling capture, MP4/GIF recorder, and offline PP-OCRv5 & translation tool. [![][OSS]](https://github.com/wangchaozhi/SnipMacaron) ![][FREE]
 * [Teampaper Snap](https://teampaper.me/) - Let your screenshots speak up. ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
 * [Tuji](https://tuji.app/) - Take a screenshot, annotate it, and beautify it. [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - Free native screenshot editor with annotations, custom frames and local OCR (unnotarized preview). [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
