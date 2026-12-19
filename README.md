@@ -1617,6 +1617,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tunnelbear](https://www.tunnelbear.com) - Simple VPN service for secure browsing and location switching. ![][FREE]
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - Free, open-source graphic user interface for OpenVPN on OS X. ![][FREE]
 * [unbraid](https://unbraid.app) - Per-app VPN client. Each app can use its own exit or skip the VPN, while Tailscale stays on. [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
+* [V2pn](https://v2pn.angleford.co/) - Open-source VPN client for your own server or a provider's subscription, built on v2rayN with the Xray, sing-box, and mihomo cores. [![][OSS]](https://github.com/Piwqust/V2pn) ![][FREE]
 * [Vafa](https://github.com/k33ssa/vafa) - Open-source VPN kill switch that freezes chosen apps and blocks their network until a VPN with an allowed exit country is up. [![][OSS]](https://github.com/k33ssa/vafa) ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - Menu bar app to route specific domains and services around your VPN. [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
 * [Waygate](https://github.com/blitzederich/waygate) - Turns a Mac into a LAN gateway that shares its VPN with other devices, with per-device routing and a kill switch. [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
