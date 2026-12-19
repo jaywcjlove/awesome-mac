@@ -1680,6 +1680,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Limpeza e desinstalação
 
 * [AppCleaner](https://freemacsoft.net/appcleaner/) - Desinstale apps por completo. ![][FREE]
+* [App Cleaner & Uninstaller](https://nektony.com/mac-app-cleaner) - Desinstalador e atualizador de apps para Mac que remove apps por completo, incluindo os arquivos residuais.
 * [App Uninstaller](https://github.com/kamjin3086/AppUninstaller) - Desinstalador leve de apps com suporte a arrastar e soltar. Feito com Swift e SwiftUI. [![][OSS]](https://github.com/kamjin3086/AppUninstaller) ![][FREE]
 * [App Vanish](https://appvanish.pages.dev) - Solte um app na lixeira para removê-lo junto com os arquivos que ele deixou para trás. Arquivos duvidosos começam desmarcados e tudo vai para a Lixeira. A edição da App Store encontra restos de apps que você já apagou. [![][OSS]](https://github.com/heysidhant/appvanish) ![][FREE] [![][APP]](https://apps.apple.com/app/app-vanish/id6831544178?platform=mac) ![][NAT]
 * [Boost](https://github.com/Kernel-Hunter/boost) - Libere memória sem fechar apps, congele apps e restaure-os exatamente como estavam, e encontre espaço em disco que pode ser recuperado com segurança. [![][OSS]](https://github.com/Kernel-Hunter/boost) ![][FREE]

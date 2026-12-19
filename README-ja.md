@@ -1827,6 +1827,7 @@ Awesome Mac
 ### クリーンアップとアンインストール
 
 * [AppCleaner](http://freemacsoft.net/appcleaner/) - アプリを徹底的にアンインストール。 ![][FREE]
+* [App Cleaner & Uninstaller](https://nektony.com/mac-app-cleaner) - アプリを残存ファイルも含めて完全に削除できる、Mac アプリのアンインストール兼アップデートツール。
 * [App Uninstaller](https://github.com/kamjin3086/AppUninstaller) - ドラッグ＆ドロップ対応の軽量なアプリ削除ツール。 [![][OSS]](https://github.com/kamjin3086/AppUninstaller) ![][FREE]
 * [App Vanish](https://appvanish.pages.dev) - アプリをゴミ箱にドロップすると、アプリと残されたファイルを削除できるツール。判断が必要なファイルは最初はチェックが外れており、すべてゴミ箱に移動される。App Store 版は削除済みアプリの残りファイルを見つける。 [![][OSS]](https://github.com/heysidhant/appvanish) ![][FREE] [![][APP]](https://apps.apple.com/app/app-vanish/id6831544178?platform=mac) ![][NAT]
 * [Boost](https://github.com/Kernel-Hunter/boost) - アプリを閉じずにメモリを解放し、アプリを一時停止してそのままの状態で再開でき、安全に削除できるディスク容量を見つけるツール。 [![][OSS]](https://github.com/Kernel-Hunter/boost) ![][FREE]

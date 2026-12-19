@@ -1958,6 +1958,7 @@ Awesome Mac
 ### 清理卸载
 
 * [AppCleaner](http://freemacsoft.net/appcleaner/) - 一个小应用程序，让你彻底卸载不需要的应用程序。![][FREE]
+* [App Cleaner & Uninstaller](https://nektony.com/mac-app-cleaner) - Mac 应用卸载与更新工具，可彻底删除应用及其残留文件。
 * [App Uninstaller](https://github.com/kamjin3086/AppUninstaller) - 轻量级应用卸载工具，支持拖放操作。使用 Swift 和 SwiftUI 构建。[![][OSS]](https://github.com/kamjin3086/AppUninstaller) ![][FREE]
 * [App Vanish](https://appvanish.pages.dev) - 把应用拖到垃圾桶图标上，即可删除应用及其残留文件。不确定的文件默认不勾选，所有内容都会移到废纸篓。App Store 版本可查找已删除应用留下的文件。 [![][OSS]](https://github.com/heysidhant/appvanish) ![][FREE] [![][APP]](https://apps.apple.com/app/app-vanish/id6831544178?platform=mac) ![][NAT]
 * [Boost](https://github.com/Kernel-Hunter/boost) - 无需关闭应用即可释放内存，可冻结应用并原样恢复，还能找出可以安全清理的磁盘空间。 [![][OSS]](https://github.com/Kernel-Hunter/boost) ![][FREE]
