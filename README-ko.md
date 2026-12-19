@@ -1639,6 +1639,7 @@ Awesome Mac
 
 ### 생산성
 
+* [11:11](https://1111.watch/) - 집중, 카운트다운, 이벤트, 지난 날짜 계산을 담은 Mac용 레트로 데스크 스톱워치. [![][APP]](https://apps.apple.com/us/app/focus-watches-1i1i/id6813711033?platform=mac)
 * [1440 Minutes Left Today](https://1440app.com/) - 메뉴 막대에서 오늘 남은 시간을 분 단위로 보여주는 도구. ![][FREE] [![][APP]](https://apps.apple.com/us/app/1440/id1483764819?platform=mac)
 * [Alfred](https://www.alfredapp.com/) - 검색, 실행, 자동화를 한곳에 모은 런처.
 * [Better Launchpad](https://github.com/rewhex/better-launchpad) - 빠른 검색을 지원하는 맞춤형 앱 런처.
