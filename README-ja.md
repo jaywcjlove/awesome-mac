@@ -1992,6 +1992,7 @@ Awesome Mac
 * [Brink](https://brinknotch.site) - 画面の端にノッチを表示し、ホバーするだけでNotionのページやタスクにアクセスできるツール。 [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - リンクごとに、どのブラウザ、ブラウザプロファイル、Zenのスペースで開くかを選べるオープンソースのリンクピッカー。 [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - クリックのたびにページがスクロールしてしまうMagic Mouseの挙動を止めるツール。 [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
+* [CATch](https://catchfocus.app/) - メニューバーの集中アプリ。作業から逸れると猫が気づき、戻るまで気を散らすものを覆い隠します。 ![][NAT]
 * [Cerebro](https://cerebroapp.com/) - 頭脳を持つオープンソースの生産性向上ツール。 [![][OSS]](https://github.com/cerebroapp/cerebro) ![][FREE]
 * [Choosy](https://www.choosyosx.com) - リンクをどこでどのように開くかのルールを管理するUI、URL API、ブラウザ拡張機能のセット。
 * [Clickless](https://github.com/smresponsibilities/clickless) - 画面上のターゲットグリッドと Vim 風の移動操作でマウスポインターをキーボードから操作するツール（macOS 対応は実験段階）。 [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
