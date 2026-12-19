@@ -1486,6 +1486,7 @@ Awesome Mac
 * [OpenWick](https://openwick.netlify.app) - 覆盖六大市场的股票、指数、加密货币和外汇看盘软件，内置 92 个指标、选股器、价格提醒和交易日志；无需账户，数据只保存在你的 Mac 上。 [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 面向零售商店和餐厅的离线优先开源 POS 与计费软件。 [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 原生菜单栏行情工具，支持美股、港股、A 股、加密货币、指数、ETF 和持仓盈亏。 [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
+* [Skyrocket](https://skyrocket-downloads.pages.dev/) - Mac 桌面股价小窗，查看价格和分时，到价提醒。 [![][OSS]](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases) ![][FREE]
 * [SubManager](https://submanager.app) - 带续费提醒的订阅管理工具。 [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)
 
 * [SubList](https://apps.apple.com/app/sublist-subscription-list/id6757860829?platform=mac) - 在一个地方跟踪订阅、续费和支出，提供提醒、分析和 iCloud 同步。
