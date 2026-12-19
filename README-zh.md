@@ -1002,6 +1002,7 @@ Awesome Mac
 * [Sondine](https://sondine.app) - 开源的听觉记忆应用，在本地转写所有应用的音频和麦克风并区分每位说话人，还提供听写和本地只读 MCP 服务器。 [![][OSS]](https://github.com/Synapsr/sondine) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - 开源的本地语音听写工具，在神经网络引擎上运行 NVIDIA Parakeet 模型，并在任意应用的光标处输入文字。 [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
 * [Transcripted](https://transcripted.app) - 免费开源的 Mac 菜单栏应用，可在本地完成会议记录和按住说话听写，并将笔记保存为普通 Markdown，还带有本地只读 MCP 服务器。 [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
+* [TypeAloud](https://typealoud.app) - 按住说话、松手出字的语音输入工具，用 Qwen3-ASR 在本地转写，中英混说也能准确识别。 [![][OSS]](https://github.com/hellotaotao/typealoud) ![][FREE]
 * [TypeWhisper](https://www.typewhisper.com) - 支持全局热键的本地 Whisper 语音转文字工具。 [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
 * [Wavo](https://github.com/vladkens/wavo-app) - 不拖慢 Mac 的语音听写工具：在神经网络引擎上运行，语音不上传云端，并把你说的话输入到你正在打字的任何地方。 [![][OSS]](https://github.com/vladkens/wavo-app) ![][FREE] ![][NAT]
 * [WhisPaste](https://whispaste.de/en/) - 适用于 macOS、Windows 和 Linux 的按键说话听写工具，使用 Whisper 或 Parakeet 在本地转写，并把文字粘贴到任意应用的光标处。 [![][OSS]](https://github.com/whispaste/whispaste) ![][FREE]
