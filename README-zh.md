@@ -1672,12 +1672,12 @@ Awesome Mac
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - 为 Finder 右键菜单增加更多常用操作。 [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
 * [Rize](https://rize.io/) - 用 AI 自动追踪时间并帮助改善专注习惯。
 * [Screencap](https://screencaping.com) - 查找在 Mac 屏幕上看过的内容，也可以问问你的智能体昨天做了什么。 [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
-* [Sidelight](https://github.com/second-light/sidelight) - 免费的侧载工具，可将 IPA 安装到你的 Apple 设备上，在 7 天到期前自动续签，并通过 GitHub 保持更新。 [![][OSS]](https://github.com/second-light/sidelight) ![][FREE]
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - 开源菜单栏工具，只反转外接鼠标的滚动方向，触控板保持自然滚动，并可为每个鼠标单独开关。 [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - 菜单栏应用，可在设定时间前锁定分心网站和应用，提前退出需要等待。 [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Seodisias](https://seodisias.com) - 用于扫描站点技术 SEO 问题的网站分析工具。 [![][FREE]](https://seodisias.com)
 * [Selectric](https://selectric.io/) - 在邮件、文档和聊天内容中进行本地搜索。
 * [SensibleSideButtons](http://sensible-side-buttons.archagon.net) - 让鼠标侧键在更多应用中支持前进后退。 [![][OSS]](https://github.com/archagon/sensible-side-buttons)
+* [Sidelight](https://github.com/second-light/sidelight) - 免费的侧载工具，可将 IPA 安装到你的 Apple 设备上，在 7 天到期前自动续签，并通过 GitHub 保持更新。 [![][OSS]](https://github.com/second-light/sidelight) ![][FREE]
 * [Strategr](https://khrykin.github.io/strategr/) - 用时间盒规划一天的时间管理工具。 [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - 自定义鼠标手势：按住触发键绘制轨迹后执行快捷键、打开应用、窗口操作、Shell 或 AppleScript。 [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
 * [SuperCorners](https://supercorners.vercel.app/) - 把屏幕热角变成自定义工作流触发器。 [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
