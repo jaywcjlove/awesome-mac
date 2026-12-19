@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:59:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:09:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Pilot</title>
+      <link>https://www.pilotformac.com</link>
+      <guid isPermaLink="false">00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318:Pilot</guid>
+      <pubDate>Sat, 19 Dec 2026 06:09:57 GMT</pubDate>
+      <category>Utilitários / Gerenciamento de Janelas</category>
+      <description>Category: Utilitários / Gerenciamento de Janelas
+App: Pilot
+Description: Gerenciador de janelas em mosaico e lançador com IA, de código aberto, em que você define atalhos da tecla Hyper clicando em uma tecla na imagem do teclado e muda o tema da barra superior, do Dock, do cursor e dos apps de uma só vez.
+Website: https://www.pilotformac.com
+Open Source: https://github.com/banozz0/pilot
+Commit: Add Pilot to Window Management (#6027)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318</description>
+      <content:encoded><![CDATA[Category: Utilitários / Gerenciamento de Janelas<br/>App: Pilot<br/>Description: Gerenciador de janelas em mosaico e lançador com IA, de código aberto, em que você define atalhos da tecla Hyper clicando em uma tecla na imagem do teclado e muda o tema da barra superior, do Dock, do cursor e dos apps de uma só vez.<br/>Website: https://www.pilotformac.com<br/>Open Source: https://github.com/banozz0/pilot<br/>Commit: Add Pilot to Window Management (#6027)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318]]></content:encoded>
+    </item>
     <item>
       <title>Cydeck</title>
       <link>https://github.com/oozoofrog/cydeck</link>
@@ -713,20 +728,6 @@ Open Source: https://github.com/pzzaworks/pzza-code
 Commit: Add PzzaCode to Terminal Apps (#5764)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef</description>
       <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: PzzaCode<br/>Description: Gerenciador de terminais em grade, de código aberto, que roda shells e CLIs de agentes de programação em painéis baseados em tmux, com tarefas em git worktrees, revisão de diffs e dispositivos remotos via SSH.<br/>Website: https://code.pzza.works<br/>Open Source: https://github.com/pzzaworks/pzza-code<br/>Commit: Add PzzaCode to Terminal Apps (#5764)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef]]></content:encoded>
-    </item>
-    <item>
-      <title>MSnip</title>
-      <link>https://msnip.online/?lang=en</link>
-      <guid isPermaLink="false">7aa30941927da15493749b943b7fbf03994c5c42:MSnip</guid>
-      <pubDate>Fri, 11 Dec 2026 03:18:31 GMT</pubDate>
-      <category>Design e Produto / Ferramentas de Captura de Tela</category>
-      <description>Category: Design e Produto / Ferramentas de Captura de Tela
-App: MSnip
-Description: Ferramenta nativa de barra de menus em Swift (~3 MB) para capturas de tela, fixação na mesa, captura com rolagem bidirecional, gravação em MP4/GIF, OCR offline e tradução no local ou por seleção.
-Website: https://msnip.online/?lang=en
-Commit: Add MSnip to Screenshot Tools (#5761)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42</description>
-      <content:encoded><![CDATA[Category: Design e Produto / Ferramentas de Captura de Tela<br/>App: MSnip<br/>Description: Ferramenta nativa de barra de menus em Swift (~3 MB) para capturas de tela, fixação na mesa, captura com rolagem bidirecional, gravação em MP4/GIF, OCR offline e tradução no local ou por seleção.<br/>Website: https://msnip.online/?lang=en<br/>Commit: Add MSnip to Screenshot Tools (#5761)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7aa30941927da15493749b943b7fbf03994c5c42]]></content:encoded>
     </item>
   </channel>
 </rss>
