@@ -1219,6 +1219,7 @@ Awesome Mac
 * [AudioAnchor](https://github.com/wata/AudioAnchor) - 選んだデバイス（AirPodsなど）にサウンド出力を固定し、macOSが切り替えても元に戻すメニューバーアプリ。 [![][OSS]](https://github.com/wata/AudioAnchor) ![][FREE] ![][NAT]
 * [AudioSync](https://github.com/yassersutojoyo/audiosync) - MacのオーディオをAirPlay、Google Cast、ローカルスピーカーで同時に同期再生。 [![][OSS]](https://github.com/yassersutojoyo/audiosync) ![][FREE]
 * [BeMyEars](https://www.bemyears.cn/) - オンデバイス文字起こしと多言語字幕に対応したライブ字幕ツール。 ![][FREE]
+* [BitMatch](https://bitmatchapp.github.io/) - カメラのメモリーカードの内容を複数のドライブにコピーし、標準設定では各コピーを SHA-256 で検証するツール。 [![][OSS]](https://github.com/BitmatchApp/Bitmatch) ![][FREE]
 * [BitSpring](https://bitspring.app/) - ネイティブ DSD、曲ごとのサンプルレート切り替え（最大 768 kHz）、AutoEQ ヘッドホン EQ に対応したオープンソースのビットパーフェクト音楽プレーヤー。 [![][OSS]](https://github.com/crash2bash/bitspring) ![][FREE]
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - 内部オーディオの録音/ルーティング用のフリーミアムオープンソース仮想出力/入力オーディオドライバー。 [![][OSS]](https://github.com/ExistentialAudio/BlackHole) [![][FREE]](https://github.com/ExistentialAudio/BlackHole)
 * [Camera Preview](https://sindresorhus.com/camera-preview) - Webカメラのプレビュー、写真撮影、鏡として使用。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1632827132?platform=mac)
