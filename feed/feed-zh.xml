@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:52:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:08:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>PinShell</title>
+      <link>https://pinshell.looplooptech.com/</link>
+      <guid isPermaLink="false">bc326a6f35f31cd32324af0ca681b63ff8ca91be:PinShell</guid>
+      <pubDate>Sat, 19 Dec 2026 13:08:05 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: PinShell
+Description: 开源、始终置顶的 HTML 桌面窗口，让 AI Agent 通过 MCP 或 CLI 展示内容、提问并接收页面事件。
+Website: https://pinshell.looplooptech.com/
+Open Source: https://github.com/niyongsheng/PinShell
+Commit: Add PinShell to AI Tools (#6015)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: PinShell<br/>Description: 开源、始终置顶的 HTML 桌面窗口，让 AI Agent 通过 MCP 或 CLI 展示内容、提问并接收页面事件。<br/>Website: https://pinshell.looplooptech.com/<br/>Open Source: https://github.com/niyongsheng/PinShell<br/>Commit: Add PinShell to AI Tools (#6015)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be]]></content:encoded>
+    </item>
     <item>
       <title>RexPhone</title>
       <link>https://github.com/lusor-ai/rexphone</link>
@@ -716,20 +731,6 @@ Open Source: https://github.com/antvis/Sive
 Commit: Add Sive Desktop to database tools (#5524)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 数据库<br/>App: Sive Desktop<br/>Description: AntV 开源的 AI 数据分析桌面工作台，支持多数据源接入、自然语言查询和图表可视化（适用于 Apple Silicon）。<br/>Website: https://sive.antv.vision/<br/>Open Source: https://github.com/antvis/Sive<br/>Commit: Add Sive Desktop to database tools (#5524)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3]]></content:encoded>
-    </item>
-    <item>
-      <title>ClangNotch</title>
-      <link>https://github.com/Clang-error/clangnotch</link>
-      <guid isPermaLink="false">a42b759647b80ac3f33352ec343c7bf1e5929779:ClangNotch</guid>
-      <pubDate>Mon, 14 Dec 2026 14:26:04 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: ClangNotch
-Description: 开源刘海监控工具，支持查看 Claude Code、Codex 和 Gemini 的会话状态与用量限额，在刘海内直接审批权限、回答提问、执行 PreToolUse 安全检查，并支持 iPhone 联动审批。
-Open Source: https://github.com/Clang-error/clangnotch
-Commit: Add ClangNotch to Menu Bar Tools (#5859)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a42b759647b80ac3f33352ec343c7bf1e5929779</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: ClangNotch<br/>Description: 开源刘海监控工具，支持查看 Claude Code、Codex 和 Gemini 的会话状态与用量限额，在刘海内直接审批权限、回答提问、执行 PreToolUse 安全检查，并支持 iPhone 联动审批。<br/>Open Source: https://github.com/Clang-error/clangnotch<br/>Commit: Add ClangNotch to Menu Bar Tools (#5859)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a42b759647b80ac3f33352ec343c7bf1e5929779]]></content:encoded>
     </item>
   </channel>
 </rss>
