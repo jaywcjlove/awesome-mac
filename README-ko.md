@@ -1246,6 +1246,7 @@ Awesome Mac
 * [Translatium](https://translatium.app) - 100개 이상의 언어로 텍스트와 이미지를 번역하는 앱. [![][OSS]](https://github.com/webcatalog/translatium-desktop) [![][APP]](https://apps.apple.com/us/app/translatium-translator/id6541750489?platform=mac)
 * [ScreenTranslate](https://screentranslate.filient.ai/) - 화면 영역 캡처 또는 텍스트 선택으로 즉시 번역하는 온디바이스 번역 도구. [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
 * [Seven](https://github.com/crismakes/Seven) - 스크린샷에서 원문 위치에 번역을 표시하고 주석과 온디바이스 OCR을 지원하는 메뉴 막대 도구. [![][OSS]](https://github.com/crismakes/Seven) ![][FREE]
+* [SimulSub](https://chc108.github.io/SimulSub-app/) - 시스템 오디오를 실시간으로 번역해 화면에 자막으로 표시하는 실시간 자막 도구. [![][OSS]](https://github.com/chc108/SimulSub-app) ![][FREE]
 * [SwaprTrans](https://linrol.github.io/swapr-trans/) - 스페이스바로 선택 텍스트를 번역하고 Enter로 그 자리에서 바로 덮어쓰기 번역하는 초경량(<2MB) 네이티브 메뉴바 도구. Apple 온디바이스 모델 지원. [![][OSS]](https://github.com/linrol/swapr-trans) ![][FREE]
 
 ## 교육
