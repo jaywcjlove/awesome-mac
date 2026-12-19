@@ -1492,6 +1492,7 @@ Awesome Mac
 
 *（またはMac OS内蔵の辞書を使用することもできます）*
 
+* [Chatmender](https://chatmender.com) - Mac 上で動く AI モデルで、ドイツ語、フランス語、イタリア語、スペイン語をきれいな英語に変換し、英語とドイツ語をその場で校正するメニューバーアプリ。 [![][APP]](https://apps.apple.com/app/id6832999886?platform=mac)
 * [DeepL](https://www.deepl.com/en/app/) - 最高品質の翻訳 ![][FREE]
 * [Dranslate](https://itchworks.net/en/dranslate) - 選択したテキストの翻訳をすぐ横の小さなウィンドウに表示するメニューバー翻訳ツールで、Apple翻訳を使い、Geminiも選択可能。 [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - 端末上の Apple Intelligence で、選択したテキストをその場で翻訳または書き直し。フォーマルかカジュアルな口調を選べます。 [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]

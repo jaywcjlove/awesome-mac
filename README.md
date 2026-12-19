@@ -1506,6 +1506,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 *(Or you could just use the Mac OS built-in dictionary)*
 
+* [Chatmender](https://chatmender.com) - Menu bar app that turns German, French, Italian or Spanish into clean English and proofreads English and German in place, with an AI model that runs on your Mac. [![][APP]](https://apps.apple.com/app/id6832999886?platform=mac)
 * [DeepL](https://www.deepl.com/en/app/) - Best quality translations ![][FREE]
 * [Dranslate](https://itchworks.net/en/dranslate) - Menu bar translator that shows the translation of selected text in a small window right next to it, using Apple Translation or, optionally, Gemini. [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - Translate or rewrite selected text in place with on-device Apple Intelligence, in a formal or informal tone. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]

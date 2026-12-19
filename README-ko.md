@@ -1231,6 +1231,7 @@ Awesome Mac
 
 ## 번역 도구
 
+* [Chatmender](https://chatmender.com) - Mac에서 실행되는 AI 모델로 독일어, 프랑스어, 이탈리아어, 스페인어를 깔끔한 영어로 바꾸고 영어와 독일어를 그 자리에서 교정하는 메뉴 막대 앱. [![][APP]](https://apps.apple.com/app/id6832999886?platform=mac)
 * [DeepL](https://www.deepl.com/) - 최고의 품질을 자랑하는 기계 번역 서비스. ![][FREE]
 * [Dranslate](https://itchworks.net/dranslate) - 선택한 글의 번역을 바로 옆 작은 창에 보여 주는 메뉴 바 번역 도구로, Apple 번역을 쓰고 Gemini는 선택해서 사용. [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - 기기 내 Apple Intelligence로 선택한 텍스트를 그 자리에서 번역하거나 다시 쓰며, 격식체 또는 비격식체 어조를 고를 수 있습니다. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
