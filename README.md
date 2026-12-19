@@ -2004,6 +2004,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Productivity
 
+* [11:11](https://1111.watch/) - Retro desk stopwatch for Mac with Focus, Countdown, Event and Since. [![][APP]](https://apps.apple.com/us/app/focus-watches-1i1i/id6813711033?platform=mac)
 * [1440 Minutes Left Today](https://1440app.com/) - Show how many minutes are left in the day from your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/us/app/1440/id1483764819?platform=mac)
 * [ActivityWatch](https://activitywatch.net/) - Cross-platform, extensible, and privacy-focused time-tracker. [![][OSS]](https://github.com/ActivityWatch/activitywatch) ![][FREE]
 * [Alfred](https://www.alfredapp.com/) - Launcher and automation tool with hotkeys, snippets, and search. [![][AL]](https://github.com/learn-anything/alfred-workflows#readme)
