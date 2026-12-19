@@ -867,6 +867,7 @@ Awesome Mac
 * [remio](https://www.remio.ai/?utm_source=github_list) - 基于个人知识库回答问题的本地优先 AI 聊天客户端。
   [![][FREE]](https://www.remio.ai/?utm_source=github_list)
 * [Tally](https://tally-site.vercel.app) - 开源菜单栏应用，显示 Claude Code、Codex、Cursor、Grok 和 OpenCode 的用量限额、重置时间、消耗速度与花费，还能生成 Wrapped 风格的 AI 编程回顾。 [![][OSS]](https://github.com/PratikRai0101/tally) ![][FREE] ![][NAT]
+* [Tellfold](https://tellfold.zoel.io/) - AI 焦点小组应用，让模拟的人对公告、调价或计划草稿讨论几轮，再写出每条结论都引用相关帖子的报告，使用你已有的 Claude Code、Codex、Gemini CLI、Ollama 等 AI 工具运行。 ![][FREE] ![][NAT]
 * [Tendbar](https://github.com/DabuSoft-pl/tendbar) - 原生菜单栏应用，显示哪些 Claude Code 会话已完成、正在等你或已出错，一键跳回对应的终端标签页，并跟踪每个账号的用量限额。 [![][OSS]](https://github.com/DabuSoft-pl/tendbar) ![][FREE] ![][NAT]
 * [ThinkWatch Lite](https://thinkwat.ch/lite/) - 供 Claude Code、Codex 等 AI 编程客户端使用的本地网关，切换上游无需改客户端配置，记录每个请求的费用，并在请求发出前替换其中的 API 密钥。 [![][OSS]](https://github.com/ThinkWatchProject/ThinkWatch-Lite) ![][FREE]
 * [Tivano](https://tivano.app/) - 原生 macOS 工作台，把 Claude Code、Codex 等编程智能体命令行工具组织成主智能体加子智能体的团队来协作。 [![][OSS]](https://github.com/elijah7x/tivano) ![][FREE] ![][NAT]
