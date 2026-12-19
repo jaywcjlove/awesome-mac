@@ -718,6 +718,7 @@ Awesome Mac
 * [Graphis](https://github.com/Campfire7/graphis) - 开源的本地 AI 图像生成应用，基于 MOSS-Image 模型，在 Apple 芯片上根据文字描述生成图像。 [![][OSS]](https://github.com/Campfire7/graphis) ![][FREE]
 * [Refbin](https://github.com/unreadcode/refbin) - 开源设计素材库，原地整理图片、视频、字体等参考资料，支持图中文字识别和按颜色搜索。 [![][OSS]](https://github.com/unreadcode/refbin) ![][FREE] ![][NAT]
 * [Resize Master](http://www.boltnev.com/resizemaster/) - 更快速和容易批量调整图像和加水印。 [![][APP]](https://apps.apple.com/app/resize-master/id1025306797?platform=mac) ![][FREE]
+* [Riffle](https://github.com/khlq29/riffle) - 开源全屏照片查看器：打开一张照片后，轻扫、滚动或按方向键即可浏览整个文件夹。 [![][OSS]](https://github.com/khlq29/riffle) ![][FREE] ![][NAT]
 * [RightFont](http://rightfontapp.com/) - 字体管理工具。
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - 开源的本地 AI 图像生成与指令式图像编辑应用，基于 Swift 和 Metal 为 Apple 芯片打造。 [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - 开源的视频角色替换工具，使用 Seedance 2.5 或 Wan 2.2 Animate，并在 Apple 芯片上完成本地预处理。 [![][OSS]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![][FREE]
