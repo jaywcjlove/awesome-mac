@@ -1552,6 +1552,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Cryptomator](https://cryptomator.org/) -  Multi-platform transparent client-side encryption of your files in the cloud. [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - Open-source file encryption tool. [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [Vaultron](https://vaultronsoft.app/) - Offline AES-256-GCM encrypted photo, video, and PDF vault with a separate passcode, RAM-only viewer, and open-source offline backup decryptors. [![][APP]](https://apps.apple.com/app/id6832061157?platform=mac) ![][NAT]
 
 ## Security Tools
 

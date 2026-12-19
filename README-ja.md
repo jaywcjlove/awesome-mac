@@ -1537,6 +1537,7 @@ Awesome Mac
 
 * [Cryptomator](https://cryptomator.org/) - クラウド上のファイルのマルチプラットフォーム透過型クライアントサイド暗号化。 [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - オープンソースのファイル暗号化ツール。 [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [Vaultron](https://vaultronsoft.app/ja) - 独立パスコード、RAM専用ビューア、オープンソースのオフライン復元ツールを備えたローカルAES-256-GCM暗号化写真・動画・PDF保管庫。 [![][APP]](https://apps.apple.com/app/id6832061157?platform=mac) ![][NAT]
 
 ## セキュリティツール
 

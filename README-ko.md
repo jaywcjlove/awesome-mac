@@ -1271,6 +1271,7 @@ Awesome Mac
 ## 암호화
 
 * [Cryptomator](https://cryptomator.org/) - 클라우드 파일의 투명한 클라이언트 측 암호화. [![][OSS]](https://github.com/cryptomator/cryptomator) ![][FREE]
+* [Vaultron](https://vaultronsoft.app/ko) - 독립 패스코드, RAM 전용 뷰어, 오픈소스 오프라인 복구 도구를 지원하는 로컬 AES-256-GCM 암호화 사진·동영상·PDF 금고. [![][APP]](https://apps.apple.com/app/id6832061157?platform=mac) ![][NAT]
 
 ## 보안 도구
 
