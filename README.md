@@ -519,6 +519,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [iHosts](https://en.toolinbox.net/iHosts/) - The only `/etc/hosts` editor on Mac App Store. ![][FREE] [![][APP]](https://apps.apple.com/app/id1102004240?platform=mac)
 * [Itsyconnect](https://github.com/nickustinov/itsyconnect-macos) - App Store Connect client for metadata, TestFlight, reviews, analytics, and localization. [![][OSS]](https://github.com/nickustinov/itsyconnect-macos)
 * [SaneHosts](https://sanehosts.com) - Hosts-based ad and tracker blocker. [![][OSS]](https://github.com/sane-apps/SaneHosts)
+* [Shipyard Connect for ASC](https://apps.apple.com/us/app/shipyard-connect-for-asc/id6820384178) - Native client for managing App Store Connect releases, TestFlight builds, metadata, and reviews. ![][FREE] [![][APP]](https://apps.apple.com/us/app/shipyard-connect-for-asc/id6820384178) ![][NAT]
 * [ILLA Cloud](https://github.com/illacloud/illa-builder) - Low-code internal tool builder. [![][OSS]](https://github.com/illacloud/illa-builder)
 * [ImHex](https://imhex.werwolv.net/) - Hex Editor for reverse engineers and programmers. [![][OSS]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [Integrity](https://peacockmedia.software/mac/integrity/free.html) - Free website link checker for Mac. ![][FREE]
