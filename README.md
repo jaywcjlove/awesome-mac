@@ -2106,6 +2106,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Velja](https://sindresorhus.com/velja) - Browser picker that lets you open links in a specific browser or a desktop app.  [![][APP]](https://apps.apple.com/app/id1607635845?platform=mac)
 * [Volant](https://usevolant.com) - Private, open-source launcher for apps, files, calculations, notes, clipboard history and coding agents. [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - Open-source Touch Bar replacement with animated Ukrainian embroidery, weather forecast, and system controls. [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]
+* [Windsify](https://windsify.com/) - Menu bar app for people switching from Windows to Mac that brings Windows keyboard shortcuts to the Mac, such as Ctrl+C/V copy and paste, Alt+Tab, Alt+F4 and Home/End, with Win+Arrow window snapping in the paid Pro edition; the Free edition is open source. [![][OSS]](https://github.com/Fuzzy-and-Fluffy/windsify-free) ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - Open-source cross-platform launcher with fast local search and plugin extensibility. [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](https://xscopeapp.com/) - Toolset for measuring, inspecting, and testing on-screen layouts and graphics.
 * [Z](https://github.com/rupa/z) - Jump to frequently used directories by typing part of the path.
