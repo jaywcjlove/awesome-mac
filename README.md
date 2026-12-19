@@ -575,6 +575,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Download: [Download](https://www.lightpillar.com/mosaic-download.html)
 * **Screen Divider** - Draw a grid, merge cells into zones and drag windows in to snap them. $12 once.
   * Website: [screendivider.harveycreative.co](https://screendivider.harveycreative.co)
+* **Split** - Pairs two Mac windows side by side or top and bottom with one shared divider that resizes both together. $4.99 once.
+  * Website: [splitformac.com](https://splitformac.com/)
 * **Terminal Tags** - Puts a colored, named tag on any window you pick, so identical terminal windows are easy to tell apart. $19.99 once.
   * Website: [bravely.dev/terminaltags](https://bravely.dev/terminaltags)
   * Download: [Download](https://bravely.dev/downloads/TerminalTags.dmg)
