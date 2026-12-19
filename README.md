@@ -1466,6 +1466,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Brave](https://brave.com/) - Web browser with an emphasis on privacy and speed. [![][OSS]](https://github.com/brave/brave-browser/) ![][FREE]
 * [Brk](https://github.com/cyang2020/brk) - Native Swift and AppKit rebuild of Arc on Chromium, with a Raycast-style command bar and AI that runs on your own Claude Code or Codex plan and local models. [![][OSS]](https://github.com/cyang2020/brk) ![][FREE]
+* [Cam](https://github.com/cam-browser/cam-browser) - Native Swift browser with real Liquid Glass that takes the page's colour, a free on-device AI helper, and a 3.8 MB app size. [![][OSS]](https://github.com/cam-browser/cam-browser) ![][FREE] ![][NAT]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Open-source Arc-style browser on Chromium (Electron) with spaces, pinned tabs, folders, a command bar and Arc import. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]
 * [ChatGPT Atlas](https://chatgpt.com/atlas/) - Browser with ChatGPT built in. ![][FREE]
 * [Chrome](https://www.google.com/chrome/) - Chrome, developed by Google ![][FREE]
