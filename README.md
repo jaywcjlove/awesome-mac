@@ -816,6 +816,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Figma](https://www.figma.com/) - The collaborative interface design tool, for vector graphics and UI prototyping. ![][FREE]
 * [FontForge](https://fontforge.github.io/) - Free, open-source font editor. [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - The GNU Image Manipulation Program. [![][OSS]](https://www.gimp.org/source/#gimp-source-code)
+* [imagic](https://imagic.ink) - Local AI photo culling, burst grouping, and RAW photo editor for macOS (Apple Silicon and Intel). One-time purchase with a 500-export free trial.
 * [inklet](https://tenonedesign.com/inklet.php) - Turn your Mac trackpad into drawing board.
 * [Inkscape](https://inkscape.org/en/) - Professional vector graphics editor. [![][OSS]](https://launchpad.net/inkscape)
 * [ItsPaint](https://itspaintmac.com/) - Native paint and screenshot markup: step badges, pixelate, Instant Alpha. No account or telemetry. [![][OSS]](https://github.com/joshlin2201/itspaint) ![][FREE]
