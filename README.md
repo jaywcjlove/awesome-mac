@@ -1920,7 +1920,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tidywise](https://github.com/floorianmb/tidywise) - Local-first menu bar app that sorts loose Mac files into Markdown-indexed topic folders with Ollama, with full undo and a read-only MCP server for AI assistants. [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - Archive utility for extracting and compressing many common formats. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [WhimsyDesk](https://whimsydesk.art) - Real-feeling desktop objects (a fridge, a drawer, a post box, a vending machine) that hold your files and put them back where they were. [![][OSS]](https://github.com/Electrofist/WhimsyDesk) ![][FREE] ![][NAT]
-* [ZipGaga](https://www.catgaga.com/zipgaga/zipgaga.html) - Archive and file toolkit that works from Finder's right-click menu, browsing and extracting 50 formats including RAR, 7z and VM disk images.
+* [ZipGaga](https://www.catgaga.com/zipgaga/zipgaga.html) - Archive and file toolkit for Finder's right-click menu: browse and extract 50 formats including RAR, 7z and VM disk images, plus everyday file tools like new file, cut and paste, and open in Terminal, in a fully customizable menu. ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/apple-store/id6777594168?pt=128992310&ct=github&mt=12)
 * [Marta](https://marta.sh) - File Manager for macOS written entirely in Swift ![][FREE]
 
 ### General Tools
