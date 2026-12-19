@@ -1738,6 +1738,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - Changes the color and shape of the macOS menu bar with live screen-matched colors, gradients, a music visualizer and per-app profiles.
 * [DynamicHorizon](https://dynamichorizon.app) - Adds media controls, notifications, and system indicators to the notch area.
 * [Repose](https://github.com/fikrikarim/repose) - Menu bar break timer that dims your screen and pauses during calls. [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
+* [Far Fruit](https://farfruit.net/) - Native Swift Apple TV remote for the menu bar with full Mac keyboard typing, password paste, app launcher, Shortcuts App Intents, live Sleep/Wake sync, and Direct IP/Tailscale/VLAN support. [![][APP]](https://apps.apple.com/app/id6804118125?platform=mac) ![][NAT]
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - Christmas lights under the menu bar and on the Dock, with snow that settles on your windows. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Fishing Funds](https://ff.1zilc.top) - Display real-time trends of Chinese funds in the menubar. [![][OSS]](https://github.com/1zilc/fishing-funds) ![][FREE]
 * [Frostline](https://yorben.me/frostline/) - Snow piles up on top of your windows, and a little red snowplow comes by to push it off. Also for Windows. [![][OSS]](https://github.com/Yvsleyen00941/Frostline) ![][FREE]
