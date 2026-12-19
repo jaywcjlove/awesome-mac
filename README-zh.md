@@ -1680,6 +1680,7 @@ Awesome Mac
 * [SensibleSideButtons](http://sensible-side-buttons.archagon.net) - 让鼠标侧键在更多应用中支持前进后退。 [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [Strategr](https://khrykin.github.io/strategr/) - 用时间盒规划一天的时间管理工具。 [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - 自定义鼠标手势：按住触发键绘制轨迹后执行快捷键、打开应用、窗口操作、Shell 或 AppleScript。 [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
+* [Summonly](https://purplelink.llc/summonly/?utm_source=awesome-mac&utm_medium=social&utm_campaign=hub-summonly-awesome-mac&utm_content=summonly-awesome-mac-awesome-mac-261217) - 按 Option-Space 呼出的菜单栏启动器，基于本地索引搜索文件、文件夹和应用，并带有计算器和剪贴板历史。 ![][NAT]
 * [SuperCorners](https://supercorners.vercel.app/) - 把屏幕热角变成自定义工作流触发器。 [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
 * [scrcpy](https://github.com/Genymobile/scrcpy) - 可镜像通过 USB 或 TCP/IP 连接的 Android 设备（视频和音频），并允许使用电脑的键盘和鼠标控制设备。无需 root 权限，适用于 Linux、Windows 和 macOS 系统。[![][OSS]](https://github.com/Genymobile/scrcpy) ![][FREE]
 * [Sideloadly](https://sideloadly.io/) - 将你喜欢的游戏和应用程序侧载到 iOS 设备、Apple Silicon Mac 或 Apple TV 的全新最佳方式！ ![][FREE]
