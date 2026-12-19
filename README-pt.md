@@ -2163,6 +2163,7 @@ Se você encontrar sites que oferecem software pirateado ou cracks, por favor, p
 * [Homebrew](https://brew.sh/) - O gerenciador de pacotes que faltava para macOS. ![][FREE] [![][OSS]](https://github.com/Homebrew/brew/)
 * [MacPorts](https://www.macports.org/) - Gerenciador de pacotes para instalar e manter software de código aberto. ![][FREE] [![][OSS]](https://github.com/macports/)
 * [MacUpdate Desktop](https://www.macupdate.com/) - Simplifica a busca, a compra e a instalação de apps para o seu Mac.
+* [Rustyard](https://rustyard.store) - Loja de apps e gerenciador de pacotes de código aberto para apps escritos em Rust, que mostra quais programas conhecidos cada app substitui. ![][FREE] [![][OSS]](https://github.com/rustyardorg/rustyard) ![][NAT]
 
 ## Sites para Download de Apps para Mac
 
