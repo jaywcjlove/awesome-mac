@@ -1043,6 +1043,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Doan](https://doan.design) - Open-source app and CLI where coding agents like Claude Code and Codex draw design drafts as HTML canvases in your repo, and you point at frames and elements to talk with the agent about them. [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
 * [EdgeDock](https://github.com/z5396120-maker/edgedock) - Mac app that docks a rail at the screen edge showing every Claude Code, Codex and Antigravity session's progress, lets you approve their permission requests from it, and shows each vendor's quota. [![][FREE]](https://github.com/z5396120-maker/edgedock)
 * [Enconvo](https://www.enconvo.com/) - AI agent that understands your screen and completes tasks across apps.
+* [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation on macOS. [![][OSS]](https://github.com/tudor-22/Ergo)
+
 * [Even](https://even.dev) - Desktop workspace that runs Claude Code, Codex, opencode and Grok in real terminal panes, each in its own git worktree, with a built-in browser agents drive over MCP. ![][FREE]
 * [Fazm](https://fazm.ai) - Open-source voice-controlled AI agent for apps, files, and workflows. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
 * [Flock](https://github.com/Divagation/flock) - Terminal multiplexer for running multiple Claude Code and shell sessions in one workspace. [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
