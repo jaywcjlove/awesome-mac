@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:02:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:30:56 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>BTC Migration Kit</title>
+      <link>https://btcmigrationkit.com</link>
+      <guid isPermaLink="false">8e983ab097956b08ebb84b53323f8964f10051fb:BTC Migration Kit</guid>
+      <pubDate>Sat, 19 Dec 2026 05:30:56 GMT</pubDate>
+      <category>보안 도구</category>
+      <description>Category: 보안 도구
+App: BTC Migration Kit
+Description: 공개키가 이미 체인에 드러난 비트코인 출력(BIP 362)을 찾아, 지금 쓰는 서명 장치로 옮길 수 있도록 서명되지 않은 PSBT를 만드는 오픈 소스 도구.
+Website: https://btcmigrationkit.com
+Open Source: https://github.com/btcmigrationkit/btc-migration-kit
+Commit: Add BTC Migration Kit to Security Tools in all four READMEs (#6031)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e983ab097956b08ebb84b53323f8964f10051fb</description>
+      <content:encoded><![CDATA[Category: 보안 도구<br/>App: BTC Migration Kit<br/>Description: 공개키가 이미 체인에 드러난 비트코인 출력(BIP 362)을 찾아, 지금 쓰는 서명 장치로 옮길 수 있도록 서명되지 않은 PSBT를 만드는 오픈 소스 도구.<br/>Website: https://btcmigrationkit.com<br/>Open Source: https://github.com/btcmigrationkit/btc-migration-kit<br/>Commit: Add BTC Migration Kit to Security Tools in all four READMEs (#6031)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e983ab097956b08ebb84b53323f8964f10051fb]]></content:encoded>
+    </item>
     <item>
       <title>JTWingman</title>
       <link>https://github.com/JingtianWu/jtwingman</link>
@@ -716,20 +731,6 @@ Website: https://nightbar.app
 Commit: Add Nightbar to Menu Bar Tools (#5843)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc0f898339c4071962c47ec248a21e16eb2e155c</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Nightbar<br/>Description: 어떤 배경화면에서도 메뉴 막대를 검은 바탕에 흰색 아이콘으로 표시해 노치가 자연스럽게 섞이도록 합니다.<br/>Website: https://nightbar.app<br/>Commit: Add Nightbar to Menu Bar Tools (#5843)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc0f898339c4071962c47ec248a21e16eb2e155c]]></content:encoded>
-    </item>
-    <item>
-      <title>Cockpit</title>
-      <link>https://yorben.me/cockpit/</link>
-      <guid isPermaLink="false">2825c2508774f7f8d85daf350fff4c46502057b6:Cockpit</guid>
-      <pubDate>Mon, 14 Dec 2026 08:22:46 GMT</pubDate>
-      <category>유틸리티 / 생산성</category>
-      <description>Category: 유틸리티 / 생산성
-App: Cockpit
-Description: 하루 전체를 하나의 창에: 24시간 다이얼에 캘린더와 Notion 작업을 모으고, 메일과 메시지는 답장이 필요한 것만 남기며, 재생 중인 음악도 보여 줍니다. Windows 버전도 있습니다.
-Website: https://yorben.me/cockpit/
-Commit: Add Cockpit to Productivity (#5782)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2825c2508774f7f8d85daf350fff4c46502057b6</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: Cockpit<br/>Description: 하루 전체를 하나의 창에: 24시간 다이얼에 캘린더와 Notion 작업을 모으고, 메일과 메시지는 답장이 필요한 것만 남기며, 재생 중인 음악도 보여 줍니다. Windows 버전도 있습니다.<br/>Website: https://yorben.me/cockpit/<br/>Commit: Add Cockpit to Productivity (#5782)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2825c2508774f7f8d85daf350fff4c46502057b6]]></content:encoded>
     </item>
   </channel>
 </rss>
