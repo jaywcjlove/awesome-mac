@@ -459,6 +459,7 @@ Awesome Mac
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 既存のCLIサブスクリプションのまま、Claude Code、Codex、Geminiが1つのルームで相互レビューとgit管理のMarkdown共有メモリを行える、ローカルファーストのオープンソースワークスペース。 [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 複数のAIコーディングエージェントをそれぞれ独立したgitワークツリーで並列実行できるオープンソースIDE。 [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Sikemux](https://sikemux.com) - 各チャットの横にターミナル、Git、エディタ、ブラウザタブを備えた、コーディングエージェント（Claude Code、Codex、OpenCode、Pi）のためのオープンソースのネイティブワークスペース。 [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
+* [Superagent](https://superagent.computer/) - コーディングエージェント（Claude Code、Codex、Antigravity）のためのオープンソースのデスクトップアプリ。1つのConductorチャットが複数のエージェントをそれぞれ独立したgitブランチで動かし、実際のブラウザ、iOSシミュレーター、iPhoneアプリも備える。 [![][OSS]](https://github.com/pungme/superagent-desktop) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - コーディングエージェント（Claude Code、Codex、OpenCode、Cursor）のためのオープンソースのデスクトップアプリ。複数のエージェントが1つのスレッドを共有でき、スレッドごとに独立したgitワークツリーを使える。 [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
 * [Trae](https://www.trae.ai/) - コーディングとソフトウェア開発のためのAI IDE。
 * [Traycer](https://traycer.ai) - 22のコーディングエージェントとモデルプロバイダーを1つの共有プランから並列実行するオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/traycerai/traycer) ![][FREE]

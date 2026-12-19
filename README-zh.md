@@ -270,6 +270,7 @@ Awesome Mac
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 开源、本地优先的多编程代理工作区（Claude Code、Codex、Gemini），沿用本机已有 CLI 订阅，支持跨模型互审、git 追踪的共享 Markdown 记忆与按代理增量读取。 [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 开源 IDE，支持并行运行多个 AI 编程代理，每个代理在独立的 git worktree 中。 [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Sikemux](https://sikemux.com) - 开源的原生编程代理工作区（Claude Code、Codex、OpenCode、Pi），每个对话旁都有终端、Git、编辑器和浏览器标签页。 [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
+* [Superagent](https://superagent.computer/) - 开源的编程代理桌面应用（Claude Code、Codex、Antigravity），由一个 Conductor 对话指挥一组代理并行工作，每个代理在独立的 git 分支上，内置真实浏览器、iOS 模拟器和 iPhone 应用。 [![][OSS]](https://github.com/pungme/superagent-desktop) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - 开源的编程代理桌面应用（Claude Code、Codex、OpenCode、Cursor），多个代理可以共享同一个线程，每个线程都有独立的 git worktree。 [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
 * [Traycer](https://traycer.ai) - 开源桌面应用，可从同一份共享计划并行运行 22 个编程代理和模型提供商。 [![][OSS]](https://github.com/traycerai/traycer) ![][FREE]
 * [Trek](https://trekdesktop.com) - 开源原生应用，在同一个收件箱中运行编程代理（Claude Code、Codex、OpenCode、Cursor、Copilot）以及 API 和本地模型，可查看或撤销每一轮的改动。 [![][OSS]](https://github.com/dokyit/Trek) ![][FREE] ![][NAT]
