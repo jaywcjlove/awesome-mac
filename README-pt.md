@@ -1089,6 +1089,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Polymail](https://polymail.io/) - Cliente de e-mail simples, bonito e poderoso. ![][FREE]
 * [Postbox](https://www.postbox-inc.com) - Cliente de e-mail poderoso, simples e bonito, é preciso pagar por uma licença.
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - Cliente de e-mail IMAP de código aberto com busca local de texto completo instantânea e uma linha de comando para scripts e agentes de IA. [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
+* [Roost](https://roostmail.app) - App de e-mail para várias caixas de entrada (Gmail, Outlook, iCloud, Zoho, qualquer IMAP) numa só janela guiada pelo teclado, com o e-mail guardado no seu Mac.
 * [Spark](https://sparkmailapp.com/) - Cliente de e-mail rápido. Para Mac OS e iOS.![][FREE]
 * [Spool](https://joedesigns.com/spool) - Cliente de e-mail guiado pelo teclado, escrito em Rust sobre o gpui, o framework de interface do Zed. [![][OSS]](https://github.com/wes/spool) ![][FREE]
 * [ThunderBird](https://www.mozilla.org/en-US/thunderbird/) - Software que facilita o e-mail. ![][FREE]
