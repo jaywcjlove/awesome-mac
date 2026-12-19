@@ -1357,6 +1357,7 @@ Awesome Mac
 * [FOLX](http://mac.eltima.com/download-manager.html) - 本物のMacスタイルのインターフェースを持つMac OS X用の無料ダウンロードマネージャー。 ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - 強力で使いやすく、完全に無料のダウンロードアクセラレータおよびマネージャー。 ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - HTTP(S)、マグネットリンク、`.torrent` ファイルに対応するオープンソースのダウンロードマネージャー。 [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
+* [Hydra Torrent](https://hydratorrent.org/mac.html) - VPN キルスイッチ、Plex と Jellyfin への自動整理、qBittorrent からの移行に対応したオープンソースの BitTorrent クライアント。署名・公証済みで、メニューバーに常駐します。 [![][OSS]](https://github.com/DelCtrlAlt33/hydra-torrent) ![][FREE]
 * [JDownloader](http://jdownloader.org/) - リンク、ファイル、ホスティングサービス向けのオープンソースダウンロードマネージャー。 ![][FREE] ![][OSS]
 * [MacGet](https://macget.suryansh.work/) - 各ホストの接続上限を学習し、中断したダウンロードを再開し、ブラウザのダウンロードを取り込み、動画と BitTorrent にも対応するネイティブのオープンソースダウンロードマネージャー。 [![][OSS]](https://github.com/Suryansh-Codes2209/Macget) ![][FREE] ![][NAT]
 * [Motrix](https://motrix.app/) - HTTP、FTP、BT、マグネットリンクなどに対応したダウンロードマネージャー。 [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
