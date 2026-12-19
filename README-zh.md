@@ -2249,6 +2249,7 @@ Awesome Mac
 * [MacUpdate Desktop](https://www.macupdate.com/) - 管理/更新/下载 App，跟踪优惠信息。
 * [MacPorts](https://www.macports.org/) - 用于安装和管理开源软件的软件包管理器。 ![][FREE] [![][OSS]](https://github.com/macports/)
 * [OpenNavo](https://opennavo.com) - 一键安装和更新 App、安装前先扫描恶意软件的开源 Homebrew 图形客户端。 [![][OSS]](https://github.com/opennavo/OpenNavo) ![][FREE]
+* [Rustyard](https://rustyard.store) - 开源的 Rust 应用商店和软件包管理器，标明每个应用可以替代哪些知名软件。 [![][OSS]](https://github.com/rustyardorg/rustyard) ![][FREE] ![][NAT]
 * 数码荔枝：[https://lizhi.shop/](https://lizhi.shop/)
 * 少数派商店：[https://sspai.com/mall](https://sspai.com/mall)
 
