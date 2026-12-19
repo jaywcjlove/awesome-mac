@@ -684,6 +684,7 @@ Awesome Mac
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 仮想マシンなしでLinux GUIアプリを動かせるWaylandコンポジター。 [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Appleのcontainerランタイム向けネイティブSwiftUIワークスペースで、リアルタイムのリソース監視と統合ターミナルに対応。 [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]
 * [GhostVM](https://github.com/groundwater/GhostVM) - 隔離されたmacOS仮想マシンワークスペースを作成・管理するための仮想化ツール。 ![][FREE]
+* [Glasshouse](https://glasshouse.run/en/?lang=ja) - Windows VMをインストールせず、Apple Silicon Mac上でアプリごとの独立キャビネットによりWindowsデスクトップユーティリティや.NETアプリを実行するネイティブアプリ。 ![][NAT]
 * [Hangar](https://hangar.bot) - AI コーディングエージェントを macOS、Linux、Windows の仮想マシンで動かすツールで、許可リスト方式のネットワーク制限とスナップショットに対応。 [![][OSS]](https://github.com/baseguard/hangar) ![][FREE] ![][NAT]
 * [Inquiline](https://github.com/inquiline-app/inquiline) - Apple Silicon で本物の Android 15 を動かし、各 Android アプリを独立した Mac アプリにするツールで、どのアプリの上でも使える Gemini、デスクトップの Android ウィジェット、アプリごとの広告ブロックに対応。 [![][OSS]](https://github.com/inquiline-app/inquiline) ![][FREE] ![][NAT]
 * [Mac Android Subsystem](https://harkhowalia-1.github.io/MacSubsystemForAndroid/) - Apple Silicon で Android アプリを実行し、各アプリを専用の Mac ウインドウと Dock アイコンで表示。 [![][OSS]](https://github.com/harkhowalia-1/MacSubsystemForAndroid) ![][FREE]
