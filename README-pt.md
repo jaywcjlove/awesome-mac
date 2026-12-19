@@ -1857,6 +1857,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Keyboard Maestro](https://www.keyboardmaestro.com) - Automatize tarefas repetitivas com gatilhos e macros.
 * [Keyly](https://keyly-docs.com) - Toque duas vezes no Caps Lock para ver todos os atalhos de teclado do app ativo, lidos direto da barra de menus. [![][OSS]](https://github.com/hoaiphongdev/keyly) ![][FREE] ![][NAT]
 * [Keytty](https://keytty.com) - App para manter as mãos no teclado. Mova, clique, role, arraste e muito mais com poucos toques.
+* [Keyway](https://usekeyway.com/) - Rotula cada botão da janela de um app do Mac para você clicar digitando o rótulo.
 * [Launchy](https://apple.co/3PLI2AH) - Um lançador e alternador de apps que usa um menu radial.
 * [Lazy](https://www.lazy-app.com/) - Comandos pelo teclado para gerenciar o seu ambiente diretamente do seu Mac.
 * [Linear Mouse](https://linearmouse.app/) - Controle total do mouse. Altere a velocidade, a direção da rolagem, o tipo de ponteiro e muito mais. [![][OSS]](https://github.com/linearmouse/linearmouse)
