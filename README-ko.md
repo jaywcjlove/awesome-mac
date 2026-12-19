@@ -803,6 +803,7 @@ Awesome Mac
 * [Featherview](https://featherview.mynetx.net) - 폴더 속 이미지를 키보드로 빠르게 넘겨 볼 수 있고 일괄 변환도 지원하는 오픈소스 이미지 뷰어. [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
 * [Fotohaus](https://github.com/aelnagish/Fotohaus) - 기존 폴더를 그대로 사용하며 기기 내 얼굴 인식, 검색, 비파괴 편집을 지원하는 오픈소스 사진 관리자. [![][OSS]](https://github.com/aelnagish/Fotohaus) ![][FREE]
 * [Flipic](https://github.com/xmasdong/flipic) - 사진 선별(컬링)용 뷰어: 방향키로 폴더 넘겨 보기, 100% 포커스 확인, Lightroom에서 읽히는 XMP 평점, 온디바이스 정리 모드. [![][OSS]](https://github.com/xmasdong/flipic) ![][FREE]
+* [Gemlib](https://gemlib.app) - 이미지, 비디오, 오디오, 폰트, 3D 모델, 노트, 프롬프트, 코드를 로컬에서 정리하고 MCP 서버를 내장한 에셋·지식 라이브러리.
 * [Graphis](https://github.com/Campfire7/graphis) - MOSS-Image 모델을 사용해 Apple 실리콘에서 텍스트로 이미지를 로컬 생성하는 오픈 소스 앱. [![][OSS]](https://github.com/Campfire7/graphis) ![][FREE]
 * [HEIC Converter](https://sindresorhus.com/heic-converter) - HEIC 이미지를 JPEG나 PNG로 변환. ![][FREE]
 * [ImageOptim](https://imageoptim.com/mac) - 이미지 압축 및 EXIF 정보 제거. [![][OSS]](https://github.com/ImageOptim/ImageOptim) ![][FREE]
