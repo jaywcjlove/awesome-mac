@@ -1980,6 +1980,7 @@ Awesome Mac
 * [Harbofly](https://harbofly.app/) - 菜单栏工具，自动扫描并释放开发构建产物和缓存（DerivedData、node_modules、SPM/Homebrew 缓存）占用的磁盘空间，零遥测。 [![][OSS]](https://github.com/carloshpdoc/Harbofly) ![][FREE]
 * [Headroom](https://headroom-app.org) - 快速的磁盘空间分析器，提供树状图和重复文件查找，并在删除前将缓存和开发者文件夹标记为“安全”、“谨慎”或“切勿删除”。 [![][OSS]](https://github.com/Ryware/Headroom) ![][FREE]
 * [Kipimo](https://www.piedol.top/kipimo/) - 开源的菜单栏系统监视器，附带清理缓存、连同残留文件卸载应用、查看磁盘占用和检查启动项等工具，所有删除的内容都会移到废纸篓。 [![][OSS]](https://github.com/piedol/kipimo) ![][FREE] ![][NAT]
+* [Luster](https://atelier-astra.github.io/luster/) - 免费开源的原生 SwiftUI Mac 清理与维护工具，集成多核 APFS 矩形树图空间分析、Docker/Podman 与本地大模型清理、应用彻底卸载及实时活动端口监控，默认移入废纸篓可撤销且零遥测。 [![][OSS]](https://github.com/atelier-astra/luster) ![][FREE] ![][NAT]
 * [Mac Cache Cleaner](https://github.com/kaunteya/MacCacheCleaner) - 缓存清理工具 [![][OSS]](https://github.com/kaunteya/MacCacheCleaner) ![][FREE]
 * [MAC-LIMPO](https://alexkads.github.io/MAC-LIMPO/) - 面向开发者的菜单栏清理工具，清理 Xcode、Docker、模拟器、node_modules 等缓存，并用 2D/3D 矩形树图展示磁盘占用。 [![][OSS]](https://github.com/alexkads/MAC-LIMPO) ![][FREE]
 * [MacClean](https://github.com/jinglings/MacClean) - 免费本地 Mac 清理工具，可先查看微信媒体、系统数据与 Xcode/AI 缓存再清理。 [![][OSS]](https://github.com/jinglings/MacClean) ![][FREE]
