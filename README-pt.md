@@ -1828,6 +1828,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Brink](https://brinknotch.site) - Um recorte na borda da tela que mantém suas páginas e tarefas do Notion a um passar do cursor. [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - Seletor de links de código aberto que pergunta qual navegador, perfil do navegador ou espaço do Zen deve abrir cada link. [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - Impede que o Magic Mouse role a página toda vez que você clicar. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
+* [CATch](https://catchfocus.app/) - App de foco na barra de menus em que um gato percebe quando você se distrai da tarefa e cobre a distração até você voltar. ![][NAT]
 * [Cerebro](https://cerebroapp.com/) - Potencializador de produtividade de código aberto com um cérebro. [![][OSS]](https://github.com/cerebroapp/cerebro) ![][FREE]
 * [Choosy](https://www.choosyosx.com) - Interface, API de URL e conjunto de extensão para navegador para gerenciar regras de onde e como abrir links.
 * [Clickless](https://github.com/smresponsibilities/clickless) - Controle do ponteiro pelo teclado com grades de alvos na tela e movimento no estilo Vim (suporte experimental ao macOS). [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
