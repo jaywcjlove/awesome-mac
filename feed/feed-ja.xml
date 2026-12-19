@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:59:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:02:36 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>JTWingman</title>
+      <link>https://github.com/JingtianWu/jtwingman</link>
+      <guid isPermaLink="false">e1b95193dff4ad9d1bafe5bcaba26561bca677d9:JTWingman</guid>
+      <pubDate>Sat, 19 Dec 2026 05:02:36 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: JTWingman
+Description: 音声で Mac アプリを操作し、リアルタイムの図解やバックグラウンド作業を行う AI エージェント。
+Open Source: https://github.com/JingtianWu/jtwingman
+Commit: Add JTWingman to AI Tools (#6029)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1b95193dff4ad9d1bafe5bcaba26561bca677d9</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: JTWingman<br/>Description: 音声で Mac アプリを操作し、リアルタイムの図解やバックグラウンド作業を行う AI エージェント。<br/>Open Source: https://github.com/JingtianWu/jtwingman<br/>Commit: Add JTWingman to AI Tools (#6029)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1b95193dff4ad9d1bafe5bcaba26561bca677d9]]></content:encoded>
+    </item>
     <item>
       <title>Cydeck</title>
       <link>https://github.com/oozoofrog/cydeck</link>
@@ -716,20 +730,6 @@ Website: https://yorben.me/cockpit/
 Commit: Add Cockpit to Productivity (#5782)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2825c2508774f7f8d85daf350fff4c46502057b6</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Cockpit<br/>Description: 1日を1つのウィンドウに。24時間のダイヤルにカレンダーとNotionのタスクをまとめ、メールやメッセージは返信が必要なものだけに絞り込み、再生中の音楽も表示。Windows版もあり。<br/>Website: https://yorben.me/cockpit/<br/>Commit: Add Cockpit to Productivity (#5782)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2825c2508774f7f8d85daf350fff4c46502057b6]]></content:encoded>
-    </item>
-    <item>
-      <title>Project Purge</title>
-      <link>https://github.com/Davin-X/project-purge</link>
-      <guid isPermaLink="false">329a928c22783021137e8e4bb4da2cb90aa82ec8:Project Purge</guid>
-      <pubDate>Mon, 14 Dec 2026 08:21:08 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: Project Purge
-Description: ビルドフォルダ、パッケージキャッシュ、Xcodeのデータを検出し、選択した項目をゴミ箱に移動するオープンソースのアプリとCLI。
-Open Source: https://github.com/Davin-X/project-purge
-Commit: Add Project Purge to Developer Utilities (#5842)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/329a928c22783021137e8e4bb4da2cb90aa82ec8</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: Project Purge<br/>Description: ビルドフォルダ、パッケージキャッシュ、Xcodeのデータを検出し、選択した項目をゴミ箱に移動するオープンソースのアプリとCLI。<br/>Open Source: https://github.com/Davin-X/project-purge<br/>Commit: Add Project Purge to Developer Utilities (#5842)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/329a928c22783021137e8e4bb4da2cb90aa82ec8]]></content:encoded>
     </item>
   </channel>
 </rss>
