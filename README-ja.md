@@ -1724,6 +1724,7 @@ Awesome Mac
 * [GravityNotch](https://adrielakak.github.io/GravityNotch/) - ノッチを、macOS Tahoe対応のシステムHUD・同期歌詞付きロック画面プレーヤー・クリップボード履歴・Claude Codeエージェントのリアルタイム追跡を備えたDynamic Island風ハブに変える。 [![][OSS]](https://github.com/adrielakak/GravityNotch) ![][FREE] ![][NAT]
 * [Gzyms](https://gzyms.dev) - 開発者向けのステータスバー。通知を1件ずつバナーで表示し、キー操作で開く、閉じる、スヌーズができる。 [![][OSS]](https://github.com/zalewskigrzegorz/gzyms) ![][FREE] ![][NAT]
 * [Folder Peek](https://sindresorhus.com/folder-peek) - メニューバーからドキュメント、ファイル、フォルダ、アプリに素早くアクセス。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1615988943?platform=mac)
+* [Have You Rested?](https://have-you-rested.rolia.ee/) - 20-20-20 ルールに沿って目の休憩を促すメニューバータイマーで、Pro では画面に視線を戻すとカウントダウンを一時停止できます。 [![][APP]](https://apps.apple.com/app/id6821516475) ![][NAT]
 * [HeyMate](https://getheymate.vercel.app) - 画面について音声で答え、承認した計画に沿って Claude Code、Codex、OpenCode のエージェントを動かす、MacBook のノッチに常駐する AI アシスタントで、メディア、ファイルシェルフ、カレンダーも備えます。 [![][OSS]](https://github.com/UmarSiddiqui/heymate) ![][FREE] ![][NAT]
 * [Hidden](https://github.com/dwarvesf/hidden) - メニューバーアイコンの非表示を支援する超軽量macOSユーティリティ。 [![][OSS]](https://github.com/dwarvesf/hidden) ![][FREE]
 * [HideNotch](https://hidenotch.app) - メニューバーを黒く塗って MacBook のノッチを目立たなくし、画面の角を丸くすることもできます。 [![][OSS]](https://github.com/niklasravnsborg/HideNotch) ![][FREE] ![][NAT]
