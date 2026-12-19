@@ -1539,6 +1539,7 @@ Awesome Mac
 * [Sectr](https://sectr.one/) - 클릭해 들어갈 수 있는 선버스트 지도, 주간 증가량 추적, 삭제 전에 검토하는 개발·AI 잔여 파일 정리 기능을 갖춘 소스 공개 디스크 공간 분석기. [![][OSS]](https://github.com/OlixIgnacious/sectr) ![][FREE] ![][NAT]
 * [ShinyMac](https://github.com/pballada/shinyMac) - 한 번의 검사로 끝나는 Smart Care, 남은 파일까지 찾는 앱 제거, Xcode 정리, Space Lens 디스크 맵, 숨은 설정을 갖춘 오픈소스 SwiftUI Mac 클리너. [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - 디스크를 확대해 들어갈 수 있는 중첩 트리맵으로 그려 주는 디스크 사용량 분석기로, 스캔하는 동안 실시간으로 채워집니다. [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
+* [SpaceWiz](https://batchrouter.github.io/SpaceWiz/) - 폴더를 트리맵으로 보여 주고, 큰 폴더와 사용자가 검토할 정리 후보를 찾아 주는 오픈 소스 디스크 공간 분석기. [![][OSS]](https://github.com/BatchRouter/SpaceWiz) ![][FREE]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 무료 오픈소스 디스크 사용량 분석기. 선버스트와 트리맵으로 디스크와 클라우드 스토리지를 시각화. [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
 * [Sseuksak](https://itchworks.net/sseuksak) - 정해 둔 시간에 캐시·로그·개발 도구 찌꺼기·오래된 큰 파일·중복 파일·앱 잔여 파일을 찾아 모두 휴지통으로 옮기는 메뉴 바 정리 도구. [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - 앱을 관련 파일과 함께 제거하고, 이미 삭제한 앱의 남은 파일을 찾고, 개발자 캐시를 정리하며, 디스크 사용량을 보여 주고 손상된 설정을 초기화하는, 모든 항목을 휴지통으로 옮기는 오픈 소스 정리 도구. [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
