@@ -435,6 +435,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Coincide](https://coincide.dev) - Open-source native workspace for coding agents (Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity), where one thread can switch agents mid-conversation. [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
 * [CresoEdit](https://github.com/cresohq/cresoedit) - Native GPU-rendered code editor built in Rust with integrated Git, terminal, and coding-agent chat. [![][OSS]](https://github.com/cresohq/cresoedit) ![][FREE] ![][NAT]
 * [Deco IDE](https://www.decoide.org) - The best IDE for building React Native apps. [![][OSS]](https://github.com/decosoftware/deco-ide) ![][FREE]
+* [Dockazor](https://www.dockazor.com/) - Mac app for a few coding agents at once. Each task gets its own git worktree, and you can see when two of them changed the same lines.
 * [Eclipse](https://www.eclipse.org) - Popular open-source IDE for Java with plugin support for many languages. ![][OSS] ![][FREE]
 * [Espresso](https://espressoapp.com/) - The web editor for Mac is back. For people who make delightful, innovative and fast websites.
 * [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) - Open-source Rust IDE with a built-in SQL client, whose operations are MCP tools for the AI agent you bring. [![][OSS]](https://github.com/DamienDrash/ferris-idea) ![][FREE]
