@@ -892,6 +892,7 @@ Awesome Mac
 * [Photon](https://www.piedol.top/photon/) - macOSとWindowsに対応した、ネットワーク通信を行わないオープンソースのスクリーンショット・注釈・画面録画ツール。 [![][OSS]](https://github.com/piedol/photon) ![][FREE] ![][NAT]
 * [Pinstill](https://pinstill.echovic.com/en/) - 選択範囲をその場で注釈し、コピー、保存、デスクトップへの貼り付けまでできるオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/echoVic/Pinstill) ![][FREE]
 * [Scap](https://wangchujiang.com/scap/) - ぼかし、モザイク、透かしに対応したスクリーンショット注釈・キャンバスツール。 [![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
+* [Screen Index](https://screenindex.app/) - スクリーンショット内の文字を検索できるライブラリ。フォルダ、タグ、注釈、墨消しに対応。 [![][APP]](https://apps.apple.com/app/id6799523016?platform=mac) ![][NAT]
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - スクロールキャプチャ、OCR、注釈、ピン留め、MP4 または GIF の画面録画に対応し、ネットワーク通信のコードを持たないオープンソースのメニューバー型スクリーンショットツール。 [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
 * [Shottr](https://shottr.cc/) - スクロールキャプチャ、OCR、マークアップ機能を備えたスクリーンキャプチャアプリケーション。
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 風のスクリーンショットツール。⌘C でクリップボードへ直接コピー、キャプチャ後の自動タスク、前回の範囲の再キャプチャ、スクロールキャプチャに対応。 [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
