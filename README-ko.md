@@ -1259,6 +1259,7 @@ Awesome Mac
 ## 금융
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - 윈도우 HTS처럼 국내·미국 주식을 보는 조회 전용 도구. 10단계 호가, 4차트 배치, 관심종목, 작업공간 저장을 지원하며 실시간 시세는 본인 키움 REST API 키로 받음. ![][FREE]
+* [incake](https://incake.app/en) - Apple Silicon Mac에서 여러 통화의 계좌별 거래 내역을 대조하고 월별 재무제표를 작성할 수 있는 개인용 복식부기 앱. [![][OSS]](https://github.com/leslieeeth/incake) ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 6개 시장의 주식, 지수, 암호화폐, 외환을 위한 차트 앱. 92개 지표, 스크리너, 알림, 매매 일지를 제공하며 계정이 필요 없고 데이터는 Mac에만 저장됨. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 소매점과 레스토랑을 위한 오프라인 우선 오픈 소스 POS 및 청구 소프트웨어. [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 미국·홍콩·중국 주식, 암호화폐, 지수, ETF 및 포트폴리오 손익을 보여주는 네이티브 메뉴 막대 시세 도구. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
