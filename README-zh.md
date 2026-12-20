@@ -1745,6 +1745,7 @@ Awesome Mac
 * [Clipstack](https://chiranjeebhub.github.io/clipstack-site/) - 原生剪贴板历史工具，支持搜索、按类型筛选、置顶和可选的 iCloud 同步。 [![][OSS]](https://github.com/chiranjeebhub/ClipStack) ![][FREE] ![][NAT]
 * [ClipTools](https://macmost.com/cliptools) - 方便快速复制、粘贴和整理文本的剪贴板工具集。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/cliptools/id1619348240?platform=mac)
 * [Kurenai](https://lorder19.github.io/kurenai/) - 可搜索的剪贴板历史、常用短语列表，以及按 ⌘V 依次粘贴已复制内容的粘贴队列。不保存密码，历史记录加密存储。 [![][OSS]](https://github.com/Lorder19/kurenai) ![][FREE] ![][NAT]
+* [LowerDeck](https://lowerdeck.app) - 以卡片形式从屏幕底部滑出的可视化剪贴板历史，可搜索复制截图中的文字，支持预览和 Pinboards。 ![][NAT]
 * [Maccy](https://github.com/p0deje/Maccy) - 轻量级 macOS 剪贴板管理器。 [![][OSS]](https://github.com/p0deje/Maccy)
 * [Mask This](https://github.com/tseylerd/MaskThis) - 在剪贴板中自动遮蔽敏感信息的菜单栏工具。 [![][OSS]](https://github.com/tseylerd/MaskThis) ![][FREE]
 * [Nimclip](https://hukdoesn.github.io/Nimclip/) - 本地优先的剪贴板历史管理工具，支持搜索、标签和图片记录。 [![][OSS]](https://github.com/hukdoesn/Nimclip) ![][FREE] ![][NAT]
