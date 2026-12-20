@@ -237,6 +237,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AFFiNE** - Open-source knowledge base for documents, whiteboards, and databases.
   * Website: [affine.pro](https://affine.pro)
   * Download: [Download](https://affine.pro/download)
+* **ReMynd** - Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
+  * Website: [remyndai.com](https://remyndai.com)
 * **Screen Break** - Gentle macOS menu bar break reminder with guided full-screen rests, idle reset, and busy auto-defer.
   * Website: [screen-break-mac.netlify.app](https://screen-break-mac.netlify.app/)
 * **Cerebro** - One-input productivity booster.
