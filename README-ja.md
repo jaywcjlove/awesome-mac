@@ -808,6 +808,7 @@ Awesome Mac
 * [Amadine](https://amadine.com) - グラフィックデザイナー向けの直感的なインターフェースを備えたベクタードローイングアプリ。
 * [Art Text 3](https://www.belightsoft.com/art-text/) - レタリング、タイポグラフィ、テキストエフェクト用のグラフィックデザインソフトウェア。
 * [Blender](https://www.blender.org/) - 無料でオープンな3D制作ソフトウェア。 [![][OSS] ![][FREE]](https://developer.blender.org/)
+* [Cape](https://cape.so/) - HTML と CSS で作られた UI を、画面上で直接、またはコーディングエージェントと一緒に編集できるデザインツール。
 * [Colorpicker](https://colorpicker.fr/) - ピッキング機能付きの完全なオープンソースカラー操作ツール! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - オープンソースの写真ワークフローアプリケーションおよびRAW現像ソフト。 [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - 画像の背景をオフラインで一括削除できるツール。
