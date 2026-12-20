@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:09:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:38 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>UsageOS</title>
+      <link>https://usageos.app/</link>
+      <guid isPermaLink="false">15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b:UsageOS</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:38 GMT</pubDate>
+      <category>Utilitários / Produtividade</category>
+      <description>Category: Utilitários / Produtividade
+App: UsageOS
+Description: Rastreador de tempo de código aberto que mostra para onde vai seu tempo por app, site e projeto, com todos os dados guardados no seu Mac.
+Website: https://usageos.app/
+Open Source: https://github.com/f-gozie/usage-os
+Commit: Add UsageOS to Productivity (#6042)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
+      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: UsageOS<br/>Description: Rastreador de tempo de código aberto que mostra para onde vai seu tempo por app, site e projeto, com todos os dados guardados no seu Mac.<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
+    </item>
     <item>
       <title>Pilot</title>
       <link>https://www.pilotformac.com</link>
@@ -713,21 +728,6 @@ Open Source: https://github.com/EveningStudy/verre
 Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Verre<br/>Description: Cliente leve (~14 MB) de código aberto em Rust para executar Claude Code, Codex e mais de 20 CLIs de agentes de programação em uma janela sem injeção de prompts, com logs JSON brutos e aprovações remotas via Tailscale.<br/>Open Source: https://github.com/EveningStudy/verre<br/>Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf]]></content:encoded>
-    </item>
-    <item>
-      <title>PzzaCode</title>
-      <link>https://code.pzza.works</link>
-      <guid isPermaLink="false">552ee864f2dbff870924aa03e2e77b3ed5320cef:PzzaCode</guid>
-      <pubDate>Fri, 11 Dec 2026 05:23:18 GMT</pubDate>
-      <category>Aplicativos de Terminal</category>
-      <description>Category: Aplicativos de Terminal
-App: PzzaCode
-Description: Gerenciador de terminais em grade, de código aberto, que roda shells e CLIs de agentes de programação em painéis baseados em tmux, com tarefas em git worktrees, revisão de diffs e dispositivos remotos via SSH.
-Website: https://code.pzza.works
-Open Source: https://github.com/pzzaworks/pzza-code
-Commit: Add PzzaCode to Terminal Apps (#5764)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef</description>
-      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: PzzaCode<br/>Description: Gerenciador de terminais em grade, de código aberto, que roda shells e CLIs de agentes de programação em painéis baseados em tmux, com tarefas em git worktrees, revisão de diffs e dispositivos remotos via SSH.<br/>Website: https://code.pzza.works<br/>Open Source: https://github.com/pzzaworks/pzza-code<br/>Commit: Add PzzaCode to Terminal Apps (#5764)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/552ee864f2dbff870924aa03e2e77b3ed5320cef]]></content:encoded>
     </item>
   </channel>
 </rss>
