@@ -241,6 +241,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Kantor](https://kantor.paparanai.id) - Suíte de escritório nativa (Sheets, Docs, Slides) que abre e salva arquivos do Excel, Word e PowerPoint. [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - Crie apresentações impressionantes. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
+* [LeanDoc](https://abooodbah.github.io/leandoc/) - Visualizador de código aberto e somente leitura que mostra documentos do Word (.docx) em páginas, sem executar macros nem carregar nada que o documento referencie (a versão para macOS é uma prévia). [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]
 * [LibreOffice](https://www.libreoffice.org) - Software de escritório gratuito e de código aberto, usado e testado diariamente por uma grande comunidade. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/en-us/mac/microsoft-office-for-mac) - Inconfundivelmente Office, projetado para Mac. [![][APP]](https://www.apple.com/search/office?page=1&sel=accessories&f=software#!&f=software&fh=4649)
 * [Numbers](https://apps.apple.com/app/numbers/id361304891?platform=mac) - Crie planilhas impressionantes. ![][FREE] [![][APP]](https://apps.apple.com/app/numbers/id361304891?platform=mac)
