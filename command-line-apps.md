@@ -170,6 +170,7 @@ A curated list of useful command line apps
 * [Clipport](https://github.com/arihantsethia/clipport) - Paste Mac clipboard text and screenshots into remote iTerm SSH sessions. [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [ccat](https://github.com/jingweno/ccat) - The colorizing cat which works similar to cat but displays content with syntax highlighting. [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
 * [ClamAV](https://www.clamav.net/) - Cross-platform, open-source antivirus engine. [![][OSS]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
+* [ClosedLoop AI CLI](https://closedloop.sh/docs/cli/overview) - CLI for source-linked customer evidence and development work records, requiring Node.js 22.12+ and an account, with 100,000 free monthly credits and paid plans.
 * [cmatrix](https://github.com/abishekvashok/cmatrix/) - Terminal screensaver inspired by "The Matrix" movie. [![][OSS]](https://github.com/abishekvashok/cmatrix/) ![][FREE]
 * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - Good looking terminal emulator which mimics the old cathode display. [![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)
 * [CSV2Notion Neo](https://github.com/TheAcharya/csv2notion-neo) - Upload & Merge CSV or JSON Data with Images to Notion Database. [![][OSS]](https://github.com/TheAcharya/csv2notion-neo) ![][FREE]

@@ -486,6 +486,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Cacher](https://www.cacher.io/) - Cloud-based code snippet manager with Gist sync and multi-platform support.
 * [CC-Switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, and AI coding agents. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - Open-source tool that frees the disk space Xcode leaves behind, such as DerivedData, caches, archives, and old simulators and runtimes. [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
+* [ClosedLoop AI CLI](https://closedloop.sh/docs/cli/overview) - CLI for source-linked customer evidence and development work records, requiring Node.js 22.12+ and an account, with 100,000 free monthly credits and paid plans.
 * [CodeKit](https://codekitapp.com/) - Web development tool for compiling and auto-refreshing.
 * [CodeMenu](https://extiri.com/codemenu.html) - Advanced snippets manager with IDE integration, natural language search, and more.
 * [Conduktor](https://www.conduktor.io) - Kafka desktop client.  ![][FREE]
