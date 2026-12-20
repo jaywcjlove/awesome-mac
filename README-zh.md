@@ -1250,6 +1250,7 @@ Awesome Mac
 * [Pinto Notes](https://pintonotes.com/) - 开源笔记应用，ChatGPT、Claude 等 AI 助手可通过 MCP 搜索和编辑笔记，每处 AI 修改都会高亮显示并可撤销。 [![][OSS]](https://github.com/pinto-notes/pinto-notes) ![][FREE] ![][NAT]
 * [Quiver](http://happenapps.com/#quiver) - 程序猿的笔记本。
 * [Revu](https://revu.cards/) - 本地优先的间隔重复学习应用，支持 FSRS 排程和 Anki 导入。 [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]
+* [StickyPeels](https://munyala.pro/stickypeels) - 桌面便签，用自然语言设置提醒（如“call mum tomorrow 6pm”），便签可展开为包含清单和表格的页面。 ![][NAT]
 * [Stik](https://github.com/0xMassi/stik_app) - 支持全局快捷键和 AI 语义搜索的快速 Markdown 笔记应用。 [![][OSS]](https://github.com/0xMassi/stik_app) ![][FREE]
 * [Tisty](https://www.tisty.app/) - 本地优先的开源工作区，用于纯 Markdown 笔记、文档和任务，支持可选加密同步和本地 MCP 服务器。 [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://docs.vnote.fun) - 带优秀编辑体验的开源 Markdown 笔记应用。 [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
