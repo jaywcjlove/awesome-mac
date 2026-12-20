@@ -260,6 +260,7 @@ Awesome Mac
 ### 노트 작성
 
 * [Affine](https://affine.pro/) - 전문가를 위한 차세대 협업 지식 베이스. [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
+* [Afterword](https://getafterword.me/) - Zoom, Meet, Teams, 강의를 Apple Silicon에서 로컬로 전사해 봇 없이 일반 Markdown 파일로 저장하는 네이티브 macOS 메뉴 막대 앱. ![][NAT]
 * [Agenda](https://agenda.com/) - 프로젝트 계획 및 문서화를 위한 날짜 중심 노트 앱. [![][APP]](https://apps.apple.com/app/id1287445660?platform=mac)
 * [Anytype](https://anytype.io/) - 로컬 우선의 노트 및 지식 관리 앱. ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Notion의 오픈 소스 대안. [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]

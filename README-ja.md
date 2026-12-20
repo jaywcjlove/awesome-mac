@@ -287,6 +287,7 @@ Awesome Mac
 ### メモ・ノート
 
 * [Affine](https://affine.pro/) - プロフェッショナル向けの次世代コラボレーションナレッジベース。 [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
+* [Afterword](https://getafterword.me/) - Zoom・Meet・Teams・講義を Apple Silicon 上でローカル文字起こしし、ボットなしでプレーンな Markdown ファイルに保存するネイティブ macOS メニューバーアプリ。 ![][NAT]
 * [Agenda](https://agenda.com/) - プロジェクトの計画と記録のための日付重視のメモアプリ。 [![][APP]](https://apps.apple.com/app/id1287445660?platform=mac)
 * [Anytype](https://anytype.io/) - ローカルファーストのノート・知識管理アプリ。 ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Notionのオープンソース代替。 [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
