@@ -1906,6 +1906,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Archivator](https://github.com/davidpraznik/Archivator) - Menu bar archive tool that compresses and extracts files by dragging them onto a radial wheel. [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [BetterZip](https://macitbetter.com/) - Archive tool supports ZIP, TAR, TGZ, TBZ, TXZ (new), 7-ZIP, RAR.
 * [Dazzi](https://dazziapp.com/) - AI file manager that searches inside documents, chats and mail, answers with cited sources, and stacks versions of the same file.
+* [DingWatch](https://dingkit.dev) - 570 KB native macOS local-first knowledge hub & stdio MCP server. Indexes local folders, SMB shares, Apple Mail, and PDFs with on-device Apple Vision OCR + SQLite FTS5, plus Dry-Run Smart Filing with 1-click Undo and read-only exposure watch. [![][OSS]](https://github.com/hoverwr-bit/DingWatch) ![][FREE] ![][NAT]
 * [DropKeeper](https://direcat.net/dropkeeper/) - Open-source app that gives every new download an expiry and moves expired files to the Trash, with Undo. [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [eZip](https://ezip.awehunt.com) - Lightweight archive tool for ZIP, RAR, 7Z, and other common formats. ![][FREE]
 * [Fileside](https://www.fileside.app) - A modern, tiling file manager with unlimited panes.
