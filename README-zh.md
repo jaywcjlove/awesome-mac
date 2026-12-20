@@ -1438,6 +1438,7 @@ Awesome Mac
 * [Tabbit](https://tabbitbrowser.com/) - 理解上下文、支持网页对话与任务自动化的 AI 原生浏览器。![][FREE]
 * [Tarn](https://tarnbrowser.com/) - 开源浏览器，提供垂直标签页、基于配置文件的空间、分屏视图以及内置广告和跟踪器拦截，使用系统 WebKit，可按标签页选用 Chromium。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium/) - ungoogled-chromium 移除了 Google 专有组件加强了隐私控制使其更加透明 [![][OSS]](https://github.com/ungoogled-software/ungoogled-chromium/) ![][FREE]
+* [Vapor Browser](https://vapor.town/browser) - 为 Claude Code、Codex 等编程智能体准备的独立 WebKit 浏览器，提供共享的已登录配置文件、登录交接窗口、MCP 服务器，并内置 13 个网站的操作。 ![][FREE] ![][NAT]
 * [Vivaldi](https://vivaldi.com/) - Opera 开发商出品新的浏览器。![][FREE]
 * [Web](https://github.com/nuance-dev/Web) - 为 macOS 打造的极简 AI 浏览器，基于 SwiftUI。 [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
 * [Yalqen](https://yalqen.com/) - 面向开发者的开源 Chromium 浏览器，支持垂直标签页、键盘优先的命令栏、内置开发者工具及广告和跟踪器拦截。 [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]

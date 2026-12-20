@@ -1227,6 +1227,7 @@ Awesome Mac
 * [Stedding](https://stedding.dev/) - Chromium 기반 오픈소스 Arc 스타일 브라우저. Spaces, 세로 탭, 고정 폴더, 명령 바, Arc 가져오기 지원. [![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 문맥을 이해하고 웹페이지 대화와 작업 자동화를 지원하는 AI 네이티브 브라우저. ![][FREE]
 * [Tarn](https://tarnbrowser.com/) - 세로 탭, 프로필 기반 스페이스, 분할 보기, 광고 및 추적기 차단 기능을 내장한 오픈소스 브라우저. 시스템 WebKit을 사용하며 탭별로 Chromium을 선택할 수 있음. [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
+* [Vapor Browser](https://vapor.town/browser) - Claude Code, Codex 같은 코딩 에이전트를 위한 별도의 WebKit 브라우저로, 로그인된 프로필 공유, 로그인 인계 창, MCP 서버, 13개 사이트용 내장 액션을 제공합니다. ![][FREE] ![][NAT]
 * [Vivaldi](https://vivaldi.com/) - 사용자가 제어하는 브라우저. ![][FREE]
 * [Yalqen](https://yalqen.com/) - 수직 탭, 키보드 중심 명령 바, 내장 개발자 도구, 광고 및 추적기 차단 기능을 갖춘 개발자용 오픈 소스 Chromium 브라우저. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Zigzag](https://zigzagbrowser.com/) - Safari와 같은 WebKit 기반의 가벼운 네이티브 브라우저. 사이드바 탭을 스페이스로 정리하고 분할 보기, Arc 가져오기, Chrome 및 Firefox 확장 프로그램을 지원합니다. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
