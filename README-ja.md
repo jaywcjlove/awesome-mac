@@ -680,6 +680,7 @@ Awesome Mac
 ### 仮想化
 
 * [Docker](https://www.docker.com/) - 強力なOSレベルの仮想化を実行するツール。 [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
+* [anclav](https://anclav.sh/ja/) - Claude Code、Codex、Antigravity などの AI コーディングエージェントを軽量な Linux microVM 内で隔離実行し、フェイルクローズ通信と内蔵ブラウザを備えるツール。 [![][OSS]](https://github.com/anclav-dev/anclav) ![][FREE]
 * [Berthly](https://berthly.net) - Appleのcontainerツール向けネイティブGUI。メニューバーでのライブ監視とドラッグ&ドロップでのイメージビルドに対応。 [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
 * [Gantry](https://github.com/getgantry/gantry) - ローカルと SSH リモートホストを一元管理できる Docker GUI クライアントで、MCP サーバーを内蔵。 [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 仮想マシンなしでLinux GUIアプリを動かせるWaylandコンポジター。 [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]

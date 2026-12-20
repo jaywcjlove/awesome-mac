@@ -611,6 +611,7 @@ Awesome Mac
 ### 가상화
 
 * [Docker](https://www.docker.com/) - 운영체제 수준의 가상화. [![][OSS]](https://github.com/docker) ![][FREE]
+* [anclav](https://anclav.sh/ko/) - Claude Code, Codex, Antigravity 같은 AI 코딩 에이전트를 경량 Linux microVM에서 격리 실행하며 fail-closed 네트워크와 내장 브라우저를 제공하는 도구. [![][OSS]](https://github.com/anclav-dev/anclav) ![][FREE]
 * [Berthly](https://berthly.net) - Apple container 도구용 네이티브 GUI. 메뉴바 실시간 모니터링과 드래그 앤 드롭 이미지 빌드 지원. [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
 * [Gantry](https://github.com/getgantry/gantry) - 로컬과 SSH 원격 호스트를 통합 관리하는 Docker GUI 클라이언트로, MCP 서버를 내장. [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 가상 머신 없이 Linux GUI 앱을 실행할 수 있는 Wayland 컴포지터. [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]

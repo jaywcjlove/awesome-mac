@@ -644,6 +644,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Virtualização
 
 * [Docker](https://www.docker.com/) - Poderoso, realiza virtualização em nível de sistema operacional. [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
+* [anclav](https://anclav.sh) - Execute agentes de código de IA (Claude Code, Codex, Antigravity) em microVMs Linux isoladas com rede fail-closed e navegador integrado. [![][OSS]](https://github.com/anclav-dev/anclav) ![][FREE]
 * [Berthly](https://berthly.net) - GUI nativa para a ferramenta de contêineres da Apple, com monitoramento na barra de menus e criação de imagens por arrastar e soltar. [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
 * [Gantry](https://github.com/getgantry/gantry) - Cliente de gerenciamento do Docker para hosts locais e remotos via SSH, com suporte integrado a servidor MCP para fluxos de agentes. [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - Compositor Wayland para executar apps GUI do Linux sem máquina virtual. [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
