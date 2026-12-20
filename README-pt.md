@@ -465,6 +465,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Breaker](https://github.com/wata/Breaker) - Monitora os jobs do launchd, jobs do cron, Ações de Pasta e plugins do SwiftBar que você configurou e notifica quando um deles falha. [![][OSS]](https://github.com/wata/Breaker) ![][FREE] ![][NAT]
 * [Cacher](https://www.cacher.io/) - Gerenciador de trechos de código na nuvem com sincronização via Gist e suporte a múltiplas plataformas.
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Um assistente completo e multiplataforma para desktop para Claude Code, Codex, OpenCode e agentes de programação com IA. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
+* [Clew](https://github.com/RutaTang/Clew) - Ambiente Integrado de Compreensão (IUE) de código aberto para ler, explorar e entender código gerado por IA e escrito por pessoas. [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - Ferramenta de desenvolvimento web para compilar e atualizar automaticamente.
 * [CodeMenu](https://extiri.com/codemenu.html) - Gerenciador avançado de snippets com integração à IDE, busca em linguagem natural e muito mais.
 * [Conduktor](https://www.conduktor.io) - Cliente desktop para Kafka.  ![][FREE]
