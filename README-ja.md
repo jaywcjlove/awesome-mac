@@ -2107,6 +2107,7 @@ Awesome Mac
 * [DockLens](https://github.com/firstfu/DockLens-app) - Dockのアイコンにポインタを置くと、そのアプリのすべてのウィンドウのライブサムネールを表示し、切り替え・閉じる・最小化ができるツール。 [![][OSS] ![][FREE]](https://github.com/firstfu/DockLens-app)
 * [Dissolv](https://www.7sols.com/dissolv/) - 非アクティブなアプリを非表示および終了。 [![][APP]](https://apps.apple.com/app/dissolv/id1640893012?platform=mac)
 * [Divvy](http://mizage.com/divvy/) - 素晴らしいDivvy Gridシステムによる最高のウィンドウ管理。
+* [Encaje](https://encaje.stevenacz.com/) - グリッド上に独自のゾーンを描き、キーボードショートカットを割り当て、ディスプレイ間でウィンドウを移動できるオープンソースのウィンドウマネージャー。 [![][OSS]](https://github.com/StevenACZ/Encaje) ![][FREE] ![][NAT]
 * [Fenestra](https://github.com/PRMotorWorks/Fenestra) - macOSでWindows 11のデスクトップを再現し、タスクバー、スタートメニュー、スナップレイアウト、Alt+Tab、クリップボード履歴を提供。 [![][OSS]](https://github.com/PRMotorWorks/Fenestra) ![][FREE] ![][NAT]
 * [Flickbar](https://flickbar.github.io/) - ウィンドウのタイトルバー上のトラックパッドジェスチャーで操作するオープンソースのウィンドウ管理ツール。 [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
 * [Hummingbird](https://finestructure.co/hummingbird) - ウィンドウ内のどこからでも、マウスクリックなしでウィンドウを簡単に移動・リサイズ。 [![][OSS] ![][FREE]](https://github.com/finestructure/Hummingbird)

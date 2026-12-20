@@ -2094,6 +2094,7 @@ Awesome Mac
 * [Docklane](https://github.com/mertdurukan/docklane) - 开源菜单栏应用，可实时预览所有桌面上每个窗口的缩略图，并提供 ⌘Tab 窗口切换器。 [![][OSS] ![][FREE]](https://github.com/mertdurukan/docklane)
 * [DockLens](https://github.com/firstfu/DockLens-app) - 鼠标停在 Dock 图标上，即可预览该应用所有窗口的实时缩略图，并可切换、关闭或最小化。 [![][OSS] ![][FREE]](https://github.com/firstfu/DockLens-app)
 * [Divvy](http://mizage.com/divvy/) - 凭借其惊人的 Divvy Grid 系统，窗口管理处于最佳状态。
+* [Encaje](https://encaje.stevenacz.com/) - 开源窗口管理器，可自行在网格上绘制区域、为其分配快捷键，并在多个显示器之间移动窗口。 [![][OSS]](https://github.com/StevenACZ/Encaje) ![][FREE] ![][NAT]
 * [Fenestra](https://github.com/PRMotorWorks/Fenestra) - Windows 11 风格的 macOS 桌面，提供任务栏、开始菜单、贴靠布局、Alt+Tab 和剪贴板历史。 [![][OSS]](https://github.com/PRMotorWorks/Fenestra) ![][FREE] ![][NAT]
 * [Flickbar](https://flickbar.github.io/) - 开源窗口管理工具，通过在窗口标题栏上使用触控板手势来贴靠、调整和移动窗口。 [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
 * [HyprMac](https://hyprmac.app) - 受 Hyprland 启发的键盘驱动平铺式窗口管理器，自动 dwindle 布局，支持十个工作区。 [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
