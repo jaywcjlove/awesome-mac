@@ -1305,6 +1305,7 @@ Awesome Mac
 * [PDFgear](https://apps.apple.com/cn/app/pdfgear-pdf%E7%BC%96%E8%BE%91%E5%99%A8-%E8%BD%AC%E6%8D%A2%E5%99%A8/id6469021132?platform=mac) - 轻松处理 PDF 任务。阅读、编辑、转换、合并和签署 PDF 文件，跨设备免费使用，无需注册。还可以通过本地 AI 与 PDF 文件进行对话。![][FREE] [![][APP]](https://apps.apple.com/cn/app/pdfgear-pdf%E7%BC%96%E8%BE%91%E5%99%A8-%E8%BD%AC%E6%8D%A2%E5%99%A8/id6469021132?platform=mac)
 * [PDF Reader Pro](http://www.pdfreaderpro.com) - 可以查看，创建，签名，转换和压缩任何 PDF 文档。[![][APP]](https://apps.apple.com/cn/app/pdf-reader-pro-your-pdf-office/id825459243?platform=mac)
 * [PDFsail](https://pdfsail.com/) - 集编辑、转换、合并、压缩和 OCR 于一体的 PDF 工具。
+* [PubHarbor](https://pubharbor.app) - 查看 Microsoft Publisher（.pub）和 Visio 文件，并可导出为 PDF。 [![][APP]](https://apps.apple.com/app/id6799004694?platform=mac)
 * [QOwnNotes](http://www.qownnotes.org/) - 是开源记事本，带有 markdown 支持和待办事项列表管理器。 [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
 * [Saywing](https://www.christopherboebel.com/en/saywing) - 使用本地 OCR 和神经语音朗读选定屏幕区域，并支持离线英语和德语听写的开源工具。 [![][OSS]](https://github.com/ChrBoebel/saywing) ![][FREE]
 * [Skim](http://skim-app.sourceforge.net) - PDF 阅读器和笔记本。 [![][OSS]](https://sourceforge.net/projects/skim-app/) ![][FREE]
