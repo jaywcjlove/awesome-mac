@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:08:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:38 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>UsageOS</title>
+      <link>https://usageos.app/</link>
+      <guid isPermaLink="false">15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b:UsageOS</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:38 GMT</pubDate>
+      <category>其它实用工具 / 效率工具</category>
+      <description>Category: 其它实用工具 / 效率工具
+App: UsageOS
+Description: 开源时间追踪工具，按应用、网站和项目显示时间的去向，所有数据都保存在你的 Mac 上。
+Website: https://usageos.app/
+Open Source: https://github.com/f-gozie/usage-os
+Commit: Add UsageOS to Productivity (#6042)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: UsageOS<br/>Description: 开源时间追踪工具，按应用、网站和项目显示时间的去向，所有数据都保存在你的 Mac 上。<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
+    </item>
     <item>
       <title>PinShell</title>
       <link>https://pinshell.looplooptech.com/</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/elijah7x/tivano
 Commit: Add Tivano to AI Tools (#5873)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: Tivano<br/>Description: 原生 macOS 工作台，把 Claude Code、Codex 等编程智能体命令行工具组织成主智能体加子智能体的团队来协作。<br/>Website: https://tivano.app/<br/>Open Source: https://github.com/elijah7x/tivano<br/>Commit: Add Tivano to AI Tools (#5873)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2]]></content:encoded>
-    </item>
-    <item>
-      <title>Sive Desktop</title>
-      <link>https://sive.antv.vision/</link>
-      <guid isPermaLink="false">5fd1797e87f136cb633d44624a7176d1408917e3:Sive Desktop</guid>
-      <pubDate>Mon, 14 Dec 2026 14:36:53 GMT</pubDate>
-      <category>开发者工具 / 数据库</category>
-      <description>Category: 开发者工具 / 数据库
-App: Sive Desktop
-Description: AntV 开源的 AI 数据分析桌面工作台，支持多数据源接入、自然语言查询和图表可视化（适用于 Apple Silicon）。
-Website: https://sive.antv.vision/
-Open Source: https://github.com/antvis/Sive
-Commit: Add Sive Desktop to database tools (#5524)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 数据库<br/>App: Sive Desktop<br/>Description: AntV 开源的 AI 数据分析桌面工作台，支持多数据源接入、自然语言查询和图表可视化（适用于 Apple Silicon）。<br/>Website: https://sive.antv.vision/<br/>Open Source: https://github.com/antvis/Sive<br/>Commit: Add Sive Desktop to database tools (#5524)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3]]></content:encoded>
     </item>
   </channel>
 </rss>
