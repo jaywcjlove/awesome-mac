@@ -1356,6 +1356,7 @@ Awesome Mac
 * [aria2](https://aria2.github.io/) - 軽量なマルチプロトコル＆マルチソースのコマンドラインダウンロードユーティリティ。 [![][OSS]](https://github.com/aria2) ![][FREE]
 * [Arroxy](https://arroxy.com/) - YouTubeなどの対応サイトから動画・音声・プレイリスト・字幕をダウンロードできる、yt-dlpベースのオープンソースGUI。 [![][OSS]](https://github.com/antonio-orionus/Arroxy) ![][FREE]
 * [Convoy](https://thedynamicpunk.github.io) - 分割ダウンロード、ブラウザ連携、HLS/DASHストリームに対応したオープンソースのダウンロードマネージャー。 [![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
+* [Crimson Download Manager](https://github.com/arsch4n/Softwares/tree/main/Crimson%20Download%20Manager) - 一時停止・再開、スケジュールキュー、ブラウザ拡張連携に対応したオープンソースのマルチコネクション HTTP/HTTPS ダウンロードマネージャー。 [![][OSS]](https://github.com/arsch4n/Softwares) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - YouTubeをはじめ1200以上のサイトに対応したmacOS用ビデオダウンローダー。
 * [Deluge](https://deluge-torrent.org/) - 軽量でフリーソフトウェアのクロスプラットフォームBitTorrentクライアント。 [![][OSS]](https://dev.deluge-torrent.org/wiki/Development) ![][FREE]
 * [FOLX](http://mac.eltima.com/download-manager.html) - 本物のMacスタイルのインターフェースを持つMac OS X用の無料ダウンロードマネージャー。 ![][FREE]
