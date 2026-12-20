@@ -1346,6 +1346,7 @@ Awesome Mac
 * [SystemEQ for Mac](https://denzam.github.io/SystemEQ-for-Mac/) - 無料のオープンソース全体音声向けパラメトリックEQで、AutoEQプリセット、聴力キャリブレーション、リアルタイム可視化に対応。 [![][OSS]](https://github.com/denzam/SystemEQ-for-Mac) ![][FREE]
 * [Timbre](https://nazaroff.studio/timbre) - Macで再生されるすべての音を、内蔵スピーカー、ヘッドホン、外部スピーカーごとに調整するメニューバーアプリ。 [![][OSS]](https://github.com/aonetimeusername/timbre) ![][FREE] ![][NAT]
 * [Tingo](https://github.com/tancheng33/tingo) - あらゆる通話を録音し、デバイス上で文字起こしと話者分離を行い、好きな LLM で各項目が元の音声にリンクされた議事録を作るオープンソースの会議メモアプリ。 [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
+* [TONO](https://tonoaudio.app/) - システム全体のイコライザ、アプリごとの音量と出力、3D サウンド、録音、ノイズを抑えた仮想マイクをひとつにまとめたメニューバーアプリ。 ![][NAT]
 * [Utter](https://github.com/h3x-levi/Utter) - whisper.cpp と Metal を活用した完全ローカルな音声入力・会議書き起こしツール。 [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]
 * [Vauta](https://vauta.vercel.app/) - あらゆる通話をデバイス上で文字起こしして話者を区別し、Apple Intelligence または自前のローカルモデルサーバーで出典付きの議事録を作るオープンソースの会議メモアプリ。 [![][OSS]](https://github.com/MaquinaTech/Vauta) ![][FREE]
 * [VoiceStudio](https://saadmsft.github.io/VoiceStudio/) - Swift と CoreAudio で構築されたリアルタイム放送品質ボイスプロセッサ。自然な低音の深み、6 バンド EQ、ディエッサー、コンプレッサーを備え、Discord、Zoom、Teams、OBS に対応。 [![][OSS]](https://github.com/saadmsft/VoiceStudio) ![][FREE]
