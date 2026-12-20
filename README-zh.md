@@ -2061,6 +2061,7 @@ Awesome Mac
 * [NitroShare](https://nitroshare.net/) - 跨平台网络文件传输应用程序。 [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - 免费开源的 Mac NTFS 读写工具，无需内核扩展。 [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](http://www.titanium.free.fr/) - 集清理、校验和隐藏设置于一体的系统维护工具。![][FREE]
+* [PDProbe](https://raydeoliveira.github.io/scoop-hardware/pdprobe.html?src=awesome_mac#zh-CN) - 在搭载 Apple 芯片的 Mac 上读取 USB-C 协商的电压和电流，并比较充电器在使用 3 A 和 5 A 线缆时的功率上限。
 * [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - 在 macOS 27 上关闭 Apple Intelligence 并删除已下载模型的开源命令行工具。 [![][OSS]](https://github.com/omlahore/RemoveMacAI) ![][FREE] ![][NAT]
 * [Sensei](https://sensei.app/) - 提供监控、清理和硬件诊断的性能管理工具。
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
