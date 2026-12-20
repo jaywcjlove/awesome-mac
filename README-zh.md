@@ -858,6 +858,7 @@ Awesome Mac
 * [Quail](https://quail-ai.app) - 在 Apple 芯片上运行 GGUF 与 MLX 模型的本地模型服务器，提供 OpenAI 和 Anthropic 兼容 API，可连接 Claude Code、Codex 等工具。 [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
 * [Quarters](https://quarters.amithgc.com) - 开源的终端编程代理工作区，可在多个项目中同时运行 Claude Code、Codex、Gemini CLI、Aider 等代理，支持一键切换项目、启动开发服务器，并可从手机远程接入。 [![][OSS]](https://github.com/amithgc/quarters) ![][FREE]
 * [QuotaView](https://quotaview.app/zh-hans/) - 在 Mac 灵动岛查看 17 个 AI 编程 Agent 的任务、处理 Claude Code 审批和跟踪 Codex 重置卡，提供独立的开源版和正式版。 [![][OSS]](https://github.com/Duoasa/QuotaView)
+* [SeeU](https://github.com/Mr-Bingoo/seeu-computeruse) - 开源的 MCP 服务器和 Python 库，让 AI 在后台操作 Mac 应用、Safari 和 Chrome 标签页以及 iPhone 镜像，每一步都会核对结果。 [![][OSS]](https://github.com/Mr-Bingoo/seeu-computeruse) ![][FREE]
 * [Sesame](https://github.com/qiwei66/sesame) - 开源工具，在本机收录 Claude Code 和 Codex 交付过的看板、报告、网站、PR 和文件，打几个字或说一句话就能重新打开。 [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 * [Seshka](https://seshka.dev) - 开源菜单栏应用，找出已关闭的 Claude Code 会话遗留的开发服务器、监听进程和浏览器，并将其结束。 [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
 * [SnipToss](https://github.com/Moy339339/SnipToss) - 开源工具，在图片、视频或屏幕上的任何内容上钉批注，以一张图或 Claude Code、Codex 能直接读取的文件交给 AI。 [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
