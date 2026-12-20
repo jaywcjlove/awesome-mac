@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:00:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:42:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LeanRows</title>
+      <link>https://abooodbah.github.io/leanrows/</link>
+      <guid isPermaLink="false">a52376d837a21ede6e0a84a51f580daea3d9e4b0:LeanRows</guid>
+      <pubDate>Sun, 20 Dec 2026 08:42:42 GMT</pubDate>
+      <category>読み書きツール / その他</category>
+      <description>Category: 読み書きツール / その他
+App: LeanRows
+Description: Excelでは大きすぎるCSV、TSV、JSONL、ログファイルを開けるオープンソースのビューア。表示中の行だけをメモリに保持します（macOS版はプレビュー版）。
+Website: https://abooodbah.github.io/leanrows/
+Open Source: https://github.com/abooodbah/leanrows
+Commit: Add LeanRows to Others (#6034)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / その他<br/>App: LeanRows<br/>Description: Excelでは大きすぎるCSV、TSV、JSONL、ログファイルを開けるオープンソースのビューア。表示中の行だけをメモリに保持します（macOS版はプレビュー版）。<br/>Website: https://abooodbah.github.io/leanrows/<br/>Open Source: https://github.com/abooodbah/leanrows<br/>Commit: Add LeanRows to Others (#6034)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0]]></content:encoded>
+    </item>
     <item>
       <title>UsageOS</title>
       <link>https://usageos.app/</link>
@@ -717,21 +732,6 @@ Open Source: https://github.com/elijah7x/tivano
 Commit: Add Tivano to AI Tools (#5873)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: Tivano<br/>Description: Claude Code や Codex などのコーディングエージェント CLI を、リードとサブエージェントのチームとして動かすネイティブな macOS ワークスペース。<br/>Website: https://tivano.app/<br/>Open Source: https://github.com/elijah7x/tivano<br/>Commit: Add Tivano to AI Tools (#5873)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2]]></content:encoded>
-    </item>
-    <item>
-      <title>Sive Desktop</title>
-      <link>https://sive.antv.vision/</link>
-      <guid isPermaLink="false">5fd1797e87f136cb633d44624a7176d1408917e3:Sive Desktop</guid>
-      <pubDate>Mon, 14 Dec 2026 14:36:53 GMT</pubDate>
-      <category>開発ツール / データベース</category>
-      <description>Category: 開発ツール / データベース
-App: Sive Desktop
-Description: AntVが開発するオープンソースのAIデスクトップデータ分析ワークベンチで、複数のデータソースへの接続、自然言語クエリ、グラフによる可視化に対応（Apple Silicon対応）。
-Website: https://sive.antv.vision/
-Open Source: https://github.com/antvis/Sive
-Commit: Add Sive Desktop to database tools (#5524)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3</description>
-      <content:encoded><![CDATA[Category: 開発ツール / データベース<br/>App: Sive Desktop<br/>Description: AntVが開発するオープンソースのAIデスクトップデータ分析ワークベンチで、複数のデータソースへの接続、自然言語クエリ、グラフによる可視化に対応（Apple Silicon対応）。<br/>Website: https://sive.antv.vision/<br/>Open Source: https://github.com/antvis/Sive<br/>Commit: Add Sive Desktop to database tools (#5524)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:00:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:42:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LeanRows</title>
+      <link>https://abooodbah.github.io/leanrows/</link>
+      <guid isPermaLink="false">a52376d837a21ede6e0a84a51f580daea3d9e4b0:LeanRows</guid>
+      <pubDate>Sun, 20 Dec 2026 08:42:42 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Outros</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Outros
+App: LeanRows
+Description: Visualizador de código aberto para arquivos CSV, TSV, JSONL e de log grandes demais para o Excel, que mantém na memória apenas as linhas visíveis (a versão para macOS é uma prévia).
+Website: https://abooodbah.github.io/leanrows/
+Open Source: https://github.com/abooodbah/leanrows
+Commit: Add LeanRows to Others (#6034)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Outros<br/>App: LeanRows<br/>Description: Visualizador de código aberto para arquivos CSV, TSV, JSONL e de log grandes demais para o Excel, que mantém na memória apenas as linhas visíveis (a versão para macOS é uma prévia).<br/>Website: https://abooodbah.github.io/leanrows/<br/>Open Source: https://github.com/abooodbah/leanrows<br/>Commit: Add LeanRows to Others (#6034)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0]]></content:encoded>
+    </item>
     <item>
       <title>UsageOS</title>
       <link>https://usageos.app/</link>
@@ -714,20 +729,6 @@ Open Source: https://github.com/smresponsibilities/diypets
 Commit: Add DIYPets (#5553)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7a613cfec491da8e7e68c7f87ace6d3591aff35</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: DIYPets<br/>Description: Motor de mascotes de desktop multiplataforma em Rust com rebanhos de vários pets, estúdio de sprites e um servidor MCP embutido que permite a agentes de código disparar reações, balões de fala e brinquedos.<br/>Open Source: https://github.com/smresponsibilities/diypets<br/>Commit: Add DIYPets (#5553)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7a613cfec491da8e7e68c7f87ace6d3591aff35]]></content:encoded>
-    </item>
-    <item>
-      <title>Verre</title>
-      <link>https://github.com/EveningStudy/verre</link>
-      <guid isPermaLink="false">d4208ed3b9bac7f180749b289dc440ad72f89acf:Verre</guid>
-      <pubDate>Fri, 11 Dec 2026 06:17:44 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: Verre
-Description: Cliente leve (~14 MB) de código aberto em Rust para executar Claude Code, Codex e mais de 20 CLIs de agentes de programação em uma janela sem injeção de prompts, com logs JSON brutos e aprovações remotas via Tailscale.
-Open Source: https://github.com/EveningStudy/verre
-Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Verre<br/>Description: Cliente leve (~14 MB) de código aberto em Rust para executar Claude Code, Codex e mais de 20 CLIs de agentes de programação em uma janela sem injeção de prompts, com logs JSON brutos e aprovações remotas via Tailscale.<br/>Open Source: https://github.com/EveningStudy/verre<br/>Commit: Add Verre to AI Tools (EN/ZH/JA/KO/PT) (#5769)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d4208ed3b9bac7f180749b289dc440ad72f89acf]]></content:encoded>
     </item>
   </channel>
 </rss>
