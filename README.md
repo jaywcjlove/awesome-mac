@@ -814,6 +814,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [darktable](https://www.darktable.org) - darktable is an open source photography workflow application and raw developer. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - Offline batch background remover for images.
 * [Draw.io](https://github.com/jgraph/drawio-desktop) Drawio is a diagramming and whiteboarding desktop app [![][OSS]](https://github.com/jgraph/drawio-desktop)
+* [DrawMini](https://drawmini.com) - Free browser drawing app with the Windows 11 Paint layout for Mac users without Windows, no account and no AI features. ![][FREE]
+
 * [Figma](https://www.figma.com/) - The collaborative interface design tool, for vector graphics and UI prototyping. ![][FREE]
 * [FontForge](https://fontforge.github.io/) - Free, open-source font editor. [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - The GNU Image Manipulation Program. [![][OSS]](https://www.gimp.org/source/#gimp-source-code)

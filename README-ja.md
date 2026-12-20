@@ -812,6 +812,8 @@ Awesome Mac
 * [darktable](https://www.darktable.org) - オープンソースの写真ワークフローアプリケーションおよびRAW現像ソフト。 [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - 画像の背景をオフラインで一括削除できるツール。
 * [Draw.io](https://github.com/jgraph/drawio-desktop) ダイアグラムとホワイトボード用のデスクトップアプリ [![][OSS]](https://github.com/jgraph/drawio-desktop)
+* [DrawMini](https://drawmini.com) - Windows 11のペイントのレイアウトを再現した無料のブラウザ描画アプリ。WindowsのないMacユーザー向けで、アカウント不要、AI機能なし。 ![][FREE]
+
 * [Figma](https://www.figma.com/) - ベクターグラフィックスとUIプロトタイピングのための協調的インターフェースデザインツール。 ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 無料でオープンソースのフォントエディター。 [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - GNU画像操作プログラム。 [![][OSS]](https://www.gimp.org/source/#gimp-source-code)
