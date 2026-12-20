@@ -1950,6 +1950,7 @@ Awesome Mac
 * [Trace](https://trace.techulus.xyz) - 开源的 Spotlight 替代品和快捷工具套件。 [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - 自动记录应用、窗口、文件和网页的时间追踪工具，数据全部保存在本机。 [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - 通过一个面板来帮助你高效管理所有项目信息。[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
+* [Tymbloc](https://shahriarpshuvo.github.io/tymbloc/) - 菜单栏时间块规划工具，集看板、工作计时、子弹笔记和语音提醒于一体。 [![][OSS]](https://github.com/shahriarpshuvo/tymbloc) ![][FREE]
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - 桌面日历小组件，汇总 Google、iCloud、Outlook、Apple 提醒事项、Canvas 等学习平台的截止日期以及 Todoist、Asana、Trello，并支持菜单栏快速添加。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [UsageOS](https://usageos.app/) - 开源时间追踪工具，按应用、网站和项目显示时间的去向，所有数据都保存在你的 Mac 上。 [![][OSS]](https://github.com/f-gozie/usage-os) ![][FREE]
 * [Ferrocast](https://ferrocast.app) - 用 Rust 编写的快速键盘启动器，内置剪贴板历史、文本片段、窗口管理和 275 种本地文件转换。 [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]

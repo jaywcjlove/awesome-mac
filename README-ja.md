@@ -2078,6 +2078,7 @@ Awesome Mac
 * [Trace](https://github.com/lxyeternal/Trace) - アプリ、ウィンドウ、ファイル、Web ページを自動で記録する時間トラッカー。データはすべて Mac 内に保存。 [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [Trello](https://trello.com) - プロジェクトをカンバンボードで整理するコラボレーションツール。 ![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
 * [TripleClick](https://github.com/wilu222/tripleclick) - トラックパッドの3本指クリックを中クリックに変換し、中ボタンドラッグにも対応するオープンソースのメニューバーツール。 [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
+* [Tymbloc](https://shahriarpshuvo.github.io/tymbloc/) - メニューバーで使うタイムブロックプランナー。カンバンボード、作業タイマー、バレットジャーナル、音声リマインダーを搭載。 [![][OSS]](https://github.com/shahriarpshuvo/tymbloc) ![][FREE]
 * [Ukelele](http://scripts.sil.org/ukelele) - Unicodeキーボードレイアウトエディター。
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Google、iCloud、Outlook、Apple リマインダー、Canvas などの LMS の締め切り、Todoist、Asana、Trello をまとめて表示し、メニューバーから素早く追加できるデスクトップカレンダーウィジェット。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [UsageOS](https://usageos.app/) - アプリ・Web サイト・プロジェクトごとに時間の使い道を表示し、すべてのデータを Mac 内に保存するオープンソースの時間追跡ツール。 [![][OSS]](https://github.com/f-gozie/usage-os) ![][FREE]
