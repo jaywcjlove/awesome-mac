@@ -396,6 +396,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SwifDoo PDF](https://www.swifdoo.com/) - PDF editor/converter for editing, compressing, and password-protecting PDFs.
 * [bindPDF](https://github.com/vishaltelangre/bindPDF) - Combine multiple PDF files into a single PDF file using a friendly UI. [![][OSS]](https://github.com/vishaltelangre/bindPDF) ![][FREE]
 * [Capd](https://capd.jxd.dev) - Open-source capture and bookmarking app for saving links, text, notes, and images with full-text search. [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
+* [CaptainPDF](https://pdf.captainfile.com) - PDF editor that edits a document's real text in its own fonts, signs, fills, redacts and scans, with a built-in MCP server for AI apps.
 * [CHM Reader](https://www.hewbo.com/chm-reader.html) - Read Compiled HTML (.chm) documents on your Mac. ![][FREE]
 * [Chmox](https://chmox.sourceforge.net/) - Read CHM documents on your Mac. ![][FREE]
 * [Garnet PDF](https://garnetpdf.com/) - Open-source offline PDF editor for editing the text and pictures in a PDF, rearranging pages, filling in forms, signing and blacking out private details. [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
