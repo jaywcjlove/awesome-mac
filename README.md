@@ -570,6 +570,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Moom** - Move and zoom windows.
   * Website: [manytricks.com/moom](https://manytricks.com/moom/)
   * Download: [Download](https://manytricks.com/download/moom)
+* **More Docks** - A Dock on every display plus a per-display window switcher. $14.99 once, free trial; Apple silicon, macOS 14.4+.
+  * Website: [moredocks.kitpear.com](https://moredocks.kitpear.com/)
 * **Mosaic** - Optimise your workflow | Save Time | Boost Productivity.
   * Website: [lightpillar.com/mosaic.html](https://www.lightpillar.com/mosaic.html)
   * Download: [Download](https://www.lightpillar.com/mosaic-download.html)
