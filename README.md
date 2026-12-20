@@ -617,9 +617,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [mitmproxy](https://mitmproxy.org/) - Interactive intercepting HTTP proxy for penetration testers and software developers. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
 * [Proxie](https://proxie.app) - HTTP debugging proxy.
 * [Proxyman](https://proxyman.app) - Modern and intuitive HTTP debugging proxy for macOS. ![][FREE]
-* [Rockxy](https://rockxy.io) - Open-source HTTP(S) debugging proxy for intercepting, inspecting, modifying, and replaying requests. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Application to comfortably monitor your network traffic. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
-* [Tracexy](https://rockxy.io/tracexy) - Open-source, session-based network intelligence for capturing live traffic and investigating PCAP/PCAPNG files locally. [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - Native open-source Wi-Fi analyzer and network diagnostics app with real-time spectrum scanning, channel congestion visualization, and BLE device tracking. [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - The world’s foremost and widely-used network protocol analyzer. [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
 * [Apidog](https://www.apidog.com/) - All-in-One workspace for API Design, Documentation, Debug, Mock, Test.
@@ -1112,7 +1110,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Openpals](https://github.com/borjasolerme/Openpals) - Open-source, self-hosted chat app where every contact is an AI bot with its own memory, skills, automations and connected apps, running on the Claude Code or Codex plan you already have. [![][OSS]](https://github.com/borjasolerme/Openpals) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - MCP server that connects AI assistants to Apple apps.
 * [Orchbee](https://orchbee.com) - Open-source app that runs Claude Code, Codex, Antigravity CLI and 30 more coding agents side by side, each in its own terminal, and keeps them working after you close the window. [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
-* [Oya Factory (Keel)](https://oyafactory.com) - Desktop software factory for running coding agents on separate Git branches and reviewing their changes and test results. [![][OSS]](https://github.com/OyadotAI/keel)
+* [Oya Factory (Keel)](https://oyafactory.com) - Desktop software factory for running coding agents on separate Git branches and reviewing their changes and test results. [![][OSS]](https://github.com/oya-browser/keel)
 * [Papilot](https://papilot.ai) - Open-source desktop app where you annotate the compiled PDF, run coding agents like Claude Code, Codex, and Cursor in isolated Git worktrees, and review rendered before-and-after PDF diffs before merging. [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
 * [PinShell](https://pinshell.looplooptech.com/) - Open-source always-on-top HTML window that lets AI agents show content, ask questions, and receive page events over MCP or CLI. [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
 * [Pi Bot](https://pibot.space) - Open-source, local-first AI agent team that runs Claude Code, Codex, Cursor, Ollama and your own keys inside an OS sandbox, with check-first 0-token routines, MCP support and mobile approval. [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
@@ -1249,7 +1247,6 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [IINA](https://iina.io/) - The modern video player for macOS. Based on mpv, the powerful media player project. [![][OSS]](https://github.com/iina/iina) ![][FREE]
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - Native IPTV player for Xtream Codes and M3U with instant search, mpv playback, Picture in Picture and downloads. [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - The Free Software Media System. [![][OSS]](https://jellyfin.org) ![][FREE]
-* [Kaset](https://github.com/sozercan/kaset) - Native YouTube Music client for macOS. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [Kodi](https://kodi.tv/) - Open-source media center for video, music, pictures, and more. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - Lightweight menu bar per-app audio mixer and universal media key controller for web browsers and desktop players. [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
 * [Listenjar](https://listenjar.com/) - A podcast app that plays YouTube videos too, with chapters, transcripts and a sleep timer. [![][OSS]](https://github.com/listenjar/app) ![][FREE]
@@ -1706,7 +1703,6 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CodexIsland](https://github.com/ericjypark/codex-island) - Turns the MacBook notch into a Dynamic Island-style live activity for Claude Code and Codex CLI rate limits and spend, computed locally with no telemetry. [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
 * [Convrt](https://github.com/atuuuuuuu/Convrt) - Offline menu bar file converter: hold Shift while dragging files and drop them on a wheel that only shows the formats and tools that fit them, with a command-line version. [![][OSS]](https://github.com/atuuuuuuu/Convrt) ![][FREE] ![][NAT]
 * [CoreWidgets](https://ckesid.gr/corewidgets/) - Music controls, volume and brightness in the notch, a ⌥ Space launcher with clipboard history, desktop widgets and a pixel pet on the Dock. [![][OSS]](https://github.com/xSaliva/corewidgets) ![][FREE] ![][NAT]
-* [HandySwitch](https://github.com/x0c/HandySwitch) - Lightweight menu bar toggles for dark mode, prevent sleep, and scroll direction. [![][OSS]](https://github.com/x0c/HandySwitch) ![][FREE] ![][NAT]
 * [Konverter](https://github.com/davidpraznik/Konverter) - Menu bar file converter and image compressor operated by dragging files onto a radial wheel. [![][OSS]](https://github.com/davidpraznik/Konverter) ![][FREE] ![][NAT]
 * [Kumquat](https://github.com/TheAlexRay/kumquat) - Menu bar file converter: drag files, tap Shift and drop them on a wheel to convert images, audio, video and documents, compress, OCR, trim and annotate. [![][OSS]](https://github.com/TheAlexRay/kumquat) ![][FREE]
 * [Lafz Prompter](https://lafz.waqasrana.space/) - Teleprompter that sits under the MacBook notch, can hide from screen sharing, scrolls as you speak, and shows Urdu in Nastaliq. [![][OSS]](https://github.com/ranawaqas-ai/lafz-prompter) ![][FREE] ![][NAT]
