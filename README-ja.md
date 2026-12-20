@@ -1741,6 +1741,7 @@ Awesome Mac
 * [Itsytv](https://itsytv.app/) - メニューバーからApple TVを操作できるツール。 [![][OSS] ![][FREE]](https://github.com/nickustinov/itsytv-macos)
 * [Keelhaven](https://keelhaven.app) - ローカルディスク、S3、SFTP、RESTサーバーへ暗号化された restic バックアップをスケジュール実行するメニューバーアプリ。 [![][OSS]](https://github.com/shenxianpeng/keelhaven) ![][FREE]
 * [KeyStats](https://keystats.vercel.app) - 毎日のキー入力、クリック、移動、スクロールを追跡するメニューバーツール。 [![][OSS]](https://github.com/debugtheworldbot/keyStats) ![][FREE]
+* [Knot](https://github.com/jackPanyj/knot) - ウィジェット付きランチャー、スクリーンショット、画面録画、翻訳、リアルタイム二か国語字幕、ファイル変換、クリップボード履歴、二要素認証コードをまとめたオープンソースのメニューバーツールキット。 [![][OSS]](https://github.com/jackPanyj/knot) ![][FREE] ![][NAT]
 * [Later](https://getlater.app/) - ワンクリックですべてのMacアプリを後で使うために保存。 [![][OSS]](https://github.com/alyssaxuu/later/) ![][FREE]
 * [Laylakqor](https://github.com/Abbos29/laylakqor) - ウインドウの上に積もる雪を降らせ、実際の天気に合わせることもでき、画面下の雪だまりが集中タイマーになり、マウスでなでると鳴る新年のライトと雪だるまもある。 [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Ledge](https://ledgeapp.dev) - ノッチを、再生中の曲・タイマー・次の予定・天気・メモ・スリープ防止を表示するDynamic Island風のステータス領域に変える（macOS 26以降）。 [![][OSS]](https://github.com/egemertbalcik/Ledge) ![][FREE] ![][NAT]
