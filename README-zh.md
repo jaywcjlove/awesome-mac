@@ -2227,6 +2227,7 @@ Awesome Mac
 * [Sunshine](https://github.com/LizardByte/Sunshine) - 自托管的游戏串流，用于 Moonlight。[![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com) - 用于远程协助和屏幕共享的工具。![][FREE]
 * [Windows App](https://apps.apple.com/cn/app/windows-app/id1295203466?platform=mac) - 微软官方的远程桌面连接工具 [![][APP]](https://apps.apple.com/cn/app/windows-app/id1295203466?platform=mac) [![][FREE]](https://go.microsoft.com/fwlink/?linkid=868963)
+* [Zipp](https://www.zippdesk.com/) - 支持最高 4K 高刷、零知识端到端加密与 P2P 直连的跨平台低延迟远程桌面，内置远程终端与 Linux 无头 Agent。
 
 ## QuickLook插件
 

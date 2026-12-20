@@ -1803,6 +1803,7 @@ Awesome Mac
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 여러 프로토콜을 한곳에서 관리하는 원격 접속 클라이언트. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - 오픈 소스 원격 데스크톱 솔루션. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/) - 원격 지원과 화면 공유를 위한 도구. ![][FREE]
+* [Zipp](https://www.zippdesk.com/) - 제로 지식 종단간 암호화, P2P 직결, 원격 터미널, Linux 헤드리스 에이전트를 지원하는 저지연 4K 크로스 플랫폼 원격 데스크톱.
 
 ## QuickLook 플러그인
 

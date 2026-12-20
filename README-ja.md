@@ -2331,6 +2331,7 @@ Awesome Mac
 * [Sunshine](https://github.com/LizardByte/Sunshine) - Moonlight用のセルフホスト型ゲームストリームホスト。 [![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/en) - リモートサポートと画面共有のためのツール。 ![][FREE]
 * [Windows App](https://apps.apple.com/us/app/windows-app/id1295203466?platform=mac) - リモートPCまたは管理者が利用可能にした仮想アプリやデスクトップに接続。 ![][FREE]
+* [Zipp](https://www.zippdesk.com/) - ゼロ知識エンドツーエンド暗号化・P2P 直結・リモートターミナル・Linux ヘッドレスエージェントを備えた低遅延 4K クロスプラットフォームリモートデスクトップ。
 
 ## クイックルックプラグイン
 
