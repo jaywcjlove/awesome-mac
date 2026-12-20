@@ -765,6 +765,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Art Text 3](https://www.belightsoft.com/art-text/) - Software de design gráfico para lettering, tipografia e efeitos de texto.
 * [Blender](https://www.blender.org/) - Software gratuito e aberto para criação em 3D. [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - Colorpicker é uma ferramenta completa e de código aberto para manipulação de cores, com seletor de cores! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
+* [Crystal](https://crystal.design/) - Ferramenta de design de interfaces gratuita e de código aberto em que você e agentes de IA trabalham nas mesmas camadas e componentes editáveis. [![][OSS]](https://github.com/crystal-inc/crystal) ![][FREE]
 * [darktable](https://www.darktable.org) - darktable é um aplicativo de código aberto para fluxo de trabalho em fotografia e revelação de arquivos RAW. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - Removedor de fundo em lote offline para imagens.
 * [Draw.io](https://github.com/jgraph/drawio-desktop) Drawio é um aplicativo de desktop para criar diagramas e quadros brancos [![][OSS]](https://github.com/jgraph/drawio-desktop)

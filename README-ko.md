@@ -700,6 +700,7 @@ Awesome Mac
 * [Affinity Photo](https://affinity.serif.com/en-us/photo/) - 전문적인 이미지 편집 소프트웨어.
 * [Blender](https://www.blender.org/) - 무료 오픈 소스 3D 제작 소프트웨어. [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - 오픈 소스 색상 조작 및 선택 도구. [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
+* [Crystal](https://crystal.design/) - 무료 오픈 소스 UI 디자인 도구로, AI 에이전트와 함께 같은 레이어와 컴포넌트를 편집할 수 있습니다. [![][OSS]](https://github.com/crystal-inc/crystal) ![][FREE]
 * [darktable](https://www.darktable.org) - 오픈 소스 사진 워크플로우 및 RAW 현상 프로그램. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Figma](https://www.figma.com/) - 벡터 그래픽과 UI 프로토타이핑을 위한 협업 디자인 도구. ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 무료 오픈 소스 글꼴 편집기. [![][OSS]](https://github.com/fontforge) ![][FREE]
