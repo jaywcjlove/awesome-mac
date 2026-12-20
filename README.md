@@ -1682,6 +1682,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Menu Bar Tools
 
+* [agy-usage-stats](https://sameerbajaj.com/tools/agy-usage-stats/) - Real-time native menu bar monitor for Antigravity AI quotas, session usage, and project costs. [![Open-Source Software][OSS Icon]](https://github.com/sameerbajaj/agy-usage-stats) ![Freeware][Freeware Icon] ![Native App][Native Icon]
+* [CodexAccounts](https://sameerbajaj.com/tools/codex-accounts/) - Multi-account OpenAI Codex CLI rate limit monitor and quota tracker for the macOS menu bar. [![Open-Source Software][OSS Icon]](https://github.com/sameerbajaj/CodexAccounts) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Iris](https://harshwardhangalande.github.io/Iris/) - Native 20-20-20 rule eye-care & break reminder with liquid glass UI, planned routines and Force Touch trackpad haptics. [![][OSS]](https://github.com/harshwardhangalande/Iris) ![][FREE] ![][NAT]
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory and temperature, a tab to close unused apps, and manual fan control. [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
 * [adb-ble](https://github.com/ShubhamJ010/adb-ble) - macOS menu bar app that uses Bluetooth LE to sync clipboard and images, forward notifications, control calls and media, open wireless ADB on demand, and mount phone storage in Finder. It also mirrors and controls the phone screen from the Mac and installs APKs from Finder. [![][OSS]](https://github.com/ShubhamJ010/adb-ble) ![][FREE] ![][NAT]

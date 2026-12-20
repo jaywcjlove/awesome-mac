@@ -1768,6 +1768,8 @@ Awesome Mac
 
 ### 菜单栏工具
 
+* [agy-usage-stats](https://sameerbajaj.com/tools/agy-usage-stats/) - 菜单栏实时监控 Antigravity AI 配额、会话用量和项目开销的开源原生应用。 [![Open-Source Software][OSS Icon]](https://github.com/sameerbajaj/agy-usage-stats) ![Freeware][Freeware Icon] ![Native App][Native Icon]
+* [CodexAccounts](https://sameerbajaj.com/tools/codex-accounts/) - 菜单栏多账户 OpenAI Codex CLI 速率限制监控与配额追踪工具。 [![Open-Source Software][OSS Icon]](https://github.com/sameerbajaj/CodexAccounts) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [Iris](https://harshwardhangalande.github.io/Iris/) - 原生 macOS 20-20-20 护眼与休息提醒工具，支持液态毛玻璃界面、计划休息日程与触控板触觉反馈。 [![][OSS]](https://github.com/harshwardhangalande/Iris) ![][FREE] ![][NAT]
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - 适用于 Apple 芯片的轻量菜单栏系统监视器，显示 CPU、内存和温度，可关闭不用的应用，并支持手动调节风扇转速。 [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
 * [AgentBar](https://github.com/michalstrnadel/AgentBar) - 在菜单栏和刘海中显示 AI 编程代理（Claude Code、Codex、Cursor、Gemini CLI、Copilot CLI）的实时状态，并可一键允许或拒绝 Claude Code、Codex 和 Copilot 的权限请求。 [![][OSS]](https://github.com/michalstrnadel/AgentBar) ![][FREE]
