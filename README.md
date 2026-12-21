@@ -2163,6 +2163,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Show Bar](https://rept0rix.github.io/show-bar/) - Windows-style Command-Tab window switcher with live thumbnails, Dock hover window previews, window snapping, clipboard history, and a screenshot shelf. [![][OSS]](https://github.com/rept0rix/show-bar) ![][FREE] [![][APP]](https://apps.apple.com/app/id6818509447?platform=mac) ![][NAT]
 * [Show Desktop](https://stanczykwyatt.github.io/show-desktop/) - Menu bar app that hides every window with one click or a shortcut, then brings them all back exactly as they were. [![][OSS]](https://github.com/stanczykwyatt/show-desktop) ![][FREE] ![][NAT]
 * [Sidebar](https://sidebarapp.net/) - The modern Dock replacement for your Mac.
+* [Sideby](https://sidebymac.app/) - Menu bar app that switches the Spaces on all displays at once and restores saved window layouts. ![][NAT]
 * [SizeUp](https://www.irradiatedsoftware.com/sizeup/) - Powerful, keyboard-centric window management.
 * [Slate](https://github.com/jigish/slate) - Scriptable window manager configured with JavaScript. [![][OSS] ![][FREE]](https://github.com/jigish/slate)
 * [Snapback](https://snapbackapp.com) - Save and restore entire window layouts with one keystroke. ![][FREE]

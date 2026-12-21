@@ -2120,6 +2120,7 @@ Awesome Mac
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - 按场景分组应用并用一个快捷键快速切换。 [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)
 * [Show Bar](https://rept0rix.github.io/show-bar/) - 支持窗口实时缩略图的 Command-Tab 切换器、程序坞悬停窗口预览、窗口分屏吸附、剪贴板历史和截图浮窗工具。 [![][OSS]](https://github.com/rept0rix/show-bar) ![][FREE] [![][APP]](https://apps.apple.com/app/id6818509447?platform=mac) ![][NAT]
 * [Show Desktop](https://stanczykwyatt.github.io/show-desktop/) - 菜单栏应用，一键或用快捷键隐藏所有窗口来显示桌面，再按一次即可原样恢复。 [![][OSS]](https://github.com/stanczykwyatt/show-desktop) ![][FREE] ![][NAT]
+* [Sideby](https://sidebymac.app/) - 同时切换所有显示器的空间，并恢复已保存窗口布局的菜单栏应用。 ![][NAT]
 * [Slate](https://github.com/jigish/slate) - 使用 JavaScript 配置的脚本化窗口管理器。[![][OSS]](https://github.com/jigish/slate) ![][FREE]
 * [Snapback](https://snapbackapp.com) - 通过一次按键操作保存和恢复整个窗口布局。 ![][FREE]
 * [Stage Manager](https://eugene-tea.github.io/stage-manager/) - 用 Rust 编写的 Apple 台前调度替代品，重启后保留舞台，支持 Ctrl-Option-1..9 切换。 [![][OSS] ![][FREE]](https://github.com/eugene-tea/stage-manager)

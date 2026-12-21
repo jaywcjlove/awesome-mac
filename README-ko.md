@@ -1753,6 +1753,7 @@ Awesome Mac
 * [Rectangle](https://rectangleapp.com/) - 단축키 기반 창 위치 조절. [![][OSS]](https://github.com/rxhanson/Rectangle) ![][FREE]
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - 상황별로 묶은 앱 그룹을 단축키 하나로 전환하는 도구. [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)
 * [Show Desktop](https://stanczykwyatt.github.io/show-desktop/) - 클릭 한 번이나 단축키로 모든 창을 숨겨 데스크톱을 보여 주고, 다시 누르면 그대로 되돌리는 메뉴 막대 앱. [![][OSS]](https://github.com/stanczykwyatt/show-desktop) ![][FREE] ![][NAT]
+* [Sideby](https://sidebymac.app/) - 모든 디스플레이의 Space를 한 번에 전환하고 저장한 창 배치를 되돌리는 메뉴 막대 앱. ![][NAT]
 * [Slate](https://github.com/jigish/slate) - JavaScript 설정을 사용하는 스크립트형 창 관리자. [![][OSS]](https://github.com/jigish/slate) ![][FREE]
 * [Snapback](https://snapbackapp.com) - 키 한 번으로 전체 창 레이아웃을 저장하고 복원. ![][FREE]
 * [Stage Manager](https://eugene-tea.github.io/stage-manager/) - Rust로 만든 Apple 스테이지 매니저 대체 앱. 재시작 후에도 스테이지를 유지하고 Ctrl-Option-1..9로 전환. [![][OSS] ![][FREE]](https://github.com/eugene-tea/stage-manager)

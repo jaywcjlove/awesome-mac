@@ -2136,6 +2136,7 @@ Awesome Mac
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - コンテキストごとにまとめたアプリ群を1つのホットキーで切り替えるツール。 [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)
 * [Show Desktop](https://stanczykwyatt.github.io/show-desktop/) - ワンクリックまたはショートカットですべてのウインドウを隠してデスクトップを表示し、もう一度押すと元どおりに戻すメニューバーアプリ。 [![][OSS]](https://github.com/stanczykwyatt/show-desktop) ![][FREE] ![][NAT]
 * [Sidebar](http://sidebarapp.net/) - Mac用のモダンなDock代替。
+* [Sideby](https://sidebymac.app/) - すべてのディスプレイの操作スペースをまとめて切り替え、保存したウィンドウ配置を戻すメニューバーアプリ。 ![][NAT]
 * [SizeUp](http://www.irradiatedsoftware.com/sizeup/) - キーボード中心の強力なウィンドウ管理。
 * [Slate](https://github.com/jigish/slate) - JavaScript で設定するスクリプト型ウィンドウマネージャー。 [![][OSS] ![][FREE]](https://github.com/jigish/slate)
 * [Snapback](https://snapbackapp.com) - キー操作一回でウィンドウレイアウト全体を保存・復元。 ![][FREE]

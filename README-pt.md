@@ -1960,6 +1960,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Show Bar](https://rept0rix.github.io/show-bar/) - Alternador de janelas Command-Tab no estilo Windows com miniaturas ao vivo, prévias das janelas ao passar o cursor no Dock, encaixe de janelas, histórico da área de transferência e uma prateleira de capturas de tela. [![][OSS]](https://github.com/rept0rix/show-bar) ![][FREE] [![][APP]](https://apps.apple.com/app/id6818509447?platform=mac) ![][NAT]
 * [Show Desktop](https://stanczykwyatt.github.io/show-desktop/) - App na barra de menus que oculta todas as janelas com um clique ou atalho e depois as traz de volta exatamente como estavam. [![][OSS]](https://github.com/stanczykwyatt/show-desktop) ![][FREE] ![][NAT]
 * [Sidebar](https://sidebarapp.net/) - O moderno substituto do Dock para o seu Mac.
+* [Sideby](https://sidebymac.app/) - App da barra de menus que troca os Spaces de todas as telas ao mesmo tempo e restaura layouts de janelas salvos. ![][NAT]
 * [SizeUp](https://www.irradiatedsoftware.com/sizeup/) - Gerenciamento de janelas poderoso e centrado no teclado.
 * [Slate](https://github.com/jigish/slate) - Gerenciador de janelas programável, configurado com JavaScript. [![][OSS] ![][FREE]](https://github.com/jigish/slate)
 * [Snapback](https://snapbackapp.com) - Salve e restaure layouts inteiros de janelas com um único atalho. ![][FREE]
