@@ -691,6 +691,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Mocker](https://github.com/us/mocker) - Container manager built on Apple's Containerization framework. [![][OSS]](https://github.com/us/mocker) ![][FREE]
 * [Multipass](https://multipass.run/) - Ubuntu VMs on demand for any workstation. [![][OSS]](https://github.com/canonical/multipass)
 * [OrbStack](https://orbstack.dev/) - Fast, light, and simple way to run Docker containers and Linux machines on macOS. ![][FREE]
+* [OSMates](https://osmates.com/) - Virtual machine manager for Windows 11, Linux and macOS guests on Apple silicon, with a command line and an MCP server for AI agents. [![][OSS]](https://github.com/osmates/osmates) ![][FREE] ![][NAT]
 * [Parallels](https://www.parallels.com/) - Powerful, easy-to-use VM. No free upgrade for each new Mac OS.
 * [Podman Desktop](https://podman-desktop.io/) - Open-source graphical tool for managing containers and Kubernetes. [![][OSS]](https://github.com/containers/podman-desktop) ![][FREE]
 * [Rancher Desktop](https://rancherdesktop.io) - Container management and Kubernetes on the desktop. [![][OSS]](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)
@@ -1469,6 +1470,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Brave](https://brave.com/) - Web browser with an emphasis on privacy and speed. [![][OSS]](https://github.com/brave/brave-browser/) ![][FREE]
 * [Brk](https://github.com/cyang2020/brk) - Native Swift and AppKit rebuild of Arc on Chromium, with a Raycast-style command bar and AI that runs on your own Claude Code or Codex plan and local models. [![][OSS]](https://github.com/cyang2020/brk) ![][FREE]
+* [Cam](https://github.com/cam-browser/cam-browser) - Native Swift browser with real Liquid Glass that takes the page's colour, a free on-device AI helper, and a 3.8 MB app size. [![][OSS]](https://github.com/cam-browser/cam-browser) ![][FREE] ![][NAT]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Open-source Arc-style browser on Chromium (Electron) with spaces, pinned tabs, folders, a command bar and Arc import. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]
 * [ChatGPT Atlas](https://chatgpt.com/atlas/) - Browser with ChatGPT built in. ![][FREE]
 * [Chrome](https://www.google.com/chrome/) - Chrome, developed by Google ![][FREE]
@@ -2044,6 +2046,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Hourmint](https://hourmint.abdur.tech) - Menu bar time tracker for freelancers with a work log, timesheets and PDF invoices. [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Hungrymark](https://zhengying.github.io/hungrymark) - Bookmark files, folders, and links for quick menu bar access.
 * [Hyperkey](https://hyperkey.app/) - Turn Caps Lock or another modifier into a Hyper key. ![][FREE]
+* [Hypermouse](https://github.com/Dazfasta/hypermouse) - Remap every button on any mouse per app, with macros, turbo, tap/hold and a live view of which button you press. [![][OSS]](https://github.com/Dazfasta/hypermouse) ![][FREE] ![][NAT]
 * [iCMD](https://icmd.app) - Global fuzzy menu search with Vim-style navigation.
 * [InputBridge](https://fourques.github.io/InputBridge/) - Share a Mac’s keyboard and mouse with a Linux X11 desktop and drag files between Finder and Nautilus. [![][OSS]](https://github.com/Fourques/InputBridge) ![][FREE]
 * [JUMP](https://alvaldes.github.io/jump/) - Open-source tool that labels every clickable element so you can click, scroll and search any app from the keyboard. [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
@@ -2053,6 +2056,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Keylane](https://github.com/Acckion/Keylane) - Source-available keyboard launcher for macOS 26+ with app and file search, clipboard history, and system actions.
 * [Keyly](https://keyly-docs.com) - Double-tap Caps Lock to see every keyboard shortcut of the active app, read live from its menu bar. [![][OSS]](https://github.com/hoaiphongdev/keyly) ![][FREE] ![][NAT]
 * [Keytty](https://keytty.com) - App to keep your hands on the keyboard. Move, click, scroll, drag and more with a few strokes.
+* [Kumori](https://github.com/lius24/kumori) - Open-source tool that opens a ring of actions when you tap Shift while dragging a file, to convert images and Word files, copy text from images and PDFs, zip, AirDrop, and more. [![][OSS]](https://github.com/lius24/kumori) ![][FREE] ![][NAT]
 * [Launchy](https://apple.co/3PLI2AH) - An app launcher and switcher that utilizes a radial menu.
 * [Lazy](https://www.lazy-app.com/) - Keyboard-driven commands to manage your surroundings directly from your mac.
 * [Linear Mouse](https://linearmouse.app/) - Full control of mouse. Change the speed, scrolling direction, pointer type and much more. [![][OSS]](https://github.com/linearmouse/linearmouse)
