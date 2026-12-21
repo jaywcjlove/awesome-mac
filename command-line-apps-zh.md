@@ -157,6 +157,7 @@
 * [say-it](https://pronounce.renlab.ai) - 朗读开发者术语的正确发音 — 社区发音词典，收录 1650+ 带出处的词条（kubectl、nginx、GIF、JSON），基于 macOS say 命令。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 查询剩余额度并一键切换 Claude Code、Codex、Cursor、Kimi Code 与 OpenCode 多账号，无需重复登录。 [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
+* [undo](https://github.com/itsundoable/undo-cli) - 为代码、数据库和 env 文件创建保存点，AI 编程智能体所做的任何更改都能用一条命令回滚。 [![][OSS]](https://github.com/itsundoable/undo-cli) ![][FREE]
 
 ## Other
 
