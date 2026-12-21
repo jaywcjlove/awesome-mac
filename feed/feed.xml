@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:53:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:16:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>InputConfig</title>
+      <link>https://inputconfig.com</link>
+      <guid isPermaLink="false">e931215286c660ccb5aaba2c36a02adb23ed2efe:InputConfig</guid>
+      <pubDate>Mon, 21 Dec 2026 18:16:01 GMT</pubDate>
+      <category>Gaming Software</category>
+      <description>Category: Gaming Software
+App: InputConfig
+Description: Open-source controller, MIDI, and keyboard mapper that turns game controllers and adaptive controllers into a mouse and keyboard, built for accessibility.
+Website: https://inputconfig.com
+App Store: https://apps.apple.com/us/app/inputconfig/id6777759147
+Commit: Add InputConfig to Gaming Software (#6103)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e931215286c660ccb5aaba2c36a02adb23ed2efe</description>
+      <content:encoded><![CDATA[Category: Gaming Software<br/>App: InputConfig<br/>Description: Open-source controller, MIDI, and keyboard mapper that turns game controllers and adaptive controllers into a mouse and keyboard, built for accessibility.<br/>Website: https://inputconfig.com<br/>App Store: https://apps.apple.com/us/app/inputconfig/id6777759147<br/>Commit: Add InputConfig to Gaming Software (#6103)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e931215286c660ccb5aaba2c36a02adb23ed2efe]]></content:encoded>
+    </item>
     <item>
       <title>Beamstream</title>
       <link>https://getbeamstream.github.io</link>
@@ -714,21 +729,6 @@ Open Source: https://github.com/samuelsluiter-cyber/DualSenseMac
 Commit: Add DualSenseMac to Gaming Software (#5948)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09bddaee7e65b2ac852fb69a584e1814f65b3a1e</description>
       <content:encoded><![CDATA[Category: Gaming Software<br/>App: DualSenseMac<br/>Description: Native Swift 6 macOS app for PS5 DualSense &amp; DualShock 4 controllers with custom Adaptive Triggers, live USB-C Audio-to-Haptics (no BlackHole), full couch Mac control, and Wine/CrossOver UDP bridge support.<br/>Open Source: https://github.com/samuelsluiter-cyber/DualSenseMac<br/>Commit: Add DualSenseMac to Gaming Software (#5948)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09bddaee7e65b2ac852fb69a584e1814f65b3a1e]]></content:encoded>
-    </item>
-    <item>
-      <title>Holler</title>
-      <link>https://fermium.ltd.uk/apps/holler/</link>
-      <guid isPermaLink="false">302c002aeb824606ac1a440ca88c9c1776ea5c98:Holler</guid>
-      <pubDate>Wed, 16 Dec 2026 09:31:55 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: Holler
-Description: Big, loud notifications for AI agents: a chime, then the message spoken aloud and shown big on screen, through a local MCP server or HTTP API.
-Website: https://fermium.ltd.uk/apps/holler/
-Open Source: https://github.com/Fermium/holler
-Commit: Add Holler to AI Tools (#5943)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/302c002aeb824606ac1a440ca88c9c1776ea5c98</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: Holler<br/>Description: Big, loud notifications for AI agents: a chime, then the message spoken aloud and shown big on screen, through a local MCP server or HTTP API.<br/>Website: https://fermium.ltd.uk/apps/holler/<br/>Open Source: https://github.com/Fermium/holler<br/>Commit: Add Holler to AI Tools (#5943)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/302c002aeb824606ac1a440ca88c9c1776ea5c98]]></content:encoded>
     </item>
   </channel>
 </rss>
