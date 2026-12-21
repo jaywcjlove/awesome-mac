@@ -177,6 +177,7 @@
 * [mas](https://github.com/mas-cli/mas) - 간단한 Mac App Store 명령줄 인터페이스. [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [Mole](https://github.com/tw93/Mole) - 터미널에서 Mac을 정리·제거·분석·최적화·모니터링하는 도구. [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [nfd2nfc](https://github.com/elgar328/nfd2nfc) - 지정한 폴더를 감시해 NFD 파일명(분리된 한글 자모 등)을 백그라운드에서 NFC로 변환하는 도구(TUI·CLI 지원). [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
+* [nginr](https://github.com/svviitzerland/nginr) - 자동 HTTPS, HTTP 및 TCP 로드 밸런싱, 짧은 설정 파일, nginx 설정 가져오기를 지원하는 웹 서버 겸 리버스 프록시. [![][OSS]](https://github.com/svviitzerland/nginr) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - 재생성 가능한 빌드 산출물, 캐시, Xcode DerivedData를 찾아 대화형 체크리스트에서 선택한 항목만 삭제하는 터미널 디스크 정리 도구. [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - 프로세스 식별 및 심층 패킷 검사를 지원하는 크로스 플랫폼 네트워크 모니터링 TUI. [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
 * [sashko-bash](https://github.com/strtp-org/sashko-bash) - 짧은 별칭, 검색 가능한 명령 메뉴, 15가지 테마, 로컬 또는 CLI AI 모델로 명령 출력을 설명하는 ask 명령을 제공하는 오픈 소스 zsh 및 bash 설정. [![][OSS]](https://github.com/strtp-org/sashko-bash) ![][FREE]
