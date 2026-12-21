@@ -418,6 +418,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TabType](https://github.com/nilava/TabType) - Free, open-source AI autocomplete for every Mac app — on-device ghost-text suggestions powered by a local LLM (MLX); nothing leaves your Mac. [![][OSS]](https://github.com/nilava/TabType) ![][FREE]
 * [Tad](https://www.tadviewer.com) - Application for viewing and analyzing tabular data such as CSV files. [![][OSS]](https://github.com/antonycourtney/tad) ![][FREE]
 * [texifier](https://www.texifier.com/) - Great LaTeX editor for Mac with auto-update PDF and autocomplete LaTeX commands.
+* [ThreadSheet](https://apps.mooyuu.tech/threadsheet/) - Convert Slack and Discord export ZIP/JSON archives into Bates-stamped PDF exhibit binders, CSV indexes, and SHA-256 verification logs 100% offline. [![][APP]](https://apps.apple.com/us/app/threadsheet-chat-archive-pdf/id6839037700)
 * [UPDF](https://updf.com/) - Free PDF editor for reading, annotating, and editing PDFs. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
 * [Zotero](https://www.zotero.org/) - Free tool to collect, organize, annotate, cite, and share research. [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
 * [Collate](https://collate.one/get-started) - Free tool to collect, summarize and query PDFs with AI. All offline and free. [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac) ![][FREE]
