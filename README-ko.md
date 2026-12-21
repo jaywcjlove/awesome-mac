@@ -247,6 +247,7 @@ Awesome Mac
 * [Marxico](https://marxi.co/) - Evernote를 위한 섬세한 마크다운 편집기.
 * [MDViewer](https://mmmikael.github.io/mdviewer/) - 실시간 새로고침, Quick Look 미리보기, Mermaid 다이어그램, 수식, 그리고 자체 키 또는 로컬 모델을 이용한 선택적 AI 요약을 지원하는 빠른 마크다운 뷰어. [![][OSS]](https://github.com/mmmikael/mdviewer) ![][FREE]
 * [MWeb](http://www.mweb.im/) - 프로페셔널 마크다운 쓰기 및 정적 블로그 생성 앱.
+* [Nib](https://chengffei.github.io/nib/) - 파일을 렌더링된 페이지로 열어 그 자리에서 편집하는 오픈 소스 Markdown 리더 겸 편집기. 문서 옆에 Claude Code 같은 명령줄 에이전트용 터미널이 있다. [![][OSS]](https://github.com/chengffei/nib) ![][FREE] ![][NAT]
 * [Obsidian](https://obsidian.md) - 당신을 위한 영원한 제2의 뇌.
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - AI 도구가 생성한 마크다운 명세, 문서, 변경 로그를 읽는 리더. [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/app/id6758722045?platform=mac)
 * [Quill](https://quill.hridya.tech) - Claude Code, Codex, Cursor가 초안을 그 자리에서 고치고, 변경마다 유지하거나 되돌릴 수 있는 Markdown 편집기. [![][OSS]](https://github.com/hridaya423/quill) ![][FREE] ![][NAT]
