@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:42:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:53:30 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Stay Awake Timer</title>
+      <link>https://github.com/sailjkeee/stay-awake-timer</link>
+      <guid isPermaLink="false">32657159288af4f5af586fca400246bd7e47fe97:Stay Awake Timer</guid>
+      <pubDate>Mon, 21 Dec 2026 02:53:30 GMT</pubDate>
+      <category>其它实用工具 / 系统相关工具</category>
+      <description>Category: 其它实用工具 / 系统相关工具
+App: Stay Awake Timer
+Description: 在指定时间内阻止 Mac 自动睡眠，并在菜单栏显示倒计时。
+Open Source: https://github.com/sailjkeee/stay-awake-timer
+Commit: Add Stay Awake Timer to System Related Tools (#6022)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: Stay Awake Timer<br/>Description: 在指定时间内阻止 Mac 自动睡眠，并在菜单栏显示倒计时。<br/>Open Source: https://github.com/sailjkeee/stay-awake-timer<br/>Commit: Add Stay Awake Timer to System Related Tools (#6022)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97]]></content:encoded>
+    </item>
     <item>
       <title>LeanRows</title>
       <link>https://abooodbah.github.io/leanrows/</link>
@@ -716,21 +730,6 @@ Open Source: https://github.com/beyond009/luce-player
 Commit: Add Luce Player to Audio and Video Tools (#5875)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718</description>
       <content:encoded><![CDATA[Category: 音频和视频<br/>App: Luce Player<br/>Description: 开源视频播放器，MKV 里的杜比视界和 HDR 交给系统的 HDR 管线渲染，颜色与 QuickTime 一致。<br/>Website: https://luce.d0d0d9.org/<br/>Open Source: https://github.com/beyond009/luce-player<br/>Commit: Add Luce Player to Audio and Video Tools (#5875)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718]]></content:encoded>
-    </item>
-    <item>
-      <title>iphone-control</title>
-      <link>https://derrors.github.io/iphone-control/</link>
-      <guid isPermaLink="false">41087f68e9115b27918ec3bdc0c45c8e0b5b07f8:iphone-control</guid>
-      <pubDate>Mon, 14 Dec 2026 16:03:37 GMT</pubDate>
-      <category>开发者工具 / 开发者实用工具</category>
-      <description>Category: 开发者工具 / 开发者实用工具
-App: iphone-control
-Description: 单文件 Rust 守护进程、MCP 服务与 60 fps 网页控制台，无需 Xcode 或越狱即可通过 USB 或 Wi-Fi 控制真实 iPhone 和 iPad。
-Website: https://derrors.github.io/iphone-control/
-Open Source: https://github.com/Derrors/iphone-control
-Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: iphone-control<br/>Description: 单文件 Rust 守护进程、MCP 服务与 60 fps 网页控制台，无需 Xcode 或越狱即可通过 USB 或 Wi-Fi 控制真实 iPhone 和 iPad。<br/>Website: https://derrors.github.io/iphone-control/<br/>Open Source: https://github.com/Derrors/iphone-control<br/>Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8]]></content:encoded>
     </item>
   </channel>
 </rss>
