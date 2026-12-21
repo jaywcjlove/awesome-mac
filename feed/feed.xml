@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:24:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:29:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Kumori</title>
+      <link>https://github.com/lius24/kumori</link>
+      <guid isPermaLink="false">7f704bc58c4d036ca92164f0352b22b463d7de72:Kumori</guid>
+      <pubDate>Mon, 21 Dec 2026 07:29:26 GMT</pubDate>
+      <category>Utilities / Productivity</category>
+      <description>Category: Utilities / Productivity
+App: Kumori
+Description: Open-source tool that opens a ring of actions when you tap Shift while dragging a file, to convert images and Word files, copy text from images and PDFs, zip, AirDrop, and more.
+Open Source: https://github.com/lius24/kumori
+Commit: Add Kumori to Productivity (#6088)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f704bc58c4d036ca92164f0352b22b463d7de72</description>
+      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Kumori<br/>Description: Open-source tool that opens a ring of actions when you tap Shift while dragging a file, to convert images and Word files, copy text from images and PDFs, zip, AirDrop, and more.<br/>Open Source: https://github.com/lius24/kumori<br/>Commit: Add Kumori to Productivity (#6088)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f704bc58c4d036ca92164f0352b22b463d7de72]]></content:encoded>
+    </item>
     <item>
       <title>Hypermouse</title>
       <link>https://github.com/Dazfasta/hypermouse</link>
@@ -716,21 +730,6 @@ Open Source: https://github.com/Fourques/InputBridge
 Commit: Add InputBridge for Mac and Linux keyboard and mouse sharing (#5929)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200</description>
       <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: InputBridge<br/>Description: Share a Mac’s keyboard and mouse with a Linux X11 desktop and drag files between Finder and Nautilus.<br/>Website: https://fourques.github.io/InputBridge/<br/>Open Source: https://github.com/Fourques/InputBridge<br/>Commit: Add InputBridge for Mac and Linux keyboard and mouse sharing (#5929)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200]]></content:encoded>
-    </item>
-    <item>
-      <title>Adar</title>
-      <link>https://adargit.com/</link>
-      <guid isPermaLink="false">d74deffcbc92e87efc2c11538e72bde8583c6b6d:Adar</guid>
-      <pubDate>Tue, 15 Dec 2026 12:52:12 GMT</pubDate>
-      <category>Developer Tools / Version Control</category>
-      <description>Category: Developer Tools / Version Control
-App: Adar
-Description: Git client for browsing commit history and reviewing changes across worktrees.
-Website: https://adargit.com/
-Open Source: https://github.com/mikelgarciaurbina/adar
-Commit: Add Adar to Version Control in all four READMEs (#5919)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d74deffcbc92e87efc2c11538e72bde8583c6b6d</description>
-      <content:encoded><![CDATA[Category: Developer Tools / Version Control<br/>App: Adar<br/>Description: Git client for browsing commit history and reviewing changes across worktrees.<br/>Website: https://adargit.com/<br/>Open Source: https://github.com/mikelgarciaurbina/adar<br/>Commit: Add Adar to Version Control in all four READMEs (#5919)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d74deffcbc92e87efc2c11538e72bde8583c6b6d]]></content:encoded>
     </item>
   </channel>
 </rss>

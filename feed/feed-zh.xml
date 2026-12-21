@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:24:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:29:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Kumori</title>
+      <link>https://github.com/lius24/kumori</link>
+      <guid isPermaLink="false">7f704bc58c4d036ca92164f0352b22b463d7de72:Kumori</guid>
+      <pubDate>Mon, 21 Dec 2026 07:29:26 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: Kumori
+Description: 开源工具，拖动文件时轻点一下 Shift 就会弹出一圈操作，可以转换图片和 Word 文件、从图片和 PDF 中复制文字、压缩、隔空投送等。
+Open Source: https://github.com/lius24/kumori
+Commit: Add Kumori to Productivity (#6088)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f704bc58c4d036ca92164f0352b22b463d7de72</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Kumori<br/>Description: 开源工具，拖动文件时轻点一下 Shift 就会弹出一圈操作，可以转换图片和 Word 文件、从图片和 PDF 中复制文字、压缩、隔空投送等。<br/>Open Source: https://github.com/lius24/kumori<br/>Commit: Add Kumori to Productivity (#6088)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f704bc58c4d036ca92164f0352b22b463d7de72]]></content:encoded>
+    </item>
     <item>
       <title>Hypermouse</title>
       <link>https://github.com/Dazfasta/hypermouse</link>
@@ -717,20 +731,6 @@ Open Source: https://github.com/mikelgarciaurbina/adar
 Commit: Add Adar to Version Control in all four READMEs (#5919)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d74deffcbc92e87efc2c11538e72bde8583c6b6d</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: Adar<br/>Description: 可浏览提交历史并审阅多个工作树中更改的 Git 客户端。<br/>Website: https://adargit.com/<br/>Open Source: https://github.com/mikelgarciaurbina/adar<br/>Commit: Add Adar to Version Control in all four READMEs (#5919)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d74deffcbc92e87efc2c11538e72bde8583c6b6d]]></content:encoded>
-    </item>
-    <item>
-      <title>frugl</title>
-      <link>https://github.com/ambujone/frugl</link>
-      <guid isPermaLink="false">4b263e938c6fac460337a31aaf1aa161e8483e89:frugl</guid>
-      <pubDate>Tue, 15 Dec 2026 12:43:17 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: frugl
-Description: 用于构建大语言模型的开源编程语言与编译器，在训练开始前规划内存，并可在 Apple Silicon、CPU 和 CUDA 上训练小型模型。
-Open Source: https://github.com/ambujone/frugl
-Commit: Add frugl to AI Tools (#5917)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4b263e938c6fac460337a31aaf1aa161e8483e89</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: frugl<br/>Description: 用于构建大语言模型的开源编程语言与编译器，在训练开始前规划内存，并可在 Apple Silicon、CPU 和 CUDA 上训练小型模型。<br/>Open Source: https://github.com/ambujone/frugl<br/>Commit: Add frugl to AI Tools (#5917)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4b263e938c6fac460337a31aaf1aa161e8483e89]]></content:encoded>
     </item>
   </channel>
 </rss>
