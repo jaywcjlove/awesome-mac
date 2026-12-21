@@ -792,6 +792,7 @@ Awesome Mac
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - 适用于 Claude Code 的菜单栏代码块选择器和会话浏览器。 [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
 * [Cherry Studio](https://www.cherry-ai.com/) - 支持多个大语言模型（LLM）提供商的桌面客户端。 [![][OSS] ![][FREE]](https://github.com/CherryHQ/cherry-studio)
 * [Chatbox](https://chatboxai.app) - 用户友好的 AI 模型/大语言模型（GPT、Claude、Gemini、Ollama 等）桌面客户端应用。 [![][OSS] ![][FREE]](https://github.com/chatboxai/chatbox)
+* [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - 基于 Rust 构建的开源 OpenCode 桌面客户端，支持并行 Git worktree 会话、内置代码差异审查与加密移动端远程控制。 [![][OSS]](https://github.com/NeuralNomadsAI/CodeNomad) ![][FREE] ![][NAT]
 * [CodePad](https://github.com/Himanshu8881212/codepad) - 开源菜单栏应用，用 Xbox 或 PlayStation 手柄操控 Claude Code、Codex、OpenCode 和 Pi，语音转文字在本地完成。 [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - 显示 OpenAI Codex 和 Claude Code 的使用统计，无需登录。 [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [Corral](https://github.com/corral-dev/corral-apple) - 面向 Claude Code、Codex、OpenCode 与 Cursor 的原生 macOS 及 iPhone 客户端，支持分屏视图与远程会话接力。 [![][OSS]](https://github.com/corral-dev/corral-apple) ![][FREE] ![][NAT]

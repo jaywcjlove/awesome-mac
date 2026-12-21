@@ -1033,6 +1033,7 @@ Awesome Mac
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - Claude Code向けのメニューバー型ブロックピッカーおよびセッションブラウザ。 [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
 * [Cherry Studio](https://www.cherry-ai.com/) - 複数の大規模言語モデル（LLM）プロバイダーをサポートするデスクトップクライアント。 [![][OSS] ![][FREE]](https://github.com/CherryHQ/cherry-studio)
 * [Chatbox](https://chatboxai.app) - AIモデル/LLM（GPT、Claude、Gemini、Ollama...）向けのユーザーフレンドリーなデスクトップクライアントアプリ。 [![][OSS] ![][FREE]](https://github.com/chatboxai/chatbox)
+* [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - 並列 Git worktree セッション、内蔵の差分レビュー、暗号化されたモバイルリモート操作を備えた、Rust 製オープンソースの OpenCode デスクトップクライアント。 [![][OSS]](https://github.com/NeuralNomadsAI/CodeNomad) ![][FREE] ![][NAT]
 * [CodePad](https://github.com/Himanshu8881212/codepad) - Xbox や PlayStation のコントローラーで Claude Code、Codex、OpenCode、Pi を操作でき、音声入力をデバイス上で処理するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - ログイン不要でOpenAI CodexとClaude Codeの使用状況を表示。 [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [Cove](https://huyanxius.github.io/Cove/) - Claude Code と Codex 向けのネイティブ入力欄、セッションサイドバー、差分ビューアを備えた、Apple Silicon 用のオープンソースプレビュー版。 [![][OSS]](https://github.com/huyanxius/Cove) ![][FREE]
