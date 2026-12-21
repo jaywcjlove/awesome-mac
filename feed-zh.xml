@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:14:32 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CleanOverride</title>
+      <link>https://guruhat.com/apps/cleanoverride/?ref=awesome</link>
+      <guid isPermaLink="false">4d44f72dc1b144036b81bc2a1c7b2a2213b55c55:CleanOverride</guid>
+      <pubDate>Mon, 21 Dec 2026 03:14:32 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: CleanOverride
+Description: 隐藏 macOS 27.3 的“保护覆盖”药丸及其备用菜单栏图标，无需 root，也无需修改 SIP。
+Website: https://guruhat.com/apps/cleanoverride/?ref=awesome
+Open Source: https://github.com/getguruhat/CleanOverride
+Commit: Add CleanOverride to Menu Bar Tools (#6058)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: CleanOverride<br/>Description: 隐藏 macOS 27.3 的“保护覆盖”药丸及其备用菜单栏图标，无需 root，也无需修改 SIP。<br/>Website: https://guruhat.com/apps/cleanoverride/?ref=awesome<br/>Open Source: https://github.com/getguruhat/CleanOverride<br/>Commit: Add CleanOverride to Menu Bar Tools (#6058)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55]]></content:encoded>
+    </item>
     <item>
       <title>Fidget</title>
       <link>https://omesser.github.io/fidget/</link>
@@ -716,20 +731,6 @@ Open Source: https://github.com/xSaliva/corewidgets
 Commit: Add CoreWidgets to Menu Bar Tools (#5883)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: CoreWidgets<br/>Description: 在刘海中控制音乐、音量和亮度，提供带剪贴板历史的 ⌥ Space 启动器、桌面小组件，以及在程序坞上散步的像素宠物。<br/>Website: https://ckesid.gr/corewidgets/<br/>Open Source: https://github.com/xSaliva/corewidgets<br/>Commit: Add CoreWidgets to Menu Bar Tools (#5883)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20]]></content:encoded>
-    </item>
-    <item>
-      <title>HandySwitch</title>
-      <link>https://github.com/x0c/HandySwitch</link>
-      <guid isPermaLink="false">0faec1b32bacfec008e87782a496bcce297c1a20:HandySwitch</guid>
-      <pubDate>Tue, 15 Dec 2026 06:02:03 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: HandySwitch
-Description: 轻量级菜单栏快捷开关小工具（支持切换深色模式、防止休眠、滚动方向等）。
-Open Source: https://github.com/x0c/HandySwitch
-Commit: Add CoreWidgets to Menu Bar Tools (#5883)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: HandySwitch<br/>Description: 轻量级菜单栏快捷开关小工具（支持切换深色模式、防止休眠、滚动方向等）。<br/>Open Source: https://github.com/x0c/HandySwitch<br/>Commit: Add CoreWidgets to Menu Bar Tools (#5883)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20]]></content:encoded>
     </item>
   </channel>
 </rss>

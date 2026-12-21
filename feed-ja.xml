@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:14:32 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CleanOverride</title>
+      <link>https://guruhat.com/apps/cleanoverride/?ref=awesome</link>
+      <guid isPermaLink="false">4d44f72dc1b144036b81bc2a1c7b2a2213b55c55:CleanOverride</guid>
+      <pubDate>Mon, 21 Dec 2026 03:14:32 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: CleanOverride
+Description: macOS 27.3 の Protection Override のピルと、代替のメニューバーアイコンを非表示にする。root 権限や SIP の変更は不要。
+Website: https://guruhat.com/apps/cleanoverride/?ref=awesome
+Open Source: https://github.com/getguruhat/CleanOverride
+Commit: Add CleanOverride to Menu Bar Tools (#6058)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: CleanOverride<br/>Description: macOS 27.3 の Protection Override のピルと、代替のメニューバーアイコンを非表示にする。root 権限や SIP の変更は不要。<br/>Website: https://guruhat.com/apps/cleanoverride/?ref=awesome<br/>Open Source: https://github.com/getguruhat/CleanOverride<br/>Commit: Add CleanOverride to Menu Bar Tools (#6058)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55]]></content:encoded>
+    </item>
     <item>
       <title>Fidget</title>
       <link>https://omesser.github.io/fidget/</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/xSaliva/corewidgets
 Commit: Add CoreWidgets to Menu Bar Tools (#5883)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: CoreWidgets<br/>Description: ノッチで音楽・音量・明るさを操作でき、クリップボード履歴付きの ⌥ Space ランチャー、デスクトップウィジェット、Dock を歩くピクセルペットも備える。<br/>Website: https://ckesid.gr/corewidgets/<br/>Open Source: https://github.com/xSaliva/corewidgets<br/>Commit: Add CoreWidgets to Menu Bar Tools (#5883)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20]]></content:encoded>
-    </item>
-    <item>
-      <title>Luce Player</title>
-      <link>https://luce.d0d0d9.org/</link>
-      <guid isPermaLink="false">b84fb75a9926768b066e900d36e642e533d31718:Luce Player</guid>
-      <pubDate>Mon, 14 Dec 2026 16:30:28 GMT</pubDate>
-      <category>オーディオ・ビデオツール</category>
-      <description>Category: オーディオ・ビデオツール
-App: Luce Player
-Description: MKV の Dolby Vision と HDR をシステム標準の HDR パイプラインで再生し、QuickTime と同じ色で表示するオープンソースのビデオプレーヤー。
-Website: https://luce.d0d0d9.org/
-Open Source: https://github.com/beyond009/luce-player
-Commit: Add Luce Player to Audio and Video Tools (#5875)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Luce Player<br/>Description: MKV の Dolby Vision と HDR をシステム標準の HDR パイプラインで再生し、QuickTime と同じ色で表示するオープンソースのビデオプレーヤー。<br/>Website: https://luce.d0d0d9.org/<br/>Open Source: https://github.com/beyond009/luce-player<br/>Commit: Add Luce Player to Audio and Video Tools (#5875)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718]]></content:encoded>
     </item>
   </channel>
 </rss>
