@@ -1919,6 +1919,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DropKeeper](https://direcat.net/dropkeeper/) - Open-source app that gives every new download an expiry and moves expired files to the Trash, with Undo. [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [eZip](https://ezip.awehunt.com) - Lightweight archive tool for ZIP, RAR, 7Z, and other common formats. ![][FREE]
 * [Fileside](https://www.fileside.app) - A modern, tiling file manager with unlimited panes.
+* [FolderCascade](https://diametrica.software/software/foldercascade/) - Applies a color tag to a folder and its subfolders in one step, with a preview, and tags new subfolders automatically. [![][APP]](https://apps.apple.com/app/foldercascade/id6755820736?platform=mac)
 * [Folders File Manager](https://foldersapp.dev) - A file manager with an expandable folder tree, similar to that of Windows Explorer.
 * [Hazel](https://www.noodlesoft.com) - Automated file organization for your Mac. Responsibly and beautifully designed.
 * [Keka](https://www.keka.io) - Open-source compression and extraction tool with broad format support. ![][FREE] [![][APP]](https://apps.apple.com/app/keka/id470158793?platform=mac)
