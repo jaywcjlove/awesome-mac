@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:31:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:06:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Murmela</title>
+      <link>https://murmela.com</link>
+      <guid isPermaLink="false">2d5f63e5c51bf2769169b74d845c8c758840d537:Murmela</guid>
+      <pubDate>Mon, 21 Dec 2026 11:06:27 GMT</pubDate>
+      <category>音声テキスト変換</category>
+      <description>Category: 音声テキスト変換
+App: Murmela
+Description: ディクテーション、翻訳、ファイルの文字起こしをすべてデバイス上で行い、クラウドモードもアカウントも不要なオープンソースのツール。
+Website: https://murmela.com
+Open Source: https://github.com/0561joni/murmela-app
+Commit: Add Murmela to Voice-to-Text (#6098)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537</description>
+      <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Murmela<br/>Description: ディクテーション、翻訳、ファイルの文字起こしをすべてデバイス上で行い、クラウドモードもアカウントも不要なオープンソースのツール。<br/>Website: https://murmela.com<br/>Open Source: https://github.com/0561joni/murmela-app<br/>Commit: Add Murmela to Voice-to-Text (#6098)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537]]></content:encoded>
+    </item>
     <item>
       <title>Cam</title>
       <link>https://github.com/cam-browser/cam-browser</link>
@@ -715,21 +730,6 @@ Open Source: https://github.com/daedlock/hyperbox
 Commit: Add Hyperbox to Email Clients (#5939)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc</description>
       <content:encoded><![CDATA[Category: コミュニケーション / メールクライアント<br/>App: Hyperbox<br/>Description: オフライン検索を備え、HTML メールを Web ビューなしで描画する、Rust と Qt で書かれたオープンソースのメール・カレンダークライアント。<br/>Website: https://hyperbox.email<br/>Open Source: https://github.com/daedlock/hyperbox<br/>Commit: Add Hyperbox to Email Clients (#5939)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc]]></content:encoded>
-    </item>
-    <item>
-      <title>InputBridge</title>
-      <link>https://fourques.github.io/InputBridge/</link>
-      <guid isPermaLink="false">bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200:InputBridge</guid>
-      <pubDate>Wed, 16 Dec 2026 06:24:17 GMT</pubDate>
-      <category>ユーティリティ / 生産性ツール</category>
-      <description>Category: ユーティリティ / 生産性ツール
-App: InputBridge
-Description: Mac のキーボードとマウスで Linux X11 を操作し、Finder と Nautilus の間でファイルをドラッグ＆ドロップできるツール。
-Website: https://fourques.github.io/InputBridge/
-Open Source: https://github.com/Fourques/InputBridge
-Commit: Add InputBridge for Mac and Linux keyboard and mouse sharing (#5929)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: InputBridge<br/>Description: Mac のキーボードとマウスで Linux X11 を操作し、Finder と Nautilus の間でファイルをドラッグ＆ドロップできるツール。<br/>Website: https://fourques.github.io/InputBridge/<br/>Open Source: https://github.com/Fourques/InputBridge<br/>Commit: Add InputBridge for Mac and Linux keyboard and mouse sharing (#5929)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bd7e4971a770ca2ef2fc7c1bed2dc0bcf07c8200]]></content:encoded>
     </item>
   </channel>
 </rss>
