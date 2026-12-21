@@ -882,6 +882,7 @@ Awesome Mac
 * [AInnotator](https://github.com/porco-rs/ainnotator) - 番号付きのマーク、メモ、黒塗りを、それだけで内容が伝わる1枚の画像にまとめ、SSH経由でもClaude Code、Codex、ChatGPTに貼り付けられるスクリーンショット注釈ツール。 [![][OSS]](https://github.com/porco-rs/ainnotator) ![][FREE]
 * [capcap](https://capcap.skyrin.fun) - Commandキーのダブルタップでキャプチャ、注釈、スクロールキャプチャ、美化、ピン留め、画像ホスティングへのアップロードに対応するネイティブなメニューバースクリーンショットツール。 [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Macの画面をキャプチャする優れた方法を発見。
+* [Clip](https://chengffei.github.io/clip/) - ⌘ を 2 回押して起動するオープンソースのスクリーンショットツール。注釈、スクロールキャプチャ、範囲録画、オンデバイス OCR に対応し、内蔵の MCP サーバーで AI クライアントにも画面を見せられる。 [![][OSS]](https://github.com/chengffei/clip) ![][FREE] ![][NAT]
 * [CloudApp](https://www.getcloudapp.com/) - 視覚のスピードで仕事を。 ![][FREE]
 * [DingCode](https://dingkit.dev) - 885 KB のネイティブ Swift/AppKit 画面ピン留め＆ゼロ依存 stdio MCP ツール。`⌥⌘A` で UI 要素をクリックするだけで座標・オンデバイス Vision OCR・DOM セレクタを Claude Code や Cursor に渡せます。 [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
 * [Dropbox](https://www.dropbox.com/) - Dropboxアプリは簡単なスクリーンショットのキャプチャと共有を提供。 ![][FREE]

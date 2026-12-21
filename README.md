@@ -884,6 +884,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [AInnotator](https://github.com/porco-rs/ainnotator) - Screenshot annotation tool that turns numbered marks, notes, and redactions into one self-explaining image to paste into Claude Code, Codex, or ChatGPT, including over SSH. [![][OSS]](https://github.com/porco-rs/ainnotator) ![][FREE]
 * [capcap](https://capcap.skyrin.fun) - Native menu bar screenshot tool with double-tap Command capture, annotation, scrolling capture, beautify, pinning, and image-host upload. [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Discover a superior way to capture your Mac's screen.
+* [Clip](https://chengffei.github.io/clip/) - Open-source screenshot tool triggered by double-tapping ⌘, with annotation, scrolling capture, region recording and on-device OCR, plus a built-in MCP server so AI clients can see your screen. [![][OSS]](https://github.com/chengffei/clip) ![][FREE] ![][NAT]
 * [CloudApp](https://www.getcloudapp.com/) - Work at the speed of sight. ![][FREE]
 * [DingCode](https://dingkit.dev) - 885 KB native Swift/AppKit screen-pin overlay and zero-dependency stdio MCP server that hands Claude Code, Cursor, and Codex exact UI coordinates, on-device Vision OCR, and DOM selectors without wasting tokens on full-screen PNGs. [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
 * [Dropbox](https://www.dropbox.com/) - Dropbox app offers easy screenshot capturing and sharing ![][FREE]
