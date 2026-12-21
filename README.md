@@ -1781,6 +1781,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [LuxShot](https://github.com/lukebuild/LuxShot) - Native and privacy-first menu bar OCR tool. [![][OSS]](https://github.com/lukebuild/LuxShot) ![][FREE]
 * [MacQoL](https://github.com/ThiloICNS/MacQoL) - Open-source menu bar toolkit for window snapping and layouts, clipboard history, OCR, and screenshot pins that keep updating live. [![][OSS]](https://github.com/ThiloICNS/MacQoL) ![][FREE] ![][NAT]
 * [MacTools](https://github.com/ggbond268/MacTools) - Open-source menu bar toolkit with plugins for display controls, system toggles, cleanup, device status, and everyday utilities. [![][OSS]](https://github.com/ggbond268/MacTools) ![][FREE] ![][NAT]
+* [MakMiau](https://makmiau.com/en/) - A black cat that lives in the menu bar, pounces on the cursor, naps while you type and can close Instagram or TikTok when you stay too long. ![][FREE] ![][NAT]
 * [Mask This](https://github.com/tseylerd/MaskThis) - Menu bar app that masks sensitive information in the clipboard. [![][OSS]](https://github.com/tseylerd/MaskThis) ![][FREE]
 * [MeetingBar](https://meetingbar.onrender.com) - Menu bar app for your calendar meetings  [![][OSS] ![][FREE]](https://github.com/leits/MeetingBar)
 * [MemStats](https://memstats.chungxon.dev/) - Menu bar memory monitor that splits RAM usage by user account, groups helper processes into apps, and shows memory pressure and swap. [![][OSS]](https://github.com/sown-oss/MemStats) ![][FREE] ![][NAT]
