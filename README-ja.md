@@ -1730,6 +1730,7 @@ Awesome Mac
 * [Dozer](https://github.com/Mortennn/Dozer) - macOSのメニューバーアイテムを非表示にする。 [![][OSS] ![][FREE]](https://github.com/Mortennn/Dozer)
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - macOSのメニューバーの色と形を変えるツール。画面に合わせたライブカラー、グラデーション、音楽ビジュアライザー、アプリごとのプロファイル。
 * [DynamicHorizon](https://dynamichorizon.app) - ノッチにメディア操作、通知、システム表示を追加するツール。
+* [Ember](https://www.getember.online) - 再生中の音楽、ライブアクティビティ、タイマー、AirDrop対応のファイルシェルフ、カレンダーをノッチにまとめ、ノッチのないMacや外部ディスプレイでも動作するオープンソースのDynamic Island。 [![][OSS]](https://github.com/shajiyev/Ember_Dynamic_Island) ![][FREE] ![][NAT]
 * [Eye Timer](https://adelmaer.com/eyetimer) - 目の疲れを防ぐための休憩タイマーMacアプリ。 [![][APP]](https://apps.apple.com/us/app/eye-timer/id1485856873?platform=mac)
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - メニューバーの下と Dock に飾るクリスマスライトと、ウインドウの上に積もる雪。 [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Fishing Funds](https://ff.1zilc.top) - メニューバーに中国のファンドのリアルタイムトレンドを表示。 [![][OSS]](https://github.com/1zilc/fishing-funds) ![][FREE]
