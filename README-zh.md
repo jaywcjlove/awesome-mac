@@ -1373,7 +1373,6 @@ Awesome Mac
 
 * [115](http://pc.115.com/) - 115 云客户端。![][FREE]
 * [123云盘](https://www.123pan.com/) - 123 云盘客户端。![][FREE]
-* [Dropbox](http://www.dropboxchina.com/Download/dropbox-for-mac.html) - 云存储与文件同步服务。![][FREE]
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - 定时、只读、支持版本保留的 Google Drive 备份工具，可备份至外接硬盘或 SMB NAS，支持恢复校验与可切换的 Mac OS X 10.4 Tiger 外观。 [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
 * [NextCloud](https://nextcloud.com/) - 基于 ownCloud 完全开源免费开源，企业文件同步和共享。 ![][OSS]
 * [Mega](https://mega.nz) - 免费的云服务，提供 50GB 的免费存储空间。![][FREE]
