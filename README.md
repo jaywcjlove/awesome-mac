@@ -1737,6 +1737,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Not Boring Notch](https://github.com/AllenReder/not-boring-notch) - Notch app for coding agent status (Claude Code, Codex, pi, OpenCode), music with synced lyrics, a file shelf and an app launcher. [![][OSS]](https://github.com/AllenReder/not-boring-notch) ![][FREE] ![][NAT]
 * [Bye AppQuit](https://github.com/designsbymuzeer/Bye-Mac-App) - A minimal menu bar app to quickly view and kill running processes. [![][OSS]](https://github.com/designsbymuzeer/Bye-Mac-App) ![][FREE]
 * [CablePeek](https://cablepeek.pages.dev) - Shows the USB-C link speed at the screen edge next to the port when you plug in, with eject on hover. [![][OSS]](https://github.com/diegobruegger-prog/cablepeek) ![][FREE]
+* [Cursometer](https://cursometer.com) - A pedometer for your mouse: shows how far your cursor travels every day in meters and kilometers, with charts and achievements. ![][FREE] ![][NAT]
 * [Daily Wallpaper](https://itsnajam.github.io/daily-wallpaper/) - Menu bar app that sets the Bing photo of the day as your desktop and lock screen wallpaper. [![][OSS]](https://github.com/itsnajam/daily-wallpaper) ![][FREE]
 * [DayBar](https://wangchujiang.com/daybar/) - An application that can display the local date and reminder events in the menu bar. [![][APP]](https://apps.apple.com/app/daybar/6739052447?platform=mac)
 * [Dato](https://sindresorhus.com/dato) - A better menu bar clock with calendar, events, and time zones. [![][APP]](https://apps.apple.com/us/app/dato/id1470584107?platform=mac)
