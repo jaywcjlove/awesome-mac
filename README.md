@@ -2378,6 +2378,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Steam Link](https://apps.apple.com/us/app/steam-link/id1246969117?platform=mac) - The Steam Link app allows you to play your Steam games across all your computers. ![][FREE]
 * [Sunshine](https://github.com/LizardByte/Sunshine) - Self-hosted game stream host for Moonlight. [![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/en) - Remote support and screen sharing tool. ![][FREE]
+* [Tele](https://teleportez.moi/) - Open app windows from another Mac on yours, with their sound and your own webcam and microphone.
 * [Windows App](https://apps.apple.com/us/app/windows-app/id1295203466?platform=mac) - Connect to a remote PC or virtual apps and desktops made available by your admin. ![][FREE]
 
 ## QuickLook Plugins

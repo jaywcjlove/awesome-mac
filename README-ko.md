@@ -1821,6 +1821,7 @@ Awesome Mac
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 여러 프로토콜을 한곳에서 관리하는 원격 접속 클라이언트. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - 오픈 소스 원격 데스크톱 솔루션. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/) - 원격 지원과 화면 공유를 위한 도구. ![][FREE]
+* [Tele](https://teleportez.moi/) - 다른 Mac의 앱 창을 내 Mac에서 열고, 소리는 물론 내 카메라와 마이크도 사용할 수 있습니다.
 
 ## QuickLook 플러그인
 
