@@ -1669,6 +1669,7 @@ Awesome Mac
 * [Fidget](https://omesser.github.io/fidget/) - 찌르거나 던지거나, 빙의해 플랫포머 게임처럼 데스크톱에서 직접 조종할 수 있는 데스크톱 펫으로, 이미 쓰고 있는 AI 에이전트를 통해 캐릭터답게 말을 겁니다. [![][OSS]](https://github.com/omesser/fidget) ![][FREE]
 * [Zapthen](https://zapthen.com) - 마우스 오른쪽 버튼을 길게 눌러 런처 패널을 여는 메뉴 막대 도구. 텍스트 선택 액션 바, 클립보드 기록, 메모를 제공하며 데이터는 로컬에 저장됩니다. [![Open-Source Software][OSS Icon]](https://github.com/depthsky2016/zapthen) ![Freeware][Freeware Icon]
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - 메뉴 막대에서 기능 키를 빠르게 호출하는 도구. [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
+* [Foca](https://foca.work/) - 집중할 때 도움이 되는 환경음과 휴식 시간의 가이드 스트레칭을 제공하는 Mac용 뽀모도로 타이머. ![][FREE] [![][APP]](https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217?platform=mac)
 * [Freeter](https://freeter.io/) - 앱, 링크, 파일을 프로젝트별로 정리하는 작업 공간 도구. [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
 * [Glide](https://github.com/Vatsal057/Glide) - 가볍고 무료인 트랙패드 제스처, 물리 엣지 슬라이더, TrackPoint 모드 및 전역 단축키 도구. [![][OSS]](https://github.com/Vatsal057/Glide) ![][FREE] ![][NAT]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Touch Bar에 촉각 피드백을 추가하는 도구. [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
