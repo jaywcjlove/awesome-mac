@@ -5,9 +5,68 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:37:57 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Deckle</title>
+      <link>https://kelvanic.com/products/deckle/</link>
+      <guid isPermaLink="false">af221336d88aad68feeaf9255838c5aeb0844928:Deckle</guid>
+      <pubDate>Mon, 21 Dec 2026 03:37:57 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Deckle
+Description: 클릭을 방해하지 않고 Mac 화면에 종이 질감을 덧씌우는 메뉴 막대 앱입니다.
+Website: https://kelvanic.com/products/deckle/
+Open Source: https://github.com/Kelvanic/deckle
+Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Deckle<br/>Description: 클릭을 방해하지 않고 Mac 화면에 종이 질감을 덧씌우는 메뉴 막대 앱입니다.<br/>Website: https://kelvanic.com/products/deckle/<br/>Open Source: https://github.com/Kelvanic/deckle<br/>Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Intercom</title>
+      <link>https://github.com/Bill-Fei/ai-intercom</link>
+      <guid isPermaLink="false">2d2b505e3154de3eb35b6ce6f9983666956f254a:AI Intercom</guid>
+      <pubDate>Mon, 21 Dec 2026 03:29:27 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: AI Intercom
+Description: 기기에서 표준 중국어를 인식하고 OpenAI 호환 모델을 직접 선택할 수 있는 음성 비서.
+Open Source: https://github.com/Bill-Fei/ai-intercom
+Commit: Add AI Intercom to AI Tools (#6068)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: AI Intercom<br/>Description: 기기에서 표준 중국어를 인식하고 OpenAI 호환 모델을 직접 선택할 수 있는 음성 비서.<br/>Open Source: https://github.com/Bill-Fei/ai-intercom<br/>Commit: Add AI Intercom to AI Tools (#6068)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a]]></content:encoded>
+    </item>
+    <item>
+      <title>SnipTick</title>
+      <link>https://sniptick.soaring-labs.com/</link>
+      <guid isPermaLink="false">473e962563ac24ee645676a5c5be062ffacf9b29:SnipTick</guid>
+      <pubDate>Mon, 21 Dec 2026 03:17:28 GMT</pubDate>
+      <category>디자인 및 제품 / 스크린샷 도구</category>
+      <description>Category: 디자인 및 제품 / 스크린샷 도구
+App: SnipTick
+Description: 주석, 스크린샷 고정, 스크롤 캡처 및 온디바이스 OCR을 지원하는 오픈 소스 스크린샷 도구.
+Website: https://sniptick.soaring-labs.com/
+Open Source: https://github.com/SoaringLabs/SnipTick
+Commit: Add SnipTick screenshot tool (#6066)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/473e962563ac24ee645676a5c5be062ffacf9b29</description>
+      <content:encoded><![CDATA[Category: 디자인 및 제품 / 스크린샷 도구<br/>App: SnipTick<br/>Description: 주석, 스크린샷 고정, 스크롤 캡처 및 온디바이스 OCR을 지원하는 오픈 소스 스크린샷 도구.<br/>Website: https://sniptick.soaring-labs.com/<br/>Open Source: https://github.com/SoaringLabs/SnipTick<br/>Commit: Add SnipTick screenshot tool (#6066)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/473e962563ac24ee645676a5c5be062ffacf9b29]]></content:encoded>
+    </item>
+    <item>
+      <title>CleanOverride</title>
+      <link>https://guruhat.com/apps/cleanoverride/?ref=awesome</link>
+      <guid isPermaLink="false">4d44f72dc1b144036b81bc2a1c7b2a2213b55c55:CleanOverride</guid>
+      <pubDate>Mon, 21 Dec 2026 03:14:32 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: CleanOverride
+Description: macOS 27.3의 Protection Override 알약 표시와 대체 메뉴 막대 아이콘을 숨깁니다. root 권한이나 SIP 변경이 필요 없습니다.
+Website: https://guruhat.com/apps/cleanoverride/?ref=awesome
+Open Source: https://github.com/getguruhat/CleanOverride
+Commit: Add CleanOverride to Menu Bar Tools (#6058)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: CleanOverride<br/>Description: macOS 27.3의 Protection Override 알약 표시와 대체 메뉴 막대 아이콘을 숨깁니다. root 권한이나 SIP 변경이 필요 없습니다.<br/>Website: https://guruhat.com/apps/cleanoverride/?ref=awesome<br/>Open Source: https://github.com/getguruhat/CleanOverride<br/>Commit: Add CleanOverride to Menu Bar Tools (#6058)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55]]></content:encoded>
+    </item>
     <item>
       <title>Fidget</title>
       <link>https://omesser.github.io/fidget/</link>
@@ -672,65 +731,6 @@ Open Source: https://github.com/stefankommm/dayslats
 Commit: Add Dayslats (#5898)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c3bf7951569d213efad0f484123f39c88fd4140a</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: Dayslats<br/>Description: 마감일까지 남은 날짜와 지나간 기간의 비율을 데스크톱에 보여 주는 오픈소스 카운트다운 위젯.<br/>Open Source: https://github.com/stefankommm/dayslats<br/>Commit: Add Dayslats (#5898)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c3bf7951569d213efad0f484123f39c88fd4140a]]></content:encoded>
-    </item>
-    <item>
-      <title>QuotaView</title>
-      <link>https://quotaview.app/ko/</link>
-      <guid isPermaLink="false">7916e4509543e8cfd2fbbe6a6c67c094ce82ec17:QuotaView</guid>
-      <pubDate>Tue, 15 Dec 2026 06:14:42 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: QuotaView
-Description: Mac의 다이내믹 아일랜드에서 AI 코딩 에이전트 17개의 작업, Claude Code 승인 요청, Codex 초기화 크레딧을 확인할 수 있으며 오픈 소스 버전과 정식 버전을 제공합니다.
-Website: https://quotaview.app/ko/
-Open Source: https://github.com/Duoasa/QuotaView
-Commit: Add QuotaView to AI Tools in four languages (#5889)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7916e4509543e8cfd2fbbe6a6c67c094ce82ec17</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: QuotaView<br/>Description: Mac의 다이내믹 아일랜드에서 AI 코딩 에이전트 17개의 작업, Claude Code 승인 요청, Codex 초기화 크레딧을 확인할 수 있으며 오픈 소스 버전과 정식 버전을 제공합니다.<br/>Website: https://quotaview.app/ko/<br/>Open Source: https://github.com/Duoasa/QuotaView<br/>Commit: Add QuotaView to AI Tools in four languages (#5889)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7916e4509543e8cfd2fbbe6a6c67c094ce82ec17]]></content:encoded>
-    </item>
-    <item>
-      <title>PurrCore</title>
-      <link>https://github.com/aliaksandryasiukatsis/purrcore</link>
-      <guid isPermaLink="false">c5ad6fb1b83d033a3b48241e24b9fcad2a566201:PurrCore</guid>
-      <pubDate>Tue, 15 Dec 2026 06:09:18 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: PurrCore
-Description: CPU 부하에 따라 내 반려동물이 달리는 속도가 달라지고 GPU, 메모리, 스왑 사용량도 확인할 수 있는 가벼운 메뉴 막대 모니터.
-Open Source: https://github.com/aliaksandryasiukatsis/purrcore
-Commit: Add PurrCore to Menu Bar Tools (#5018)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5ad6fb1b83d033a3b48241e24b9fcad2a566201</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: PurrCore<br/>Description: CPU 부하에 따라 내 반려동물이 달리는 속도가 달라지고 GPU, 메모리, 스왑 사용량도 확인할 수 있는 가벼운 메뉴 막대 모니터.<br/>Open Source: https://github.com/aliaksandryasiukatsis/purrcore<br/>Commit: Add PurrCore to Menu Bar Tools (#5018)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5ad6fb1b83d033a3b48241e24b9fcad2a566201]]></content:encoded>
-    </item>
-    <item>
-      <title>CoreWidgets</title>
-      <link>https://ckesid.gr/corewidgets/</link>
-      <guid isPermaLink="false">0faec1b32bacfec008e87782a496bcce297c1a20:CoreWidgets</guid>
-      <pubDate>Tue, 15 Dec 2026 06:02:03 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: CoreWidgets
-Description: 노치에서 음악, 음량, 밝기를 조절하고, 클립보드 기록이 있는 ⌥ Space 런처와 데스크톱 위젯, Dock 위를 걷는 픽셀 펫을 제공하는 앱.
-Website: https://ckesid.gr/corewidgets/
-Open Source: https://github.com/xSaliva/corewidgets
-Commit: Add CoreWidgets to Menu Bar Tools (#5883)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: CoreWidgets<br/>Description: 노치에서 음악, 음량, 밝기를 조절하고, 클립보드 기록이 있는 ⌥ Space 런처와 데스크톱 위젯, Dock 위를 걷는 픽셀 펫을 제공하는 앱.<br/>Website: https://ckesid.gr/corewidgets/<br/>Open Source: https://github.com/xSaliva/corewidgets<br/>Commit: Add CoreWidgets to Menu Bar Tools (#5883)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20]]></content:encoded>
-    </item>
-    <item>
-      <title>Luce Player</title>
-      <link>https://luce.d0d0d9.org/</link>
-      <guid isPermaLink="false">b84fb75a9926768b066e900d36e642e533d31718:Luce Player</guid>
-      <pubDate>Mon, 14 Dec 2026 16:30:28 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: Luce Player
-Description: MKV의 Dolby Vision과 HDR을 시스템 HDR 파이프라인으로 재생해 QuickTime과 같은 색을 보여 주는 오픈 소스 비디오 플레이어.
-Website: https://luce.d0d0d9.org/
-Open Source: https://github.com/beyond009/luce-player
-Commit: Add Luce Player to Audio and Video Tools (#5875)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Luce Player<br/>Description: MKV의 Dolby Vision과 HDR을 시스템 HDR 파이프라인으로 재생해 QuickTime과 같은 색을 보여 주는 오픈 소스 비디오 플레이어.<br/>Website: https://luce.d0d0d9.org/<br/>Open Source: https://github.com/beyond009/luce-player<br/>Commit: Add Luce Player to Audio and Video Tools (#5875)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718]]></content:encoded>
     </item>
   </channel>
 </rss>

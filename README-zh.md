@@ -644,6 +644,7 @@ Awesome Mac
 * [Snapzy](https://snapzy.app/) - 支持截图、屏幕录制、标注和视频编辑的免费开源原生 macOS 应用。 [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
 * [Snip](http://snip.qq.com/) - 高效的截图工具，支持滚动截屏，腾讯作品。![][FREE]
 * [Snipaste](https://zh.snipaste.com/) - 一个简单但强大的截图工具。![][FREE]
+* [SnipTick](https://sniptick.soaring-labs.com/) - 支持标注、截图贴图、滚动截图和本机 OCR 的开源截图工具。 [![][OSS]](https://github.com/SoaringLabs/SnipTick) ![][FREE] ![][NAT]
 * [Teampaper Snap](http://teampaper.me/snap/) - 为设计师量身定做的屏幕截图兼注释工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/monosnap/id1199502670?platform=mac)
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - 支持标注、自定义边框和本地 OCR 的免费原生截图编辑器（尚未经 Apple 公证的预览版）。 [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - 开源的截图工具，支持 macOS 和 Windows，提供箭头、编号标注，以及不读取被遮挡像素的模糊。 [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
@@ -763,6 +764,7 @@ Awesome Mac
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - 本地优先的 TUI，可检查 AI 编程代理会话、成本、Token、延迟、工具失败、健康度和差异。 [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
 * [agy-switcher](https://github.com/ParsifalC/agy-switcher) - 面向 Google Antigravity Desktop 的纯本地 Swift 多账号切换命令行工具，零网络请求、无号池不分发，支持无损添号（不吊销旧 Token）、告别 macOS 钥匙串连环弹窗、事务自动回滚及跨设备加密迁移。 [![][OSS]](https://github.com/ParsifalC/agy-switcher) ![][FREE] ![][NAT]
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - 开源菜单栏应用，显示 Claude、Codex、Copilot、Gemini CLI 和 Cursor 的用量限额，列出所有正在运行的代理会话，并可直接在通知中回应它们的权限请求。 [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
+* [AI Intercom](https://github.com/Bill-Fei/ai-intercom) - 在本机识别普通话的语音助手，可自行接入兼容 OpenAI 接口的模型。 [![][OSS]](https://github.com/Bill-Fei/ai-intercom) ![][FREE] ![][NAT]
 * [Airbag](https://github.com/a1murt/airbag) - 在 AI 编程代理执行可能修改文件的 shell 命令前为项目创建快照的开源菜单栏应用，误删的文件和被清空的 .env 可一键恢复。 [![][OSS]](https://github.com/a1murt/airbag) ![][FREE] ![][NAT]
 * [AppleAi](https://github.com/bunnysayzz/AppleAI) - 一键快捷访问菜单栏中的多款 AI 助手。 [![][OSS]](https://github.com/bunnysayzz/AppleAI)
 * [Apple On-Device OpenAI](https://github.com/gety-ai/apple-on-device-openai) - 将 Apple 端侧模型封装为 OpenAI 兼容 API 的工具。 [![][OSS]](https://github.com/gety-ai/apple-on-device-openai) ![][FREE]
@@ -1787,6 +1789,7 @@ Awesome Mac
 * [ChargeMonitor](https://github.com/CrashSystemZ/ChargeMonitor) - 显示实时充电状态和能耗信息的菜单栏电池监控工具。![][FREE] [![][OSS]](https://github.com/CrashSystemZ/ChargeMonitor)
 * [ClangNotch](https://github.com/Clang-error/clangnotch) - 开源刘海监控工具，支持查看 Claude Code、Codex 和 Gemini 的会话状态与用量限额，在刘海内直接审批权限、回答提问、执行 PreToolUse 安全检查，并支持 iPhone 联动审批。 [![][OSS]](https://github.com/Clang-error/clangnotch) ![][FREE] ![][NAT]
 * [Claude Accounts](https://github.com/jomonkj/claude-accounts) - 一键在多个账号之间切换 Claude 桌面应用，不会丢失会话。 [![][OSS]](https://github.com/jomonkj/claude-accounts) ![][FREE] ![][NAT]
+* [CleanOverride](https://guruhat.com/apps/cleanoverride/?ref=awesome) - 隐藏 macOS 27.3 的“保护覆盖”药丸及其备用菜单栏图标，无需 root，也无需修改 SIP。 [![][OSS]](https://github.com/getguruhat/CleanOverride) ![][FREE] ![][NAT]
 * [ClickSound](https://github.com/bananapie228/click-sound) - 打字时播放真实机械键盘轴体的录音，支持按应用静音，通话时自动静音。 [![][OSS]](https://github.com/bananapie228/click-sound) ![][FREE] ![][NAT]
 * [CodexIsland](https://github.com/ericjypark/codex-island) - 将 MacBook 刘海打造成动态岛风格的 Live Activity，实时显示 Claude Code 与 Codex CLI 的速率限制和花费。所有数据本地计算，无任何遥测。 [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
 * [Convrt](https://github.com/atuuuuuuu/Convrt) - 离线菜单栏文件转换工具：拖动文件时按住 Shift，把文件放到只显示适用格式和工具的转盘上，另附命令行版本。 [![][OSS]](https://github.com/atuuuuuuu/Convrt) ![][FREE] ![][NAT]
@@ -1813,6 +1816,7 @@ Awesome Mac
 * [CablePeek](https://cablepeek.pages.dev) - 插入设备时在对应 USB-C 端口旁的屏幕边缘显示连接速度，悬停可弹出磁盘。 [![][OSS]](https://github.com/diegobruegger-prog/cablepeek) ![][FREE]
 * [Daily Wallpaper](https://itsnajam.github.io/daily-wallpaper/) - 将必应每日图片设为桌面和锁屏壁纸的菜单栏应用。 [![][OSS]](https://github.com/itsnajam/daily-wallpaper) ![][FREE]
 * [DayBar](https://wangchujiang.com/daybar/) - 菜单栏本地日历(农历)和提醒事件应用。 [![][APP]](https://apps.apple.com/app/daybar/6739052447?platform=mac)
+* [Deckle](https://kelvanic.com/products/deckle/) - 为 Mac 屏幕叠加纸张纹理且不影响鼠标点击的菜单栏应用。 [![][OSS]](https://github.com/Kelvanic/deckle) ![][FREE] ![][NAT]
 * [Deskbridge](https://getdeskbridge.com) - 菜单栏应用，通过 USB 或 Wi-Fi 在 Mac 窗口中打开三星 Galaxy 手机的 DeX 桌面，并支持手机应用独立窗口、来电横幅和通知。
 * [DetectRadarBar](https://detectradar.com/macos/) - 原生菜单栏网络出口伴侣，实时显示出口 IP 与网络类型（DCH / RES / ISP）、TUN/PAC/系统代理状态、IPv6 泄露提醒及按需 AI 接口连通性。 [![][OSS]](https://github.com/harrisonwang/detect-radar) ![][FREE] ![][NAT]
 * [Dimble](https://dimble.fif7y.com) - 为 macOS 27 全新菜单栏打造的菜单栏管理工具，隐藏不需要的图标，需要时再显示。 [![][OSS]](https://github.com/fif7y/dimble) ![][FREE] ![][NAT]
