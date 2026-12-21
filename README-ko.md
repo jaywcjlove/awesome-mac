@@ -1553,6 +1553,7 @@ Awesome Mac
 * [Sseuksak](https://itchworks.net/sseuksak) - 정해 둔 시간에 캐시·로그·개발 도구 찌꺼기·오래된 큰 파일·중복 파일·앱 잔여 파일을 찾아 모두 휴지통으로 옮기는 메뉴 바 정리 도구. [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - 앱을 관련 파일과 함께 제거하고, 이미 삭제한 앱의 남은 파일을 찾고, 개발자 캐시를 정리하며, 디스크 사용량을 보여 주고 손상된 설정을 초기화하는, 모든 항목을 휴지통으로 옮기는 오픈 소스 정리 도구. [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 항목을 휴지통으로만 옮기는 오픈소스 디스크 정리 도구. 중복 파일을 삭제하기 전에 프로젝트 스크립트가 참조하는지 확인. [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [Winnow](https://chengffei.github.io/winnow/) - 중복 파일, 빈 폴더와 중첩 폴더, 지저분한 파일 이름을 정리하는 오픈 소스 클리너. NAS와 SMB 드라이브도 지원하며, 실행 전에 파일을 다시 확인하고 되돌릴 수 있는 임시 폴더로 옮긴다. [![][OSS]](https://github.com/chengffei/winnow) ![][FREE] ![][NAT]
 
 ### 파일 정리 도구
 

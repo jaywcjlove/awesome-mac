@@ -2018,6 +2018,7 @@ Awesome Mac
 * [Sseuksak](https://itchworks.net/en/sseuksak) - 菜单栏清理工具，按计划扫描缓存、日志、开发工具垃圾、旧的大文件、重复文件和应用残留，并全部移到废纸篓。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - 开源清理工具，可连同文件一起卸载应用、找出已删除应用的残留文件、清理开发者缓存、查看磁盘占用并重置损坏的设置，所有项目都会先移到废纸篓。 [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 开源磁盘清理工具，只将项目移至废纸篓，并在删除重复文件前检查项目脚本是否仍在引用它。 [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [Winnow](https://chengffei.github.io/winnow/) - 开源清理工具，查找重复文件、空文件夹和套娃文件夹，清理杂乱文件名，支持 NAS 与 SMB 网络盘；动手前逐个复核，默认移到可撤销的暂存文件夹。 [![][OSS]](https://github.com/chengffei/winnow) ![][FREE] ![][NAT]
 * [腾讯柠檬清理](https://lemon.qq.com/) - 一款免费的 Mac 系统清理软件，替代原来的 Mac 电脑管家，腾讯出品。[![][OSS] ![][FREE]](https://github.com/Tencent/lemon-cleaner)
 
 ### 系统相关工具

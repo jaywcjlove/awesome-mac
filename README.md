@@ -1907,6 +1907,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Sseuksak](https://itchworks.net/en/sseuksak) - Menu bar cleaner that scans on a schedule for caches, logs, developer junk, old big files, duplicates and app leftovers, and moves everything to the Trash. [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - Open-source cleaner that uninstalls apps with their files, finds leftovers of apps you already deleted, clears developer caches, shows disk usage and resets broken settings, moving everything to the Trash. [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - Open-source disk cleaner that only moves items to the Trash and checks whether your project scripts still reference a duplicate before removing it. [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [Winnow](https://chengffei.github.io/winnow/) - Open-source cleaner for duplicate files, empty and nested folders and cluttered file names, also on NAS and SMB drives; re-checks every file before acting and moves to a staging folder you can undo. [![][OSS]](https://github.com/chengffei/winnow) ![][FREE] ![][NAT]
 
 ### File Organization Tools
 

@@ -1882,6 +1882,7 @@ Awesome Mac
 * [Sseuksak](https://itchworks.net/en/sseuksak) - スケジュールに合わせてキャッシュ・ログ・開発ツールの不要ファイル・古い大きなファイル・重複ファイル・アプリの残りを探し、すべてゴミ箱へ移すメニューバークリーナー。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - アプリを関連ファイルごとアンインストールし、削除済みアプリの残りファイルを見つけ、開発者キャッシュを消去し、ディスク使用量を表示して壊れた設定をリセットする、すべてゴミ箱へ移すオープンソースのクリーナー。 [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 項目をゴミ箱へ移すだけのオープンソースのディスククリーナー。重複ファイルの削除前にプロジェクトのスクリプトが参照していないか確認。 [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [Winnow](https://chengffei.github.io/winnow/) - 重複ファイル、空のフォルダ、入れ子のフォルダ、乱れたファイル名を片付けるオープンソースのクリーナー。NAS や SMB ドライブにも対応し、操作の前に各ファイルを再確認して、取り消せるステージングフォルダへ移動する。 [![][OSS]](https://github.com/chengffei/winnow) ![][FREE] ![][NAT]
 
 ### ファイル管理ツール
 
