@@ -1422,6 +1422,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Zyo 字游](https://github.com/owenuone/Zyo) - Chinese input method (Pinyin / Shuangpin / Wubi) that shows a live translation of the highlighted candidate and can commit it directly, using offline Apple Translation. [![][OSS]](https://github.com/owenuone/Zyo) ![][FREE]
 * [betterglobekey](https://github.com/Serpentiel/betterglobekey) - Make macOS Globe key great again! [![][OSS]](https://github.com/Serpentiel/betterglobekey) ![][FREE]
 * [InputSourcePro](https://inputsource.pro/) - Tool for automatically switching input sources by app or website. [![][OSS]](https://github.com/runjuu/InputSourcePro) ![][FREE]
+* [GlobeSwitch](https://github.com/kirilltihonovskywork-hash/GlobeSwitch) - Switches the input source the instant you release the Globe (fn) key; a tap toggles two languages, a double-tap selects a third. [![][OSS]](https://github.com/kirilltihonovskywork-hash/GlobeSwitch) ![][FREE] ![][NAT]
 
 ## Voice-to-Text
 
