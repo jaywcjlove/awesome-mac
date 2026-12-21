@@ -1702,6 +1702,7 @@ Awesome Mac
 * [QDuo](https://xueshi.dev/qduo/) - 어떤 앱에서든 텍스트를 선택하면 커서 옆에 팝업이 나타나 AI 프롬프트, 검색, 텍스트 변환, 단축어 앱, 셸 스크립트 등 직접 설정한 작업을 실행. [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
 * [Raycast](https://www.raycast.com/) - 확장 기능, 스니펫, 노트, AI를 갖춘 런처. ![][FREE]
 * [Rebind](https://rebind.moduix.dev) - 키, 마우스 버튼, 트랙패드 제스처를 단축키와 시스템 동작에 매핑하는 오픈 소스 도구. [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
+* [Retroglow](https://kombuchelada.github.io/retroglow/) - Ducky Secret M Retro 마우스의 조명 모드, 사용자 지정 색상, DPI 단계를 설정하는 오픈 소스 앱. Windows와 Linux도 지원. [![][OSS]](https://github.com/Kombuchelada/retroglow) ![][FREE] ![][NAT]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Raycast 호환 확장, 음성 워크플로, TTS, 메모리, AI 액션을 제공하는 오픈소스 런처. [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [Rewind](https://www.rewind.ai/) - 화면과 오디오 기록을 검색 가능한 히스토리로 남기는 도구.
 * [RescueTime](https://www.rescuetime.com/) - 시간 사용 기록과 생산성 리포트를 제공하는 도구.

@@ -2068,6 +2068,7 @@ Awesome Mac
 * [QDuo](https://xueshi.dev/qduo/) - 任意のアプリでテキストを選択するとカーソル付近にポップアップを表示し、AIプロンプト、検索、テキスト変換、ショートカットアプリ、シェルスクリプトなど、自分で設定したアクションを実行。 [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
 * [Raycast](https://raycast.com?via=ae02) - 拡張機能、スニペット、ノート、AIを備えたランチャー。
 * [Rebind](https://rebind.moduix.dev) - キー、マウスボタン、トラックパッドのジェスチャーをショートカットやシステム操作に割り当てるオープンソースツール。 [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
+* [Retroglow](https://kombuchelada.github.io/retroglow/) - Ducky Secret M Retro マウスのライティングモード、カスタムカラー、DPI 段階を設定できるオープンソースアプリ。Windows と Linux にも対応。 [![][OSS]](https://github.com/Kombuchelada/retroglow) ![][FREE] ![][NAT]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Raycast互換拡張、音声ワークフロー、読み上げ、メモリ、AIアクションを備えたオープンソースランチャー。 [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [RescueTime](https://www.rescuetime.com/) - 時間の使い方を記録して生産性レポートを出すツール。
 * [SuperCorners](https://supercorners.vercel.app/) - ホットコーナーをカスタム操作の起点に変えるツール。 [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
