@@ -2286,6 +2286,7 @@ Awesome Mac
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - macOS SierraでNTFSへの読み書きアクセス。
 * [RamDock](https://github.com/simonsruggi/RamDock) - 負荷に応じて色が変わる軽量なメニューバー RAM・CPU モニター。プロセス一覧からリソースを食っているプロセスを終了・強制終了できる。 [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
 * [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - macOS 27でApple Intelligenceをオフにし、ダウンロード済みのモデルを削除するオープンソースのコマンドラインツール。 [![][OSS]](https://github.com/omlahore/RemoveMacAI) ![][FREE] ![][NAT]
+* [Rill](https://chengffei.github.io/rill/) - MacBook 用のオープンソースのメニューバー電力モニター。充電器からの入力、バッテリーの充放電、Mac の消費電力をリアルタイムで表示し、アプリごとのエネルギー、メモリプレッシャー、7 日間の履歴も確認できる。 [![][OSS]](https://github.com/chengffei/rill) ![][FREE] ![][NAT]
 * [stats](https://github.com/exelban/stats) - メニューバー用の無料Macシステムモニター。 [![][OSS]](https://github.com/exelban/stats)
 * [Sensei](https://sensei.app/) - 監視、クリーンアップ、診断を行うパフォーマンス管理ツール。
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
