@@ -1104,6 +1104,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Cyberduck](https://cyberduck.io) - Navegador gratuito para FTP, SFTP, WebDAV, S3, Backblaze B2, Azure e OpenStack Swift. ![][FREE]
 * [Dropshare](https://dropshare.app) - Ferramenta de compartilhamento de arquivos para capturas de tela, gravações de tela e outros arquivos.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - Transferência de arquivos ponto a ponto entre computadores e celulares pela rede Wi-Fi local. ![][FREE]
+* [Filester](https://filester.app/) - Envie arquivos, fotos, textos e links entre Mac, iPhone, Android, Windows, Linux e o navegador, diretamente pelo Wi-Fi ou pela internet.
 * [Flow](https://fivedetails.com/flow/) - Cliente FTP + SFTP premiado, bonito, rápido e confiável.
 * [LocalSend](https://localsend.org/) - Uma alternativa multiplataforma e de código aberto ao AirDrop. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - App independente para a barra de menus do macOS que faz transferências bidirecionais com o Google Quick Share em dispositivos Android compatíveis, além de USB MTP, compartilhamento pelo Finder, ferramentas de QR e interoperabilidade experimental com Windows. ![][FREE]
