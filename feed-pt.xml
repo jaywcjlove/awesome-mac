@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:16:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:21:18 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AI Token Bar</title>
+      <link>https://serefkaynak.github.io/AITokenBar/</link>
+      <guid isPermaLink="false">fff762c331707e20c2e24a1a512348ff8556e2b1:AI Token Bar</guid>
+      <pubDate>Mon, 21 Dec 2026 18:21:18 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: AI Token Bar
+Description: Mostra os limites dos planos do Claude e do ChatGPT como dois anéis na barra de menus, com tokens, custo, orçamentos e histórico do Claude Code, Codex, Copilot, Gemini CLI e outras ferramentas de IA.
+Website: https://serefkaynak.github.io/AITokenBar/
+Open Source: https://github.com/serefkaynak/AITokenBar
+Commit: Add AI Token Bar to Menu Bar Tools (#6102)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff762c331707e20c2e24a1a512348ff8556e2b1</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: AI Token Bar<br/>Description: Mostra os limites dos planos do Claude e do ChatGPT como dois anéis na barra de menus, com tokens, custo, orçamentos e histórico do Claude Code, Codex, Copilot, Gemini CLI e outras ferramentas de IA.<br/>Website: https://serefkaynak.github.io/AITokenBar/<br/>Open Source: https://github.com/serefkaynak/AITokenBar<br/>Commit: Add AI Token Bar to Menu Bar Tools (#6102)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff762c331707e20c2e24a1a512348ff8556e2b1]]></content:encoded>
+    </item>
     <item>
       <title>InputConfig</title>
       <link>https://inputconfig.com</link>
@@ -718,21 +733,6 @@ Open Source: https://github.com/Genesius001/touchbar-layers
 Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: TouchBar Layers<br/>Description: App de código aberto para a Touch Bar que mostra os limites de uso do Claude e do Codex com o tempo até a redefinição, além de camadas de status e de apps alternadas com Fn.<br/>Open Source: https://github.com/Genesius001/touchbar-layers<br/>Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11]]></content:encoded>
-    </item>
-    <item>
-      <title>Easy Write</title>
-      <link>https://www.onekapisch.com/products/easy-write/</link>
-      <guid isPermaLink="false">53af2c059ae9b83024bfd81e82d06a383d580722:Easy Write</guid>
-      <pubDate>Sun, 13 Dec 2026 03:40:26 GMT</pubDate>
-      <category>Ferramentas de Tradução</category>
-      <description>Category: Ferramentas de Tradução
-App: Easy Write
-Description: Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal.
-Website: https://www.onekapisch.com/products/easy-write/
-Open Source: https://github.com/onekapisch/easy-write
-Commit: Add Easy Write to Translation Tools (#4356)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Tradução<br/>App: Easy Write<br/>Description: Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal.<br/>Website: https://www.onekapisch.com/products/easy-write/<br/>Open Source: https://github.com/onekapisch/easy-write<br/>Commit: Add Easy Write to Translation Tools (#4356)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/53af2c059ae9b83024bfd81e82d06a383d580722]]></content:encoded>
     </item>
   </channel>
 </rss>
