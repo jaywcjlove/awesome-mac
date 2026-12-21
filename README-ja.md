@@ -1893,6 +1893,7 @@ Awesome Mac
 * [DropKeeper](https://direcat.net/dropkeeper/) - 新しくダウンロードしたファイルに有効期限を設定し、期限切れのファイルをゴミ箱へ移動するオープンソースアプリ（取り消し可能）。 [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [eZip](http://ezip.awehunt.com) - ZIP、RAR、7Z などに対応した軽量な圧縮・解凍ツール。 ![][FREE]
 * [Fileside](https://www.fileside.app) - 無制限のペインを持つモダンなタイリングファイルマネージャー。
+* [FolderCascade](https://diametrica.software/software/foldercascade/) - フォルダとそのサブフォルダにカラータグを一括適用し、プレビューで変更を確認でき、新しいサブフォルダにも自動でタグを付けるツール。 [![][APP]](https://apps.apple.com/app/foldercascade/id6755820736?platform=mac)
 * [Folders File Manager](https://foldersapp.dev) - Windowsエクスプローラーに似た展開可能なフォルダツリーを持つファイルマネージャー。
 * [Hazel](https://www.noodlesoft.com) - Macのためのファイル自動整理ツール。責任を持って美しくデザインされています。
 * [Keka](https://www.keka.io) - 多くの形式に対応したオープンソースの圧縮・解凍ツール。 ![][FREE] [![][APP]](https://apps.apple.com/app/keka/id470158793?platform=mac)
