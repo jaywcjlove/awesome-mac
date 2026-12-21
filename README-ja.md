@@ -1243,6 +1243,7 @@ Awesome Mac
 * [ffWorks](https://www.ffworks.net/) - macOS用の包括的なメディアツール。高品質なビデオエンコーディングをすべての人に。
 * [IINA](https://iina.io/) - macOS用のモダンなビデオプレイヤー。強力なメディアプレイヤープロジェクトであるmpvをベースに構築。 [![][OSS]](https://github.com/iina/iina) ![][FREE]
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - Xtream CodesとM3Uに対応したネイティブIPTVプレイヤー。高速検索、mpv再生、ピクチャインピクチャ、ダウンロードに対応。 [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
+* [Jamlo](https://jamlo.app/ja/) - 完全オフラインの耳コピ・楽器練習スタジオ。音程を保った速度変更、半音移調・±50セント微調整、A-Bループ、端末内 CoreML による AI 4パート分離に対応し、音声の外部アップロード不要。 ![][FREE]
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - フリーソフトウェアメディアシステム。 [![][OSS]](https://jellyfin.org) ![][FREE]
 * [Kodi](https://kodi.tv/) - 動画、音楽、画像などを扱えるオープンソースのメディアセンター。 [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - アプリ別音量ミキサーとブラウザ・デスクトッププレーヤー対応のユニバーサルメディアキー（F7/F8/F9）コントローラーを備えた軽量メニューバーアプリ。 [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]

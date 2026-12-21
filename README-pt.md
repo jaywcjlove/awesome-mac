@@ -1149,6 +1149,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ffWorks](https://www.ffworks.net/) - Ferramenta de mídia completa para macOS. Tornando a codificação de vídeo de alta qualidade acessível a todos.
 * [IINA](https://iina.io/) - O player de vídeo moderno para macOS. Baseado no mpv, o poderoso projeto de player de mídia. [![][OSS]](https://github.com/iina/iina) ![][FREE]
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - Player IPTV nativo para Xtream Codes e M3U, com busca instantânea, reprodução via mpv, Picture in Picture e downloads. [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
+* [Jamlo](https://jamlo.app) - Estúdio offline de prática musical com alteração de velocidade sem desvio de tom, transposição de semitons/cents, loop A-B e separação de 4 stems por IA via CoreML localmente sem upload de arquivos. ![][FREE]
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - O Sistema de Mídia de Software Livre. [![][OSS]](https://jellyfin.org) ![][FREE]
 * [Kaset](https://github.com/sozercan/kaset) - Cliente nativo do YouTube Music para macOS. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [Kodi](https://kodi.tv/) - Central de mídia de código aberto para vídeos, músicas, imagens e muito mais. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
