@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:54:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:01:06 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AgentBox</title>
+      <link>https://agent-box.sh</link>
+      <guid isPermaLink="false">592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd:AgentBox</guid>
+      <pubDate>Mon, 21 Dec 2026 04:01:06 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: AgentBox
+Description: Open-source menu bar app and CLI that runs Claude Code, Codex or any agent in parallel, each in an isolated box on your Mac or in the cloud, with your skills, memories and subscription.
+Website: https://agent-box.sh
+Open Source: https://github.com/madarco/agentbox
+Commit: Add AgentBox to AI Tools (#6074)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: AgentBox<br/>Description: Open-source menu bar app and CLI that runs Claude Code, Codex or any agent in parallel, each in an isolated box on your Mac or in the cloud, with your skills, memories and subscription.<br/>Website: https://agent-box.sh<br/>Open Source: https://github.com/madarco/agentbox<br/>Commit: Add AgentBox to AI Tools (#6074)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd]]></content:encoded>
+    </item>
     <item>
       <title>KChess</title>
       <link>https://ketansingrole.github.io/KChess/</link>
@@ -715,21 +730,6 @@ Open Source: https://github.com/howznguyen/specly
 Commit: Add Specly to API Development and Analysis (#5902)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5</description>
       <content:encoded><![CDATA[Category: Developer Tools / API Development and Analysis<br/>App: Specly<br/>Description: Native macOS API client with live OpenAPI 3.1 validation, GraphQL, SSE and WebSocket streaming, sandboxed scripts, and plain YAML collections in Git.<br/>Website: https://mac.knowns.dev/specly<br/>Open Source: https://github.com/howznguyen/specly<br/>Commit: Add Specly to API Development and Analysis (#5902)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5]]></content:encoded>
-    </item>
-    <item>
-      <title>OSX Stats Nano</title>
-      <link>https://hefeicoder.github.io/osx_stats_nano/</link>
-      <guid isPermaLink="false">8b00cdc5b67c9a72495996be209aa0b2a83d6846:OSX Stats Nano</guid>
-      <pubDate>Tue, 15 Dec 2026 11:00:33 GMT</pubDate>
-      <category>Utilities / Menu Bar Tools</category>
-      <description>Category: Utilities / Menu Bar Tools
-App: OSX Stats Nano
-Description: Ultra-lightweight system monitor that shows CPU, memory and GPU usage alongside network speeds in one menu bar item.
-Website: https://hefeicoder.github.io/osx_stats_nano/
-Open Source: https://github.com/hefeicoder/osx_stats_nano
-Commit: Add OSX Stats Nano to Menu Bar Tools (#5913)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8b00cdc5b67c9a72495996be209aa0b2a83d6846</description>
-      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: OSX Stats Nano<br/>Description: Ultra-lightweight system monitor that shows CPU, memory and GPU usage alongside network speeds in one menu bar item.<br/>Website: https://hefeicoder.github.io/osx_stats_nano/<br/>Open Source: https://github.com/hefeicoder/osx_stats_nano<br/>Commit: Add OSX Stats Nano to Menu Bar Tools (#5913)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8b00cdc5b67c9a72495996be209aa0b2a83d6846]]></content:encoded>
     </item>
   </channel>
 </rss>
