@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:06:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:14:28 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OSMates</title>
+      <link>https://osmates.com/</link>
+      <guid isPermaLink="false">c2cb8d5ce70bac2fe9416519488c80d540a64e3e:OSMates</guid>
+      <pubDate>Mon, 21 Dec 2026 07:14:28 GMT</pubDate>
+      <category>開発ツール / 仮想化</category>
+      <description>Category: 開発ツール / 仮想化
+App: OSMates
+Description: Apple シリコン搭載 Mac で Windows 11、Linux、macOS の仮想マシンを動かすアプリで、コマンドラインツールと AI エージェント向けの MCP サーバーに対応。
+Website: https://osmates.com/
+Open Source: https://github.com/osmates/osmates
+Commit: Add OSMates to Virtualization (#6086)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2cb8d5ce70bac2fe9416519488c80d540a64e3e</description>
+      <content:encoded><![CDATA[Category: 開発ツール / 仮想化<br/>App: OSMates<br/>Description: Apple シリコン搭載 Mac で Windows 11、Linux、macOS の仮想マシンを動かすアプリで、コマンドラインツールと AI エージェント向けの MCP サーバーに対応。<br/>Website: https://osmates.com/<br/>Open Source: https://github.com/osmates/osmates<br/>Commit: Add OSMates to Virtualization (#6086)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2cb8d5ce70bac2fe9416519488c80d540a64e3e]]></content:encoded>
+    </item>
     <item>
       <title>Rayfish</title>
       <link>https://rayfish.xyz/</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/kadirmertabatay/clean-mac
 Commit: Add CleanMac to Cleanup and Uninstall (#4398)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79a777b510a1b8c1dca801932f0db0323a7c0d1d</description>
       <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: CleanMac<br/>Description: 大きなファイル、重複ファイル、不要ファイル、開発者キャッシュを見つけ、アプリごとの保護設定で安全にクリーンアップするオープンソースのネイティブストレージアシスタント。<br/>Open Source: https://github.com/kadirmertabatay/clean-mac<br/>Commit: Add CleanMac to Cleanup and Uninstall (#4398)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79a777b510a1b8c1dca801932f0db0323a7c0d1d]]></content:encoded>
-    </item>
-    <item>
-      <title>Specly</title>
-      <link>https://mac.knowns.dev/specly</link>
-      <guid isPermaLink="false">befbc84a0e2855f1d65aab4919027090e027bec5:Specly</guid>
-      <pubDate>Tue, 15 Dec 2026 11:10:10 GMT</pubDate>
-      <category>開発ツール / API開発と分析</category>
-      <description>Category: 開発ツール / API開発と分析
-App: Specly
-Description: リアルタイムOpenAPI 3.1検証、GraphQL、SSE・WebSocketストリーミング、サンドボックススクリプト、Git向けプレーンYAMLコレクションを備えたネイティブmacOS APIクライアント。
-Website: https://mac.knowns.dev/specly
-Open Source: https://github.com/howznguyen/specly
-Commit: Add Specly to API Development and Analysis (#5902)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5</description>
-      <content:encoded><![CDATA[Category: 開発ツール / API開発と分析<br/>App: Specly<br/>Description: リアルタイムOpenAPI 3.1検証、GraphQL、SSE・WebSocketストリーミング、サンドボックススクリプト、Git向けプレーンYAMLコレクションを備えたネイティブmacOS APIクライアント。<br/>Website: https://mac.knowns.dev/specly<br/>Open Source: https://github.com/howznguyen/specly<br/>Commit: Add Specly to API Development and Analysis (#5902)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5]]></content:encoded>
     </item>
   </channel>
 </rss>
