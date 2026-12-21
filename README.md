@@ -69,6 +69,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Tintpad** - Free, open source menu bar launcher that opens your terminal at a repo with a coding agent already running.
   * Website: [github.com/sorkila/tintpad](https://github.com/sorkila/tintpad)
   * Releases: [Releases](https://github.com/sorkila/tintpad/releases)
+* **Universal Computer Use (UCU)** - Apache-2.0 macOS MCP server that lets Claude Code, Codex, opencode and other agents read, click and type in Mac apps. Most actions run in the background without moving the pointer.
+  * Website: [github.com/betoxf/universal-computer-use](https://github.com/betoxf/universal-computer-use)
 
 ## E-Mail
 *Programs which are used to access and manage a user's email*
@@ -400,6 +402,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **MacOSCleaner** - Free native cleaner and app uninstaller for Apple Silicon that shows everything before deleting. Source available (GPLv3 + Commons Clause).
   * Website: [alextkdev.github.io/MacOSCleaner](https://alextkdev.github.io/MacOSCleaner/)
   * Releases: [Releases](https://github.com/AlexTkDev/MacOSCleaner/releases)
+* **MagicInput** - Share one keyboard and mouse between a Mac and a Windows PC, or two Macs, by moving the pointer past the screen edge, with clipboard sync and file transfer. Free for personal use.
+  * Website: [bullfighterstudio.com/magicinput](https://bullfighterstudio.com/magicinput)
+  * Releases: [Releases](https://github.com/betoxf/Magicinput/releases)
 * **Mole** - Native cleaner for caches and app leftovers, uninstaller and disk analyzer that lists everything before deleting. One-time purchase, with a free open-source CLI.
   * Website: [mole.fit](https://mole.fit)
   * Download: [Download](https://mole.fit/Mole.dmg)
@@ -448,6 +453,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **usage** - Claude Code and Codex quota pinned to the menu bar, with burn-rate predictions and offline HTML reports.
   * Website: [github.com/aqua5230/usage](https://github.com/aqua5230/usage)
   * Releases: [Releases](https://github.com/aqua5230/usage/releases)
+* **Usagebar** - Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen and DeepSeek usage limits, plus when they reset.
+  * Website: [bullfighterstudio.com/usagebar](https://bullfighterstudio.com/usagebar)
+  * Releases: [Releases](https://github.com/betoxf/Usagebar/releases)
 * **Velvane** - Live wallpaper for the Mac, with clocks, text and pictures you can place on the desktop.
   * Website: [github.com/aonetimeusername/velvane](https://github.com/aonetimeusername/velvane)
   * Releases: [Releases](https://github.com/aonetimeusername/velvane/releases)
