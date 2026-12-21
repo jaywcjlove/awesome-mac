@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:53:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Fidget</title>
+      <link>https://omesser.github.io/fidget/</link>
+      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
+      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
+      <category>Utilities / General Tools</category>
+      <description>Category: Utilities / General Tools
+App: Fidget
+Description: A desktop pet you can poke, throw, or possess and drive like a platformer game on your desktop, and that talks with you in character through the AI agent you already use.
+Website: https://omesser.github.io/fidget/
+Open Source: https://github.com/omesser/fidget
+Commit: Add Fidget to General Tools (#6043)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
+      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Fidget<br/>Description: A desktop pet you can poke, throw, or possess and drive like a platformer game on your desktop, and that talks with you in character through the AI agent you already use.<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
+    </item>
     <item>
       <title>Stay Awake Timer</title>
       <link>https://github.com/sailjkeee/stay-awake-timer</link>
@@ -715,20 +730,6 @@ Open Source: https://github.com/xSaliva/corewidgets
 Commit: Add CoreWidgets to Menu Bar Tools (#5883)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: CoreWidgets<br/>Description: Music controls, volume and brightness in the notch, a ⌥ Space launcher with clipboard history, desktop widgets and a pixel pet on the Dock.<br/>Website: https://ckesid.gr/corewidgets/<br/>Open Source: https://github.com/xSaliva/corewidgets<br/>Commit: Add CoreWidgets to Menu Bar Tools (#5883)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20]]></content:encoded>
-    </item>
-    <item>
-      <title>HandySwitch</title>
-      <link>https://github.com/x0c/HandySwitch</link>
-      <guid isPermaLink="false">0faec1b32bacfec008e87782a496bcce297c1a20:HandySwitch</guid>
-      <pubDate>Tue, 15 Dec 2026 06:02:03 GMT</pubDate>
-      <category>Utilities / Menu Bar Tools</category>
-      <description>Category: Utilities / Menu Bar Tools
-App: HandySwitch
-Description: Lightweight menu bar toggles for dark mode, prevent sleep, and scroll direction.
-Open Source: https://github.com/x0c/HandySwitch
-Commit: Add CoreWidgets to Menu Bar Tools (#5883)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20</description>
-      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: HandySwitch<br/>Description: Lightweight menu bar toggles for dark mode, prevent sleep, and scroll direction.<br/>Open Source: https://github.com/x0c/HandySwitch<br/>Commit: Add CoreWidgets to Menu Bar Tools (#5883)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20]]></content:encoded>
     </item>
   </channel>
 </rss>

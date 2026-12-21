@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:53:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Fidget</title>
+      <link>https://omesser.github.io/fidget/</link>
+      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
+      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
+      <category>ユーティリティ / 一般ツール</category>
+      <description>Category: ユーティリティ / 一般ツール
+App: Fidget
+Description: つついたり、投げたり、憑依してプラットフォーマーのようにデスクトップ上で操作できるデスクトップペット。普段使っているAIエージェントを通じて、キャラクターらしい口調で話すこともできる。
+Website: https://omesser.github.io/fidget/
+Open Source: https://github.com/omesser/fidget
+Commit: Add Fidget to General Tools (#6043)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Fidget<br/>Description: つついたり、投げたり、憑依してプラットフォーマーのようにデスクトップ上で操作できるデスクトップペット。普段使っているAIエージェントを通じて、キャラクターらしい口調で話すこともできる。<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
+    </item>
     <item>
       <title>Stay Awake Timer</title>
       <link>https://github.com/sailjkeee/stay-awake-timer</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/beyond009/luce-player
 Commit: Add Luce Player to Audio and Video Tools (#5875)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718</description>
       <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Luce Player<br/>Description: MKV の Dolby Vision と HDR をシステム標準の HDR パイプラインで再生し、QuickTime と同じ色で表示するオープンソースのビデオプレーヤー。<br/>Website: https://luce.d0d0d9.org/<br/>Open Source: https://github.com/beyond009/luce-player<br/>Commit: Add Luce Player to Audio and Video Tools (#5875)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718]]></content:encoded>
-    </item>
-    <item>
-      <title>iphone-control</title>
-      <link>https://derrors.github.io/iphone-control/en/</link>
-      <guid isPermaLink="false">41087f68e9115b27918ec3bdc0c45c8e0b5b07f8:iphone-control</guid>
-      <pubDate>Mon, 14 Dec 2026 16:03:37 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: iphone-control
-Description: Xcode や脱獄なしで、USB または Wi-Fi 経由で実機の iPhone・iPad を操作できる単一バイナリの Rust デーモン・MCP サーバー・60 fps ブラウザビューア。
-Website: https://derrors.github.io/iphone-control/en/
-Open Source: https://github.com/Derrors/iphone-control
-Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: iphone-control<br/>Description: Xcode や脱獄なしで、USB または Wi-Fi 経由で実機の iPhone・iPad を操作できる単一バイナリの Rust デーモン・MCP サーバー・60 fps ブラウザビューア。<br/>Website: https://derrors.github.io/iphone-control/en/<br/>Open Source: https://github.com/Derrors/iphone-control<br/>Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8]]></content:encoded>
     </item>
   </channel>
 </rss>
