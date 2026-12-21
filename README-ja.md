@@ -721,6 +721,7 @@ Awesome Mac
 * [DBeaver](https://dbeaver.io/) - ユニバーサルSQLクライアント。
 * [DBine](https://dbine.com) - 130以上のSQL・NoSQLデータベースとクラウドサービスに対応し、ノートブック、スキーマとデータの比較、MCPサーバーを備えたオープンソースのデータベースマネージャー。 [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
 * [DB Pro](https://dbpro.app) - SQLデータベースのクエリと管理を行うクライアント。
+* [DbSchema](https://dbschema.com) - 複数のSQL・NoSQLデータベースに対応した、ビジュアルなデータベース設計ツール兼SQLクライアント。
 * [ElectroCRUD](http://garrylachman.github.io/ElectroCRUD/) - モダンなMySQL CRUDアプリケーション。 [![][OSS] ![][FREE]](https://github.com/garrylachman/ElectroCRUD)
 * [FastoNoSQL](https://fastonosql.com/) - 様々なキーバリューデータベース用のクロスプラットフォームGUIクライアント。 [![][OSS]](https://github.com/fastogt/fastonosql) ![][FREE]
 * [FastoRedis](https://fastoredis.com/) - Redis用のクロスプラットフォーム・プロフェッショナルGUI管理ツール。 [![][OSS]](https://github.com/fastogt/fastoredis) ![][FREE]
