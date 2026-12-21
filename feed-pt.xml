@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:29:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AI Intercom</title>
+      <link>https://github.com/Bill-Fei/ai-intercom</link>
+      <guid isPermaLink="false">2d2b505e3154de3eb35b6ce6f9983666956f254a:AI Intercom</guid>
+      <pubDate>Mon, 21 Dec 2026 03:29:27 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: AI Intercom
+Description: Assistente de voz em mandarim com reconhecimento de fala no dispositivo e opção de escolher um modelo compatível com a API da OpenAI.
+Open Source: https://github.com/Bill-Fei/ai-intercom
+Commit: Add AI Intercom to AI Tools (#6068)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: AI Intercom<br/>Description: Assistente de voz em mandarim com reconhecimento de fala no dispositivo e opção de escolher um modelo compatível com a API da OpenAI.<br/>Open Source: https://github.com/Bill-Fei/ai-intercom<br/>Commit: Add AI Intercom to AI Tools (#6068)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a]]></content:encoded>
+    </item>
     <item>
       <title>Fidget</title>
       <link>https://omesser.github.io/fidget/</link>
@@ -715,20 +729,6 @@ Website: https://agentedapp.com/
 Commit: Adds AgentEd to the Markdown Tools section (#4742)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4</description>
       <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: AgentEd<br/>Description: Editor visual de Markdown de código aberto, com edição de frontmatter YAML e estimativas de tokens em tempo real (Apple Silicon).<br/>Website: https://agentedapp.com/<br/>Commit: Adds AgentEd to the Markdown Tools section (#4742)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f6c8bae4a59b8d6da243bd772fc0a9d44701d9a4]]></content:encoded>
-    </item>
-    <item>
-      <title>Qeepl</title>
-      <link>https://github.com/halinskiy/qeepl</link>
-      <guid isPermaLink="false">f50710bd8d1cc31db175bda9924141eb53cb2dd3:Qeepl</guid>
-      <pubDate>Sat, 12 Dec 2026 03:45:31 GMT</pubDate>
-      <category>Aplicativos de Terminal</category>
-      <description>Category: Aplicativos de Terminal
-App: Qeepl
-Description: Tela infinita para terminais e agentes de código (Claude Code, Codex), com notas como quadro de tarefas dos agentes e terminais que continuam após reiniciar.
-Open Source: https://github.com/halinskiy/qeepl
-Commit: Add Qeepl to Terminal Apps (#5814)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f50710bd8d1cc31db175bda9924141eb53cb2dd3</description>
-      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: Qeepl<br/>Description: Tela infinita para terminais e agentes de código (Claude Code, Codex), com notas como quadro de tarefas dos agentes e terminais que continuam após reiniciar.<br/>Open Source: https://github.com/halinskiy/qeepl<br/>Commit: Add Qeepl to Terminal Apps (#5814)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f50710bd8d1cc31db175bda9924141eb53cb2dd3]]></content:encoded>
     </item>
   </channel>
 </rss>
