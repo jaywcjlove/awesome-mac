@@ -1476,6 +1476,7 @@ Awesome Mac
 * [NØTH](https://github.com/manugowda19/noth) - MacBook 노치를 음악, 파일, 클립보드, 캘린더, 메모, 도구를 위한 라이브 활동과 커맨드 센터로 바꿔 줍니다. [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - SSH로 원격 NVIDIA GPU 서버를 모니터링하는 오픈소스 메뉴 바 앱입니다. [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
 * [Lunavect](https://github.com/lovach/Lunavect) - Menu bar app and desktop widgets showing which Claude Code or Codex session is working, waiting for input, or done, with usage limits and activity. [![][OSS]](https://github.com/lovach/Lunavect) ![][FREE] ![][NAT]
+* [Lunille](https://lunille.com/?ref=gh-awesome-mac) - 음악, 헤드폰, 충전, 음량에 반응하는 작은 달 Luni가 노치에 사는 앱. Luni는 무료이며, 주변 도구(음악, 통화, 알림, 캘린더, 파일 트레이)는 14일 동안 모두 써 볼 수 있고 이후 14.99달러를 한 번 결제한다. ![][NAT]
 * [LuxCurve](https://github.com/nonml/LuxCurve) - 내장 디스플레이의 자동 밝기 조절을 사용자 취향에 맞게 보정한 밝기 및 색온도 곡선으로 대체하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/nonml/LuxCurve) ![][FREE] ![][NAT]
 * [MemStats](https://memstats.chungxon.dev/) - 사용자 계정별 메모리 사용량을 나누어 보여주고, 헬퍼 프로세스를 앱 단위로 묶으며, 메모리 압력과 스왑을 표시하는 메뉴 바 메모리 모니터. [![][OSS]](https://github.com/sown-oss/MemStats) ![][FREE] ![][NAT]
 * [Menew](https://menew.web.app) - 명령 팔레트, 클립보드 기록, 창 정렬, 스크린샷, 시스템 모니터, 회의록, Claude Code/Codex 사용 한도를 한데 모은 온디바이스 AI 올인원 메뉴 바 앱. [![][OSS]](https://github.com/Quost/menew) ![][FREE] ![][NAT]
