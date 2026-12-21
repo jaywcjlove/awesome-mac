@@ -2045,6 +2045,7 @@ Awesome Mac
 * [gfxCardStatus](https://gfx.io/) - 控制Mac独立显卡与集成显卡之间的切换。![][FREE]
 * [HandShaker](http://www.smartisan.com/apps/handshaker) - Mac 电脑上也可以方便自如地管理您在 Android 手机中的内容。 ![][FREE]
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - 适用于 Apple Silicon MacBook 的开源充电限制工具，提供实时电源流向与长期电池健康记录。 [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
+* [HogWatch](https://thelastsheep.github.io/hogwatch/) - 零 Electron 原生 SwiftUI 系统监视器，支持 7 套 UI 主题、30 天 SQLite 历史回溯、文件占用排查与本地只读 AI MCP。 [![][OSS]](https://github.com/TheLastSheep/hogwatch) ![][FREE]
 * [IconCraft](https://iconcraft.co) - 用你熟悉的名称和图标替换任意 Mac 应用的名称和图标，应用本身不会被修改。 [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - 菜单栏上的高级 Mac 系统监视器。
 * [iStats](https://github.com/Chris911/iStats) - iStats 是一个可以让你快速查看电脑 CPU 温度，磁盘转速和电池等信息的命令行工具。[![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
