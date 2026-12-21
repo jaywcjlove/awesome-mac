@@ -1122,6 +1122,7 @@ Awesome Mac
 * [Tuneful](https://www.tuneful.dev) - 메뉴 막대나 미니 플레이어에서 Spotify와 Apple Music을 제어하는 도구. [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
 * [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Zoom, Teams, Google Meet에서 브이, 합장, 손 흔들기 제스처로 3D 연기 속에 사라지는 오프라인 가상 카메라 도구. [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
 * [VLC](https://www.videolan.org/vlc/) - 다양한 오디오, 비디오, 스트리밍 포맷을 재생하는 오픈 소스 플레이어. [![][OSS]](https://github.com/videolan/vlc) ![][FREE]
+* [Wuai](https://wuai.app) - 웹 동영상, 동영상 링크, 로컬 동영상 파일의 음성으로 기기에서 자막을 만들고 실시간으로 번역하는 앱(Apple Silicon용).
 * [Kaset](https://github.com/sozercan/kaset) - 라이브러리, 가사, 팟캐스트를 지원하는 오픈 소스 YouTube Music 클라이언트입니다. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - 플러그인 확장을 지원하는 YouTube Music 데스크톱 플레이어. [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
 * [Utter](https://github.com/h3x-levi/Utter) - whisper.cpp 및 Metal 기반의 100% 온디바이스 음성 받아쓰기 및 회의 전사 도구. [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]

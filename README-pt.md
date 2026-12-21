@@ -1215,6 +1215,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [VLC](https://www.videolan.org/index.html) - Player multimídia de código aberto para a maioria dos formatos de áudio, vídeo e streaming. [![][OSS] ![][FREE]](https://github.com/videolan/vlc)
 * [VOX Player](https://vox.rocks/mac-music-player) - Player de áudio de alta definição para Mac e iPhone. A música simplesmente soa melhor! ![][FREE]
 * [VidCrop](https://apps.apple.com/app/VidCrop/6752624705?platform=mac) - Ferramenta simples para cortar vídeos que oferece suporte a vários formatos e recorte preciso.
+* [Wuai](https://wuai.app) - Gera legendas no próprio dispositivo a partir da fala do vídeo e as traduz em tempo real, para vídeos na web, links de vídeo e arquivos de vídeo locais (Apple Silicon).
 * [XLD](https://tmkk.undo.jp/xld/index_e.html) - Ferramenta para decodificar, converter e reproduzir diversos arquivos de áudio 'sem perdas'. [![][OSS] ![][FREE]](https://code.google.com/archive/p/xld/source)
 * [Recordia](https://sindresorhus.com/recordia) - Grave áudio diretamente pela barra de menus ou com um atalho de teclado global. [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
 * [Omniplayer](https://okaapps.com/product/1470926410#) - O melhor player de mídia do Mac, com suporte a quase todos os formatos. [![][APP]](https://apps.apple.com/app/id1470926410?platform=mac)
