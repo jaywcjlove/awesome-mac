@@ -990,7 +990,7 @@ Awesome Mac
 ### 협업 및 팀 도구
 
 * [Adium](https://adium.im/) - Mac OS X용 무료 인스턴트 메시징 앱. ![][FREE]
-* [Avazal](https://www.avazal.com/) - 여러 워크스페이스에서 대화를 검색하고 메시지를 작업으로 바꿀 수 있는 Slack 클라이언트.
+* [Avazal](https://www.avazal.com/) - 여러 워크스페이스에서 대화를 검색하고 메시지를 작업으로 바꿀 수 있는 Slack 클라이언트. [![][OSS]](https://github.com/charlietlamb/avazal)
 * [Bellcote](https://github.com/ahmetmemiguven/Bellcote) - SwiftUI로 만든 Liquid Glass 팝오버 방식의 비공식 WhatsApp Web 네이티브 메뉴 막대 클라이언트. [![][OSS]](https://github.com/ahmetmemiguven/Bellcote) ![][FREE]
 * [Caprine](https://github.com/sindresorhus/caprine) - 프라이버시 중심의 Facebook Messenger 앱. ![][OSS] ![][FREE]
 * [DingTalk](https://www.dingtalk.com/en) - 팀 커뮤니케이션과 협업을 위한 플랫폼. ![][FREE]

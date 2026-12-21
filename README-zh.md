@@ -896,7 +896,7 @@ Awesome Mac
 *推荐一些通信工具，沟通，团队协同。*
 
 
-* [Avazal](https://www.avazal.com/) - 可跨工作区搜索对话、将消息转为任务的 Slack 客户端。
+* [Avazal](https://www.avazal.com/) - 可跨工作区搜索对话、将消息转为任务的 Slack 客户端。 [![][OSS]](https://github.com/charlietlamb/avazal)
 * [BearyChat](https://bearychat.com/) - 互联网团队协作，沟通工具。
 * [Bellcote](https://github.com/ahmetmemiguven/Bellcote) - 非官方的 WhatsApp Web 原生菜单栏客户端，使用 SwiftUI 构建，采用 Liquid Glass 弹出窗口。 [![][OSS]](https://github.com/ahmetmemiguven/Bellcote) ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 可在录屏或共享时即时模糊屏幕敏感内容的工具。
