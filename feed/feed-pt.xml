@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:53:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Fidget</title>
+      <link>https://omesser.github.io/fidget/</link>
+      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
+      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
+      <category>Utilitários / Ferramentas gerais</category>
+      <description>Category: Utilitários / Ferramentas gerais
+App: Fidget
+Description: Um pet de desktop que você pode cutucar, arremessar ou possuir e controlar como um jogo de plataforma na sua área de trabalho, e que conversa com você no tom do personagem pelo agente de IA que você já usa.
+Website: https://omesser.github.io/fidget/
+Open Source: https://github.com/omesser/fidget
+Commit: Add Fidget to General Tools (#6043)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Fidget<br/>Description: Um pet de desktop que você pode cutucar, arremessar ou possuir e controlar como um jogo de plataforma na sua área de trabalho, e que conversa com você no tom do personagem pelo agente de IA que você já usa.<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
+    </item>
     <item>
       <title>Stay Awake Timer</title>
       <link>https://github.com/sailjkeee/stay-awake-timer</link>
@@ -714,21 +729,6 @@ Open Source: https://github.com/halinskiy/qeepl
 Commit: Add Qeepl to Terminal Apps (#5814)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f50710bd8d1cc31db175bda9924141eb53cb2dd3</description>
       <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: Qeepl<br/>Description: Tela infinita para terminais e agentes de código (Claude Code, Codex), com notas como quadro de tarefas dos agentes e terminais que continuam após reiniciar.<br/>Open Source: https://github.com/halinskiy/qeepl<br/>Commit: Add Qeepl to Terminal Apps (#5814)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/f50710bd8d1cc31db175bda9924141eb53cb2dd3]]></content:encoded>
-    </item>
-    <item>
-      <title>Paste It!</title>
-      <link>https://paste-it.app</link>
-      <guid isPermaLink="false">e9929a3590967051943d00bb3ae1fe397d93c015:Paste It!</guid>
-      <pubDate>Fri, 11 Dec 2026 09:12:27 GMT</pubDate>
-      <category>Utilitários / Ferramentas de Área de Transferência</category>
-      <description>Category: Utilitários / Ferramentas de Área de Transferência
-App: Paste It!
-Description: Gerenciador de área de transferência nativo e local com cartões visuais, busca OCR em capturas de tela via Apple Vision, pastas personalizadas, Paste Stack e servidor MCP local somente leitura opcional.
-Website: https://paste-it.app
-Open Source: https://github.com/yipeng-git/paste-it
-Commit: Add Paste It! to Clipboard Tools (#5785)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e9929a3590967051943d00bb3ae1fe397d93c015</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Área de Transferência<br/>App: Paste It!<br/>Description: Gerenciador de área de transferência nativo e local com cartões visuais, busca OCR em capturas de tela via Apple Vision, pastas personalizadas, Paste Stack e servidor MCP local somente leitura opcional.<br/>Website: https://paste-it.app<br/>Open Source: https://github.com/yipeng-git/paste-it<br/>Commit: Add Paste It! to Clipboard Tools (#5785)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e9929a3590967051943d00bb3ae1fe397d93c015]]></content:encoded>
     </item>
   </channel>
 </rss>
