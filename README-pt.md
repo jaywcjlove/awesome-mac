@@ -1166,6 +1166,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MacYTDL](https://github.com/section83/MacYTDL) - Interface gráfica para macOS do downloader de vídeos youtube-dl. [![][OSS]](https://github.com/section83/MacYTDL) ![][FREE]
 * [Marker Data](https://github.com/TheAcharya/MarkerData) - Aplicativo de extração de marcadores de vanguarda, criado para o Final Cut Pro. [![][OSS] ![][FREE]](https://github.com/TheAcharya/MarkerData)
 * [Metadatics](https://markvapps.com/metadatics) - Editor avançado de metadados de áudio. [![][APP]](https://apps.apple.com/us/app/metadatics/id554883654?platform=mac)
+* [Mic Control](https://miccontrol.app/en/?ref=awesome-mac) - App não oficial e de código aberto para controlar os receptores de microfone sem fio DJI Mic 3 e Mic Mini pelo computador via USB, sem celular nem DJI Mimo. [![][OSS]](https://github.com/qubik89/MicControl-APP) ![][FREE]
 * [Mp3tag](https://mp3tag.app/) - Uma ferramenta poderosa e fácil de usar para editar metadados de arquivos de áudio. [![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](https://mixxx.org/) - O software de DJ gratuito mais avançado. [![][OSS] ![][FREE]](https://github.com/mixxxdj/mixxx)
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - Ferramenta para buscar, transmitir e baixar filmes para assistir offline. [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
