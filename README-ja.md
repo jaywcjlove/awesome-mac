@@ -2281,6 +2281,7 @@ Awesome Mac
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - ふたを閉じたままでもスリープを防ぎ、自動オフタイマーとバッテリー下限保護を備えるツール。 [![][OSS]](https://github.com/Aboudjem/Sleepless)
 * [Sleepr](https://sleepr.app/) - macOSにスリープタイマーを復活。 [![][APP]](https://apps.apple.com/us/app/sleepr-app/id6465683427?platform=mac)
 * [Sloth](https://sveinbjorn.org/sloth/) - 実行中のすべてのプロセスが使用している開いているファイル、ディレクトリ、ソケット、パイプ、デバイスを表示。 [![][OSS]](https://github.com/sveinbjornt/Sloth/) ![][FREE]
+* [Stay Awake Timer](https://github.com/sailjkeee/stay-awake-timer) - 指定した時間だけ Mac の自動スリープを防ぎ、メニューバーに残り時間を表示します。 [![][OSS]](https://github.com/sailjkeee/stay-awake-timer) ![][FREE] ![][NAT]
 * [SteerMouse](https://plentycom.jp/en/steermouse/) - マウスのボタン、ホイール、カーソル速度を細かく調整するツール。
 * [SwiftQuit](https://github.com/onebadidea/swiftquit/) - ウィンドウを閉じた際にmacOSアプリを自動的に終了する機能を有効化。 [![][OSS]](https://github.com/onebadidea/swiftquit) ![][FREE]
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - MacとAndroidデバイス間でファイルの閲覧と転送を行うためのオープンソースMTP管理ツール。 [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]
