@@ -395,6 +395,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Knock** - Unlock your Mac faster and more securely than ever.
   * Website: [knocktounlock.com](http://www.knocktounlock.com)
   * Download: [Download](http://knocktounlock.com/download)
+* **Lidnight** - Native macOS menu bar utility that keeps AI coding agents (Claude Code, Codex, Gemini CLI, Kiro) and builds running when you close your MacBook lid, with thermal, battery, and idle safeguards. Free to start, 7-day Pro trial, then $9.99 once.
+  * Website: [lidnight.app](https://lidnight.app/en/?from=sad-c-xymac)
 * **mac-keepawake** - Keeps a MacBook fully awake with the lid closed (automatic on AC power, on demand on battery) and dims the backlight while it is shut.
   * Website: [github.com/fainir/mac-keepawake](https://github.com/fainir/mac-keepawake)
 * **MacClean** - Freemium Mac disk cleaner for WeChat caches, Xcode DerivedData, and storage clutter with review-before-clean.
