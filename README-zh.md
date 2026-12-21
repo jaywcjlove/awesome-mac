@@ -1092,6 +1092,7 @@ Awesome Mac
 * [Tiny Player](https://www.catnapgames.com/tiny-player-for-mac/) - 正如其名, A tiny player. ![][FREE]
 * [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - 离线虚拟摄像头工具，在 Zoom、Teams 或 Google Meet 中比出剪刀手、合十或挥手手势即可化作 3D 烟雾消失，并支持自动退出会议。 [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
 * [VLC](http://www.videolan.org/) - 可播放多数音视频和流媒体格式的开源播放器。[![][OSS]](https://github.com/videolan/vlc) ![][FREE]
+* [VodKeep](https://www.vodkeep.com) - 海外直播自动录制工具，支持 Twitch、YouTube、TikTok、Kick 等 15 个平台开播自动保存原画 MP4 与同步 .ass 聊天字幕。 ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - 支持插件扩展的 YouTube Music 桌面播放器。 [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
 * [VOX Player](https://vox.rocks/mac-music-player) - 免费全能音乐播放器，撸码之余听听歌是一种享受。![][FREE]
 * [VidCrop](https://apps.apple.com/app/VidCrop/6752624705?platform=mac) - 简单实用的视频裁剪工具，支持多种格式，精确截取所需片段。
