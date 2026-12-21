@@ -1742,6 +1742,7 @@ Awesome Mac
 
 * [Amethyst](https://ianyh.com/amethyst/) - 자동 창 타일링 관리자. [![][OSS]](https://github.com/ianyh/Amethyst) ![][FREE]
 * [AutoWindow](https://zein.nl/autowindow/) - 모니터 구성과 Mission Control 데스크탑별로 창 배치를 복원하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/Carpe-Futurum/autowindow) ![][FREE]
+* [ClickAgain](https://clickagain.qingtengstudio.com/) - Dock 아이콘을 다시 클릭해 활성 앱을 최소화하거나 숨기며, 선택형 가운데 클릭 새 창 열기를 지원합니다. [![][OSS]](https://github.com/qingtengCHINA/ClickAgain) ![][FREE] ![][NAT]
 * [Convoker](https://github.com/varie-ai/convoker) - 앱 이름을 입력하고 엔터를 누르면 해당 앱의 모든 창이 모입니다. [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - 여러 화면 환경에서 앱과 창을 빠르게 전환하는 앱 스위처.
 * [Defi](https://getdefi.app/) - Niri에서 영감을 받은 빠르고 네이티브한 스크롤형 타일링 창 관리자. [![][OSS]](https://github.com/qeude/Defi) ![][FREE] ![][NAT]
