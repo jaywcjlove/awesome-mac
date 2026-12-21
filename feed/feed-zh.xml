@@ -5,9 +5,68 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:08:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Fidget</title>
+      <link>https://omesser.github.io/fidget/</link>
+      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
+      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
+      <category>其它实用工具</category>
+      <description>Category: 其它实用工具
+App: Fidget
+Description: 一款桌面宠物，你可以戳它、扔它，或者附身并像平台跳跃游戏一样在桌面上操控它，还可以通过你已经在用的 AI 代理，用角色的口吻和你聊天。
+Website: https://omesser.github.io/fidget/
+Open Source: https://github.com/omesser/fidget
+Commit: Add Fidget to General Tools (#6043)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
+      <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Fidget<br/>Description: 一款桌面宠物，你可以戳它、扔它，或者附身并像平台跳跃游戏一样在桌面上操控它，还可以通过你已经在用的 AI 代理，用角色的口吻和你聊天。<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
+    </item>
+    <item>
+      <title>Stay Awake Timer</title>
+      <link>https://github.com/sailjkeee/stay-awake-timer</link>
+      <guid isPermaLink="false">32657159288af4f5af586fca400246bd7e47fe97:Stay Awake Timer</guid>
+      <pubDate>Mon, 21 Dec 2026 02:53:30 GMT</pubDate>
+      <category>其它实用工具 / 系统相关工具</category>
+      <description>Category: 其它实用工具 / 系统相关工具
+App: Stay Awake Timer
+Description: 在指定时间内阻止 Mac 自动睡眠，并在菜单栏显示倒计时。
+Open Source: https://github.com/sailjkeee/stay-awake-timer
+Commit: Add Stay Awake Timer to System Related Tools (#6022)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: Stay Awake Timer<br/>Description: 在指定时间内阻止 Mac 自动睡眠，并在菜单栏显示倒计时。<br/>Open Source: https://github.com/sailjkeee/stay-awake-timer<br/>Commit: Add Stay Awake Timer to System Related Tools (#6022)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97]]></content:encoded>
+    </item>
+    <item>
+      <title>LeanRows</title>
+      <link>https://abooodbah.github.io/leanrows/</link>
+      <guid isPermaLink="false">a52376d837a21ede6e0a84a51f580daea3d9e4b0:LeanRows</guid>
+      <pubDate>Sun, 20 Dec 2026 08:42:42 GMT</pubDate>
+      <category>电子书 / 其他</category>
+      <description>Category: 电子书 / 其他
+App: LeanRows
+Description: 开源表格文件查看器，可打开 Excel 无法处理的大型 CSV、TSV、JSONL 和日志文件，只在内存中保留可见的行（macOS 版本为预览版）。
+Website: https://abooodbah.github.io/leanrows/
+Open Source: https://github.com/abooodbah/leanrows
+Commit: Add LeanRows to Others (#6034)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0</description>
+      <content:encoded><![CDATA[Category: 电子书 / 其他<br/>App: LeanRows<br/>Description: 开源表格文件查看器，可打开 Excel 无法处理的大型 CSV、TSV、JSONL 和日志文件，只在内存中保留可见的行（macOS 版本为预览版）。<br/>Website: https://abooodbah.github.io/leanrows/<br/>Open Source: https://github.com/abooodbah/leanrows<br/>Commit: Add LeanRows to Others (#6034)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0]]></content:encoded>
+    </item>
+    <item>
+      <title>UsageOS</title>
+      <link>https://usageos.app/</link>
+      <guid isPermaLink="false">15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b:UsageOS</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:38 GMT</pubDate>
+      <category>其它实用工具 / 效率工具</category>
+      <description>Category: 其它实用工具 / 效率工具
+App: UsageOS
+Description: 开源时间追踪工具，按应用、网站和项目显示时间的去向，所有数据都保存在你的 Mac 上。
+Website: https://usageos.app/
+Open Source: https://github.com/f-gozie/usage-os
+Commit: Add UsageOS to Productivity (#6042)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: UsageOS<br/>Description: 开源时间追踪工具，按应用、网站和项目显示时间的去向，所有数据都保存在你的 Mac 上。<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
+    </item>
     <item>
       <title>PinShell</title>
       <link>https://pinshell.looplooptech.com/</link>
@@ -671,66 +730,6 @@ Open Source: https://github.com/x0c/HandySwitch
 Commit: Add CoreWidgets to Menu Bar Tools (#5883)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: HandySwitch<br/>Description: 轻量级菜单栏快捷开关小工具（支持切换深色模式、防止休眠、滚动方向等）。<br/>Open Source: https://github.com/x0c/HandySwitch<br/>Commit: Add CoreWidgets to Menu Bar Tools (#5883)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20]]></content:encoded>
-    </item>
-    <item>
-      <title>Luce Player</title>
-      <link>https://luce.d0d0d9.org/</link>
-      <guid isPermaLink="false">b84fb75a9926768b066e900d36e642e533d31718:Luce Player</guid>
-      <pubDate>Mon, 14 Dec 2026 16:30:28 GMT</pubDate>
-      <category>音频和视频</category>
-      <description>Category: 音频和视频
-App: Luce Player
-Description: 开源视频播放器，MKV 里的杜比视界和 HDR 交给系统的 HDR 管线渲染，颜色与 QuickTime 一致。
-Website: https://luce.d0d0d9.org/
-Open Source: https://github.com/beyond009/luce-player
-Commit: Add Luce Player to Audio and Video Tools (#5875)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718</description>
-      <content:encoded><![CDATA[Category: 音频和视频<br/>App: Luce Player<br/>Description: 开源视频播放器，MKV 里的杜比视界和 HDR 交给系统的 HDR 管线渲染，颜色与 QuickTime 一致。<br/>Website: https://luce.d0d0d9.org/<br/>Open Source: https://github.com/beyond009/luce-player<br/>Commit: Add Luce Player to Audio and Video Tools (#5875)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718]]></content:encoded>
-    </item>
-    <item>
-      <title>iphone-control</title>
-      <link>https://derrors.github.io/iphone-control/</link>
-      <guid isPermaLink="false">41087f68e9115b27918ec3bdc0c45c8e0b5b07f8:iphone-control</guid>
-      <pubDate>Mon, 14 Dec 2026 16:03:37 GMT</pubDate>
-      <category>开发者工具 / 开发者实用工具</category>
-      <description>Category: 开发者工具 / 开发者实用工具
-App: iphone-control
-Description: 单文件 Rust 守护进程、MCP 服务与 60 fps 网页控制台，无需 Xcode 或越狱即可通过 USB 或 Wi-Fi 控制真实 iPhone 和 iPad。
-Website: https://derrors.github.io/iphone-control/
-Open Source: https://github.com/Derrors/iphone-control
-Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: iphone-control<br/>Description: 单文件 Rust 守护进程、MCP 服务与 60 fps 网页控制台，无需 Xcode 或越狱即可通过 USB 或 Wi-Fi 控制真实 iPhone 和 iPad。<br/>Website: https://derrors.github.io/iphone-control/<br/>Open Source: https://github.com/Derrors/iphone-control<br/>Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8]]></content:encoded>
-    </item>
-    <item>
-      <title>Tivano</title>
-      <link>https://tivano.app/</link>
-      <guid isPermaLink="false">611086dcf2f83ee4e180dae3fec3ba4f853d32b2:Tivano</guid>
-      <pubDate>Mon, 14 Dec 2026 15:52:34 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Tivano
-Description: 原生 macOS 工作台，把 Claude Code、Codex 等编程智能体命令行工具组织成主智能体加子智能体的团队来协作。
-Website: https://tivano.app/
-Open Source: https://github.com/elijah7x/tivano
-Commit: Add Tivano to AI Tools (#5873)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Tivano<br/>Description: 原生 macOS 工作台，把 Claude Code、Codex 等编程智能体命令行工具组织成主智能体加子智能体的团队来协作。<br/>Website: https://tivano.app/<br/>Open Source: https://github.com/elijah7x/tivano<br/>Commit: Add Tivano to AI Tools (#5873)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2]]></content:encoded>
-    </item>
-    <item>
-      <title>Sive Desktop</title>
-      <link>https://sive.antv.vision/</link>
-      <guid isPermaLink="false">5fd1797e87f136cb633d44624a7176d1408917e3:Sive Desktop</guid>
-      <pubDate>Mon, 14 Dec 2026 14:36:53 GMT</pubDate>
-      <category>开发者工具 / 数据库</category>
-      <description>Category: 开发者工具 / 数据库
-App: Sive Desktop
-Description: AntV 开源的 AI 数据分析桌面工作台，支持多数据源接入、自然语言查询和图表可视化（适用于 Apple Silicon）。
-Website: https://sive.antv.vision/
-Open Source: https://github.com/antvis/Sive
-Commit: Add Sive Desktop to database tools (#5524)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 数据库<br/>App: Sive Desktop<br/>Description: AntV 开源的 AI 数据分析桌面工作台，支持多数据源接入、自然语言查询和图表可视化（适用于 Apple Silicon）。<br/>Website: https://sive.antv.vision/<br/>Open Source: https://github.com/antvis/Sive<br/>Commit: Add Sive Desktop to database tools (#5524)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3]]></content:encoded>
     </item>
   </channel>
 </rss>

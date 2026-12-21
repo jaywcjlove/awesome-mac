@@ -5,9 +5,68 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:08:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:56:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Fidget</title>
+      <link>https://omesser.github.io/fidget/</link>
+      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
+      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
+      <category>유틸리티 / 생산성</category>
+      <description>Category: 유틸리티 / 생산성
+App: Fidget
+Description: 찌르거나 던지거나, 빙의해 플랫포머 게임처럼 데스크톱에서 직접 조종할 수 있는 데스크톱 펫으로, 이미 쓰고 있는 AI 에이전트를 통해 캐릭터답게 말을 겁니다.
+Website: https://omesser.github.io/fidget/
+Open Source: https://github.com/omesser/fidget
+Commit: Add Fidget to General Tools (#6043)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: Fidget<br/>Description: 찌르거나 던지거나, 빙의해 플랫포머 게임처럼 데스크톱에서 직접 조종할 수 있는 데스크톱 펫으로, 이미 쓰고 있는 AI 에이전트를 통해 캐릭터답게 말을 겁니다.<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
+    </item>
+    <item>
+      <title>Stay Awake Timer</title>
+      <link>https://github.com/sailjkeee/stay-awake-timer</link>
+      <guid isPermaLink="false">32657159288af4f5af586fca400246bd7e47fe97:Stay Awake Timer</guid>
+      <pubDate>Mon, 21 Dec 2026 02:53:30 GMT</pubDate>
+      <category>유틸리티 / 시스템 도구</category>
+      <description>Category: 유틸리티 / 시스템 도구
+App: Stay Awake Timer
+Description: 설정한 시간 동안 Mac의 자동 잠자기를 방지하고 메뉴 막대에 남은 시간을 표시합니다.
+Open Source: https://github.com/sailjkeee/stay-awake-timer
+Commit: Add Stay Awake Timer to System Related Tools (#6022)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 시스템 도구<br/>App: Stay Awake Timer<br/>Description: 설정한 시간 동안 Mac의 자동 잠자기를 방지하고 메뉴 막대에 남은 시간을 표시합니다.<br/>Open Source: https://github.com/sailjkeee/stay-awake-timer<br/>Commit: Add Stay Awake Timer to System Related Tools (#6022)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97]]></content:encoded>
+    </item>
+    <item>
+      <title>LeanRows</title>
+      <link>https://abooodbah.github.io/leanrows/</link>
+      <guid isPermaLink="false">a52376d837a21ede6e0a84a51f580daea3d9e4b0:LeanRows</guid>
+      <pubDate>Sun, 20 Dec 2026 08:42:42 GMT</pubDate>
+      <category>읽기 및 쓰기 도구 / 기타</category>
+      <description>Category: 읽기 및 쓰기 도구 / 기타
+App: LeanRows
+Description: Excel로는 너무 큰 CSV, TSV, JSONL, 로그 파일을 열 수 있는 오픈 소스 뷰어로, 화면에 보이는 행만 메모리에 유지합니다(macOS 버전은 프리뷰).
+Website: https://abooodbah.github.io/leanrows/
+Open Source: https://github.com/abooodbah/leanrows
+Commit: Add LeanRows to Others (#6034)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0</description>
+      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 기타<br/>App: LeanRows<br/>Description: Excel로는 너무 큰 CSV, TSV, JSONL, 로그 파일을 열 수 있는 오픈 소스 뷰어로, 화면에 보이는 행만 메모리에 유지합니다(macOS 버전은 프리뷰).<br/>Website: https://abooodbah.github.io/leanrows/<br/>Open Source: https://github.com/abooodbah/leanrows<br/>Commit: Add LeanRows to Others (#6034)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0]]></content:encoded>
+    </item>
+    <item>
+      <title>UsageOS</title>
+      <link>https://usageos.app/</link>
+      <guid isPermaLink="false">15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b:UsageOS</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:38 GMT</pubDate>
+      <category>유틸리티 / 생산성</category>
+      <description>Category: 유틸리티 / 생산성
+App: UsageOS
+Description: 앱, 웹사이트, 프로젝트별로 시간이 어디에 쓰였는지 보여 주고 모든 데이터를 Mac에 보관하는 오픈 소스 시간 추적 도구.
+Website: https://usageos.app/
+Open Source: https://github.com/f-gozie/usage-os
+Commit: Add UsageOS to Productivity (#6042)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: UsageOS<br/>Description: 앱, 웹사이트, 프로젝트별로 시간이 어디에 쓰였는지 보여 주고 모든 데이터를 Mac에 보관하는 오픈 소스 시간 추적 도구.<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
+    </item>
     <item>
       <title>PinShell</title>
       <link>https://pinshell.looplooptech.com/</link>
@@ -672,65 +731,6 @@ Open Source: https://github.com/beyond009/luce-player
 Commit: Add Luce Player to Audio and Video Tools (#5875)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718</description>
       <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Luce Player<br/>Description: MKV의 Dolby Vision과 HDR을 시스템 HDR 파이프라인으로 재생해 QuickTime과 같은 색을 보여 주는 오픈 소스 비디오 플레이어.<br/>Website: https://luce.d0d0d9.org/<br/>Open Source: https://github.com/beyond009/luce-player<br/>Commit: Add Luce Player to Audio and Video Tools (#5875)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718]]></content:encoded>
-    </item>
-    <item>
-      <title>iphone-control</title>
-      <link>https://derrors.github.io/iphone-control/en/</link>
-      <guid isPermaLink="false">41087f68e9115b27918ec3bdc0c45c8e0b5b07f8:iphone-control</guid>
-      <pubDate>Mon, 14 Dec 2026 16:03:37 GMT</pubDate>
-      <category>개발 도구 / 개발자 유틸리티</category>
-      <description>Category: 개발 도구 / 개발자 유틸리티
-App: iphone-control
-Description: Xcode나 탈옥 없이 USB 또는 Wi-Fi로 실제 iPhone과 iPad를 제어하는 단일 바이너리 Rust 데몬, MCP 서버 및 60 fps 브라우저 뷰어.
-Website: https://derrors.github.io/iphone-control/en/
-Open Source: https://github.com/Derrors/iphone-control
-Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: iphone-control<br/>Description: Xcode나 탈옥 없이 USB 또는 Wi-Fi로 실제 iPhone과 iPad를 제어하는 단일 바이너리 Rust 데몬, MCP 서버 및 60 fps 브라우저 뷰어.<br/>Website: https://derrors.github.io/iphone-control/en/<br/>Open Source: https://github.com/Derrors/iphone-control<br/>Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8]]></content:encoded>
-    </item>
-    <item>
-      <title>Tivano</title>
-      <link>https://tivano.app/</link>
-      <guid isPermaLink="false">611086dcf2f83ee4e180dae3fec3ba4f853d32b2:Tivano</guid>
-      <pubDate>Mon, 14 Dec 2026 15:52:34 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: Tivano
-Description: Claude Code, Codex 등 코딩 에이전트 CLI를 리드 에이전트와 서브 에이전트 팀으로 실행하는 네이티브 macOS 작업 공간.
-Website: https://tivano.app/
-Open Source: https://github.com/elijah7x/tivano
-Commit: Add Tivano to AI Tools (#5873)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: Tivano<br/>Description: Claude Code, Codex 등 코딩 에이전트 CLI를 리드 에이전트와 서브 에이전트 팀으로 실행하는 네이티브 macOS 작업 공간.<br/>Website: https://tivano.app/<br/>Open Source: https://github.com/elijah7x/tivano<br/>Commit: Add Tivano to AI Tools (#5873)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2]]></content:encoded>
-    </item>
-    <item>
-      <title>Sive Desktop</title>
-      <link>https://sive.antv.vision/</link>
-      <guid isPermaLink="false">5fd1797e87f136cb633d44624a7176d1408917e3:Sive Desktop</guid>
-      <pubDate>Mon, 14 Dec 2026 14:36:53 GMT</pubDate>
-      <category>개발 도구 / 데이터베이스</category>
-      <description>Category: 개발 도구 / 데이터베이스
-App: Sive Desktop
-Description: AntV가 개발한 오픈 소스 AI 데스크톱 데이터 분석 워크벤치로, 여러 데이터 소스 연결, 자연어 쿼리, 차트 시각화를 지원합니다(Apple Silicon 지원).
-Website: https://sive.antv.vision/
-Open Source: https://github.com/antvis/Sive
-Commit: Add Sive Desktop to database tools (#5524)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 데이터베이스<br/>App: Sive Desktop<br/>Description: AntV가 개발한 오픈 소스 AI 데스크톱 데이터 분석 워크벤치로, 여러 데이터 소스 연결, 자연어 쿼리, 차트 시각화를 지원합니다(Apple Silicon 지원).<br/>Website: https://sive.antv.vision/<br/>Open Source: https://github.com/antvis/Sive<br/>Commit: Add Sive Desktop to database tools (#5524)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5fd1797e87f136cb633d44624a7176d1408917e3]]></content:encoded>
-    </item>
-    <item>
-      <title>ClangNotch</title>
-      <link>https://github.com/Clang-error/clangnotch</link>
-      <guid isPermaLink="false">a42b759647b80ac3f33352ec343c7bf1e5929779:ClangNotch</guid>
-      <pubDate>Mon, 14 Dec 2026 14:26:04 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: ClangNotch
-Description: Claude Code, Codex, Gemini 세션 상태와 사용량 한도를 노치에 표시하고, 권한 승인·질문 답변·PreToolUse 보안 검사 및 iPhone 원격 승인을 지원하는 오픈 소스 도구.
-Open Source: https://github.com/Clang-error/clangnotch
-Commit: Add ClangNotch to Menu Bar Tools (#5859)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a42b759647b80ac3f33352ec343c7bf1e5929779</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: ClangNotch<br/>Description: Claude Code, Codex, Gemini 세션 상태와 사용량 한도를 노치에 표시하고, 권한 승인·질문 답변·PreToolUse 보안 검사 및 iPhone 원격 승인을 지원하는 오픈 소스 도구.<br/>Open Source: https://github.com/Clang-error/clangnotch<br/>Commit: Add ClangNotch to Menu Bar Tools (#5859)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a42b759647b80ac3f33352ec343c7bf1e5929779]]></content:encoded>
     </item>
   </channel>
 </rss>
