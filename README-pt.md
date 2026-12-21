@@ -1774,6 +1774,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [LocalSR](https://herrei.github.io/localsr/) - App de código aberto para ampliar, reduzir ruído e restaurar fotos e vídeos com modelos de IA locais. [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
 * [lostSomething](https://venkat-rj.github.io/lostSomething/) - Localizador Bluetooth de código aberto que mostra a que distância está um dispositivo perdido e guia você até ele usando o rádio do próprio Mac. [![][OSS]](https://github.com/Venkat-RJ/lostSomething) ![][FREE]
 * [Lucid](https://lucid-wallpaper.vercel.app) - Papéis de parede 4K ao vivo com loops de espaço, natureza e oceano em cada tela, além dos Aerials da Apple. [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]
+* [Spindle](https://github.com/svviitzerland/spindle) - Toca-discos na área de trabalho que coloca a capa do álbum em reprodução no Music ou no Spotify num disco a girar atrás dos ícones, com oito cenas. [![][OSS]](https://github.com/svviitzerland/spindle) ![][FREE]
 * [Lungo](https://sindresorhus.com/lungo) - Impede que o seu Mac entre em modo de suspensão. [![][APP]](https://apps.apple.com/us/app/lungo/id1263070803?platform=mac)
 * [LaunchNext](https://github.com/RoversX/LaunchNext) - A experiência clássica do Launchpad, reviva o macOS antigo. [![][OSS]](https://github.com/RoversX/LaunchNext) ![][FREE]
 * [lo-rain](https://lo.cafe/lo-rain) - Crie uma chuva personalizável sobre a área de trabalho e os apps, com respingos sobre o Dock.
