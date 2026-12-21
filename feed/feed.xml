@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:06:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Rayfish</title>
+      <link>https://rayfish.xyz/</link>
+      <guid isPermaLink="false">76654b05ec7fd04a877e306505938a3d23b76c67:Rayfish</guid>
+      <pubDate>Mon, 21 Dec 2026 06:06:21 GMT</pubDate>
+      <category>Proxy and VPN Tools</category>
+      <description>Category: Proxy and VPN Tools
+App: Rayfish
+Description: Open-source peer-to-peer mesh VPN over iroh that connects devices without an account or control server.
+Website: https://rayfish.xyz/
+Open Source: https://github.com/rayfish/rayfish
+Commit: Add Rayfish to Proxy and VPN Tools (#6079)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/76654b05ec7fd04a877e306505938a3d23b76c67</description>
+      <content:encoded><![CDATA[Category: Proxy and VPN Tools<br/>App: Rayfish<br/>Description: Open-source peer-to-peer mesh VPN over iroh that connects devices without an account or control server.<br/>Website: https://rayfish.xyz/<br/>Open Source: https://github.com/rayfish/rayfish<br/>Commit: Add Rayfish to Proxy and VPN Tools (#6079)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/76654b05ec7fd04a877e306505938a3d23b76c67]]></content:encoded>
+    </item>
     <item>
       <title>AgentBox</title>
       <link>https://agent-box.sh</link>
@@ -715,21 +730,6 @@ Open Source: https://github.com/kadirmertabatay/clean-mac
 Commit: Add CleanMac to Cleanup and Uninstall (#4398)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79a777b510a1b8c1dca801932f0db0323a7c0d1d</description>
       <content:encoded><![CDATA[Category: Utilities / Cleanup and Uninstall<br/>App: CleanMac<br/>Description: Open-source native storage assistant that finds large files, duplicates, junk and developer caches, and cleans up safely with per-app protections.<br/>Open Source: https://github.com/kadirmertabatay/clean-mac<br/>Commit: Add CleanMac to Cleanup and Uninstall (#4398)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79a777b510a1b8c1dca801932f0db0323a7c0d1d]]></content:encoded>
-    </item>
-    <item>
-      <title>Specly</title>
-      <link>https://mac.knowns.dev/specly</link>
-      <guid isPermaLink="false">befbc84a0e2855f1d65aab4919027090e027bec5:Specly</guid>
-      <pubDate>Tue, 15 Dec 2026 11:10:10 GMT</pubDate>
-      <category>Developer Tools / API Development and Analysis</category>
-      <description>Category: Developer Tools / API Development and Analysis
-App: Specly
-Description: Native macOS API client with live OpenAPI 3.1 validation, GraphQL, SSE and WebSocket streaming, sandboxed scripts, and plain YAML collections in Git.
-Website: https://mac.knowns.dev/specly
-Open Source: https://github.com/howznguyen/specly
-Commit: Add Specly to API Development and Analysis (#5902)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5</description>
-      <content:encoded><![CDATA[Category: Developer Tools / API Development and Analysis<br/>App: Specly<br/>Description: Native macOS API client with live OpenAPI 3.1 validation, GraphQL, SSE and WebSocket streaming, sandboxed scripts, and plain YAML collections in Git.<br/>Website: https://mac.knowns.dev/specly<br/>Open Source: https://github.com/howznguyen/specly<br/>Commit: Add Specly to API Development and Analysis (#5902)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5]]></content:encoded>
     </item>
   </channel>
 </rss>

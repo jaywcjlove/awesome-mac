@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:06:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Rayfish</title>
+      <link>https://rayfish.xyz/</link>
+      <guid isPermaLink="false">76654b05ec7fd04a877e306505938a3d23b76c67:Rayfish</guid>
+      <pubDate>Mon, 21 Dec 2026 06:06:21 GMT</pubDate>
+      <category>科学上网</category>
+      <description>Category: 科学上网
+App: Rayfish
+Description: 基于 iroh 的开源点对点网状 VPN，无需账号或控制服务器即可直连多台设备。
+Website: https://rayfish.xyz/
+Open Source: https://github.com/rayfish/rayfish
+Commit: Add Rayfish to Proxy and VPN Tools (#6079)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/76654b05ec7fd04a877e306505938a3d23b76c67</description>
+      <content:encoded><![CDATA[Category: 科学上网<br/>App: Rayfish<br/>Description: 基于 iroh 的开源点对点网状 VPN，无需账号或控制服务器即可直连多台设备。<br/>Website: https://rayfish.xyz/<br/>Open Source: https://github.com/rayfish/rayfish<br/>Commit: Add Rayfish to Proxy and VPN Tools (#6079)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/76654b05ec7fd04a877e306505938a3d23b76c67]]></content:encoded>
+    </item>
     <item>
       <title>AgentBox</title>
       <link>https://agent-box.sh</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/howznguyen/specly
 Commit: Add Specly to API Development and Analysis (#5902)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5</description>
       <content:encoded><![CDATA[Category: 开发者工具 / API开发和分析<br/>App: Specly<br/>Description: 原生 macOS API 客户端，支持实时 OpenAPI 3.1 校验、GraphQL、SSE 和 WebSocket 流式调试、沙盒脚本以及纯 YAML Git 集合。<br/>Website: https://mac.knowns.dev/specly<br/>Open Source: https://github.com/howznguyen/specly<br/>Commit: Add Specly to API Development and Analysis (#5902)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/befbc84a0e2855f1d65aab4919027090e027bec5]]></content:encoded>
-    </item>
-    <item>
-      <title>OSX Stats Nano</title>
-      <link>https://hefeicoder.github.io/osx_stats_nano/</link>
-      <guid isPermaLink="false">8b00cdc5b67c9a72495996be209aa0b2a83d6846:OSX Stats Nano</guid>
-      <pubDate>Tue, 15 Dec 2026 11:00:33 GMT</pubDate>
-      <category>其它实用工具 / 菜单栏工具</category>
-      <description>Category: 其它实用工具 / 菜单栏工具
-App: OSX Stats Nano
-Description: 超轻量级系统监视器，在同一个菜单栏项目中显示 CPU、内存和 GPU 使用率及网络上下行速度。
-Website: https://hefeicoder.github.io/osx_stats_nano/
-Open Source: https://github.com/hefeicoder/osx_stats_nano
-Commit: Add OSX Stats Nano to Menu Bar Tools (#5913)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8b00cdc5b67c9a72495996be209aa0b2a83d6846</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: OSX Stats Nano<br/>Description: 超轻量级系统监视器，在同一个菜单栏项目中显示 CPU、内存和 GPU 使用率及网络上下行速度。<br/>Website: https://hefeicoder.github.io/osx_stats_nano/<br/>Open Source: https://github.com/hefeicoder/osx_stats_nano<br/>Commit: Add OSX Stats Nano to Menu Bar Tools (#5913)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8b00cdc5b67c9a72495996be209aa0b2a83d6846]]></content:encoded>
     </item>
   </channel>
 </rss>
