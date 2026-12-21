@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:31:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:06:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Murmela</title>
+      <link>https://murmela.com</link>
+      <guid isPermaLink="false">2d5f63e5c51bf2769169b74d845c8c758840d537:Murmela</guid>
+      <pubDate>Mon, 21 Dec 2026 11:06:27 GMT</pubDate>
+      <category>Voice-to-Text</category>
+      <description>Category: Voice-to-Text
+App: Murmela
+Description: Open-source dictation, translation and file transcription that run entirely on the device, with no cloud mode and no account.
+Website: https://murmela.com
+Open Source: https://github.com/0561joni/murmela-app
+Commit: Add Murmela to Voice-to-Text (#6098)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537</description>
+      <content:encoded><![CDATA[Category: Voice-to-Text<br/>App: Murmela<br/>Description: Open-source dictation, translation and file transcription that run entirely on the device, with no cloud mode and no account.<br/>Website: https://murmela.com<br/>Open Source: https://github.com/0561joni/murmela-app<br/>Commit: Add Murmela to Voice-to-Text (#6098)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537]]></content:encoded>
+    </item>
     <item>
       <title>Cam</title>
       <link>https://github.com/cam-browser/cam-browser</link>
@@ -714,21 +729,6 @@ Open Source: https://github.com/Fermium/peel-good-inc
 Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Peel Good Inc.<br/>Description: Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support.<br/>Website: https://fermium.ltd.uk/apps/peel-good-inc/<br/>Open Source: https://github.com/Fermium/peel-good-inc<br/>Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144]]></content:encoded>
-    </item>
-    <item>
-      <title>Hyperbox</title>
-      <link>https://hyperbox.email</link>
-      <guid isPermaLink="false">ab3d575f5a9a7d02addb4e4c27298a91407f75fc:Hyperbox</guid>
-      <pubDate>Wed, 16 Dec 2026 09:22:15 GMT</pubDate>
-      <category>Communication / Email Clients</category>
-      <description>Category: Communication / Email Clients
-App: Hyperbox
-Description: Open-source email and calendar client written in Rust and Qt, with offline search and HTML mail drawn without a web view.
-Website: https://hyperbox.email
-Open Source: https://github.com/daedlock/hyperbox
-Commit: Add Hyperbox to Email Clients (#5939)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc</description>
-      <content:encoded><![CDATA[Category: Communication / Email Clients<br/>App: Hyperbox<br/>Description: Open-source email and calendar client written in Rust and Qt, with offline search and HTML mail drawn without a web view.<br/>Website: https://hyperbox.email<br/>Open Source: https://github.com/daedlock/hyperbox<br/>Commit: Add Hyperbox to Email Clients (#5939)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc]]></content:encoded>
     </item>
   </channel>
 </rss>
