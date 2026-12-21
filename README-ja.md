@@ -1976,6 +1976,7 @@ Awesome Mac
 * [Fantastical](https://flexibits.com/fantastical) - 手放せなくなるカレンダーアプリ。
 * [Focus](https://meaningful-things.com/focus) - ポモドーロベースの美しいタイムマネージャー。 [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)
 * [Focused Work: Focus Timer](https://focusedwork.app) - シンプルで柔軟なフォーカスタイマー。 [![][APP]](https://apps.apple.com/us/app/focused-work-focus-timer/id1523968394?uo=4&platform=mac)
+* [Gubernos](https://gubernos.app) - プレーンな Markdown ファイルで動くパーソナル OS。#1 を一つ決める一日の計画、習慣、タスク、プロジェクト、目標、週次レビュー。自分の Claude や ChatGPT のプランで AI エージェントが動く。iPhone と Apple Watch アプリもある。 [![][OSS]](https://github.com/old-bozman/gubernos) ![][FREE]
 * [Lunatask](https://lunatask.app) - 暗号化されたオールインワンのToDoリスト、習慣・気分トラッカー、ジャーナリング＆メモアプリ。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunatask-a-better-to-do-list/id1583719331?platform=mac)
 * [Lotti](https://matthiasn.github.io/lotti/) - タスク、時間記録、ジャーナル、習慣を記録できる、エンドツーエンド暗号化同期とオプションのAIエージェントを備えたプライベートなログブック。 [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
 * [Microsoft To-Do](https://todo.microsoft.com/) - Wunderlistの後継となるMicrosoft製アプリ。 ![][FREE] [![][APP]](https://apps.apple.com/de/app/microsoft-to-do/id1274495053?platform=mac)
