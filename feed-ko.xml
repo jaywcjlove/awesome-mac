@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:23:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:07:41 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Asterism</title>
+      <link>https://asterism.dearain.dev</link>
+      <guid isPermaLink="false">9dd0a7734137a6d4ea253cc4273de7d26e6a5868:Asterism</guid>
+      <pubDate>Tue, 22 Dec 2026 10:07:41 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: Asterism
+Description: 캔버스에서 여러 AI 에이전트를 서로 연결하고 파일, 노트, 터미널과 연동하며 이전 대화에서 새 분기를 만들 수 있는 데스크톱 작업 공간.
+Website: https://asterism.dearain.dev
+Open Source: https://github.com/d3ara1n/asterism
+Commit: Add Asterism to AI Tools (#6130)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9dd0a7734137a6d4ea253cc4273de7d26e6a5868</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: Asterism<br/>Description: 캔버스에서 여러 AI 에이전트를 서로 연결하고 파일, 노트, 터미널과 연동하며 이전 대화에서 새 분기를 만들 수 있는 데스크톱 작업 공간.<br/>Website: https://asterism.dearain.dev<br/>Open Source: https://github.com/d3ara1n/asterism<br/>Commit: Add Asterism to AI Tools (#6130)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9dd0a7734137a6d4ea253cc4273de7d26e6a5868]]></content:encoded>
+    </item>
     <item>
       <title>Polymerium</title>
       <link>https://polymerium.dearain.dev</link>
@@ -721,21 +736,6 @@ Open Source: https://github.com/w01fb0ss/PiBot
 Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: Pi Bot<br/>Description: OS 샌드박스 안에서 Claude Code, Codex, Cursor, Ollama 및 개인 API 키를 실행하는 오픈 소스 로컬 우선 AI 에이전트 팀 앱. 변경 감지 시에만 깨우는 0토큰 루틴, MCP 및 모바일 승인을 지원.<br/>Website: https://pibot.space<br/>Open Source: https://github.com/w01fb0ss/PiBot<br/>Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b]]></content:encoded>
-    </item>
-    <item>
-      <title>BlueNap</title>
-      <link>https://app.needai.top/app/bluenap</link>
-      <guid isPermaLink="false">ed678bbd1580ad6d21d2fd87ba6a8710ffdd9d0a:BlueNap</guid>
-      <pubDate>Thu, 17 Dec 2026 03:39:11 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: BlueNap
-Description: Mac 잠자기 시 Bluetooth와 Wi-Fi를 자동으로 끄고 깨어날 때 복원하며, Wi-Fi별 고정 IP 자동 바인딩을 지원하는 도구.
-Website: https://app.needai.top/app/bluenap
-Open Source: https://github.com/jorchford/BlueNap
-Commit: Add BlueNap to System Related Tools (#4059)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed678bbd1580ad6d21d2fd87ba6a8710ffdd9d0a</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: BlueNap<br/>Description: Mac 잠자기 시 Bluetooth와 Wi-Fi를 자동으로 끄고 깨어날 때 복원하며, Wi-Fi별 고정 IP 자동 바인딩을 지원하는 도구.<br/>Website: https://app.needai.top/app/bluenap<br/>Open Source: https://github.com/jorchford/BlueNap<br/>Commit: Add BlueNap to System Related Tools (#4059)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed678bbd1580ad6d21d2fd87ba6a8710ffdd9d0a]]></content:encoded>
     </item>
   </channel>
 </rss>
