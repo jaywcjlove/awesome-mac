@@ -794,6 +794,7 @@ Awesome Mac
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - 複数のプロジェクトとその中のコーディングエージェントをまとめて扱い、どのエージェントが入力を待っているかを表示するターミナルワークスペース。 [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - 純粋なRustで書かれたGPUレンダリングのデーモンバックドターミナル。tmuxなしでセッションを永続化できます。 [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]
 * [Vesta](https://github.com/vestaterm/Vesta) - libghostty 上に構築されたネイティブ macOS ターミナル。コーディングエージェントを並列実行できます。 [![][OSS]](https://github.com/vestaterm/Vesta) ![][FREE]
+* [VolkTerm](https://github.com/volkoffio/volkterm) - libghostty 上に構築されたターミナル。複数のコーディングエージェントを並べて実行でき、各エージェントの状態表示と制御 API を備えています。 ![][FREE]
 * [Warp](https://www.warp.dev) - Rustベースで超高速、モダンアプリのようにゼロから再設計されたターミナル。 [![][OSS]](https://www.github.com/warpdotdev/warp)
 * [Wave](https://github.com/wavetermdev/waveterm) - ファイルプレビュー、Webブラウジング、AIツールを備えたオープンソースターミナル。 [![][OSS]](https://github.com/wavetermdev/waveterm) ![][FREE]
 * [WezTerm](https://wezfurlong.org/wezterm/) - Rustで実装されたGPUアクセラレーション対応のクロスプラットフォームターミナルエミュレーターおよびマルチプレクサー。 [![][OSS] ![][FREE]](https://github.com/wez/wezterm)
