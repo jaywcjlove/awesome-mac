@@ -400,6 +400,7 @@ Awesome Mac
 
 * [bruno](https://www.usebruno.com/) - 一款离线优先、快速且兼容 Git 的开源 API 客户端。 ![][FREE]
 * [Charles](https://www.charlesproxy.com/) - 一个代理工具，允许你查看所有的 HTTP 和 HTTPS 流量。
+* [Fluxzy](https://www.fluxzy.io) - 用于捕获、查看、修改和重放请求的 HTTP(S) 调试代理。
 * [James](https://github.com/james-proxy/james) - 用于 https 和 http 进行查询映射请求。 [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [mitmproxy](https://mitmproxy.org/) - 一款支持 HTTP(S) 的中间人代理工具，可在终端下运行，可用于抓包 [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
 * [Paw](https://luckymarmot.com/paw) - 先进的 HTTP 客户端。
