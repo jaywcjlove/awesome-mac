@@ -620,6 +620,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Proxyman](https://proxyman.app) - Modern and intuitive HTTP debugging proxy for macOS. ![][FREE]
 * [Rockxy](https://rockxy.io) - Open-source HTTP(S) debugging proxy for intercepting, inspecting, modifying, and replaying requests. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Application to comfortably monitor your network traffic. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
+* [TapMap](https://github.com/olalie/tapmap) - Local-first network monitor that visualizes your computer's internet connections on an interactive world map. [![][OSS]](https://github.com/olalie/tapmap) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - Open-source, session-based network intelligence for capturing live traffic and investigating PCAP/PCAPNG files locally. [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - Native open-source Wi-Fi analyzer and network diagnostics app with real-time spectrum scanning, channel congestion visualization, and BLE device tracking. [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - The world’s foremost and widely-used network protocol analyzer. [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]

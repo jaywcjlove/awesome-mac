@@ -405,6 +405,7 @@ Awesome Mac
 * [Proxie](https://proxieapp.com/) - HTTP 调试客户端。 [![][APP]](https://apps.apple.com/cn/app/cellist/id897814548?platform=mac)
 * [Proxyman](https://proxyman.app) - 适用于 macOS 的现代直观 HTTP 调试代理. ![][FREE]
 * [Rockxy](https://rockxy.io) - 用于拦截、查看、修改和重放请求的开源 HTTP(S) 调试代理。 [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
+* [TapMap](https://github.com/olalie/tapmap) - 本地优先的网络监控工具，在交互式世界地图上可视化电脑的互联网连接。 [![][OSS]](https://github.com/olalie/tapmap) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - 开源、以会话为中心的网络智能工具，用于在本地捕获实时流量并分析 PCAP/PCAPNG 文件。 [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - 原生开源 Wi-Fi 分析器和网络诊断应用，支持实时频谱扫描、信道拥塞可视化和 BLE 设备追踪。 [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - 世界上最广泛使用的网络协议分析软件。 [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]

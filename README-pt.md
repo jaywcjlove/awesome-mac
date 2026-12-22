@@ -588,6 +588,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Proxyman](https://proxyman.app) - Proxy de depuração HTTP moderno e intuitivo para macOS. ![][FREE]
 * [Rockxy](https://rockxy.io) - Proxy de depuração HTTP(S) de código aberto para interceptar, inspecionar, modificar e reenviar requisições. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Aplicativo para monitorar o tráfego da sua rede com conforto. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
+* [TapMap](https://github.com/olalie/tapmap) - Monitor de rede local-first que visualiza as conexões de internet do seu computador em um mapa-múndi interativo. [![][OSS]](https://github.com/olalie/tapmap) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - Inteligência de rede de código aberto baseada em sessões para capturar tráfego em tempo real e investigar arquivos PCAP/PCAPNG localmente. [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - Analisador de Wi-Fi e aplicativo de diagnóstico de rede nativo e de código aberto, com varredura de espectro em tempo real, visualização de congestionamento de canais e rastreamento de dispositivos BLE. [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - O analisador de protocolos de rede mais renomado e amplamente utilizado. [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
