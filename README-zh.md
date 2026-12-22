@@ -600,6 +600,7 @@ Awesome Mac
 * [MockFlow](https://www.mockflow.com) - 用于网页设计和可用性测试的在线原型设计套件。
 * [pencil](http://pencil.evolus.vn/) - 开源免费制作软件原型的工具 [![][OSS]](https://github.com/evolus/pencil) ![][FREE]
 * [Mockplus](http://www.mockplus.com) - 更快更简单的原型设计工具。
+* [Noda](https://github.com/woodti/noda) - 本地优先的 macOS 原生无限白板与架构画图工具，支持 Excalidraw 手绘风与 Draw.io 精准架构风切换、思维导图、表格、Mermaid 双向转换及面向 AI 编程工具的命令行接口。 [![][OSS]](https://github.com/woodti/noda) ![][FREE] ![][NAT]
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle) - 可用来绘制图表、流程图、组织结构图、思维导图以及插图或原型。
 * [XMind](http://www.xmind.net) - 一款实用的思维导图软件。
 * [Lighten](https://lighten-test.xmind.net) - XMind 出品的一款实用的思维导图软件。

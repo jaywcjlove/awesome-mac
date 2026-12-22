@@ -868,6 +868,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MindNode](https://mindnode.com/) - Mind-mapping software with an emphasis on simplicity and ease-of-use.
 * [MockFlow](https://www.mockflow.com) - Online prototyping suite for web-design and usability testing.
 * [Mockplus](https://www.mockplus.com) - Prototype faster, smarter and easier.
+* [Noda](https://github.com/woodti/noda) - Local-first native macOS infinite whiteboard and diagramming app with Excalidraw sketchy and Draw.io architectural styles, mind maps, tables, Mermaid support, and a built-in CLI for AI coding agents. [![][OSS]](https://github.com/woodti/noda) ![][FREE] ![][NAT]
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle) - Diagramming and graphic design for Mac, iPhone, and iPad.
 * [Origami Studio](https://origami.design/) -  Tool for designing modern interfaces, built and used by designers at Facebook.
 * [pencil](https://pencil.evolus.vn/) - Free, open-source tool for making diagrams and GUI prototyping. [![][OSS]](https://github.com/evolus/pencil) ![][FREE]

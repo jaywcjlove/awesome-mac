@@ -820,6 +820,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MindNode](https://mindnode.com/) - Software de mapas mentais com foco em simplicidade e facilidade de uso.
 * [MockFlow](https://www.mockflow.com) - Suíte de prototipagem online para design web e testes de usabilidade.
 * [Mockplus](https://www.mockplus.com) - Crie protótipos mais rápido, de forma mais inteligente e mais fácil.
+* [Noda](https://github.com/woodti/noda) - Quadro branco infinito nativo para macOS focado em arquivos locais, com estilos Excalidraw e Draw.io, mapas mentais, tabelas, suporte a Mermaid e CLI para agentes de IA. [![][OSS]](https://github.com/woodti/noda) ![][FREE] ![][NAT]
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle) - Diagramas e design gráfico para Mac, iPhone e iPad.
 * [Origami Studio](https://origami.design/) - Ferramenta para criar interfaces modernas, desenvolvida e usada por designers do Facebook.
 * [pencil](https://pencil.evolus.vn/) - Ferramenta gratuita e de código aberto para criar diagramas e prototipagem de GUI. [![][OSS]](https://github.com/evolus/pencil) ![][FREE]
