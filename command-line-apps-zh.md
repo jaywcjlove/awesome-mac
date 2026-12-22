@@ -178,6 +178,7 @@
 * [m-cli](https://github.com/rgcr/m-cli) - 用于 macOS 的瑞士军刀。 [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - 基于终端界面的 macOS 磁盘清理工具，支持预览优先的清理流程，可扫描缓存和开发构建产物，并安全地将选定文件移至废纸篓。 [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - 自动化您的 OS X 系统的使用。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [mac-keepawake](https://github.com/fainir/mac-keepawake) - 让 MacBook 合盖时保持唤醒（接通电源时自动，使用电池时按需开启），合盖期间关闭背光。 [![][OSS]](https://github.com/fainir/mac-keepawake) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - 一个简单的命令行界面的苹果应用商店。 [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [ngrrram](https://github.com/wintermute-cell/ngrrram) - 一个帮助你提高打字速度并学习新布局的 TUI 工具，附赠一只免费的小猫。[![][OSS] ![][FREE]](https://github.com/wintermute-cell/ngrrram)
 * [Mole](https://github.com/tw93/Mole) - 从终端清理、卸载、分析、优化并监控你的 Mac。 [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
@@ -186,6 +187,7 @@
 * [OpenRecall](https://github.com/openrecall/openrecall) - 使用 OpenRecall，您可以轻松访问您的数字历史，增强您的记忆和生产力，同时不影响您的隐私。 [![][OSS]](https://github.com/openrecall/openrecall) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - 终端磁盘清理工具，扫描可再生的构建产物、缓存和 Xcode DerivedData，只删除你在交互式清单中勾选的内容。 [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - 跨平台网络监控 TUI，支持进程识别和深度包检测。 [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
+* [sashko-bash](https://github.com/strtp-org/sashko-bash) - 开源的 zsh 和 bash 配置，提供简短别名、可搜索的命令菜单、15 种主题，以及用本地或命令行 AI 模型解释命令输出的 ask 命令。 [![][OSS]](https://github.com/strtp-org/sashko-bash) ![][FREE]
 * [silver searcher (ag)](https://github.com/ggreer/the_silver_searcher) - 类似于ack的代码搜索工具，专注于速度。 [![][OSS]](https://github.com/ggreer/the_silver_searcher) ![][FREE]
 * [Serial](https://www.decisivetactics.com/products/serial/) - 为工程师和系统管理员嵌入式硬件更容易。
 * [spaceship](https://github.com/denysdovhan/spaceship-prompt) - 一个简约，功能强大且极易定制的Zsh提示。 [![][OSS]](https://github.com/denysdovhan/spaceship-prompt) ![][FREE]

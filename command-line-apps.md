@@ -189,6 +189,7 @@ A curated list of useful command line apps
 * [m-cli](https://github.com/rgcr/m-cli) - Swiss Army Knife for macOS. [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - macOS disk cleanup TUI with a preview-first workflow: scan caches and development artifacts, preview results, and move selected items to Trash. [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - The ultimate tool to manage your Mac. Automatize the usage of your OS X system. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [mac-keepawake](https://github.com/fainir/mac-keepawake) - Keep a MacBook awake with the lid closed (automatic on AC, on demand on battery) and turn the backlight off while it is shut. [![][OSS]](https://github.com/fainir/mac-keepawake) ![][FREE]
 * [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/) - Get Things From One Computer To Another, Safely. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
 * [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor) - Marker metadata extraction and conversion tool and library for Final Cut Pro. [![][OSS]](https://github.com/TheAcharya/MarkersExtractor) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - Simple command line interface for the Mac App Store. [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
@@ -206,6 +207,7 @@ highlighting. [![][OSS]](https://github.com/dbcli/pgcli) ![][FREE]
 * [renamed.to](https://github.com/upspawn/cli.renamed.to) - AI-powered CLI for bulk file renaming using document content and OCR. Installable via Homebrew (`brew tap renamed-to/cli`). [![][OSS]](https://github.com/upspawn/cli.renamed.to) ![][FREE]
 * [ripgrep (rg)](https://github.com/BurntSushi/ripgrep) - Very fast text searching tool similar to (but faster than) ack, ag or grep ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - A cross-platform network monitoring TUI with process identification and deep packet inspection. [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
+* [sashko-bash](https://github.com/strtp-org/sashko-bash) - Open-source zsh and bash setup with short aliases, a searchable command menu, 15 themes, and an ask command that explains command output with a local or CLI AI model. [![][OSS]](https://github.com/strtp-org/sashko-bash) ![][FREE]
 * [Serial](https://www.decisivetactics.com/products/serial/) - Full-featured serial terminal for the Mac.
 * [shallow-backup](https://github.com/alichtman/shallow-backup) - Easily create text documentation of installed applications, dotfiles, and more. ![][OSS] ![][FREE]
 * [ShellHistory](https://loshadki.app/shellhistory/) - Backup, sync and organize your shell history [![][APP]](https://apps.apple.com/us/app/shellhistory/id1564015476?mt=12&platform=mac)
