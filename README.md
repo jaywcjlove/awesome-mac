@@ -461,6 +461,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Velvane** - Live wallpaper for the Mac, with clocks, text and pictures you can place on the desktop.
   * Website: [github.com/aonetimeusername/velvane](https://github.com/aonetimeusername/velvane)
   * Releases: [Releases](https://github.com/aonetimeusername/velvane/releases)
+* **Wishbar** - Build Mac widgets for the menu bar: describe what you want and your own ChatGPT or Claude builds it, no coding needed.
+  * Website: [wishbar.app](https://wishbar.app/)
 * **Kap** - Kap. Capture your screen
   * Website: [getkap.co](https://getkap.co/)
   * Releases: [Releases](https://github.com/wulkano/kap/releases)
