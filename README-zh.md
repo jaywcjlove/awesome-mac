@@ -1504,6 +1504,7 @@ Awesome Mac
 * [StockDock](https://github.com/simonsruggi/StockDock) - 菜单栏股票/ETF/加密货币实时行情工具，支持投资组合盈亏、多币种，注重隐私无需账户。 [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]
 * [MRRDock](https://github.com/simonsruggi/MRRDock) - 菜单栏 MRR 汇总工具，把 Stripe、RevenueCat、Paddle、Lemon Squeezy、Polar、Dodo Payments 和 Gumroad 的月度经常性收入合并为一个数字，支持多币种，API 密钥保存在钥匙串中，无需账户。 [![][OSS]](https://github.com/simonsruggi/MRRDock) ![][FREE]
 * [Moony](https://moonyfinance.com) - 个人财务应用，在本地加密数据库中管理账户、投资、加密货币、房产和贷款，无需账户，无云端，无遥测。 [![][OSS]](https://github.com/fiiles/Moony) ![][FREE]
+* [Nault](https://nault.cc) - Nano (XNO) 加密货币的非托管钱包：免手续费转账、支持 Ledger 硬件钱包、地址簿和代表管理，密钥保存在你的设备上。 [![][OSS]](https://github.com/Nault/Nault)
 
 ## 安全工具
 

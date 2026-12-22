@@ -1418,6 +1418,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [StockDock](https://github.com/simonsruggi/StockDock) - App da barra de menus para ações, ETFs e criptomoedas em tempo real, além do lucro/prejuízo da carteira. Focado em privacidade, sem conta, com várias moedas. [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]
 * [MRRDock](https://github.com/simonsruggi/MRRDock) - App da barra de menus que soma seu MRR do Stripe, RevenueCat, Paddle, Lemon Squeezy, Polar, Dodo Payments e Gumroad em um único total. Várias moedas, chaves guardadas no Keychain, sem conta. [![][OSS]](https://github.com/simonsruggi/MRRDock) ![][FREE]
 * [Moony](https://moonyfinance.com) - App de finanças pessoais para acompanhar contas, investimentos, criptomoedas, imóveis e empréstimos em um banco de dados local criptografado, sem conta, sem nuvem e sem telemetria. [![][OSS]](https://github.com/fiiles/Moony) ![][FREE]
+* [Nault](https://nault.cc) - Carteira não custodial para a criptomoeda Nano (XNO): transferências sem taxas, suporte a Ledger, agenda de endereços e gestão de representantes; as chaves ficam no seu dispositivo. [![][OSS]](https://github.com/Nault/Nault)
 
 ## Criptografia
 
