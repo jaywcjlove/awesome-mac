@@ -1950,6 +1950,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DeskWeb](https://github.com/FernandoWahl/deskweb) - Use any web page as your desktop wallpaper, with one URL per display and live widgets written in Vue. ![][FREE]
 * [DevKnife](https://devknife.app) - A native Mac app for dozens of daily dev tasks, from network scans to JSON formatting.
 * [DevToysMac](https://github.com/ObuchiYuki/DevToysMac) - Offline toolbox that helps developers in daily tasks. ![][OSS] ![][FREE]
+* [LiveWallpaper Lite](https://github.com/nbaiiika23/LiveWallpaper-Lite) - Native macOS live wallpaper app with multi-monitor panorama, desktop widgets, smart pause, and screensaver mode. ![][FREE] ![][NAT]
 * [DevUtils.app](https://devutils.com/) - Developer toolbox for formatting, converting, and debugging everyday data. ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
 * [Deskmark](https://apps.apple.com/app/Deskmark/6755948110?platform=mac) - Add watermarks to the desktop, ideal for recording videos. [![][APP]](https://apps.apple.com/app/Deskmark/6755948110?platform=mac)
 * [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform Rust desktop mascot engine with multi-pet herds, a sprite studio, and a built-in MCP server that lets coding agents trigger reactions, speech bubbles, and toys. [![][OSS]](https://github.com/smresponsibilities/diypets) ![][FREE] ![][NAT]
