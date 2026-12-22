@@ -1563,6 +1563,7 @@ Awesome Mac
 * [ShadowsocksX-NG](https://github.com/qiuyuzhou/ShadowsocksX-NG) - 一款 ShadowsocksX 客户端软件。[![][OSS]](https://github.com/qiuyuzhou/ShadowsocksX-NG)![][FREE]
 * [sing-box](https://github.com/SagerNet/sing-box) - 通用代理平台。 [![][OSS]](https://github.com/SagerNet/sing-box) ![][FREE]
 * [Shimo](https://www.shimovpn.com/) - 连接大量 VPN 的应用。
+* [Sing-Box Launcher](https://github.com/Leadaxe/singbox-launcher) - sing-box 图形客户端，支持订阅、路由规则和按进程的流量分析。 [![][OSS]](https://github.com/Leadaxe/singbox-launcher) ![][FREE]
 * [Surge](https://nssurge.com/) - 科学上网。
 * [tailmux](https://github.com/GrowlyX/tailmux) - 同时连接多个 Tailscale tailnet，并把每个连接发往对应的 tailnet，带菜单栏应用。 [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
 * [tinc](https://www.tinc-vpn.org) - VPN 软件。[![][OSS]](https://github.com/gsliepen/tinc)![][FREE]
