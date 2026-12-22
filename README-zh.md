@@ -711,6 +711,7 @@ Awesome Mac
 * [Louppe](https://louppe.eu/) - 照片与视频查看筛选工具，可直接浏览 JPEG、RAW 和视频文件夹，用键盘挑选要保留的文件并复制出来，无需导入图库。 [![][OSS]](https://github.com/murlexander/louppe-media-culler) ![][FREE] [![][APP]](https://apps.apple.com/app/louppe/id6820131477)
 * [LumaView](https://ixiehao.github.io/LumaView/en/) - 极简原生看图工具，支持文件夹浏览、EXIF 信息查看和多页 PDF 阅读。 [![][OSS]](https://github.com/ixiehao/LumaView) ![][FREE]
 * [Mottie](https://recouse.me/apps/mottie/) - 原生 Lottie 动画播放器，支持 dotLottie 文件的快速预览扩展。 ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id6743446238?pt=120474400&ct=awesome-mac&mt=8)
+* [Photo Intelligence](https://github.com/Marketing-Bull/photo-intelligence) - 在 Apple 照片图库中按主题、人物、地点或日期查找镜头，并借助设备端 AI 制作短视频。 [![][OSS]](https://github.com/Marketing-Bull/photo-intelligence) ![][FREE] ![][NAT]
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 图片查看与编辑工具，支持裁剪、缩放、标注以及 PNG、JPG、WebP、HEIC 格式转换。![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - 批量转换、压缩、缩放和重命名图片，输出适合网页的 JPEG、PNG、WebP 和 AVIF，支持响应式宽度和预设，不会上传任何文件。 [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [Preset Brewery](https://www.presetbrewery.com) - 将Lightroom预设转换为Adobe Camera Raw的工具。

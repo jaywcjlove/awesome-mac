@@ -923,6 +923,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Mark Man](https://getmarkman.com/) - Meça e especifique rapidamente.
 * [Mottie](https://recouse.me/apps/mottie/) - Um player de animações Lottie nativo com extensão Quick Look para arquivos dotLottie. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id6743446238?pt=120474400&ct=awesome-mac&mt=8)
 * [Nucleo](https://nucleoapp.com/) - Gerenciador de ícones. Importe, exporte, personalize e converta bibliotecas de ícones.
+* [Photo Intelligence](https://github.com/Marketing-Bull/photo-intelligence) - Pesquisa a biblioteca do Apple Fotos por assunto, pessoa, lugar ou data e cria reels com IA no dispositivo. [![][OSS]](https://github.com/Marketing-Bull/photo-intelligence) ![][FREE] ![][NAT]
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - Visualizador e editor de imagens para recortar, redimensionar, anotar e converter entre PNG, JPG, WebP e HEIC. ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - Converta, comprima, redimensione e renomeie imagens em lote para JPEG, PNG, WebP e AVIF prontos para a web, com larguras responsivas e predefinições. Nada é enviado para a internet. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [Preset Brewery](https://www.presetbrewery.com) - Ferramenta para converter predefinições do Lightroom para o Adobe Camera Raw.
