@@ -321,6 +321,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Saber](https://saber.adil.hanney.org/) - Aplicativo multiplataforma de anotações com caneta stylus e texto. Suporta importação de imagens e PDFs e pode sincronizar. [![][APP]](https://apps.apple.com/us/app/saber/id1671523739?platform=mac) [![][OSS]](https://github.com/adil192/saber)
 * [SideNotes](https://www.apptorium.com/sidenotes) - Notas rápidas na tela, com suporte a Markdown.
 * [Standard Notes](https://standardnotes.com/) - Aplicativo de notas com criptografia ponta a ponta para profissionais e entusiastas da tecnologia. [![][OSS]](https://github.com/standardnotes/app) ![][FREE] [![][AL]](https://github.com/jonhadfield/awesome-standard-notes#readme)
+* [StickyPeels](https://munyala.pro/stickypeels) - Notas adesivas na área de trabalho com lembretes em linguagem natural ("call mum tomorrow 6pm") que se abrem em páginas com checklists e tabelas. ![][NAT]
 * [Stik](https://github.com/0xMassi/stik_app) - Aplicativo de notas em Markdown para captura rápida, com atalhos de teclado e busca semântica por IA. [![][OSS]](https://github.com/0xMassi/stik_app) ![][FREE]
 * [QOwnNotes](https://www.qownnotes.org/) - Bloco de notas de código aberto com suporte a Markdown e gerenciador de lista de tarefas. [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
 * [Quick Note](https://quicknoteapp.com) - Notas adesivas coloridas na barra de menus. [![][APP]](https://apps.apple.com/in/app/quick-note-in-the-menu/id1472935217?platform=mac)
