@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:23:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:06:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Notchi</title>
+      <link>https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen</link>
+      <guid isPermaLink="false">5b6c6631a0e329f312a266d2fb11218fb83fab5c:Notchi</guid>
+      <pubDate>Tue, 22 Dec 2026 09:06:15 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Notchi
+Description: Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key.
+Website: https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen
+Open Source: https://github.com/cyrus-cai/notchi
+Commit: Add Notchi to AI Tools (#6126)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5b6c6631a0e329f312a266d2fb11218fb83fab5c</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Notchi<br/>Description: Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key.<br/>Website: https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen<br/>Open Source: https://github.com/cyrus-cai/notchi<br/>Commit: Add Notchi to AI Tools (#6126)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5b6c6631a0e329f312a266d2fb11218fb83fab5c]]></content:encoded>
+    </item>
     <item>
       <title>LiveBridge</title>
       <link>https://getlivebridge.com</link>
@@ -720,20 +735,6 @@ Website: https://app.needai.top/app/novacast
 Commit: Add NovaCast to Developer Utilities (#5955)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c</description>
       <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: NovaCast<br/>Description: Tailscale、Netbird、ZeroTier経由で異なるネットワーク間でもXcodeのワイヤレスiPhone実機デバッグを維持できるメニューバーブリッジ。<br/>Website: https://app.needai.top/app/novacast<br/>Commit: Add NovaCast to Developer Utilities (#5955)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c]]></content:encoded>
-    </item>
-    <item>
-      <title>Plugin Organizer</title>
-      <link>https://github.com/Retromadee/plugin-organizer</link>
-      <guid isPermaLink="false">a206ddff990126b1331c19fd381805862e0db5b7:Plugin Organizer</guid>
-      <pubDate>Wed, 16 Dec 2026 11:46:40 GMT</pubDate>
-      <category>オーディオ・ビデオツール</category>
-      <description>Category: オーディオ・ビデオツール
-App: Plugin Organizer
-Description: FL Studioのプラグイン一覧をカテゴリ別・メーカー別のフォルダに整理し、曲で使われているプラグインを表示。
-Open Source: https://github.com/Retromadee/plugin-organizer
-Commit: Add Plugin Organizer (#5954)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a206ddff990126b1331c19fd381805862e0db5b7</description>
-      <content:encoded><![CDATA[Category: オーディオ・ビデオツール<br/>App: Plugin Organizer<br/>Description: FL Studioのプラグイン一覧をカテゴリ別・メーカー別のフォルダに整理し、曲で使われているプラグインを表示。<br/>Open Source: https://github.com/Retromadee/plugin-organizer<br/>Commit: Add Plugin Organizer (#5954)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a206ddff990126b1331c19fd381805862e0db5b7]]></content:encoded>
     </item>
   </channel>
 </rss>

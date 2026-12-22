@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:23:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:06:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Notchi</title>
+      <link>https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen</link>
+      <guid isPermaLink="false">5b6c6631a0e329f312a266d2fb11218fb83fab5c:Notchi</guid>
+      <pubDate>Tue, 22 Dec 2026 09:06:15 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: Notchi
+Description: Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key.
+Website: https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen
+Open Source: https://github.com/cyrus-cai/notchi
+Commit: Add Notchi to AI Tools (#6126)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5b6c6631a0e329f312a266d2fb11218fb83fab5c</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Notchi<br/>Description: Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key.<br/>Website: https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen<br/>Open Source: https://github.com/cyrus-cai/notchi<br/>Commit: Add Notchi to AI Tools (#6126)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5b6c6631a0e329f312a266d2fb11218fb83fab5c]]></content:encoded>
+    </item>
     <item>
       <title>LiveBridge</title>
       <link>https://getlivebridge.com</link>
@@ -719,21 +734,6 @@ Open Source: https://github.com/csmunozgonzalez/touchbar-studio
 Commit: Add TouchBar Studio to System Related Tools (#5818)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: TouchBar Studio<br/>Description: Estúdio nativo em SwiftUI/AppKit para personalizar a Touch Bar do macOS com perfis, larguras em pixels, brilho 3-em-1 (Tela/OLED/Teclado), 6 mini-apps integrados, animações de repouso e ajuste de janelas.<br/>Open Source: https://github.com/csmunozgonzalez/touchbar-studio<br/>Commit: Add TouchBar Studio to System Related Tools (#5818)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9]]></content:encoded>
-    </item>
-    <item>
-      <title>Tabularis</title>
-      <link>https://tabularis.dev</link>
-      <guid isPermaLink="false">136f837b5ab4e4b20c0d0bbf1a351088a3053269:Tabularis</guid>
-      <pubDate>Sun, 13 Dec 2026 08:16:04 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / Bancos de dados</category>
-      <description>Category: Ferramentas para Desenvolvedores / Bancos de dados
-App: Tabularis
-Description: Cliente SQL de código aberto para MySQL, PostgreSQL e SQLite, com plugins de driver para outros bancos de dados, notebooks SQL e EXPLAIN visual.
-Website: https://tabularis.dev
-Open Source: https://github.com/TabularisDB/tabularis
-Commit: Add Tabularis to Databases (#5815)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Bancos de dados<br/>App: Tabularis<br/>Description: Cliente SQL de código aberto para MySQL, PostgreSQL e SQLite, com plugins de driver para outros bancos de dados, notebooks SQL e EXPLAIN visual.<br/>Website: https://tabularis.dev<br/>Open Source: https://github.com/TabularisDB/tabularis<br/>Commit: Add Tabularis to Databases (#5815)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269]]></content:encoded>
     </item>
   </channel>
 </rss>
