@@ -1780,6 +1780,7 @@ Awesome Mac
 * [PopClip](https://www.popclip.app/) - 当您在任何应用中选择文本时，PopClip 会出现，为您提供即时访问有用操作的功能。
 * [SaneClip](https://saneclip.com) - 带历史记录、隐私保护和敏感信息检测的剪贴板管理器。 [![][OSS]](https://github.com/sane-apps/SaneClip)
 * [SnippetCraft](https://getsnippetcraft.com) - 适用于 macOS 的全系统文本扩展、片段管理和剪贴板历史工具。
+* [Stash](https://github.com/Shahidzbi4213/Stash) - 菜单栏剪贴板管理工具，支持搜索本地历史记录、在文本光标附近打开历史面板，以及依次粘贴已复制的内容。 [![][OSS]](https://github.com/Shahidzbi4213/Stash) ![][FREE] ![][NAT]
 * [Tietie](https://github.com/KLWSharpe/tietie) - 开源剪贴板历史工具，支持 Mac 和 Windows，按数字键直接粘贴并可搜索图片中的文字，界面为繁体中文。 [![][OSS]](https://github.com/KLWSharpe/tietie) ![][FREE] ![][NAT]
 * [uPaste](https://okaapps.com/product/1503649026) - 自动整理剪贴板历史和常用片段的管理器。 [![][APP]](https://apps.apple.com/app/id1503649026?pt=119209922&ct=github)
 * [Yippy](https://github.com/mattDavo/Yippy) - 具有用户友好界面的剪贴板管理器。 [![][OSS]](https://github.com/mattDavo/Yippy) ![][FREE]
