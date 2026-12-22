@@ -1837,6 +1837,8 @@ Awesome Mac
 * [YummyOrange](https://yummyorange.com) - メニューバーのファイルホイール：ファイルをドラッグ中に Shift・Command・Option を押して花びらにドロップすると、形式変換、PDF のテキスト編集、圧縮、トリミング、YouTube や Instagram のリンクからの動画保存ができます。 [![][OSS]](https://github.com/furqan4545/yummyorange) ![][FREE] ![][NAT]
 * [FunKey](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac) - キーボード入力にメカニカル風の打鍵音を加えるツール。 [![][APP]](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac)
 
+* [Zone](https://zoneatwork.com/ja/) - カメラ映像をMac内で処理し、座った姿勢が低くなるとそっと知らせるオープンソースのアプリ。 [![][OSS]](https://github.com/poltergeist25/zone) ![][FREE] ![][NAT]
+
 ### クリーンアップとアンインストール
 
 * [AppCleaner](http://freemacsoft.net/appcleaner/) - アプリを徹底的にアンインストール。 ![][FREE]

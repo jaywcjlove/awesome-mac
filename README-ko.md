@@ -1514,6 +1514,8 @@ Awesome Mac
 * [FunKey](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac) - 기계식 키보드 같은 타건음을 재생해 주는 키보드 사운드 도구. [![][APP]](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac)
 * [Not Boring Notch](https://github.com/AllenReder/not-boring-notch) - 코딩 에이전트(Claude Code, Codex, pi, OpenCode) 상태, 싱크 가사가 있는 음악, 파일 선반, 앱 런처를 담은 노치 앱. [![][OSS]](https://github.com/AllenReder/not-boring-notch) ![][FREE] ![][NAT]
 
+* [Zone](https://zoneatwork.com/ko/) - 카메라 영상을 Mac에서만 처리하고 앉은 자세가 낮아지면 살짝 알려 주는 오픈 소스 자세 알림 앱입니다. [![][OSS]](https://github.com/poltergeist25/zone) ![][FREE] ![][NAT]
+
 ### 정리 및 제거
 
 * [AppCleaner](https://freemacsoft.net/appcleaner/) - 설치된 앱을 완전히 제거. ![][FREE]
