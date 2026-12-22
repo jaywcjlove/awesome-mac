@@ -890,6 +890,7 @@ Awesome Mac
 * [Gesher](https://github.com/EphraimElgrabli/gesher) - AI 어시스턴트가 Apple 메모, 미리 알림, 캘린더, 연락처, 지도, 날씨, Freeform을 읽고 편집할 수 있게 해 주는 오픈 소스 MCP 서버 및 CLI. [![][OSS]](https://github.com/EphraimElgrabli/gesher) ![][FREE]
 * [Godmode Bot](https://usegodmode.com) - Claude 구독을 전용 브라우저에서 사용자의 로그인 정보로 컴퓨터 작업을 처리하는 상주 에이전트 팀으로 바꿔 주는 AI 동료.
 * [GroAsk](https://groask.com) - 선택한 텍스트를 AI 어시스턴트와 CLI 에이전트로 보내는 메뉴 막대 런처.
+* [Grock](https://ja.red/grock/) - 단축키로 바로 질문하고 답변이 준비되면 Dock 배지로 알려 주는 비공식 grok.com 앱. [![][OSS]](https://github.com/jaredatch/grock) ![][FREE] ![][NAT]
 * [Grux](https://gruxai.com) - 활성 창을 읽고 로컬 메일, 캘린더, 메모, 파일에 접근하는 메뉴 막대 어시스턴트. 자신의 API 키 또는 로컬 모델로 실행. [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
 * [Holler](https://fermium.ltd.uk/apps/holler/) - AI 에이전트를 위한 크고 요란한 알림 앱으로, 로컬 MCP 서버나 HTTP API를 통해 알림음, 음성 메시지, 화면 가득한 큰 글씨를 보여줍니다. [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - AI 에이전트가 모든 Mac 앱을 백그라운드에서 조작하게 해 주는 오픈 소스 CLI 및 MCP 서버. 동작당 약 178ms이며, 포커스를 빼앗거나 포인터를 움직이지 않습니다. [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]

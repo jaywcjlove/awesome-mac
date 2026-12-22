@@ -990,6 +990,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Gemini Collector](https://github.com/FirenzeLor/gemini-collector) - Faça backup localmente das conversas, anexos e mídias geradas por IA do Google Gemini em JSON. [![][OSS]](https://github.com/FirenzeLor/gemini-collector) ![][FREE]
 * [Godmode Bot](https://usegodmode.com) - Coworker de IA que transforma sua assinatura do Claude em agentes persistentes que fazem trabalho no computador em seus próprios navegadores, com os seus logins.
 * [GroAsk](https://groask.com) - Lançador na barra de menu que envia o texto selecionado para assistentes de IA e agentes CLI.
+* [Grock](https://ja.red/grock/) - App não oficial do grok.com que abre um chat rápido com um atalho e mostra um aviso no Dock quando a resposta fica pronta. [![][OSS]](https://github.com/jaredatch/grock) ![][FREE] ![][NAT]
 * [Grux](https://gruxai.com) - Assistente na barra de menu que lê sua janela ativa e acessa e-mail, calendário, notas e arquivos locais, usando sua própria chave de API ou um modelo local. [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
 * [Holler](https://fermium.ltd.uk/apps/holler/) - Notificações grandes e sonoras para agentes de IA: um sinal sonoro, uma mensagem falada e texto grande na tela, por meio de um servidor MCP local ou API HTTP. [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [RecurseChat](https://recurse.chat) - App de chat com IA local-first e fluxos de trabalho personalizáveis.
