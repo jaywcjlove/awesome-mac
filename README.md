@@ -2011,7 +2011,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Fantastical](https://flexibits.com/fantastical) - The calendar app you won't be able to live without.
 * [Focus](https://meaningful-things.com/focus) - Beautiful pomodoro-based time manager. [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)
 * [Focused Work: Focus Timer](https://focusedwork.app) - A simple, flexible Focus Timer. [![][APP]](https://apps.apple.com/us/app/focused-work-focus-timer/id1523968394?uo=4&platform=mac)
-* [KanKan](https://getkankan.com/) - Personal Kanban board for Mac and iPhone with optional iCloud sync and free tier for up to 10 unarchived cards. ![][FREE] [![][APP]](https://apps.apple.com/app/id6819729136?platform=mac) ![][NAT]
+* [KanKan](https://getkankan.com/) - Personal Kanban board for Mac and iPhone with optional iCloud sync, free for up to 10 unarchived cards. [![][APP]](https://apps.apple.com/app/id6819729136?platform=mac) ![][NAT]
 * [Lunatask](https://lunatask.app) - An all-in-one encrypted to-do list, habit and mood tracker, journaling and notes app. ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunatask-a-better-to-do-list/id1583719331?platform=mac)
 * [Lotti](https://matthiasn.github.io/lotti/) - Private logbook for tasks, time tracking, journaling and habits, with end-to-end encrypted sync and optional AI agents. [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
 * [Microsoft To-Do](https://www.microsoft.com/en-us/microsoft-365/microsoft-to-do-list-app) - Microsoft's successor to Wunderlist. ![][FREE] [![][APP]](https://apps.apple.com/de/app/microsoft-to-do/id1274495053?platform=mac)
