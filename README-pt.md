@@ -1474,6 +1474,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [LockPlus](https://github.com/steiale/lockplus) - Cliente WireGuard e OpenVPN com kill switch imposto pelo próprio macOS. [![][OSS]](https://github.com/steiale/lockplus) ![][FREE] ![][NAT]
 * [Mullvad VPN](https://mullvad.net) - Serviço de VPN focado em privacidade, com contas anônimas e acesso por preço fixo. [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
 * [Outline](https://getoutline.org/) - O Outline facilita a criação de um servidor VPN, dando a qualquer pessoa acesso à internet livre e aberta. [![][OSS]](https://github.com/Jigsaw-Code) ![][FREE]
+* [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Encontra proxies gratuitos, verifica-os no site de que você precisa e permite usá-los na hora. [![][OSS]](https://github.com/DavidVoitenko/proxy-workbench) ![][FREE]
 * [RerouteMe](https://nadenco.gumroad.com/l/rerouteme) - Um aplicativo de um clique para configurar o proxy do macOS. ![][FREE]
 * [ShadowsocksX-NG](https://github.com/qiuyuzhou/ShadowsocksX-NG) - Próxima geração do ShadowsocksX. [![][OSS] ![][FREE]](https://github.com/qiuyuzhou/ShadowsocksX-NG)
 * [ShadowsocksX](https://shadowsocks.org/) - Proxy socks5 seguro, projetado para proteger seu tráfego na internet. [![][OSS] ![][FREE]](https://github.com/shadowsocks/shadowsocks)
