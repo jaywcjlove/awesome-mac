@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:04:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:23:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LiveBridge</title>
+      <link>https://getlivebridge.com</link>
+      <guid isPermaLink="false">c96dcb54e05e418131fdb09df75b3371e93d636a:LiveBridge</guid>
+      <pubDate>Tue, 22 Dec 2026 07:23:27 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: LiveBridge
+Description: App de código aberto na barra de menus para conversar com o Claude Code por voz: o GPT-Live conduz a conversa no seu plano do ChatGPT e a sua sessão aberta do Claude Code faz o trabalho.
+Website: https://getlivebridge.com
+Open Source: https://github.com/getLiveBridge/LiveBridge
+Commit: Add LiveBridge to AI Tools (EN/ZH/JA/KO/PT) (#6120)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c96dcb54e05e418131fdb09df75b3371e93d636a</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: LiveBridge<br/>Description: App de código aberto na barra de menus para conversar com o Claude Code por voz: o GPT-Live conduz a conversa no seu plano do ChatGPT e a sua sessão aberta do Claude Code faz o trabalho.<br/>Website: https://getlivebridge.com<br/>Open Source: https://github.com/getLiveBridge/LiveBridge<br/>Commit: Add LiveBridge to AI Tools (EN/ZH/JA/KO/PT) (#6120)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c96dcb54e05e418131fdb09df75b3371e93d636a]]></content:encoded>
+    </item>
     <item>
       <title>Live Wallpaper</title>
       <link>https://github.com/jeremiah123-luma/live-wallpaper</link>
@@ -719,21 +734,6 @@ Open Source: https://github.com/TabularisDB/tabularis
 Commit: Add Tabularis to Databases (#5815)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269</description>
       <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Bancos de dados<br/>App: Tabularis<br/>Description: Cliente SQL de código aberto para MySQL, PostgreSQL e SQLite, com plugins de driver para outros bancos de dados, notebooks SQL e EXPLAIN visual.<br/>Website: https://tabularis.dev<br/>Open Source: https://github.com/TabularisDB/tabularis<br/>Commit: Add Tabularis to Databases (#5815)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/136f837b5ab4e4b20c0d0bbf1a351088a3053269]]></content:encoded>
-    </item>
-    <item>
-      <title>Gzyms</title>
-      <link>https://gzyms.dev</link>
-      <guid isPermaLink="false">ac817b798b342ce56a53e52d8935863019f5e658:Gzyms</guid>
-      <pubDate>Sun, 13 Dec 2026 08:02:30 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Gzyms
-Description: Barra de status para desenvolvedores que mostra as notificações um banner por vez, com atalhos para abrir, dispensar ou adiar.
-Website: https://gzyms.dev
-Open Source: https://github.com/zalewskigrzegorz/gzyms
-Commit: Add Gzyms to Menu Bar Tools (#5800)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Gzyms<br/>Description: Barra de status para desenvolvedores que mostra as notificações um banner por vez, com atalhos para abrir, dispensar ou adiar.<br/>Website: https://gzyms.dev<br/>Open Source: https://github.com/zalewskigrzegorz/gzyms<br/>Commit: Add Gzyms to Menu Bar Tools (#5800)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658]]></content:encoded>
     </item>
   </channel>
 </rss>
