@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:02:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:04:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Live Wallpaper</title>
+      <link>https://github.com/jeremiah123-luma/live-wallpaper</link>
+      <guid isPermaLink="false">65527344a2b0cd9e00243b171557a7ed0c0a6b28:Live Wallpaper</guid>
+      <pubDate>Tue, 22 Dec 2026 04:04:08 GMT</pubDate>
+      <category>Utilitários / Ferramentas gerais</category>
+      <description>Category: Utilitários / Ferramentas gerais
+App: Live Wallpaper
+Description: App de barra de menus que reproduz cenas animadas de pixel art em 4K de Lukyan Art atrás dos ícones da área de trabalho e as troca em intervalos definidos.
+Open Source: https://github.com/jeremiah123-luma/live-wallpaper
+Commit: Add Live Wallpaper to General Tools (#6117)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Live Wallpaper<br/>Description: App de barra de menus que reproduz cenas animadas de pixel art em 4K de Lukyan Art atrás dos ícones da área de trabalho e as troca em intervalos definidos.<br/>Open Source: https://github.com/jeremiah123-luma/live-wallpaper<br/>Commit: Add Live Wallpaper to General Tools (#6117)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28]]></content:encoded>
+    </item>
     <item>
       <title>Bob the Notchling</title>
       <link>https://notchling.souravdey.space</link>
@@ -720,20 +734,6 @@ Open Source: https://github.com/zalewskigrzegorz/gzyms
 Commit: Add Gzyms to Menu Bar Tools (#5800)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Gzyms<br/>Description: Barra de status para desenvolvedores que mostra as notificações um banner por vez, com atalhos para abrir, dispensar ou adiar.<br/>Website: https://gzyms.dev<br/>Open Source: https://github.com/zalewskigrzegorz/gzyms<br/>Commit: Add Gzyms to Menu Bar Tools (#5800)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ac817b798b342ce56a53e52d8935863019f5e658]]></content:encoded>
-    </item>
-    <item>
-      <title>UsageSwitch</title>
-      <link>https://github.com/deximple/usageswitch</link>
-      <guid isPermaLink="false">65a039d4e7eccc044db4c7bfc754681bc1e9ae47:UsageSwitch</guid>
-      <pubDate>Sun, 13 Dec 2026 05:02:59 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: UsageSwitch
-Description: App da barra de menus que mostra qual conta do Claude ou do Codex pode esgotar o limite antes da redefinição e sugere qual usar em seguida.
-Open Source: https://github.com/deximple/usageswitch
-Commit: Add UsageSwitch to AI Tools (#5796)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: UsageSwitch<br/>Description: App da barra de menus que mostra qual conta do Claude ou do Codex pode esgotar o limite antes da redefinição e sugere qual usar em seguida.<br/>Open Source: https://github.com/deximple/usageswitch<br/>Commit: Add UsageSwitch to AI Tools (#5796)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65a039d4e7eccc044db4c7bfc754681bc1e9ae47]]></content:encoded>
     </item>
   </channel>
 </rss>
