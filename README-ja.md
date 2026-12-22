@@ -1794,6 +1794,7 @@ Awesome Mac
 * [One Thing](https://sindresorhus.com/one-thing) - メニューバーに1つのタスクや目標を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1604176982?platform=mac)
 * [One Switch](https://fireball.studio/oneswitch) - Macのメニューバーにさまざまなスイッチを追加するメニューバーアプリ。
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - オールインワンのメニューバーアプリ。MacBook Proのノッチ非表示、ダークモード、AirPods、ショートカットなど[![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
+* [OverflowBar](https://overflowbar.top/) - 選んだメニューバーのアイコンを2段目に移し、そこから各アプリのメニューを開けます。 [![][OSS]](https://github.com/EvanProgramming/OverflowBar) ![][FREE]
 * [Pandan](https://sindresorhus.com/pandan) - メニューバーでの時間認識。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1569600264?platform=mac)
 * [PanelBar](https://github.com/Retromadee/PanelBar) - macOS 13〜15向けのメニューバー用コントロールパネル。コントロールの移動、サイズ変更、追加、削除ができ、自分のショートカットやアプリも追加可能。 [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
 * [Peninsula](https://github.com/Celve/Peninsula) - ウィンドウ切り替え、通知、ファイルストレージに焦点を当てたmacOS用ダイナミックペニンシュラ。 [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
