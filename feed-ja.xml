@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:12:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:27:33 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sweep</title>
+      <link>https://github.com/amlun/sweep</link>
+      <guid isPermaLink="false">9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53:Sweep</guid>
+      <pubDate>Tue, 22 Dec 2026 10:27:33 GMT</pubDate>
+      <category>ユーティリティ / クリーンアップとアンインストール</category>
+      <description>Category: ユーティリティ / クリーンアップとアンインストール
+App: Sweep
+Description: キャッシュ、ログ、開発ツールやAIツールのデータを確認用のリストにまとめるオープンソースのクリーンアップ・容量整理ツール。スキャンは読み取りのみで、結果はデフォルトで未選択のまま、確認するまでゴミ箱には移動しません。
+Open Source: https://github.com/amlun/sweep
+Commit: Add Sweep to Cleanup and Uninstall (#6135)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: Sweep<br/>Description: キャッシュ、ログ、開発ツールやAIツールのデータを確認用のリストにまとめるオープンソースのクリーンアップ・容量整理ツール。スキャンは読み取りのみで、結果はデフォルトで未選択のまま、確認するまでゴミ箱には移動しません。<br/>Open Source: https://github.com/amlun/sweep<br/>Commit: Add Sweep to Cleanup and Uninstall (#6135)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53]]></content:encoded>
+    </item>
     <item>
       <title>Piⁿ</title>
       <link>https://github.com/zhexusun10/Pi-n</link>
@@ -721,20 +735,6 @@ Open Source: https://github.com/416rehman/Lighter
 Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b</description>
       <content:encoded><![CDATA[Category: ユーティリティ / Finderツール<br/>App: Lighter<br/>Description: 136 種類のファイルをオフラインで圧縮・変換できる、Rust 製のオープンソースネイティブアプリ、Finder クイックアクション、CLI、ローカル Web UI。<br/>Open Source: https://github.com/416rehman/Lighter<br/>Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b]]></content:encoded>
-    </item>
-    <item>
-      <title>SnipToss</title>
-      <link>https://github.com/Moy339339/SnipToss</link>
-      <guid isPermaLink="false">24580bb70e9ce51022ef5c682ebed793e522d25d:SnipToss</guid>
-      <pubDate>Thu, 17 Dec 2026 03:51:00 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: SnipToss
-Description: 画像、動画、画面上のあらゆるものに注釈を付け、1枚の画像として、または Claude Code や Codex が読めるファイルとして AI に渡せるオープンソースアプリ。
-Open Source: https://github.com/Moy339339/SnipToss
-Commit: Add SnipToss to AI Tools (#4198)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: SnipToss<br/>Description: 画像、動画、画面上のあらゆるものに注釈を付け、1枚の画像として、または Claude Code や Codex が読めるファイルとして AI に渡せるオープンソースアプリ。<br/>Open Source: https://github.com/Moy339339/SnipToss<br/>Commit: Add SnipToss to AI Tools (#4198)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d]]></content:encoded>
     </item>
   </channel>
 </rss>

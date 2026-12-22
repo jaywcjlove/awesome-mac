@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:12:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:27:33 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sweep</title>
+      <link>https://github.com/amlun/sweep</link>
+      <guid isPermaLink="false">9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53:Sweep</guid>
+      <pubDate>Tue, 22 Dec 2026 10:27:33 GMT</pubDate>
+      <category>Utilitários / Limpeza e desinstalação</category>
+      <description>Category: Utilitários / Limpeza e desinstalação
+App: Sweep
+Description: Ferramenta de código aberto de limpeza e organização de espaço que reúne caches, logs e dados de ferramentas de desenvolvimento e de IA em uma lista para revisão; a varredura é somente leitura, os resultados ficam desmarcados por padrão e nada vai para a Lixeira até você confirmar.
+Open Source: https://github.com/amlun/sweep
+Commit: Add Sweep to Cleanup and Uninstall (#6135)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53</description>
+      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Sweep<br/>Description: Ferramenta de código aberto de limpeza e organização de espaço que reúne caches, logs e dados de ferramentas de desenvolvimento e de IA em uma lista para revisão; a varredura é somente leitura, os resultados ficam desmarcados por padrão e nada vai para a Lixeira até você confirmar.<br/>Open Source: https://github.com/amlun/sweep<br/>Commit: Add Sweep to Cleanup and Uninstall (#6135)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53]]></content:encoded>
+    </item>
     <item>
       <title>Piⁿ</title>
       <link>https://github.com/zhexusun10/Pi-n</link>
@@ -719,21 +733,6 @@ Open Source: https://github.com/LingyiChen-AI/huiyi
 Commit: Add HuiYi to Voice-to-Text (#5836)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087</description>
       <content:encoded><![CDATA[Category: Voz para Texto<br/>App: HuiYi<br/>Description: Assistente de reuniões com IA local e código aberto, com captura Core Audio sem driver virtual, transcrição offline em 99 idiomas, legendas bilíngues ao vivo, diarização de falantes, resumos de IA e interpretação simultânea.<br/>Website: https://huiyi.cturing.cn/?lang=en<br/>Open Source: https://github.com/LingyiChen-AI/huiyi<br/>Commit: Add HuiYi to Voice-to-Text (#5836)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087]]></content:encoded>
-    </item>
-    <item>
-      <title>lostSomething</title>
-      <link>https://venkat-rj.github.io/lostSomething/</link>
-      <guid isPermaLink="false">d77f2785c7bba1f4421c720d3fa380079848d031:lostSomething</guid>
-      <pubDate>Sun, 13 Dec 2026 08:55:33 GMT</pubDate>
-      <category>Utilitários / Ferramentas gerais</category>
-      <description>Category: Utilitários / Ferramentas gerais
-App: lostSomething
-Description: Localizador Bluetooth de código aberto que mostra a que distância está um dispositivo perdido e guia você até ele usando o rádio do próprio Mac.
-Website: https://venkat-rj.github.io/lostSomething/
-Open Source: https://github.com/Venkat-RJ/lostSomething
-Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: lostSomething<br/>Description: Localizador Bluetooth de código aberto que mostra a que distância está um dispositivo perdido e guia você até ele usando o rádio do próprio Mac.<br/>Website: https://venkat-rj.github.io/lostSomething/<br/>Open Source: https://github.com/Venkat-RJ/lostSomething<br/>Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031]]></content:encoded>
     </item>
   </channel>
 </rss>
