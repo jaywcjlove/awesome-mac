@@ -169,6 +169,7 @@ Awesome Command Line Apps
 * [bash-it](https://github.com/Bash-it/bash-it) - bash版のoh-my-zsh。 ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - シンタックスハイライトとGit統合を備えた`cat(1)`クローン。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - バッテリーの最大充電量を制限するmacOSコマンドラインユーティリティ。 [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
+* [Broza](https://borlafu.github.io/broza/) - APFSストレージの内訳を説明し、開発キャッシュ、スナップショット、バックアップから容量を回収するオープンソースのディスククリーンアップツール。まずドライランで確認し、削除したものは復元可能な隔離領域に移動。 [![Open-Source Software][OSS Icon]](https://github.com/borlafu/broza) ![Freeware][Freeware Icon]
 * [Clipport](https://github.com/arihantsethia/clipport) - MacのクリップボードテキストやスクリーンショットをリモートのiTerm SSHセッションへ貼り付け。 [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [ccat](https://github.com/jingweno/ccat) - catと同様に動作するが、シンタックスハイライト付きでコンテンツを表示するカラーリングcat。 [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
 * [ClamAV](https://www.clamav.net/) - クロスプラットフォームのオープンソースアンチウイルスエンジン。 [![][OSS]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
