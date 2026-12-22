@@ -1217,6 +1217,7 @@ Awesome Mac
 * [Marxico马克飞象](https://maxiang.io/) - 专为印象笔记打造的Markdown编辑器，结合强大的存储和同步功能，带来极致的书写体验。
 * [妙言](https://miaoyan.app/) - 轻灵的 Markdown 笔记本伴你写出妙言，原生应用，笔记就是你选的文件夹里的 Markdown 文件，支持分栏预览、LaTeX、Mermaid 和演示模式，iPhone 和 iPad 也能用。 [![][OSS]](https://github.com/tw93/MiaoYan) ![][FREE]
 * [MDViewer](https://mmmikael.github.io/mdviewer/) - 快速的 Markdown 查看器，支持实时刷新、Quick Look 预览、Mermaid 图表、数学公式，以及使用自己的密钥或本地模型的可选 AI 摘要。 [![][OSS]](https://github.com/mmmikael/mdviewer) ![][FREE]
+* [MinimalMD](https://skemenov.com/md/) - 只读 Markdown 查看器，可实时显示 AI 智能体写入的内容，支持快速查看预览，且不连接网络。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6808280979?platform=mac)
 * [MWeb](http://zh.mweb.im/) - 专业的 Markdown 写作、记笔记、静态博客生成软件。
 * [Obsidian](https://obsidian.md) - 你的第二大脑 ![][FREE]
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - 用于浏览 AI 工具生成的 Markdown 规范、文档和更新日志的阅读器。 [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/cn/app/id6758722045?platform=mac)

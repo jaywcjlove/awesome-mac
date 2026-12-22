@@ -272,6 +272,7 @@ Awesome Mac
 * [Marp](https://marp.app) - クロスプラットフォーム対応のMarkdownプレゼンテーション作成ツール。 [![][OSS]](https://github.com/marp-team/marp) ![][FREE]
 * [Marxico](https://marxi.co/) - Evernote用の洗練されたMarkdownエディタ。信頼性の高いストレージと同期。
 * [MDViewer](https://mmmikael.github.io/mdviewer/) - ライブリロード、Quick Lookプレビュー、Mermaid図、数式、そして自分のキーまたはローカルモデルによるオプションのAI要約に対応した高速なMarkdownビューア。 [![][OSS]](https://github.com/mmmikael/mdviewer) ![][FREE]
+* [MinimalMD](https://skemenov.com/md/) - AIエージェントの書き込みをライブ表示し、クイックルックにも対応する、ネットワーク接続なしの閲覧専用Markdownビューア。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6808280979?platform=mac)
 * [MWeb](http://www.mweb.im/) - プロ仕様のMarkdownライティングおよび静的ブログジェネレーターアプリ。
 * [Obsidian](https://obsidian.md) - あなたのための第二の脳、永遠に。
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - AIツールで生成されたMarkdown仕様、ドキュメント、変更履歴を読むためのリーダー。 [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/app/id6758722045?platform=mac)
