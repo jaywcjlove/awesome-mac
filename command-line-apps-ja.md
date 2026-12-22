@@ -217,6 +217,7 @@ Awesome Command Line Apps
 * [Summon](https://github.com/juan294/summon) - GhosttyまたはRexで、設定可能なマルチペインのプロジェクトワークスペースをコマンド1つで起動するCLI（tmux不要）。 [![][OSS]](https://github.com/juan294/summon) ![][FREE]
 * [Taskbook](https://github.com/klaussinani/taskbook) - コマンドライン環境のためのタスク、ボード、メモ。 [![][OSS]](https://github.com/klaussinani/taskbook) ![][FREE]
 * [Television](https://github.com/alexpasmantier/television) - 非常に高速な汎用ファジーファインダーTUI。 [![][OSS]](https://github.com/alexpasmantier/television) ![][FREE]
+* [terminalhinter](https://erykkozyra.github.io/terminalhinter/) - zsh、bash、fish、PowerShell向けの自動補完ドロップダウン。入力に合わせて700以上のコマンドラインツールを補完。 [![][OSS]](https://github.com/ErykKozyra/terminalhinter) ![][FREE]
 * [TextQL](https://github.com/dinedal/textql) - CSVやTSVなどの構造化テキストに対してSQLを実行。 [![][OSS]](https://github.com/dinedal/textql) ![][FREE]
 * [thefuck](https://github.com/nvbn/thefuck) - 前のコンソールコマンドのエラーを修正する面白いソフトウェア。 [![][OSS]](https://github.com/nvbn/thefuck)
 * [tldr](https://tldr.sh/) - コンソールコマンドの共同チートシート。 [![][OSS]](https://github.com/tldr-pages/tldr) ![][FREE]
