@@ -908,6 +908,7 @@ Awesome Mac
 * [FinchGram](https://www.finchgram.com/) - 基于 TDLib 的非官方开源 Telegram 客户端，内置截图工具、WebDAV 下载，并可选择开启供 AI 助手使用的 MCP 接入。 [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
 * [Gitter](https://gitter.im) - 面向开发者和 GitHub 社区的聊天平台。 ![][FREE]
 * [Keybase](https://keybase.io/) - 一个安全的消息应用程序! [![][OSS]](https://github.com/keybase) ![][FREE]
+* [Krypton Ø](https://krypton-0.com/zh/) - 熟人之间使用的端到端加密社交网络和聊天软件，Mac 版用手机扫描二维码即可关联手机上的账号。
 * [Maipo脉搏](http://weiboformac.sinaapp.com/) - 微博第三方 Mac 应用。![][FREE] [![][APP]](https://apps.apple.com/cn/app/weibox/id789066512?platform=mac)
 * [Mastodon](https://mastodon.social/) - 一个自由开源的去中心化的分布式微博客社交网络。[![][FREE]](https://joinmastodon.org/zh/apps) [![][OSS]](https://github.com/tootsuite/mastodon)
 * [Matrix](https://matrix.org/) - 一个用于安全、去中心化通信的开放网络。![][FREE] ![][OSS]

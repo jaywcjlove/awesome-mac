@@ -1151,6 +1151,7 @@ Awesome Mac
 * [Gitter](https://gitter.im) - 開発者とGitHubコミュニティ向けのチャットプラットフォーム。 ![][FREE]
 * [Keybase](https://keybase.io/) - 誰でも使えるセキュアなグループ、ファイル、チャット！ [![][OSS]](https://github.com/keybase) ![][FREE]
 * [Krisp](https://krisp.ai/) - 通話中の背景ノイズをミュートするAI搭載のノイズキャンセリングアプリ。
+* [Krypton Ø](https://krypton-0.com/ja/) - スマホでQRコードを読み取って連携するMac版を備えた、知り合い同士で使うエンドツーエンド暗号化のSNS兼メッセージアプリ。
 * [Lark](https://www.larksuite.com/en_us/) - 次世代コラボレーションスイート。チャット、会議、カレンダー、ドキュメント、メールをすべて1か所に。 ![][FREE]
 * [LimeChat](http://limechat.net/mac/) - Mac OS X用のオープンソースIRCクライアント。 [![][OSS] ![][FREE]](https://github.com/psychs/limechat)
 * [Mastodon](https://mastodon.social/) - セルフホスト型で、グローバルに相互接続されたマイクロブログコミュニティ [![][FREE]](https://joinmastodon.org/apps) [![][OSS]](https://github.com/mastodon/mastodon)
