@@ -2306,6 +2306,7 @@ Awesome Mac
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - MacとAndroidデバイス間でファイルの閲覧と転送を行うためのオープンソースMTP管理ツール。 [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]
 * [Core Tunnel](https://codinn.com/tunnel/) - SSH接続を管理するアプリケーション。 [![][APP]](https://apps.apple.com/us/app/core-tunnel/id1354318707?platform=mac)
 * [TG Pro](https://www.tunabellysoftware.com/tgpro/) - 温度監視、ファン制御、ハードウェア診断でMacを涼しく健全に保つ。
+* [ThermalBar](https://github.com/evilork/thermalbar) - 消費電力、メモリプレッシャー、サーマルスロットリングも表示し、履歴を書き出せるApple Silicon向けのメニューバー温度モニター。 ![][FREE] ![][NAT]
 * [Time Machine Inspector](https://github.com/probablykasper/time-machine-inspector) - Time Machineのバックアップで容量を消費しているものを確認。 [![][OSS]](https://github.com/probablykasper/time-machine-inspector) ![][FREE]
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Time Machineのバックアップが終わるとバックアップディスクを取り出し、定期バックアップの時刻になると再びマウントするメニューバーアプリ。 [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - プロファイル、カスタムピクセル幅、3-in-1明るさ調整（ディスプレイ/OLED/キーボード）、6つの内蔵ミニアプリ、アイドルアニメーション、ウィンドウスナップを備えたSwiftUI/AppKit製ネイティブTouch Barカスタマイズツール。 [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
