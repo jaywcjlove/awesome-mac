@@ -1633,6 +1633,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - Free, open-source graphic user interface for OpenVPN on OS X. ![][FREE]
 * [unbraid](https://unbraid.app) - Per-app VPN client. Each app can use its own exit or skip the VPN, while Tailscale stays on. [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
 * [Vafa](https://github.com/k33ssa/vafa) - Open-source VPN kill switch that freezes chosen apps and blocks their network until a VPN with an allowed exit country is up. [![][OSS]](https://github.com/k33ssa/vafa) ![][FREE]
+* [Veil (VPN)](https://veil.faustyu.xyz/) - Native menu bar proxy client with VLESS and Hysteria 2 support and per-app routing in TUN mode. [![][OSS]](https://github.com/The-Veil-Foundation/veil-macos) ![][FREE] ![][NAT]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - Menu bar app to route specific domains and services around your VPN. [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
 * [Waygate](https://github.com/blitzederich/waygate) - Turns a Mac into a LAN gateway that shares its VPN with other devices, with per-device routing and a kill switch. [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - VPN and proxy service with ad blocking and flexible server switching. ![][FREE]

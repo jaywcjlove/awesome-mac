@@ -1485,6 +1485,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TrustTunnel](https://trusttunnel.org/) - Um protocolo VPN moderno e de código aberto, desenvolvido originalmente pela AdGuard VPN. [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
 * [Tunnelbear](https://www.tunnelbear.com) - Serviço de VPN simples para navegação segura e troca de localização. ![][FREE]
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - Interface gráfica gratuita e de código aberto para OpenVPN no OS X. ![][FREE]
+* [Veil (VPN)](https://veil.faustyu.xyz/) - Cliente de proxy nativo na barra de menus com suporte a VLESS e Hysteria 2 e roteamento por aplicativo no modo TUN. [![][OSS]](https://github.com/The-Veil-Foundation/veil-macos) ![][FREE] ![][NAT]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - App na barra de menus para direcionar domínios e serviços específicos para fora da sua VPN. [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
 * [Waygate](https://github.com/blitzederich/waygate) - Transforma o Mac em um gateway de rede local que compartilha sua VPN com outros dispositivos, com roteamento por dispositivo e kill switch. [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - Serviço de VPN e proxy com bloqueio de anúncios e troca flexível de servidores. ![][FREE]
