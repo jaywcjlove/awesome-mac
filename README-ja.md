@@ -1027,6 +1027,7 @@ Awesome Mac
 * [Bob the Notchling](https://notchling.souravdey.space) - Claude Codeのセッションを見守り、許可を得てからアプリでタスクを実行し、話した内容をカーソル位置に入力する、MacBookのノッチに住むオープンソースのAIコンパニオン（Claude、Gemini、ローカルモデルに対応）。 [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BoltAI](https://boltai.com) - Mac用の美しく強力なChatGPTアプリ。AIをワークフローに統合して一歩先へ。
 * [BotArk](https://qybaihe.github.io/botark/) - Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue、Hermes をひとつの画面に統合するオープンソース（MIT）のデスクトップワークスペース。マルチエージェント協働ルーム、アカウント別プロキシ隔離、承認制ローカル MCP に対応。 [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
+* [ccdeck](https://ccdeck.dev) - Claude Code と Codex のセッションを監視し、入力待ちのキュー、統合ターミナル、使用量と利用上限の確認を提供するオープンソースのローカルダッシュボード。 [![][OSS]](https://github.com/BarganConstantin/ccdeck) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - 聞き、学び、挑戦する対話型AIシステム。
 * [Claude](https://claude.ai/download) - デスクトップ上のAIパートナー。高速で集中力が高く、深い作業のために設計。
 * [Claude God](https://claudegod.app) - Claudeの使用量、コスト、セッション統計を監視するツール。 [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
