@@ -1295,6 +1295,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Keyameleon](https://keyameleon.app/) - Ferramenta de código aberto que dá a cada teclado físico sua própria fonte de entrada e troca automaticamente para ela enquanto você digita. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - Conversor de layout de teclado para texto digitado errado. [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [Qingjian 青简](https://qingjian.app/) - Método de entrada Pinyin multiplataforma baseado em Rust que exibe traduções no idioma que você está aprendendo, junto com as palavras candidatas. [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
+* [Retyper](https://geragaraza.com/apps/retyper/) - Corretor de layout de teclado: ghbdtn vira привет, em inglês, russo e ucraniano. [![][OSS]](https://github.com/geragarazagh/retyper) ![][FREE] ![][NAT]
 * [Rocket](https://matthewpalmer.net/rocket/) - Torna a digitação de emojis mais rápida e fácil usando atalhos no estilo Slack. ![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - Use seu iPhone como teclado sem fio, trackpad e entrada de voz para seu Mac ou PC com Windows pela rede Wi-Fi local. [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [Touch Emoji](https://github.com/lessmess-dev/touch-emoji) - Seletor de emojis para a Touch Bar do MacBook Pro. [![][OSS]](https://github.com/lessmess-dev/touch-emoji)
