@@ -2162,6 +2162,7 @@ Awesome Mac
 * [StreamWindow](https://macdev.cn/) - 3Dアニメーションと直感的な表示切り替えを備えたウィンドウ管理ツール。
 * [Swift Shift](https://swiftshift.app) - キーボードショートカットとマウスでウィンドウを素早く移動・リサイズするツール。 [![][OSS] ![][FREE]](https://github.com/pablopunk/swiftshift)
 * [Switch](https://switch-dev.sanyamgarg.com) - すべての操作スペースの開いているウィンドウを一覧表示し、入力で絞り込めるキーボード操作のウィンドウスイッチャー。 ![][FREE]
+* [TaskBay](https://gettaskbay.com) - ウィンドウ単位のボタン、ライブプレビュー、操作スペース切り替え、マルチディスプレイ対応バー、システムトレイフライアウトを備えたmacOS向けネイティブWindows風タスクバー。 ![][NAT]
 * [Tiles](https://freemacsoft.net/tiles/) - 画面端、ショートカット、メニューバーでウィンドウを整列できるツール。 ![][FREE]
 * [Topit](https://github.com/lihaoyun6/Topit) - 任意のウィンドウを画面の最前面に固定。 [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](http://totalspaces.binaryage.com/) - ワークスペースの切り替えや把握をしやすくする管理ツール。
