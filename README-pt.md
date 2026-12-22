@@ -1764,6 +1764,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - Transforme qualquer vídeo em um papel de parede Aerial nativo para a tela de bloqueio e a área de trabalho, em seu próprio grupo nas Configurações do Sistema. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [AirServer](https://www.airserver.com/Download) - Software receptor de espelhamento de tela mais avançado para Mac, PC e Xbox One.
 * [Cadran](https://cadranapp.com) - Exibe 22 relógios personalizáveis no papel de parede e no protetor de tela do seu Mac.
+* [Dayshade](https://dayshade.coachsteff.live) - App de barra de menus que desenha um papel de parede em degradê que muda lentamente com o sol, com seus próprios logotipos e ocultação dos ícones da área de trabalho em um clique. [![][OSS]](https://github.com/CoachSteff/dayshade) ![][FREE] ![][NAT]
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - Um alterador de DNS e ferramenta de teste de desempenho para dispositivos Apple (macOS e iOS). ![][FREE] [![][APP]](https://apps.apple.com/us/app/dns-optimizer/id6741016224?platform=mac)
 * [DevKnife](https://devknife.app) - Um app nativo para Mac com dezenas de tarefas diárias para desenvolvedores, de varreduras de rede à formatação de JSON.
 * [DevToysMac](https://github.com/ObuchiYuki/DevToysMac) - Caixa de ferramentas offline que ajuda desenvolvedores em tarefas do dia a dia. ![][OSS] ![][FREE]
