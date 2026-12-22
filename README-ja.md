@@ -1000,7 +1000,6 @@ Awesome Mac
 
 * [AccordAgents](https://accordagents.com/) - Claude Code、Codex CLI、Gemini、オープンモデルが一つのプロジェクトチャットでコードの開発に協力し、ユーザーが操作を承認したり、複数のモデルが決定に署名したりできる無料のデスクトップアプリ。 [![][OSS]](https://github.com/juliakrivchikova/AccordAgents-desktop-app) ![][FREE]
 * [Agent Duel](https://agentduel.com) - AI コーディングモデルをブラインドテストするオープンソースのデスクトップアプリ。名前を伏せた2つのモデルがプロジェクト内で同じプロンプトに並んで取り組み、良い方の結果を残せて、投票は公開リーダーボードに集計されます。 [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
-* [Agent Hub by Permact](https://bj-kim.github.io/agent-hub-releases/) - Slack、Discord、Telegram でプロジェクトごとにローカルのコーディングエージェントを管理し、マネージャーに作業の割り振りを任せたり、@メンションで担当者を指定したりできるツール。 ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - チームメッセージ、タスクボード、コードレビューを通じて自律型 AI コーディングエージェントを連携させるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - AIコーディングエージェントのセッション、コスト、トークン、遅延、ツール失敗、健全性、差分を確認できるローカルファーストTUI。 [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
 * [agy-switcher](https://github.com/ParsifalC/agy-switcher) - ネットワーク通信ゼロで Google Antigravity Desktop の複数アカウントをローカル切り替えできるネイティブ Swift CLI。旧トークンの失効やキーチェーン連続ポップアップを防ぎ、トランザクション自動ロールバックと暗号化エクスポート/インポートに対応。 [![][OSS]](https://github.com/ParsifalC/agy-switcher) ![][FREE] ![][NAT]
@@ -1046,6 +1045,7 @@ Awesome Mac
 * [Fluent](https://fluentmac.app) - 各種アプリでモデルとコンテキストを使えるAIアシスタント。
 * [Footbridge](https://github.com/mrahmadt/footbridge) - ClaudeやChatGPTなどのMCPクライアントに、Macのメッセージ、iCloud Drive、リマインダー、メモ、メール、カレンダー、連絡先へのクライアント別アクセスを提供するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/mrahmadt/footbridge) ![][FREE] ![][NAT]
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - Force Click ジェスチャーを Claude Code、Codex、Ollama、Gemini CLI やカスタムスクリプトなどのローカル AI CLI で動作する即時ルックアップポップオーバーに変えるネイティブメニューバーアプリ。 [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]
+* [FordyCrew](https://crew.fordy.app/) - Slack、Discord、Telegram でプロジェクトごとにローカルのコーディングエージェントを管理し、マネージャーに作業の割り振りを任せたり、@メンションで担当者を指定したりできるツール。 ![][FREE]
 * [Frink](https://frink.dev) - すでに利用中の AI コーディングエージェントのプロバイダーをまたいで、並列エージェントと、スケジュール、Webhook、または Linear や Sentry などのツールからのイベントをトリガーに実行されるマルチステップのカスタムワークフローを動かせる、デスクトップファーストのオープンソース（MIT）アプリケーション。 [![][OSS]](https://github.com/benord-labs/frink) ![][FREE]
 * [frugl](https://github.com/ambujone/frugl) - 学習を始める前にメモリを計画し、Apple Silicon、CPU、CUDA で小規模モデルを学習できる、LLM を構築するためのオープンソースのプログラミング言語兼コンパイラ。 [![][OSS]](https://github.com/ambujone/frugl) ![][FREE]
 * [Gemini Collector](https://github.com/FirenzeLor/gemini-collector) - Google Geminiの会話・添付ファイル・AI生成メディアをJSONとしてローカルにバックアップ。 [![][OSS]](https://github.com/FirenzeLor/gemini-collector) ![][FREE]

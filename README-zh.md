@@ -760,7 +760,6 @@ Awesome Mac
 
 * [AccordAgents](https://accordagents.com/) - 免费的桌面应用，让 Claude Code、Codex CLI、Gemini 和开放模型在同一个项目聊天中协作编写代码，用户可以在聊天中审批操作，多个模型可共同签署决策。 [![][OSS]](https://github.com/juliakrivchikova/AccordAgents-desktop-app) ![][FREE]
 * [Agent Duel](https://agentduel.com) - 盲测 AI 编码模型的开源桌面应用。两个匿名模型在你的项目中针对同一提示并排工作，你保留更好的结果，投票汇总为公开排行榜。 [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
-* [Agent Hub by Permact](https://bj-kim.github.io/agent-hub-releases/) - 在 Slack、Discord 或 Telegram 中按项目管理本地编程智能体团队，可由管理智能体分派任务，也可用 @ 直接指定成员。 ![][FREE]
 * [Agent Screen](https://agentscreen.app) - 给 AI agent 单开独立 Mac 虚拟屏并支持一键接手与手机实时画面的菜单栏工具，不抢鼠标，需要 macOS 15 或更高版本。[![][OSS]](https://github.com/Fanzzzd/agent-screen) ![][FREE] ![][NAT]
 * [Agent Teams AI](https://agentteams.live/) - 通过团队消息、任务看板和代码审查协调自主 AI 编码代理的开源桌面应用。 [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - 本地优先的 TUI，可检查 AI 编程代理会话、成本、Token、延迟、工具失败、健康度和差异。 [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
@@ -807,6 +806,7 @@ Awesome Mac
 * [Fluent](https://fluentmac.app) - 可在各类应用中调用模型和上下文的 AI 助手。
 * [Footbridge](https://github.com/mrahmadt/footbridge) - 开源菜单栏应用，让 Claude、ChatGPT 等 MCP 客户端按客户端授权访问 Mac 上的信息、iCloud 云盘、提醒事项、备忘录、邮件、日历和通讯录。 [![][OSS]](https://github.com/mrahmadt/footbridge) ![][FREE] ![][NAT]
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - 将 Force Click 手势转换为即时 AI 查询弹窗的原生菜单栏应用，支持接入 Claude Code、Codex、Ollama、Gemini CLI 或自定义脚本等本地 AI CLI。 [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]
+* [FordyCrew](https://crew.fordy.app/) - 在 Slack、Discord 或 Telegram 中按项目管理本地编程智能体团队，可由管理智能体分派任务，也可用 @ 直接指定成员。 ![][FREE]
 * [Frink](https://frink.dev) - 桌面优先的开源（MIT）应用，可在你已经在用的各家 AI 编程服务商上运行并行智能体，以及由定时调度、Webhook 或 Linear、Sentry 等工具的事件触发的多步骤自定义工作流。 [![][OSS]](https://github.com/benord-labs/frink) ![][FREE]
 * [frugl](https://github.com/ambujone/frugl) - 用于构建大语言模型的开源编程语言与编译器，在训练开始前规划内存，并可在 Apple Silicon、CPU 和 CUDA 上训练小型模型。 [![][OSS]](https://github.com/ambujone/frugl) ![][FREE]
 * [Gemini Collector](https://github.com/FirenzeLor/gemini-collector) - 将 Google Gemini 对话、附件与 AI 生成媒体以 JSON 格式备份到本地。 [![][OSS]](https://github.com/FirenzeLor/gemini-collector) ![][FREE]
