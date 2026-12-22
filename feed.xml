@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:29:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:53:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Retyper</title>
+      <link>https://geragaraza.com/apps/retyper/</link>
+      <guid isPermaLink="false">a70041bc1230b71e00636a0a41a7945e001c7d6b:Retyper</guid>
+      <pubDate>Tue, 22 Dec 2026 03:53:29 GMT</pubDate>
+      <category>Input Methods</category>
+      <description>Category: Input Methods
+App: Retyper
+Description: Keyboard layout fixer: ghbdtn becomes привет, in English, Russian and Ukrainian.
+Website: https://geragaraza.com/apps/retyper/
+Open Source: https://github.com/geragarazagh/retyper
+Commit: Add Retyper to Input Methods (#4494)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a70041bc1230b71e00636a0a41a7945e001c7d6b</description>
+      <content:encoded><![CDATA[Category: Input Methods<br/>App: Retyper<br/>Description: Keyboard layout fixer: ghbdtn becomes привет, in English, Russian and Ukrainian.<br/>Website: https://geragaraza.com/apps/retyper/<br/>Open Source: https://github.com/geragarazagh/retyper<br/>Commit: Add Retyper to Input Methods (#4494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a70041bc1230b71e00636a0a41a7945e001c7d6b]]></content:encoded>
+    </item>
     <item>
       <title>Shookshok</title>
       <link>https://shookshok.link/en/</link>
@@ -717,20 +732,6 @@ Open Source: https://github.com/docktwin356/DockTwin
 Commit: Add DockTwin to Quality of Life Improvements (#5951)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9117838b710062760a92616dc8db72135eb3d218</description>
       <content:encoded><![CDATA[Category: Utilities / Quality of Life Improvements<br/>App: DockTwin<br/>Description: Open-source live mirror of the Dock on a second display, with the same apps, magnification, light and dark mode, and touch-monitor support.<br/>Open Source: https://github.com/docktwin356/DockTwin<br/>Commit: Add DockTwin to Quality of Life Improvements (#5951)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9117838b710062760a92616dc8db72135eb3d218]]></content:encoded>
-    </item>
-    <item>
-      <title>Refbin</title>
-      <link>https://github.com/unreadcode/refbin</link>
-      <guid isPermaLink="false">592ed88b4a472900cec671f42fe6fe129b0769b6:Refbin</guid>
-      <pubDate>Wed, 16 Dec 2026 09:49:19 GMT</pubDate>
-      <category>Design and Product / Other Tools</category>
-      <description>Category: Design and Product / Other Tools
-App: Refbin
-Description: Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search.
-Open Source: https://github.com/unreadcode/refbin
-Commit: Add Refbin to Other Tools (#5949)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592ed88b4a472900cec671f42fe6fe129b0769b6</description>
-      <content:encoded><![CDATA[Category: Design and Product / Other Tools<br/>App: Refbin<br/>Description: Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search.<br/>Open Source: https://github.com/unreadcode/refbin<br/>Commit: Add Refbin to Other Tools (#5949)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592ed88b4a472900cec671f42fe6fe129b0769b6]]></content:encoded>
     </item>
   </channel>
 </rss>

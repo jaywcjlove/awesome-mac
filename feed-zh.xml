@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:29:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:53:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Retyper</title>
+      <link>https://geragaraza.com/apps/retyper/</link>
+      <guid isPermaLink="false">a70041bc1230b71e00636a0a41a7945e001c7d6b:Retyper</guid>
+      <pubDate>Tue, 22 Dec 2026 03:53:29 GMT</pubDate>
+      <category>输入法</category>
+      <description>Category: 输入法
+App: Retyper
+Description: 键盘布局纠正工具：ghbdtn 变为 привет，支持英语、俄语和乌克兰语。
+Website: https://geragaraza.com/apps/retyper/
+Open Source: https://github.com/geragarazagh/retyper
+Commit: Add Retyper to Input Methods (#4494)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a70041bc1230b71e00636a0a41a7945e001c7d6b</description>
+      <content:encoded><![CDATA[Category: 输入法<br/>App: Retyper<br/>Description: 键盘布局纠正工具：ghbdtn 变为 привет，支持英语、俄语和乌克兰语。<br/>Website: https://geragaraza.com/apps/retyper/<br/>Open Source: https://github.com/geragarazagh/retyper<br/>Commit: Add Retyper to Input Methods (#4494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a70041bc1230b71e00636a0a41a7945e001c7d6b]]></content:encoded>
+    </item>
     <item>
       <title>Shookshok</title>
       <link>https://shookshok.link/en/</link>
@@ -717,20 +732,6 @@ Open Source: https://github.com/unreadcode/refbin
 Commit: Add Refbin to Other Tools (#5949)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592ed88b4a472900cec671f42fe6fe129b0769b6</description>
       <content:encoded><![CDATA[Category: 设计和产品 / 其它工具<br/>App: Refbin<br/>Description: 开源设计素材库，原地整理图片、视频、字体等参考资料，支持图中文字识别和按颜色搜索。<br/>Open Source: https://github.com/unreadcode/refbin<br/>Commit: Add Refbin to Other Tools (#5949)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592ed88b4a472900cec671f42fe6fe129b0769b6]]></content:encoded>
-    </item>
-    <item>
-      <title>Sail</title>
-      <link>https://github.com/unreadcode/sail</link>
-      <guid isPermaLink="false">3d21235ae2e2772709d8f9ca3d69eb2ca1eec913:Sail</guid>
-      <pubDate>Wed, 16 Dec 2026 09:46:26 GMT</pubDate>
-      <category>科学上网</category>
-      <description>Category: 科学上网
-App: Sail
-Description: 基于 sing-box 的原生代理客户端，支持系统代理与 TUN 模式、订阅、规则分流和实时流量监控。
-Open Source: https://github.com/unreadcode/sail
-Commit: Add Sail to Proxy and VPN Tools (#5950)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d21235ae2e2772709d8f9ca3d69eb2ca1eec913</description>
-      <content:encoded><![CDATA[Category: 科学上网<br/>App: Sail<br/>Description: 基于 sing-box 的原生代理客户端，支持系统代理与 TUN 模式、订阅、规则分流和实时流量监控。<br/>Open Source: https://github.com/unreadcode/sail<br/>Commit: Add Sail to Proxy and VPN Tools (#5950)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3d21235ae2e2772709d8f9ca3d69eb2ca1eec913]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:21:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:53:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Retyper</title>
+      <link>https://geragaraza.com/apps/retyper/</link>
+      <guid isPermaLink="false">a70041bc1230b71e00636a0a41a7945e001c7d6b:Retyper</guid>
+      <pubDate>Tue, 22 Dec 2026 03:53:29 GMT</pubDate>
+      <category>Métodos de Entrada</category>
+      <description>Category: Métodos de Entrada
+App: Retyper
+Description: Corretor de layout de teclado: ghbdtn vira привет, em inglês, russo e ucraniano.
+Website: https://geragaraza.com/apps/retyper/
+Open Source: https://github.com/geragarazagh/retyper
+Commit: Add Retyper to Input Methods (#4494)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a70041bc1230b71e00636a0a41a7945e001c7d6b</description>
+      <content:encoded><![CDATA[Category: Métodos de Entrada<br/>App: Retyper<br/>Description: Corretor de layout de teclado: ghbdtn vira привет, em inglês, russo e ucraniano.<br/>Website: https://geragaraza.com/apps/retyper/<br/>Open Source: https://github.com/geragarazagh/retyper<br/>Commit: Add Retyper to Input Methods (#4494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a70041bc1230b71e00636a0a41a7945e001c7d6b]]></content:encoded>
+    </item>
     <item>
       <title>AI Token Bar</title>
       <link>https://serefkaynak.github.io/AITokenBar/</link>
@@ -719,20 +734,6 @@ Open Source: https://github.com/shareefsakk2/shellleap
 Commit: Add ShellLeap to Terminal Apps (#5794)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c8bf1630070b2121d1e6f415222a9dbd5ac48e17</description>
       <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: ShellLeap<br/>Description: Cliente SSH e SFTP de código aberto com hosts salvos em grupos, abas, painéis divididos, navegador de arquivos em dois painéis, jump hosts, encaminhamento de portas e um cofre local criptografado.<br/>Website: https://shellleap.com<br/>Open Source: https://github.com/shareefsakk2/shellleap<br/>Commit: Add ShellLeap to Terminal Apps (#5794)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c8bf1630070b2121d1e6f415222a9dbd5ac48e17]]></content:encoded>
-    </item>
-    <item>
-      <title>TouchBar Layers</title>
-      <link>https://github.com/Genesius001/touchbar-layers</link>
-      <guid isPermaLink="false">ec5792aa83fbfdd4026640bd4fe310b4f6861d11:TouchBar Layers</guid>
-      <pubDate>Sun, 13 Dec 2026 04:47:54 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: TouchBar Layers
-Description: App de código aberto para a Touch Bar que mostra os limites de uso do Claude e do Codex com o tempo até a redefinição, além de camadas de status e de apps alternadas com Fn.
-Open Source: https://github.com/Genesius001/touchbar-layers
-Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: TouchBar Layers<br/>Description: App de código aberto para a Touch Bar que mostra os limites de uso do Claude e do Codex com o tempo até a redefinição, além de camadas de status e de apps alternadas com Fn.<br/>Open Source: https://github.com/Genesius001/touchbar-layers<br/>Commit: Add TouchBar Layers to AI Tools (EN/ZH/JA/KO/PT) (#5793)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec5792aa83fbfdd4026640bd4fe310b4f6861d11]]></content:encoded>
     </item>
   </channel>
 </rss>
