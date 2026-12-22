@@ -347,6 +347,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [novelWriter](https://github.com/vkbo/novelWriter) - Editor de texto simples de código aberto para escrever romances, com sintaxe mínima semelhante ao Markdown. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - O processador de texto por excelência para escritores.
 * [THORN](https://thorn.so) - Tudo o que você precisa para escrever e criar sites.
+* [Wordhoard](https://wordhoard.simonilincev.com) - Editor de código aberto para diário e manuscritos, com uma única meta diária de palavras para os dois. [![][OSS]](https://github.com/Destaq/wordhoard) ![][FREE]
 
 ### Ebooks
 

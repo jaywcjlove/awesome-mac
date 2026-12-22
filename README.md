@@ -355,6 +355,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [novelWriter](https://github.com/vkbo/novelWriter) - Open-source plain text editor for writing novels with minimal markdown-like syntax. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - The quintessential word processor for writers.
 * [THORN](https://thorn.so) - All you need to power personal writing and website building.
+* [Wordhoard](https://wordhoard.simonilincev.com) - Open-source journal and manuscript editor with one daily word goal for both. [![][OSS]](https://github.com/Destaq/wordhoard) ![][FREE]
 
 ### Ebooks
 

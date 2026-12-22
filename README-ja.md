@@ -354,6 +354,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 最小限のMarkdown風構文で小説を書くためのオープンソースプレーンテキストエディタ。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - ライターのための定番ワードプロセッサ。
 * [THORN](https://thorn.so) - パーソナルライティングとWebサイト構築に必要なすべてを。
+* [Wordhoard](https://wordhoard.simonilincev.com) - 日記と小説の原稿を書けるオープンソースのエディタ。どちらの文字数も同じ1日の目標に加算される。 [![][OSS]](https://github.com/Destaq/wordhoard) ![][FREE]
 
 ### 電子書籍
 
