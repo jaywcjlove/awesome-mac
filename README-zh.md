@@ -2213,6 +2213,7 @@ Awesome Mac
 
 * [Bedrock Launcher](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS) - 通过本地构建的 WineGDK 和 DXMT，在 Apple Silicon 上完全离线运行你自己的 Windows 版 Minecraft 基岩版。 [![][OSS] ![][FREE]](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS)
 * [Borne](https://borne.pasahome.org) - 原生的 MAME 与经典 PC 游戏（Doom、Quake、Duke Nukem 3D）前端，延续 MAMEUI 的风格，内置模拟器和游戏引擎。 [![][OSS] ![][FREE]](https://github.com/gpasa/borne)
+* [Brr](https://github.com/huy100408/brr) - 通过虚拟高刷新率显示器让 Roblox 突破 60 Hz MacBook 的帧率上限，不向游戏注入代码，并在游戏时降低后台应用的优先级。 [![][OSS] ![][FREE]](https://github.com/huy100408/brr) ![][NAT]
 * [ChessCafe](https://getapps.cafe/app/chesscafe) - 3D 动画国际象棋，支持三档 AI 难度、多种棋子风格和同机对战。![][FREE]
 * [Classic Game Box](https://github.com/lazyfury/classic-game-box) - 基于 libretro 核心的开源复古主机模拟器前端。 [![][OSS] ![][FREE]](https://github.com/lazyfury/classic-game-box)
 * [Coinsole](https://github.com/anvibe/coinsole) - 把 Mac 变成游戏主机：添加自己的网页游戏或 Mac 应用，用 Xbox 或 PlayStation 手柄游玩。 [![][OSS] ![][FREE]](https://github.com/anvibe/coinsole)
