@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:06:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:12:44 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Piⁿ</title>
+      <link>https://github.com/zhexusun10/Pi-n</link>
+      <guid isPermaLink="false">4318a6c7a4cb96f14ec9b939f470ecade95aa643:Piⁿ</guid>
+      <pubDate>Tue, 22 Dec 2026 10:12:44 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / IDEs</category>
+      <description>Category: Ferramentas para Desenvolvedores / IDEs
+App: Piⁿ
+Description: Ambiente de programação de código aberto para trabalhar com um agente Pi ou dividir uma tarefa entre vários agentes Pi em paralelo.
+Open Source: https://github.com/zhexusun10/Pi-n
+Commit: Add Piⁿ to IDEs in five languages (#6132)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4318a6c7a4cb96f14ec9b939f470ecade95aa643</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / IDEs<br/>App: Piⁿ<br/>Description: Ambiente de programação de código aberto para trabalhar com um agente Pi ou dividir uma tarefa entre vários agentes Pi em paralelo.<br/>Open Source: https://github.com/zhexusun10/Pi-n<br/>Commit: Add Piⁿ to IDEs in five languages (#6132)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4318a6c7a4cb96f14ec9b939f470ecade95aa643]]></content:encoded>
+    </item>
     <item>
       <title>Notchi</title>
       <link>https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen</link>
@@ -720,20 +734,6 @@ Open Source: https://github.com/Venkat-RJ/lostSomething
 Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: lostSomething<br/>Description: Localizador Bluetooth de código aberto que mostra a que distância está um dispositivo perdido e guia você até ele usando o rádio do próprio Mac.<br/>Website: https://venkat-rj.github.io/lostSomething/<br/>Open Source: https://github.com/Venkat-RJ/lostSomething<br/>Commit: Add lostSomething to General Tools (EN/ZH/JA/KO/PT) (#5820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d77f2785c7bba1f4421c720d3fa380079848d031]]></content:encoded>
-    </item>
-    <item>
-      <title>TouchBar Studio</title>
-      <link>https://github.com/csmunozgonzalez/touchbar-studio</link>
-      <guid isPermaLink="false">c48f0b0b41e1fb7891ef072dd817da4b528734f9:TouchBar Studio</guid>
-      <pubDate>Sun, 13 Dec 2026 08:22:45 GMT</pubDate>
-      <category>Utilitários / Ferramentas Relacionadas ao Sistema</category>
-      <description>Category: Utilitários / Ferramentas Relacionadas ao Sistema
-App: TouchBar Studio
-Description: Estúdio nativo em SwiftUI/AppKit para personalizar a Touch Bar do macOS com perfis, larguras em pixels, brilho 3-em-1 (Tela/OLED/Teclado), 6 mini-apps integrados, animações de repouso e ajuste de janelas.
-Open Source: https://github.com/csmunozgonzalez/touchbar-studio
-Commit: Add TouchBar Studio to System Related Tools (#5818)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: TouchBar Studio<br/>Description: Estúdio nativo em SwiftUI/AppKit para personalizar a Touch Bar do macOS com perfis, larguras em pixels, brilho 3-em-1 (Tela/OLED/Teclado), 6 mini-apps integrados, animações de repouso e ajuste de janelas.<br/>Open Source: https://github.com/csmunozgonzalez/touchbar-studio<br/>Commit: Add TouchBar Studio to System Related Tools (#5818)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c48f0b0b41e1fb7891ef072dd817da4b528734f9]]></content:encoded>
     </item>
   </channel>
 </rss>

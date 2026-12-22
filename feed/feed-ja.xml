@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:07:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:12:44 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Piⁿ</title>
+      <link>https://github.com/zhexusun10/Pi-n</link>
+      <guid isPermaLink="false">4318a6c7a4cb96f14ec9b939f470ecade95aa643:Piⁿ</guid>
+      <pubDate>Tue, 22 Dec 2026 10:12:44 GMT</pubDate>
+      <category>開発ツール / IDE</category>
+      <description>Category: 開発ツール / IDE
+App: Piⁿ
+Description: 1 つの Pi でコードを書いたり、タスクを分割して複数の Pi で並列実行したりできるオープンソースの開発環境。
+Open Source: https://github.com/zhexusun10/Pi-n
+Commit: Add Piⁿ to IDEs in five languages (#6132)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4318a6c7a4cb96f14ec9b939f470ecade95aa643</description>
+      <content:encoded><![CDATA[Category: 開発ツール / IDE<br/>App: Piⁿ<br/>Description: 1 つの Pi でコードを書いたり、タスクを分割して複数の Pi で並列実行したりできるオープンソースの開発環境。<br/>Open Source: https://github.com/zhexusun10/Pi-n<br/>Commit: Add Piⁿ to IDEs in five languages (#6132)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4318a6c7a4cb96f14ec9b939f470ecade95aa643]]></content:encoded>
+    </item>
     <item>
       <title>Asterism</title>
       <link>https://asterism.dearain.dev</link>
@@ -721,21 +735,6 @@ Open Source: https://github.com/Moy339339/SnipToss
 Commit: Add SnipToss to AI Tools (#4198)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: SnipToss<br/>Description: 画像、動画、画面上のあらゆるものに注釈を付け、1枚の画像として、または Claude Code や Codex が読めるファイルとして AI に渡せるオープンソースアプリ。<br/>Open Source: https://github.com/Moy339339/SnipToss<br/>Commit: Add SnipToss to AI Tools (#4198)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d]]></content:encoded>
-    </item>
-    <item>
-      <title>Pi Bot</title>
-      <link>https://pibot.space</link>
-      <guid isPermaLink="false">cc3d506a692e7adea33ee83cf4b8c239710f0d6b:Pi Bot</guid>
-      <pubDate>Thu, 17 Dec 2026 03:44:50 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Pi Bot
-Description: OS サンドボックス内で Claude Code、Codex、Cursor、Ollama や自分の API キーを動かせるオープンソースのローカルファースト AI エージェントチームアプリ。変化検知のみの 0 トークン定期実行、MCP、モバイル承認に対応。
-Website: https://pibot.space
-Open Source: https://github.com/w01fb0ss/PiBot
-Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Pi Bot<br/>Description: OS サンドボックス内で Claude Code、Codex、Cursor、Ollama や自分の API キーを動かせるオープンソースのローカルファースト AI エージェントチームアプリ。変化検知のみの 0 トークン定期実行、MCP、モバイル承認に対応。<br/>Website: https://pibot.space<br/>Open Source: https://github.com/w01fb0ss/PiBot<br/>Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b]]></content:encoded>
     </item>
   </channel>
 </rss>
