@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:04:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:23:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LiveBridge</title>
+      <link>https://getlivebridge.com</link>
+      <guid isPermaLink="false">c96dcb54e05e418131fdb09df75b3371e93d636a:LiveBridge</guid>
+      <pubDate>Tue, 22 Dec 2026 07:23:27 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: LiveBridge
+Description: 음성으로 Claude Code와 대화하는 오픈 소스 메뉴 막대 앱으로, 대화는 ChatGPT 요금제의 GPT-Live가 맡고 작업은 열려 있는 Claude Code 세션이 수행합니다.
+Website: https://getlivebridge.com
+Open Source: https://github.com/getLiveBridge/LiveBridge
+Commit: Add LiveBridge to AI Tools (EN/ZH/JA/KO/PT) (#6120)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c96dcb54e05e418131fdb09df75b3371e93d636a</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: LiveBridge<br/>Description: 음성으로 Claude Code와 대화하는 오픈 소스 메뉴 막대 앱으로, 대화는 ChatGPT 요금제의 GPT-Live가 맡고 작업은 열려 있는 Claude Code 세션이 수행합니다.<br/>Website: https://getlivebridge.com<br/>Open Source: https://github.com/getLiveBridge/LiveBridge<br/>Commit: Add LiveBridge to AI Tools (EN/ZH/JA/KO/PT) (#6120)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c96dcb54e05e418131fdb09df75b3371e93d636a]]></content:encoded>
+    </item>
     <item>
       <title>Live Wallpaper</title>
       <link>https://github.com/jeremiah123-luma/live-wallpaper</link>
@@ -719,20 +734,6 @@ Open Source: https://github.com/Retromadee/plugin-organizer
 Commit: Add Plugin Organizer (#5954)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a206ddff990126b1331c19fd381805862e0db5b7</description>
       <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: Plugin Organizer<br/>Description: FL Studio의 플러그인 목록을 카테고리와 제조사별 폴더로 정리하고, 곡에서 사용하는 플러그인을 보여 줌.<br/>Open Source: https://github.com/Retromadee/plugin-organizer<br/>Commit: Add Plugin Organizer (#5954)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a206ddff990126b1331c19fd381805862e0db5b7]]></content:encoded>
-    </item>
-    <item>
-      <title>PanelBar</title>
-      <link>https://github.com/Retromadee/PanelBar</link>
-      <guid isPermaLink="false">c78cf83322556e0afe07168423945af400b0929e:PanelBar</guid>
-      <pubDate>Wed, 16 Dec 2026 11:41:25 GMT</pubDate>
-      <category>유틸리티 / 메뉴 바 도구</category>
-      <description>Category: 유틸리티 / 메뉴 바 도구
-App: PanelBar
-Description: macOS 13~15용 메뉴 막대 제어 패널로, 컨트롤을 이동, 크기 조절, 추가, 제거하고 직접 만든 단축어와 앱도 추가할 수 있음.
-Open Source: https://github.com/Retromadee/PanelBar
-Commit: Add PanelBar (#5953)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c78cf83322556e0afe07168423945af400b0929e</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: PanelBar<br/>Description: macOS 13~15용 메뉴 막대 제어 패널로, 컨트롤을 이동, 크기 조절, 추가, 제거하고 직접 만든 단축어와 앱도 추가할 수 있음.<br/>Open Source: https://github.com/Retromadee/PanelBar<br/>Commit: Add PanelBar (#5953)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c78cf83322556e0afe07168423945af400b0929e]]></content:encoded>
     </item>
   </channel>
 </rss>
