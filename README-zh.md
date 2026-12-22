@@ -891,6 +891,7 @@ Awesome Mac
 * [Usagebar](https://bullfighterstudio.com/usagebar) - 在菜单栏中显示 Claude Code、Codex、Cursor、Kimi Code、z.ai、Qwen 和 DeepSeek 的用量限制及重置时间。 [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [UsageSwitch](https://github.com/deximple/usageswitch) - 菜单栏应用，显示哪个 Claude 或 Codex 账号的额度可能在重置前耗尽，并建议接下来使用哪个账号。 [![][OSS]](https://github.com/deximple/usageswitch) ![][FREE] ![][NAT]
 * [Verre](https://github.com/EveningStudy/verre) - 约 14 MB 的开源 Rust 原生桌面与网页客户端，在同一窗口原样直连 Claude Code、Codex 等 22 种编程智能体 CLI，零提示词注入，支持原始 JSON 日志核验、父子会话并排查看与 Tailscale 手机远程审批。 [![][OSS]](https://github.com/EveningStudy/verre) ![][FREE]
+* [Vinaa](https://www.vinaa.ai/) - 适用于云端和本地 AI 模型的原生聊天应用，支持项目、文件夹和全文搜索。 ![][NAT]
 * [Warden](https://karatsidhu.gumroad.com/l/warden) - 原生 Swift 打造的 macOS 应用，可使用你的 API Key 运行多个大语言模型（LLM）。 [![][OSS] ![][FREE]](https://github.com/SidhuK/WardenApp)
 * [Wayfinder](https://wayfinder-ai.pages.dev/) - 本地优先的可视化航海图，保留 Codex 与 Claude Code 会话、分支、失败、决策和文件变更。 [![][OSS]](https://github.com/StayCurious-Xuan/wayfinder) ![][FREE]
 * [Yardlet](https://yardlet.app) - 开源应用，可在同一窗口中并排运行 Codex、Claude Code 等编程代理 CLI，并沿用各代理自己的登录和会话记录。 [![][OSS]](https://github.com/zzunkie/yardlet) ![][FREE] ![][NAT]
