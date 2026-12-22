@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:06:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:23:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Polymerium</title>
+      <link>https://polymerium.dearain.dev</link>
+      <guid isPermaLink="false">566b548ea72bbf1024fc000cf4a1258aab3d2372:Polymerium</guid>
+      <pubDate>Tue, 22 Dec 2026 09:23:46 GMT</pubDate>
+      <category>Gaming Software</category>
+      <description>Category: Gaming Software
+App: Polymerium
+Description: Minecraft Java Edition launcher for Apple Silicon Macs with isolated instances, modpack management, and built-in support for Modrinth and CurseForge.
+Website: https://polymerium.dearain.dev
+Open Source: https://github.com/d3ara1n/Polymerium
+Commit: Add Polymerium to Gaming Software (#6129)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/566b548ea72bbf1024fc000cf4a1258aab3d2372</description>
+      <content:encoded><![CDATA[Category: Gaming Software<br/>App: Polymerium<br/>Description: Minecraft Java Edition launcher for Apple Silicon Macs with isolated instances, modpack management, and built-in support for Modrinth and CurseForge.<br/>Website: https://polymerium.dearain.dev<br/>Open Source: https://github.com/d3ara1n/Polymerium<br/>Commit: Add Polymerium to Gaming Software (#6129)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/566b548ea72bbf1024fc000cf4a1258aab3d2372]]></content:encoded>
+    </item>
     <item>
       <title>Notchi</title>
       <link>https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen</link>
@@ -720,21 +735,6 @@ Open Source: https://github.com/w01fb0ss/PiBot
 Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: Pi Bot<br/>Description: Open-source, local-first AI agent team that runs Claude Code, Codex, Cursor, Ollama and your own keys inside an OS sandbox, with check-first 0-token routines, MCP support and mobile approval.<br/>Website: https://pibot.space<br/>Open Source: https://github.com/w01fb0ss/PiBot<br/>Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b]]></content:encoded>
-    </item>
-    <item>
-      <title>BlueNap</title>
-      <link>https://app.needai.top/app/bluenap</link>
-      <guid isPermaLink="false">ed678bbd1580ad6d21d2fd87ba6a8710ffdd9d0a:BlueNap</guid>
-      <pubDate>Thu, 17 Dec 2026 03:39:11 GMT</pubDate>
-      <category>Utilities / System Related Tools</category>
-      <description>Category: Utilities / System Related Tools
-App: BlueNap
-Description: Automatically disables Bluetooth and Wi-Fi when your Mac sleeps and restores them on wake, with static IP binding per Wi-Fi SSID.
-Website: https://app.needai.top/app/bluenap
-Open Source: https://github.com/jorchford/BlueNap
-Commit: Add BlueNap to System Related Tools (#4059)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed678bbd1580ad6d21d2fd87ba6a8710ffdd9d0a</description>
-      <content:encoded><![CDATA[Category: Utilities / System Related Tools<br/>App: BlueNap<br/>Description: Automatically disables Bluetooth and Wi-Fi when your Mac sleeps and restores them on wake, with static IP binding per Wi-Fi SSID.<br/>Website: https://app.needai.top/app/bluenap<br/>Open Source: https://github.com/jorchford/BlueNap<br/>Commit: Add BlueNap to System Related Tools (#4059)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed678bbd1580ad6d21d2fd87ba6a8710ffdd9d0a]]></content:encoded>
     </item>
   </channel>
 </rss>

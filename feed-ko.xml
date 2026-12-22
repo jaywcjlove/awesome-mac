@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:06:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:23:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Polymerium</title>
+      <link>https://polymerium.dearain.dev</link>
+      <guid isPermaLink="false">566b548ea72bbf1024fc000cf4a1258aab3d2372:Polymerium</guid>
+      <pubDate>Tue, 22 Dec 2026 09:23:46 GMT</pubDate>
+      <category>게임 소프트웨어</category>
+      <description>Category: 게임 소프트웨어
+App: Polymerium
+Description: 독립된 인스턴스와 모드팩을 관리하고 Modrinth와 CurseForge에서 직접 모드를 찾을 수 있는 Apple Silicon Mac용 Minecraft Java 에디션 런처입니다.
+Website: https://polymerium.dearain.dev
+Open Source: https://github.com/d3ara1n/Polymerium
+Commit: Add Polymerium to Gaming Software (#6129)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/566b548ea72bbf1024fc000cf4a1258aab3d2372</description>
+      <content:encoded><![CDATA[Category: 게임 소프트웨어<br/>App: Polymerium<br/>Description: 독립된 인스턴스와 모드팩을 관리하고 Modrinth와 CurseForge에서 직접 모드를 찾을 수 있는 Apple Silicon Mac용 Minecraft Java 에디션 런처입니다.<br/>Website: https://polymerium.dearain.dev<br/>Open Source: https://github.com/d3ara1n/Polymerium<br/>Commit: Add Polymerium to Gaming Software (#6129)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/566b548ea72bbf1024fc000cf4a1258aab3d2372]]></content:encoded>
+    </item>
     <item>
       <title>Notchi</title>
       <link>https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/jorchford/BlueNap
 Commit: Add BlueNap to System Related Tools (#4059)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed678bbd1580ad6d21d2fd87ba6a8710ffdd9d0a</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: BlueNap<br/>Description: Mac 잠자기 시 Bluetooth와 Wi-Fi를 자동으로 끄고 깨어날 때 복원하며, Wi-Fi별 고정 IP 자동 바인딩을 지원하는 도구.<br/>Website: https://app.needai.top/app/bluenap<br/>Open Source: https://github.com/jorchford/BlueNap<br/>Commit: Add BlueNap to System Related Tools (#4059)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ed678bbd1580ad6d21d2fd87ba6a8710ffdd9d0a]]></content:encoded>
-    </item>
-    <item>
-      <title>NovaCast</title>
-      <link>https://app.needai.top/app/novacast</link>
-      <guid isPermaLink="false">4f7fcb361298408ec0f0493e4633c87607af1b1c:NovaCast</guid>
-      <pubDate>Thu, 17 Dec 2026 03:37:11 GMT</pubDate>
-      <category>개발 도구 / 개발자 유틸리티</category>
-      <description>Category: 개발 도구 / 개발자 유틸리티
-App: NovaCast
-Description: Tailscale, Netbird, ZeroTier를 통해 다른 네트워크 간에도 Xcode 무선 iPhone 실기기 디버깅을 연결해 주는 메뉴 막대 브리지.
-Website: https://app.needai.top/app/novacast
-Commit: Add NovaCast to Developer Utilities (#5955)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: NovaCast<br/>Description: Tailscale, Netbird, ZeroTier를 통해 다른 네트워크 간에도 Xcode 무선 iPhone 실기기 디버깅을 연결해 주는 메뉴 막대 브리지.<br/>Website: https://app.needai.top/app/novacast<br/>Commit: Add NovaCast to Developer Utilities (#5955)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4f7fcb361298408ec0f0493e4633c87607af1b1c]]></content:encoded>
     </item>
   </channel>
 </rss>
