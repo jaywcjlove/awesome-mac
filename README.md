@@ -1287,6 +1287,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [NotchMuse](https://notchmuse.com/) - Open-source synced lyrics for Spotify, Apple Music, NetEase Cloud Music, QQ Music and Soda Music in the menu bar, beside the notch, or above the Dock. [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
 * [Nuclear](https://nuclearplayer.com/) -  Streaming music player that finds free music for you. [![][OSS]](https://github.com/nukeop/nuclear) ![][FREE]
 * [OpenCaptions](https://opencaptions.app) - Open-source animated word-by-word captions for your videos, transcribed on the device with nothing uploaded. Also on iPhone and iPad. [![][OSS]](https://github.com/leogaudin/opencaptions) ![][FREE] [![][APP]](https://apps.apple.com/app/id6820548922?platform=mac)
+* [OpenPlayX](https://github.com/openplayx/openplayx) - Cross-platform media player for local files, NAS and media servers such as Jellyfin, Plex and Emby, with optional playback progress sync.
 * [OpenSpatial](https://github.com/dortanes/openspatial) - Open-source spatial audio for any headphones, playing every app as 7.1 surround with head tracking. [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
 * [Perian](https://perian.org/#download) - (**No longer under active development**) ~~Let QuickTime play all the common formats of free plug-ins~~. [![][OSS]](https://github.com/MaddTheSane/perian)
 * [MusicBrainz Picard](https://picard.musicbrainz.org/) -  Cross-platform music tagger written in Python. [![][OSS]](https://github.com/metabrainz/picard) ![][FREE]
