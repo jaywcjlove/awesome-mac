@@ -1095,6 +1095,7 @@ Awesome Mac
 * [JTWingman](https://github.com/JingtianWu/jtwingman) - 音声で Mac アプリを操作し、リアルタイムの図解やバックグラウンド作業を行う AI エージェント。 [![][OSS]](https://github.com/JingtianWu/jtwingman) ![][FREE]
 * [Kaeso](https://kaeso.app/mac) - セルフホストした Kaeso AI ゲートウェイを切り替え、使用量やリクエストログを確認できるネイティブコンソール。 [![][OSS]](https://github.com/logicplanes/kaeso/tree/dev/apps/desktop) ![][FREE] ![][NAT]
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - ネイティブの Metal カーネルと Neural Engine で動く Apple シリコン向けのオープンソース LLM 推論エンジンで、OpenAI・Anthropic 互換 API とワンコマンドで起動するローカルのコーディングエージェントを備える。 [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
+* [Keybox](https://keybox.isdou.app/ja/) - LLM APIキー（DeepSeek、OpenRouter、Gemini、OpenAI、Claude など）のリアルタイム残高監視と SSH サーバー管理を統合した完全ローカル暗号化の macOS メニューバーアプリ。グローバル ⌥K 検索と ⌘⇧H プライバシーぼかし対応。 ![][FREE]
 * [kwant](https://kwant.si) - 1つのRustバイナリで動くセルフホストのAIボットチーム。スペース、ローカルモデル、引き継ぎ、承認に対応。 [![][OSS]](https://github.com/alexsergivan/kwant) ![][FREE]
 * [Linggen](https://linggen.dev) - 音楽、お金、健康、遊びを見守るローカルファーストの個人向けAIアシスタント。すべてにわたって1つの記憶を共有し、選んだモデルでMac上で動作します。 [![][OSS]](https://github.com/linggen/linggen)
 * [LingShu](https://royzhao1991.github.io/LingShu/) - オープンソースでモデル非依存のmacOSエージェント。検証済みのコード、文書、スライド、コンピュータ操作を提供します。 [![][OSS]](https://github.com/RoyZhao1991/LingShu) ![][FREE]
