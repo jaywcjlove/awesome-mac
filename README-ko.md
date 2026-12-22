@@ -1816,6 +1816,7 @@ Awesome Mac
 
 * [AnyDesk](https://anydesk.com/) - 빠르고 안전한 원격 데스크톱 소프트웨어. ![][FREE]
 * [ClawTank](https://github.com/HMAKT99/ClawTank) - Windows App, mstsc 등 표준 원격 데스크톱 클라이언트로 Mac에 접속할 수 있는 오픈 소스 RDP 서버. [![][OSS]](https://github.com/HMAKT99/ClawTank) ![][FREE]
+* [Gaze](https://www.remotegaze.com) - 다른 Mac, iPad, iPhone 또는 Apple TV에서 내 Mac을 사용하는 원격 데스크톱. 직접 연결하며 계정이 필요 없습니다. ![][FREE]
 * [Glass](https://glassdesk.dev) - 어떤 브라우저에서든 볼 수 있고, 보는 쪽에는 아무것도 설치할 필요가 없는 Mac 및 Linux용 저지연 원격 데스크톱. [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - 원격 Mac, Tailscale 검색, 화면 공유 및 SSH를 위한 메뉴 막대 런처. [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - 종단간 암호화를 지원하는 오픈 소스 원격 데스크톱 및 원격 지원 도구. [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]

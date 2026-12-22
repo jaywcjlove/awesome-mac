@@ -2234,6 +2234,7 @@ Awesome Mac
 
 * [AnyDesk](https://anydesk.com) 是一款远程控制跨多平台的程序。
 * [ClawTank](https://github.com/HMAKT99/ClawTank) - 开源的 RDP 服务器，可使用 Windows App、mstsc 等标准远程桌面客户端连接 Mac。[![][OSS]](https://github.com/HMAKT99/ClawTank) ![][FREE]
+* [Gaze](https://www.remotegaze.com) - 远程控制你自己的 Mac，可从另一台 Mac、iPad、iPhone 或 Apple TV 连接，设备直连，无需账户。 ![][FREE]
 * [Glass](https://glassdesk.dev) - 面向 Mac 和 Linux 的低延迟远程桌面，可通过任意浏览器查看，查看端无需安装任何软件。[![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - 专为远程 Mac、Tailscale 发现、屏幕共享和 SSH 设计的轻量级菜单栏启动器。 [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - 开源的远程桌面与远程协助工具，会话端到端加密。[![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
