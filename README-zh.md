@@ -1833,6 +1833,7 @@ Awesome Mac
 * [Not Boring Notch](https://github.com/AllenReder/not-boring-notch) - 刘海应用，显示编程 Agent 的状态（Claude Code、Codex、pi、OpenCode），并提供带同步歌词的音乐、文件置物架和应用启动器。 [![][OSS]](https://github.com/AllenReder/not-boring-notch) ![][FREE] ![][NAT]
 * [BitBar](https://getbitbar.com/) - 支持使用各种语言将信息展示到 Mac OS 的菜单栏。[![][OSS]](https://github.com/matryer/bitbar) ![][FREE]
 * [CablePeek](https://cablepeek.pages.dev) - 插入设备时在对应 USB-C 端口旁的屏幕边缘显示连接速度，悬停可弹出磁盘。 [![][OSS]](https://github.com/diegobruegger-prog/cablepeek) ![][FREE]
+* [Canif](https://github.com/fil-dum/canif) - 刘海应用，将音乐、日历、Claude Code 会话、本地语音听写、文件置物架和鼠标设置集于一处。 [![][OSS]](https://github.com/fil-dum/canif) ![][FREE]
 * [Daily Wallpaper](https://itsnajam.github.io/daily-wallpaper/) - 将必应每日图片设为桌面和锁屏壁纸的菜单栏应用。 [![][OSS]](https://github.com/itsnajam/daily-wallpaper) ![][FREE]
 * [DayBar](https://wangchujiang.com/daybar/) - 菜单栏本地日历(农历)和提醒事件应用。 [![][APP]](https://apps.apple.com/app/daybar/6739052447?platform=mac)
 * [Deckle](https://kelvanic.com/products/deckle/) - 为 Mac 屏幕叠加纸张纹理且不影响鼠标点击的菜单栏应用。 [![][OSS]](https://github.com/Kelvanic/deckle) ![][FREE] ![][NAT]

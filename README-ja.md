@@ -1725,6 +1725,7 @@ Awesome Mac
 * [Not Boring Notch](https://github.com/AllenReder/not-boring-notch) - コーディングエージェント（Claude Code、Codex、pi、OpenCode）の状態、同期歌詞付きの音楽、ファイルシェルフ、アプリランチャーをまとめたノッチアプリ。 [![][OSS]](https://github.com/AllenReder/not-boring-notch) ![][FREE] ![][NAT]
 * [Bye AppQuit](https://github.com/designsbymuzeer/Bye-Mac-App) - 実行中のプロセスを素早く表示・終了するためのミニマルなメニューバーアプリ。 [![][OSS]](https://github.com/designsbymuzeer/Bye-Mac-App) ![][FREE]
 * [CablePeek](https://cablepeek.pages.dev) - 接続時にUSB-Cポート側の画面端にリンク速度を表示し、ホバーでドライブを取り出せるツール。 [![][OSS]](https://github.com/diegobruegger-prog/cablepeek) ![][FREE]
+* [Canif](https://github.com/fil-dum/canif) - 音楽、カレンダー、Claude Codeのセッション、オンデバイスの音声入力、ファイルシェルフ、マウス設定を1つにまとめたノッチアプリ。 [![][OSS]](https://github.com/fil-dum/canif) ![][FREE]
 * [Daily Wallpaper](https://itsnajam.github.io/daily-wallpaper/) - Bing の今日の写真をデスクトップとロック画面の壁紙に設定するメニューバーアプリ。 [![][OSS]](https://github.com/itsnajam/daily-wallpaper) ![][FREE]
 * [DayBar](https://wangchujiang.com/daybar/) - メニューバーにローカルの日付とリマインダーイベントを表示するアプリケーション。 [![][APP]](https://apps.apple.com/app/daybar/6739052447?platform=mac)
 * [Dato](https://sindresorhus.com/dato) - カレンダー、イベント、タイムゾーン付きのより良いメニューバー時計。 [![][APP]](https://apps.apple.com/us/app/dato/id1470584107?platform=mac)
