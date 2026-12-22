@@ -852,6 +852,7 @@ Awesome Mac
 * [Autark](https://openautark.com/) - 매니저 에이전트가 구성한 AI 에이전트 팀이 서로 작업을 넘기며 일정에 따라 일하고, 이미 사용 중인 Claude 또는 ChatGPT 요금제로 동작하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/teydra/OpenAutark) ![][FREE]
 * [BaseHalf](https://basehalf.com) - 폴더를 노트, PDF, 미디어의 캔버스로 열고 Claude Code나 Codex 같은 AI 에이전트가 옆에서 같은 파일을 다루는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/Pointa-Labs/basehalf) ![][FREE]
 * [BitFun](https://openbitfun.com/) - 작업마다 전용 인터랙티브 화면을 만들고 채팅을 실시간 상태와 연결하는 오픈 소스 AI 에이전트. [![][OSS]](https://github.com/GCWing/BitFun) ![][FREE]
+* [Bob the Notchling](https://notchling.souravdey.space) - Claude Code 세션을 지켜보고, 허락을 받은 뒤 앱에서 작업을 수행하며, 말한 내용을 커서 위치에 입력하는 MacBook 노치 속 오픈 소스 AI 동반자(Claude, Gemini, 로컬 모델 지원). [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BoltAI](https://boltai.com) - Mac용 아름답고 강력한 ChatGPT 앱.
 * [BotArk](https://qybaihe.github.io/botark/) - Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, Hermes를 하나로 통합하는 오픈 소스(MIT) 데스크톱 워크스페이스. 멀티 에이전트 협업 룸, 계정별 프록시 격리, 승인 기반 로컬 MCP 지원. [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - OpenAI 공식 데스크톱 앱.
