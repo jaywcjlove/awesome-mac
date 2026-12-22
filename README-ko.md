@@ -1119,6 +1119,7 @@ Awesome Mac
 * [Timbre](https://nazaroff.studio/timbre) - Mac에서 재생되는 모든 소리를 내장 스피커, 헤드폰, 외장 스피커별로 따로 조정하는 메뉴 막대 앱. [![][OSS]](https://github.com/aonetimeusername/timbre) ![][FREE] ![][NAT]
 * [Tingo](https://github.com/tancheng33/tingo) - 모든 통화를 녹음해 기기에서 전사하고 화자를 구분하며, 원하는 LLM으로 각 항목이 원래 음성으로 연결되는 회의록을 작성하는 오픈 소스 회의 노트 앱. [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - 오디오 변환과 태그 편집을 지원하는 음악 라이브러리 관리 도구. [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
+* [TTS](https://geragaraza.com/apps/tts/) - Siri를 포함한 macOS 음성으로 텍스트를 소리 내어 읽고 MP3로 저장하는 텍스트 음성 변환 앱. [![][OSS]](https://github.com/geragarazagh/tts) ![][FREE] ![][NAT]
 * [Tuneful](https://www.tuneful.dev) - 메뉴 막대나 미니 플레이어에서 Spotify와 Apple Music을 제어하는 도구. [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
 * [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Zoom, Teams, Google Meet에서 브이, 합장, 손 흔들기 제스처로 3D 연기 속에 사라지는 오프라인 가상 카메라 도구. [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
 * [VLC](https://www.videolan.org/vlc/) - 다양한 오디오, 비디오, 스트리밍 포맷을 재생하는 오픈 소스 플레이어. [![][OSS]](https://github.com/videolan/vlc) ![][FREE]
