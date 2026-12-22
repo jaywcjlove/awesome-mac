@@ -250,6 +250,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OnlyOffice](https://www.onlyoffice.com/) - Office suite with document, spreadsheet, and presentation editors. [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages](https://apps.apple.com/app/pages/id361309726?platform=mac) - Documents that stand apart. ![][FREE] [![][APP]](https://apps.apple.com/app/pages/id361309726?platform=mac)
 * [SoftMaker Office](https://www.softmaker.com/en/softmaker-office) - A complete office suite that aims for full compatibility with Microsoft Office documents.
+* [Wingman](https://get-wingman.com/) - Voice-activated teleprompter that tracks talking points and controls PowerPoint slides during a talk. ![][FREE]
 * [WPS](https://www.wps.com/mac) - Is a cross-platform office software suite. ![][FREE]
 
 ### Markdown Tools [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
