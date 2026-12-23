@@ -1013,6 +1013,7 @@ Awesome Mac
 * [Presspeech](https://github.com/rcourtman/presspeech) - 基于 Parakeet TDT v3（CoreML/ANE）的 Apple Silicon Mac 本地极速全局热键语音输入工具。 [![][OSS] ![][FREE]](https://github.com/rcourtman/presspeech)
 * [Purr](https://purr.arunbrahma.com) - 开源的本地语音听写工具，使用 Parakeet 或 Whisper 在任意应用中输入文字，还能记录会议笔记、区分发言人并生成摘要。 [![][OSS]](https://github.com/iamarunbrahma/purr) ![][FREE] ![][NAT]
 * [Resonant](https://www.onresonant.com) - 免费开源的本地语音听写与无机器人会议记录 Mac 应用，内置包含 11 个工具的 MCP 服务器。 [![][OSS]](https://github.com/tohmsc/resonant-community) ![][FREE] ![][NAT]
+* [SapoWhisper](https://sapo.stevenacz.com/) - 开源语音听写工具，通过全局快捷键录音，可在本机用 Whisper MLX 或可选的云端引擎转写，并把文字粘贴到当前应用。 [![][OSS]](https://github.com/StevenACZ/SapoWhisper) ![][FREE] ![][NAT]
 * [Sayglyph](https://github.com/DamienDrash/sayglyph) - 免费的按住说话听写工具，支持 99 种语言：Whisper 和本地大语言模型按当前应用的语气去除口头语和自我更正，数据不离开你的 Mac；附带命令行工具和 MCP 服务器。 [![][OSS]](https://github.com/DamienDrash/sayglyph) ![][FREE]
 * [Sondine](https://sondine.app) - 开源的听觉记忆应用，在本地转写所有应用的音频和麦克风并区分每位说话人，还提供听写和本地只读 MCP 服务器。 [![][OSS]](https://github.com/Synapsr/sondine) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - 开源的本地语音听写工具，在神经网络引擎上运行 NVIDIA Parakeet 模型，并在任意应用的光标处输入文字。 [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
