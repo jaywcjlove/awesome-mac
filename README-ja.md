@@ -2146,6 +2146,7 @@ Awesome Mac
 * [Loop](https://github.com/MrKai77/Loop) - エレガントなウィンドウ管理。 ![][FREE] [![][OSS]](https://github.com/MrKai77/Loop)
 * [LumaRing](https://github.com/potatoQi/LumaRing) - 放射状メニューでアプリ、ウィンドウ、ブラウザーのタブを切り替えるツール。 [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
 * [MacsyZones](https://macsyzones.com/) - ウィンドウを簡単に整理して生産性を向上。 [![][OSS]](https://github.com/rohanrhu/MacsyZones) ![][FREE]
+* [MacZones](https://maczones.app/) - 自分で描いたゾーンにウィンドウをスナップでき、ディスプレイごとにレイアウトを持てるウィンドウマネージャー。 ![][NAT]
 * [Lasso](https://thelasso.app) - 直感的で使いやすいグリッドベースのウィンドウマネージャー。
 * [Magnet](http://magnet.crowdcafe.com/) - ワークスペースを整理するウィンドウマネージャー。 [![][APP]](https://apps.apple.com/us/app/id441258766?platform=mac)
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - 画面端をポインター操作で使えるクイックアクション領域に拡張するツール。 ![][OSS] [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
