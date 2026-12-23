@@ -1960,6 +1960,7 @@ Awesome Mac
 
 ### 效率工具
 
+* [11:11](https://1111.watch/) - 适用于 Mac 的复古桌面秒表，支持专注、倒计时、事件和日期以来的天数。 [![][APP]](https://apps.apple.com/us/app/focus-watches-1i1i/id6813711033?platform=mac)
 * [LoopIt](https://itchworks.net/en/loopit) - 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。 [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
 * [Table Habit](https://github.com/FriesI23/mhabit) – 带成长曲线和离线优先同步的习惯追踪器。![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream 的分支版本，完全在 Mac 本地跟随你的法语和英语语音，支持重拍检测和语音命令。 [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]

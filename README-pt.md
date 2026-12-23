@@ -1833,6 +1833,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Produtividade
 
+* [11:11](https://1111.watch/) - Cronômetro de mesa retrô para Mac com foco, contagem regressiva, eventos e dias desde uma data. [![][APP]](https://apps.apple.com/us/app/focus-watches-1i1i/id6813711033?platform=mac)
 * [1440 Minutes Left Today](https://1440app.com/) - Mostre quantos minutos restam no dia na sua barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/us/app/1440/id1483764819?platform=mac)
 * [ActivityWatch](https://activitywatch.net/) - Rastreador de tempo multiplataforma, extensível e focado em privacidade. [![][OSS]](https://github.com/ActivityWatch/activitywatch) ![][FREE]
 * [Alfred](https://www.alfredapp.com/) - Ferramenta de lançamento e automação com atalhos, trechos e busca. [![][AL]](https://github.com/learn-anything/alfred-workflows#readme)

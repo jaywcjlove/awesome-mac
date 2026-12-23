@@ -2004,6 +2004,7 @@ Awesome Mac
 
 ### 生産性ツール
 
+* [11:11](https://1111.watch/) - フォーカス、カウントダウン、イベント、経過日数を記録できるMac用レトロなデスクストップウォッチ。 [![][APP]](https://apps.apple.com/us/app/focus-watches-1i1i/id6813711033?platform=mac)
 * [1440 Minutes Left Today](https://1440app.com/) - メニューバーで今日の残り分数を確認できるツール。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/1440/id1483764819?platform=mac)
 * [ActivityWatch](https://activitywatch.net/) - クロスプラットフォーム、拡張可能、プライバシー重視の時間追跡ツール。 [![][OSS]](https://github.com/ActivityWatch/activitywatch) ![][FREE]
 * [Alfred](https://www.alfredapp.com/) - 検索、起動、操作自動化をまとめたランチャー。 [![][AL]](https://github.com/learn-anything/alfred-workflows#readme)
