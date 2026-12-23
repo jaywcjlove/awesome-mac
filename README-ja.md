@@ -2127,6 +2127,7 @@ Awesome Mac
 * [contexts](https://contexts.co/) - マルチディスプレイ環境でアプリやウィンドウを素早く切り替えるツール。
 * [Defi](https://getdefi.app/) - Niri に着想を得た高速でネイティブなスクロール型タイリングウィンドウマネージャー。 [![][OSS]](https://github.com/qeude/Defi) ![][FREE] ![][NAT]
 * [Dimsum](https://github.com/nshi/dimsum) - 非アクティブなウィンドウを暗くしてフォーカス中のウィンドウを際立たせる、ミニマルなメニューバーユーティリティ。 [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
+* [DockDart](https://www.dockdart.com) - アプリ、ブラウザのタブ、AIチャット、Notionノート、ウィンドウプレビュー、日常のMacユーティリティへワンクリックでアクセスできるネイティブDockサイドバー。 ![][FREE] ![][NAT]
 * [DockDoor](https://dockdoor.net) - macOS用の無料でオープンソースのウィンドウプレビュー＆Alt-Tab。 [![][OSS] ![][FREE]](https://github.com/ejbills/DockDoor)
 * [DockFixer](https://reppden.github.io/dockfixer/) - Dockが大きくなっても、小さくなっても、別のモニターに移っても、ウィンドウを常にDockのすぐ端に保ち、Dockの下に隠れないようにする。 [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - Dockのウィンドウリスト（ブラウザのタブ付き）、Flip 3D風の⌘Tabウィンドウスイッチャー、Windows風のスナップを1つにまとめたアプリ。 [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
