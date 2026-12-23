@@ -1610,6 +1610,7 @@ Awesome Mac
 * [LocalSR](https://herrei.github.io/localsr/) - 로컬 AI 모델로 사진과 동영상을 업스케일, 노이즈 제거, 복원하는 오픈소스 앱. [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
 * [lostSomething](https://venkat-rj.github.io/lostSomething/) - Mac에 내장된 Bluetooth로 잃어버린 기기까지의 거리를 보여 주고 그 위치까지 안내하는 오픈소스 찾기 도구. [![][OSS]](https://github.com/Venkat-RJ/lostSomething) ![][FREE]
 * [Lucid](https://lucid-wallpaper.vercel.app) - 우주, 자연, 바다 루프 영상과 Apple Aerials를 모든 디스플레이에 보여 주는 4K 라이브 배경화면 앱. [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]
+* [Spindle](https://github.com/svviitzerland/spindle) - 데스크톱에 놓는 턴테이블. Music이나 Spotify에서 재생 중인 앨범 아트를 아이콘 뒤에서 회전하는 레코드에 보여 주며, 여덟 가지 장면을 제공합니다. [![][OSS]](https://github.com/svviitzerland/spindle) ![][FREE]
 * [MirrorAct](https://mirroract.com) - iPhone, iPad, Android 휴대폰을 케이블 또는 무선으로 미러링하고 기기 프레임을 씌워 녹화할 수 있는 오픈 소스 앱입니다. [![][OSS]](https://github.com/sopitz/MirrorAct) ![][FREE] ![][NAT]
 * [Mirrorcord](https://az-13.github.io/mirrorcord/) - iPhone 미러링을 쓸 수 없는 Mac에서 USB로 연결한 iPhone을 창에 띄워 보고 조작하는 오픈 소스 앱입니다. [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
 * [Nifro](https://github.com/PathGao/Nifro) - 웹사이트를 설정 가능한 데스크톱 배경화면으로 바꾸고, 디스플레이마다 별도 화면을 설정할 수 있습니다. [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
