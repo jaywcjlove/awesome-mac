@@ -1424,6 +1424,7 @@ Awesome Mac
 * [Relaycat](https://github.com/krutikJain/relaycat) - 여러 Claude 데스크톱 계정을 한 번의 클릭으로 전환하고 채팅을 옮겨 주며, 계정별 세션 및 주간 사용 한도를 보여 줍니다. [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
 * [Roomie](https://lesheess.github.io/small-living-things/) - 메뉴 막대에 살면서 사용자의 행동에 반응하고, 노치에서 튀어나와 눈 휴식과 산책, 취침을 챙겨 주는 한 쌍의 만화 눈. ![][FREE] ![][NAT]
 * [SaneBar](https://sanebar.com) - 숨김 영역과 자동화를 제공하는 프라이버시 중심 메뉴 막대 관리자. [![][OSS]](https://github.com/sane-apps/SaneBar) ![][FREE]
+* [Scout Jobs](https://usescout.pages.dev/) - 매일 아침 채용 사이트와 기업 채용 페이지를 확인해 나에게 맞는 새 채용 공고만 표시. [![][OSS]](https://github.com/Joeal64/scout) ![][FREE] ![][NAT]
 * [BeardedSpice](https://github.com/beardedspice/beardedspice) - 미디어 키로 웹 플레이어와 일부 앱의 재생을 제어하는 도구. [![][OSS]](https://github.com/beardedspice/beardedspice) ![][FREE]
 * [Blink](https://github.com/megootronic/Blink) - 실행 중인 개발 서버와 iOS 시뮬레이터를 지켜보는 작은 로봇. 터미널로 돌아가지 않고 서버를 재시작할 수 있다. [![][OSS]](https://github.com/megootronic/Blink) ![][FREE] ![][NAT]
 * [CablePeek](https://cablepeek.pages.dev) - 연결 시 USB-C 포트 옆 화면 가장자리에 링크 속도를 표시하고, 마우스를 올려 드라이브를 꺼낼 수 있는 도구. [![][OSS]](https://github.com/diegobruegger-prog/cablepeek) ![][FREE]
