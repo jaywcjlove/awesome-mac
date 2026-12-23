@@ -165,6 +165,7 @@ Awesome Command Line Apps
 * [archey-osx](http://obihann.github.io/archey-osx/) - OS X向けのarcheyスクリプト。 [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - ターミナルセッションを簡単に録画し、ターミナルやWebブラウザで再生。 [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - インテリジェントなautojumpで`cd`を置き換え。 [![][OSS]](https://github.com/wting/autojump) ![][FREE]
+* [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Homebrewでインストール可能なAutotouch AI B2B営業エンゲージメントプラットフォーム向けCLI。リードや企業情報の検索・管理、アウトリーチワークフローを端末から操作可能。 [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - bash版のoh-my-zsh。 ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - シンタックスハイライトとGit統合を備えた`cat(1)`クローン。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - バッテリーの最大充電量を制限するmacOSコマンドラインユーティリティ。 [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
@@ -190,6 +191,7 @@ Awesome Command Line Apps
 * [m-cli](https://github.com/rgcr/m-cli) - macOS用のスイスアーミーナイフ。 [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - プレビューファーストのワークフローを持つmacOSディスククリーンアップTUI：キャッシュと開発アーティファクトをスキャンし、結果をプレビューし、選択したアイテムをゴミ箱に移動。 [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - Macを管理する究極のツール。OS Xシステムの使用を自動化。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [mac-keepawake](https://github.com/fainir/mac-keepawake) - MacBook を蓋を閉じたまま起動状態に保ち（電源接続時は自動、バッテリー時は必要なときだけ）、閉じている間はバックライトを消します。 [![][OSS]](https://github.com/fainir/mac-keepawake) ![][FREE]
 * [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/) - コンピューター間で安全にファイルを転送。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
 * [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor) - Final Cut Pro用のマーカーメタデータ抽出・変換ツールおよびライブラリ。 [![][OSS]](https://github.com/TheAcharya/MarkersExtractor) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - Mac App Store用のシンプルなコマンドラインインターフェース。 [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
@@ -206,6 +208,7 @@ Awesome Command Line Apps
 * [renamed.to](https://github.com/upspawn/cli.renamed.to) - ドキュメントの内容とOCRを使用したAI搭載のバルクファイルリネームCLI。Homebrewでインストール可能（`brew tap renamed-to/cli`）。 [![][OSS]](https://github.com/upspawn/cli.renamed.to) ![][FREE]
 * [ripgrep (rg)](https://github.com/BurntSushi/ripgrep) - ack、ag、grepに似た（しかしより高速な）非常に高速なテキスト検索ツール。 ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - プロセス識別とディープパケットインスペクションを備えたクロスプラットフォームのネットワーク監視TUI。 [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
+* [sashko-bash](https://github.com/strtp-org/sashko-bash) - 短いエイリアス、検索できるコマンドメニュー、15 のテーマ、ローカルまたは CLI の AI モデルでコマンド出力を説明する ask コマンドを備えたオープンソースの zsh・bash 設定。 [![][OSS]](https://github.com/strtp-org/sashko-bash) ![][FREE]
 * [Serial](https://www.decisivetactics.com/products/serial/) - Mac用のフル機能シリアルターミナル。
 * [shallow-backup](https://github.com/alichtman/shallow-backup) - インストール済みアプリケーション、dotfilesなどのテキストドキュメントを簡単に作成。 ![][OSS] ![][FREE]
 * [ShellHistory](https://loshadki.app/shellhistory/) - シェル履歴のバックアップ、同期、整理。 [![][APP]](https://apps.apple.com/us/app/shellhistory/id1564015476?mt=12&platform=mac)
