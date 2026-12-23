@@ -2290,6 +2290,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - Shows what is draining the battery: live watts, per-app energy, charge history, and drain insights. 100% local. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [BlueNap](https://app.needai.top/app/bluenap) - Automatically disables Bluetooth and Wi-Fi when your Mac sleeps and restores them on wake, with static IP binding per Wi-Fi SSID. [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Mac battery information and statistics.
+* [CrossDriver NTFS](https://fs.crossdriver.com/en/ntfs/) - Read and write NTFS drives in Finder without a kernel extension; free read-only version, paid Pro adds writing.
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - Screen activity timeline with AI support. [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - Lock the macOS Dock to a single screen in a multi-monitor setup. [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - Fast file search using Spotlight. [![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
