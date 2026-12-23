@@ -2228,6 +2228,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Blankly](https://github.com/Guf-Hub/blankly) - Create a new file or folder in the open Finder folder from a hotkey or the right-click menu, with your own templates. [![][OSS]](https://github.com/Guf-Hub/blankly) ![][FREE] ![][NAT]
 * [Command X](https://sindresorhus.com/command-x) - Cut and paste files in Finder. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/index.html) - Quick access to your files and folders in every app.
+* [Diptychon](https://diptychon.com/?src=awesomemac) - Open-source, keyboard-first dual-pane file manager where every file operation can be undone. [![][OSS]](https://github.com/Tvk-sd/diptychon) ![][FREE]
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - Native file manager that works like Windows 11 File Explorer, with Enter to open, F2 to rename, real cut and paste, and an address bar you can type a path into. [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
 * [FileMint](https://github.com/FileMintApp/FileMint) - Native Finder extension for creating files from the right-click menu with templates; free for personal and non-commercial use. ![][NAT]
 * [FileMinutes](https://www.fileminutes.com/) - Find files and take actions, all in one.
