@@ -1030,6 +1030,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Bob the Notchling](https://notchling.souravdey.space) - Open-source AI companion in the MacBook notch that watches Claude Code sessions, does tasks in your apps after you allow them, and types what you dictate, on Claude, Gemini or a local model. [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BoltAI](https://boltai.com) - A beautiful & powerful ChatGPT app for Mac. Stay ahead by integrating AI into your workflow today.
 * [BotArk](https://qybaihe.github.io/botark/) - Open-source (MIT) native desktop workspace unifying Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, and Hermes with multi-agent collaboration rooms, per-account proxy isolation, and approval-gated local MCP. [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
+* [ccdeck](https://ccdeck.dev) - Open-source local dashboard for Claude Code and Codex sessions with a waiting-for-input queue, integrated terminals, and usage and quota tracking. [![][OSS]](https://github.com/BarganConstantin/ccdeck) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - A conversational AI system that listens, learns, and challenges
 * [Claude](https://claude.ai/download) - Your AI partner on desktop. Fast, focused, and designed for deep work.
 * [Claude God](https://claudegod.app) - Monitor Claude usage, costs, and session stats. [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
