@@ -1565,6 +1565,7 @@ Awesome Mac
 * [Sweep](https://github.com/amlun/sweep) - 캐시, 로그, 개발 도구 및 AI 도구 데이터를 검토할 수 있는 목록으로 정리하는 오픈 소스 정리 및 공간 관리 도구입니다. 스캔은 읽기 전용이고 결과는 기본적으로 선택되지 않으며, 확인하기 전에는 휴지통으로 옮기지 않습니다. [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - 앱을 관련 파일과 함께 제거하고, 이미 삭제한 앱의 남은 파일을 찾고, 개발자 캐시를 정리하며, 디스크 사용량을 보여 주고 손상된 설정을 초기화하는, 모든 항목을 휴지통으로 옮기는 오픈 소스 정리 도구. [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 항목을 휴지통으로만 옮기는 오픈소스 디스크 정리 도구. 중복 파일을 삭제하기 전에 프로젝트 스크립트가 참조하는지 확인. [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [Wipzy](https://wipzy.app/) - 무료 디스크 맵을 제공하는 개발자용 디스크 정리 도구. node_modules, 빌드 결과물, Xcode 데이터, 패키지 캐시를 찾아 항목별 위험도와 다시 만드는 방법을 보여 주고, 정리한 항목은 격리 폴더로 옮겨 되돌릴 수 있습니다.
 
 ### 파일 정리 도구
 
