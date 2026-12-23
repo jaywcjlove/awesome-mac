@@ -513,6 +513,7 @@ Awesome Mac
 * [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) - 시스템 클립보드 검사. [![][OSS]](https://github.com/sindresorhus/Pasteboard-Viewer) ![][FREE]
 * [PPRows](https://github.com/jkpang/PPRows) - 코드 라인 수 계산기. ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
 * [Project Purge](https://github.com/Davin-X/project-purge) - 빌드 폴더, 패키지 캐시, Xcode 데이터를 찾아 선택한 항목을 휴지통으로 옮기는 오픈 소스 앱 및 CLI. [![][OSS]](https://github.com/Davin-X/project-purge) ![][FREE]
+* [Prowess](https://prowess.fabwaseem.com) - AI 코딩 에이전트 30종의 스킬, MCP 서버, 플러그인을 한곳에서 추가, 업데이트하고 안전성을 검사하는 오픈 소스 앱 및 CLI. [![][OSS]](https://github.com/fabwaseem/prowess) ![][FREE]
 * [Qubit](https://usequbit.app) - 오픈 소스 네이티브 Kubernetes·SSH 앱. 모든 클러스터 리소스 탐색, 로그 스트리밍, 컨테이너 exec, SSH 호스트·키·SFTP·포트 포워딩 관리를 지원합니다. [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - 반응형 웹 개발 도구. [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
 * [RexPhone](https://github.com/lusor-ai/rexphone) - Rex 터미널 창에서 Android 기기와 에뮬레이터의 화면을 보고 제어할 수 있는 도구. [![][OSS]](https://github.com/lusor-ai/rexphone) ![][FREE]
