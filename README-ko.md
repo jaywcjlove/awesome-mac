@@ -318,6 +318,7 @@ Awesome Mac
 
 ### 쓰기
 
+* [Biz Novel Studio](https://biznovelstudio.com) - 하나의 아이디어에서 자동 디렉터가 장편 소설을 기획하고 장별로 집필하는 오픈 소스 AI 소설 창작 스튜디오로, 작가가 주도하며 API 키는 직접 준비한다. [![][OSS]](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) ![][FREE]
 * [Pagekin (AI Novel Writer)](https://github.com/EthanYoQ/Pagekin) - 인물, 세계관, 개요, 장 집필, 검토와 수정을 하나의 소설 프로젝트에서 관리하는 오픈 소스 AI 글쓰기 작업 공간. [![][OSS]](https://github.com/EthanYoQ/Pagekin) ![][FREE]
 * [Drifting](https://drifting.cc/) - 장, 개요, 인물, 스토리라인을 갖추고 프로젝트 전체를 읽고 편집하는 AI 에이전트가 있는 오픈 소스 로컬 우선 장편 소설 집필 앱. [![][OSS]](https://github.com/chihumyum/Drifting) ![][FREE]
 * [Meboki](https://meboki.com) - Mac에서 로컬 모델을 실행해 모든 앱의 텍스트를 고쳐 주는 오픈 소스 문법 검사기. [![][OSS]](https://github.com/mebokihq/meboki) ![][NAT]

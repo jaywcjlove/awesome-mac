@@ -345,6 +345,7 @@ Awesome Mac
 
 ### ライティング
 
+* [Biz Novel Studio](https://biznovelstudio.com) - 一つのアイデアから自動ディレクターが長編小説を計画し章ごとに執筆するオープンソースのAI小説執筆スタジオで、作者が主導しAPIキーは各自で用意する。 [![][OSS]](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) ![][FREE]
 * [Pagekin (AI Novel Writer)](https://github.com/EthanYoQ/Pagekin) - キャラクター、世界観、プロット、章執筆、レビュー、改稿を1つの小説プロジェクトで管理するオープンソースのAI執筆ワークスペース。 [![][OSS]](https://github.com/EthanYoQ/Pagekin) ![][FREE]
 * [Drifting](https://drifting.cc/) - 章、アウトライン、登場人物、ストーリーラインを備え、プロジェクト全体を読み書きできるAIエージェントを持つ、オープンソースでローカルファーストの長編小説執筆アプリ。 [![][OSS]](https://github.com/chihumyum/Drifting) ![][FREE]
 * [Meboki](https://meboki.com) - Mac 上でローカルモデルを動かし、どのアプリの文章でも修正できるオープンソースの文法チェッカー。 [![][OSS]](https://github.com/mebokihq/meboki) ![][NAT]
