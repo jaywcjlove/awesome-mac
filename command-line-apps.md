@@ -166,6 +166,7 @@ A curated list of useful command line apps
 * [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Command-line interface for the Autotouch AI B2B sales engagement platform, installable via Homebrew, to search and manage leads, companies, and outreach workflows. [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - Shameless ripoff of oh-my-zsh for bash. ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - A `cat(1)` clone with syntax highlighting and Git integration. [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
+* [battcap](https://github.com/mkopen/battcap) - Limit your MacBook's battery charge from the command line, with nothing left running in the background. [![][OSS]](https://github.com/mkopen/battcap) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - macOS command-line utility to limit max battery charge. [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
 * [Clipport](https://github.com/arihantsethia/clipport) - Paste Mac clipboard text and screenshots into remote iTerm SSH sessions. [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [ccat](https://github.com/jingweno/ccat) - The colorizing cat which works similar to cat but displays content with syntax highlighting. [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
