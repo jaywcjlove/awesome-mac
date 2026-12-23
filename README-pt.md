@@ -726,6 +726,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Command Book](https://commandbookapp.com) - Um companheiro de terminal para comandos de terminal de longa duração (freemium)
 * [Cue](https://cue.8starlabs.com) - Autocompletar no estilo IDE para comandos, opções, branches do Git e arquivos no zsh, no Terminal da Apple e no terminal integrado do VS Code. [![][OSS]](https://github.com/8starlabs/cue) ![][FREE]
 * [Cyberdog](https://pickywawa.github.io/cyberdog/) - Cliente SSH e SFTP com terminal integrado, painel de saúde dos servidores e suporte a FTP, S3 e WebDAV. [![][OSS]](https://github.com/pickywawa/cyberdog) ![][FREE]
+* [Detour](https://detourssh.com/) - Cliente SSH e SFTP com sincronização criptografada via Git ou pasta compartilhada e permissões de acesso por servidor. [![][OSS]](https://github.com/INotSleep/Detour) ![][FREE]
 * [electerm](https://electerm.github.io/electerm/) - Cliente de terminal, SSH e SFTP. [![][OSS]](https://github.com/electerm/electerm) ![][FREE]
 * [Escale](https://github.com/ATTILA-KRB/escale) - Cliente SSH nativo com abas, navegador SFTP ao lado do terminal, túneis, execução em vários hosts e servidor X11 integrado. [![][OSS]](https://github.com/ATTILA-KRB/escale) ![][FREE]
 * [Farol](https://github.com/snowztech/farol) - Terminal construído com libghostty que mostra qual agente de programação está trabalhando, aguardando ou concluído. [![][OSS]](https://github.com/snowztech/farol) ![][FREE]
