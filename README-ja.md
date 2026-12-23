@@ -1288,6 +1288,7 @@ Awesome Mac
 * [Nuclear](https://nuclearplayer.com/) - 無料の音楽を見つけてくれるストリーミング音楽プレイヤー。 [![][OSS]](https://github.com/nukeop/nuclear) ![][FREE]
 * [OpenCaptions](https://opencaptions.app) - 動画に単語ごとのアニメーション字幕を付けるオープンソースアプリ。文字起こしは端末上で行い、何もアップロードしない。iPhone と iPad にも対応。 [![][OSS]](https://github.com/leogaudin/opencaptions) ![][FREE] [![][APP]](https://apps.apple.com/app/id6820548922?platform=mac)
 * [OpenSpatial](https://github.com/dortanes/openspatial) - あらゆるアプリの音をヘッドトラッキング付きの 7.1 サラウンドで再生する、ヘッドホン向けのオープンソース空間オーディオ。 [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
+* [PairIt](https://pairit.kartikey.xyz) - Mac の音声を暗号化されたローカル接続で最大 4 台のスマートフォンに同時に再生する、アカウント不要のオープンソースアプリ。 [![][OSS]](https://github.com/Json604/pairIt) ![][FREE]
 * [Perian](http://perian.org/#download) - （**開発終了**）~~QuickTimeであらゆる一般的な形式を無料プラグインで再生~~。 [![][OSS]](https://github.com/MaddTheSane/perian)
 * [MusicBrainz Picard](https://picard.musicbrainz.org/) - Pythonで書かれたクロスプラットフォームの音楽タグ付けツール。 [![][OSS]](https://github.com/metabrainz/picard) ![][FREE]
 * [MyMedia](https://github.com/photangralenphie/MyMedia) - ローカルの映画やテレビ番組ライブラリを表示・視聴。 [![][OSS]](https://github.com/photangralenphie/MyMedia) ![][FREE]

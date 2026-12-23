@@ -1294,6 +1294,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Nuclear](https://nuclearplayer.com/) -  Streaming music player that finds free music for you. [![][OSS]](https://github.com/nukeop/nuclear) ![][FREE]
 * [OpenCaptions](https://opencaptions.app) - Open-source animated word-by-word captions for your videos, transcribed on the device with nothing uploaded. Also on iPhone and iPad. [![][OSS]](https://github.com/leogaudin/opencaptions) ![][FREE] [![][APP]](https://apps.apple.com/app/id6820548922?platform=mac)
 * [OpenSpatial](https://github.com/dortanes/openspatial) - Open-source spatial audio for any headphones, playing every app as 7.1 surround with head tracking. [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
+* [PairIt](https://pairit.kartikey.xyz) - Open-source app that plays your Mac's audio on up to four phones over an encrypted local connection, with no account. [![][OSS]](https://github.com/Json604/pairIt) ![][FREE]
 * [Perian](https://perian.org/#download) - (**No longer under active development**) ~~Let QuickTime play all the common formats of free plug-ins~~. [![][OSS]](https://github.com/MaddTheSane/perian)
 * [MusicBrainz Picard](https://picard.musicbrainz.org/) -  Cross-platform music tagger written in Python. [![][OSS]](https://github.com/metabrainz/picard) ![][FREE]
 * [MyMedia](https://github.com/photangralenphie/MyMedia) - Display and watch your local movie and TV show library. [![][OSS]](https://github.com/photangralenphie/MyMedia) ![][FREE]
