@@ -1442,6 +1442,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Cue](https://heycue.io) - Desktop AI assistant for voice typing, meeting transcription, and supported agent tasks using context you provide.
 * [Earshot](https://github.com/Bouliw/earshot) - Menu bar app that transcribes the audio of any app you pick, fully on-device, with speaker names in Microsoft Teams. [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
 * [EnviousWispr](https://enviouswispr.com) - Sub-second dictation running Whisper/Parakeet locally with privacy-first AI text polish. ![][FREE]
+* [FireVoice](https://firevoice.fabwaseem.com) - Open-source app for text to speech, voice cloning, dictation and dubbing that runs entirely on your own computer. [![][OSS]](https://github.com/fabwaseem/firevoice) ![][FREE]
 * [FnKey](https://github.com/evoleinik/fnkey) - Push-to-talk voice input tool that pastes transcribed text instantly. [![][OSS]](https://github.com/evoleinik/fnkey) ![][FREE]
 * [Google AI Edge Eloquent](https://developers.google.com/edge/eloquent) - Free on-device AI dictation and voice editing from Google that works in any app, currently English only. ![][FREE]
 * [HuiYi](https://huiyi.cturing.cn/?lang=en) - Free open-source local-first AI meeting assistant with driver-free Core Audio capture, offline 99-language transcription, live bilingual captions, speaker diarization, AI notes, and push-to-talk simultaneous interpretation. [![][OSS]](https://github.com/LingyiChen-AI/huiyi) ![][FREE]

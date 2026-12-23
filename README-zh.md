@@ -995,6 +995,7 @@ Awesome Mac
 * [Voltip](https://voltip.firlab.app/zh/) - 开源的按住说话语音输入工具，支持本地或云端识别和 AI 润色，也可以把配对的 Android 手机当作麦克风。 [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
 * [VoxFlow](https://github.com/xingbofeng/VoxFlow) - 开源语音输入工作台，支持本地与云端 ASR、OCR、历史记录和编码助手流程。 [![][OSS]](https://github.com/xingbofeng/VoxFlow) ![][FREE]
 * [VoxtMini](https://actnow.dev/voxtmini) - 默认用本地模型的语音输入：在任何 App 里转写、翻译和改写，支持英文、中文和日文。 [![][OSS]](https://github.com/hehehai/VoxtMini) ![][FREE]
+* [FireVoice](https://firevoice.fabwaseem.com) - 完全在本机运行的开源应用，支持文字转语音、声音克隆、听写和配音。 [![][OSS]](https://github.com/fabwaseem/firevoice) ![][FREE]
 * [FnKey](https://github.com/evoleinik/fnkey) - 按住说话、松开即粘贴转写文本的语音输入工具。 [![][OSS]](https://github.com/evoleinik/fnkey) ![][FREE]
 * [Google AI Edge Eloquent](https://developers.google.com/edge/eloquent) - Google 出品的免费端侧 AI 听写与语音编辑工具，可在任意应用中全局使用，目前仅支持英语。 ![][FREE]
 * [HuiYi](https://huiyi.cturing.cn/) - 免费开源的本地优先 AI 会议助手，支持 Core Audio 免虚拟声卡直录会议、99 语种离线/云端识别、实时双语字幕、声纹区分、AI 纪要追问与同声传译。 [![][OSS]](https://github.com/LingyiChen-AI/huiyi) ![][FREE]
