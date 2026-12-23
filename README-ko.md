@@ -1404,6 +1404,7 @@ Awesome Mac
 * [Claude Accounts](https://github.com/jomonkj/claude-accounts) - Claude 데스크톱 앱의 계정을 한 번의 클릭으로 전환하는 도구. 세션은 사라지지 않습니다. [![][OSS]](https://github.com/jomonkj/claude-accounts) ![][FREE] ![][NAT]
 * [CleanOverride](https://guruhat.com/apps/cleanoverride/?ref=awesome) - macOS 27.3의 Protection Override 알약 표시와 대체 메뉴 막대 아이콘을 숨깁니다. root 권한이나 SIP 변경이 필요 없습니다. [![][OSS]](https://github.com/getguruhat/CleanOverride) ![][FREE] ![][NAT]
 * [ClickSound](https://github.com/bananapie228/click-sound) - 타이핑할 때 실제 기계식 키보드 스위치 녹음을 재생합니다. 앱별 음소거와 통화 중 자동 음소거를 지원합니다. [![][OSS]](https://github.com/bananapie228/click-sound) ![][FREE] ![][NAT]
+* [Clocklet](https://kolee.kr/apps/clocklet?ref=awesome-mac) - 플립, 네온, LED, 도트 매트릭스 등 9가지 페이스와 12가지 색상 테마를 고를 수 있고, 다음 캘린더 일정을 진행 막대와 함께 보여 줄 수도 있는 메뉴 막대 시계. ![][FREE] [![][APP]](https://apps.apple.com/app/id6777704155?platform=mac) ![][NAT]
 * [CodexIsland](https://github.com/ericjypark/codex-island) - 맥북 노치를 다이나믹 아일랜드 스타일의 Live Activity로 바꿔 Claude Code와 Codex CLI의 사용 한도와 지출을 보여줍니다. 모든 데이터는 로컬에서만 처리되며 텔레메트리는 없습니다. [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
 * [Convrt](https://github.com/atuuuuuuu/Convrt) - 파일을 드래그하는 중에 Shift를 누르면 그 파일에 맞는 형식과 도구만 보여 주는 휠이 열리는 오프라인 메뉴 막대 파일 변환기(명령줄 버전 포함). [![][OSS]](https://github.com/atuuuuuuu/Convrt) ![][FREE] ![][NAT]
 * [CoreWidgets](https://ckesid.gr/corewidgets/) - 노치에서 음악, 음량, 밝기를 조절하고, 클립보드 기록이 있는 ⌥ Space 런처와 데스크톱 위젯, Dock 위를 걷는 픽셀 펫을 제공하는 앱. [![][OSS]](https://github.com/xSaliva/corewidgets) ![][FREE] ![][NAT]
