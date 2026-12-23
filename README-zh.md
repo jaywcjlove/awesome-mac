@@ -2142,6 +2142,7 @@ Awesome Mac
 * [Pilot](https://www.pilotformac.com) - 开源的平铺式窗口管理器和带 AI 的启动器，点击键盘图上的按键即可设置 Hyper 键绑定，并可一键更换顶栏、Dock、光标和应用的主题。 [![][OSS]](https://github.com/banozz0/pilot) ![][FREE] ![][NAT]
 * [Plonk](https://github.com/ostapondo/plonk) - 菜单栏窗口管理器，支持分区吸附、快捷键，以及可重新启动应用并把每个窗口放回原显示器的工作区；AI 助手也能通过 MCP 来驱动它。 [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
 * [rcmd](https://lowtechguys.com/rcmd/) - 使用 <kbd>⌘ Right Command</kbd> 键根据名称切换应用程序。 [![][APP]](https://apps.apple.com/cn/app/rcmd-app-switcher/id1596283165?platform=mac)
+* [Rebar](https://fverswijver.github.io/rebar/) - Windows 11 风格的任务栏，可替代 Dock，提供实时窗口缩略图、窗口切换器和开始菜单，并为每个浏览器个人资料显示单独的图标。 [![][OSS]](https://github.com/fverswijver/rebar) ![][FREE] ![][NAT]
 * [Rectangle-app](https://github.com/rxhanson/Rectangle) - 基于 Spectacle 的窗口管理应用程序，使用键盘快捷键在 macOS 上移动和调整窗口大小。 [![][OSS] ![][FREE]](https://github.com/rxhanson/Rectangle)
 * [ShiftIt](https://github.com/fikovnik/ShiftIt) - 窗口位置和大小管理软件。 [![][OSS]](https://github.com/fikovnik/ShiftIt) ![][FREE]
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - 按场景分组应用并用一个快捷键快速切换。 [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)

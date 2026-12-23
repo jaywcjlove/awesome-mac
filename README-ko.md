@@ -1778,6 +1778,7 @@ Awesome Mac
 * [ordino](https://ordino-app.github.io/ordino/) - 단축키 하나로 디스플레이의 모든 창을 정렬하는 메뉴 막대 앱으로, 창 개수와 화면 형태에 맞춰 레이아웃을 고릅니다. [![][OSS]](https://github.com/ordino-app/ordino) ![][FREE]
 * [Pilot](https://www.pilotformac.com) - AI 런처를 갖춘 오픈 소스 타일링 창 관리자로, 키보드 그림에서 키를 클릭해 Hyper 키 단축키를 설정하고 상단 바, Dock, 커서, 앱의 테마를 한 번에 바꿉니다. [![][OSS]](https://github.com/banozz0/pilot) ![][FREE] ![][NAT]
 * [Plonk](https://github.com/ostapondo/plonk) - 스냅 영역, 단축키, 앱을 다시 실행해 각 창을 원래 디스플레이로 되돌리는 워크스페이스를 갖춘 메뉴 바 창 관리자. MCP를 통해 AI 에이전트도 조작할 수 있습니다. [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
+* [Rebar](https://fverswijver.github.io/rebar/) - Dock을 대체하는 Windows 11 스타일 작업 표시줄로, 실시간 창 썸네일, 창 전환기, 시작 메뉴를 제공하고 브라우저 프로필마다 별도의 아이콘을 표시합니다. [![][OSS]](https://github.com/fverswijver/rebar) ![][FREE] ![][NAT]
 * [Rectangle](https://rectangleapp.com/) - 단축키 기반 창 위치 조절. [![][OSS]](https://github.com/rxhanson/Rectangle) ![][FREE]
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - 상황별로 묶은 앱 그룹을 단축키 하나로 전환하는 도구. [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)
 * [Show Desktop](https://stanczykwyatt.github.io/show-desktop/) - 클릭 한 번이나 단축키로 모든 창을 숨겨 데스크톱을 보여 주고, 다시 누르면 그대로 되돌리는 메뉴 막대 앱. [![][OSS]](https://github.com/stanczykwyatt/show-desktop) ![][FREE] ![][NAT]
