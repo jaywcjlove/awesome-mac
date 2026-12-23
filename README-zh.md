@@ -1632,6 +1632,7 @@ Awesome Mac
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - 在菜单栏快速调用功能键。 [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - 按项目整理应用、链接和文件的工作台。 [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
 * [Glide](https://github.com/Vatsal057/Glide) - 免费、轻量的触控板手势、物理边缘滑块、TrackPoint 模式与全局快捷键工具。 [![][OSS]](https://github.com/Vatsal057/Glide) ![][FREE] ![][NAT]
+* [Glide 妙划](https://www.glidemac.com/) - 用鼠标手势排列窗口，单独反转外接鼠标的滚轮方向，保留触控板原有的滚动方向。
 * [Hammerspoon](http://www.hammerspoon.org/) - 功能强大的自动化工具，Lua 脚本驱动，支持窗口管理。[![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - 为 Touch Bar 点击加入触觉反馈。 [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [Hook for Mac](https://hookproductivity.com/) - 关联文件、邮件和笔记，方便快速跳转。
