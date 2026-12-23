@@ -836,6 +836,7 @@ Awesome Mac
 * [LokalBot](https://www.lokalbot.com/) - 面向 macOS 的端侧会议笔记、听写、行内自动补全和可搜索工作记忆工具。 [![][OSS]](https://github.com/stevyhacker/lokalbot) ![][FREE]
 * [Loadout](https://loadout.migsilva.dev) - 查看并管理编码助手加载的内容——Claude Code 的 skills、子代理、斜杠命令、插件和 MCP 服务器，并显示真实使用次数。 [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
 * [Lumilo](https://github.com/kotuke/lumilo) - 开源菜单栏应用，运行 Splash 或 llama.cpp 服务器，显示内存与生成速度，并从 Hugging Face 下载模型。 [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
+* [lupy.io](https://lupy.io/en/) - 桌面应用，将一个请求拆分为多个步骤，使用你自己的 Claude、Codex、Gemini 和 Muse 账户并行执行，并在花钱、发布或删除前征求你的同意。
 * [Maestro](https://runmaestro.ai) - 采用规格驱动工作流的多 AI 编码代理协作工具。 [![][OSS]](https://github.com/pedramamini/Maestro)
 * [o8](https://o8.run) - 开源桌面应用，用于审查编码代理的工作，将未通过的改动退回修改，通过后合并。 [![][OSS]](https://github.com/o8-run/o8)
 * [Rakazo](https://rakazo.com) - 用于自托管 AI 智能体的开源应用，每个智能体都有自己的电脑、记忆和定时任务。 [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
