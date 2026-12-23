@@ -637,6 +637,7 @@ Awesome Mac
 * [Scap](https://wangchujiang.com/scap/) - 支持模糊、马赛克和水印的截图标注与画布工具。[![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
 * [Capty](https://capty.app/) - 内置编辑和标注功能的录屏与截图工具。
 * [Capso](https://github.com/lzhgus/Capso) - 支持标注、OCR 和摄像头画中画的开源截图与录屏工具。 [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
+* [Screenshot 42](https://screenshot42.de/en/) - 直接在选区内标注的截图工具，支持长页面滚动截屏、用于遮挡隐私信息的像素化画笔和本地文字识别。
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - 开源菜单栏截图工具，支持滚动截屏、OCR、标注、贴图以及 MP4 或 GIF 录屏，应用内不含任何联网代码。 [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
 * [Shookshok](https://shookshok.link/en/) - 免费屏幕工具，区域截图与标注、截图置顶、屏幕画笔、实时放大和剪贴板历史，每项功能一个快捷键。 [![][OSS]](https://github.com/djqanrudgns12/screen-ink) ![][FREE]
 * [Shottr](https://shottr.cc/) - 具备滚动截屏、OCR 和标注等功能的屏幕捕捉应用，支持多语OCR。
