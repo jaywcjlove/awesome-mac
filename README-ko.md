@@ -854,6 +854,7 @@ Awesome Mac
 * [Atticus](https://saarthurr.github.io/atticus-mac/) - Claude 요금제로 실행되는 오픈 소스 음성 비서. 한 번 수행한 작업을 학습하며 받아쓰기, 화면 안내, 백그라운드 에이전트를 지원. [![][OSS]](https://github.com/SaarthurR/atticus-mac) ![][FREE]
 * [Autark](https://openautark.com/) - 매니저 에이전트가 구성한 AI 에이전트 팀이 서로 작업을 넘기며 일정에 따라 일하고, 이미 사용 중인 Claude 또는 ChatGPT 요금제로 동작하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/teydra/OpenAutark) ![][FREE]
 * [BaseHalf](https://basehalf.com) - 폴더를 노트, PDF, 미디어의 캔버스로 열고 Claude Code나 Codex 같은 AI 에이전트가 옆에서 같은 파일을 다루는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/Pointa-Labs/basehalf) ![][FREE]
+* [Bello](https://github.com/Makson179/Bello) - 코딩 에이전트에 감독, 완료 리뷰, 적대적 테스트 역할을 선택적으로 붙이고 역할마다 다른 모델을 설정할 수 있으며 도구 출력을 로컬에서 줄일 수도 있는 오픈 소스 CLI 하네스. [![][OSS]](https://github.com/Makson179/Bello) ![][FREE]
 * [BitFun](https://openbitfun.com/) - 작업마다 전용 인터랙티브 화면을 만들고 채팅을 실시간 상태와 연결하는 오픈 소스 AI 에이전트. [![][OSS]](https://github.com/GCWing/BitFun) ![][FREE]
 * [Bob the Notchling](https://notchling.souravdey.space) - Claude Code 세션을 지켜보고, 허락을 받은 뒤 앱에서 작업을 수행하며, 말한 내용을 커서 위치에 입력하는 MacBook 노치 속 오픈 소스 AI 동반자(Claude, Gemini, 로컬 모델 지원). [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BoltAI](https://boltai.com) - Mac용 아름답고 강력한 ChatGPT 앱.
