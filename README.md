@@ -456,6 +456,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
   * [WebStorm](https://www.jetbrains.com/webstorm/) - The smartest JavaScript IDE by JetBrains. **FREE** for Students, check [here](https://www.jetbrains.com/student/) for more info.
 * [Haskell for Mac](https://haskellformac.com) - A Modern Development Environment for Haskell. [![][APP]](https://apps.apple.com/app/haskell-development-platform/id841285201?platform=mac)
 * [Kagan](https://kagan.sh) - Open-source desktop IDE for coding agents, with an isolated git worktree for every thread. [![][OSS]](https://github.com/kagan-sh/kagan) ![][FREE] ![][NAT]
+* [ket](https://ketapp.dev) - Open-source workspace for running coding agents side by side, each in its own Git worktree, with an iPhone and iPad app for answering them. [![][OSS]](https://github.com/ketapp/ket) ![][FREE] ![][NAT]
 * [NetBeans IDE](https://netbeans.org/) - Free, open-source IDE for Java and other languages. [![][OSS]](https://github.com/apache/netbeans) ![][FREE]
 * [Nimbalyst](https://nimbalyst.com/) - A visual workspace for managing AI coding sessions, tasks, and project files.
 * [Nova](https://nova.app/) - Beautiful, fast, flexible Mac code editor from [Panic](https://panic.com/).
