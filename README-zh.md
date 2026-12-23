@@ -335,6 +335,7 @@ Awesome Mac
 * [MJML](https://mjmlio.github.io/mjml-app/) - 简化设计回应电子邮件的方式。[![][OSS] ![][FREE]](https://github.com/mjmlio/mjml)
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - 本地 Web 开发环境，提供 Apache、按站点设置的 PHP 版本、数据库和本地 HTTPS。 [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
 * [NovaCast](https://app.needai.top/app/novacast) - 菜单栏无线调试网桥，支持通过 Tailscale、Netbird 或 ZeroTier 跨网段进行 Xcode 远程 iPhone 真机调试。 ![][NAT]
+* [optionOS](https://optionos.app/) - 在一个面板中查看所有 Claude Code 代理，知道哪个在等你回复，并把你的话和屏幕内容发给它。
 * [PaintCode](https://www.paintcodeapp.com/) - 将设计转换成 Objective-C, Swift 或 C# 代码。
 * [PortKiller](https://github.com/productdevbook/port-killer) - 用于查看端口、管理转发与隧道并结束占用进程的工具。 [![][OSS]](https://github.com/productdevbook/port-killer)
 * [PushMate](https://pushmate.app) - 可通过确保推送有效载荷正确来解决常见的推送通知问题。
