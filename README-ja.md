@@ -1236,6 +1236,7 @@ Awesome Mac
 * [Carol](https://github.com/AnaghSharma/Carol) - macOS用のミニマルで美しい歌詞アプリ。 [![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - 長い動画を字幕付きの縦型ショート動画に変換する、透かしなしの無料オフラインアプリ。 [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](http://cogx.org/) - 無料のオープンソースオーディオプレイヤー。 [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
+* [Cuefaro](https://cuefaro.com/) - 小規模な舞台向けのキュープレーヤー。音源を進行順に並べてメモを付け、GO を押すたびに 1 つずつ再生。完成した公演データは別の Mac、iPhone、iPad、Android 端末でも開けます。 [![][APP]](https://apps.apple.com/app/id6817004463?platform=mac) ![][NAT]
 * [CutVoke](https://github.com/frankShan001/CutVoke) - MCP サーバーを内蔵したオープンソースのローカルファースト動画編集ソフト。AI エージェントと同じマルチトラックタイムラインを編集できます。 [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - 無料のクロスプラットフォームビデオ編集、カラーグレーディング、ビデオエフェクト、オーディオ編集ソフトウェア。
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - 幅広い音声・動画形式に対応するメディアプレーヤー。
