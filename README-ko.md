@@ -1675,6 +1675,7 @@ Awesome Mac
 * [CalmMouse](https://calmmouse.malikzhang.com/) - 클릭할 때마다 페이지가 스크롤되는 Magic Mouse 동작을 막아주는 도구. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [Clickless](https://github.com/smresponsibilities/clickless) - 화면의 대상 격자와 Vim 스타일 이동으로 키보드에서 마우스 포인터를 제어하는 도구(macOS 지원은 실험 단계). [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
 * [Cockpit](https://yorben.me/cockpit/) - 하루 전체를 하나의 창에: 24시간 다이얼에 캘린더와 Notion 작업을 모으고, 메일과 메시지는 답장이 필요한 것만 남기며, 재생 중인 음악도 보여 줍니다. Windows 버전도 있습니다. ![][FREE] ![][NAT]
+* [Cronus AI](https://cronushq.com) - Mac과 iPhone용 자동 시간 추적 앱. 기기 내 모델이 하루를 집중과 방해로 분류합니다.
 * [CurrentKey](https://currentkey.com) - Spaces에 사용자 지정 이름과 아이콘을 붙이고 앱 사용 시간을 추적하는 도구. [![][APP]](https://apps.apple.com/us/app/currentkey/id1456226992?mt=12)
 * [Dayslats](https://github.com/stefankommm/dayslats) - 마감일까지 남은 날짜와 지나간 기간의 비율을 데스크톱에 보여 주는 오픈소스 카운트다운 위젯. [![][OSS]](https://github.com/stefankommm/dayslats) ![][FREE] ![][NAT]
 * [Ferrocast](https://ferrocast.app) - Rust로 만든 빠른 키보드 런처. 클립보드 기록, 스니펫, 창 관리, 275가지 로컬 파일 변환을 제공합니다. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
