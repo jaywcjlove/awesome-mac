@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:18:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:16:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Verve</title>
+      <link>https://www.parthjadhav.com/products/verve</link>
+      <guid isPermaLink="false">af1e17982bfd480659099bcb6c8c71ee2ead96ac:Verve</guid>
+      <pubDate>Wed, 23 Dec 2026 09:16:11 GMT</pubDate>
+      <category>Utilities / Productivity</category>
+      <description>Category: Utilities / Productivity
+App: Verve
+Description: Keyboard launcher for apps, files, folders and quick calculations.
+Website: https://www.parthjadhav.com/products/verve
+Open Source: https://github.com/ParthJadhav/Verve
+Commit: Add Verve to Productivity (#6141)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac</description>
+      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Verve<br/>Description: Keyboard launcher for apps, files, folders and quick calculations.<br/>Website: https://www.parthjadhav.com/products/verve<br/>Open Source: https://github.com/ParthJadhav/Verve<br/>Commit: Add Verve to Productivity (#6141)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac]]></content:encoded>
+    </item>
     <item>
       <title>AgentLens</title>
       <link>https://github.com/amlun/agentlens</link>
@@ -721,20 +736,6 @@ Open Source: https://github.com/ShubhamJ010/adb-ble
 Commit: Add adb-ble under Menu Bar Tools (#5609)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/906a6b9a6f95c7b2b56face496166a9543a41549</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: adb-ble<br/>Description: macOS menu bar app that uses Bluetooth LE to sync clipboard and images, forward notifications, control calls and media, open wireless ADB on demand, and mount phone storage in Finder. It also mirrors and controls the phone screen from the Mac and installs APKs from Finder.<br/>Open Source: https://github.com/ShubhamJ010/adb-ble<br/>Commit: Add adb-ble under Menu Bar Tools (#5609)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/906a6b9a6f95c7b2b56face496166a9543a41549]]></content:encoded>
-    </item>
-    <item>
-      <title>PianoFlow</title>
-      <link>https://github.com/samuelsluiter-cyber/PianoFlow</link>
-      <guid isPermaLink="false">64f7dbbe608e89dbc8f9dd430184d806e2256de5:PianoFlow</guid>
-      <pubDate>Thu, 17 Dec 2026 13:47:22 GMT</pubDate>
-      <category>Education</category>
-      <description>Category: Education
-App: PianoFlow
-Description: Zero-dependency SwiftUI piano learning app for macOS with vector sheet music engraving, waterfall view, MIDI keyboard &amp; acoustic microphone pitch detection, and a free Mutopia song catalog.
-Open Source: https://github.com/samuelsluiter-cyber/PianoFlow
-Commit: Add PianoFlow to Education (#5965)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5</description>
-      <content:encoded><![CDATA[Category: Education<br/>App: PianoFlow<br/>Description: Zero-dependency SwiftUI piano learning app for macOS with vector sheet music engraving, waterfall view, MIDI keyboard &amp; acoustic microphone pitch detection, and a free Mutopia song catalog.<br/>Open Source: https://github.com/samuelsluiter-cyber/PianoFlow<br/>Commit: Add PianoFlow to Education (#5965)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5]]></content:encoded>
     </item>
   </channel>
 </rss>
