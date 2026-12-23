@@ -516,6 +516,7 @@ Awesome Mac
 * [GraphCode](https://graphcode.app) - コーディングエージェントのセッションをグラフとして実行。各ノードは実行中に接続できるライブターミナル、各エッジは無人で発火するハンドオフ。Claude Code、Copilot CLI、Codex に対応。![][FREE]
 * [Helmr](https://neelrocketbots.github.io/helmr/) - プライベートリポジトリ用のGitHub Actionsセルフホストランナーをセットアップ・監視・修復するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/neelrocketbots/helmr) ![][FREE] ![][NAT]
 * [Hex Fiend](https://ridiculousfish.com/hexfiend/) - 高速で賢いオープンソースのHexエディター。 [![][OSS]](https://github.com/ridiculousfish/HexFiend/) ![][FREE] [![][APP]](https://apps.apple.com/app/hex-fiend/id1342896380?platform=mac)
+* [hook2push](https://hook2push.com) - WebhookをMac、iPhone、iPadのネイティブなプッシュ通知に変え、エンドポイントごとに名前とアイコンを設定できるアプリ。 [![][APP]](https://apps.apple.com/app/id6839265008?platform=mac) ![][FREE] ![][NAT]
 * [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - hostsファイルを管理するためのシステム環境設定パネル。 [![][OSS] ![][FREE]](https://github.com/specialunderwear/Hosts.prefpane)
 * [Icon Preview](https://sindresorhus.com/icon-preview) - アプリアイコンとメニューバーアイコンをプレビューできるツール。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6480373509?platform=mac)
 * [iHosts](https://en.toolinbox.net/iHosts/) - Mac App Store唯一の `/etc/hosts` エディター。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1102004240?platform=mac)

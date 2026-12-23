@@ -489,6 +489,7 @@ Awesome Mac
 * [He3](https://he3.app) - 현대적인 개발자 유틸리티 툴박스. ![][FREE]
 * [Helmr](https://neelrocketbots.github.io/helmr/) - 비공개 저장소용 GitHub Actions 셀프 호스티드 러너를 설정하고 감시하며 문제가 생기면 복구하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/neelrocketbots/helmr) ![][FREE] ![][NAT]
 * [Hex Fiend](https://ridiculousfish.com/hexfiend/) - 빠르고 영리한 오픈 소스 16진수 편집기. [![][OSS]](https://github.com/ridiculousfish/HexFiend/) ![][FREE]
+* [hook2push](https://hook2push.com) - 웹훅을 Mac, iPhone, iPad의 네이티브 푸시 알림으로 바꾸고 엔드포인트마다 이름과 아이콘을 지정할 수 있는 앱. [![][APP]](https://apps.apple.com/app/id6839265008?platform=mac) ![][FREE] ![][NAT]
 * [Hosts.prefpane](https://github.com/specialunderwear/Hosts.prefpane) - 호스트 파일 관리 설정 창. [![][OSS] ![][FREE]](https://github.com/specialunderwear/Hosts.prefpane)
 * [ImHex](https://imhex.werwolv.net/) - 역공학 및 프로그래머를 위한 16진수 편집기. [![][OSS]](https://github.com/WerWolv/ImHex/) ![][FREE]
 * [iphone-control](https://derrors.github.io/iphone-control/en/) - Xcode나 탈옥 없이 USB 또는 Wi-Fi로 실제 iPhone과 iPad를 제어하는 단일 바이너리 Rust 데몬, MCP 서버 및 60 fps 브라우저 뷰어. [![][OSS]](https://github.com/Derrors/iphone-control) ![][FREE]
