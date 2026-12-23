@@ -322,6 +322,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SideNotes](https://www.apptorium.com/sidenotes) - Notas rápidas na tela, com suporte a Markdown.
 * [Standard Notes](https://standardnotes.com/) - Aplicativo de notas com criptografia ponta a ponta para profissionais e entusiastas da tecnologia. [![][OSS]](https://github.com/standardnotes/app) ![][FREE] [![][AL]](https://github.com/jonhadfield/awesome-standard-notes#readme)
 * [Stik](https://github.com/0xMassi/stik_app) - Aplicativo de notas em Markdown para captura rápida, com atalhos de teclado e busca semântica por IA. [![][OSS]](https://github.com/0xMassi/stik_app) ![][FREE]
+* [Sumi](https://sumi.mikaili.io/) - Outliner nativo que abre um grafo do Logseq ou um cofre do Obsidian no próprio lugar e mantém tudo como arquivos Markdown simples. [![][APP]](https://apps.apple.com/app/id6820425374?platform=mac) ![][NAT]
 * [QOwnNotes](https://www.qownnotes.org/) - Bloco de notas de código aberto com suporte a Markdown e gerenciador de lista de tarefas. [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
 * [Quick Note](https://quicknoteapp.com) - Notas adesivas coloridas na barra de menus. [![][APP]](https://apps.apple.com/in/app/quick-note-in-the-menu/id1472935217?platform=mac)
 * [Quiver](https://happenapps.com/#quiver) - Combine texto, código, Markdown e LaTeX em uma única nota com visualização ao vivo.
