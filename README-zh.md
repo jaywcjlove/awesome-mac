@@ -390,6 +390,7 @@ Awesome Mac
 * [Maestro](https://maestro.dev/) - 面向移动和 Web 应用的端到端测试框架。 [![][OSS]](https://github.com/mobile-dev-inc/maestro) ![][FREE]
 * [Optics Framework](https://optics-framework.org/) - 面向 Android、iOS、Web 和智能电视应用的开源 UI 自动化测试框架，测试用 CSV 或 YAML 编写。 [![][OSS]](https://github.com/mozarkai/optics-framework) ![][FREE]
 * [Postman](https://www.getpostman.com) - Postman 帮助我们快速测试 API。![][FREE]
+* [Qampanion](https://qampanion.com/) - 面向 iOS 和 Android 的端到端及回归测试工具，支持可视化测试编辑器、截图对比、API 请求和 MCP 集成。 [![][OSS]](https://github.com/qampanion/qampanion) ![][FREE] ![][NAT]
 * [Reqable](https://reqable.com) - 新一代 API 开发工具，先进的 API 调试代理和 REST 客户端。 ![][FREE]
 * [ReqRes](https://reqresapp.com/) - 用于监视、调试和模拟 HTTP(S) 请求和响应的原生 macOS 应用程序。[![][OSS] ![][FREE]](https://github.com/OloApps/ReqRes)
 * [Specly](https://mac.knowns.dev/specly) - 原生 macOS API 客户端，支持实时 OpenAPI 3.1 校验、GraphQL、SSE 和 WebSocket 流式调试、沙盒脚本以及纯 YAML Git 集合。 [![][OSS]](https://github.com/howznguyen/specly) ![][FREE] ![][NAT]
