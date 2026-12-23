@@ -1095,6 +1095,7 @@ Awesome Mac
 * [mpv](https://www.mpv.io/) - 무료 오픈 소스 멀티미디어 플레이어. [![][OSS]](https://github.com/mpv-player/mpv) ![][FREE]
 * [Mooziac](https://mooziac.pages.dev) - YouTube Music 및 로컬 오디오를 지원하는 가벼운 네이티브 macOS 메뉴 막대 플레이어. [![][OSS]](https://github.com/shirkeharsh/mooziac) ![][FREE]
 * [MySpotify](https://margbug01.github.io/MySpotify/en.html) - Go(MyGo)로 제작된 가벼운 비공식 네이티브 Spotify 데스크톱 클라이언트. 플로팅 데스크톱 가사, 동기화 가사 보완, 뮤직비디오, 비디오 팟캐스트, 노치 플레이어를 지원합니다. [![][OSS]](https://github.com/margbug01/MySpotify) ![][FREE] ![][NAT]
+* [Native IPTV](https://nativetv.app/) - Plex, Jellyfin, Emby, SMB/NAS, WebDAV, M3U/XMLTV, Xtream Codes를 지원하며 AVPlayer와 FFmpeg로 재생하는 네이티브 4K HDR 미디어 플레이어. [![][APP]](https://apps.apple.com/app/id6810691537?platform=mac) ![][NAT]
 * [Natron](https://natrongithub.github.io/) - 오픈 소스 노드 기반 합성 도구. [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nightingale](https://nightingale.cafe) - 보유한 음악 라이브러리에서 보컬을 분리하고 가사 싱크를 맞춘 뒤 음정을 채점하는 오픈소스 노래방 플레이어. [![][OSS]](https://github.com/rzru/nightingale) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - 갭리스 재생, 드래그 앤 드롭 대기열, Chromecast, 전체 화면 바이닐 플레이어를 지원하는 네이티브 SoundCloud 클라이언트. [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
