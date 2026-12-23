@@ -1804,6 +1804,7 @@ Awesome Mac
 
 ## 게임 소프트웨어
 
+* [BeastQuest](https://github.com/beastquest-dev/BeastQuest) - Apple silicon용 AdventureQuest Worlds 봇 클라이언트로, .gbot 봇과 Skua C# 스크립트를 실행하며, AI 제어를 선택적으로 사용할 수 있습니다. [![][OSS] ![][FREE]](https://github.com/beastquest-dev/BeastQuest)
 * [Bedrock Launcher](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS) - 로컬에서 빌드한 WineGDK와 DXMT를 통해 직접 소유한 Windows용 Minecraft 베드락 에디션을 Apple Silicon에서 완전히 오프라인으로 실행합니다. [![][OSS] ![][FREE]](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS)
 * [Borne](https://borne.pasahome.org) - MAMEUI의 흐름을 잇는 MAME 및 클래식 PC 게임(Doom, Quake, Duke Nukem 3D)용 네이티브 프런트엔드로, 에뮬레이터와 게임 엔진을 함께 제공합니다. [![][OSS] ![][FREE]](https://github.com/gpasa/borne)
 * [ChessCafe](https://getapps.cafe/app/chesscafe) - 3단계 AI와 다양한 기물 디자인, 핫시트 대전을 지원하는 3D 애니메이션 체스. ![][FREE]
