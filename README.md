@@ -1944,6 +1944,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [The Unarchiver](https://theunarchiver.com/) - Unarchive many different kinds of archive files. ![][FREE] [![][APP]](https://apps.apple.com/us/app/the-unarchiver/id425424353?platform=mac)
 * [Tidywise](https://github.com/floorianmb/tidywise) - Local-first menu bar app that sorts loose Mac files into Markdown-indexed topic folders with Ollama, with full undo and a read-only MCP server for AI assistants. [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - Archive utility for extracting and compressing many common formats. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
+* [Wemute](https://wemute.entropinia.com) - Local-first file converter for images, video, audio, Office, PDF and e-books, with OCR, background removal, and a CLI that turns any file into text for LLMs. [![][OSS]](https://github.com/realAllenSong/wemute) ![][FREE]
 * [WhimsyDesk](https://whimsydesk.art) - Real-feeling desktop objects (a fridge, a drawer, a post box, a vending machine) that hold your files and put them back where they were. [![][OSS]](https://github.com/Electrofist/WhimsyDesk) ![][FREE] ![][NAT]
 * [Marta](https://marta.sh) - File Manager for macOS written entirely in Swift ![][FREE]
 

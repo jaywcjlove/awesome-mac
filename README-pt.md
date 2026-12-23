@@ -1758,6 +1758,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [The Unarchiver](https://theunarchiver.com/) - Descompacte vários tipos diferentes de arquivos compactados. ![][FREE] [![][APP]](https://apps.apple.com/us/app/the-unarchiver/id425424353?platform=mac)
 * [Tidywise](https://github.com/floorianmb/tidywise) - App local-first na barra de menus que organiza arquivos soltos em pastas temáticas com índices Markdown usando Ollama, com desfazer completo e servidor MCP somente leitura. [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - Utilitário de arquivos para extrair e compactar muitos formatos comuns. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
+* [Wemute](https://wemute.entropinia.com) - Conversor de arquivos local para imagens, vídeo, áudio, Office, PDF e e-books, com OCR, remoção de fundo e uma CLI que transforma qualquer arquivo em texto para LLMs. [![][OSS]](https://github.com/realAllenSong/wemute) ![][FREE]
 * [Marta](https://marta.sh) - Gerenciador de arquivos para macOS escrito inteiramente em Swift ![][FREE]
 
 ### Ferramentas gerais

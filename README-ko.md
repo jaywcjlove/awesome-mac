@@ -1596,6 +1596,7 @@ Awesome Mac
 * [The Unarchiver](https://theunarchiver.com/) - 모든 스타일의 압축 파일을 해제. ![][FREE]
 * [Tidywise](https://github.com/floorianmb/tidywise) - Ollama로 흩어진 파일을 Markdown 색인이 포함된 주제별 폴더로 로컬에서 정리하는 메뉴 막대 앱. 전체 실행 취소 및 AI 어시스턴트용 읽기 전용 MCP 서버 포함. [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
 * [Unarchive One](https://cleanerone.trendmicro.com/unarchiver-one/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 다양한 일반 압축 포맷을 압축하고 해제하는 도구. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1127253508?pt=444218&ct=GitHub&mt=8&platform=mac)
+* [Wemute](https://wemute.entropinia.com) - 로컬 우선 파일 변환 도구. 이미지, 동영상, 오디오, Office, PDF, 전자책을 지원하며 OCR, 배경 제거, 모든 파일을 LLM용 텍스트로 변환하는 CLI를 제공합니다. [![][OSS]](https://github.com/realAllenSong/wemute) ![][FREE]
 
 ### 시스템 도구
 
