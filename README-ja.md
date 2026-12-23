@@ -1369,6 +1369,7 @@ Awesome Mac
 * [Arroxy](https://arroxy.com/) - YouTubeなどの対応サイトから動画・音声・プレイリスト・字幕をダウンロードできる、yt-dlpベースのオープンソースGUI。 [![][OSS]](https://github.com/antonio-orionus/Arroxy) ![][FREE]
 * [Convoy](https://thedynamicpunk.github.io) - 分割ダウンロード、ブラウザ連携、HLS/DASHストリームに対応したオープンソースのダウンロードマネージャー。 [![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - YouTubeをはじめ1200以上のサイトに対応したmacOS用ビデオダウンローダー。
+* [DownloadBuddy](https://downloadbuddy.myownsystems.org) - Rust + SwiftUI 製の Apple シリコンネイティブ高速ダウンローダー。16 並列 HTTP/3、リモート ZIP の部分抽出、期限切れリンクのワンクリック再開、HLS/DASH 録画、AI/GitHub スマートパック、VPN キルスイッチ付き BitTorrent に対応。 ![][NAT]
 * [Deluge](https://deluge-torrent.org/) - 軽量でフリーソフトウェアのクロスプラットフォームBitTorrentクライアント。 [![][OSS]](https://dev.deluge-torrent.org/wiki/Development) ![][FREE]
 * [FOLX](http://mac.eltima.com/download-manager.html) - 本物のMacスタイルのインターフェースを持つMac OS X用の無料ダウンロードマネージャー。 ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - 強力で使いやすく、完全に無料のダウンロードアクセラレータおよびマネージャー。 ![][FREE]
