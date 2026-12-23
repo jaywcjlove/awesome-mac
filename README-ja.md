@@ -1610,6 +1610,7 @@ Awesome Mac
 * [ShadowsocksX-NG](https://github.com/qiuyuzhou/ShadowsocksX-NG) - 次世代のShadowsocksX。 [![][OSS] ![][FREE]](https://github.com/qiuyuzhou/ShadowsocksX-NG)
 * [ShadowsocksX](http://shadowsocks.org/) - インターネットトラフィックを保護するために設計されたセキュアなsocks5プロキシ。 [![][OSS] ![][FREE]](https://github.com/shadowsocks/shadowsocks)
 * [Shimo](https://www.shimovpn.com/) - Mac用VPNクライアント。
+* [SingBar](https://github.com/Mereithhh/SingBar) - アプリごとの帯域使用量と接続ごとの経路を確認できる、メニューバー常駐型のネイティブ sing-box クライアント。 [![][OSS]](https://github.com/Mereithhh/SingBar) ![][FREE] ![][NAT]
 * [SpechtLite](https://github.com/zhuhaow/SpechtLite) - macOS用のルールベースプロキシアプリ。 [![][OSS]](https://github.com/shadowsocks) ![][FREE]
 * [Surge](https://nssurge.com/) - iOS 9用のWeb開発者ツールおよびプロキシユーティリティ。
 * [tailmux](https://github.com/GrowlyX/tailmux) - 複数のTailscale tailnetに同時に接続し、各接続をそのtailnetへ振り分けるメニューバーアプリ付きツール。 [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
