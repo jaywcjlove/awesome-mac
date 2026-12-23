@@ -2299,6 +2299,7 @@ Awesome Mac
 * [PowerLock](https://github.com/pandengyao/PowerLock) - 電源接続中は自動ロックせず、ふたを閉じても動作を続け、バッテリーに切り替わると通常のスリープに戻すツール。 [![][OSS]](https://github.com/pandengyao/PowerLock) ![][FREE] ![][NAT]
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - macOS SierraでNTFSへの読み書きアクセス。
 * [RamDock](https://github.com/simonsruggi/RamDock) - 負荷に応じて色が変わる軽量なメニューバー RAM・CPU モニター。プロセス一覧からリソースを食っているプロセスを終了・強制終了できる。 [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
+* [RedQuit](https://github.com/ayuslharora/RedQuit) - 赤い閉じるボタンで最後のウィンドウを閉じると、アプリも終了させるオープンソースのツール。 [![][OSS]](https://github.com/ayuslharora/RedQuit) ![][FREE] ![][NAT]
 * [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - macOS 27でApple Intelligenceをオフにし、ダウンロード済みのモデルを削除するオープンソースのコマンドラインツール。 [![][OSS]](https://github.com/omlahore/RemoveMacAI) ![][FREE] ![][NAT]
 * [stats](https://github.com/exelban/stats) - メニューバー用の無料Macシステムモニター。 [![][OSS]](https://github.com/exelban/stats)
 * [Sensei](https://sensei.app/) - 監視、クリーンアップ、診断を行うパフォーマンス管理ツール。

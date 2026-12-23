@@ -2096,6 +2096,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [NTFSTool](https://ntfstool.com) - NTFS gratuito e de código aberto com leitura e escrita para Mac, sem extensão de kernel. [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](https://www.titanium-software.fr/en/onyx.html) - Utilitário de manutenção do sistema para limpeza, verificação e configurações ocultas. ![][FREE]
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - Acesso de leitura e escrita ao NTFS no macOS Sierra.
+* [RedQuit](https://github.com/ayuslharora/RedQuit) - Ferramenta de código aberto que faz o botão vermelho encerrar o app quando a última janela é fechada. [![][OSS]](https://github.com/ayuslharora/RedQuit) ![][FREE] ![][NAT]
 * [stats](https://github.com/exelban/stats) - Monitor de sistema gratuito para a barra de menus. [![][OSS]](https://github.com/exelban/stats)
 * [Sensei](https://sensei.app/) - Kit de ferramentas de desempenho para monitoramento, limpeza e diagnóstico de hardware.
 * [SiliconScope](https://siliconscope.calidalab.ai) - Monitor de sistema para Apple Silicon sem necessidade de sudo (barra de menus + painel), com rastreamento de ANE, Media Engine e largura de banda de memória, além de detalhamento por núcleos E/P. São sinais em nível de chip que o Monitor de Atividade não mostra. [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
