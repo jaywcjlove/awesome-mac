@@ -683,6 +683,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DBeaver](https://dbeaver.io/) - Cliente SQL universal.
 * [DBine](https://dbine.com) - Gerenciador de banco de dados de código aberto para mais de 130 bancos SQL e NoSQL e serviços em nuvem, com notebooks, comparação de esquema e dados e um servidor MCP. [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
 * [DB Pro](https://dbpro.app) - Cliente de banco de dados para consultar e gerenciar bancos SQL.
+* [DbSchema](https://dbschema.com) - Ferramenta visual de design de banco de dados e cliente SQL para bancos SQL e NoSQL.
 * [ElectroCRUD](https://garrylachman.github.io/ElectroCRUD/) - Aplicativo moderno de CRUD para MySQL. [![][OSS] ![][FREE]](https://github.com/garrylachman/ElectroCRUD)
 * [FastoNoSQL](https://fastonosql.com/) - Cliente GUI multiplataforma para diversos bancos de dados chave-valor. [![][OSS]](https://github.com/fastogt/fastonosql) ![][FREE]
 * [FastoRedis](https://github.com/fastogt/fastoredis) - Ferramenta gráfica profissional e multiplataforma para gerenciar Redis. [![][OSS]](https://github.com/fastogt/fastoredis) ![][FREE]
