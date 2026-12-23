@@ -1413,6 +1413,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [NextCloud](https://nextcloud.com/) - Actively maintained fork of ownCloud, faster and completely open-source [![][OSS]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - Cloud storage.
 * [Seafile](https://www.seafile.com/) - Reliable and High Speed File Sync and Share.![][FREE]
+* [Smuggle](https://smuggle.dev) - End-to-end-encrypted folder sync for developers: no repos, no commits, and .env files sync encrypted. ![][OSS]
 
 ## Input Methods
 
