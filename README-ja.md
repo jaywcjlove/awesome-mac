@@ -1082,6 +1082,7 @@ Awesome Mac
 * [SwarmHub](https://swarmhub.org) - Claude Code、Codex、Gemini CLI (beta)、OpenCode を、自分の Mac や SSH サーバー上で常駐チャットボットとして動かせるオープンソースのネイティブアプリ。 [![][OSS]](https://github.com/conrader/swarmhub) ![][FREE] ![][NAT]
 * [Tally](https://tally-site.vercel.app) - Claude Code、Codex、Cursor、Grok、OpenCode の利用上限、リセット時刻、消費ペース、コストを表示し、AI コーディングを Wrapped 風に振り返れるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/PratikRai0101/tally) ![][FREE] ![][NAT]
 * [Tendbar](https://github.com/DabuSoft-pl/tendbar) - どの Claude Code セッションが完了したか、入力待ちか、失敗したかを表示し、該当するターミナルのタブへすぐ戻れて、各アカウントの利用上限も追跡するネイティブのメニューバーアプリ。 [![][OSS]](https://github.com/DabuSoft-pl/tendbar) ![][FREE] ![][NAT]
+* [Termexo](https://www.termexo.com/) - Claude Code と Codex を並べて実行し、互いにセッションを引き継げるオープンソースのターミナルアプリ。 [![][OSS]](https://github.com/gemron/Termexo) ![][FREE]
 * [ThinkWatch Lite](https://thinkwat.ch/lite/) - クライアント設定を変えずに接続先を切り替え、リクエストごとの費用を記録し、送信前に API キーを置き換える、Claude Code や Codex などの AI コーディングクライアント向けのローカルゲートウェイ。 [![][OSS]](https://github.com/ThinkWatchProject/ThinkWatch-Lite) ![][FREE]
 * [Tivano](https://tivano.app/) - Claude Code や Codex などのコーディングエージェント CLI を、リードとサブエージェントのチームとして動かすネイティブな macOS ワークスペース。 [![][OSS]](https://github.com/elijah7x/tivano) ![][FREE] ![][NAT]
 * [TokenMeter](https://priyans-hu.github.io/tokenmeter/) - Claude Codeの使用量、レート制限、コスト、アクティビティのヒートマップを追跡するツール。 [![][OSS]](https://github.com/Priyans-hu/tokenmeter) ![][FREE]
