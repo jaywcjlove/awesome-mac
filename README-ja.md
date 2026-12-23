@@ -1531,6 +1531,7 @@ Awesome Mac
 
 ## 教育
 
+* [8th Rank](https://8thrank.app) - レッスン、オフラインで解けるパズル、やさしい言葉で解説する分析、共有盤面でのライブ授業を備えた、生徒と先生のためのオープンソースのチェス練習アプリ。 [![][OSS]](https://github.com/Abhiraj-Tulsyan/eighth-rank) ![][FREE]
 * [Bento](https://takeitapart.app/) - ソフトウェアの仕組みを学べる。質問するとコードが実際に動くレッスンになり、GitHub リポジトリを貼るとアプリ全体を一枚の図とやさしい言葉で示す。 [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - ノッチに常駐する学習アシスタント。画面の内容を声で説明しながら、その上に書き込んで示す。 [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - ⌥A で PDF や画像を含む画面上の任意の単語を調べ、検索可能なローカル単語帳に保存。 ![][FREE]

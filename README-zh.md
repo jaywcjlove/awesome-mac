@@ -1491,6 +1491,7 @@ Awesome Mac
 
 ## 教育
 
+* [8th Rank](https://8thrank.app) - 面向学生和老师的开源国际象棋训练软件，提供课程、离线习题、用通俗语言讲解的对局分析，以及在共享棋盘上的实时课堂。 [![][OSS]](https://github.com/Abhiraj-Tulsyan/eighth-rank) ![][FREE]
 * [Bento](https://takeitapart.app/) - 学习软件是如何运作的：提问即可得到代码能直接运行的课程，或粘贴 GitHub 仓库，用一张图和通俗的语言看懂整个应用。 [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - 住在刘海里的学习助手，一边朗读讲解屏幕上的内容，一边在上面画图标注。 [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - 用 ⌥A 查询屏幕上的任意单词，支持 PDF 和图片，并保存到可搜索的本地词库。 ![][FREE]

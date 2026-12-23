@@ -1406,6 +1406,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Educação
 
+* [8th Rank](https://8thrank.app) - Treinador de xadrez de código aberto para alunos e professores, com lições, problemas offline, análise explicada em linguagem simples e aulas ao vivo em um tabuleiro compartilhado. [![][OSS]](https://github.com/Abhiraj-Tulsyan/eighth-rank) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - Assistente de estudos no notch que explica em voz alta o que está na tela enquanto desenha sobre ela. [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - Consulte qualquer palavra na tela com ⌥A, inclusive em PDFs e imagens, e salve-a em uma biblioteca local pesquisável. ![][FREE]
 * [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - Aplicativo macOS em SwiftUI sem dependências para aprender piano, com partituras vetoriais, visão cascata, teclado MIDI e detecção acústica de notas por microfone, além de catálogo gratuito do Mutopia. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
