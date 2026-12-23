@@ -538,6 +538,7 @@ Awesome Mac
 * [MJML](https://mjmlio.github.io/mjml-app/) - セマンティックな構文とリッチなコンポーネントでレスポンシブメールを作成。 [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
 * [NameQuick](https://namequick.app) - macOS用のAI搭載ファイルリネームツール。
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - Apache、サイトごとのPHPバージョン、データベース、ローカルHTTPSを備えたローカルWeb開発環境。 [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
+* [Nobi](https://tahap0l.github.io/nobi/) - AI コーディングエージェントの許可リクエストをメニューバーに表示し、承認前にコマンドの影響を説明して危険な引数を強調表示します。 [![][OSS]](https://github.com/tahap0l/nobi) ![][FREE]
 * [NovaCast](https://app.needai.top/app/novacast) - Tailscale、Netbird、ZeroTier経由で異なるネットワーク間でもXcodeのワイヤレスiPhone実機デバッグを維持できるメニューバーブリッジ。 ![][NAT]
 * [PaintCode](https://www.paintcodeapp.com/) - リアルタイムでObjective-CまたはSwiftコードを生成するベクタードローイングアプリ。
 * [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) - システムペーストボードを検査するツール。 [![][OSS]](https://github.com/sindresorhus/Pasteboard-Viewer) ![][FREE] [![][APP]](https://apps.apple.com/app/id1499215709?platform=mac)
