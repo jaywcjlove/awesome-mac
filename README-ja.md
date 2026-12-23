@@ -428,6 +428,7 @@ Awesome Mac
 
 ### IDE
 
+* [AGENTCode](https://agentcode.win) - ローカルモデル、自分の API キー、または ChatGPT プランで動く AI コーディングエージェントを、それぞれ独立した git ワークツリーで並行して実行できるオープンソース IDE。 [![][OSS]](https://github.com/kantorarthur/AGENTCode-IDE) ![][FREE]
 * [Alook](https://alook.ai/) - Claude Code や Codex などのコーディングエージェントと人が共有ルームで協働できる、オープンソースのローカルファーストなグループチャット。 [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Intellij IDEAベースのAndroid公式IDE。 [![][OSS]](http://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - 無限ズームキャンバス上のオープンソース IDE。エディタ、ターミナル、ブラウザ、AI エージェントのパネルを空間的に配置できます。 [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
