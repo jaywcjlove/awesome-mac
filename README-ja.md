@@ -1033,6 +1033,7 @@ Awesome Mac
 * [Claude God](https://claudegod.app) - Claudeの使用量、コスト、セッション統計を監視するツール。 [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
 * [Claude Usage](https://github.com/Bread-bang/claude-usage) - Claude Code向けのメニューバーアプリ。ステータスラインにペインごとのコンテキストを表示し、セッションと週次の使用量も常に確認可能。usage や context コマンドを実行する必要はありません。 [![][OSS]](https://github.com/Bread-bang/claude-usage) ![][FREE]
 * [Claude Usage Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) - リアルタイムのカウンターでClaude使用量を追跡するツール。 [![][OSS]](https://github.com/theDanButuc/Claude-Usage-Monitor) ![][FREE]
+* [ClaudeTouchBar](https://github.com/ayuslharora/ClaudeTouchBar) - Claude Code の作業状況とプランの利用上限を表示し、許可の確認にワンタップで答えられるオープンソースの Touch Bar アプリ。 [![][OSS]](https://github.com/ayuslharora/ClaudeTouchBar) ![][FREE] ![][NAT]
 * [Claudoscope](https://github.com/cordwainersmith/claudoscope) - Claude Codeセッションを閲覧・分析するツール。 [![][OSS]](https://github.com/cordwainersmith/claudoscope) ![][FREE]
 * [ClawdHome](https://clawdhome.app/) - 1つのコントロールパネルで複数のOpenClawゲートウェイインスタンスを分離して管理するツール。 [![][OSS]](https://github.com/ThinkInAIXYZ/clawdhome) ![][NAT]
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - Claude Code向けのメニューバー型ブロックピッカーおよびセッションブラウザ。 [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
