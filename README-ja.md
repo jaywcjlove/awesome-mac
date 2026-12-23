@@ -1124,6 +1124,7 @@ Awesome Mac
 * [Papilot](https://papilot.ai) - コンパイル済みの PDF に直接注釈を付け、Claude Code、Codex、Cursor などのコーディングエージェントを分離された Git ワークツリーで実行し、組版済みの前後差分でレビューしてマージできるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
 * [PinShell](https://pinshell.looplooptech.com/) - AI エージェントが MCP や CLI 経由でコンテンツを表示し、質問し、ページイベントを受け取れるオープンソースの常時最前面 HTML ウィンドウ。 [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
 * [Pi Bot](https://pibot.space) - OS サンドボックス内で Claude Code、Codex、Cursor、Ollama や自分の API キーを動かせるオープンソースのローカルファースト AI エージェントチームアプリ。変化検知のみの 0 トークン定期実行、MCP、モバイル承認に対応。 [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
+* [Plain](https://github.com/matism/plain) - Hugging Face の AI モデルを Mac 上で完全にローカル実行するシンプルなネイティブアプリ。チャットのほか、サンドボックス内のエージェントがフォルダで作業し、オンライン接続前に確認します。 ![][FREE] ![][NAT]
 * [Prevail](https://prevail.sh) - ローカルファーストのAIライフOS。生活ドメインごとに任意のモデルを実行し、データはMac上のプレーンMarkdownボールトに保存。署名・公証済み。 [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - Claude Code、Codex、Cursor、Copilot など70以上のAIコーディングサービスの残り使用量を、画面端にドッキングしたリングで表示するネイティブアプリ。 [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
 * [Quail](https://quail-ai.app) - Apple シリコン上で GGUF と MLX モデルを動かすローカルモデルサーバー。OpenAI・Anthropic 互換 API で Claude Code や Codex などのツールと接続。 [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
