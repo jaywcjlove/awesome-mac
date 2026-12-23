@@ -1233,6 +1233,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Gravação e Processamento de Áudio
 
 * [akou](https://geiserx.github.io/akou/) - Gravador de chamadas e reuniões de código aberto que transcreve no próprio dispositivo com rótulos de falantes e permite que o Claude Code ou o Codex façam perguntas sobre uma chamada via MCP. [![][OSS]](https://github.com/GeiserX/akou) ![][FREE]
+* [AudioSmith](https://actnow.dev/audiosmith) - Estúdio de voz para Apple silicon: texto para fala, clonagem e criação de vozes, audiolivros, dublagem de vídeos e transcrições com falantes, offline depois de baixar os modelos. [![][OSS]](https://github.com/hehehai/AudioSmith) ![][FREE]
 * [CamiTune](https://github.com/Shuail135/CamiTune) - Equalizador de áudio para todo o sistema no macOS (13+) com EQ paramétrico, controle de áudio por app, Auto EQ, suporte a plugins AU/VST3 e DSP avançado. [![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
 * [CapSoftware](https://github.com/CapSoftware/) - Uma alternativa de código aberto ao Loom. Ferramenta de gravação de tela bonita e fácil de compartilhar. [![][OSS]](https://github.com/CapSoftware/) ![][FREE]
 * [Carbon](https://carbon.alexandrejoly.me) - App na barra de menus que transcreve reuniões no próprio dispositivo e salva cada uma como arquivo Markdown, sem bot e sem nuvem. [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
