@@ -2003,6 +2003,7 @@ Awesome Mac
 * [Dusty](https://toprak.sh/dusty) - 开源菜单栏磁盘清理工具，只删除固定白名单内的内容，删除前列出每个路径，并且可以撤销清理。 [![][OSS]](https://github.com/yagcioglutoprak/dusty) ![][FREE]
 * [Ebb](https://github.com/ege-arhan/ebb) - 开源的磁盘清理与 AI 存储查看工具，支持 macOS、Windows 和 Linux：先给出可阅读的清理计划，删除项进入废纸篓并保留 90 天撤销记录，可让支持 MCP 的 AI 客户端协助，但绝不自行删除。 [![][OSS]](https://github.com/ege-arhan/ebb) ![][FREE]
 * [Fresher](https://getfresher.app/) - 面向开发者的开源磁盘清理工具，用通俗的语言解释每个类别并标注风险等级，删除项移入废纸篓，不发起任何网络请求。 [![][OSS]](https://github.com/AlexSergey/fresher) ![][FREE]
+* [Gigahog](https://gigahog.com/) - 原生 macOS 磁盘空间分析工具，可计算 APFS 克隆下删除目录实际释放的空间，追踪磁盘增长、预测磁盘何时会满，并附带面向终端和 AI 代理的免费命令行工具。 ![][NAT]
 * [Harbofly](https://harbofly.app/) - 菜单栏工具，自动扫描并释放开发构建产物和缓存（DerivedData、node_modules、SPM/Homebrew 缓存）占用的磁盘空间，零遥测。 [![][OSS]](https://github.com/carloshpdoc/Harbofly) ![][FREE]
 * [Headroom](https://headroom-app.org) - 快速的磁盘空间分析器，提供树状图和重复文件查找，并在删除前将缓存和开发者文件夹标记为“安全”、“谨慎”或“切勿删除”。 [![][OSS]](https://github.com/Ryware/Headroom) ![][FREE]
 * [Kipimo](https://www.piedol.top/kipimo/) - 开源的菜单栏系统监视器，附带清理缓存、连同残留文件卸载应用、查看磁盘占用和检查启动项等工具，所有删除的内容都会移到废纸篓。 [![][OSS]](https://github.com/piedol/kipimo) ![][FREE] ![][NAT]
