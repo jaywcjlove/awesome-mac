@@ -429,6 +429,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### IDEs
 
+* [AGY Switch](https://github.com/tomyiyi/agy-switch) - Native macOS Liquid Glass multi-account orchestrator for Antigravity with 100% local read-only quota estimation, physical isolation, and `/compact` cache guard. [![][OSS]](https://github.com/tomyiyi/agy-switch) ![][FREE]
 * [Alook](https://alook.ai/) - Open-source, local-first group chat where people and coding agents such as Claude Code and Codex work together in shared rooms. [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - The official IDE for Android, based on Intellij IDEA. [![][OSS]](https://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - Open-source IDE on an infinite zoomable canvas, with editor, terminal, browser, and AI agent panels arranged in a spatial workspace. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
