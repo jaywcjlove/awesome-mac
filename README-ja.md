@@ -866,6 +866,7 @@ Awesome Mac
 * [MindNode](https://mindnode.com/) - シンプルさと使いやすさを重視したマインドマッピングソフトウェア。
 * [MockFlow](https://www.mockflow.com) - Webデザインとユーザビリティテスト用のオンラインプロトタイピングスイート。
 * [Mockplus](http://www.mockplus.com) - より速く、よりスマートに、より簡単にプロトタイプを作成。
+* [Noda](https://github.com/woodti/noda) - Excalidraw 風の手描きスタイルと Draw.io 風のアーキテクチャスタイル、マインドマップ、テーブル、Mermaid 変換、AI コーディングエージェント向け CLI を備えたローカルファーストのネイティブ macOS 無限ホワイトボード。 [![][OSS]](https://github.com/woodti/noda) ![][FREE] ![][NAT]
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle) - Mac、iPhone、iPad向けのダイアグラムとグラフィックデザイン。
 * [Origami Studio](http://origami.design/) - Facebookのデザイナーが構築・使用するモダンなインターフェースデザインツール。
 * [pencil](http://pencil.evolus.vn/) - ダイアグラムとGUIプロトタイピングを作成する無料のオープンソースツール。 [![][OSS]](https://github.com/evolus/pencil) ![][FREE]

@@ -732,6 +732,7 @@ Awesome Mac
 * [Flinto](https://www.flinto.com/) - 상호작용 가능한 프로토타입 제작.
 * [Framer](http://framerjs.com/) - 상호작용 프로토타이핑 도구.
 * [MindNode](https://mindnode.com/) - 직관적인 마인드맵 소프트웨어.
+* [Noda](https://github.com/woodti/noda) - Excalidraw 손그림 스타일과 Draw.io 아키텍처 스타일, 마인드맵, 표, Mermaid 변환, AI 코딩 에이전트용 CLI를 지원하는 로컬 우선 네이티브 macOS 무한 화이트보드. [![][OSS]](https://github.com/woodti/noda) ![][FREE] ![][NAT]
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle) - 다이어그램 및 그래픽 디자인.
 * [Origami Studio](http://origami.design/) - 현대적인 인터페이스 디자인 도구 (Facebook 제작).
 * [Scapple](http://www.literatureandlatte.com/scapple.php) - 자유로운 레이아웃의 마인드맵 소프트웨어.
