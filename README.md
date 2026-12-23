@@ -2177,6 +2177,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - Pointer-driven launcher for screen-edge quick actions and app switching. ![][OSS] [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
 * [mFix](https://github.com/Zingzy/mFix) - Open-source window manager with keyboard and drag snapping, snap layouts, a Cmd+Tab window switcher with live previews, and Dock window previews. [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
 * [Moom](https://manytricks.com/moom/) - Window management tool for moving, resizing, and saving layouts.
+* [More Docks](https://moredocks.kitpear.com/?ref=awesome-mac) - Gives every display on your Mac its own Dock, with per-display window switching. ![][NAT]
 * [Nudge](https://nudge.run) - Window manager with keyboard shortcuts and drag-to-edge snapping. [![][OSS]](https://github.com/mikusnuz/nudge) ![][FREE]
 * [Omni](https://github.com/BarutSRB/OmniWM) - Notorized Niri and Hyprland inspired tiling window manager with animations. [![][OSS]](https://github.com/BarutSRB/OmniWM) ![][FREE]
 * [Open Contexts](https://opencontexts.app/) - Open-source window switcher with a persistent app bar and saved window groups. [![][OSS]](https://github.com/zshnb/open-contexts) ![][FREE]
