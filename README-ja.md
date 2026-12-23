@@ -2158,6 +2158,7 @@ Awesome Mac
 * [Pilot](https://www.pilotformac.com) - AI を備えたランチャー兼オープンソースのタイリングウィンドウマネージャー。キーボードの図のキーをクリックして Hyper キーの割り当てを設定でき、トップバー、Dock、カーソル、アプリのテーマをワンプレスで変更できる。 [![][OSS]](https://github.com/banozz0/pilot) ![][FREE] ![][NAT]
 * [Plonk](https://github.com/ostapondo/plonk) - スナップゾーン、ショートカット、アプリを再起動して各ウィンドウを元のディスプレイに戻すワークスペースを備えたメニューバー型ウィンドウマネージャー。MCP 経由で AI エージェントからも操作できます。 [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
 * [rcmd](https://lowtechguys.com/rcmd/) - <kbd>⌘ 右Command</kbd>キーでアプリケーション名に基づいてアプリを切り替え。 [![][APP]](https://apps.apple.com/us/app/rcmd-app-switcher/id1596283165?platform=mac)
+* [Rebar](https://fverswijver.github.io/rebar/) - Dockに代わるWindows 11風のタスクバー。ウィンドウのライブサムネイル、ウィンドウスイッチャー、スタートメニューを備え、ブラウザのプロファイルごとに個別のアイコンを表示。 [![][OSS]](https://github.com/fverswijver/rebar) ![][FREE] ![][NAT]
 * [Rectangle-app](https://github.com/rxhanson/Rectangle) - RectangleはSpectacleをベースにSwiftで書かれたウィンドウ管理アプリ。 [![][OSS] ![][FREE]](https://github.com/rxhanson/Rectangle)
 * [ShiftIt](https://github.com/fikovnik/ShiftIt) - OSXでウィンドウのサイズと位置を管理。 [![][OSS]](https://github.com/fikovnik/ShiftIt) ![][FREE]
 * [ShortcutCycle](https://shortcutcycle.vercel.app/) - コンテキストごとにまとめたアプリ群を1つのホットキーで切り替えるツール。 [![][OSS]](https://github.com/xcv58/ShortcutCycle) ![][FREE] [![][APP]](https://apps.apple.com/us/app/shortcutcycle/id6758281578?platform=mac)
