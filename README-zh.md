@@ -1878,6 +1878,7 @@ Awesome Mac
 * [LogoLight](https://logolight.app) - 从菜单栏关闭、调暗配备 PROLED XDR 显示屏的 MacBook Pro 背面的发光 Apple 标志，或为它添加呼吸等动画效果。[![][OSS]](https://github.com/Ark0N/LogoLight) ![][FREE] ![][NAT]
 * [MacQoL](https://github.com/ThiloICNS/MacQoL) - 开源菜单栏工具箱，可用于窗口吸附与布局、剪贴板历史、OCR，以及可实时更新的屏幕截图贴图。 [![][OSS]](https://github.com/ThiloICNS/MacQoL) ![][FREE] ![][NAT]
 * [MacTools](https://github.com/ggbond268/MacTools) - 原生开源的 macOS 菜单栏工具集，采用可扩展插件系统，提供显示控制、系统开关、清理、设备状态与日常实用功能。 [![][OSS]](https://github.com/ggbond268/MacTools) ![][FREE] ![][NAT]
+* [Lumen](https://github.com/ozeranskii/Lumen) - 开源 Matter 灯具控制器，通过 Thread 或 Wi-Fi 直接控制灯具，无需“家庭”App 或厂商云服务。 [![][OSS]](https://github.com/ozeranskii/Lumen) ![][FREE] ![][NAT]
 * [Lunavect](https://github.com/lovach/Lunavect) - Menu bar app and desktop widgets showing which Claude Code or Codex session is working, waiting for input, or done, with usage limits and activity. [![][OSS]](https://github.com/lovach/Lunavect) ![][FREE] ![][NAT]
 * [MemStats](https://memstats.chungxon.dev/) - 菜单栏内存监控工具，按用户账户拆分内存占用，将辅助进程归并到所属应用，并显示内存压力和交换空间。 [![][OSS]](https://github.com/sown-oss/MemStats) ![][FREE] ![][NAT]
 * [Menew](https://menew.web.app) - 一体化菜单栏应用：命令面板、剪贴板历史、窗口贴靠、截图、系统监控、会议纪要以及 Claude Code/Codex 用量限额，使用本机 AI。 [![][OSS]](https://github.com/Quost/menew) ![][FREE] ![][NAT]
