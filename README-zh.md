@@ -1328,6 +1328,7 @@ Awesome Mac
 * [TabType](https://github.com/nilava/TabType) - 免费开源的 AI 输入自动补全工具，基于本地大模型在输入时提供幽灵文本建议，完全本地运行。 [![][OSS]](https://github.com/nilava/TabType) ![][FREE]
 * [SwifDoo PDF](https://www.swifdoo.com/) - 最好的 PDF 编辑器/转换器，只需几个简单的步骤即可帮助您转换、编辑、压缩或密码保护 PDF 文件
 * [texifier](https://www.texifier.com/) - Mac 下非常棒的 LaTeX 编辑器。 支持自动编译预览，自动补全等。
+* [ThreadSheet](https://apps.mooyuu.tech/threadsheet/) - 100% 本地离线将 Slack 与 Discord 导出 ZIP/JSON 归档转换为带 Bates 页码的 PDF 证据册、CSV 索引与 SHA-256 校验日志。 [![][APP]](https://apps.apple.com/us/app/threadsheet-chat-archive-pdf/id6839037700)
 
 ## 软件打包工具
 
