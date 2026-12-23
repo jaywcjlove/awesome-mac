@@ -1854,6 +1854,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dropzone](https://aptonic.com) - Crie uma grade pop-up de ações personalizáveis. Programável em Ruby e Python.
 * [escrcpy](https://github.com/viarotel-org/escrcpy) -📱 Scrcpy com interface gráfica para exibir e controlar dispositivos Android, desenvolvido com Electron.[![][OSS]](https://github.com/viarotel-org/escrcpy) ![][FREE]
 * [Ferrocast](https://ferrocast.app) - Lançador de teclado rápido escrito em Rust, com histórico da área de transferência, snippets, gerenciamento de janelas e 275 conversões de arquivos locais. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
+* [Foca](https://foca.work/) - Timer Pomodoro para Mac com sons ambientes para foco e alongamentos guiados nas pausas. ![][FREE] [![][APP]](https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217?platform=mac)
 * [Focalboard](https://www.focalboard.com/) - Alternativa de código aberto e auto-hospedada ao Trello, Notion e Asana. [![][OSS]](https://github.com/mattermost/focalboard) ![][FREE]
 * [Focus Firewall](https://focusfirewall.com) - Um app minimalista de foco para bloquear redes sociais e outras distrações durante o trabalho. [![][APP]](https://apps.apple.com/app/apple-store/id6476942786?pt=124015613&ct=awesome-mac&mt=8&platform=mac)
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - Acesso rápido às teclas de função pela barra de menus. [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
