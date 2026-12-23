@@ -1059,7 +1059,7 @@ Awesome Mac
 * [Runtime](https://github.com/runtime-org/runtime) - AIタスクメイトでWebとオフィスツールをコントロール。
 * [Sesame](https://github.com/qiwei66/sesame) - Claude Code や Codex が納品したダッシュボード、レポート、サイト、PR、ファイルをローカルに収録し、数文字入力するか一言話すだけで開き直せるオープンソースアプリ。 [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 * [Seshka](https://seshka.dev) - 終了した Claude Code セッションが残した開発サーバー、ウォッチャー、ブラウザを見つけて終了させるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
-* [Sky](https://skyrunapp.com) - チャットの中でアプリ、ゲーム、サイトを作り、あなた自身の Mac で実際に作業する AI アシスタント。ターミナルでコマンドを実行し、ファイルを編集し、アプリを操作し、コードを書きます。元に戻せない操作の前には必ず確認します。無料プランあり、Web と iPhone にも対応。
+* [Sky](https://skyrunapp.com) - チャットでアプリ、ゲーム、サイトを作り、あなたのコンピュータでコマンドの実行、ファイルの編集、アプリの操作を行い、元に戻せない操作の前には確認する AI アシスタント。
 * [SnipToss](https://github.com/Moy339339/SnipToss) - 画像、動画、画面上のあらゆるものに注釈を付け、1枚の画像として、または Claude Code や Codex が読めるファイルとして AI に渡せるオープンソースアプリ。 [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
 * [SpecWithCode](https://specwithcode.com) - Claude Code、Codex、GitHub Copilot のスレッドを並べて実行できるオープンソース（MIT）のデスクトップアプリ。プロジェクトコーディネーターを備え、タスクごとに専用の git worktree を使います。 [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
 * [SpotAsk](https://github.com/shiquda/SpotAsk) - すばやい質問のためのネイティブ macOS メニューバー AI アシスタント。まず質問を記録し、自分で設定した AI サービスで回答を得るか、他の AI・アプリ・ターミナルコマンドに送れます。 [![][OSS] ![][FREE]](https://github.com/shiquda/SpotAsk)
