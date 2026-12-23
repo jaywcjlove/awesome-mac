@@ -1165,6 +1165,7 @@ Awesome Mac
 * [Agenda](https://agenda.com/) - 以日期为重点的笔记记录应用程序，用于规划和记录您的项目。 [![][APP]](https://apps.apple.com/cn/app/agenda-notes-meets-calendar/?platform=mac)
 * [Bear Writer](http://www.bear-writer.com/) - 漂亮，灵活的写作应用程序，用于制作笔记和散文。 [![][APP]](https://apps.apple.com/cn/app/bear-beautiful-writing-app/id1091189122?platform=mac)
 * [Boostnote](https://boostnote.io/) - 为程序员量身定做的笔记应用。 [![][OSS]](https://github.com/BoostIO/Boostnote)
+* [ContextFlow 笺流](https://pengheliu.github.io/ContextFlow/) - 开源免费、本地优先的浏览器深度阅读工作台与 macOS 桌面配套端，零侵入网页高亮批注、联动本机 AI Agent 对照笔记库，并持续增量同步至 Obsidian、思源笔记与本地 Markdown。 [![][OSS]](https://github.com/PengheLiu/ContextFlow) ![][FREE]
 
 ### Office
 

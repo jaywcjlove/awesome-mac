@@ -292,6 +292,7 @@ Awesome Mac
 * [AppFlowy](https://www.appflowy.io/) - Notionのオープンソース代替。 [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](http://www.bear-writer.com/) - ノートと散文を作成するための美しく柔軟なライティングアプリ。 [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
 * [Boostnote](https://boostnote.io/) - プログラマー向けのメモアプリ。 [![][OSS]](https://github.com/BoostIO/Boostnote)
+* [ContextFlow](https://pengheliu.github.io/ContextFlow/en/) - ローカル優先・オープンソースの Chrome ウェブハイライター＆macOS 読書ワークベンチ。ローカル AI エージェント連携と Obsidian / SiYuan / Markdown への継続同期に対応。 [![][OSS]](https://github.com/PengheLiu/ContextFlow) ![][FREE]
 * [Craft](https://www.craft.do/) - 美しいノートテイキングとライティング。 [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
 * [Devot](https://devot.online) - エンドツーエンド暗号化同期と外部エディタ向けの双方向 Markdown フォルダを備えた、ローカルファーストの Markdown ノートアプリ。
 * [Dnote](https://www.getdnote.com/) - マルチデバイス同期とWebインターフェースを備えたシンプルなコマンドラインノートブック。 [![][OSS]](https://github.com/dnote/dnote) ![][FREE]

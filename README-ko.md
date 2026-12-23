@@ -265,6 +265,7 @@ Awesome Mac
 * [AppFlowy](https://www.appflowy.io/) - Notion의 오픈 소스 대안. [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](http://www.bear-writer.com/) - 노트와 산문을 작성하기 위한 아름답고 유연한 쓰기 앱. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?platform=mac)
 * [Boostnote](https://boostnote.io/) - 프로그래머를 위해 제작된 노트 앱. [![][OSS]](https://github.com/BoostIO/Boostnote)
+* [ContextFlow](https://pengheliu.github.io/ContextFlow/en/) - 오픈소스 로컬 우선 Chrome 웹 하이라이터 및 macOS 독서 워크벤치. 로컬 AI 에이전트 연동과 Obsidian·SiYuan·Markdown 연속 동기화를 지원합니다. [![][OSS]](https://github.com/PengheLiu/ContextFlow) ![][FREE]
 * [Craft](https://www.craft.do/) - 노트 작성과 쓰기를 아름답게. [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
 * [Devot](https://devot.online) - 종단 간 암호화 동기화와 외부 편집기용 양방향 Markdown 폴더를 지원하는 로컬 우선 Markdown 노트 앱.
 * [Dnote](https://www.getdnote.com/) - 멀티 디바이스 동기화를 지원하는 간단한 명령줄 노트북. [![][OSS]](https://github.com/dnote/dnote) ![][FREE]

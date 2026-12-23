@@ -287,6 +287,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [AppFlowy](https://www.appflowy.io/) - Alternativa de código aberto ao Notion. [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](https://www.bear-writer.com/) - App de escrita bonito e flexível para criar notas e textos. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
 * [Boostnote](https://boostnote.io/) - App de anotações feito para programadores. [![][OSS]](https://github.com/BoostIO/Boostnote)
+* [ContextFlow](https://pengheliu.github.io/ContextFlow/en/) - Marcador web para Chrome e bancada de leitura local-first open-source para macOS, com agentes de IA locais e sincronização contínua para Obsidian, SiYuan Notes e Markdown. [![][OSS]](https://github.com/PengheLiu/ContextFlow) ![][FREE]
 * [Craft](https://www.craft.do/) - Anotações e escrita com muito design. [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
 * [Dnote](https://www.getdnote.com/) - Um bloco de notas simples de linha de comando, com sincronização entre dispositivos e interface web. [![][OSS]](https://github.com/dnote/dnote) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - Envie e-mails para você mesmo e muito mais com um toque, nativo para macOS, iOS e WatchOS. [![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
