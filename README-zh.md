@@ -1739,6 +1739,7 @@ Awesome Mac
 * [Wox](https://wox-launcher.github.io/Wox/) - 开源跨平台启动器，支持快速本地搜索和插件扩展。 [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 用于测量、检查和测试屏幕布局的工具集。
 * [Z](https://github.com/rupa/z) - 通过输入部分路径快速跳转常用目录。
+* [ZipGaga](https://www.catgaga.com/zh-CN/zipgaga/zipgaga.html) - Finder 右键菜单的压缩包与文件工具集：浏览、解压并创建压缩包，涵盖包括 RAR、7z 和虚拟机磁盘镜像在内的 50 种格式，支持 AES-256 加密，还包含新建文件、剪切粘贴、在终端打开等日常文件工具，菜单可完全自定义。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/cn/app/apple-store/id6777594168?pt=128992310&ct=awesome-mac&mt=12)
 * [超级右键](https://www.better365.cn/apps.html) - 一款finder右键菜单扩展，包括了大量便捷工具比如新建文件，直接打开终端等 [![][APP]](https://apps.apple.com/cn/app/%E8%B6%85%E7%BA%A7%E5%8F%B3%E9%94%AE-irightmouse/id1497428978?platform=mac)
 
 ### 剪贴板工具
