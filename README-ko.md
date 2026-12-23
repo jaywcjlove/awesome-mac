@@ -863,6 +863,7 @@ Awesome Mac
 * [Claude God](https://claudegod.app) - Claude 사용량, 비용, 세션 통계를 모니터링하는 도구. [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
 * [Claude Usage](https://github.com/Bread-bang/claude-usage) - Claude Code용 메뉴 막대 앱. 상태 줄에 페인별 컨텍스트를 표시하고, 세션·주간 사용량도 항상 확인 가능. usage·context 명령을 실행할 필요 없음. [![][OSS]](https://github.com/Bread-bang/claude-usage) ![][FREE]
 * [Claude Usage Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) - 실시간 카운터로 Claude 사용량을 추적하는 도구. [![][OSS]](https://github.com/theDanButuc/Claude-Usage-Monitor) ![][FREE]
+* [ClaudeTouchBar](https://github.com/ayuslharora/ClaudeTouchBar) - Claude Code의 실시간 상태와 요금제 사용 한도를 보여 주고, 권한 요청에 한 번의 탭으로 응답할 수 있는 오픈 소스 Touch Bar 앱. [![][OSS]](https://github.com/ayuslharora/ClaudeTouchBar) ![][FREE] ![][NAT]
 * [Claudoscope](https://github.com/cordwainersmith/claudoscope) - Claude Code 세션을 탐색하고 분석하는 도구. [![][OSS]](https://github.com/cordwainersmith/claudoscope) ![][FREE]
 * [ClawdHome](https://clawdhome.app/) - 하나의 제어판에서 여러 OpenClaw 게이트웨이 인스턴스를 격리해 관리하는 도구. [![][OSS]](https://github.com/ThinkInAIXYZ/clawdhome) ![][NAT]
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - Claude Code용 메뉴 막대 블록 피커 및 세션 브라우저. [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
