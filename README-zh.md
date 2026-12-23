@@ -1630,7 +1630,7 @@ Awesome Mac
 * [Fidget](https://omesser.github.io/fidget/) - 一款桌面宠物，你可以戳它、扔它，或者附身并像平台跳跃游戏一样在桌面上操控它，还可以通过你已经在用的 AI 代理，用角色的口吻和你聊天。 [![][OSS]](https://github.com/omesser/fidget) ![][FREE]
 * [Final2x](https://github.com/Tohrusky/Final2x) - 这是一个强大的工具，允许使用多种模型对图像进行任意大小的超分辨率处理，旨在提高图像的分辨率和质量，使其更加清晰和详细。[![][OSS]](https://github.com/Tohrusky/Final2x) ![][FREE]
 * [f.lux](https://justgetflux.com/) - 自动调整您的电脑屏幕，以匹配亮度。![][FREE]
-* [Floe](https://github.com/jollaman999/floe) - 为 1000 Hz 鼠标打造的低延迟软件 KVM，在 Mac、Windows 和 Linux 电脑之间共享一套键盘和鼠标，并支持剪贴板同步和跨屏幕边缘拖放文件。 [![][OSS]](https://github.com/jollaman999/floe) ![][FREE]
+* [Floe](https://github.com/jollaman999/floe) - 为高回报率鼠标打造的低延迟软件 KVM，在 Mac、Windows 和 Linux 电脑之间共享一套键盘和鼠标，并支持剪贴板同步和跨屏幕边缘拖放文件。 [![][OSS]](https://github.com/jollaman999/floe) ![][FREE]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - 通过菜单栏或快捷键快速切换灰度显示。 [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - 在菜单栏快速调用功能键。 [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - 按项目整理应用、链接和文件的工作台。 [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
