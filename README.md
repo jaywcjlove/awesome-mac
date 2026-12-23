@@ -1377,6 +1377,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [aria2](https://aria2.github.io/) - Lightweight multi-protocol & multi-source command-line download utility. [![][OSS]](https://github.com/aria2) ![][FREE]
 * [Arroxy](https://arroxy.com/) - Open-source yt-dlp GUI for downloading video, audio, playlists and subtitles from YouTube and other supported sites. [![][OSS]](https://github.com/antonio-orionus/Arroxy) ![][FREE]
+* [BoltTorrent](https://github.com/Piwqust/BoltTorrent) - Open-source BitTorrent client written in Rust, with search, RSS download rules, and a Web API compatible with qBittorrent. [![][OSS]](https://github.com/Piwqust/BoltTorrent) ![][FREE]
 * [Convoy](https://thedynamicpunk.github.io) - Open-source download manager with segmented downloads, browser integration, and HLS and DASH stream support. [![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - Video downloader for macOS with support for YouTube and other 1200 sites.
 * [Deluge](https://deluge-torrent.org/) - Deluge is a lightweight, Free Software, cross-platform BitTorrent client. [![][OSS]](https://dev.deluge-torrent.org/wiki/Development) ![][FREE]
