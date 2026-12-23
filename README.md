@@ -2234,6 +2234,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [FinderFix](https://synappser.github.io/apps/finderfix/) - Finally, a lasting solution for Finder windows size and position. ![][FREE].
 * [FinderRight](https://github.com/funny-dog/FinderRight) - Open-source Finder extension that adds new file, open in terminal, copy path, and cut & paste to the right-click menu. [![][OSS]](https://github.com/funny-dog/FinderRight) ![][FREE]
 * [Findly](https://findly.rocavence.com) - Finder-style file drawer that slides in from any screen edge with a hotkey and slides away when you switch apps. [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]
+* [Folderify](https://apps.apple.com/us/app/id6810742927?platform=mac) - Customize Finder folder and drive icons. [![][APP]](https://apps.apple.com/us/app/id6810742927?platform=mac)
 * [SaneClick](https://saneclick.com) - Finder extension that adds right-click actions for file tasks, conversion, and developer tools. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [FlowVision](https://github.com/netdcy/FlowVision) - RWaterfall-style Image Viewer for macOS. [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lighter](https://github.com/416rehman/Lighter) - Open-source native Rust desktop app, Finder Services action, CLI, and local web UI to compress and convert 136 file formats offline. [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
