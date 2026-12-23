@@ -157,6 +157,7 @@
 * [say-it](https://pronounce.renlab.ai) - 개발자 용어의 올바른 발음을 소리 내어 읽어 주는 커뮤니티 발음 사전. 출처가 있는 1650개 이상의 항목(kubectl, nginx, GIF, JSON)을 수록하고 macOS say 명령을 활용. [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - 강력한 앱 브라우징 및 파일 보기 기능을 갖춘 iOS 시뮬레이터 관리용 터미널 UI. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 남은 사용량을 확인하고 재로그인 없이 Claude Code, Codex, Cursor, Kimi Code, OpenCode 계정을 전환. [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
+* [undo](https://github.com/itsundoable/undo-cli) - 코드, 데이터베이스, env 파일의 세이브포인트를 만들어 AI 코딩 에이전트가 바꾼 내용을 명령 하나로 되돌릴 수 있습니다. [![][OSS]](https://github.com/itsundoable/undo-cli) ![][FREE]
 
 ## 기타
 
