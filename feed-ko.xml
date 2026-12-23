@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:35:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:11:10 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DockDart</title>
+      <link>https://www.dockdart.com</link>
+      <guid isPermaLink="false">0ac8829b040804189dc4abc09c171656effd92b2:DockDart</guid>
+      <pubDate>Wed, 23 Dec 2026 14:11:10 GMT</pubDate>
+      <category>유틸리티 / 창 관리</category>
+      <description>Category: 유틸리티 / 창 관리
+App: DockDart
+Description: 앱, 브라우저 탭, AI 채팅, Notion 노트, 창 미리보기 및 일상적인 Mac 유틸리티에 원클릭으로 접근하는 네이티브 Dock 사이드바.
+Website: https://www.dockdart.com
+Commit: Add DockDart to Window Management (#5539)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 창 관리<br/>App: DockDart<br/>Description: 앱, 브라우저 탭, AI 채팅, Notion 노트, 창 미리보기 및 일상적인 Mac 유틸리티에 원클릭으로 접근하는 네이티브 Dock 사이드바.<br/>Website: https://www.dockdart.com<br/>Commit: Add DockDart to Window Management (#5539)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2]]></content:encoded>
+    </item>
     <item>
       <title>SpaceO</title>
       <link>https://www.parthjadhav.com/products/spaceo</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/marekkijo/7zip-mac
 Commit: Add 7-Zip for Mac (#5976)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: 7-Zip for Mac<br/>Description: 압축을 풀기 전에 아카이브 내용을 볼 수 있는 7-Zip 파일 관리자의 네이티브 포팅. Finder 메뉴와 체크섬 지원.<br/>Open Source: https://github.com/marekkijo/7zip-mac<br/>Commit: Add 7-Zip for Mac (#5976)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenBot</title>
-      <link>https://open.bot</link>
-      <guid isPermaLink="false">19f7ec10a56227a527bc54a75f966681537aa1c8:OpenBot</guid>
-      <pubDate>Thu, 17 Dec 2026 14:12:36 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: OpenBot
-Description: AI 동료를 위한 데스크톱 작업 공간으로, 동료마다 자체 컴퓨터와 브라우저를 갖고 원하는 모델, MCP 도구, 에이전트를 사용.
-Website: https://open.bot
-Open Source: https://github.com/CopilotKit/OpenBot
-Commit: Add OpenBot by CopilotKit (#5967)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: OpenBot<br/>Description: AI 동료를 위한 데스크톱 작업 공간으로, 동료마다 자체 컴퓨터와 브라우저를 갖고 원하는 모델, MCP 도구, 에이전트를 사용.<br/>Website: https://open.bot<br/>Open Source: https://github.com/CopilotKit/OpenBot<br/>Commit: Add OpenBot by CopilotKit (#5967)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8]]></content:encoded>
     </item>
   </channel>
 </rss>
