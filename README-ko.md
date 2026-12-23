@@ -955,6 +955,7 @@ Awesome Mac
 * [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) - Claude와 Codex의 사용 한도와 초기화 시간을 보여 주고, Fn으로 상태 및 앱 독 레이어로 전환할 수 있는 오픈 소스 Touch Bar 앱. [![][OSS]](https://github.com/Genesius001/touchbar-layers) ![][FREE] ![][NAT]
 * [Tura](https://turaai.net/) - Tura는 모호한 역량 주장, 근거 없는 토큰 절약 확장 프로그램, 저장소를 이해하기 전에 변경하는 에이전트에 지친 개발자를 위한 로컬 오픈 소스 코딩 에이전트입니다. [![][OSS]](https://github.com/Tura-AI/tura) ![][FREE]
 * [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - 저사양 8 GB M 시리즈 Mac에서도 Google의 Gemma AI(26B-A4B MoE)를 사용자 기기에서 프라이버시를 보호하며 실행하는 ChatGPT 스타일의 네이티브 Mac 앱. [![][OSS]](https://github.com/drumih/turbo-fieldfare) ![][FREE] ![][NAT]
+* [UCU](https://github.com/betoxf/universal-computer-use) - 포인터나 창 포커스를 빼앗지 않고 에이전트가 Mac 앱을 백그라운드에서 사용하게 해 주는 MCP 서버. [![][OSS]](https://github.com/betoxf/universal-computer-use) ![][FREE]
 * [Usage4Claude](https://github.com/f-is-h/Usage4Claude) - Claude의 다양한 사용량 한도를 실시간으로 모니터링하는 도구. [![][OSS]](https://github.com/f-is-h/Usage4Claude) ![][FREE]
 * [Usagebar](https://bullfighterstudio.com/usagebar) - Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen, DeepSeek의 사용량 한도와 초기화 시간을 메뉴 바에 표시하는 도구. [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [UsageSwitch](https://github.com/deximple/usageswitch) - 리셋 전에 한도가 바닥날 수 있는 Claude나 Codex 계정을 알려 주고, 다음에 쓸 계정을 추천하는 메뉴 바 앱. [![][OSS]](https://github.com/deximple/usageswitch) ![][FREE] ![][NAT]
