@@ -1212,6 +1212,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Stringed 2](https://apps.apple.com/us/app/stringed-2/id698710517) - Software para prática musical criado para ajudar a aprender a tocar suas músicas favoritas.
 * [Subele](https://github.com/carlostapiacl/subele) - App na barra de menus que aumenta o volume do sistema acima de 100% sem driver, usando a API de process tap do macOS 14.2 e um limitador que evita clipping. [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
 * [Synfig Studio](https://synfig.org) - Synfig Studio é um software de animação 2D gratuito e de código aberto. [![][OSS]](https://github.com/synfig/synfig) ![][FREE]
+* [Tasto](https://tasto.dev) - App nativo na barra de menus que transforma o teclado do Mac em um controle remoto Bluetooth HID de mídia para reproduzir/pausar, trocar faixas e ajustar o volume em iPhone, iPad e Android sem instalar app no celular. [![][OSS]](https://github.com/siyo-ch/tasto) ![][NAT]
 * [TetherCam](https://tethercam.app/) - Use um iPhone como câmera USB no Mac, apenas para vídeo, ou use o plugin do OBS para vídeo e o áudio do microfone do celular. [![][OSS]](https://github.com/Kanevry/tethercam) ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - Gerenciador de biblioteca musical com conversão de áudio e edição de tags. [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
 * [Tiny Player](https://www.catnapgames.com/tiny-player-for-mac/) - Como o nome sugere, um player minúsculo. ![][FREE]

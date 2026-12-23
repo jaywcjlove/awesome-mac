@@ -1121,6 +1121,7 @@ Awesome Mac
 * [Stenografista](https://github.com/pantafive/stenografista) - 모든 앱의 통화를 녹음해 기기에서 전사하고 화자를 구분해 요약하며, 전체 텍스트 검색과 AI 에이전트용 로컬 MCP 서버를 제공하는 통화 녹음기. [![][OSS]](https://github.com/pantafive/stenografista) ![][FREE]
 * [Subele](https://github.com/carlostapiacl/subele) - 드라이버 없이 시스템 볼륨을 100% 이상으로 올리는 메뉴 막대 앱. macOS 14.2의 process tap API를 사용하고 리미터로 클리핑을 막습니다. [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
 * [SystemEQ for Mac](https://denzam.github.io/SystemEQ-for-Mac/) - AutoEQ 프리셋, 청력 보정, 실시간 시각화를 지원하는 무료 오픈 소스 시스템 전역 파라메트릭 EQ. [![][OSS]](https://github.com/denzam/SystemEQ-for-Mac) ![][FREE]
+* [Tasto](https://tasto.dev) - 별도 앱 없이 Mac 키보드를 블루투스 HID 미디어 리모컨으로 사용해 주변 iPhone, iPad, Android 기기의 재생·일시정지, 트랙 이동, 볼륨을 제어하는 네이티브 메뉴 막대 앱. [![][OSS]](https://github.com/siyo-ch/tasto) ![][NAT]
 * [TetherCam](https://tethercam.app/) - iPhone을 USB로 연결해 Mac의 영상 전용 카메라로 사용하거나 OBS 플러그인으로 영상과 iPhone 마이크 소리를 받을 수 있는 도구. [![][OSS]](https://github.com/Kanevry/tethercam) ![][FREE]
 * [Timbre](https://nazaroff.studio/timbre) - Mac에서 재생되는 모든 소리를 내장 스피커, 헤드폰, 외장 스피커별로 따로 조정하는 메뉴 막대 앱. [![][OSS]](https://github.com/aonetimeusername/timbre) ![][FREE] ![][NAT]
 * [Tingo](https://github.com/tancheng33/tingo) - 모든 통화를 녹음해 기기에서 전사하고 화자를 구분하며, 원하는 LLM으로 각 항목이 원래 음성으로 연결되는 회의록을 작성하는 오픈 소스 회의 노트 앱. [![][OSS]](https://github.com/tancheng33/tingo) ![][FREE]
