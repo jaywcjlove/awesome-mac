@@ -1491,6 +1491,7 @@ Awesome Mac
 * [Menew](https://menew.web.app) - 명령 팔레트, 클립보드 기록, 창 정렬, 스크린샷, 시스템 모니터, 회의록, Claude Code/Codex 사용 한도를 한데 모은 온디바이스 AI 올인원 메뉴 바 앱. [![][OSS]](https://github.com/Quost/menew) ![][FREE] ![][NAT]
 * [MenubarCC](https://github.com/ksterx/MenubarCC) - 메뉴 바의 게 캐릭터로 Claude Code 세션 상태를 한눈에 보여주며, 작업 중에는 걷고 입력을 기다릴 때는 뛰어오르는 도구. [![][OSS]](https://github.com/ksterx/MenubarCC) ![][FREE]
 * [MenuBarHome](https://github.com/jryang2026-code/MenuBarHome) - 메뉴 바에서 샤오미 미홈과 Home Assistant 기기를 제어하며 키보드 검색과 음성 명령을 지원합니다(구 MenuBarMijia). [![][OSS]](https://github.com/jryang2026-code/MenuBarHome) ![][FREE] ![][NAT]
+* [MenuUtils](https://menuutils.dogukaan.dev/) - 시스템 모니터링, 클립보드 기록, 전사, 정리 기능을 모은 모듈식 메뉴 막대 도구입니다. ![][FREE]
 * [Mixio](https://github.com/RadixIV/Mixio) - 앱별·탭별 볼륨 조절과 10밴드 EQ를 지원하는 네이티브 스타일 메뉴바 앱. [![][OSS]](https://github.com/RadixIV/Mixio) ![][FREE]
 * [Mole Widget](https://github.com/bsnkhua/mole-widget) - CPU, 메모리, 디스크, 네트워크, 배터리, 프로세스 정보를 실시간으로 보여주는 메뉴 바 관리형 경량 시스템 모니터 위젯. [![][OSS]](https://github.com/bsnkhua/mole-widget) ![][FREE]
 * [FreeAudio](https://github.com/hakanotal/FreeAudio) - 앱별 음량 및 음소거, 출력 장치 전환, HDMI/DisplayPort 모니터 음량 제어를 지원하는 도구. [![][OSS]](https://github.com/hakanotal/FreeAudio) ![][FREE]
