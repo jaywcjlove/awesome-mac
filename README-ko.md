@@ -413,6 +413,7 @@ Awesome Mac
 * [Coincide](https://coincide.dev) - 코딩 에이전트(Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity)를 위한 오픈소스 네이티브 작업 공간. 하나의 스레드에서 도중에 에이전트를 바꿀 수 있다. [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
 * [CresoEdit](https://github.com/cresohq/cresoedit) - Rust로 만든 GPU 렌더링 기반 네이티브 코드 편집기로, Git, 터미널, 코딩 에이전트 채팅을 내장합니다. [![][OSS]](https://github.com/cresohq/cresoedit) ![][FREE] ![][NAT]
 * [Cursor](https://www.cursor.com/) - 자동 완성, 채팅, 에이전트 기능을 갖춘 AI 코드 편집기. ![][FREE]
+* [Dockazor](https://www.dockazor.com/) - Mac에서 코딩 에이전트 몇 개를 한꺼번에 돌린다. 작업마다 git worktree가 있고, 같은 줄을 고친 둘은 머지 전에 보인다.
 * [Eclipse](http://www.eclipse.org/) - 인기 있는 오픈 소스 IDE, 주로 Java로 작성됨. [![][OSS]](http://git.eclipse.org/c/) ![][FREE]
 * [Emacs](http://www.gnu.org/software/emacs/) - 확장 가능하고 사용자 정의 가능한 텍스트 편집기. ![][OSS] ![][FREE]
 * [Espresso](http://espressoapp.com/) - 웹 개발용 IDE.
