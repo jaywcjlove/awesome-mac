@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:27:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:18:47 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AgentLens</title>
+      <link>https://github.com/amlun/agentlens</link>
+      <guid isPermaLink="false">726631844bef781a0dd75d7d3df1916dfcf72a78:AgentLens</guid>
+      <pubDate>Wed, 23 Dec 2026 06:18:47 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: AgentLens
+Description: Visualizador local de código aberto para sessões do Codex, Claude Code e Cursor, que navega pelas sessões por projeto, pesquisa mensagens, comandos e caminhos de arquivos e mostra o uso de tokens e o custo estimado.
+Open Source: https://github.com/amlun/agentlens
+Commit: Add AgentLens to AI Tools (#6137)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: AgentLens<br/>Description: Visualizador local de código aberto para sessões do Codex, Claude Code e Cursor, que navega pelas sessões por projeto, pesquisa mensagens, comandos e caminhos de arquivos e mostra o uso de tokens e o custo estimado.<br/>Open Source: https://github.com/amlun/agentlens<br/>Commit: Add AgentLens to AI Tools (#6137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78]]></content:encoded>
+    </item>
     <item>
       <title>Sweep</title>
       <link>https://github.com/amlun/sweep</link>
@@ -718,21 +732,6 @@ Open Source: https://github.com/Davin-X/project-purge
 Commit: Add Project Purge to Developer Utilities (#5842)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/329a928c22783021137e8e4bb4da2cb90aa82ec8</description>
       <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: Project Purge<br/>Description: Aplicativo e CLI de código aberto que encontra pastas de build, caches de pacotes e dados do Xcode e move os itens selecionados para o Lixo.<br/>Open Source: https://github.com/Davin-X/project-purge<br/>Commit: Add Project Purge to Developer Utilities (#5842)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/329a928c22783021137e8e4bb4da2cb90aa82ec8]]></content:encoded>
-    </item>
-    <item>
-      <title>HuiYi</title>
-      <link>https://huiyi.cturing.cn/?lang=en</link>
-      <guid isPermaLink="false">01ca3ad39f2a320e604dc3f0f9b4275933692087:HuiYi</guid>
-      <pubDate>Mon, 14 Dec 2026 06:20:08 GMT</pubDate>
-      <category>Voz para Texto</category>
-      <description>Category: Voz para Texto
-App: HuiYi
-Description: Assistente de reuniões com IA local e código aberto, com captura Core Audio sem driver virtual, transcrição offline em 99 idiomas, legendas bilíngues ao vivo, diarização de falantes, resumos de IA e interpretação simultânea.
-Website: https://huiyi.cturing.cn/?lang=en
-Open Source: https://github.com/LingyiChen-AI/huiyi
-Commit: Add HuiYi to Voice-to-Text (#5836)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087</description>
-      <content:encoded><![CDATA[Category: Voz para Texto<br/>App: HuiYi<br/>Description: Assistente de reuniões com IA local e código aberto, com captura Core Audio sem driver virtual, transcrição offline em 99 idiomas, legendas bilíngues ao vivo, diarização de falantes, resumos de IA e interpretação simultânea.<br/>Website: https://huiyi.cturing.cn/?lang=en<br/>Open Source: https://github.com/LingyiChen-AI/huiyi<br/>Commit: Add HuiYi to Voice-to-Text (#5836)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/01ca3ad39f2a320e604dc3f0f9b4275933692087]]></content:encoded>
     </item>
   </channel>
 </rss>
