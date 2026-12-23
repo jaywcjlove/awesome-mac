@@ -1769,6 +1769,7 @@ Awesome Mac
 * [LuxShot](https://github.com/lukebuild/LuxShot) - ネイティブでプライバシーファーストのメニューバーOCRツール。 [![][OSS]](https://github.com/lukebuild/LuxShot) ![][FREE]
 * [MacQoL](https://github.com/ThiloICNS/MacQoL) - ウィンドウのスナップとレイアウト、クリップボード履歴、OCR、ライブ更新できるスクリーンショットのピン留めをまとめたオープンソースのメニューバーツールキット。 [![][OSS]](https://github.com/ThiloICNS/MacQoL) ![][FREE] ![][NAT]
 * [MacTools](https://github.com/ggbond268/MacTools) - ディスプレイ制御、システム切り替え、クリーンアップ、デバイス状態、日常ユーティリティを提供する、拡張可能なプラグインシステムを備えたオープンソースのメニューバーツールキット。 [![][OSS]](https://github.com/ggbond268/MacTools) ![][FREE] ![][NAT]
+* [MakMiau](https://makmiau.com/en/) - メニューバーに住む黒猫。カーソルに飛びつき、タイピング中は昼寝し、Instagram や TikTok を長く見すぎるとタブを閉じてくれる。 ![][FREE] ![][NAT]
 * [MeetingBar](https://meetingbar.onrender.com) - カレンダーの会議用メニューバーアプリ [![][OSS] ![][FREE]](https://github.com/leits/MeetingBar)
 * [MemStats](https://memstats.chungxon.dev/) - ユーザーアカウントごとのメモリ使用量を表示し、ヘルパープロセスをアプリ単位にまとめ、メモリプレッシャーとスワップも確認できるメニューバーのメモリモニター。 [![][OSS]](https://github.com/sown-oss/MemStats) ![][FREE] ![][NAT]
 * [Menew](https://menew.web.app) - コマンドパレット、クリップボード履歴、ウインドウ整列、スクリーンショット、システムモニター、議事録、Claude Code/Codex の使用量上限をまとめた、オンデバイス AI 搭載のオールインワン メニューバーアプリ。 [![][OSS]](https://github.com/Quost/menew) ![][FREE] ![][NAT]
