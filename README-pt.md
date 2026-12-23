@@ -2021,6 +2021,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Path Finder](https://www.cocoatech.com/) - App de gerenciamento de arquivos.
 * [QSpace](https://qspace.awehunt.com) - Um gerenciador de arquivos com múltiplas visualizações, limpo e eficiente. [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - Adiciona novas funções ao menu de contexto do Finder do macOS.  [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
+* [Renamable](https://renamable.app) - Converte arquivos ao renomeá-los no Finder: troque .heic por .jpg ou .pdf por .docx e o arquivo é convertido no seu Mac, com opção de desfazer. ![][NAT]
 * [Strata Files](https://stratafiles.app) - Gerenciador de arquivos de código aberto e alternativa ao Finder, com busca instantânea, tamanho de pastas em tempo real, mapa de uso do disco e painel duplo. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - Extensão do Finder para abrir arquivos ou pastas selecionados com atalhos de apps personalizados.
 * [TotalFinder](https://totalfinder.binaryage.com/) - Substituto do Finder com visual do Chrome.
