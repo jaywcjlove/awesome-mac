@@ -429,6 +429,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### IDEs
 
+* [AGENTCode](https://agentcode.win) - Open-source IDE for running AI coding agents side by side, each in its own git worktree, on local models, your own API keys or a ChatGPT plan. [![][OSS]](https://github.com/kantorarthur/AGENTCode-IDE) ![][FREE]
 * [Alook](https://alook.ai/) - Open-source, local-first group chat where people and coding agents such as Claude Code and Codex work together in shared rooms. [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - The official IDE for Android, based on Intellij IDEA. [![][OSS]](https://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - Open-source IDE on an infinite zoomable canvas, with editor, terminal, browser, and AI agent panels arranged in a spatial workspace. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
