@@ -1386,6 +1386,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 *(Ou você pode simplesmente usar o dicionário integrado do Mac OS)*
 
+* [Chatmender](https://chatmender.com) - App de barra de menus que transforma alemão, francês, italiano ou espanhol em inglês limpo e revisa inglês e alemão no próprio lugar, com um modelo de IA que roda no seu Mac. [![][APP]](https://apps.apple.com/app/id6832999886?platform=mac)
 * [DeepL](https://www.deepl.com/en/app/) - Traduções de melhor qualidade ![][FREE]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - Um dicionário e tradutor conciso para consultar palavras e traduzir textos. [![][OSS]](https://github.com/tisfeng/Easydict)
