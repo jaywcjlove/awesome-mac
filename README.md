@@ -890,6 +890,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Dropbox](https://www.dropbox.com/) - Dropbox app offers easy screenshot capturing and sharing ![][FREE]
 * [Flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software. ![][OSS] ![][FREE]
 * [Glint](https://github.com/brentc22/glint) - Open-source screenshot tool that finds and pixelates emails, IBANs, card numbers, and API keys on-device before you share. [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
+* [IndexShot](https://indexshot.app/?utm_source=awesome-mac) - Screenshot app that files each capture into your Obsidian vault with a caption and tags, with markup and scrolling capture. ![][NAT]
 * [Lightshot](https://app.prntscr.com/) - The fastest way to take a customizable screenshot. ![][FREE]
 * [Lumela](https://github.com/mert-turkoglu/lumela) - Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then beautifies the shot. [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - Screenshot and annotation tool with screen recording, scrolling capture, and OCR. [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
