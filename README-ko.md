@@ -1656,6 +1656,7 @@ Awesome Mac
 
 ### 할 일 목록 (To-Do Lists)
 
+* [KanKan](https://getkankan.com/) - Mac과 iPhone용 개인 칸반 보드로, 선택적 iCloud 동기화를 지원하며 보관되지 않은 카드 10개까지 무료입니다. [![][APP]](https://apps.apple.com/app/id6819729136?platform=mac) ![][NAT]
 * [Lotti](https://matthiasn.github.io/lotti/) - 할 일, 시간 추적, 저널, 습관을 기록하는 개인 로그북으로, 종단 간 암호화 동기화와 선택형 AI 에이전트를 지원합니다. [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
 * [Nozbe](https://nozbe.com) - 개인과 팀을 위한 GTD 작업 관리자. [![][APP]](https://apps.apple.com/pl/app/nozbe-tasks-projects-team/id508957583?platform=mac)
 * [Super Productivity](https://super-productivity.com) - 타임박싱과 시간 추적을 갖춘 작업 관리자. [![][OSS]](https://github.com/super-productivity/super-productivity) ![][FREE] [![][APP]](https://apps.apple.com/app/super-productivity/id1482572463?platform=mac)
