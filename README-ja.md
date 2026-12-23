@@ -358,6 +358,7 @@ Awesome Mac
 ### 電子書籍
 
 * [Calibre](http://calibre-ebook.com/) - 無料のオープンソース電子書籍管理・リーダー。 [![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
+* [Book Conqueror](https://bookconqueror.com) - 本を最後まで読み切るためのネイティブ PDF リーダー。ハイライトの Markdown、Obsidian、Logseq への書き出し、読書バッジ、読み上げに対応。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6811663571?platform=mac) ![][NAT]
 * [BookShelves](https://getbookshelves.app/) - パブリックドメイン書籍と同期に対応した電子書籍リーダー兼ライブラリ管理アプリ。 ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - PDF、EPUB（DRMフリー）、CHM、MOBIに対応したタブ形式の電子書籍リーダー。 [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - CBZ、CBR、CB7、CBT、PDFに対応したコミックライブラリブラウザ兼リーダー。 [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]

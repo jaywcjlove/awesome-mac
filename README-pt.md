@@ -351,6 +351,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Ebooks
 
 * [Calibre](https://calibre-ebook.com/) - Gerenciador e leitor de e-books gratuito e de código aberto. [![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
+* [Book Conqueror](https://bookconqueror.com) - Leitor de PDF nativo para terminar livros, com exportação de destaques para Markdown, Obsidian e Logseq, medalhas de leitura e leitura em voz alta. ![][FREE] [![][APP]](https://apps.apple.com/app/id6811663571?platform=mac) ![][NAT]
 * [BookShelves](https://getbookshelves.app/) - Leitor de e-books e gerenciador de biblioteca com livros de domínio público e sincronização. ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - Leitor de e-books com abas para PDF, EPUB (sem DRM), CHM e MOBI. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - Navegador e leitor de bibliotecas de quadrinhos para arquivos CBZ, CBR, CB7, CBT e PDF. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]

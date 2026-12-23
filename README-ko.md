@@ -331,6 +331,7 @@ Awesome Mac
 ### 전자책
 
 * [Calibre](http://calibre-ebook.com/) - 무료 오픈 소스 전자책 관리자 및 리더. [![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
+* [Book Conqueror](https://bookconqueror.com) - 책을 끝까지 읽도록 돕는 네이티브 PDF 리더로, 하이라이트를 Markdown, Obsidian, Logseq로 내보내기, 독서 배지, 소리 내어 읽기를 지원합니다. ![][FREE] [![][APP]](https://apps.apple.com/app/id6811663571?platform=mac) ![][NAT]
 * [BookShelves](https://getbookshelves.app/) - 퍼블릭 도메인 도서와 동기화를 지원하는 전자책 리더 및 라이브러리 관리자. ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - PDF, EPUB, CHM, MOBI를 위한 탭 스타일 전자책 리더. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - CBZ, CBR, CB7, CBT, PDF 파일을 위한 만화 라이브러리 브라우저 및 리더. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
