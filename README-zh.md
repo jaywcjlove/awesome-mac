@@ -500,6 +500,7 @@ Awesome Mac
 
 * [0xTerm](https://0xterm.org) - 极简的 GPU 绘制终端，带有跟随 shell 的文件树、文件夹搜索以及 Markdown 和 Mermaid 查看器。 [![][OSS]](https://github.com/allocmemory/0xTerm) ![][FREE] ![][NAT]
 * [aiopsterm](https://aiopsterm.com/zh-cn/) - 面向人与 AI 的本地优先桌面运维终端，支持 SSH、跳板机、JumpServer、双栏 SFTP、免装远端 Agent 排障以及多编码 Agent（Claude Code、Codex、Antigravity）统一收件箱。 [![][OSS]](https://github.com/TangGee/aiopsterm) ![][FREE]
+* [AkiTTY](https://akitty.automatosx.com/) - 原生终端，支持持久化的本地和 SSH 工作区、编码代理命令审批及手机浏览器远程控制。 [![][OSS]](https://github.com/defai-digital/akitty) ![][FREE]
 * [alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator. [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [Aster](https://aster.foo/) - 基于 Ghostty 的开源 AppKit 终端工作区，支持分屏、文件浏览和 Markdown 预览。 [![][OSS]](https://github.com/OpenFabrica/aster) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - 支持多提供商配置和语音输入的 AI 原生终端模拟器。 [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]

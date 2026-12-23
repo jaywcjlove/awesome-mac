@@ -657,6 +657,7 @@ Awesome Mac
 ### 터미널 앱
 
 * [0xTerm](https://0xterm.org) - 셸을 따라가는 파일 트리, 폴더 검색, Markdown 및 Mermaid 뷰어를 갖춘 미니멀한 GPU 렌더링 터미널. [![][OSS]](https://github.com/allocmemory/0xTerm) ![][FREE] ![][NAT]
+* [AkiTTY](https://akitty.automatosx.com/) - 로컬 및 SSH에서 유지되는 워크스페이스, 코딩 에이전트 명령 승인, 휴대전화 브라우저를 통한 원격 제어를 지원하는 네이티브 터미널. [![][OSS]](https://github.com/defai-digital/akitty) ![][FREE]
 * [Alacritty](https://github.com/jwilm/alacritty) - GPU 가속을 지원하는 크로스 플랫폼 터미널 에뮬레이터. [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [Aster](https://aster.foo/) - Ghostty 기반의 오픈 소스 AppKit 터미널 작업 공간으로, 분할 창, 파일 탐색, Markdown 미리보기를 지원합니다. [![][OSS]](https://github.com/OpenFabrica/aster) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - 다중 제공자 프로필과 음성 입력을 지원하는 AI 네이티브 터미널 에뮬레이터. [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
