@@ -1251,6 +1251,7 @@ Awesome Mac
 * [Lydie](https://lydie.co/) - 开源写作应用，直接编辑本地 Markdown 文件夹，提供类似 Notion 的块编辑和数据库。 [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://apps.apple.com/cn/app/marginnote-4/id1531657269?platform=mac) - 笔记界的瑞士军刀，功能强大的笔记软件工具[![][APP]](https://apps.apple.com/cn/app/marginnote-4/id1531657269?platform=mac)
 * [massCode](https://github.com/massCodeIO/massCode) - 开源开发者工作区，集代码片段、Markdown 笔记和 HTTP 请求于一体，数据以本地 Markdown 文件保存。 [![][OSS]](https://github.com/massCodeIO/massCode) ![][FREE]
+* [Modotti](https://getmodotti.com/) - 将笔记和任务放在同一个应用中，以纯 Markdown 文件保存在你自己选择的文件夹里，并可选择连接 Claude 或 ChatGPT。 [![][APP]](https://apps.apple.com/us/app/modotti/id6796765944?platform=mac) ![][NAT]
 * [NoteGen](https://notegen.top/) - 开源、本地优先的 Markdown 笔记应用，借助 AI 将零散记录整理成结构化笔记。 [![][OSS]](https://github.com/codexu/note-gen) ![][FREE]
 * [NotePlan 3](https://noteplan.co/) - 您的任务、笔记和日历、纯文本 Markdown 文件。 [![][APP]](https://apps.apple.com/cn/app/noteplan-3/id1505432629?platform=mac)
 * [Noteriv](https://www.noteriv.com/) - 开源 Markdown 笔记应用，支持双向链接、关系图谱、插件、Git/WebDAV 同步，并内置面向 AI 助手的 MCP 服务器。 [![][OSS]](https://github.com/thejacedev/Noteriv) ![][FREE]
