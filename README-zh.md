@@ -2028,6 +2028,7 @@ Awesome Mac
 * [ShinyMac](https://github.com/pballada/shinyMac) - 开源 SwiftUI Mac 清理工具，提供一键智能护理、可查找残留文件的应用卸载、Xcode 清理、Space Lens 磁盘图和隐藏设置。 [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - 磁盘空间分析工具，将磁盘绘制为可逐层放大的嵌套矩形树图，扫描过程中实时填充。 [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 免费开源的磁盘空间分析工具，用旭日图和矩形树图可视化磁盘与云存储占用。 [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
+* [SSD Guard](https://amrichtigenplatz.de/en/apps/ssd-guard/) - 在菜单栏显示剩余磁盘空间，在 SSD 将满前发出警告，并可清理缓存、日志和 Xcode 数据。 ![][FREE] ![][NAT]
 * [Sseuksak](https://itchworks.net/en/sseuksak) - 菜单栏清理工具，按计划扫描缓存、日志、开发工具垃圾、旧的大文件、重复文件和应用残留，并全部移到废纸篓。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [Sweep](https://github.com/amlun/sweep) - 开源的清理与空间整理工具，将缓存、日志、开发工具和 AI 工具数据整理成可审查的列表；扫描只读，结果默认不勾选，确认后才会移入废纸篓。 [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - 开源清理工具，可连同文件一起卸载应用、找出已删除应用的残留文件、清理开发者缓存、查看磁盘占用并重置损坏的设置，所有项目都会先移到废纸篓。 [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]

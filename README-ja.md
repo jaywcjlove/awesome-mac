@@ -1890,6 +1890,7 @@ Awesome Mac
 * [ShinyMac](https://github.com/pballada/shinyMac) - ワンスキャンの Smart Care、残りファイルも見つけるアプリアンインストーラー、Xcode クリーンアップ、Space Lens ディスクマップ、隠し設定を備えたオープンソースの SwiftUI 製 Mac クリーナー。 [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
 * [SpaceMap](https://github.com/renkagod/spacemap) - ディスクをズームで掘り下げられる入れ子のツリーマップとして描くディスク使用量アナライザー。スキャン中もリアルタイムに表示されます。 [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 無料オープンソースのディスク使用量アナライザー。サンバーストとツリーマップでディスクやクラウドストレージを可視化。 [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
+* [SSD Guard](https://amrichtigenplatz.de/en/apps/ssd-guard/) - メニューバーに空き容量を表示し、SSDが一杯になる前に警告、キャッシュやログ、Xcodeデータを削除して空き容量を確保。 ![][FREE] ![][NAT]
 * [Sseuksak](https://itchworks.net/en/sseuksak) - スケジュールに合わせてキャッシュ・ログ・開発ツールの不要ファイル・古い大きなファイル・重複ファイル・アプリの残りを探し、すべてゴミ箱へ移すメニューバークリーナー。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [Sweep](https://github.com/amlun/sweep) - キャッシュ、ログ、開発ツールやAIツールのデータを確認用のリストにまとめるオープンソースのクリーンアップ・容量整理ツール。スキャンは読み取りのみで、結果はデフォルトで未選択のまま、確認するまでゴミ箱には移動しません。 [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - アプリを関連ファイルごとアンインストールし、削除済みアプリの残りファイルを見つけ、開発者キャッシュを消去し、ディスク使用量を表示して壊れた設定をリセットする、すべてゴミ箱へ移すオープンソースのクリーナー。 [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
