@@ -1858,6 +1858,7 @@ Awesome Mac
 ### 정식 사이트
 
 * [alternativeTo](http://alternativeto.net/) - 소프트웨어 대안 검색 커뮤니티.
+* [LaunchMention](https://launchmention.com/find) - Mac에서 화면 녹화나 미리 알림 설정 등 작업별로 소프트웨어를 비교하고 간단한 과제로 직접 사용해 볼 수 있습니다.
 * [ProductHunt](https://www.producthunt.com/topics/mac) - 새로운 최고의 Mac 앱을 발견하는 곳.
 * [Slant](https://www.slant.co) - 소프트웨어를 비교하고 커뮤니티 추천을 살펴볼 수 있는 플랫폼.
 
