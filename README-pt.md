@@ -1883,6 +1883,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MindMac](https://mindmac.app/) - Cliente de chat com IA para vários provedores em um só lugar.
 * [Mos](https://mos.caldis.me/) - Ferramenta simples que oferece rolagem suave e inverte a direção da rolagem do mouse no seu Mac. [![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MacPacker](https://macpacker.app) - Gerenciador de arquivos compactados que permite visualizar e extrair arquivos. [![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
+* [MacPalm Pro](https://macpalmpro.github.io/) - Execute atalhos e fluxos de trabalho com toques nos apoios para as mãos de um MacBook compatível com Apple Silicon. ![][NAT]
 * [Magic Switch](https://magic-switch.com/) - Alterne o Magic Keyboard, o Mouse e o Trackpad da Apple entre vários Macs.
 * [MagicInput](https://bullfighterstudio.com/magicinput) - Compartilhe um teclado e um mouse entre um Mac e um PC com Windows movendo o ponteiro além da borda da tela, com sincronização da área de transferência e transferência de arquivos. [![][OSS]](https://github.com/betoxf/Magicinput) ![][FREE]
 * [nnScreenshots](https://www.nearnorthsoftware.com/software/screenshots.php) - Capture capturas de tela periódicas para revisar o seu dia e preencher folhas de horas.
