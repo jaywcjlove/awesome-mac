@@ -1606,6 +1606,7 @@ Awesome Mac
 * [CheatSheet](https://www.mediaatelier.com/CheatSheet/) - CheatSheet 是一款 Mac 上的非常实用的快捷键快速提醒工具。 ![][FREE]
 * [Cadran](https://cadranapp.com) - 在Mac桌面壁纸和屏幕保护程序上显示22种可自定义的时钟表盘。
 * [Clickless](https://github.com/smresponsibilities/clickless) - 通过屏幕目标网格和 Vim 风格移动，用键盘控制鼠标指针（macOS 支持尚处于实验阶段）。 [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
+* [Dayshade](https://dayshade.coachsteff.live) - 菜单栏应用，绘制随太阳变化的缓慢渐变网格壁纸，可放置自己的徽标，并一键隐藏桌面图标。 [![][OSS]](https://github.com/CoachSteff/dayshade) ![][FREE] ![][NAT]
 * [Deskflow](https://github.com/deskflow/deskflow) - Deskflow 让你在 Windows、macOS 和 Linux 上共享一套鼠标和键盘控制多台电脑。[![][OSS]](https://github.com/deskflow/deskflow) ![][FREE]
 * [DeskWeb](https://github.com/FernandoWahl/deskweb) - 把任意网页设为桌面壁纸，每个显示器可设置不同网址，并支持用 Vue 编写的实时小组件。 ![][FREE]
 * [Crisp](https://didriksg.github.io/Crisp/) - 在菜单栏管理外接显示器：HiDPI 缩放、DDC 亮度、颜色和预设。 [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
