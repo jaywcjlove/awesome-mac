@@ -1074,6 +1074,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rapid-MLX](https://rapidmlx.com/) - Open-source local LLM server and Mac app for Apple Silicon, with OpenAI- and Anthropic-compatible APIs. [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
 * [RecurseChat](https://recurse.chat) - Local-first AI chat app with customizable workflows.
 * [Relay](https://github.com/ahmetcankacar54/relay) - Switch the Claude app between accounts, keep Claude Code history on all of them, and see every account’s 5-hour and weekly limits. [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
+* [Rice AI](https://rice.flakethread.com/) - Floating desktop AI panel for Claude, ChatGPT, Gemini, and DeepSeek with multi-screenshot questions and screen-share exclusion, using your own accounts.
 * [Rota](https://github.com/psardana/rota) - Open-source gatekeeper with a menu bar app that tells coding agents like Claude Code and Codex when they may use the Mac's CPU, memory and GPU, and moves their work around your blocked time. [![][OSS]](https://github.com/psardana/rota) ![][FREE] ![][NAT]
 * [Runtime](https://github.com/runtime-org/runtime) - AI taskmate and take control of the web & your office tools
 * [Sesame](https://github.com/qiwei66/sesame) - Open-source app that indexes the dashboards, reports, sites, PRs, and files Claude Code and Codex delivered, and reopens them when you type or say a few words. [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
