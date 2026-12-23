@@ -2149,6 +2149,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Amethyst](https://ianyh.com/amethyst/) - Tiling window manager. [![][OSS] ![][FREE]](https://github.com/ianyh/Amethyst)
 * [Assignee](https://assignee.app) - Simple, instant app switcher.
 * [AutoWindow](https://zein.nl/autowindow/) - Open-source menu bar app that restores window layouts per monitor setup and per Mission Control desktop. [![][OSS]](https://github.com/Carpe-Futurum/autowindow) ![][FREE]
+* [BetterTabMac](https://github.com/manuelkuhlin/bettertabmac) - Open-source Alt+Tab window switcher that also lists your recently used browser tabs. [![][OSS]](https://github.com/manuelkuhlin/bettertabmac) ![][FREE] ![][NAT]
 * [Convoker](https://github.com/varie-ai/convoker) - Type an app name, press Enter, all its windows come to you. [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - App switcher for faster window and app switching across multiple screens.
 * [Defi](https://getdefi.app/) - Fast, native scrollable-tiling window manager inspired by Niri. [![][OSS]](https://github.com/qeude/Defi) ![][FREE] ![][NAT]
