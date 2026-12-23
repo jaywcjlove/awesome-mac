@@ -281,6 +281,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Anotações
 
 * [Affine](https://affine.pro/) - Affine é a base de conhecimento colaborativa de próxima geração para profissionais. [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
+* [Afterword](https://getafterword.me/) - App nativo da barra de menus do macOS que transcreve Zoom, Meet, Teams e aulas localmente no Apple Silicon em arquivos Markdown simples, sem bots de reunião. ![][NAT]
 * [Agenda](https://agenda.com/) - App de anotações focado em datas, para planejar e documentar seus projetos. [![][APP]](https://apps.apple.com/app/id1287445660?platform=mac)
 * [Amber Notes](https://ambernotes.app/) - App de notas de código aberto que assistentes de IA como ChatGPT, Claude e outros podem pesquisar e editar via MCP, com cada edição da IA destacada e reversível. [![][OSS]](https://github.com/emilwagman/amber-notes) ![][FREE] ![][NAT]
 * [Anytype](https://anytype.io/) - App de anotações e gestão de conhecimento com prioridade para armazenamento local. ![][FREE]
