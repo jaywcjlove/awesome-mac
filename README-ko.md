@@ -1391,6 +1391,7 @@ Awesome Mac
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - 앱별로 메뉴 바 아이콘을 숨기고 클릭, 마우스 오버, 단축키로 다시 표시하는 macOS 27용 메뉴 바 관리 도구. [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
 * [Bartender](https://www.macbartender.com/) - 메뉴 바 아이콘 정리 및 관리.
 * [Bartu](https://github.com/bvrtu/bartu) - macOS·iPhone 알림, 지금 재생 중, 라이브 활동, 파일 선반, 클립보드 기록, 코딩 에이전트 상태 카드을 노치에 모은 오픈 소스 다이내믹 아일랜드. [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
+* [BasicTimer](https://mustafasahin0.github.io/BasicTimer/) - 순수 Objective-C로 만든 초경량 네이티브 메뉴 바 카운트다운 및 뽀모도로 타이머(약 13 MB 메모리, 유휴 0.0% CPU, 220 KB 유니버설 바이너리). 사용자 지정 프리셋, 진행 헤어라인, URL 스킴 자동화를 지원합니다. [![][OSS]](https://github.com/mustafasahin0/BasicTimer) ![][FREE] ![][NAT]
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - 실시간 와트 수, 앱별 에너지 사용량, 충전 기록, 배터리 소모 분석으로 무엇이 배터리를 소모하는지 100% 로컬로 보여주는 도구. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [BlueNap](https://app.needai.top/app/bluenap) - Mac 잠자기 시 Bluetooth와 Wi-Fi를 자동으로 끄고 깨어날 때 복원하며, Wi-Fi별 고정 IP 자동 바인딩을 지원하는 도구. [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]
 * [Belay](https://perfectoweb.github.io/Belay/) - Keeps your Mac awake only while a local AI coding agent is working, and lets it sleep the moment the work stops. ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
