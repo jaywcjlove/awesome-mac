@@ -1756,7 +1756,7 @@ Awesome Mac
 * [Clipy (跨端版)](https://github.com/JunWeiUp/Clipy) - 本地优先的跨平台剪贴板管理器，支持 macOS、Windows 与 Android 局域网加密同步、文件互传、Android 通知镜像及截图 OCR。 [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
 * [CoPanda](https://www.copanda.app/) - 开源剪贴板管理器，提供可搜索的本地剪贴板历史，无需账号，无遥测。 [![][OSS]](https://github.com/rgdevment/CopyPaste) ![][FREE]
 * [Copi](https://github.com/s1ntoneli/Copi) - 一个安全的 macOS 剪贴板替代方案。[![][OSS]](https://github.com/s1ntoneli/Copi) ![][FREE]
-* [Copia](https://geragaraza.com/apps/copia/) - 剪贴板管理工具，保存每一次复制，可一次粘贴多项或逐条粘贴。 [![][OSS]](https://github.com/geragarazagh/copia) ![][FREE] ![][NAT]
+* [Copia](https://geragaraza.com/apps/copia/) - 剪贴板管理工具：保存复制的内容，可一次粘贴多项或逐条粘贴。 [![][OSS]](https://github.com/geragarazagh/copia) ![][FREE] ![][NAT]
 * [CopyQ](https://hluk.github.io/CopyQ) - 高级功能剪贴板管理工具。 [![][OSS]](https://github.com/hluk/CopyQ) ![][FREE]
 * [Cue](https://cue.hridya.tech) - 读取当前输入框，只粘贴剪贴内容中合适部分（如邮箱地址或电话号码）的剪贴板工具。 [![][OSS]](https://github.com/hridaya423/cue) ![][FREE] ![][NAT]
 * [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop) - 在任意设备间复制粘贴，就像在同一台设备上操作一样自然流畅。 [![][OSS]](https://github.com/CrossPaste/crosspaste-desktop) ![][FREE]
