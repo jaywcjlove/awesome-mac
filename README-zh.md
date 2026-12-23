@@ -1256,6 +1256,7 @@ Awesome Mac
 * [Noteriv](https://www.noteriv.com/) - 开源 Markdown 笔记应用，支持双向链接、关系图谱、插件、Git/WebDAV 同步，并内置面向 AI 助手的 MCP 服务器。 [![][OSS]](https://github.com/thejacedev/Noteriv) ![][FREE]
 * [Noteship](https://noteship.com) - 本地优先的笔记应用，可将笔记整理为结构化知识。 [![][APP]](https://apps.apple.com/us/app/noteship/id1571711347?platform=mac)
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) 漂亮的笔记本应用程序。 ![][FREE]
+* [Notebroom](https://notebroom.com/) - 将 Apple 备忘录整理进文件夹，找出重复、空白和无用的笔记；更改前可先查看方案，并可一键撤销。
 * [Notes](http://www.get-notes.com/) - 简洁的笔记应用。 [![][OSS]](https://github.com/nuttyartist/notes) ![][FREE]
 * [Notion](https://www.notion.so/zh-cn) - 富文本云笔记管理软件，支持多平台客户端。![][FREE]
 * [OATS](https://github.com/ariso-ai/oats) - 开源本地优先会议笔记应用，支持实时转写、说话人标签、AI 摘要和完全离线的端侧模式。 [![][OSS]](https://github.com/ariso-ai/oats) ![][FREE]
