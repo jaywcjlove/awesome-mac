@@ -1308,6 +1308,7 @@ Awesome Mac
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - Little Snitch 스타일의 월드맵, 규칙 관리자, DNS over HTTPS, pf 기반 차단을 제공하는 오픈 소스 애플리케이션 방화벽(텔레메트리 없음). [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
 * [Safe Lock](https://github.com/Vjex/SafeLock) - 다른 사람이 내 Slack을 열거나 자리를 비우면 Mac을 잠급니다. 얼굴 확인은 모두 기기 안에서 처리됩니다. [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
 * [Santa](https://northpole.security/) - 바이너리와 파일 접근을 제어하는 권한 부여 시스템. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
+* [Secretariat](https://secretariat.moinsen.dev/) - 키체인 기반 API 키 관리 도구로, 코딩 에이전트가 실행하는 프로그램에 키를 전달하고 에이전트가 읽는 출력에서는 키를 가림. 비상업적 이용은 무료. ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Mac 보안 설정을 쉬운 말로 점검하고 Wi-Fi에 연결된 기기 목록을 보여 주는 도구. ![][FREE]
 * [Vulert](https://vulert.com) - 오픈 소스 의존성 취약점을 모니터링하는 서비스.
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - USB 포트를 무단 접근으로부터 보호하는 도구. [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]

@@ -1596,6 +1596,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - Generic Ransomware Detection. [![][OSS]](https://github.com/objective-see/RansomWhere)
 * [Safe Lock](https://github.com/Vjex/SafeLock) - Locks your Mac when someone else opens your Slack or when you walk away, using on-device face checks. [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
 * [Santa](https://northpole.security/) - Binary and file access authorization system. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
+* [Secretariat](https://secretariat.moinsen.dev/) - Keychain-based API key manager that hands keys to programs started by coding agents and masks them in the output the agent reads; free for non-commercial use. ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Plain-language Mac security-settings check with a Wi-Fi device list. ![][FREE]
 * [stronghold](https://github.com/alichtman/stronghold) - Easily configure MacOS security settings from the terminal. [![][OSS]](https://github.com/alichtman/stronghold) ![][FREE]
 * [Suspicious Package](https://www.mothersruin.com/software/SuspiciousPackage/) - An application for inspecting macOS installer packages. ![][FREE]

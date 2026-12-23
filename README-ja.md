@@ -1581,6 +1581,7 @@ Awesome Mac
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - 汎用ランサムウェア検出。 [![][OSS]](https://github.com/objective-see/RansomWhere)
 * [Safe Lock](https://github.com/Vjex/SafeLock) - 他の人があなたの Slack を開いたときや席を離れたときに Mac をロック。顔の確認はすべてデバイス上で行います。 [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
 * [Santa](https://northpole.security/) - バイナリとファイルアクセスを制御する認可システム。 [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
+* [Secretariat](https://secretariat.moinsen.dev/) - キーチェーンを使う API キー管理ツール。コーディングエージェントが起動するプログラムにキーを渡し、エージェントが読む出力ではキーを伏せ字にする。非商用利用は無料。 ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Macのセキュリティ設定をわかりやすい言葉でチェックし、Wi-Fi上のデバイスを一覧表示するツール。 ![][FREE]
 * [stronghold](https://github.com/alichtman/stronghold) - ターミナルからmacOSのセキュリティ設定を簡単に構成。 [![][OSS]](https://github.com/alichtman/stronghold) ![][FREE]
 * [Suspicious Package](https://www.mothersruin.com/software/SuspiciousPackage/) - macOSインストーラーパッケージを検査するためのアプリケーション。 ![][FREE]

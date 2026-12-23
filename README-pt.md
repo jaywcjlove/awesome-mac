@@ -1452,6 +1452,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - Firewall de aplicativos de código aberto com mapa-múndi no estilo Little Snitch, gerenciador de regras, DNS sobre HTTPS e bloqueio baseado em pf, sem telemetria. [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - Detecção genérica de ransomware. [![][OSS]](https://github.com/objective-see/RansomWhere)
 * [Santa](https://northpole.security/) - Sistema de autorização de acesso a binários e arquivos. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
+* [Secretariat](https://secretariat.moinsen.dev/) - Gerenciador de chaves de API baseado nas Chaves do macOS que entrega as chaves aos programas iniciados por agentes de código e as mascara na saída que o agente lê; gratuito para uso não comercial. ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Verificação de configurações de segurança do Mac em linguagem simples, com lista de dispositivos Wi-Fi. ![][FREE]
 * [stronghold](https://github.com/alichtman/stronghold) - Configure facilmente as definições de segurança do macOS pelo terminal. [![][OSS]](https://github.com/alichtman/stronghold) ![][FREE]
 * [Suspicious Package](https://www.mothersruin.com/software/SuspiciousPackage/) - Aplicativo para inspecionar pacotes de instalação do macOS. ![][FREE]
