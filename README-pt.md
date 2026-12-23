@@ -354,6 +354,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [BookShelves](https://getbookshelves.app/) - Leitor de e-books e gerenciador de biblioteca com livros de domínio público e sincronização. ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - Leitor de e-books com abas para PDF, EPUB (sem DRM), CHM e MOBI. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - Navegador e leitor de bibliotecas de quadrinhos para arquivos CBZ, CBR, CB7, CBT e PDF. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
+* [Glava](https://getglava.app) - Diagrama originais do Word para impressão e EPUB e ajusta a capa ao número de páginas.
 * [iChm](https://github.com/NSGod/ichm) - Leitor de e-books para arquivos CHM (Microsoft Compiled HTML help). [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
 * [Kindle App](https://www.amazon.com/l/16571048011) - Aplicativo oficial de leitura da Amazon para Kindle.
 * [Klib](https://klib.me/) - Nova forma de gerenciar destaques do Kindle e do iBooks. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?platform=mac)
