@@ -1270,6 +1270,7 @@ Awesome Mac
 * [Buddy](https://github.com/projects-hacks/buddy) - 노치에 머무는 학습 도우미. 화면의 내용을 소리 내어 설명하면서 그 위에 그림으로 표시. [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - ⌥A로 PDF와 이미지를 포함한 화면의 모든 단어를 찾아보고 검색 가능한 로컬 단어장에 저장. ![][FREE]
 * [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - 벡터 악보 렌더링, 워터폴 뷰, MIDI 키보드 및 어쿠스틱 마이크 음정 인식, 무료 Mutopia 악보 카탈로그를 갖춘 의존성 제로 SwiftUI macOS 피아노 학습 앱. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
+* [Rookaby](https://rookaby.com/) - 2~6세 어린이를 위한 체스 입문 앱. 내레이션 이야기와 말 하나씩 배우는 짧은 게임으로 글을 몰라도 배울 수 있습니다. [![][APP]](https://apps.apple.com/app/id6804423057?platform=mac)
 * [Wokabulary](https://wokabulary.com/) - 개별 외국어 어휘를 수집, 연습 및 정리. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
 ## 금융
