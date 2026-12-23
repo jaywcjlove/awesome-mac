@@ -286,6 +286,7 @@ Awesome Mac
 * [MiaoYan](https://miaoyan.app/) - 네이티브 마크다운 노트 앱. 노트는 직접 고른 폴더 안의 마크다운 파일이며, 분할 미리보기, LaTeX, Mermaid, 슬라이드 모드를 지원하고 iPhone과 iPad에서도 쓸 수 있습니다. [![][OSS]](https://github.com/tw93/MiaoYan) ![][FREE]
 * [Notable](https://github.com/notable/notable) - 마크다운 기반의 괜찮은 노트 앱.
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) - 노트 작성 앱. ![][FREE]
+* [Noteelus](https://noteelus.github.io/) - 실시간 수식 표, 차트, 오프라인 2D/3D 지도, 주간 일정, 화이트보드, AES-256-GCM 암호화 폴더를 지원하는 오프라인 우선 Markdown 노트 앱. [![][OSS]](https://github.com/Noteelus/Noteelus) ![][FREE]
 * [NoteGen](https://notegen.top/) - 흩어진 기록을 AI로 구조화된 노트로 정리하는 오픈 소스 로컬 우선 Markdown 노트 앱. [![][OSS]](https://github.com/codexu/note-gen) ![][FREE]
 * [Notes](http://www.get-notes.com/) - 깔끔하고 단순한 노트 앱. [![][OSS]](https://github.com/nuttyartist/notes) ![][FREE]
 * [NotePlan 3](https://noteplan.co/) - 할 일, 노트, 캘린더를 하나의 마크다운 파일로 관리. [![][APP]](https://apps.apple.com/en/app/noteplan-3/id1505432629?platform=mac)
