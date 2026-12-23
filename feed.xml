@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:16:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:35:16 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SpaceO</title>
+      <link>https://www.parthjadhav.com/products/spaceo</link>
+      <guid isPermaLink="false">a67a77a16601d4db441be62a8391641445dbd664:SpaceO</guid>
+      <pubDate>Wed, 23 Dec 2026 12:35:16 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: SpaceO
+Description: Open-source tool that lets AI agents use Mac apps on separate virtual displays while you keep working.
+Website: https://www.parthjadhav.com/products/spaceo
+Open Source: https://github.com/ParthJadhav/SpaceO
+Commit: Add SpaceO to AI Tools (#6143)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: SpaceO<br/>Description: Open-source tool that lets AI agents use Mac apps on separate virtual displays while you keep working.<br/>Website: https://www.parthjadhav.com/products/spaceo<br/>Open Source: https://github.com/ParthJadhav/SpaceO<br/>Commit: Add SpaceO to AI Tools (#6143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664]]></content:encoded>
+    </item>
     <item>
       <title>Verve</title>
       <link>https://www.parthjadhav.com/products/verve</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/CopilotKit/OpenBot
 Commit: Add OpenBot by CopilotKit (#5967)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: OpenBot<br/>Description: Desktop workspace for AI coworkers that each get their own computer and browser, with your choice of models, MCP tools and agents.<br/>Website: https://open.bot<br/>Open Source: https://github.com/CopilotKit/OpenBot<br/>Commit: Add OpenBot by CopilotKit (#5967)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8]]></content:encoded>
-    </item>
-    <item>
-      <title>adb-ble</title>
-      <link>https://github.com/ShubhamJ010/adb-ble</link>
-      <guid isPermaLink="false">906a6b9a6f95c7b2b56face496166a9543a41549:adb-ble</guid>
-      <pubDate>Thu, 17 Dec 2026 13:54:16 GMT</pubDate>
-      <category>Utilities / Menu Bar Tools</category>
-      <description>Category: Utilities / Menu Bar Tools
-App: adb-ble
-Description: macOS menu bar app that uses Bluetooth LE to sync clipboard and images, forward notifications, control calls and media, open wireless ADB on demand, and mount phone storage in Finder. It also mirrors and controls the phone screen from the Mac and installs APKs from Finder.
-Open Source: https://github.com/ShubhamJ010/adb-ble
-Commit: Add adb-ble under Menu Bar Tools (#5609)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/906a6b9a6f95c7b2b56face496166a9543a41549</description>
-      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: adb-ble<br/>Description: macOS menu bar app that uses Bluetooth LE to sync clipboard and images, forward notifications, control calls and media, open wireless ADB on demand, and mount phone storage in Finder. It also mirrors and controls the phone screen from the Mac and installs APKs from Finder.<br/>Open Source: https://github.com/ShubhamJ010/adb-ble<br/>Commit: Add adb-ble under Menu Bar Tools (#5609)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/906a6b9a6f95c7b2b56face496166a9543a41549]]></content:encoded>
     </item>
   </channel>
 </rss>
