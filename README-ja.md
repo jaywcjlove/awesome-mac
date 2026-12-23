@@ -1425,6 +1425,7 @@ Awesome Mac
 * [buzz](https://github.com/chidiwilliams/buzz) - 個人のコンピューター上でオフラインで音声を文字起こし・翻訳。OpenAIのWhisperを使用。 [![][OSS]](https://github.com/chidiwilliams/buzz)
 * [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 無料のオープンソース macOS 音声入力ツール。ホットキーを押しながら話すと、カーソル位置にテキストが入力され、音声はローカルモデルで認識されるため、アカウント不要で音声のアップロードもない。 [![][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 単語単位のタイミングで字幕を自動生成するオフラインアプリ。字幕スタイル、SRT/VTT 書き出し、焼き込みに対応。[![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
+* [ClaudeDictate](https://github.com/ayuslharora/claude-dictate) - Claude Code の音声モードを使ってどのアプリにも入力でき、ヒンディー語の発話をローマ字で書き出すオープンソースのプッシュトゥトーク音声入力アプリ。 [![][OSS]](https://github.com/ayuslharora/claude-dictate) ![][FREE] ![][NAT]
 * [Cue](https://heycue.io) - 音声入力、会議の文字起こし、ユーザーが提供するコンテキストを用いた対応範囲内のエージェントタスクに対応するデスクトップ AI アシスタント。
 * [Earshot](https://github.com/Bouliw/earshot) - 選んだアプリの音声をデバイス上でリアルタイムに文字起こしし、Microsoft Teams では話者名も表示するメニューバーアプリ。 [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
 * [EnviousWispr](https://enviouswispr.com/) - 音声を整えたテキストにすばやく変換して貼り付けられるオンデバイスAIディクテーションツール。 ![][FREE]
