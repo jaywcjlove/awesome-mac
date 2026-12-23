@@ -1439,6 +1439,7 @@ Awesome Mac
 * [Firefox](http://www.firefox.com.cn/) - 由 Mozilla 开发的免费开源网页浏览器。![][FREE]
 * [Helium](https://helium.computer/) - 内置广告拦截的隐私导向 Chromium 浏览器。 [![][OSS]](https://github.com/imputnet/helium) ![][FREE]
 * [Lilo](https://getlilo.app/) - 原生 WebKit 浏览器，提供 Arc 风格的空间、Chrome 扩展、侧边栏终端标签页，以及供 AI 代理使用的内置 MCP 服务器。 [![][OSS]](https://github.com/Alexays/Lilo) ![][FREE]
+* [Lino](https://thelino.org/) - 原生 WebKit 浏览器，Space 完全隔离，每个 Space 独立代理、指纹与 Passkey 支持。 [![][OSS]](https://github.com/the-lino/LinoBrowser) ![][FREE] ![][NAT]
 * [Lun](https://lunbrowser.com/) - 小巧安静的 WebKit 浏览器，提供侧边栏标签页、空间、分屏视图、Chrome 扩展以及从 Arc 导入。 [![][OSS]](https://github.com/petterblaasmo/lun) ![][FREE]
 * [Meridian](https://undermove.github.io/meridian-browser/) - 基于 Chromium 的开源 Arc 风格浏览器，提供空间、固定标签页、命令栏、一键从 Arc 和 Chrome 导入，以及供 AI 代理使用的内置 MCP 服务器。 [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
 * [Microsoft Edge](https://www.microsoft.com/zh-cn/edge) - Edge 浏览器微软出品，相比于 Chrome 青出于蓝胜于蓝 ![][FREE]
