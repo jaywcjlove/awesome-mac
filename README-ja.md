@@ -278,6 +278,7 @@ Awesome Mac
 * [Quill](https://quill.hridya.tech) - Claude Code、Codex、Cursor が下書きをその場で編集し、変更ごとに残すか取り消すかを選べる Markdown エディタ。 [![][OSS]](https://github.com/hridaya423/quill) ![][FREE] ![][NAT]
 * [Scratch](https://www.ericli.io/scratch) - WYSIWYGエディタとローカルAIエージェントをサポートした軽量オフラインファーストMarkdownメモアプリ。 [![][OSS]](https://github.com/erictli/scratch) ![][FREE]
 * [Splat](https://github.com/sventmueller/splat) - Rustで書かれたネイティブmacOS Markdownエディタ。ソースとライブプレビューのどちらでも直接編集できる。 [![][OSS]](https://github.com/sventmueller/splat) ![][FREE]
+* [Textend](https://textend.app/) - AI時代のテキストエディタで、ローカルのMarkdownファイルを扱い、原稿のそばでAIと対話して修正案をその場で確認できる。 [![][APP]](https://apps.apple.com/app/id6826006507?platform=mac)
 * [Textus](https://textus.md) - 数式・表・Mermaidに対応し、クラウドやローカルモデルで使えるAI執筆アシスタントを備えたWYSIWYG Markdownエディタ。 [![][OSS]](https://github.com/CatVinci-Studio/Textus) ![][FREE]
 * [Typeset](https://typeset.md) - ファイル変更時にライブ再読み込みするネイティブmacOS Markdownリーダー。Finderクイックルック対応。 [![][OSS]](https://github.com/deeflect/typeset) ![][FREE] ![][NAT]
 * [Typora](http://www.typora.io/) - シームレスなライブプレビューを備えた真にミニマルなMarkdownエディタ。
