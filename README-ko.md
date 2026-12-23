@@ -460,6 +460,7 @@ Awesome Mac
 * [Bidbar](https://www.getbidbar.com) - 메뉴 바에서 bash 명령 관리.
 * [Breaker](https://github.com/wata/Breaker) - 직접 만든 launchd 작업, cron 작업, 폴더 액션, SwiftBar 플러그인을 감시하고 문제가 생기면 알림. [![][OSS]](https://github.com/wata/Breaker) ![][FREE] ![][NAT]
 * [Cacher](https://www.cacher.io/) - 클라우드 기반 코드 스니펫 관리자.
+* [Cadence](https://www.cadencevoice.ai) - Claude Code, Codex 등 코딩 에이전트를 한 창에서 실행하고, 응답을 기다리는 에이전트를 맨 위로 올려 주며, 음성으로 작업을 맡길 수 있는 앱. ![][FREE]
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Claude Code, Codex, OpenCode 등 AI 코딩 에이전트의 설정과 모델 전환을 관리하는 크로스 플랫폼 데스크톱 도구입니다. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - DerivedData, 캐시, 아카이브, 오래된 시뮬레이터와 런타임 등 Xcode가 남기는 데이터를 정리해 디스크 공간을 확보하는 오픈소스 도구입니다. [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - 컴파일 및 최적화 도구.
