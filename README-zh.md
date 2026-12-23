@@ -271,6 +271,7 @@ Awesome Mac
 * [Orca](https://onorca.dev) - 开源 IDE，支持并行运行多个 AI 编程代理，每个代理在独立的 git worktree 中。 [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Piⁿ](https://github.com/zhexusun10/Pi-n) - 开源编程工作台，支持用一个 Pi 写代码，也能把任务拆给多个 Pi 并行执行。 [![][OSS]](https://github.com/zhexusun10/Pi-n) ![][FREE]
 * [Sikemux](https://sikemux.com) - 开源的原生编程代理工作区（Claude Code、Codex、OpenCode、Pi），每个对话旁都有终端、Git、编辑器和浏览器标签页。 [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
+* [Tendeck](https://tendeck.app) - 在一个看板上并排运行 Claude Code、Codex 和其他编程代理 CLI 的真实终端，代理需要你时卡片会变成金色。 ![][NAT]
 * [Threadlines](https://www.threadlines.dev) - 开源的编程代理桌面应用（Claude Code、Codex、OpenCode、Cursor），多个代理可以共享同一个线程，每个线程都有独立的 git worktree。 [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
 * [Traycer](https://traycer.ai) - 开源桌面应用，可从同一份共享计划并行运行 22 个编程代理和模型提供商。 [![][OSS]](https://github.com/traycerai/traycer) ![][FREE]
 * [Trek](https://trekdesktop.com) - 开源原生应用，在同一个收件箱中运行编程代理（Claude Code、Codex、OpenCode、Cursor、Copilot）以及 API 和本地模型，可查看或撤销每一轮的改动。 [![][OSS]](https://github.com/dokyit/Trek) ![][FREE] ![][NAT]
