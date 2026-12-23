@@ -1619,6 +1619,7 @@ Awesome Mac
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - OS X上のOpenVPN用の無料のオープンソースグラフィカルユーザーインターフェース。 ![][FREE]
 * [unbraid](https://unbraid.app) - アプリごとの VPN クライアント。アプリごとに出口を選んだり VPN を通さないようにしたりでき、その間も Tailscale は接続したままです。 [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
 * [Vafa](https://github.com/k33ssa/vafa) - 許可された出口国の VPN が接続されるまで、選んだアプリを凍結して通信を遮断するオープンソースの VPN キルスイッチ。 [![][OSS]](https://github.com/k33ssa/vafa) ![][FREE]
+* [Veil (VPN)](https://veil.faustyu.xyz/) - VLESS と Hysteria 2 に対応し、TUN モードでアプリごとに通信経路を設定できるネイティブのメニューバープロキシクライアント。 [![][OSS]](https://github.com/The-Veil-Foundation/veil-macos) ![][FREE] ![][NAT]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - 特定のドメインやサービスの通信をVPN経由から除外できるメニューバーツール。 [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
 * [Waygate](https://github.com/blitzederich/waygate) - Mac を LAN ゲートウェイにして、Mac の VPN を他のデバイスと共有するアプリ。デバイスごとのルーティングとキルスイッチに対応。 [![][OSS]](https://github.com/blitzederich/waygate) ![][FREE] ![][NAT]
 * [Windscribe](https://windscribe.com) - 広告ブロックとサーバー切り替えに対応したVPN/プロキシサービス。 ![][FREE]
