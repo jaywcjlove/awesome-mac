@@ -1569,6 +1569,7 @@ Awesome Mac
 * [LinkLiar](http://halo.github.io/LinkLiar) - macOS用のリンク層MACスプーフィングGUI。 [![][OSS]](https://github.com/halo/LinkLiar) ![][FREE]
 * [LockDown](https://objective-see.com/products/lockdown.html) - El Capitan用のセキュリティ構成設定を監査および修正するオープンソースツール。 [![][OSS]](https://bitbucket.org/objective-see/lockdown) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - 不正な（送信）ネットワークトラフィックをブロックすることを目的とした無料のmacOSファイアウォール。 [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
+* [MacGuardian AI](https://macguardian.baseguard402.xyz/?lang=ja) - Apple Silicon 向けのネイティブメニューバー監視＆AI攻撃防御アプリ。公開状態のローカルLLMポート（Ollama・MLX）の1クリック保護、MCP設定の不可視Unicode汚染スキャン、ClickFixクリップボード攻撃のローカルRAM遮断に対応。 ![][FREE] ![][NAT]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Touch ID、Apple Watch、またはパスワードで任意のmacOSアプリをロックし、全モニターにぼかしオーバーレイを表示するツール。 [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - マルウェアを検出・除去するセキュリティツール。 ![][FREE]
 * [Mana Security](https://github.com/manasecurity/mana-security-app) - 個人向けの脆弱性管理アプリ。 [![][OSS]](https://github.com/manasecurity/mana-security-app)
