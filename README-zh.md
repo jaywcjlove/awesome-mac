@@ -1784,6 +1784,7 @@ Awesome Mac
 * [SaneClip](https://saneclip.com) - 带历史记录、隐私保护和敏感信息检测的剪贴板管理器。 [![][OSS]](https://github.com/sane-apps/SaneClip)
 * [SnippetCraft](https://getsnippetcraft.com) - 适用于 macOS 的全系统文本扩展、片段管理和剪贴板历史工具。
 * [Tietie](https://github.com/KLWSharpe/tietie) - 开源剪贴板历史工具，支持 Mac 和 Windows，按数字键直接粘贴并可搜索图片中的文字，界面为繁体中文。 [![][OSS]](https://github.com/KLWSharpe/tietie) ![][FREE] ![][NAT]
+* [Unformat](https://apps.elpisia.com/en/unformat) - 自动把你复制的所有内容转成纯文本，常驻菜单栏。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6755254452?platform=mac)
 * [uPaste](https://okaapps.com/product/1503649026) - 自动整理剪贴板历史和常用片段的管理器。 [![][APP]](https://apps.apple.com/app/id1503649026?pt=119209922&ct=github)
 * [Yippy](https://github.com/mattDavo/Yippy) - 具有用户友好界面的剪贴板管理器。 [![][OSS]](https://github.com/mattDavo/Yippy) ![][FREE]
 
