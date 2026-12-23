@@ -1160,6 +1160,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Gitter](https://gitter.im) - Chat platform for developers and GitHub communities. ![][FREE]
 * [Keybase](https://keybase.io/) - Secure groups, files, and chat for everyone! [![][OSS]](https://github.com/keybase) ![][FREE]
 * [Krisp](https://krisp.ai/) - An AI-powered noise cancelling app that mutes background noise during calls.
+* [Krypton Ø](https://krypton-0.com/) - End-to-end encrypted social network and messenger for people you know, with a Mac app that links to your phone account by QR code.
 * [Lark](https://www.larksuite.com/en_us/) - The Next-Gen Collaboration Suite. All your chats, meetings, calendars, docs, and emails in one place. ![][FREE]
 * [LimeChat](https://limechat.net/mac/) - Open-source IRC client for Mac OS X. [![][OSS] ![][FREE]](https://github.com/psychs/limechat)
 * [Mastodon](https://mastodon.social/) - Your self-hosted, globally interconnected microblogging community [![][FREE]](https://joinmastodon.org/apps) [![][OSS]](https://github.com/mastodon/mastodon)
