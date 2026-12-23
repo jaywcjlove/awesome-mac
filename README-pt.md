@@ -1379,6 +1379,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Vivaldi](https://vivaldi.com) - O navegador que coloca você no controle. ![][FREE]
 * [Yalqen](https://yalqen.com/) - Navegador Chromium de código aberto para desenvolvedores, com abas verticais, barra de comandos priorizando o teclado, ferramentas de desenvolvedor integradas e bloqueio de anúncios e rastreadores. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Yandex](https://browser.yandex.com/) - O navegador rápido e seguro da Yandex para computadores. ![][FREE]
+* [YARC](https://yarc.app/) - Navegador de código aberto baseado em Chromium que substitui o Arc e importa seus espaços, abas fixadas, pastas e histórico do Arc, com barra lateral, visualização dividida, Peek, bloqueio de anúncios integrado e sem telemetria nem conta. [![][OSS]](https://github.com/yenebeb/yarc) ![][FREE]
 * [Zen](https://zen-browser.app/) - Um navegador lindamente projetado, focado em privacidade e com muitos recursos ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
 * [Zigzag](https://zigzagbrowser.com/) - Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
 
