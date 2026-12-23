@@ -1351,6 +1351,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Brave](https://brave.com/) - Navegador web com foco em privacidade e velocidade. [![][OSS]](https://github.com/brave/brave-browser/) ![][FREE]
 * [Brk](https://github.com/cyang2020/brk) - Reconstrução nativa do Arc em Swift e AppKit, baseada em Chromium, com barra de comandos estilo Raycast e IA que roda no seu plano do Claude Code ou Codex e em modelos locais. [![][OSS]](https://github.com/cyang2020/brk) ![][FREE]
+* [Brume](https://github.com/MufinKing/Brume) - Navegador leve escrito em Rust sobre o WebKit do macOS, com abas verticais, espaços de trabalho, tela dividida e algumas extensões do Chrome e do Firefox. [![][OSS]](https://github.com/MufinKing/Brume) ![][FREE]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Navegador de código aberto no estilo Arc, baseado em Chromium (Electron), com espaços, abas fixadas, pastas, barra de comandos e importação do Arc. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]
 * [ChatGPT Atlas](https://chatgpt.com/atlas/) - Navegador com o ChatGPT integrado. ![][FREE]
 * [Chrome](https://www.google.com/chrome/) - Chrome, desenvolvido pelo Google ![][FREE]
