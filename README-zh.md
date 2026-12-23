@@ -1178,6 +1178,7 @@ Awesome Mac
 * [Numbers 表格](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac) - 创建令人印象深刻的电子表格。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac)
 * [OnlyOffice](https://www.onlyoffice.com/) - 集成文档、表格和演示编辑器的办公套件。 [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages 文稿](https://apps.apple.com/cn/app/pages/id361309726?platform=mac) - 引人注目的文稿。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/pages/id361309726?platform=mac)
+* [Wingman](https://get-wingman.com/) - 语音提词器，可在演讲时跟踪已讲要点并通过语音控制 PowerPoint 幻灯片。 ![][FREE]
 * [WPS](https://www.wps.cn/product/wpsmac/) - 是一套跨平台的办公室软件套件。 ![][FREE]
 
 ### RSS
