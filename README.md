@@ -965,7 +965,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ExifCleaner](https://exifcleaner.com) - Remove exif metadata from images and videos with drag and drop. [![][OSS] ![][FREE]](https://github.com/szTheory/exifcleaner)
 * [Featherview](https://featherview.mynetx.net) - Open-source, keyboard-driven image viewer for flipping through folders, with batch conversion. [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
 * [Fotohaus](https://github.com/aelnagish/Fotohaus) - Open-source photo organizer that works on your existing folders, with on-device face recognition, search and non-destructive editing. [![][OSS]](https://github.com/aelnagish/Fotohaus) ![][FREE]
-* [Flipic](https://github.com/xmasdong/flipic) - Photo culling viewer: arrow-key paging through a folder, 100% focus check, XMP ratings that Lightroom and Capture One read, on-device cleanup mode. [![][OSS]](https://github.com/xmasdong/flipic) ![][FREE]
+* [Flipic](https://github.com/xmasdong/flipic) - Photo culling viewer: arrow-key paging through a folder, 100% focus check, XMP ratings that Lightroom and Capture One read, on-device cleanup mode. [![][OSS]](https://github.com/xmasdong/flipic) ![][FREE] 
+* [Gemlib](https://gemlib.app) - Local-first asset and knowledge library for managing images, videos, audio, fonts, 3D models, notes, prompts, and code with a built-in MCP server.
 * [Graphis](https://github.com/Campfire7/graphis) - Open-source app that generates images from text with the MOSS-Image model, locally on Apple silicon. [![][OSS]](https://github.com/Campfire7/graphis) ![][FREE]
 * [HEIC Converter](https://sindresorhus.com/heic-converter) - Convert HEIC images to JPEG or PNG. ![][FREE] [![][APP]](https://apps.apple.com/us/app/heic-converter-to-jpeg-or-png/id1294126402?platform=mac)
 * [Iconset](https://iconset.io) - Free, cross-platform and fast SVG icon organizer and manager for Mac and Windows.

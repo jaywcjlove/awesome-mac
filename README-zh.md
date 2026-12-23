@@ -699,6 +699,7 @@ Awesome Mac
 * [Eagle App](https://cn.eagle.cool/) - 用于管理图片、视频、音频、字体和设计素材的资源库工具。
 * [Featherview](https://featherview.mynetx.net) - 开源的键盘驱动图片查看器，可快速浏览整个文件夹的图片，并支持批量转换。 [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
 * [Frank DeLoupe](http://jumpzero.com/frank/) - 支持 Retina 的屏幕拾色器。
+* [Gemlib](https://gemlib.app) - 本地优先的数字资产与知识库应用，支持管理图片、视频、音频、字体、3D 模型、笔记、提示词和代码，并内置 MCP 服务器。
 * [Image2icon](http://www.img2icnsapp.com) - 将你的图片转换成图标。![][FREE]
 * [ImageAlpha](https://pngmini.com/) - 压缩 PNG 图片，去掉无效的透明。[![][OSS]](https://github.com/pornel/ImageAlpha) ![][FREE]
 * [ImageOptim](https://imageoptim.com/mac) - 压缩图片，删除 EXIF 信息。[![][OSS]](https://github.com/ImageOptim/ImageOptim) ![][FREE]
