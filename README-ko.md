@@ -1656,6 +1656,7 @@ Awesome Mac
 
 ### 할 일 목록 (To-Do Lists)
 
+* [ASMO](https://asmo.entropinia.com/) - 문서처럼 쓰는 플래너. Apple 캘린더, 미리 알림과 양방향으로 동기화되며, 코딩 에이전트를 위한 CLI와 MCP 서버를 제공합니다. [![][OSS]](https://github.com/realAllenSong/ASMO) ![][FREE]
 * [Lotti](https://matthiasn.github.io/lotti/) - 할 일, 시간 추적, 저널, 습관을 기록하는 개인 로그북으로, 종단 간 암호화 동기화와 선택형 AI 에이전트를 지원합니다. [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
 * [Nozbe](https://nozbe.com) - 개인과 팀을 위한 GTD 작업 관리자. [![][APP]](https://apps.apple.com/pl/app/nozbe-tasks-projects-team/id508957583?platform=mac)
 * [Super Productivity](https://super-productivity.com) - 타임박싱과 시간 추적을 갖춘 작업 관리자. [![][OSS]](https://github.com/super-productivity/super-productivity) ![][FREE] [![][APP]](https://apps.apple.com/app/super-productivity/id1482572463?platform=mac)

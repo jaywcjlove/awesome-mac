@@ -1814,6 +1814,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Listas de Tarefas
 
 * [2Do](https://www.2doapp.com/) - Aplicativo de tarefas legal.
+* [ASMO](https://asmo.entropinia.com/) - Planejador escrito como um documento, com sincronização bidirecional com o Calendário e os Lembretes da Apple, além de CLI e servidor MCP para agentes de programação. [![][OSS]](https://github.com/realAllenSong/ASMO) ![][FREE]
 * [Fantastical](https://flexibits.com/fantastical) - O aplicativo de calendário sem o qual você não vai conseguir viver.
 * [Focus](https://meaningful-things.com/focus) - Gerenciador de tempo bonito baseado na técnica Pomodoro. [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)
 * [Focused Work: Focus Timer](https://focusedwork.app) - Um Timer de Foco simples e flexível. [![][APP]](https://apps.apple.com/us/app/focused-work-focus-timer/id1523968394?uo=4&platform=mac)

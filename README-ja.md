@@ -1984,6 +1984,7 @@ Awesome Mac
 ### ToDoリスト
 
 * [2Do](http://www.2doapp.com/) - 優れたTodoアプリ。
+* [ASMO](https://asmo.entropinia.com/) - ドキュメントのように書けるプランナー。Appleのカレンダー、リマインダーと双方向に同期し、コーディングエージェント向けのCLIとMCPサーバーを備えています。 [![][OSS]](https://github.com/realAllenSong/ASMO) ![][FREE]
 * [Day-O 2](http://www.shauninman.com/archive/2016/10/20/day_o_2_mac_menu_bar_clock) - カレンダー内蔵のメニューバー時計の代替アプリ。 ![][FREE]
 * [Fantastical](https://flexibits.com/fantastical) - 手放せなくなるカレンダーアプリ。
 * [Focus](https://meaningful-things.com/focus) - ポモドーロベースの美しいタイムマネージャー。 [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)
