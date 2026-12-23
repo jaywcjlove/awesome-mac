@@ -928,6 +928,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Preset Brewery](https://www.presetbrewery.com) - Ferramenta para converter predefinições do Lightroom para o Adobe Camera Raw.
 * [qView](https://interversehq.com/qview/) - qView é um visualizador de imagens projetado com foco em minimalismo e usabilidade. [![][OSS] ![][FREE]](https://github.com/jurplel/qView)
 * [Resize Master](https://www.boltnev.com/resizemaster/) - Redimensione e aplique marca d'água em suas imagens em lote, de forma rápida e fácil.  [![][APP]](https://apps.apple.com/app/resize-master/id1025306797?platform=mac)
+* [Riffle](https://github.com/khlq29/riffle) - Visualizador de fotos em tela cheia de código aberto: abra uma foto e percorra a pasta inteira deslizando, rolando ou usando as setas do teclado. [![][OSS]](https://github.com/khlq29/riffle) ![][FREE] ![][NAT]
 * [RightFont](https://rightfontapp.com/) - Visualize, sincronize, instale e gerencie fontes no Mac, Dropbox ou Google Drive.
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - App de código aberto para geração local de imagens com IA e edição de imagens baseada em instruções em Apple silicon, escrito em Swift e Metal. [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 * [Snagit](https://www.techsmith.com/snagit.html) - Software de captura de tela e gravador de tela simples e poderoso.
