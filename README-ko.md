@@ -1351,6 +1351,7 @@ Awesome Mac
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - 이미지 OCR과 북마크를 지원하는 가벼운 네이티브 클립보드 관리자입니다. [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [Clippy](https://github.com/yarasaa/Clippy) - 콘텐츠 인식 미리보기, AI 변환, 내장 스크린샷 편집기, 파일 변환기를 갖춘 스마트 클립보드 관리자. [![][OSS]](https://github.com/yarasaa/Clippy) ![][FREE]
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - 검색, 고정, ⌘⇧V 복원을 지원하는 무료 클립보드 기록 도구. 텍스트, 링크, 이미지, 파일을 로컬에 저장. [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]
+* [Cliphoard](https://cliphoard.dev/) - Secure Enclave 암호화, 텍스트·PDF·스크린샷·오디오 및 비디오 로컬 AI 검색, Touch ID 보호 및 집중 모드 NSFW 필터, 기록 가져오기, 안전한 로컬 MCP를 지원하는 네이티브 클립보드 관리자. [![][OSS]](https://github.com/AntreasAntoniou/cliphoard) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6826053514?platform=mac)
 * [ClipHistory](https://github.com/weiykong/ClipHistory) - 단축키 즉시 팝업, 검색, 고정, 텍스트/이미지 기록을 지원하는 가벼운 네이티브 클립보드 관리자. [![][OSS]](https://github.com/weiykong/ClipHistory) ![][FREE]
 * [Clipivo](https://clipivo.jishnumahanta.in) - 클립보드 기록을 검색 가능하고 정리된 상태로 비공개로 보관하는 로컬 우선 네이티브 클립보드 관리자. ![][FREE] ![][NAT]
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - 입력하면서 바로 필터링하고 키 하나로 붙여넣는 키보드 중심 클립보드 기록 팝업. [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
