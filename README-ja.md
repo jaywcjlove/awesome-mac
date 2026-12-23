@@ -913,6 +913,7 @@ Awesome Mac
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - 注釈、カスタムフレーム、ローカルOCRに対応した無料のネイティブスクリーンショットエディター（Apple未公証のプレビュー版）。 [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - macOSとWindowsに対応した、矢印、番号付きコールアウト、隠した部分のピクセルを使わないぼかしを備えたオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
 * [Xnip](http://xnipapp.com/) - 便利なスクリーンショットアプリ。 [![][APP]](https://apps.apple.com/app/xnip-handy-screenshot-app/id1221250572?platform=mac) ![][FREE]
+* [YetiShot](https://yetishot.com/) - アプリを切り替えずに、タイトルでウインドウを検索してスクリーンショットを撮れるツール。 ![][NAT]
 * [Shotbox](https://box.gatheon.com) - 撮ったスクリーンショットの文字を端末内で認識して自動でタイトルを付け、画像内の単語で後から検索できるメニューバーのスクリーンショットツール。スクロールキャプチャにも対応。 [![][OSS]](https://github.com/depthsky2016/shotbox) ![][FREE]
 
 ### 画面録画

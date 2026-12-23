@@ -858,6 +858,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Teampaper Snap](https://teampaper.me/) - Deixe suas capturas de tela falarem por si. ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
 * [Tuji](https://tuji.app/) - Tire uma captura de tela, anote e embeleze. [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Xnip](https://xnipapp.com/) - App prático para captura de tela. [![][APP]](https://apps.apple.com/app/xnip-handy-screenshot-app/id1221250572?platform=mac) ![][FREE]
+* [YetiShot](https://yetishot.com/) - Encontre uma janela pelo título e capture-a sem trocar de aplicativo. ![][NAT]
 
 ### Gravação de Tela
 
