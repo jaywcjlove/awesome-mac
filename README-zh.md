@@ -929,6 +929,7 @@ Awesome Mac
 * [Teambition](https://www.teambition.com) - 提供任务、日程、文件和讨论功能的团队协作工具。![][FREE]
 * [WeChat](http://weixin.qq.com/cgi-bin/readtemplate?t=mac&platform=wx&lang=zh_CN) - 微信 for Mac ![][FREE]
 * [WeeChat](https://weechat.org/) - 一个命令行聊天客户端。![][FREE]
+* [WhatsApp Touch Bar](https://github.com/ayuslharora/whatsapp-touchbar) - 非官方的开源 WhatsApp Touch Bar 控件，提供在本机生成的建议回复、语法修正和通话按钮。 [![][OSS]](https://github.com/ayuslharora/whatsapp-touchbar) ![][FREE] ![][NAT]
 * [Zoom](https://zoom.us/) - 视频会议 & 屏幕共享，提供录制功能。
 * [简聊](https://github.com/jianliaoim/talk-os) - 企业级即时沟通工具，已经下线了，可以自己搭建一套系统玩儿。[![][OSS]](https://github.com/jianliaoim/talk-os) ![][FREE]
 * [DingTalk](http://www.dingtalk.com/index-b.html#download_block) - 团队沟通与协作平台。![][FREE]

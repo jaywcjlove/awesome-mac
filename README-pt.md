@@ -1081,6 +1081,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [WeChat](https://apps.apple.com/app/wechat/id836500024?platform=mac) - Aplicativo oficial do WeChat para Mac. ![][FREE] ![][APP]
 * [WeeChat](https://weechat.org/) - O cliente de chat extensível de linha de comando. ![][FREE]
 * [WhatsApp Desktop](https://apps.apple.com/us/app/whatsapp/id310633997?platform=mac) - Disponível na Mac App Store, WhatsApp para Desktop. ![][APP]
+* [WhatsApp Touch Bar](https://github.com/ayuslharora/whatsapp-touchbar) - Controles não oficiais e de código aberto do WhatsApp para a Touch Bar, com sugestões de resposta geradas no dispositivo, correção gramatical e botões de chamada. [![][OSS]](https://github.com/ayuslharora/whatsapp-touchbar) ![][FREE] ![][NAT]
 * [Mezon](https://mezon.ai/) - Uma nova forma de se comunicar com sua equipe. É gratuito, mais rápido, mais bem organizado e melhor para o trabalho remoto. [![][FREE] ![][OSS]](https://github.com/mezonai/mezon)
 
 ### Clientes de E-mail

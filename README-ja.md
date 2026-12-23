@@ -1176,6 +1176,7 @@ Awesome Mac
 * [WeChat](https://apps.apple.com/app/wechat/id836500024?platform=mac) - Mac用の公式WeChatアプリ。 ![][FREE] ![][APP]
 * [WeeChat](https://weechat.org/) - 拡張可能なコマンドラインチャットクライアント。 ![][FREE]
 * [WhatsApp Desktop](https://apps.apple.com/us/app/whatsapp/id310633997?platform=mac) - Mac App Storeで利用可能なデスクトップ版WhatsApp。 ![][APP]
+* [WhatsApp Touch Bar](https://github.com/ayuslharora/whatsapp-touchbar) - デバイス上で作られる返信候補、文法の修正、通話ボタンを備えた、非公式でオープンソースの WhatsApp 用 Touch Bar コントロール。 [![][OSS]](https://github.com/ayuslharora/whatsapp-touchbar) ![][FREE] ![][NAT]
 * [Mezon](https://mezon.ai/) - チームとのコミュニケーションの新しい方法。無料で、より高速、より整理され、リモートワークに最適。 [![][FREE] ![][OSS]](https://github.com/mezonai/mezon)
 
 ### メールクライアント
