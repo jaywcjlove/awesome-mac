@@ -1950,6 +1950,7 @@ Awesome Mac
 * [Lungo](https://sindresorhus.com/lungo) - Macのスリープを防止。 [![][APP]](https://apps.apple.com/us/app/lungo/id1263070803?platform=mac)
 * [LaunchNext](https://github.com/RoversX/LaunchNext) - クラシックなLaunchpad体験を再現、昔のmacOSを追体験。 [![][OSS]](https://github.com/RoversX/LaunchNext) ![][FREE]
 * [lo-rain](https://lo.cafe/lo-rain) - デスクトップやアプリの上にカスタマイズ可能な雨を降らせ、Dockにはしぶきエフェクトも。
+* [Magical Touch](https://wskncode.github.io/magicaltouch/) - Apple Magic Mouse に静かな 1/2/3 本指タップ（無料）と 3 本指ドラッグ・ウィンドウ操作（Pro トライアル）を追加します。 ![][NAT]
 * [Memo](http://memo-app.net/) - シンプルでエレガントなアプリ。Touch IDを使ってさらに素早くメモのロックを解除。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1212409035?platform=mac)
 * [MirrorAct](https://mirroract.com) - iPhone、iPad、Android スマートフォンをケーブルまたはワイヤレスでミラーリングし、デバイスフレームを付けて撮影・録画できるオープンソースアプリ。 [![][OSS]](https://github.com/sopitz/MirrorAct) ![][FREE] ![][NAT]
 * [Mirrorcord](https://az-13.github.io/mirrorcord/) - iPhone ミラーリングが使えない Mac で、USB 接続した iPhone をウィンドウに表示して操作できるオープンソースアプリ。 [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
