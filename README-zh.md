@@ -246,6 +246,7 @@ Awesome Mac
         * [EditorConfig](https://plugins.jetbrains.com/plugin/7294-editorconfig) - 帮助开发者在不同的编辑器和 IDE 之间定义和维护一致的代码风格。
         * [Material Theme UI](https://plugins.jetbrains.com/plugin/8006-material-theme-ui) - Google 为 React 开发的主题。
 * [Kagan](https://kagan.sh) - 开源的编码智能体桌面 IDE，每个线程使用独立的 Git 工作树。 [![][OSS]](https://github.com/kagan-sh/kagan) ![][FREE] ![][NAT]
+* [ket](https://ketapp.dev) - 开源的编码智能体工作区，可并行运行多个智能体，每个智能体使用独立的 Git 工作树，并可通过 iPhone 和 iPad 应用回复它们。 [![][OSS]](https://github.com/ketapp/ket) ![][FREE] ![][NAT]
 * [LightTable](http://lighttable.com/) - 下一代代码编辑器。[![][OSS]](https://github.com/LightTable/LightTable) ![][FREE]
 * [LiteEdit](https://arietan.github.io/lite-edit/) - 轻量级原生代码编辑器，仅1MB大小，支持语法高亮和文件树。 [![][OSS]](https://github.com/arietan/lite-edit) ![][FREE]
 * [MacPad](https://github.com/nks-hub/nks-macpad) - 带草稿恢复和置顶笔记的原生标签页文本编辑器，目前需从源码构建。 [![][OSS]](https://github.com/nks-hub/nks-macpad) ![][FREE]
