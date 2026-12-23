@@ -551,6 +551,8 @@ Awesome Mac
 * [Blender](https://www.blender.org/) - 全功能可扩展的跨平台 3D 内容套件。[![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - 一个完整的开源颜色处理工具！ [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - 开源摄影工作流程应用程序和 RAW 开发工具。[![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
+* [DrawMini](https://drawmini.com) - 免费的浏览器绘图应用，采用 Windows 11 画图布局，适合没有 Windows 的 Mac 用户，无需账号，没有 AI 功能。 ![][FREE]
+
 * [Figma](https://www.figma.com/) - 一款基于 Web 的实时协作的云设计软件。 ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 字体编辑工具。 [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - 图像编辑软件，号称 Linux 下的 PhotoShop，同时有 Mac 版本。[![][OSS]](https://www.gimp.org/source/#gimp-source-code)

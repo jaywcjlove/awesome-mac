@@ -703,6 +703,8 @@ Awesome Mac
 * [Blender](https://www.blender.org/) - 무료 오픈 소스 3D 제작 소프트웨어. [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - 오픈 소스 색상 조작 및 선택 도구. [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - 오픈 소스 사진 워크플로우 및 RAW 현상 프로그램. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
+* [DrawMini](https://drawmini.com) - Windows 11 그림판 레이아웃을 재현한 무료 브라우저 그림 앱으로, Windows가 없는 Mac 사용자를 위한 앱이며 계정과 AI 기능이 없습니다. ![][FREE]
+
 * [Figma](https://www.figma.com/) - 벡터 그래픽과 UI 프로토타이핑을 위한 협업 디자인 도구. ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 무료 오픈 소스 글꼴 편집기. [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - GNU 이미지 조작 프로그램. [![][OSS]](https://www.gimp.org/source/#gimp-source-code)
