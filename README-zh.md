@@ -2138,6 +2138,7 @@ Awesome Mac
 * [Nudge](https://nudge.run) - 键盘快捷键和拖拽手势窗口管理工具。[![][OSS]](https://github.com/mikusnuz/nudge) ![][FREE]
 * [Magnet](http://magnet.crowdcafe.com/) - 一个窗口管理器，可以保持工作空间的组织。 [![][APP]](https://apps.apple.com/cn/app/id441258766?platform=mac)
 * [Open Contexts](https://opencontexts.app/) - 开源窗口切换器，提供常驻应用栏和可保存的窗口分组。 [![][OSS]](https://github.com/zshnb/open-contexts) ![][FREE]
+* [OpenTaskbar](https://github.com/lso2/OpenTaskbar) - Windows 10 风格的任务栏，提供开始菜单、窗口预览、系统托盘和日历。 ![][FREE] ![][NAT]
 * [ordino](https://ordino-app.github.io/ordino/) - 一键整理显示器上所有窗口的菜单栏应用，布局会根据窗口数量和屏幕形状自动调整。 [![][OSS]](https://github.com/ordino-app/ordino) ![][FREE]
 * [Pilot](https://www.pilotformac.com) - 开源的平铺式窗口管理器和带 AI 的启动器，点击键盘图上的按键即可设置 Hyper 键绑定，并可一键更换顶栏、Dock、光标和应用的主题。 [![][OSS]](https://github.com/banozz0/pilot) ![][FREE] ![][NAT]
 * [Plonk](https://github.com/ostapondo/plonk) - 菜单栏窗口管理器，支持分区吸附、快捷键，以及可重新启动应用并把每个窗口放回原显示器的工作区；AI 助手也能通过 MCP 来驱动它。 [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
