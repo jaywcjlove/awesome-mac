@@ -701,6 +701,7 @@ Awesome Mac
 * [Affinity Designer](https://affinity.serif.com/en-us/designer/) - 전문적인 그래픽 디자인 소프트웨어.
 * [Affinity Photo](https://affinity.serif.com/en-us/photo/) - 전문적인 이미지 편집 소프트웨어.
 * [Blender](https://www.blender.org/) - 무료 오픈 소스 3D 제작 소프트웨어. [![][OSS] ![][FREE]](https://developer.blender.org/)
+* [CadRoam](https://cadroam.com) - DWG, DXF, STEP, IGES, SolidWorks, JT, STL 파일을 오프라인으로 보고 부품 분리 표시와 PDF 보고서를 지원하는 뷰어. [![][APP]](https://apps.apple.com/app/id6793832526?platform=mac)
 * [Colorpicker](https://colorpicker.fr/) - 오픈 소스 색상 조작 및 선택 도구. [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - 오픈 소스 사진 워크플로우 및 RAW 현상 프로그램. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Figma](https://www.figma.com/) - 벡터 그래픽과 UI 프로토타이핑을 위한 협업 디자인 도구. ![][FREE]

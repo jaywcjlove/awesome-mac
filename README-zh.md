@@ -549,6 +549,7 @@ Awesome Mac
 * [Amadine](https://amadine.com) - 一款矢量绘图应用程序，将图形设计师所需的一切包装在一个整洁直观的界面中。
 * [Art Text 3](https://www.belightsoft.com/art-text/) - 生成各种特效字体。
 * [Blender](https://www.blender.org/) - 全功能可扩展的跨平台 3D 内容套件。[![][OSS] ![][FREE]](https://developer.blender.org/)
+* [CadRoam](https://cadroam.com) - 离线查看 DWG、DXF、STEP、IGES、SolidWorks、JT 和 STL 文件，支持零件隔离显示和 PDF 报告。 [![][APP]](https://apps.apple.com/app/id6793832526?platform=mac)
 * [Colorpicker](https://colorpicker.fr/) - 一个完整的开源颜色处理工具！ [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - 开源摄影工作流程应用程序和 RAW 开发工具。[![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Figma](https://www.figma.com/) - 一款基于 Web 的实时协作的云设计软件。 ![][FREE]
