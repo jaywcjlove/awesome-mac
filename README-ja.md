@@ -2278,6 +2278,7 @@ Awesome Mac
 * [Gray](https://github.com/zenangst/Gray) - アプリごとのライト/ダークモード切り替え。 ![][FREE] [![][OSS]](https://github.com/zenangst/Gray)
 * [HandShaker](http://www.smartisan.com/apps/handshaker) - MacでAndroidスマートフォンのコンテンツを管理。 ![][FREE]
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - Apple Silicon MacBook 向けのオープンソース充電上限ツール。リアルタイムの電力フローと長期的なバッテリー状態を表示。 [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
+* [HogWatch](https://thelastsheep.github.io/hogwatch/) - 7種類のUIテーマ、30日間のSQLite履歴、ファイルロック検出、ローカル読み取り専用AI MCPを備えたネイティブSwiftUIシステムモニター。 [![][OSS]](https://github.com/TheLastSheep/hogwatch) ![][FREE]
 * [IconCraft](https://iconcraft.co) - 任意のMacアプリに、見慣れた名前とアイコンを付けられます。アプリ本体は変更されません。 [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - メニューバー向けの高度なシステムモニター。
 * [iStats](https://github.com/Chris911/iStats) - コマンドライン対応のシステム情報ツール。 [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)

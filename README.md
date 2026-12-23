@@ -2306,6 +2306,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Gray](https://github.com/zenangst/Gray) - Per-app light/dark mode switcher. ![][FREE] [![][OSS]](https://github.com/zenangst/Gray)
 * [HandShaker](https://www.smartisan.com/apps/handshaker) - Manage Android phone content on Mac. ![][FREE]
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - Open-source charge limiter with live power flow and long-term battery health for Apple Silicon MacBooks. [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
+* [HogWatch](https://thelastsheep.github.io/hogwatch/) - Zero-Electron native SwiftUI system monitor with 7 UI themes, 30-day SQLite history, file-lock finder, and local read-only AI MCP. [![][OSS]](https://github.com/TheLastSheep/hogwatch) ![][FREE]
 * [IconCraft](https://iconcraft.co) - Give any Mac app the name and icon you already know. The app underneath does not change. [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - Advanced system monitor for menubar.
 * [iStats](https://github.com/Chris911/iStats) - Command-line system information tool. [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
