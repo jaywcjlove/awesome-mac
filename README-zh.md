@@ -1514,6 +1514,7 @@ Awesome Mac
 
 * [Deadbolt](https://github.com/alichtman/deadbolt) - 开源文件加密工具。 [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
 * [AI Access Auditor](https://dirmedmr-alt.github.io/ai-access-auditor/) - 查看并撤销 Claude Code、Codex、Cursor 等 AI 编程代理在 Mac 上的访问权限。 [![][OSS]](https://github.com/dirmedmr-alt/ai-access-auditor) ![][FREE]
+* [AI Agent bar](https://aiagentbar.com/zh-CN/) - 原生 macOS 菜单栏应用，用于检测与卸载 Codex、Claude Code、Cursor、Gemini CLI、Windsurf、Copilot CLI、Antigravity、Devin 中的用户与管理员 Hook。 ![][NAT]
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 用于扫描恶意软件、广告软件和网页威胁的安全工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/apple-store/id1068435535?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 恶意软件会自行安装，以确保它在重新引导时自动重新执行。
 * [BTC Migration Kit](https://btcmigrationkit.com) - 开源工具，找出公钥已在链上公开的比特币输出（BIP 362），并生成未签名的 PSBT，用你现有的签名设备转移它们。 [![][OSS]](https://github.com/btcmigrationkit/btc-migration-kit)

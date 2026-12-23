@@ -1557,6 +1557,7 @@ Awesome Mac
 ## セキュリティツール
 
 * [AI Access Auditor](https://dirmedmr-alt.github.io/ai-access-auditor/) - Claude Code、Codex、Cursor などの AI コーディングエージェントが Mac 上でアクセスできるものを確認し、取り消せるツール。 [![][OSS]](https://github.com/dirmedmr-alt/ai-access-auditor) ![][FREE]
+* [AI Agent bar](https://aiagentbar.com/ja/) - Codex、Claude Code、Cursor、Gemini CLI、Windsurf、Copilot CLI、Antigravity、Devin のユーザーおよび管理者フックを検出・アンインストールするネイティブ macOS メニューバーアプリ。 ![][NAT]
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - マルウェア、アドウェア、Web脅威を検出するセキュリティツール。 ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1068435535?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 何かが永続的にインストールされるたびにアラートを出す。 [![][OSS]](https://github.com/objective-see/BlockBlock)
 * [BTC Migration Kit](https://btcmigrationkit.com) - 公開鍵がすでにチェーン上に現れているビットコインの出力（BIP 362）を見つけ、今使っている署名デバイスで移すための未署名 PSBT を作るオープンソースツール。 [![][OSS]](https://github.com/btcmigrationkit/btc-migration-kit)
