@@ -999,6 +999,7 @@ Awesome Mac
 
 * [Adium](https://adium.im/) - Mac OS X용 무료 인스턴트 메시징 앱. ![][FREE]
 * [Bellcote](https://github.com/ahmetmemiguven/Bellcote) - SwiftUI로 만든 Liquid Glass 팝오버 방식의 비공식 WhatsApp Web 네이티브 메뉴 막대 클라이언트. [![][OSS]](https://github.com/ahmetmemiguven/Bellcote) ![][FREE]
+* [BizLink](https://github.com/remyweinstein/bizlink) - 온프레미스 Skype for Business Server용 비공식 클라이언트로 채팅, 통화, 화면 공유, 회의를 지원. [![][OSS]](https://github.com/remyweinstein/bizlink) ![][FREE]
 * [Caprine](https://github.com/sindresorhus/caprine) - 프라이버시 중심의 Facebook Messenger 앱. ![][OSS] ![][FREE]
 * [DingTalk](https://www.dingtalk.com/en) - 팀 커뮤니케이션과 협업을 위한 플랫폼. ![][FREE]
 * [Discord](https://discord.com/) - 음성, 텍스트, 커뮤니티 중심의 채팅 플랫폼. ![][FREE]
