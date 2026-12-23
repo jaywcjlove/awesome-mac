@@ -1016,6 +1016,7 @@ Awesome Mac
 * [Trina AX](https://ax.trina.app) - 공용 드라이브, 채팅방, 사람별 폴더 권한을 갖춘 셀프 호스팅 팀 AI 워크스페이스. [![][OSS]](https://github.com/trina-app/trina-ax) ![][FREE]
 * [Wavebox](https://wavebox.io) - 웹 앱과 팀 도구를 정리해 쓰는 브라우저형 워크스페이스.
 * [WhatsApp](https://www.whatsapp.com/) - 전 세계적으로 사용되는 메시징 앱. ![][FREE]
+* [WhatsApp Touch Bar](https://github.com/ayuslharora/whatsapp-touchbar) - 기기에서 만드는 추천 답장, 문법 교정, 통화 버튼을 제공하는 비공식 오픈 소스 WhatsApp용 Touch Bar 컨트롤. [![][OSS]](https://github.com/ayuslharora/whatsapp-touchbar) ![][FREE] ![][NAT]
 
 ### 이메일 클라이언트
 
