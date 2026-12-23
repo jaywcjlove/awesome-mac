@@ -291,6 +291,7 @@ Awesome Mac
 * [Swifka](https://github.com/Ender-Wang/Swifka) - 只读 Kafka 监控工具，可安全查看主题、消息和消费状态。 [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
 * [Configs](https://github.com/iHongRen/configEditor) - 配置文件管理器，用于快速查看、编辑和管理配置文件。 [![][OSS]](https://github.com/iHongRen/configEditor) ![][FREE]
 * [ContextRing](https://github.com/vladsboev-web/ContextRing) - 面向 Google Antigravity 2.0 的原生 macOS 悬浮上下文监控环与菜单栏工具，提供本地上下文拆解及 24 小时/7 天统计。 [![][OSS]](https://github.com/vladsboev-web/ContextRing) ![][FREE] ![][NAT]
+* [Continua](https://continua-nu.vercel.app/download/#beta-test) - 未签名的实验性测试版，旨在保留因使用额度限制中断的 Codex Desktop 编程任务，并在额度恢复后尝试继续原任务。 ![][FREE]
 * [CubicBezier](https://github.com/isaced/CubicBezier) - 一个适用于 macOS 的贝塞尔曲线生成器。 [![][OSS]](https://github.com/isaced/CubicBezier) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cubicbezier/id1228492117?platform=mac)
 * [DevDock](https://github.com/Osama-Yusuf/devdock) - 开发服务器与端口监视器，显示 Mac 上运行的开发服务器分别属于哪个项目和终端会话。 [![][OSS]](https://github.com/Osama-Yusuf/devdock) ![][FREE]
 * [DevHub](https://wangchujiang.com/DevHub/) - 一个功能丰富的离线应用程序，精心制作，以支持开发人员在他们的日常任务。![][FREE] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
