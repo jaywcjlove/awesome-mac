@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:35:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:11:10 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>DockDart</title>
+      <link>https://www.dockdart.com</link>
+      <guid isPermaLink="false">0ac8829b040804189dc4abc09c171656effd92b2:DockDart</guid>
+      <pubDate>Wed, 23 Dec 2026 14:11:10 GMT</pubDate>
+      <category>Utilities / Window Management</category>
+      <description>Category: Utilities / Window Management
+App: DockDart
+Description: Dock sidebar for one-click access to apps, open browser tabs, AI chats, Notion notes, live window previews, and everyday Mac utilities.
+Website: https://www.dockdart.com
+Commit: Add DockDart to Window Management (#5539)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2</description>
+      <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: DockDart<br/>Description: Dock sidebar for one-click access to apps, open browser tabs, AI chats, Notion notes, live window previews, and everyday Mac utilities.<br/>Website: https://www.dockdart.com<br/>Commit: Add DockDart to Window Management (#5539)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2]]></content:encoded>
+    </item>
     <item>
       <title>SpaceO</title>
       <link>https://www.parthjadhav.com/products/spaceo</link>
@@ -722,21 +736,6 @@ Open Source: https://github.com/marekkijo/7zip-mac
 Commit: Add 7-Zip for Mac (#5976)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe</description>
       <content:encoded><![CDATA[Category: Utilities / File Organization Tools<br/>App: 7-Zip for Mac<br/>Description: Native port of the 7-Zip File Manager that lets you browse archives before extracting, with Finder menu and checksums.<br/>Open Source: https://github.com/marekkijo/7zip-mac<br/>Commit: Add 7-Zip for Mac (#5976)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenBot</title>
-      <link>https://open.bot</link>
-      <guid isPermaLink="false">19f7ec10a56227a527bc54a75f966681537aa1c8:OpenBot</guid>
-      <pubDate>Thu, 17 Dec 2026 14:12:36 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: OpenBot
-Description: Desktop workspace for AI coworkers that each get their own computer and browser, with your choice of models, MCP tools and agents.
-Website: https://open.bot
-Open Source: https://github.com/CopilotKit/OpenBot
-Commit: Add OpenBot by CopilotKit (#5967)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: OpenBot<br/>Description: Desktop workspace for AI coworkers that each get their own computer and browser, with your choice of models, MCP tools and agents.<br/>Website: https://open.bot<br/>Open Source: https://github.com/CopilotKit/OpenBot<br/>Commit: Add OpenBot by CopilotKit (#5967)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/19f7ec10a56227a527bc54a75f966681537aa1c8]]></content:encoded>
     </item>
   </channel>
 </rss>
