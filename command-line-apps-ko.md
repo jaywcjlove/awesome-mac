@@ -165,6 +165,7 @@
 * [bash-it](https://github.com/Bash-it/bash-it) - 커뮤니티 기반의 bash 프레임워크.![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - 구문 강조 및 Git 통합 기능이 있는 `cat(1)` 클론. [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - 배터리 최대 충전량을 제한하는 macOS 명령줄 도구. [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
+* [ClosedLoop AI CLI](https://closedloop.sh/docs/cli/overview) - 원문에 연결된 고객 근거를 검색하고 개발 작업을 기록하는 CLI로, Node.js 22.12+와 계정이 필요하며 매월 100,000 크레딧의 무료 한도와 유료 요금제를 제공합니다.
 * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 향수를 불러일으키는 빈티지 스타일의 터미널. [![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)
 * [Cakebrew](http://www.cakebrew.com) - [Homebrew](http://brew.sh)를 위한 GUI 클라이언트. 명령어를 사용하지 않고도 소프트웨어 설치, 확인, 제거 가능. [![][OSS] ![][FREE]](https://github.com/brunophilipe/Cakebrew/)
 * [Clipport](https://github.com/arihantsethia/clipport) - Mac 클립보드 텍스트와 스크린샷을 원격 iTerm SSH 세션에 붙여넣습니다. [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]

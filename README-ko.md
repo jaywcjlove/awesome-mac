@@ -462,6 +462,7 @@ Awesome Mac
 * [Cacher](https://www.cacher.io/) - 클라우드 기반 코드 스니펫 관리자.
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Claude Code, Codex, OpenCode 등 AI 코딩 에이전트의 설정과 모델 전환을 관리하는 크로스 플랫폼 데스크톱 도구입니다. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - DerivedData, 캐시, 아카이브, 오래된 시뮬레이터와 런타임 등 Xcode가 남기는 데이터를 정리해 디스크 공간을 확보하는 오픈소스 도구입니다. [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
+* [ClosedLoop AI CLI](https://closedloop.sh/docs/cli/overview) - 원문에 연결된 고객 근거를 검색하고 개발 작업을 기록하는 CLI로, Node.js 22.12+와 계정이 필요하며 매월 100,000 크레딧의 무료 한도와 유료 요금제를 제공합니다.
 * [CodeKit](https://codekitapp.com/) - 컴파일 및 최적화 도구.
 * [CodeMenu](https://extiri.com/codemenu.html) - 고급 스니펫 관리자.
 * [CoilPad](https://coilpad.com) - 네이티브 Python 스크래치패드. ![][FREE]

@@ -172,6 +172,7 @@ Awesome Command Line Apps
 * [Clipport](https://github.com/arihantsethia/clipport) - MacのクリップボードテキストやスクリーンショットをリモートのiTerm SSHセッションへ貼り付け。 [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [ccat](https://github.com/jingweno/ccat) - catと同様に動作するが、シンタックスハイライト付きでコンテンツを表示するカラーリングcat。 [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
 * [ClamAV](https://www.clamav.net/) - クロスプラットフォームのオープンソースアンチウイルスエンジン。 [![][OSS]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
+* [ClosedLoop AI CLI](https://closedloop.sh/docs/cli/overview) - 原文に紐付く顧客情報の検索と開発作業の記録を行うCLIで、Node.js 22.12以降とアカウントが必要となり、月100,000クレジットの無料枠と有料プランがあります。
 * [cmatrix](https://github.com/abishekvashok/cmatrix/) - 映画「マトリックス」にインスパイアされたターミナルスクリーンセーバー。 [![][OSS]](https://github.com/abishekvashok/cmatrix/) ![][FREE]
 * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 古いブラウン管ディスプレイを模倣した見た目の良いターミナルエミュレーター。 [![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)
 * [CSV2Notion Neo](https://github.com/TheAcharya/csv2notion-neo) - CSVまたはJSONデータを画像付きでNotionデータベースにアップロード＆マージ。 [![][OSS]](https://github.com/TheAcharya/csv2notion-neo) ![][FREE]
