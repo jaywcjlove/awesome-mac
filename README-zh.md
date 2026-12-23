@@ -1934,6 +1934,7 @@ Awesome Mac
 * [Vorssaint](https://vorssaint.com) - 开源菜单栏工具箱，可用于应用级音量、系统监控、窗口控制、剪贴板历史、保持唤醒和应用清理。 [![][OSS]](https://github.com/vorssaint/vorssaint-utils) ![][FREE] ![][NAT]
 * [Vortex](https://vortex-notch.web.app) - MacBook 刘海应用，集专注计时器、剪贴板历史、自动接收新构建的文件暂存架、带 OCR 的屏幕截取任务，以及 Claude Code 能用却看不到的密钥于一体。 [![][OSS]](https://github.com/OrtexIsArtem/vortex) ![][FREE] ![][NAT]
 * [WandelBar](https://github.com/alexiosus/WandelBar) - 使用模糊、色调、阴影、纹理、预设和每个空间的设置自定义菜单栏背景。 [![][OSS]](https://github.com/alexiosus/WandelBar) ![][FREE] ![][NAT]
+* [Warden](https://www.getwarden.org/) - 锁定键盘、鼠标和触控板，同时保持屏幕内容可见。
 * [Whoprrr](https://whoprrr.app/?from=github) - 开源菜单栏应用，集窗口吸附、剪贴板历史、按键与鼠标重映射、系统均衡器、虚拟麦克风和显示器控制于一体，并可在设备变化时通过配方自动切换设置。 [![][OSS]](https://github.com/ticodb/whoprrr) ![][NAT]
 * [Xbar](https://xbarapp.com/) - 将任何脚本或程序的输出作为小工具放入 macOS 菜单栏(原 BitBar)[![][OSS] ![][FREE]](https://github.com/matryer/xbar)
 * [YANA](https://github.com/veaceslavmafteiaevoluta/yana) - 将 MacBook 刘海变成灵动岛，提供媒体控制、音量和亮度提示、通知、信息、iPhone 通话、日历、天气、计时器和文件暂存架。 [![][OSS]](https://github.com/veaceslavmafteiaevoluta/yana) ![][FREE] ![][NAT]
