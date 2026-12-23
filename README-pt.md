@@ -266,6 +266,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Marp](https://marp.app) - Criador de apresentações em Markdown com suporte multiplataforma. [![][OSS]](https://github.com/marp-team/marp) ![][FREE]
 * [Marxico](https://marxi.co/) - Editor de Markdown delicado para o Evernote. Armazenamento e sincronização confiáveis.
 * [MDViewer](https://mmmikael.github.io/mdviewer/) - Visualizador rápido de Markdown com recarregamento ao vivo, pré-visualizações do Quick Look, Mermaid, matemática e resumos opcionais por IA, com seu próprio modelo ou um modelo local. [![][OSS]](https://github.com/mmmikael/mdviewer) ![][FREE]
+* [MinimalMD](https://skemenov.com/md/) - Visualizador de Markdown somente leitura que acompanha ao vivo o que agentes de IA escrevem, com pré-visualizações do Quick Look e sem acesso à rede. ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6808280979?platform=mac)
 * [MWeb](https://www.mweb.im/) - App de escrita profissional em Markdown e gerador de blogs estáticos.
 * [Obsidian](https://obsidian.md) - Um segundo cérebro, para você, para sempre.
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - Leitor de especificações, documentação e changelogs em Markdown gerados por ferramentas de IA. [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/app/id6758722045?platform=mac)
