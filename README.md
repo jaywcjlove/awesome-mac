@@ -2241,6 +2241,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [PC Mode](https://github.com/getguruhat/PCMode) - Free app that brings Windows habits to your Mac: delete from Finder with the Delete key, cut and move files with ⌘X and ⌘V, and switch individual windows with ⌘Tab. [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [QSpace](https://qspace.awehunt.com) - A clean and efficient Multi-view File Manager. [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - Add new functionality to the macOS Finder context menu.  [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
+* [Sonar](https://mysonar.app/) - Native GPU-rendered cross-platform file manager built with Go, supporting multi-tab split views, in-place preview and editing, global search, SSH/SFTP, Sonar Connect device access, and S3-compatible object storage. [![][OSS]](https://github.com/11ucas/Sonar) ![][FREE]
 * [Strata Files](https://stratafiles.app) - Open-source file manager and Finder alternative with instant search, live folder sizes, a disk usage map and dual pane. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - Finder extension for opening selected files or folders with custom app shortcuts.
 * [TotalFinder](https://totalfinder.binaryage.com/) - Chrome-styled Finder substitute.

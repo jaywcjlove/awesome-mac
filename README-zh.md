@@ -2204,6 +2204,7 @@ Awesome Mac
 * [RClick](https://github.com/wflixu/RClick) - 一款简洁实用的 Finder 右键菜单增强工具 [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
 * [SaneClick](https://saneclick.com) - 为 Finder 右键菜单增加文件处理、转换和开发者操作。 [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [Shuffle](https://shuffleapp.co) - 使用 Rust 构建的 GPU 渲染高速文件管理器，Finder 的替代品。 [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
+* [Sonar](https://mysonar.app/) - 基于 Go 的原生 GPU 渲染跨平台文件管理器，支持多标签分屏、多格式预览与原地编辑、全局快搜、SSH/SFTP 与多设备互联，以及 S3 兼容对象存储管理。 [![][OSS]](https://github.com/11ucas/Sonar) ![][FREE]
 * [Strata Files](https://stratafiles.app) - 开源文件管理器和 Finder 替代品，支持即时搜索、实时文件夹大小、磁盘占用图和双栏视图。 [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - 用常用应用快速打开所选文件或文件夹的 Finder 扩展。
 * [TotalFinder](http://totalfinder.binaryage.com/) - 强大的 Finder 替代者，界面风格像 Chrome。
