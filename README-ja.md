@@ -1894,6 +1894,7 @@ Awesome Mac
 * [Sweep](https://github.com/amlun/sweep) - キャッシュ、ログ、開発ツールやAIツールのデータを確認用のリストにまとめるオープンソースのクリーンアップ・容量整理ツール。スキャンは読み取りのみで、結果はデフォルトで未選択のまま、確認するまでゴミ箱には移動しません。 [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - アプリを関連ファイルごとアンインストールし、削除済みアプリの残りファイルを見つけ、開発者キャッシュを消去し、ディスク使用量を表示して壊れた設定をリセットする、すべてゴミ箱へ移すオープンソースのクリーナー。 [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 項目をゴミ箱へ移すだけのオープンソースのディスククリーナー。重複ファイルの削除前にプロジェクトのスクリプトが参照していないか確認。 [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [Winnow](https://chengffei.github.io/winnow/) - 重複ファイル、空のフォルダ、入れ子のフォルダ、乱れたファイル名を片付けるオープンソースのクリーナー。NAS や SMB ドライブにも対応し、操作の前に各ファイルを再確認して、取り消せるステージングフォルダへ移動する。 [![][OSS]](https://github.com/chengffei/winnow) ![][FREE] ![][NAT]
 
 ### ファイル管理ツール
 
