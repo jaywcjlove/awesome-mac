@@ -618,6 +618,7 @@ Awesome Mac
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 가상 머신 없이 Linux GUI 앱을 실행할 수 있는 Wayland 컴포지터. [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - 실시간 리소스 모니터링과 통합 터미널을 제공하는 Apple container 런타임용 네이티브 SwiftUI 작업 공간. [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]
 * [GhostVM](https://github.com/groundwater/GhostVM) - 격리된 macOS 가상 머신 작업 공간을 생성하고 관리하는 가상화 도구입니다. ![][FREE]
+* [kosa8](https://kosa8.com) - AI 에이전트를 위한 포스트 양자 사이버보안 인프라. 스냅샷, 되감기, 포크가 가능한 microVM에서 Docker 컨테이너와 에이전트 샌드박스를 실행.
 * [Hangar](https://hangar.bot) - AI 코딩 에이전트를 macOS, Linux, Windows 가상 머신에서 실행하며, 허용 목록 기반 네트워크 접근과 스냅샷을 지원합니다. [![][OSS]](https://github.com/baseguard/hangar) ![][FREE] ![][NAT]
 * [Inquiline](https://github.com/inquiline-app/inquiline) - Apple Silicon에서 실제 Android 15를 실행해 각 Android 앱을 독립된 Mac 앱으로 만들고, 모든 앱 위의 Gemini, 데스크톱 Android 위젯, 앱별 광고 차단을 지원합니다. [![][OSS]](https://github.com/inquiline-app/inquiline) ![][FREE] ![][NAT]
 * [Mac Android Subsystem](https://harkhowalia-1.github.io/MacSubsystemForAndroid/) - Apple Silicon에서 Android 앱을 실행하며, 각 앱이 별도의 Mac 창과 Dock 아이콘을 가집니다. [![][OSS]](https://github.com/harkhowalia-1/MacSubsystemForAndroid) ![][FREE]
