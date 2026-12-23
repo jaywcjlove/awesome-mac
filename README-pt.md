@@ -834,6 +834,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas de Captura de Tela
 
+* [AuraSnap](https://aurasnapapp.com) - Suíte nativa para macOS com captura de tela, gravação com zoom automático, OCR offline de fórmulas matemáticas, tradução e histórico da área de transferência.
 * [capcap](https://capcap.skyrin.fun) - Ferramenta nativa de captura de tela na barra de menu, com captura ao pressionar Command duas vezes, anotação, captura com rolagem, embelezamento, fixação e envio de imagens para hospedagem. [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Descubra uma forma superior de capturar a tela do seu Mac.
 * [CloudApp](https://www.getcloudapp.com/) - Trabalhe na velocidade do olhar. ![][FREE]
