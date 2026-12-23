@@ -1408,6 +1408,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Buddy](https://github.com/projects-hacks/buddy) - Assistente de estudos no notch que explica em voz alta o que está na tela enquanto desenha sobre ela. [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - Consulte qualquer palavra na tela com ⌥A, inclusive em PDFs e imagens, e salve-a em uma biblioteca local pesquisável. ![][FREE]
 * [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - Aplicativo macOS em SwiftUI sem dependências para aprender piano, com partituras vetoriais, visão cascata, teclado MIDI e detecção acústica de notas por microfone, além de catálogo gratuito do Mutopia. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
+* [Rookaby](https://rookaby.com/) - Apresenta o xadrez a crianças de dois a seis anos com histórias narradas e jogos curtos com uma peça por vez, sem precisar ler. [![][APP]](https://apps.apple.com/app/id6804423057?platform=mac)
 * [Wokabulary](https://wokabulary.com/) - Reúna, pratique e organize seu próprio vocabulário de idiomas estrangeiros. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
 ## Finanças

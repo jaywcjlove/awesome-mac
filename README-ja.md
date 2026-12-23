@@ -1533,6 +1533,7 @@ Awesome Mac
 * [Buddy](https://github.com/projects-hacks/buddy) - ノッチに常駐する学習アシスタント。画面の内容を声で説明しながら、その上に書き込んで示す。 [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - ⌥A で PDF や画像を含む画面上の任意の単語を調べ、検索可能なローカル単語帳に保存。 ![][FREE]
 * [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - ベクター楽譜描画、ウォーターフォール表示、MIDI キーボード＆マイク音程検出、無料 Mutopia 曲カタログを備えた依存関係ゼロの SwiftUI macOS ピアノ学習アプリ。 [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
+* [Rookaby](https://rookaby.com/) - 2〜6 歳向けのチェス入門アプリ。ナレーション付きの物語と、駒を 1 種類ずつ使う短いゲームで学べ、文字が読めなくても遊べます。 [![][APP]](https://apps.apple.com/app/id6804423057?platform=mac)
 * [Wokabulary](https://wokabulary.com/) - 個人の外国語語彙を収集、練習、整理。 [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
 ## ファイナンス
