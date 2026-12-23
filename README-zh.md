@@ -1438,6 +1438,7 @@ Awesome Mac
 * [Donut Browser](https://donutbrowser.com/) - 反检测浏览器，每个配置文件都有独立的指纹、Cookie 和代理，无需账号，不收集遥测数据。 [![][OSS]](https://github.com/donutbrowser/donutbrowser) ![][FREE]
 * [Firefox](http://www.firefox.com.cn/) - 由 Mozilla 开发的免费开源网页浏览器。![][FREE]
 * [Helium](https://helium.computer/) - 内置广告拦截的隐私导向 Chromium 浏览器。 [![][OSS]](https://github.com/imputnet/helium) ![][FREE]
+* [Kite](https://kite.khaisa.studio/) - 基于 Rust 和 Chromium (CEF) 的浏览器，提供垂直标签页、空间和分屏视图，可在侧边栏运行你自己的 Claude Code、Codex 或 ACP 代理，高风险操作前会先询问，并通过 MCP 向外部代理开放你的标签页。 [![][OSS]](https://github.com/khmuhtadin/kite) ![][FREE]
 * [Lilo](https://getlilo.app/) - 原生 WebKit 浏览器，提供 Arc 风格的空间、Chrome 扩展、侧边栏终端标签页，以及供 AI 代理使用的内置 MCP 服务器。 [![][OSS]](https://github.com/Alexays/Lilo) ![][FREE]
 * [Lun](https://lunbrowser.com/) - 小巧安静的 WebKit 浏览器，提供侧边栏标签页、空间、分屏视图、Chrome 扩展以及从 Arc 导入。 [![][OSS]](https://github.com/petterblaasmo/lun) ![][FREE]
 * [Meridian](https://undermove.github.io/meridian-browser/) - 基于 Chromium 的开源 Arc 风格浏览器，提供空间、固定标签页、命令栏、一键从 Arc 和 Chrome 导入，以及供 AI 代理使用的内置 MCP 服务器。 [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
