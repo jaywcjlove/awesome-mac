@@ -1863,6 +1863,7 @@ Awesome Mac
 * [DaisyDisk](https://daisydiskapp.com/) - ディスク使用量の分析とクリーナー。
 * [DiskPilot](https://diskpilot.live) - 各フォルダ（Docker、node_modules、Xcode DerivedData、AI ツールのキャッシュ）が何かを説明し、安全に削除できるものを示して、すべてをまずゴミ箱へ移動する、開発者向けの無料・オープンソースのストレージ分析ツール。 [![][OSS]](https://github.com/Devanshgoel-123/diskpilot) ![][FREE]
 * [DiskWise](https://github.com/DreamOfXM/diskwise) - 削除手段をゴミ箱への移動のみに限定したオープンソースのディスククリーナー。セッション内の元に戻すと各キャッシュ項目の説明に対応。 [![][OSS]](https://github.com/DreamOfXM/diskwise) ![][FREE]
+* [Diskwise](https://diskwise.app/) - 削除できるものを「安全に削除可」「再生成可」「判断はユーザー」の3つに分けて示し、APFS クローンを1回だけ数えて実際に空く容量を表示するメニューバー型ディスククリーナー。 ![Native App][Native Icon]
 * [Dusty](https://toprak.sh/dusty) - 固定の許可リスト内だけを削除し、削除前にすべてのパスを表示して、クリーンアップを取り消せるオープンソースのメニューバー型ディスククリーナー。 [![][OSS]](https://github.com/yagcioglutoprak/dusty) ![][FREE]
 * [Ebb](https://github.com/ege-arhan/ebb) - macOS、Windows、Linux 対応のオープンソースなディスククリーナー兼 AI ストレージビューア。読めるクリーンアップ計画を提示し、削除項目はゴミ箱へ移動して 90 日間取り消せる記録を残し、MCP 対応の AI クライアントに手伝わせても AI 自身が削除することはない。 [![][OSS]](https://github.com/ege-arhan/ebb) ![][FREE]
 * [Fresher](https://getfresher.app/) - 開発者向けのオープンソースなディスククリーナー。各カテゴリを平易な言葉で説明して危険度を示し、削除項目はゴミ箱へ移動し、ネットワーク通信は一切行わない。 [![][OSS]](https://github.com/AlexSergey/fresher) ![][FREE]
