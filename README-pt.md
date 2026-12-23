@@ -1426,6 +1426,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Cryptomator](https://cryptomator.org/) - Criptografia transparente multiplataforma do lado do cliente para seus arquivos na nuvem. [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - Ferramenta de código aberto para criptografar arquivos. [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [Vaultron](https://vaultronsoft.app/pt-br) - Cofre local offline com criptografia AES-256-GCM para fotos, vídeos e PDFs, com senha separada, visualizador em RAM e descriptografadores offline de código aberto. [![][APP]](https://apps.apple.com/app/id6832061157?platform=mac) ![][NAT]
 
 ## Ferramentas de Segurança
 
