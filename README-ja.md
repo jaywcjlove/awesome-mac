@@ -2080,6 +2080,7 @@ Awesome Mac
 * [QDuo](https://xueshi.dev/qduo/) - 任意のアプリでテキストを選択するとカーソル付近にポップアップを表示し、AIプロンプト、検索、テキスト変換、ショートカットアプリ、シェルスクリプトなど、自分で設定したアクションを実行。 [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
 * [Raycast](https://raycast.com?via=ae02) - 拡張機能、スニペット、ノート、AIを備えたランチャー。
 * [Rebind](https://rebind.moduix.dev) - キー、マウスボタン、トラックパッドのジェスチャーをショートカットやシステム操作に割り当てるオープンソースツール。 [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
+* [Recento Pro](https://1dot.ai/recento-pro) - スクリーンショットと録画、クリップボード履歴、ファイルシェルフ、時間計測、ラジアルランチャー、メニューバーのシステム情報をまとめたユーティリティ。 ![][NAT]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Raycast互換拡張、音声ワークフロー、読み上げ、メモリ、AIアクションを備えたオープンソースランチャー。 [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [RescueTime](https://www.rescuetime.com/) - 時間の使い方を記録して生産性レポートを出すツール。
 * [SuperCorners](https://supercorners.vercel.app/) - ホットコーナーをカスタム操作の起点に変えるツール。 [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
