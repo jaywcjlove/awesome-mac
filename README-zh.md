@@ -1357,6 +1357,7 @@ Awesome Mac
 * [FDM](https://www.freedownloadmanager.org/) -一款跨平台的下载管理器 ![][FREE]
 * [FOLX](http://mac.eltima.com/download-manager.html) - 一个 Mac osx 系统风格界面的下载管理工具。 ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - 支持 HTTP(S)、磁力链接和 `.torrent` 文件的开源下载管理器。 [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
+* [Hydra Torrent](https://hydratorrent.org/mac.html) - 开源 BitTorrent 客户端，带 VPN 断网保护（kill switch）、自动整理到 Plex 和 Jellyfin，并可从 qBittorrent 导入。已签名并经过公证，常驻菜单栏。 [![][OSS]](https://github.com/DelCtrlAlt33/hydra-torrent) ![][FREE]
 * [JDownloader](http://jdownloader.org/) - 用于链接、文件和网盘内容的下载管理器。![][FREE]
 * [MacGet](https://macget.suryansh.work/) - 原生开源下载管理器，可学习每个主机的连接上限，支持断点续传、接管浏览器下载，并支持视频和 BitTorrent。 [![][OSS]](https://github.com/Suryansh-Codes2209/Macget) ![][FREE] ![][NAT]
 * [Motrix](https://motrix.app/) - 支持 HTTP、FTP、BT、磁力链等协议的下载管理器。 [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]

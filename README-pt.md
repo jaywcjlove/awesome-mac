@@ -1265,6 +1265,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [FOLX](https://mac.eltima.com/download-manager.html) - Gerenciador de downloads gratuito para Mac OS X com uma interface verdadeiramente no estilo Mac. ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - Um acelerador e gerenciador de downloads poderoso, fácil de usar e totalmente gratuito. ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - Gerenciador de downloads de código aberto para HTTP(S), links magnet e arquivos `.torrent`. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
+* [Hydra Torrent](https://hydratorrent.org/mac.html) - Cliente BitTorrent de código aberto com kill switch de VPN, organização automática para Plex e Jellyfin e importação do qBittorrent. Assinado e notarizado, fica na barra de menus. [![][OSS]](https://github.com/DelCtrlAlt33/hydra-torrent) ![][FREE]
 * [JDownloader](https://jdownloader.org/) - Gerenciador de downloads de código aberto para links, arquivos e conteúdo hospedado. ![][FREE] ![][OSS]
 * [Motrix](https://motrix.app/) - Gerenciador de downloads para HTTP, FTP, BitTorrent, links magnet e muito mais. [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - Gerenciador de downloads leve com um mecanismo de transferência otimizado. ![][FREE]
