@@ -2054,6 +2054,7 @@ Awesome Mac
 * [Core Tunnel](https://codinn.com/tunnel/) - 管理你的 SSH。 [![][APP]](https://apps.apple.com/cn/app/core-tunnel/id1354318707?platform=mac)
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - 将屏幕使用记录自动生成你的日程时间线，支持本地 AI 模型。 [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - 在多显示器环境中将 macOS 的 Dock 锁定在一个屏幕上。 [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
+* [Ephedrine](https://github.com/3xyy/ephedrine) - 在 Claude Code 工作时保持 Mac 唤醒（合盖时也可以），Claude 完成后再让 Mac 正常睡眠。 [![][OSS]](https://github.com/3xyy/ephedrine) ![][FREE]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - 一款高效的 macOS 文件搜索工具，基于原生 Spotlight 引擎，支持极速搜索。[![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [FixTim](https://github.com/Lakr233/FixTim) - 无须重启即可修复 macOS 上的所有运行时的 bug。[![][OSS] ![][FREE]](https://github.com/Lakr233/FixTim)
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/zh/) - 通过 macFUSE 和 NTFS-3G 挂载外接 NTFS 磁盘并读写文件。 [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]

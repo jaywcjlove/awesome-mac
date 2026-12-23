@@ -2292,6 +2292,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Mac battery information and statistics.
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - Screen activity timeline with AI support. [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - Lock the macOS Dock to a single screen in a multi-monitor setup. [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
+* [Ephedrine](https://github.com/3xyy/ephedrine) - Keeps your Mac awake while Claude Code is working, even with the lid closed, then lets it sleep once Claude is done. [![][OSS]](https://github.com/3xyy/ephedrine) ![][FREE]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - Fast file search using Spotlight. [![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [ExtendFS](https://apps.kpchew.com/extendfs/) - Read-only access to Linux ext2/3/4 in macOS Sequoia and later without a kernel extension. [![][OSS]](https://github.com/kthchew/ExtendFS) [![][APP]](https://apps.apple.com/us/app/mount-ext4-drives-extendfs/id6755664332?platform=mac)
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/) - Mount external NTFS drives for read and write access with macFUSE and NTFS-3G. [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]
