@@ -2284,6 +2284,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Apple Silicon App Test](https://doesitarm.com/apple-silicon-app-test/) - Check Apple Silicon app compatibility. [![][OSS]](https://github.com/ThatGuySam/doesitarm) ![][FREE]
 * [AirBattery](https://lihaoyun6.github.io/airbattery/) - View all device batteries in the Dock, menu bar, or widgets. [![][OSS]](https://github.com/lihaoyun6/AirBattery) ![][FREE]
 * [AirStats](https://airstats.app) - Lightweight menu bar system monitor for CPU, GPU, memory, network, disk, battery, and temperature, with a desktop widget. [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
+* [Awake & Online](https://awakeand.online/) - Keep your Mac awake and see afterwards when it slept, when a connection check failed and when traffic dropped. [![][OSS]](https://github.com/koustagh/awake-and-online) ![][FREE] ![][NAT]
 * [Background Music](https://github.com/kyleneideck/BackgroundMusic) - Control app volumes and record system audio. [![][OSS]](https://github.com/kyleneideck/BackgroundMusic)
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - Shows what is draining the battery: live watts, per-app energy, charge history, and drain insights. 100% local. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [BlueNap](https://app.needai.top/app/bluenap) - Automatically disables Bluetooth and Wi-Fi when your Mac sleeps and restores them on wake, with static IP binding per Wi-Fi SSID. [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]
