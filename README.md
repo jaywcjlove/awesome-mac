@@ -1308,6 +1308,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Pulp](https://github.com/bazalp/pulp/releases) - Audio sample manager. ![][FREE] [![][OSS]](https://github.com/bazalp/pulp)
 * [Radif](https://www.yuvrajangadsingh.com/radif) - Unofficial open-source YouTube Music client built with Tauri, with synced lyrics and a video mode, that needs YouTube Music Premium. [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) - Festival light show that locks to the beat of whatever your Mac is playing, with stage lights, lasers and MilkDrop presets. [![][OSS]](https://github.com/jedbrnth-eng/rave-live) ![][FREE]
+* [Repi](https://repi-app.pages.dev) - Native Swift macOS music companion for Apple Music, Spotify, YouTube Music & local audio with Studio Vinyl, Jewel Case CD, Cinema Poster Clock, millisecond word-synced lyrics, MacBook Notch pill, live wallpapers & real-time 7000D/16D Spatial Audio. ![][NAT]
 * [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) - Turns a folder of talking-head footage into a rough cut in Final Cut Pro, with on-device Whisper transcription and cuts chosen by a local or cloud AI model. [![][OSS]](https://github.com/Bouliw/fcpxml-roughcut) ![][FREE]
 * [Sangeet](https://github.com/YashvardhanATRgithub/Sangeet) - A beautiful audiophile music player with 10-band EQ, karaoke mode, and time-synced lyrics. ![][OSS] ![][FREE]
 * [ScreenFlow](https://www.telestream.net/screenflow/) - Screencasting and video editing software.
