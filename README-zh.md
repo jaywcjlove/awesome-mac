@@ -1528,6 +1528,7 @@ Awesome Mac
 * [LinkLiar](https://github.com/halo/LinkLiar) - 可以帮助你哄骗 Wi-Fi 和以太网接口的 MAC 地址。 [![][OSS]](https://github.com/halo/LinkLiar) ![][FREE]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - 使用 Touch ID、Apple Watch 或密码锁定任意 macOS 应用，支持全屏模糊覆盖。 [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - 免费的macOS防火墙，旨在阻止未经授权（传出）的网络流量。 [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
+* [MacGuardian AI](https://macguardian.baseguard402.xyz/?lang=zh) - 原生菜单栏 Apple Silicon 性能监控与 AI 攻击防御工具，支持一键锁定暴露的本地大模型端口（Ollama、MLX）、检测 MCP 配置文件中的隐藏 Unicode 提示词投毒，并在本地内存拦截 ClickFix 剪贴板注入。 ![][FREE] ![][NAT]
 * [Murus](https://www.murusfirewall.com/) - 强大、灵活且易于理解使用的防火墙，官方提供多种不同的APP以提供不同功能的组合。最基础的免费版本`Murus Lite`是纯粹基于传入端口的防火墙，跟基于应用程序的macOS原生防火墙形成有效互补。![][FREE]
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - 开源应用防火墙，提供类似 Little Snitch 的世界地图、规则管理、DNS over HTTPS 和基于 pf 的拦截，并且无遥测。 [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - 用于扫描和移除恶意软件的安全工具。 ![][FREE]

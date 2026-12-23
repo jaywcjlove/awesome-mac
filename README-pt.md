@@ -1443,6 +1443,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Lockpaw](https://getlockpaw.com) - Protetor de tela na barra de menus para macOS: bloqueie e desbloqueie sua tela com um atalho de teclado. [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Bloqueie qualquer app do macOS com Touch ID, proximidade do Apple Watch ou senha. Sobreposição com desfoque em tela cheia em todos os monitores. [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - O LuLu é o firewall gratuito para macOS que visa bloquear o tráfego de rede não autorizado (de saída). [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
+* [MacGuardian AI](https://macguardian.baseguard402.xyz/?lang=pt) - Monitor nativo de barra de menus para Apple Silicon e escudo contra ataques de IA que bloqueia portas LLM locais expostas (Ollama, MLX), audita configs MCP contra injeção Unicode invisível e intercepta ataques ClickFix na RAM local. ![][FREE] ![][NAT]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - Scanner e ferramenta de remoção de malware. ![][FREE]
 * [Mana Security](https://github.com/manasecurity/mana-security-app) - App de gerenciamento de vulnerabilidades para indivíduos. [![][OSS]](https://github.com/manasecurity/mana-security-app)
 * [Vulert](https://vulert.com) - Serviço de monitoramento de vulnerabilidades em dependências para pacotes de código aberto.

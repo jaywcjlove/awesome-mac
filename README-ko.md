@@ -1300,6 +1300,7 @@ Awesome Mac
 * [Hey Mac](https://heymacapp.com/) - 기기 내 얼굴 인식으로 잠금 화면을 해제하고 선택한 앱에 프라이버시 보호막을 제공하는 도구. [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]
 * [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - App Store 및 TestFlight IPA 다운로드와 FairPlay 복호화를 위한 GUI 도구로, macOS와 iOS를 지원하며 자격 증명 관리 기능도 포함합니다. [![][OSS]](https://github.com/Re13orn/IPA-Decrypt) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - 무단 네트워크 트래픽을 차단하는 무료 방화벽. [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
+* [MacGuardian AI](https://macguardian.baseguard402.xyz/?lang=ko) - Apple Silicon용 네이티브 메뉴 막대 모니터 및 AI 공격 방어 도구로, 외부에 노출된 로컬 LLM 포트(Ollama, MLX) 잠금, MCP 설정의 숨겨진 유니코드 프롬프트 인젝션 검사 및 ClickFix 클립보드 공격 차단을 로컬 RAM에서 수행합니다. ![][FREE] ![][NAT]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Touch ID, Apple Watch 또는 비밀번호로 원하는 macOS 앱을 잠그고 모든 모니터에 블러 오버레이를 표시하는 도구. [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - 악성코드를 검사하고 제거하는 보안 도구. ![][FREE]
 * [OffSight](https://storiinnovations.github.io/OffSight/) - 실시간 영상을 승인하기 전까지 화상회의 앱에 "카메라 꺼짐" 화면을 보여주는 소프트웨어 카메라 셔터. [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)

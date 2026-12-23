@@ -1585,6 +1585,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [LockDown](https://objective-see.com/products/lockdown.html) - Open-source tool for El Capitan that audits and remediates security configuration settings. [![][OSS]](https://bitbucket.org/objective-see/lockdown) ![][FREE]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Lock any macOS app with Touch ID, Apple Watch proximity, or password. Full-screen blur overlay on all monitors. [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - LuLu is the free macOS firewall that aims to block unauthorized (outgoing) network traffic. [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
+* [MacGuardian AI](https://macguardian.baseguard402.xyz) - Menu bar Apple Silicon monitor and AI-attack shield that locks wildcard-exposed local LLM ports (Ollama, MLX), audits MCP configs for invisible Unicode prompt-smuggling, and blocks ClickFix clipboard droppers in local RAM. ![][FREE] ![][NAT]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - Malware scanner and removal tool. ![][FREE]
 * [Mana Security](https://github.com/manasecurity/mana-security-app) - vulnerability management app for individuals. [![][OSS]](https://github.com/manasecurity/mana-security-app)
 * [Vulert](https://vulert.com) - Dependency vulnerability monitoring service for open-source packages.
