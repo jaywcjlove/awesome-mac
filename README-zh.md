@@ -1689,6 +1689,7 @@ Awesome Mac
 * [Panoply](https://github.com/anzal1/panoply) - 免费的本地文件工具集：PDF、图片、音视频、OCR、证件照、即时文件搜索和磁盘地图，所有处理都在你的电脑上完成。 [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]
 * [Qbserve](https://qotoqot.com/qbserve/) - 自动追踪时间，并提供项目、工时和效率统计。
 * [QDuo](https://xueshi.dev/qduo/) - 在任意应用里选中文字后，光标旁弹出你自己配置的动作：AI 提示词、搜索、文本转换、快捷指令和 Shell 脚本。 [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
+* [Quadrant](https://github.com/barrynauta/quadrant) - 菜单栏日程规划工具，提供艾森豪威尔矩阵和带开始、结束提醒的专注时段，任务以纯 Markdown 文件保存。 [![][OSS]](https://github.com/barrynauta/quadrant) ![][FREE] ![][NAT]
 * [Rapidmg](https://rapidmg.branchseer.com/) - 一键解压 DMG 镜像里的 app 至 “应用程序” 目录。[![][APP]](https://apps.apple.com/app/rapidmg/id6451349778?platform=mac)
 * [Rebind](https://rebind.moduix.dev) - 开源工具，可将按键、鼠标按钮和触控板手势映射为快捷键和系统操作。 [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
 * [rem](https://github.com/jasonjmcghee/rem) - 一款开源软件，可以本地记录并搜索你在 Mac 上查看的所有内容。 [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]

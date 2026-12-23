@@ -2103,6 +2103,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - Use one board to manage all your project information efficiently.[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
 * [Qbserve](https://qotoqot.com/qbserve/) - Automatic time tracking with projects, timesheets, and productivity insights.
 * [QDuo](https://xueshi.dev/qduo/) - Popup at the cursor that runs your own actions on selected text in any app: AI prompts, search, text transforms, Shortcuts, and shell scripts. [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
+* [Quadrant](https://github.com/barrynauta/quadrant) - Menu bar day planner with an Eisenhower matrix, focus slots with start and end bells, and tasks kept as plain Markdown files. [![][OSS]](https://github.com/barrynauta/quadrant) ![][FREE] ![][NAT]
 * [Raycast](https://raycast.com?via=ae02) - Launcher and command palette with extensions, snippets, notes, and AI.
 * [Rebind](https://rebind.moduix.dev) - Open-source tool for remapping keys, mouse buttons and trackpad gestures to shortcuts and system actions. [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Open-source launcher with Raycast-compatible extensions, voice workflows, text-to-speech, memory, and AI actions. [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
