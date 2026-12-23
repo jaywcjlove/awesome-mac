@@ -547,6 +547,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [PPRows](https://github.com/jkpang/PPRows) - Application to calculate how many lines of code you write. ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
 * [ProcessSpy](https://process-spy.app/) - A clean and powerful process monitor.
 * [Project Purge](https://github.com/Davin-X/project-purge) - Open-source app and CLI that finds build folders, package caches and Xcode data, and moves what you select to the Trash. [![][OSS]](https://github.com/Davin-X/project-purge) ![][FREE]
+* [Prowess](https://prowess.fabwaseem.com) - Open-source app and CLI that adds, updates and safety-checks the skills, MCP servers and plugins of 30 AI coding agents in one place. [![][OSS]](https://github.com/fabwaseem/prowess) ![][FREE]
 * [PushMate](https://pushmate.app) - Solves common push notification problems on macOS.
 * [Qubit](https://usequbit.app) - Open-source native app for Kubernetes and SSH: browse every cluster resource, stream logs, exec into containers, and manage SSH hosts, keys, SFTP and port forwarding. [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - A must-have devtool for web developers for quicker responsive web development. [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
