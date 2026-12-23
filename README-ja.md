@@ -487,6 +487,7 @@ Awesome Mac
 * [Cacher](https://www.cacher.io/) - Gist同期とマルチプラットフォーム対応のクラウドベースコードスニペット管理ツール。
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Claude Code、Codex、OpenCodeなどのAIコーディングエージェントの設定とモデル切り替えを管理するクロスプラットフォームのデスクトップツール。 [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - DerivedData、キャッシュ、アーカイブ、古いシミュレータやランタイムなど、Xcodeが残すデータを削除してディスク容量を空けるオープンソースツール。 [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
+* [Clew](https://github.com/RutaTang/Clew) - AIが生成したコードも人が書いたコードも、読み、探索し、理解するためのオープンソースの統合理解環境（IUE）。 [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - コンパイルと自動リフレッシュのためのWeb開発ツール。
 * [CodeMenu](https://extiri.com/codemenu.html) - IDE統合、自然言語検索などを備えた高度なスニペット管理ツール。
 * [CoilPad](https://coilpad.com) - 即時プロトタイピングとインタラクティブな学習のために設計されたネイティブmacOS Pythonスクラッチパッド。 ![][FREE]
