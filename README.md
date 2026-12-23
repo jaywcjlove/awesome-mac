@@ -2383,6 +2383,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [HopToDesk](https://www.hoptodesk.com/) - Open-source remote desktop and remote support tool with end-to-end encrypted sessions. [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - GUI desktop client for FRP that puts local services on the internet with one click. [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - GameStream client for PCs (Windows, Mac, Linux, and Steam Link). [![][OSS]](https://github.com/moonlight-stream/moonlight-qt) ![][FREE]
+* [NexusTS](https://pvapps.info/en/nexusts) - Native macOS remote connection manager and locally encrypted vault supporting RDP, SSH, dual-pane SFTP, VNC, Proxmox/vSphere/Hyper-V, USB-Serial, and TOTP, with Google Drive and iCloud Drive sync. [![][APP]](https://apps.apple.com/app/id6843498177) ![][NAT]
 * [Parsec](https://parsec.app) - Low-latency remote desktop and game streaming tool.
 * [paneshare](https://nexobe.github.io/paneshare/) - Share individual macOS windows between Macs as native windows. [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
 * [RealVNC](https://www.realvnc.com) - The original and best software for remote access across desktop and mobile.
