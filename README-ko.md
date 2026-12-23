@@ -1164,6 +1164,7 @@ Awesome Mac
 * [Arq](https://www.arqbackup.com/) - AWS, GCP, Dropbox 등을 지원하는 클라우드 백업 클라이언트.
 * [Dropbox](https://www.dropbox.com/) - 클라우드 스토리지 및 파일 동기화 서비스. ![][FREE]
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Google Drive를 외장 디스크나 SMB NAS에 예약·읽기 전용·버전 기록과 함께 백업하는 앱으로, 복원 무결성 검증과 전환 가능한 Mac OS X 10.4 Tiger 테마를 지원합니다. [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
+* [Hardcopy](https://gethardcopy.app) - iCloud 사진 보관함을 일반 파일로 내 드라이브에 백업하고, 모든 사본을 SHA-256으로 확인하며, 원할 때만 오래된 항목을 iCloud에서 제거합니다. ![][NAT]
 * [Mega](https://mega.nz/) - 50GB의 무료 저장 공간을 제공하는 클라우드 서비스. ![][FREE]
 * [Nextcloud](https://nextcloud.com/) - 개인용 클라우드 서버 솔루션. [![][OSS]](https://github.com/nextcloud)
 

@@ -1287,6 +1287,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - O Carbonite pode proteger seu Mac contra as formas mais comuns de perda de dados.
 * [Dropbox](https://www.dropbox.com/) - Serviço de armazenamento em nuvem e sincronização de arquivos. ![][FREE]
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Backups agendados, somente leitura e com histórico de versões do Google Drive para disco externo ou NAS SMB, com restauração verificada e visual alternável estilo Mac OS X 10.4 Tiger. [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
+* [Hardcopy](https://gethardcopy.app) - Faz backup da biblioteca do Fotos do iCloud no seu próprio disco como arquivos comuns, verifica cada cópia com SHA-256 e remove itens antigos do iCloud só quando você escolher. ![][NAT]
 * [Mega](https://mega.nz) - Serviço de nuvem gratuito, oferece 50 GB de armazenamento grátis. ![][FREE]
 * [NextCloud](https://nextcloud.com/) - Fork ativamente mantido do ownCloud, mais rápido e totalmente de código aberto [![][OSS]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - Armazenamento em nuvem.

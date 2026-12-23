@@ -1397,6 +1397,7 @@ Awesome Mac
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - Carboniteは最も一般的なデータ損失からMacを保護できる。
 * [Dropbox](https://www.dropbox.com/) - クラウドストレージとファイル同期サービス。 ![][FREE]
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Google Drive を外付けディスクや SMB NAS へスケジュール・読み取り専用・バージョン履歴付きでバックアップするアプリ。復元検証と Mac OS X 10.4 Tiger 風の外観切替に対応。 [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
+* [Hardcopy](https://gethardcopy.app) - iCloud 写真ライブラリを通常のファイルとして自分のドライブにバックアップし、すべてのコピーを SHA-256 で検証して、選んだときだけ古い項目を iCloud から削除します。 ![][NAT]
 * [Mega](https://mega.nz) - 50GBの無料ストレージを提供する無料クラウドサービス。 ![][FREE]
 * [NextCloud](https://nextcloud.com/) - ownCloudの活発にメンテナンスされたフォーク。より高速で完全にオープンソース [![][OSS]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - クラウドストレージ。
