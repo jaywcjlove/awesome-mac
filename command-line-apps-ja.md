@@ -157,6 +157,7 @@ Awesome Command Line Apps
 * [say-it](https://pronounce.renlab.ai) - 開発者用語の正しい発音を読み上げるコミュニティ発音辞典。出典付きの1650以上のエントリ（kubectl、nginx、GIF、JSON）を収録し、macOSのsayコマンドを利用。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - 強力なアプリブラウジングとファイル表示機能を備えたiOSシミュレーター管理用ターミナルUI。 [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 残り利用枠を確認し、再ログインなしで Claude Code、Codex、Cursor、Kimi Code、OpenCode のアカウントを切り替え。 [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
+* [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) - SwiftPM パッケージと Xcode プロジェクトから未使用のコード、import、依存関係、ファイル、アセットを検出。 [![][OSS]](https://github.com/ivan-magda/swift-dead-code) ![][FREE]
 
 ## その他
 
