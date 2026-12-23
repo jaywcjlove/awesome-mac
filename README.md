@@ -2039,6 +2039,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [BetterTouchTool](https://folivora.ai/) - Customize gestures, shortcuts, and input actions across trackpads, mice, and keyboards.
 * [Brink](https://brinknotch.site) - A notch on your screen edge that keeps your Notion pages and tasks one hover away. [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - Open-source link picker that asks which browser, browser profile, or Zen space should open each link. [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
+* [Browsers](https://browsers.software/) - A simple pop-up menu that lets you choose a browser and profile when clicking a link. Cross-platform. [![][OSS]]([https://github.com/schowave/browserdoor](https://github.com/Browsers-software/browsers)) ![][FREE]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - Stop the Magic Mouse scrolling the page every time you click. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [Cerebro](https://cerebroapp.com/) - Open-source productivity booster with a brain. [![][OSS]](https://github.com/cerebroapp/cerebro) ![][FREE]
 * [Choosy](https://www.choosyosx.com) - UI, URL API and a browser extension set for managing rules where and how to open links.
