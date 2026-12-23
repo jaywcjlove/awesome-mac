@@ -2422,6 +2422,7 @@ If you come across websites offering pirated software or cracks, please post [HE
 * [MacPorts](https://www.macports.org/) - Package manager for installing and maintaining open-source software. ![][FREE] [![][OSS]](https://github.com/macports/)
 * [MacUpdate Desktop](https://www.macupdate.com/) - Simplifies finding, buying and installing apps for your Mac.
 * [OpenNavo](https://opennavo.com) - Open-source Homebrew GUI that installs and updates apps in one click and scans them for malware before installing. ![][FREE] [![][OSS]](https://github.com/opennavo/OpenNavo)
+* [Rustyard](https://rustyard.store) - Open-source app store and package manager for apps written in Rust, showing which well-known programs each one replaces. ![][FREE] [![][OSS]](https://github.com/rustyardorg/rustyard) ![][NAT]
 
 ## Mac App Download Sites
 
