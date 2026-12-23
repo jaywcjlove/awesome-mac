@@ -911,6 +911,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Snipaste](https://www.snipaste.com) -  Simple but powerful snipping tool. ![][FREE]
 * [SnipTick](https://sniptick.soaring-labs.com/) - Open-source screenshot tool with annotation, pinned captures, scrolling capture, and on-device OCR. [![][OSS]](https://github.com/SoaringLabs/SnipTick) ![][FREE] ![][NAT]
 * [Teampaper Snap](https://teampaper.me/) - Let your screenshots speak up. ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
+* [TShot](https://github.com/rilwis/tshot) - Tiny native screenshot tool that takes over ⌘⇧4, annotates in place, and saves the smallest of PNG, JPEG, or WebP. ![][OSS] ![][FREE] ![][NAT]
 * [Tuji](https://tuji.app/) - Take a screenshot, annotate it, and beautify it. [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - Free native screenshot editor with annotations, custom frames and local OCR (unnotarized preview). [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - Open-source screenshot tool for macOS and Windows with arrows, numbered callouts, and a blur that never uses the hidden pixels. [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
