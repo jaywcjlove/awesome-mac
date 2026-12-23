@@ -355,6 +355,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - Leitor de e-books com abas para PDF, EPUB (sem DRM), CHM e MOBI. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - Navegador e leitor de bibliotecas de quadrinhos para arquivos CBZ, CBR, CB7, CBT e PDF. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - Leitor de e-books para arquivos CHM (Microsoft Compiled HTML help). [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
+* [Kerno](https://readkerno.com/) - Leitor offline de EPUB, PDF, FB2, MOBI e CBZ para Safari e web com destaques, notas e exportação para Obsidian/Anki. ![][FREE] [![][APP]](https://apps.apple.com/us/app/kerno-epub-reader-for-safari/id6844272051?platform=mac)
 * [Kindle App](https://www.amazon.com/l/16571048011) - Aplicativo oficial de leitura da Amazon para Kindle.
 * [Klib](https://klib.me/) - Nova forma de gerenciar destaques do Kindle e do iBooks. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?platform=mac)
 * [Koodo Reader](https://www.koodoreader.com/en) - Leitor de e-books completo com suporte a mais de 15 formatos. ![][FREE] [![][OSS]](https://github.com/koodo-reader/koodo-reader)
