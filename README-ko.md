@@ -505,6 +505,7 @@ Awesome Mac
 * [MJML](https://mjmlio.github.io/mjml-app/) - 반응형 이메일 제작 도구. [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
 * [NameQuick](https://namequick.app) - AI 기반 파일 이름 변경 도구.
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - Apache, 사이트별 PHP 버전, 데이터베이스, 로컬 HTTPS를 제공하는 로컬 웹 개발 환경. [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
+* [Nobi](https://tahap0l.github.io/nobi/) - 메뉴 막대에서 AI 코딩 에이전트의 권한 요청을 보여 주고, 승인 전에 명령의 영향을 설명하고 위험한 인수를 강조 표시합니다. [![][OSS]](https://github.com/tahap0l/nobi) ![][FREE]
 * [NovaCast](https://app.needai.top/app/novacast) - Tailscale, Netbird, ZeroTier를 통해 다른 네트워크 간에도 Xcode 무선 iPhone 실기기 디버깅을 연결해 주는 메뉴 막대 브리지. ![][NAT]
 * [PaintCode](https://www.paintcodeapp.com/) - 코드를 생성하는 벡터 드로잉 앱.
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - Claude Code 세션을 탐색하고 diff를 확인하며 명령을 다시 실행하는 보조 도구. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
