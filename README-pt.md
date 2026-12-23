@@ -2154,6 +2154,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Sunshine](https://github.com/LizardByte/Sunshine) - Host de streaming de jogos auto-hospedado para o Moonlight. [![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/en) - Ferramenta de suporte remoto e compartilhamento de tela. ![][FREE]
 * [Windows App](https://apps.apple.com/us/app/windows-app/id1295203466?platform=mac) - Conecte-se a um PC remoto ou a apps e áreas de trabalho virtuais disponibilizados pelo seu administrador. ![][FREE]
+* [Zipp](https://www.zippdesk.com/) - Área de trabalho remota multiplataforma 4K de baixa latência com criptografia ponta a ponta de conhecimento zero, conexão direta P2P, terminal remoto e agente headless para Linux.
 
 ## Plugins do QuickLook
 
