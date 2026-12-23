@@ -2214,6 +2214,7 @@ Awesome Mac
 * [PC Mode](https://github.com/getguruhat/PCMode) - Windowsの操作感をMacに持ち込む無料アプリ。Deleteキーで Finder から削除、⌘X と ⌘V でファイルを切り取り・移動、⌘Tab でウィンドウごとに切り替え。 [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [QSpace](https://qspace.awehunt.com) - クリーンで効率的なマルチビューファイルマネージャー。 [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - macOS Finderのコンテキストメニューに新しい機能を追加。 [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
+* [Sonar](https://mysonar.app/) - Go 製のネイティブ GPU 描画クロスプラットフォームファイルマネージャーで、マルチタブ分割、インプレースのプレビュー・編集、グローバル検索、SSH/SFTP・複数デバイス接続、S3 互換オブジェクトストレージに対応。 [![][OSS]](https://github.com/11ucas/Sonar) ![][FREE]
 * [Strata Files](https://stratafiles.app) - インスタント検索、リアルタイムのフォルダサイズ、ディスク使用量マップ、デュアルペインを備えたオープンソースのファイルマネージャー兼 Finder 代替。 [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - 選択したファイルやフォルダを指定アプリですばやく開く Finder 拡張。
 * [TotalFinder](http://totalfinder.binaryage.com/) - Chrome風のFinder代替。

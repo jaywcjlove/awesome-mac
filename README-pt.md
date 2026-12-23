@@ -2021,6 +2021,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Path Finder](https://www.cocoatech.com/) - App de gerenciamento de arquivos.
 * [QSpace](https://qspace.awehunt.com) - Um gerenciador de arquivos com múltiplas visualizações, limpo e eficiente. [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - Adiciona novas funções ao menu de contexto do Finder do macOS.  [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
+* [Sonar](https://mysonar.app/) - Gerenciador de arquivos multiplataforma com renderização nativa por GPU em Go, com suporte a abas divididas, pré-visualização e edição no local, busca global, SSH/SFTP, acesso entre dispositivos e armazenamento S3 compatível. [![][OSS]](https://github.com/11ucas/Sonar) ![][FREE]
 * [Strata Files](https://stratafiles.app) - Gerenciador de arquivos de código aberto e alternativa ao Finder, com busca instantânea, tamanho de pastas em tempo real, mapa de uso do disco e painel duplo. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - Extensão do Finder para abrir arquivos ou pastas selecionados com atalhos de apps personalizados.
 * [TotalFinder](https://totalfinder.binaryage.com/) - Substituto do Finder com visual do Chrome.

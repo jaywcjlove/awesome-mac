@@ -1588,6 +1588,7 @@ Awesome Mac
 * [PC Mode](https://github.com/getguruhat/PCMode) - Windows 사용 습관을 Mac으로 가져오는 무료 앱. Delete 키로 Finder에서 삭제하고, ⌘X와 ⌘V로 파일을 잘라 이동하며, ⌘Tab으로 창 단위로 전환. [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [SaneClick](https://saneclick.com) - Finder 우클릭 메뉴에 파일 작업, 변환, 개발자 액션을 추가하는 확장. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [Shuffle](https://shuffleapp.co) - Rust로 개발된 GPU 렌더링 고속 파일 관리자이자 Finder 대안. [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
+* [Sonar](https://mysonar.app/) - Go로 제작된 네이티브 GPU 렌더링 크로스 플랫폼 파일 관리자로, 멀티 탭 분할, 인플레이스 미리보기 및 편집, 전역 검색, SSH/SFTP·멀티 디바이스 연결 및 S3 호환 오브젝트 스토리지를 지원합니다. [![][OSS]](https://github.com/11ucas/Sonar) ![][FREE]
 * [Strata Files](https://stratafiles.app) - 즉시 검색, 실시간 폴더 크기, 디스크 사용량 맵, 듀얼 패널을 갖춘 오픈 소스 파일 관리자이자 Finder 대안. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - 선택한 파일이나 폴더를 지정 앱으로 빠르게 여는 Finder 확장.
 * [Keka](https://www.keka.io/) - 다양한 포맷을 지원하는 오픈 소스 압축/해제 도구. [![][OSS]](https://github.com/aonez/Keka) ![][FREE]
