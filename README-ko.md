@@ -443,6 +443,7 @@ Awesome Mac
 * [Orca](https://onorca.dev) - 여러 AI 코딩 에이전트를 각각 독립된 git 워크트리에서 병렬로 실행하는 오픈소스 IDE. [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Piⁿ](https://github.com/zhexusun10/Pi-n) - Pi 에이전트 하나로 코드를 작성하거나 작업을 나눠 여러 Pi 에이전트로 병렬 실행할 수 있는 오픈소스 개발 환경. [![][OSS]](https://github.com/zhexusun10/Pi-n) ![][FREE]
 * [Sikemux](https://sikemux.com) - 각 채팅 옆에 터미널, Git, 편집기, 브라우저 탭을 갖춘 코딩 에이전트(Claude Code, Codex, OpenCode, Pi)용 오픈소스 네이티브 작업 공간. [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
+* [Tendeck](https://tendeck.app) - Claude Code, Codex 등 코딩 에이전트 CLI를 실제 터미널에서 나란히 실행하는 보드로, 에이전트가 사용자를 필요로 하면 카드가 금색으로 바뀝니다. ![][NAT]
 * [Threadlines](https://www.threadlines.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode, Cursor)를 위한 오픈소스 데스크톱 앱. 여러 에이전트가 하나의 스레드를 함께 쓰고, 스레드마다 독립된 git 워크트리를 사용한다. [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
 * [Traycer](https://traycer.ai) - 22개의 코딩 에이전트와 모델 공급자를 하나의 공유 계획에서 병렬로 실행하는 오픈소스 데스크톱 앱. [![][OSS]](https://github.com/traycerai/traycer) ![][FREE]
 * [Trek](https://trekdesktop.com) - 코딩 에이전트(Claude Code, Codex, OpenCode, Cursor, Copilot)와 API·로컬 모델을 하나의 받은편지함에서 실행하고, 턴마다 변경 사항을 확인하거나 되돌릴 수 있는 오픈소스 네이티브 앱. [![][OSS]](https://github.com/dokyit/Trek) ![][FREE] ![][NAT]
