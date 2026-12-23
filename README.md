@@ -676,6 +676,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Changes](https://github.com/maoyama/Changes) - GUI Git client. Replace the Git CLI with a clear UI and AI assist. [![][FREE] ![][OSS]](https://github.com/maoyama/Changes)
 * [teebe](https://teebe.io) - Native manager for Git worktrees, with live file change badges and inline diffs. [![][OSS] ![][FREE]](https://github.com/klein-t/teebe)
 * [Tower2](https://www.git-tower.com/) - The most powerful Git client for Mac and Windows.
+* [Treetop](https://pendium.co/treetop/) - Menu bar app that lists every Git worktree on your Mac and removes the ones that are clean and merged. ![][NAT]
 * [Vershd](https://vershd.io/) - The free for personal use effortless Git GUI, for Windows, Mac, & Linux. ![][FREE]
 * [Versions](https://www.versionsapp.com/) - Mac Subversion (SVN) Client.
 

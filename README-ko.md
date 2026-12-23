@@ -609,6 +609,7 @@ Awesome Mac
 * [Changes](https://github.com/maoyama/Changes) - GUI Git 클라이언트. 명확한 UI와 AI 어시스트로 Git CLI를 대체. [![][FREE] ![][OSS]](https://github.com/maoyama/Changes)
 * [teebe](https://teebe.io) - Git worktree 네이티브 관리 도구. 파일 변경 배지와 인라인 차이를 실시간으로 표시. [![][OSS] ![][FREE]](https://github.com/klein-t/teebe)
 * [Tower 2](https://www.git-tower.com/) - 가장 강력한 Git 클라이언트.
+* [Treetop](https://pendium.co/treetop/) - Menu bar app that lists every Git worktree on your Mac and removes the ones that are clean and merged. ![][NAT]
 
 ### 가상화
 

@@ -676,6 +676,7 @@ Awesome Mac
 * [Changes](https://github.com/maoyama/Changes) - GUI Gitクライアント。明確なUIとAIアシストでGit CLIを置き換え。 [![][FREE] ![][OSS]](https://github.com/maoyama/Changes)
 * [teebe](https://teebe.io) - Git worktreeのネイティブ管理ツール。ファイル変更のバッジとインライン差分をリアルタイムに表示。 [![][OSS] ![][FREE]](https://github.com/klein-t/teebe)
 * [Tower2](https://www.git-tower.com/) - MacとWindows向けの最も強力なGitクライアント。
+* [Treetop](https://pendium.co/treetop/) - Menu bar app that lists every Git worktree on your Mac and removes the ones that are clean and merged. ![][NAT]
 * [Vershd](https://vershd.io/) - 個人使用無料の手軽なGit GUI、Windows、Mac、Linux対応。 ![][FREE]
 * [Versions](https://www.versionsapp.com/) - Mac Subversion (SVN) クライアント。
 

@@ -443,6 +443,7 @@ Awesome Mac
 * [Changes](https://github.com/maoyama/Changes) - GUI Git 客户端，用清晰的界面和 AI 辅助替代 Git 命令行。 [![][FREE] ![][OSS]](https://github.com/maoyama/Changes)
 * [teebe](https://teebe.io) - 原生的 Git worktree 管理工具，实时显示文件变更标记和内联差异。 [![][OSS] ![][FREE]](https://github.com/klein-t/teebe)
 * [Tower2](https://www.git-tower.com/) - 最强大的 Git 客户端。
+* [Treetop](https://pendium.co/treetop/) - Menu bar app that lists every Git worktree on your Mac and removes the ones that are clean and merged. ![][NAT]
 * [Versions](http://www.versionsapp.com/) - Mac 上最好的 SVN 管理工具。
 
 ### 版本控制系统
