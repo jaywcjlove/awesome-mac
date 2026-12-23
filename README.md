@@ -761,6 +761,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [0xTerm](https://0xterm.org) - Minimal GPU-drawn terminal with a file tree that follows your shell, folder search, and a Markdown and Mermaid viewer. [![][OSS]](https://github.com/allocmemory/0xTerm) ![][FREE] ![][NAT]
 * [aiopsterm](https://aiopsterm.com) - Local-first operations terminal for SSH, bastions, JumpServer, Dual-Pane SFTP, agentless AI troubleshooting, and parallel coding agents (Claude Code, Codex, Antigravity). [![][OSS]](https://github.com/TangGee/aiopsterm) ![][FREE]
+* [AkiTTY](https://akitty.automatosx.com/) - Native terminal with persistent local and SSH workspaces, coding-agent command approvals, and phone-browser remote control. [![][OSS]](https://github.com/defai-digital/akitty) ![][FREE]
 * [alacritty](https://github.com/jwilm/alacritty) - A cross-platform, GPU-accelerated terminal emulator. [![][OSS]](https://github.com/jwilm/alacritty) ![][FREE]
 * [Aster](https://aster.foo/) - Open-source AppKit terminal workspace powered by Ghostty, with split panes, file browsing, and Markdown previews. [![][OSS]](https://github.com/OpenFabrica/aster) ![][FREE]
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - AI-native terminal emulator with multi-provider profiles and voice input. [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
