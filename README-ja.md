@@ -651,6 +651,7 @@ Awesome Mac
 * [Adar](https://adargit.com/) - コミット履歴の閲覧や複数のワークツリーでの変更のレビューができる Git クライアント。 [![][OSS]](https://github.com/mikelgarciaurbina/adar) ![][FREE]
 * [Branchline](https://vladboyarinov1.github.io/branchline/) - 差分のレビューとプッシュ前のコミット確認ができるネイティブ Git クライアント。 [![][OSS]](https://github.com/vladboyarinov1/branchline) ![][FREE]
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - 美しいインターフェースを備えた強力なバージョン管理ツール。
+* [Falkenblick](https://getfalkenblick.com/en/) - SwiftとAppKitで構築されたネイティブmacOS向けGitクライアント。システムGit、インタラクティブリベース、3ウェイコンフリクト解決、安全な取り消しに対応。
 * [Fork](https://git-fork.com/) - Mac用の高速でフレンドリーなGitクライアント。
 * [GeeTree](https://geetree.app/) - 非常に大きなリポジトリのためのプロフェッショナルなGitクライアント。Rustで書かれ、GPUでレンダリングされます。 ![][FREE]
 * [Git Cola](https://git-cola.github.io/) - 強力で高速、軽量でフレンドリーなGit GUI。カフェイン中毒のユーザー向け。 ![][OSS]

@@ -615,6 +615,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Controle de Versão
 
 * [Cornerstone](https://www.zennaware.com/cornerstone/) - Controle de versão poderoso com uma interface deslumbrante.
+* [Falkenblick](https://getfalkenblick.com/en/) - Cliente Git nativo para macOS feito em Swift e AppKit, usando o Git do sistema, com rebase interativo, resolução de conflitos em 3 vias e desfazer seguro.
 * [Fork](https://git-fork.com/) - Cliente Git rápido e amigável para Mac.
 * [GeeTree](https://geetree.app/) - Cliente Git profissional para repositórios muito grandes, escrito em Rust e renderizado na GPU. ![][FREE]
 * [Git Cola](https://git-cola.github.io/) - Interface gráfica Git poderosa, rápida, leve e amigável. Para usuários viciados em cafeína. ![][OSS]
