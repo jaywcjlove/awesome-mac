@@ -1193,6 +1193,7 @@ Awesome Mac
 * [Polymail](https://polymail.io/) - シンプルで美しく、パワフルなメールクライアント。 ![][FREE]
 * [Postbox](https://www.postbox-inc.com) - パワフルでシンプル、美しいメールクライアント。ライセンスの購入が必要。
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - ローカル全文検索ですぐに結果が出て、スクリプトやAIエージェント向けのコマンドラインも備えたオープンソースのIMAPメールクライアント。 [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
+* [Roost](https://roostmail.app) - 複数の受信箱（Gmail、Outlook、iCloud、Zoho、任意の IMAP）をキーボード中心のひとつのウインドウにまとめるメールアプリ。メールは Mac の中に保存されます。
 * [Spark](https://sparkmailapp.com/) - 高速メールクライアント。Mac OSとiOSの両方に対応。![][FREE]
 * [Spool](https://joedesigns.com/spool) - キーボード操作中心のメールクライアント。Zed と同じ GPU UI フレームワーク gpui を使い Rust で書かれています。 [![][OSS]](https://github.com/wes/spool) ![][FREE]
 * [ThunderBird](https://www.mozilla.org/en-US/thunderbird/) - メールをより簡単にするソフトウェア。 ![][FREE]
