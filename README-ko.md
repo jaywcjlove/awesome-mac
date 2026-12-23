@@ -401,6 +401,7 @@ Awesome Mac
 
 ### IDE / 코드 편집기
 
+* [AGENTCode](https://agentcode.win) - 로컬 모델, 자체 API 키 또는 ChatGPT 요금제로 동작하는 여러 AI 코딩 에이전트를 각각 독립된 git 워크트리에서 나란히 실행하는 오픈소스 IDE. [![][OSS]](https://github.com/kantorarthur/AGENTCode-IDE) ![][FREE]
 * [Alook](https://alook.ai/) - 사람과 Claude Code, Codex 등의 코딩 에이전트가 공유 방에서 협업하는 오픈소스 로컬 우선 그룹 채팅. [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Android의 공식 IDE로 IntelliJ IDEA를 기반으로 함. ![][FREE]
 * [AppCode](https://www.jetbrains.com/objc/) - iOS/macOS 개발을 위한 스마트 IDE.
