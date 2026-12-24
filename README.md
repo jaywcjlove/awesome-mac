@@ -1992,6 +1992,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rewind](https://www.rewind.ai/) - Searchable history of your screen and audio activity.
 * [Screencap](https://screencaping.com) - Find anything you saw on your Mac, or ask your agent what you did yesterday. [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
 * [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - An OS X app that adds a global delay of 1 second to the Cmd-Q shortcut. [![][OSS] ![][FREE]](https://github.com/dteoh/SlowQuitApps)
+* [Snap Privacy Trio](https://github.com/Shah-Limon/macos-snap-privacy-trio) - Offline Apple Silicon suite of three zero-network-sandboxed utilities for exact target-size PDF compression (SnapPDF), on-device Vision screenshot redaction with EXIF removal (SnapBlur), and VideoToolbox video compression (SnapCut). ![][FREE] ![][NAT]
 * [Speediness](https://sindresorhus.com/speediness) - Check your internet speed. ![][FREE] [![][APP]](https://apps.apple.com/app/id1596706466?platform=mac)
 * [SATF](https://github.com/tran-minh-khoi/SATF) - Shake a file while dragging it to convert, merge into a PDF, zip, or extract it from a radial menu under your cursor. [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]
 * [Swivel](https://github.com/jonathanlotan/Swivel) - Tap a key mid-drag and drop files on a wheel to convert, crop, compress, strip metadata or share them, fully offline. [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
