@@ -1090,6 +1090,7 @@ Awesome Mac
 * [Shotcut](https://www.shotcut.org) - 免费开源视频编辑器。 [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
 * [Smorza](https://smorza.app) - 菜单栏音量混合器，可为每个应用单独设置音量、静音和输出设备。 [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - 原生音乐播放器，支持同步歌词、菜单栏选歌与顶部播放器。 [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
+* [SpeedPlayer](https://zelonai.com/app/speedplayer) - 支持调节播放速度和 A–B 片段循环的音视频播放器。
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify 和 Apple music 在状态菜单栏中显示。 [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
 * [Stremio](https://www.stremio.com/) - 用于电影、剧集、直播频道和流媒体源的媒体中心。 ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - 支持音频转换和标签编辑的音乐资料库管理工具。 [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
