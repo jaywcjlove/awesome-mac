@@ -1166,6 +1166,7 @@ Awesome Mac
 * [Muzzle](https://muzzleapp.com/) - 画面共有中に恥ずかしい通知を非表示にするシンプルなMacアプリ。
 * [Presentify](https://presentify.compzets.com/) - 通話中に画面上に描画したり、カーソルをハイライトしたりできるMacアプリ。 ![][APP]
 * [Rambox](http://rambox.pro/) - 一般的なWebアプリケーションを1つにまとめたメッセージングおよびメールアプリ。 [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
+* [Shyo](https://shyo.app/) - 選んだ非公開アプリ、通知、デスクトップアイコン、Dock を除いた画面のライブコピーを共有する、画面共有向けのプライバシーツール。 ![][NAT]
 * [Signal Desktop](https://signal.org/download/) - 高速、シンプル、セキュア。ポケットに収まるプライバシー。 [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/downloads/mac) - チームコラボレーションとコミュニケーションのための優れたツール。 ![][FREE]
 * [Supermessage](https://github.com/tairabun/supermessage) - Apple メッセージ用のキーボード中心のクライアント。高速なローカル検索と、任意で自分のモデルを使える AI アシスタントを搭載。 [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]

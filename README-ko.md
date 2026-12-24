@@ -1010,6 +1010,7 @@ Awesome Mac
 * [Gitter](https://gitter.im) - 개발자와 GitHub 커뮤니티를 위한 채팅 플랫폼. ![][FREE]
 * [Lark](https://www.larksuite.com/en_us/) - 올인원 협업 스위트. ![][FREE]
 * [Mattermost](https://mattermost.com/) - 오픈 소스 팀 협업 플랫폼. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
+* [Shyo](https://shyo.app/) - 선택한 비공개 앱, 알림, 데스크톱 아이콘, Dock을 제외한 화면의 실시간 사본을 공유하는 화면 공유 프라이버시 도구. ![][NAT]
 * [Signal](https://signal.org/download/) - 빠르고 단순하며 안전한 메시징 앱. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/) - 팀 커뮤니케이션 및 협업 도구. ![][FREE]
 * [Supermessage](https://github.com/tairabun/supermessage) - 빠른 로컬 검색과 선택형 자체 모델 AI 어시스턴트를 갖춘 키보드 중심의 Apple 메시지 클라이언트. [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]
