@@ -1418,6 +1418,7 @@ Awesome Mac
 * [Retyper](https://geragaraza.com/apps/retyper/) - ghbdtn を привет に直すキーボードレイアウト修正ツール。英語、ロシア語、ウクライナ語に対応。 [![][OSS]](https://github.com/geragarazagh/retyper) ![][FREE] ![][NAT]
 * [Rocket](http://matthewpalmer.net/rocket/) - Slackスタイルのショートカットを使用して絵文字入力をより速く簡単にする。 ![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - iPhoneをMacやWindows PCのワイヤレスキーボード、トラックパッド、音声入力として使えるツール。ローカルWi-Fi経由で接続。 [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
+* [Tilde Keys](https://tildekeys.com/en/) - 入力中に間違ったキーボードレイアウトで打った単語を直し、レイアウトを自動で切り替えるツール。ロシア語、ウクライナ語、アラビア語、ヘブライ語、ギリシャ語など13言語に対応。 ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - 拼音と注音に対応し、簡体字・繁体字向け辞書を備えた中国語入力メソッド。 [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
 * [Touch Emoji](https://github.com/lessmess-dev/touch-emoji) - MacBook Pro Touch Bar用の絵文字ピッカー。 [![][OSS]](https://github.com/lessmess-dev/touch-emoji)
 * [Type2Phone](https://www.houdah.com/type2Phone/) - MacをiPhone、iPad、Apple TVのキーボードとして使用。
