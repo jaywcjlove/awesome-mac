@@ -1461,6 +1461,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - Explore todos os processos em execução no seu Mac com o TaskExplorer. [![][OSS]](https://github.com/objective-see/TaskExplorer)
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - Autentique-se com a impressão digital do seu celular como alternativa gratuita ao Touch ID no teclado. [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - Ferramenta de blue team de código aberto que aplica regras de detecção Sigma ao log unificado do macOS, aos logs de eventos do Windows e ao auth.log do Linux, ao vivo ou em arquivos coletados, e gera um relatório mapeado para o MITRE ATT&CK. [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
+* [ward](https://whereisdw.github.io/ward/) - Ferramenta de linha de comando que lê os logs locais de sessão do Claude Code e do Codex e conta acessos a arquivos secretos, chaves expostas, comandos destrutivos e chamadas de rede. [![][OSS]](https://github.com/whereisdw/ward) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - Extensão do Finder para visualizar as informações de assinatura de código de um arquivo. [![][OSS]](https://github.com/objective-see/WhatsYourSign) ![][FREE]
 
 ## Ferramentas de Proxy e VPN
