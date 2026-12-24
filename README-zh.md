@@ -2070,6 +2070,7 @@ Awesome Mac
 * [HandShaker](http://www.smartisan.com/apps/handshaker) - Mac 电脑上也可以方便自如地管理您在 Android 手机中的内容。 ![][FREE]
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - 适用于 Apple Silicon MacBook 的开源充电限制工具，提供实时电源流向与长期电池健康记录。 [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
 * [IconCraft](https://iconcraft.co) - 用你熟悉的名称和图标替换任意 Mac 应用的名称和图标，应用本身不会被修改。 [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
+* [Inquiline Native](https://github.com/inquiline-app/inquiline-native) - 在 15 英寸 M2 和 13 英寸 M1 MacBook Air 上，将 Google 的桌面版 Android 17 安装为与 macOS 并存的第二系统，无需虚拟机。 [![][OSS]](https://github.com/inquiline-app/inquiline-native) ![][FREE] ![][NAT]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - 菜单栏上的高级 Mac 系统监视器。
 * [iStats](https://github.com/Chris911/iStats) - iStats 是一个可以让你快速查看电脑 CPU 温度，磁盘转速和电池等信息的命令行工具。[![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
 * [Juice](https://github.com/brianmichel/Juice) - 让电池显示更有趣 [![][OSS]](https://github.com/brianmichel/Juice) ![][FREE]

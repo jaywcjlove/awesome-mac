@@ -2281,6 +2281,7 @@ Awesome Mac
 * [HandShaker](http://www.smartisan.com/apps/handshaker) - MacでAndroidスマートフォンのコンテンツを管理。 ![][FREE]
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - Apple Silicon MacBook 向けのオープンソース充電上限ツール。リアルタイムの電力フローと長期的なバッテリー状態を表示。 [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
 * [IconCraft](https://iconcraft.co) - 任意のMacアプリに、見慣れた名前とアイコンを付けられます。アプリ本体は変更されません。 [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
+* [Inquiline Native](https://github.com/inquiline-app/inquiline-native) - 15インチM2および13インチM1 MacBook Airに、Googleのデスクトップ版Android 17をmacOSと並ぶ2つ目のシステムとしてインストールします。仮想マシンは不要。 [![][OSS]](https://github.com/inquiline-app/inquiline-native) ![][FREE] ![][NAT]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - メニューバー向けの高度なシステムモニター。
 * [iStats](https://github.com/Chris911/iStats) - コマンドライン対応のシステム情報ツール。 [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
 * [Juice](https://github.com/brianmichel/Juice) - 強化されたバッテリー情報表示。 [![][OSS]](https://github.com/brianmichel/Juice) ![][FREE]

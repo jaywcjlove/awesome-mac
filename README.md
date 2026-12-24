@@ -2309,6 +2309,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [HandShaker](https://www.smartisan.com/apps/handshaker) - Manage Android phone content on Mac. ![][FREE]
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - Open-source charge limiter with live power flow and long-term battery health for Apple Silicon MacBooks. [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
 * [IconCraft](https://iconcraft.co) - Give any Mac app the name and icon you already know. The app underneath does not change. [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
+* [Inquiline Native](https://github.com/inquiline-app/inquiline-native) - Installs Google's desktop Android 17 next to macOS as a second system on the 15-inch M2 and 13-inch M1 MacBook Air, without a virtual machine. [![][OSS]](https://github.com/inquiline-app/inquiline-native) ![][FREE] ![][NAT]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - Advanced system monitor for menubar.
 * [iStats](https://github.com/Chris911/iStats) - Command-line system information tool. [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
 * [Juice](https://github.com/brianmichel/Juice) - Enhanced battery information display. [![][OSS]](https://github.com/brianmichel/Juice) ![][FREE]
