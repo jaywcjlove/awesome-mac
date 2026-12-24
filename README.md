@@ -2198,6 +2198,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SizeUp](https://www.irradiatedsoftware.com/sizeup/) - Powerful, keyboard-centric window management.
 * [Slate](https://github.com/jigish/slate) - Scriptable window manager configured with JavaScript. [![][OSS] ![][FREE]](https://github.com/jigish/slate)
 * [Snapback](https://snapbackapp.com) - Save and restore entire window layouts with one keystroke. ![][FREE]
+* [SnapState](https://getsnapstate.com) - Saves and restores window layouts, browser tabs and monitor setups after sleep, a restart or a display change.
 * [Stage Manager](https://eugene-tea.github.io/stage-manager/) - Replacement for Apple's Stage Manager written in Rust, with stages that survive restart and Ctrl-Option-1..9 switching. [![][OSS] ![][FREE]](https://github.com/eugene-tea/stage-manager)
 * [Swift Shift](https://swiftshift.app) - Move and resize windows with keyboard shortcuts and mouse gestures. [![][OSS] ![][FREE]](https://github.com/pablopunk/swiftshift)
 * [StreamWindow](https://macdev.cn/) - 3D window manager with intuitive views and fluid transitions.
