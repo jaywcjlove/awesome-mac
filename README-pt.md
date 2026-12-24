@@ -286,6 +286,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Anytype](https://anytype.io/) - App de anotações e gestão de conhecimento com prioridade para armazenamento local. ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Alternativa de código aberto ao Notion. [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](https://www.bear-writer.com/) - App de escrita bonito e flexível para criar notas e textos. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
+* [Beyond Notes](https://beyondbeyond.se/beyond-notes) - App nativo de escrita e notas que guarda cada nota como um arquivo Markdown simples no seu iCloud Drive, formatado enquanto você digita, também no iPhone e iPad. [![][APP]](https://apps.apple.com/app/apple-store/id6825360841?pt=308053&ct=awesome-mac&mt=12&platform=mac) ![][NAT]
 * [Boostnote](https://boostnote.io/) - App de anotações feito para programadores. [![][OSS]](https://github.com/BoostIO/Boostnote)
 * [Craft](https://www.craft.do/) - Anotações e escrita com muito design. [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
 * [Dnote](https://www.getdnote.com/) - Um bloco de notas simples de linha de comando, com sincronização entre dispositivos e interface web. [![][OSS]](https://github.com/dnote/dnote) ![][FREE]
