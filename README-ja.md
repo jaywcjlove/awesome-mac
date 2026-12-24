@@ -611,6 +611,7 @@ Awesome Mac
 * [Requestly](https://requestly.io) - モダンな開発者向けに構築された、オープンソースで軽量なGitフレンドリーAPIクライアント。 [![][OSS]](https://github.com/requestly/requestly) ![][FREE]
 * [Specly](https://mac.knowns.dev/specly) - リアルタイムOpenAPI 3.1検証、GraphQL、SSE・WebSocketストリーミング、サンドボックススクリプト、Git向けプレーンYAMLコレクションを備えたネイティブmacOS APIクライアント。 [![][OSS]](https://github.com/howznguyen/specly) ![][FREE] ![][NAT]
 * [Trayce](https://trayce.dev) - 内蔵の.bru HTTPクライアントを備えた、Dockerコンテナトラフィック監視用の軽量ツール。 [![][FREE] ![][OSS]](https://github.com/evanrolfe/trayce_gui)
+* [Vola](https://xjrcode.github.io/falciot-vola/) - コレクションを YAML ファイルに保存し、ローカルの編集内容を保ったまま新しい OpenAPI エンドポイントを自動で取り込む REST・GraphQL クライアント。 [![][OSS]](https://github.com/xjrcode/falciot-vola) ![][FREE] ![][NAT]
 * [Yaak](https://yaak.app) - 複数プロトコル、オフライン使用、Git統合をサポートするモダンなAPIクライアント。 [![][OSS]](https://github.com/mountain-loop/yaak)
 
 ### ネットワーク分析

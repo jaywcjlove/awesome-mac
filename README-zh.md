@@ -395,6 +395,7 @@ Awesome Mac
 * [ReqRes](https://reqresapp.com/) - 用于监视、调试和模拟 HTTP(S) 请求和响应的原生 macOS 应用程序。[![][OSS] ![][FREE]](https://github.com/OloApps/ReqRes)
 * [Specly](https://mac.knowns.dev/specly) - 原生 macOS API 客户端，支持实时 OpenAPI 3.1 校验、GraphQL、SSE 和 WebSocket 流式调试、沙盒脚本以及纯 YAML Git 集合。 [![][OSS]](https://github.com/howznguyen/specly) ![][FREE] ![][NAT]
 * [Trayce](https://trayce.dev) - 可监控 Docker 容器流量并内置 .bru HTTP 客户端。 [![][FREE] ![][OSS]](https://github.com/evanrolfe/trayce_gui)
+* [Vola](https://xjrcode.github.io/falciot-vola/) - REST 和 GraphQL 客户端，以 YAML 文件保存请求集合，自动导入新增的 OpenAPI 端点并保留本地修改。 [![][OSS]](https://github.com/xjrcode/falciot-vola) ![][FREE] ![][NAT]
 * [Yaak](https://yaak.app) - 支持多种协议、离线可用、兼容 Git 的现代化 API 客户端。 [![][OSS]](https://github.com/mountain-loop/yaak)
 
 ### 网络分析
