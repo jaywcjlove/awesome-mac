@@ -958,6 +958,7 @@ Awesome Mac
 
 * [Cyberduck](https://cyberduck.io) - 免费 FTP，SFTP，S3 和 WebDAV 客户端 & OpenStack Swift Client。![][FREE]
 * [Dropshare](https://dropshare.app) - 用于分享截图、录屏和其他文件的工具。
+* [Faro](https://faroapp.dev) - 开源文件管理器和 SSH 终端，支持 SFTP、FTP、S3、WebDAV 和云盘。 [![][OSS]](https://github.com/jhd3197/Faro) ![][FREE]
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 通过局域网 Wi-Fi 在电脑与手机之间点对点传输文件。![][FREE]
 * [Flow](http://fivedetails.com/flow/) - 支持简单的 FTP + SFTP 客户端。
 * [LocalSend](https://localsend.org/) - 跨平台的文件传输工具，界面简洁[![][OSS]](https://github.com/localsend/localsend) ![][FREE]

@@ -1210,6 +1210,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Cyberduck](https://cyberduck.io) - Free FTP, SFTP, WebDAV, S3, Backblaze B2, Azure and OpenStack Swift browser. ![][FREE]
 * [Dropshare](https://dropshare.app) - File sharing tool for screenshots, screen recordings, and other files.
+* [Faro](https://faroapp.dev) - Open-source file manager and SSH terminal for SFTP, FTP, S3, WebDAV, and cloud drives. [![][OSS]](https://github.com/jhd3197/Faro) ![][FREE]
 * [FileShipper](https://getapps.cafe/app/fileshipper) - Peer-to-peer file transfer between computers and phones over local Wi-Fi. ![][FREE]
 * [Flow](https://fivedetails.com/flow/) - Award-winning, beautiful, fast, and reliable FTP + SFTP client.
 * [LocalSend](https://localsend.org/) - An open-source cross-platform alternative to AirDrop. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]

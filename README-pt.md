@@ -1108,6 +1108,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Cyberduck](https://cyberduck.io) - Navegador gratuito para FTP, SFTP, WebDAV, S3, Backblaze B2, Azure e OpenStack Swift. ![][FREE]
 * [Dropshare](https://dropshare.app) - Ferramenta de compartilhamento de arquivos para capturas de tela, gravações de tela e outros arquivos.
+* [Faro](https://faroapp.dev) - Gerenciador de arquivos e terminal SSH de código aberto para SFTP, FTP, S3, WebDAV e drives na nuvem. [![][OSS]](https://github.com/jhd3197/Faro) ![][FREE]
 * [FileShipper](https://getapps.cafe/app/fileshipper) - Transferência de arquivos ponto a ponto entre computadores e celulares pela rede Wi-Fi local. ![][FREE]
 * [Flow](https://fivedetails.com/flow/) - Cliente FTP + SFTP premiado, bonito, rápido e confiável.
 * [LocalSend](https://localsend.org/) - Uma alternativa multiplataforma e de código aberto ao AirDrop. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
