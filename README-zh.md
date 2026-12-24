@@ -1718,6 +1718,7 @@ Awesome Mac
 * [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) - 开源工具，将文件夹和压缩包重新打包为更小的 7z 文件，按文件类型选择压缩方法，并在保留结果前逐一校验每个文件。 [![][OSS]](https://github.com/Camponotus-vagus/Squeeze7z) ![][FREE] ![][NAT]
 * [The Unarchiver](https://theunarchiver.com/) - 解压许多不同种类的归档压缩文件。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/the-unarchiver/id425424353?platform=mac)
 * [Tidywise](https://github.com/floorianmb/tidywise) - 本地优先的菜单栏应用，通过 Ollama 将散落文件分类到带 Markdown 索引的主题文件夹，支持完整撤销和只读 MCP 服务器。 [![][OSS]](https://github.com/floorianmb/tidywise) ![][FREE] ![][NAT]
+* [Traffic Control](https://traffic-control.rodrigo-sousa.com/) - 链接路由与浏览器选择工具，让每个链接在你指定的浏览器或个人资料中打开。
 * [TripleClick](https://github.com/wilu222/tripleclick) - 开源菜单栏工具，用三指点按触控板触发鼠标中键点击，并支持中键拖动。 [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
 * [uebersicht](https://github.com/felixhageloh/uebersicht) - 充分利用桌面空间的插件工具 [![][OSS]](https://github.com/felixhageloh/uebersicht) ![][FREE]
 * [Upscayl](https://github.com/upscayl/upscayl) - 免费开源的图像AI超分工具。 [![][OSS]](https://github.com/upscayl/upscayl) ![][FREE]

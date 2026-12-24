@@ -2129,6 +2129,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Textream](https://textream.fka.dev) - Free teleprompter with real-time word tracking and voice-activated scrolling. [![][OSS]](https://github.com/f/textream) ![][FREE]
 * [Trace](https://trace.techulus.xyz) - Open-source spotlight alternative and shortcut toolkit. [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - Automatic time tracker that records apps, windows, files, and web pages, with all data kept on your Mac. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
+* [Traffic Control](https://traffic-control.rodrigo-sousa.com/) - Link router and browser picker that opens each link in the browser or profile you choose.
 * [Trello](https://trello.com) - A collaboration tool that organizes your projects into Kanban boards.![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
 * [TripleClick](https://github.com/wilu222/tripleclick) - Open-source menu bar tool that turns a three-finger trackpad click into a middle click, with optional middle-drag. [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
 * [Ukelele](https://software.sil.org/ukelele/) - Unicode Keyboard Layout Editor.
