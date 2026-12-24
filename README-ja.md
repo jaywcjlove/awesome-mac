@@ -735,6 +735,7 @@ Awesome Mac
 * [MySQL Workbench](http://dev.mysql.com/downloads/workbench/) - 公式MySQL GUI。
 * [Navicat Data Modeler](https://www.navicat.com/en/products/navicat-data-modeler) - 高品質なデータモデルのためのコスト効率の良いデータベース設計ツール。
 * [neo4j](https://neo4j.com) - 主要なグラフデータベース! [![][OSS] ![][FREE]](https://github.com/neo4j/neo4j)
+* [Niu](https://xjrcode.github.io/falciot-niu/) - 複数のデータベースと API のデータを一つの SQL クエリで結合し、結果をピボットテーブルやグラフで表示できるデータベースクライアント。 [![][OSS]](https://github.com/xjrcode/falciot-niu) ![][FREE] ![][NAT]
 * [OrcaQ](https://orca-q.com) - PostgreSQL、MySQL、SQLite、DuckDB、Redis、MongoDBなどに対応し、ER図、スキーマ差分、内蔵MCPサーバーを備えたオープンソースのデータベースエディタ。 [![][OSS]](https://github.com/cin12211/orca-q) ![][FREE]
 * [Paul](https://guillim.github.io/products/paul) - デフォルトで読み取り専用で、データベースからすばやく答えを得られるAIファーストのPostgreSQLクライアント。
 * [pgMagic🪄](https://pgmagic.app/?ref=awesomemac) - 自然言語またはSQLでPostgresとチャット。

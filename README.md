@@ -735,6 +735,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) - The official MySQL GUI.
 * [Navicat Data Modeler](https://www.navicat.com/en/products/navicat-data-modeler) - Cost-effective database design tool for high-quality data models.
 * [neo4j](https://neo4j.com) - The leading graph database! [![][OSS] ![][FREE]](https://github.com/neo4j/neo4j)
+* [Niu](https://xjrcode.github.io/falciot-niu/) - Database client that joins data from multiple databases and APIs in one SQL query and visualizes results with pivot tables and charts. [![][OSS]](https://github.com/xjrcode/falciot-niu) ![][FREE] ![][NAT]
 * [OrcaQ](https://orca-q.com) - Open-source database editor for PostgreSQL, MySQL, SQLite, DuckDB, Redis, MongoDB and more, with ER diagrams, schema diff and a built-in MCP server. [![][OSS]](https://github.com/cin12211/orca-q) ![][FREE]
 * [Paul](https://guillim.github.io/products/paul) - AI-first PostgreSQL client for getting fast answers from your database with read-only access by default.
 * [pgMagic🪄](https://pgmagic.app/?ref=awesomemac) - Chat to Postgres in natural language or SQL.
