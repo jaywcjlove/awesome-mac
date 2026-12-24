@@ -225,6 +225,7 @@ Awesome Mac
 * [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) - 开源的 Rust IDE，内置 SQL 客户端，并将其操作作为 MCP 工具提供给你自带的 AI 代理。 [![][OSS]](https://github.com/DamienDrash/ferris-idea) ![][FREE]
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - 面向 AI 编程代理的原生 IDE，为每个代理提供仓库的沙盒化克隆以及共享的符号与调用图索引，合并前可进行差异审查。 [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
 * [Friday](https://www.tryfridaywork.com) - 免费开源应用，让 Claude Code、Codex、Cursor 等编程代理协同工作：共享任务板、每个代理独立的 git worktree、带行内批注的差异审查，并在某个代理达到用量上限时把任务交给另一个代理。 [![][OSS]](https://github.com/splashxmoon/friday-code) ![][FREE]
+* [Glazecode](https://alexoftheforest.github.io/glazecode/) - 免费开源的 AI 代码编辑器，基于 VSCodium，内置代理、实时预览和自动补全，可使用本地模型或你自己的 API 密钥。 [![][OSS]](https://github.com/AlexOfTheForest/glazecode) ![][FREE]
 * [Emacs](https://www.emacswiki.org/emacs/EmacsForMacOS) - Emacs 是基于控制台的编辑器和高度可定制的。 [![][OSS]](https://git.savannah.gnu.org/cgit/) ![][FREE] [![][AL]](https://github.com/emacs-tw/awesome-emacs#readme)
 * [Eclipse](https://www.eclipse.org) - 流行的开源 IDE，主要用于 Java，也为多种语言提供插件支持。![][OSS] ![][FREE]
 * [Haystack Editor](https://github.com/haystackeditor/haystack-editor) - 结合简洁的代码编辑和画布 UI，提升代码理解。支持编辑、导航、调试和扩展。![][OSS] ![][FREE]
