@@ -1745,6 +1745,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [BetterZip](https://macitbetter.com/) - Ferramenta de arquivamento com suporte a ZIP, TAR, TGZ, TBZ, TXZ (novo), 7-ZIP, RAR.
 * [eZip](https://ezip.awehunt.com) - Ferramenta de arquivamento leve para ZIP, RAR, 7Z e outros formatos comuns. ![][FREE]
 * [Fileside](https://www.fileside.app) - Um gerenciador de arquivos moderno, em mosaico, com painéis ilimitados.
+* [FolderCascade](https://diametrica.software/software/foldercascade/) - Aplica uma etiqueta de cor a uma pasta e suas subpastas de uma só vez, com prévia das alterações, e etiqueta automaticamente novas subpastas. [![][APP]](https://apps.apple.com/app/foldercascade/id6755820736?platform=mac)
 * [Folders File Manager](https://foldersapp.dev) - Um gerenciador de arquivos com árvore de pastas expansível, semelhante ao Explorador de Arquivos do Windows.
 * [Hazel](https://www.noodlesoft.com) - Organização automática de arquivos para o seu Mac. Desenvolvido de forma responsável e com design elegante.
 * [Keka](https://www.keka.io) - Ferramenta de compressão e extração de código aberto com amplo suporte a formatos. ![][FREE] [![][APP]](https://apps.apple.com/app/keka/id470158793?platform=mac)
