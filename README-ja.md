@@ -2319,6 +2319,7 @@ Awesome Mac
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - プロファイル、カスタムピクセル幅、3-in-1明るさ調整（ディスプレイ/OLED/キーボード）、6つの内蔵ミニアプリ、アイドルアニメーション、ウィンドウスナップを備えたSwiftUI/AppKit製ネイティブTouch Barカスタマイズツール。 [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
 * [Tuxera NTFS](http://www.tuxera.com/products/tuxera-ntfs-for-mac/) - MacでNTFSフォーマットのドライブとの完全な読み書き互換性。
 * [WattMate](https://wattmateapp.com) - どのアプリやAIコーディングエージェントがMacBookのバッテリーを消耗しているかを、メニューバーから実際のワット数と、アプリを終了すると取り戻せる分数で確認できます。 [![][APP]](https://apps.apple.com/app/id6803641012)
+* [ZyManager](https://conaksoft.com/work/zymanager) - Windows 風のタスクマネージャーに、開発用キャッシュや古いプロジェクトの依存ファイルを整理する機能を加えたツールで、個人・非商用利用は無料。 ![][FREE] ![][NAT]
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - iPhoneを接続した際にiTunesが起動するのを防止。
 
 ## ゲームソフトウェア

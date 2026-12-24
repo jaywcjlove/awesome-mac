@@ -2106,6 +2106,7 @@ Awesome Mac
 * [Tuxera NTFS](http://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Mac 上的 NTFS 文件系统驱动。
 * [Uptick](https://chengffei.github.io/uptick/) - 开源的应用更新工具，从 App Store、Sparkle、Electron 更新源和 Homebrew 查找更新，安装前核对每个下载包。 [![][OSS]](https://github.com/chengffei/uptick) ![][FREE]
 * [WattMate](https://wattmateapp.com) - 在菜单栏中直接查看哪些应用和 AI 编程代理在消耗 MacBook 电池，显示真实瓦数，以及退出某个应用能换回的分钟数。 [![][APP]](https://apps.apple.com/app/id6803641012)
+* [ZyManager](https://conaksoft.com/work/zymanager) - 类似 Windows 任务管理器的进程与性能管理工具，并可清理开发者缓存和旧项目依赖；个人及非商业用途免费。 ![][FREE] ![][NAT]
 
 ### 窗口管理
 

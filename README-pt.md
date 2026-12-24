@@ -2113,6 +2113,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - Estúdio nativo em SwiftUI/AppKit para personalizar a Touch Bar do macOS com perfis, larguras em pixels, brilho 3-em-1 (Tela/OLED/Teclado), 6 mini-apps integrados, animações de repouso e ajuste de janelas. [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
 * [Tuxera NTFS](https://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Compatibilidade total de leitura e escrita com unidades formatadas em NTFS em um Mac.
 * [WattMate](https://wattmateapp.com) - Veja quais apps e agentes de programação com IA estão consumindo a bateria do seu MacBook, direto na barra de menus, em watts reais e nos minutos que você ganha ao fechar um deles. [![][APP]](https://apps.apple.com/app/id6803641012)
+* [ZyManager](https://conaksoft.com/work/zymanager) - Gerenciador de tarefas no estilo do Windows com limpeza de caches de desenvolvimento e dependências de projetos antigos; gratuito para uso pessoal e não comercial. ![][FREE] ![][NAT]
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - Impede que o iTunes abra quando você conectar seu iPhone.
 
 ## Software para Jogos
