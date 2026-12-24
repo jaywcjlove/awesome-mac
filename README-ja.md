@@ -616,6 +616,7 @@ Awesome Mac
 ### ネットワーク分析
 
 * [Charles](https://www.charlesproxy.com/) - HTTPおよびHTTPSトラフィックを表示するHTTPプロキシ/モニター。
+* [Culprit](https://github.com/elattariyassine/culprit) - ネットワークが遅い原因を特定し、疑わしいアプリを一時停止して確かめるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/elattariyassine/culprit) ![][FREE] ![][NAT]
 * [James](https://github.com/james-proxy/james) - httpおよびhttpsでリクエストの確認とマッピングを行うオープンソースのプロキシツール。 [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - ネットワーク接続を世界地図で可視化するネットワークモニター。
 * [mitmproxy](https://mitmproxy.org/) - ペネトレーションテスターとソフトウェア開発者向けの対話型HTTPインターセプトプロキシ。 [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]

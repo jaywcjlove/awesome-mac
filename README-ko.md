@@ -566,6 +566,7 @@ Awesome Mac
 ### 네트워크 분석
 
 * [Charles](https://www.charlesproxy.com/) - HTTP 프록시/모니터.
+* [Culprit](https://github.com/elattariyassine/culprit) - 인터넷 연결을 느리게 하는 원인을 찾고, 의심되는 앱을 일시 중지해 확인하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/elattariyassine/culprit) ![][FREE] ![][NAT]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - 네트워크 연결 시각화 도구.
 * [mitmproxy](https://mitmproxy.org/) - 인터랙티브 가로채기 HTTP 프록시. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
 * [Proxyman](https://proxyman.app) - 현대적이고 직관적인 HTTP 디버깅 프록시. ![][FREE]

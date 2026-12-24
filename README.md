@@ -615,6 +615,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### Network Analysis
 
 * [Charles](https://www.charlesproxy.com/) - HTTP proxy/monitor to view HTTP and HTTPS traffic.
+* [Culprit](https://github.com/elattariyassine/culprit) - Open-source menu bar app that finds what is slowing your connection, and pauses the suspected app to confirm it. [![][OSS]](https://github.com/elattariyassine/culprit) ![][FREE] ![][NAT]
 * [James](https://github.com/james-proxy/james) - Open-source proxy tool for checking and mapping requests with http as well as https. [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - Network monitor with a world map for visualizing network connections.
 * [mitmproxy](https://mitmproxy.org/) - Interactive intercepting HTTP proxy for penetration testers and software developers. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
