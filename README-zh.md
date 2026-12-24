@@ -251,6 +251,7 @@ Awesome Mac
 * [MacPad](https://github.com/nks-hub/nks-macpad) - 带草稿恢复和置顶笔记的原生标签页文本编辑器，目前需从源码构建。 [![][OSS]](https://github.com/nks-hub/nks-macpad) ![][FREE]
 * [MacVim](https://github.com/macvim-dev/macvim) - Vim for macOS. [![][OSS]](https://github.com/macvim-dev/macvim) ![][FREE]
 * [micro](https://micro-editor.github.io) - 一个现代直观的基于终端的文本编辑器。 [![][OSS]](https://github.com/ory/editor) ![][FREE]
+* [NativeIDEA](https://nativeidea-dev.github.io/zh/) - 基于纯 Go 与 NSGo 的开源低内存原生桌面 IDE（无 Electron/WebView），支持 60+ 文件类型 Tree-sitter 高亮、多语言 LSP/DAP、Git/三方合并、SSH 远程开发及 Ed25519 签名原生插件。 [![][OSS]](https://github.com/nativeidea-dev/nativeidea) ![][FREE] ![][NAT]
 * [NetBeans IDE](https://netbeans.org/) - 免费、开源的 IDE，主要用于 Java 开发，可支持多种语言和框架。 [![][OSS]](https://github.com/apache/netbeans) ![][FREE]
 * [Qt](https://www1.qt.io/cn/) - 跨平台 C++ 图形用户界面应用程序开发框架。
 * [Textida](https://github.com/nks-hub/textida) - 面向大文件的文本编辑器，提供十六进制、Markdown 和结构化数据视图。 [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
