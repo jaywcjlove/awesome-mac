@@ -507,6 +507,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [LINQPad](https://www.linqpad.net/) - .NET scratchpad para executar código, consultas e explorar bancos de dados. ![][FREE]
 * [Loupe](https://github.com/britchie4/Loupe) - Inspetor de acessibilidade que gera saída pronta para agentes de IA. [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
 * [MacSystemColors](https://github.com/kaunteya/MacSystemColors) - App para Mac que mostra todas as cores do sistema no modo claro e escuro para desenvolvedores Cocoa. [![][OSS] ![][FREE]](https://github.com/kaunteya/MacSystemColors)
+* [Mailtrap Local](https://github.com/mailtrap/mailtrap-local) - Sandbox de e-mail local e de código aberto que captura todos os e-mails que seu app envia por SMTP, com interface web e API JSON para inspecioná-los. [![][OSS]](https://github.com/mailtrap/mailtrap-local) ![][FREE]
 * [Medio](https://github.com/nuance-dev/medio) - Uma ferramenta nativa, leve e de comparação de texto, com interface limpa e destaque em tempo real. [![][OSS] ![][FREE]](https://github.com/nuance-dev/medio)
 * [mirroir-mcp](https://mirroir.dev) - Servidor MCP e CLI de código aberto que permite que agentes de IA vejam, toquem, deslizem e digitem em um iPhone real pelo iPhone Mirroring, sem Modo Desenvolvedor ou Xcode. [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
 * [MJML](https://mjmlio.github.io/mjml-app/) - Crie e-mails responsivos com sintaxe semântica e componentes avançados. [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
