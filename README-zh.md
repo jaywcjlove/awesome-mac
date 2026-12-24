@@ -997,6 +997,7 @@ Awesome Mac
 * [Subele](https://github.com/carlostapiacl/subele) - 菜单栏应用，无需安装驱动即可将系统音量提升到 100% 以上，基于 macOS 14.2 的 process tap API，并用限幅器避免削波。 [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
 * [VoiceBridge](https://github.com/diegoyleowu/VoiceBridge) - 用手机输入法的语音输入，通过局域网把文字打进 Mac 上当前的输入框，手机不用装 App，无需账号、不上云。 [![][OSS]](https://github.com/diegoyleowu/VoiceBridge) ![][FREE]
 * [VoiceInk](https://github.com/Beingpax/VoiceInk) - 实时语音转文字工具。 [![][OSS]](https://github.com/Beingpax/VoiceInk)
+* [VoiceKey](https://github.com/jeremiah123-luma/voicekey) - 面向 Claude Code 的开源按键说话语音输入：在任意应用中按下快捷键说话，文字会发送到你选定的会话，回复以聊天气泡显示。 [![][OSS]](https://github.com/jeremiah123-luma/voicekey) ![][FREE]
 * [Voltip](https://voltip.firlab.app/zh/) - 开源的按住说话语音输入工具，支持本地或云端识别和 AI 润色，也可以把配对的 Android 手机当作麦克风。 [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
 * [VoxFlow](https://github.com/xingbofeng/VoxFlow) - 开源语音输入工作台，支持本地与云端 ASR、OCR、历史记录和编码助手流程。 [![][OSS]](https://github.com/xingbofeng/VoxFlow) ![][FREE]
 * [VoxtMini](https://actnow.dev/voxtmini) - 默认用本地模型的语音输入：在任何 App 里转写、翻译和改写，支持英文、中文和日文。 [![][OSS]](https://github.com/hehehai/VoxtMini) ![][FREE]
