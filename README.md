@@ -2091,6 +2091,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Mos](https://mos.caldis.me/) - Simple tool can offer the smooth scrolling and reverse the mouse scrolling direction on your Mac. [![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MacPacker](https://macpacker.app) - Archive manager that supports previewing and extracting archive files [![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
 * [Magic Switch](https://magic-switch.com/) - Switch Magic Keyboard, Mouse, and Trackpad between multiple Macs.
+* [Mousip](https://github.com/daveleone/mousip) - Switch macOS Spaces and full-screen apps using a mouse tilt wheel. [![Open-Source Software][OSS Icon]](https://github.com/daveleone/mousip) ![Freeware][Freeware Icon] ![Native App][Native Icon]
 * [MagicInput](https://bullfighterstudio.com/magicinput) - Share one keyboard and mouse between a Mac and a Windows PC by moving the pointer past the screen edge, with clipboard sync and file transfer. [![][OSS]](https://github.com/betoxf/Magicinput) ![][FREE]
 * [nnScreenshots](https://www.nearnorthsoftware.com/software/screenshots.php) - Capture periodic screenshots to review your day and fill timesheets.
 * [OmniPlan](https://www.omnigroup.com/omniplan/) - The best way to visualize, maintain, and simplify your projects. Project Management made easy.
