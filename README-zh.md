@@ -833,6 +833,7 @@ Awesome Mac
 * [JTWingman](https://github.com/JingtianWu/jtwingman) - 通过语音操作 Mac 应用、实时绘图讲解并在后台执行任务的 AI 助手。 [![][OSS]](https://github.com/JingtianWu/jtwingman) ![][FREE]
 * [Kaeso](https://kaeso.app/mac) - 用于切换自托管的 Kaeso AI 网关并查看用量和请求日志的原生控制台。 [![][OSS]](https://github.com/logicplanes/kaeso/tree/dev/apps/desktop) ![][FREE] ![][NAT]
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - 开源的 Apple 芯片大语言模型推理引擎，基于原生 Metal 内核与神经网络引擎，提供 OpenAI 和 Anthropic 兼容 API，并可一条命令启动本地编码智能体。 [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
+* [Kettu](https://www.kettu.sh/zh-CN/) - 开源跨端 AI 编程工作台，在一个窗口内并排运行 Claude Code、Codex、OpenCode、Pi 等 48 款编码 Agent，支持 Git worktree 自动隔离、语法高亮 Diff 审批、内置浏览器/Artifacts 预览与端到端加密的手机/网页远程接力。 [![][OSS]](https://github.com/KettuAI/Kettu) ![][FREE]
 * [kwant](https://kwant.si) - 自托管的 AI 机器人团队，以一个 Rust 二进制运行，支持空间、本地模型、交接与审批。 [![][OSS]](https://github.com/alexsergivan/kwant) ![][FREE]
 * [Linggen](https://linggen.dev) - 本地优先的个人 AI 助手，照看音乐、财务、健康和游戏，并在这些领域间共享同一份记忆，在你的 Mac 上使用你选择的模型运行。 [![][OSS]](https://github.com/linggen/linggen)
 * [LingShu](https://royzhao1991.github.io/LingShu/) - 开源、主脑可替换的 macOS Agent，可交付经验证的代码、文档、幻灯片和电脑操作。 [![][OSS]](https://github.com/RoyZhao1991/LingShu) ![][FREE]
