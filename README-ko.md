@@ -764,6 +764,7 @@ Awesome Mac
 * [Snapzy](https://snapzy.app/) - 스크린샷, 화면 녹화, 주석, 동영상 편집을 지원하는 무료 오픈 소스 네이티브 macOS 앱입니다. [![][OSS]](https://github.com/duongductrong/Snapzy) ![][FREE] ![][NAT]
 * [Snipaste](https://www.snipaste.com) - 단순하지만 강력한 캡처 도구. ![][FREE]
 * [SnipTick](https://sniptick.soaring-labs.com/) - 주석, 스크린샷 고정, 스크롤 캡처 및 온디바이스 OCR을 지원하는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/SoaringLabs/SnipTick) ![][FREE] ![][NAT]
+* [SnipWeave](https://github.com/h8848studio/SnipWeave) - 캡처한 화면에 바로 주석을 달고, 수동 스크롤로 긴 이미지를 이어 붙이거나 반대로 스크롤해 잘라낼 수 있습니다. [![][OSS] ![][FREE]](https://github.com/h8848studio/SnipWeave)
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - 주석, 사용자 지정 프레임, 로컬 OCR을 지원하는 무료 네이티브 스크린샷 편집기이며 Apple 공증 전 미리보기 버전입니다. [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - macOS와 Windows를 지원하는 오픈 소스 스크린샷 도구로, 화살표, 번호 콜아웃, 가려진 픽셀을 사용하지 않는 블러를 제공합니다. [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
 * [Xnip](http://xnipapp.com/) - 편리한 스크린샷 앱. ![][FREE]
