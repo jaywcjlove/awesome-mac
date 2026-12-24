@@ -307,6 +307,7 @@ Awesome Mac
 * [Quiver](http://happenapps.com/#quiver) - 텍스트, 코드, 마크다운, LaTeX를 하나의 노트에서 믹스.
 * [Tisty](https://www.tisty.app/) - 일반 Markdown 메모, 문서, 작업을 위한 로컬 우선 오픈 소스 워크스페이스. 선택적 암호화 동기화와 로컬 MCP 서버 지원. [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://app.vnote.fun/) - 완성도 높은 편집 경험을 제공하는 오픈 소스 마크다운 노트 앱. [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
+* [Whimbrel](https://whimbrelapp.com/) - 봇 없이 회의 노트를 작성해 고객별로 정리하는 앱. 온디바이스 전사와 로컬 모델을 지원하며 노트는 Mac에 저장. [![][OSS]](https://github.com/mpointer/whimbrel) ![][FREE]
 * [Zettel](https://github.com/AlexW00/Zettel) - Markdown과 해시태그 정리를 지원하는 미니멀한 무방해 노트 앱. [![][OSS]](https://github.com/AlexW00/Zettel) [![][APP]](https://apps.apple.com/app/zettel-quick-notes/id6748525244?platform=mac)
 
 ### 저널링
