@@ -1734,6 +1734,7 @@ Awesome Mac
 * [SensibleSideButtons](http://sensible-side-buttons.archagon.net) - 더 많은 앱에서 마우스 옆 버튼으로 뒤로/앞으로 가기를 쓰게 해주는 도구. [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [Strategr](https://khrykin.github.io/strategr/) - 하루를 타임박싱으로 정리하는 시간 관리 도구. [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - 트리거 버튼을 누른 채 궤적을 그려 단축키, 앱 실행, 창 작업, Shell/AppleScript 등을 실행하는 마우스 제스처 도구. [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
+* [Summonly](https://purplelink.llc/summonly/?utm_source=awesome-mac&utm_medium=social&utm_campaign=hub-summonly-awesome-mac&utm_content=summonly-awesome-mac-awesome-mac-261217) - Option-Space로 여는 메뉴 바 런처로, 로컬 인덱스에서 파일, 폴더, 앱을 검색하고 계산기와 클립보드 기록도 제공한다. ![][NAT]
 * [SuperCorners](https://supercorners.vercel.app/) - 화면 모서리를 사용자 정의 워크플로 트리거로 바꾸는 도구. [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - 맞춤형 작업 막대와 AI 확장을 갖춘 텍스트 효율 도구. [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
 * [Table Habit](https://github.com/FriesI23/mhabit) – 성장 곡선과 오프라인 우선 동기화를 지원하는 습관 추적기. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
