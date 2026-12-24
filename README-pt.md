@@ -420,6 +420,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Android Studio](https://developer.android.com/studio/index.html) - A IDE oficial para Android, baseada no IntelliJ IDEA. [![][OSS]](https://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - IDE de código aberto em uma tela infinita com zoom, com painéis de editor, terminal, navegador e agente de IA organizados em um espaço de trabalho espacial. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
 * [CodeRunner](https://coderunnerapp.com) - Editor de texto e IDE leve de programação, com suporte a várias linguagens.
+* [Codz](https://codz.com) - Espaço de trabalho nativo para agentes de programação (Claude Code, Codex, Grok Build, OpenCode), com diffs, aprovações e commits ao lado do chat, além do acompanhamento de uso e dos limites dos planos. ![][FREE] ![][NAT]
 * [Coincide](https://coincide.dev) - Espaço de trabalho nativo de código aberto para agentes de programação (Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity), em que uma única conversa pode trocar de agente no meio. [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
 * [Deco IDE](https://www.decoide.org) - A melhor IDE para criar apps em React Native. [![][OSS]](https://github.com/decosoftware/deco-ide) ![][FREE]
 * [Eclipse](https://www.eclipse.org) - IDE de código aberto popular para Java, com suporte a plugins para muitas linguagens. ![][OSS] ![][FREE]
