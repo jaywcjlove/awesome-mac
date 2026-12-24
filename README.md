@@ -1517,6 +1517,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Vivaldi](https://vivaldi.com) - The browser that puts you in control. ![][FREE]
 * [Yalqen](https://yalqen.com/) - Open-source Chromium browser for developers with vertical tabs, a keyboard-first command bar, built-in developer tools, and ad and tracker blocking. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Yandex](https://browser.yandex.com/) - The quick and secure browser from Yandex for computers. ![][FREE]
+* [YARC](https://yarc.app/) - Open-source Arc replacement on Chromium that imports your Arc spaces, pinned tabs, folders and history, with a sidebar, split view, Peek, built-in ad blocking and no telemetry or account. [![][OSS]](https://github.com/yenebeb/yarc) ![][FREE]
 * [Zen](https://zen-browser.app/) - A beautifully designed, privacy-focused, and feature-rich browser ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
 * [Zigzag](https://zigzagbrowser.com/) - Lightweight native browser built on Safari's WebKit, with sidebar tabs organized into spaces, split view, Arc import, and Chrome and Firefox extensions. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
 

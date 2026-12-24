@@ -1456,6 +1456,7 @@ Awesome Mac
 * [Vivaldi](https://vivaldi.com/) - Opera 开发商出品新的浏览器。![][FREE]
 * [Web](https://github.com/nuance-dev/Web) - 为 macOS 打造的极简 AI 浏览器，基于 SwiftUI。 [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
 * [Yalqen](https://yalqen.com/) - 面向开发者的开源 Chromium 浏览器，支持垂直标签页、键盘优先的命令栏、内置开发者工具及广告和跟踪器拦截。 [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
+* [YARC](https://yarc.app/) - 基于 Chromium 的开源 Arc 替代浏览器，可导入 Arc 的空间、置顶标签页、文件夹和历史记录，支持侧边栏、分屏视图、Peek 和内置广告拦截，无遥测、无需账号。 [![][OSS]](https://github.com/yenebeb/yarc) ![][FREE]
 * [Zen](https://zen-browser.app/) - 设计优美、注重隐私、功能强大的浏览器 ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
 * [Zigzag](https://zigzagbrowser.com/) - 基于 Safari 同款 WebKit 内核的轻量原生浏览器，支持侧边栏标签页与空间分组、分屏浏览、从 Arc 一键导入，并可安装 Chrome 与 Firefox 扩展。 [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
 * [Ōryōki](http://oryoki.io/) - 小的 web 浏览器。这是一个试验性的项目，目前正在开发中![][FREE]
