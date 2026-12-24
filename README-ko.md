@@ -216,6 +216,7 @@ Awesome Mac
 
 ### 오피스
 
+* [Cue Office](https://cueoffice.ai) - 문서, 스프레드시트, 프레젠테이션, PDF 워크플로를 통합하고 Microsoft Office 형식 및 선택형 AI 사이드바를 지원하는 데스크톱 오피스 스위트.
 * [Kantor](https://kantor.paparanai.id) - Excel, Word, PowerPoint 파일을 열고 저장하는 네이티브 오피스 스위트(Sheets, Docs, Slides). [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 멋진 프레젠테이션 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - 대규모 커뮤니티에서 매일 사용하고 테스트하는 무료 오픈 소스 오피스 소프트웨어. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]

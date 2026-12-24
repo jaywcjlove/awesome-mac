@@ -242,6 +242,7 @@ Awesome Mac
 
 ### オフィス
 
+* [Cue Office](https://cueoffice.ai) - 文書・表計算・スライド・PDF ワークフローを統合し、Microsoft Office 形式と任意の AI サイドバーに対応するデスクトップオフィススイート。
 * [Kantor](https://kantor.paparanai.id) - Excel、Word、PowerPointのファイルを開いて保存できるネイティブのオフィススイート（Sheets、Docs、Slides）。 [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 美しいプレゼンテーションを作成。 ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - 大規模なコミュニティで日々使用・テストされている無料のオープンソースオフィスソフトウェア。 [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]

@@ -1171,6 +1171,7 @@ Awesome Mac
 
 ### Office
 
+* [Cue Office](https://cueoffice.ai) - 集成文档、表格、演示与 PDF 工作流的桌面办公套件，支持 Microsoft Office 常见格式并提供可选 AI 侧边栏。
 * [Kantor](https://kantor.paparanai.id) - 原生办公套件（Sheets、Docs、Slides），可打开并保存 Excel、Word 和 PowerPoint 文件。 [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [KOffice](https://www.kde.org/applications/office/) - 集成化办公套件，包含文字处理器、电子 表格、幻灯片制作、项目管理等多种工具。![][FREE]
 * [Keynote 讲演](https://apps.apple.com/cn/app/keynote/id361285480?platform=mac) - 构建炫目的演示文稿。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/keynote/id361285480?platform=mac)
