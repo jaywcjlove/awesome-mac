@@ -1691,6 +1691,7 @@ Awesome Mac
 * [Glide](https://github.com/Vatsal057/Glide) - 가볍고 무료인 트랙패드 제스처, 물리 엣지 슬라이더, TrackPoint 모드 및 전역 단축키 도구. [![][OSS]](https://github.com/Vatsal057/Glide) ![][FREE] ![][NAT]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Touch Bar에 촉각 피드백을 추가하는 도구. [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [Hook for Mac](https://hookproductivity.com/) - 파일, 메일, 메모를 연결해 빠르게 이동하는 도구.
+* [Hourbadger](https://hourbadger.app/) - 작업 시간을 자동으로 기록해 고객별로 분류하는 앱. PDF와 Excel 보고서를 지원하며 데이터는 Mac에 저장됩니다. ![][NAT]
 * [Hourmint](https://hourmint.abdur.tech) - 프리랜서를 위한 메뉴 막대 시간 기록 앱으로, 작업 로그, 타임시트, PDF 청구서를 제공합니다. [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Hungrymark](https://zhengying.github.io/hungrymark) - 파일, 폴더, 링크를 북마크하고 메뉴 막대에서 여는 도구.
 * [Hyperkey](https://hyperkey.app/) - Caps Lock이나 다른 보조 키를 Hyper 키로 바꾸는 도구. ![][FREE]
