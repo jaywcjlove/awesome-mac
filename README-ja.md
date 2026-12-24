@@ -1279,6 +1279,7 @@ Awesome Mac
 * [MuseScore](https://musescore.org/) - 無料のオープンソース楽譜作成ソフトウェア。 [![][OSS]](https://github.com/musescore/MuseScore) ![][FREE]
 * [Museeks](https://museeks.io) - シンプルでクリーンなクロスプラットフォーム音楽プレイヤー。 [![][OSS]](https://github.com/martpie/museeks) ![][FREE]
 * [Muxie](https://muxie.duhnnie.com) - Apple Music、Spotify Desktop、iPod Classic、Rockboxデバイスなど向けのLast.fmスクロブラー。 ![][FREE]
+* [myPresenter](https://mypresenter.gkbj.org) - 礼拝向けのオープンソースのプレゼンテーションソフト。歌詞、聖句、スライド、動画を会場、ステージ、配信の画面にディスプレイと NDI で出力。 [![][OSS]](https://github.com/blackshrub/myPresenter) ![][FREE]
 * [MySpotify](https://margbug01.github.io/MySpotify/en.html) - Go（MyGo）で構築された軽量な非公式ネイティブ Spotify デスクトップクライアント。フローティングデスクトップ歌詞、同期歌詞補完、MV、ビデオポッドキャスト、ノッチプレーヤーに対応。 [![][OSS]](https://github.com/margbug01/MySpotify) ![][FREE] ![][NAT]
 * [Natron](https://natrongithub.github.io/) - オープンソースのノードベース合成ツール。 [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nightingale](https://nightingale.cafe) - 手持ちの音楽ライブラリからボーカルを分離して歌詞を同期し、音程を採点するオープンソースのカラオケプレイヤー。 [![][OSS]](https://github.com/rzru/nightingale) ![][FREE]
