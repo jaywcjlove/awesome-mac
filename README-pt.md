@@ -1416,6 +1416,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ## Finanças
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Espaço somente leitura para ações coreanas e americanas, no estilo dos apps HTS do Windows, com livro de ofertas de 10 níveis, layouts de quatro gráficos, listas de acompanhamento e espaços de trabalho salvos; cotações ao vivo exigem sua própria chave da API REST da Kiwoom. ![][FREE]
+* [PositionBar](https://positionbar.com) - Rastreador nativo de portfólio na barra de menus do macOS para acompanhar patrimônio total, posições e lucros/perdas de exchanges de cripto, corretoras, mercados de previsão e carteiras on-chain em uma única visualização. ![][FREE] ![][NAT]
 * [Posnic](https://www.posnic.com/) - Software de PDV e faturamento de código aberto, offline primeiro, para lojas de varejo e restaurantes. [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - Monitor nativo de mercado na barra de menus para ações dos EUA, Hong Kong e China, criptomoedas, índices, ETFs e lucro/prejuízo da carteira. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
 * [SubManager](https://submanager.app) - Rastreador de assinaturas com lembretes de renovação. [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)
