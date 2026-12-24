@@ -2356,6 +2356,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Bedrock Launcher](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS) - Play your own copy of Minecraft Bedrock Edition for Windows on Apple Silicon, fully offline, through a locally built WineGDK with DXMT. [![][OSS] ![][FREE]](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS)
 * [Borne](https://borne.pasahome.org) - Native front end for MAME and classic PC games (Doom, Quake, Duke Nukem 3D), in the spirit of MAMEUI, with the emulator and engines included. [![][OSS] ![][FREE]](https://github.com/gpasa/borne)
+* [Capture Stream](https://dylenq.github.io/capture-stream/) - Watch and play a console or other HDMI source on an Apple Silicon Mac, through a USB capture card plugged into a Linux machine on the same network. [![][OSS] ![][FREE]](https://github.com/dylenq/capture-stream)
 * [ChessCafe](https://getapps.cafe/app/chesscafe) - Animated 3D chess with three AI levels, multiple armies, and hot-seat multiplayer. ![][FREE]
 * [Classic Game Box](https://github.com/lazyfury/classic-game-box) - Open-source retro-console emulator frontend built on libretro cores. [![][OSS] ![][FREE]](https://github.com/lazyfury/classic-game-box)
 * [Coinsole](https://github.com/anvibe/coinsole) - Turns your Mac into a game console: add your own web games or Mac apps and play with an Xbox or PlayStation controller. [![][OSS] ![][FREE]](https://github.com/anvibe/coinsole)

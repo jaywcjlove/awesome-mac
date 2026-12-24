@@ -2327,6 +2327,7 @@ Awesome Mac
 
 * [Bedrock Launcher](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS) - ローカルでビルドした WineGDK と DXMT を使い、自分の Windows 版 Minecraft 統合版を Apple Silicon 上で完全オフラインで遊べます。 [![][OSS] ![][FREE]](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS)
 * [Borne](https://borne.pasahome.org) - MAMEUI の流れをくむ、MAME とクラシック PC ゲーム（Doom、Quake、Duke Nukem 3D）のネイティブなフロントエンド。エミュレーターとゲームエンジンを同梱。 [![][OSS] ![][FREE]](https://github.com/gpasa/borne)
+* [Capture Stream](https://dylenq.github.io/capture-stream/) - 同じネットワーク上の Linux マシンに接続した USB キャプチャカードを通じて、ゲーム機などの HDMI 映像を Apple Silicon Mac で表示してプレイできます。 [![][OSS] ![][FREE]](https://github.com/dylenq/capture-stream)
 * [ChessCafe](https://getapps.cafe/app/chesscafe) - 3段階のAIと複数の駒デザイン、ホットシート対戦に対応した3Dアニメーションチェス。 ![][FREE]
 * [Classic Game Box](https://github.com/lazyfury/classic-game-box) - libretro コアを利用したオープンソースのレトロゲームエミュレーターフロントエンド。 [![][OSS] ![][FREE]](https://github.com/lazyfury/classic-game-box)
 * [Coinsole](https://github.com/anvibe/coinsole) - Mac をゲーム機に変えるアプリ。自分の Web ゲームや Mac アプリを追加し、Xbox や PlayStation のコントローラーで遊べます。 [![][OSS] ![][FREE]](https://github.com/anvibe/coinsole)
