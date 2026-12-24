@@ -650,6 +650,7 @@ Awesome Mac
 * [Snip](http://snip.qq.com/) - 高效的截图工具，支持滚动截屏，腾讯作品。![][FREE]
 * [Snipaste](https://zh.snipaste.com/) - 一个简单但强大的截图工具。![][FREE]
 * [SnipTick](https://sniptick.soaring-labs.com/) - 支持标注、截图贴图、滚动截图和本机 OCR 的开源截图工具。 [![][OSS]](https://github.com/SoaringLabs/SnipTick) ![][FREE] ![][NAT]
+* [SnipWeave](https://github.com/h8848studio/SnipWeave) - 原地标注截图，手动滚动拼接长图，反向滚动即可裁剪。 [![][OSS] ![][FREE]](https://github.com/h8848studio/SnipWeave)
 * [Teampaper Snap](http://teampaper.me/snap/) - 为设计师量身定做的屏幕截图兼注释工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/monosnap/id1199502670?platform=mac)
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - 支持标注、自定义边框和本地 OCR 的免费原生截图编辑器（尚未经 Apple 公证的预览版）。 [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - 开源的截图工具，支持 macOS 和 Windows，提供箭头、编号标注，以及不读取被遮挡像素的模糊。 [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
