@@ -1921,6 +1921,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Textream](https://textream.fka.dev) - Teleprompter gratuito com acompanhamento de palavras em tempo real e rolagem ativada por voz. [![][OSS]](https://github.com/f/textream) ![][FREE]
 * [Trace](https://trace.techulus.xyz) - Alternativa de código aberto ao Spotlight e kit de atalhos. [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - Rastreador automático de tempo que registra apps, janelas, arquivos e páginas web, com todos os dados mantidos no seu Mac. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
+* [Traffic Control](https://traffic-control.rodrigo-sousa.com/) - Roteador de links e seletor de navegador que abre cada link no navegador ou perfil que você escolher.
 * [Trello](https://trello.com) - Uma ferramenta de colaboração que organiza seus projetos em quadros Kanban.![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
 * [Ukelele](https://software.sil.org/ukelele/) - Editor de layout de teclado Unicode.
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Widget de calendário para a área de trabalho que reúne Google, iCloud, Outlook, Lembretes da Apple, Canvas e outros prazos de LMS, Todoist, Asana e Trello, com adição rápida na barra de menus. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
