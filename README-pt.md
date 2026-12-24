@@ -772,6 +772,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Figma](https://www.figma.com/) - A ferramenta colaborativa de design de interfaces, para gráficos vetoriais e prototipagem de UI. ![][FREE]
 * [FontForge](https://fontforge.github.io/) - Editor de fontes gratuito e de código aberto. [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - O GNU Image Manipulation Program. [![][OSS]](https://www.gimp.org/source/#gimp-source-code)
+* [#HEX](https://geragaraza.com/apps/hex/) - Seletor de cores: um clique em qualquer pixel copia seu código HEX. [![][OSS]](https://github.com/geragarazagh/hex) ![][FREE] ![][NAT]
 * [inklet](https://tenonedesign.com/inklet.php) - Transforme o trackpad do seu Mac em uma prancheta de desenho.
 * [Inkscape](https://inkscape.org/en/) - Editor profissional de gráficos vetoriais. [![][OSS]](https://launchpad.net/inkscape)
 * [ItsPaint](https://itspaintmac.com/) - Marcação nativa de pintura e capturas de tela: selos de etapas, pixelização, Instant Alpha. Sem conta ou telemetria. [![][OSS]](https://github.com/joshlin2201/itspaint) ![][FREE]
