@@ -241,7 +241,7 @@ Awesome Mac
 * [Zed](https://zed.dev/) - AtomとTree-sitterの生みの親が作った、ハイパフォーマンスなマルチプレイヤーコードエディタ。 [![][OSS]](https://github.com/zed-industries/zed) ![][FREE]
 
 ### オフィス
-
+* [EverySlide](https://everyslide.co.uk) - サポートされている修正を適用し、改善されたファイルを保存する、オープンソースのPowerPointアクセシビリティチェッカー。 [![][OSS]](https://github.com/Chris210/OpenUXTools) ![][FREE] ![][NAT]
 * [Kantor](https://kantor.paparanai.id) - Excel、Word、PowerPointのファイルを開いて保存できるネイティブのオフィススイート（Sheets、Docs、Slides）。 [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 美しいプレゼンテーションを作成。 ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - 大規模なコミュニティで日々使用・テストされている無料のオープンソースオフィスソフトウェア。 [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
