@@ -668,6 +668,7 @@ Awesome Mac
 * [GitX-dev](https://rowanj.github.io/gitx/) - [Pieter](https://github.com/pieter/gitx)のOS X用Git GUIのフォーク。ブランチ/タグサイドバーと各種修正を含む。 [![][OSS]](https://github.com/rowanj/gitx) ![][FREE]
 * [Heres](https://github.com/trenchrun/heres) - worktreeの概要、エージェントのノート、差分レビューを備えた、AIコーディングエージェントと共に作業するための軽量なGitクライアント。 [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [Hub](https://hub.github.com/) - GitHubをより便利にするGitのコマンドラインラッパー。 [![][OSS]](https://github.com/github/hub) ![][FREE]
+* [lgtmaybe](https://github.com/ymatuhin/lgtmaybe) - Tree-sitter による AST 差分、レビュー進捗の保持、AI コーディングエージェント向けのプロンプト書き出しを備えたローカル Git 差分レビューアプリ。 [![][OSS]](https://github.com/ymatuhin/lgtmaybe) ![][FREE]
 * [PullBull](https://github.com/rustycamper/pullbull) - メニューバーでGitHubのプルリクエスト、Issue、Projectsボードを確認。 [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
 * [Ramo](https://ramogit.app) - 30日間の取り消しタイムライン、マージ/リベースのシミュレーション、視覚的な競合解決機能を備えたmacOS向けネイティブSwift製Gitクライアント。
 * [RelaGit](https://rela.dev/) - グラフィカルなバージョン管理のためのエレガントなソリューション。開発者による開発者のために構築。 [![][OSS]](https://github.com/relagit/relagit) ![][FREE]

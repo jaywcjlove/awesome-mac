@@ -668,6 +668,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [GitX-dev](https://rowanj.github.io/gitx/) -  Fork of [Pieter's](https://github.com/pieter/gitx) nice git GUI for OS X. Includes branch/tag sidebar and various fixes. [![][OSS]](https://github.com/rowanj/gitx) ![][FREE]
 * [Heres](https://github.com/trenchrun/heres) - Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews. [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [Hub](https://hub.github.com/) - Command-line wrapper for Git that makes you better at GitHub. [![][OSS]](https://github.com/github/hub) ![][FREE]
+* [lgtmaybe](https://github.com/ymatuhin/lgtmaybe) - Local Git diff viewer with Tree-sitter AST diffs, persistent review progress, and prompt export for AI coding agents. [![][OSS]](https://github.com/ymatuhin/lgtmaybe) ![][FREE]
 * [PullBull](https://github.com/rustycamper/pullbull) - GitHub pull requests, issues and Projects boards in the menu bar. [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
 * [Ramo](https://ramogit.app) - Native Swift Git client for macOS with a 30-day undo timeline, merge/rebase dry-runs, and visual conflict resolution.
 * [RelaGit](https://rela.dev/) - The elegant solution to graphical version control. Built by developers, for developers. [![][OSS]](https://github.com/relagit/relagit) ![][FREE]
