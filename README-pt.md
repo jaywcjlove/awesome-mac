@@ -652,6 +652,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - Compositor Wayland para executar apps GUI do Linux sem máquina virtual. [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Workspace SwiftUI nativo para o runtime de contêineres da Apple, com monitoramento de recursos em tempo real e terminal integrado. [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]
 * [GhostVM](https://github.com/groundwater/GhostVM) - Ferramenta de virtualização para criar e gerenciar workspaces isolados de máquinas virtuais macOS. ![][FREE]
+* [Glasshouse](https://glasshouse.run/en/?lang=pt) - Execute utilitários Windows e aplicativos .NET em Macs Apple Silicon em gabinetes isolados por aplicativo, sem instalar uma VM do Windows. ![][NAT]
 * [Mac Android Subsystem](https://harkhowalia-1.github.io/MacSubsystemForAndroid/) - Execute apps Android em Apple Silicon, cada um em sua própria janela do Mac, com seu próprio ícone no Dock. [![][OSS]](https://github.com/harkhowalia-1/MacSubsystemForAndroid) ![][FREE]
 * [MacVirtue](https://naden.co) - Execute máquinas virtuais gratuitas e ilimitadas no seu Mac.
 * [Mocker](https://github.com/us/mocker) - Gerenciador de contêineres criado sobre o framework Containerization da Apple. [![][OSS]](https://github.com/us/mocker) ![][FREE]
