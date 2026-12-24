@@ -1204,6 +1204,7 @@ Awesome Mac
 
 * [Cyberduck](https://cyberduck.io) - 無料のFTP、SFTP、WebDAV、S3、Backblaze B2、AzureおよびOpenStack Swiftブラウザ。 ![][FREE]
 * [Dropshare](https://dropshare.app) - スクリーンショット、画面録画、その他のファイルを共有するツール。
+* [Faro](https://faroapp.dev) - SFTP、FTP、S3、WebDAV、クラウドドライブに対応したオープンソースのファイルマネージャー兼SSHターミナル。 [![][OSS]](https://github.com/jhd3197/Faro) ![][FREE]
 * [FileShipper](https://getapps.cafe/app/fileshipper) - ローカルWi-Fi経由でパソコンとスマートフォンの間でファイルをピアツーピア転送。 ![][FREE]
 * [Flow](http://fivedetails.com/flow/) - 受賞歴のある、美しく、高速で信頼性の高いFTP + SFTPクライアント。
 * [LocalSend](https://localsend.org/) - AirDropに代わるオープンソースのクロスプラットフォームアプリ。 [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
