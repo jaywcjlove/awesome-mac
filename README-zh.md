@@ -435,6 +435,7 @@ Awesome Mac
 * [GitPico](https://github.com/WillSuo-Github/GitPico) - 基于 SwiftUI 开发的原生 macOS Git 客户端，支持块/行级暂存、交互式 Rebase、Worktree 与本地变更恢复。 ![][FREE] ![][NAT]
 * [Heres](https://github.com/trenchrun/heres) - 为配合 AI 编程代理工作而设计的轻量 Git 客户端，提供 worktree 概览、代理笔记和差异评审。 [![][OSS]](https://github.com/trenchrun/heres) ![][FREE]
 * [Hub](https://hub.github.com/) - 将 GitHub 接口和 Git 命令进行包装。[![][OSS]](https://github.com/github/hub) ![][FREE]
+* [lgtmaybe](https://github.com/ymatuhin/lgtmaybe) - 本地 Git 差异评审工具，支持 Tree-sitter AST 语义差异、持久化的评审进度以及面向 AI 编程代理的提示词导出。 [![][OSS]](https://github.com/ymatuhin/lgtmaybe) ![][FREE]
 * [OhMyStar](https://ohmystarapp.com/) - 最好的组织 GitHub Star 的软件。![][FREE] [![][APP]](https://apps.apple.com/cn/app/ohmystar/id1218642292?platform=mac)
 * [PullBull](https://github.com/rustycamper/pullbull) - 在菜单栏中查看 GitHub 拉取请求、议题和 Projects 看板。 [![][OSS]](https://github.com/rustycamper/pullbull) ![][FREE]
 * [Ramo](https://ramogit.app) - 专为 macOS 打造的原生 Swift Git 客户端，支持 30 天撤销时间线、合并与变基模拟预览以及可视化冲突解决。
