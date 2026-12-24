@@ -2265,6 +2265,7 @@ Awesome Mac
 * [Apple Silicon App Test](https://doesitarm.com/apple-silicon-app-test/) - Apple Siliconアプリの互換性をチェック。 [![][OSS]](https://github.com/ThatGuySam/doesitarm) ![][FREE]
 * [AirBattery](https://lihaoyun6.github.io/airbattery/) - Dock、メニューバー、またはウィジェットですべてのデバイスのバッテリーを表示。 [![][OSS]](https://github.com/lihaoyun6/AirBattery) ![][FREE]
 * [AirStats](https://airstats.app) - CPU、GPU、メモリ、ネットワーク、ディスク、バッテリー、温度を表示し、デスクトップウィジェットにも対応した軽量なメニューバー用システムモニター。 [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
+* [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - Mac が遅いときに CPU、メモリ圧力、スワップ、ストレージを説明し、Mac 自体は変更しない読み取り専用のコマンドラインツール。 [![][OSS]](https://github.com/AI-Labz-AI/atlas-care-core) ![][FREE]
 * [Background Music](https://github.com/kyleneideck/BackgroundMusic) - アプリの音量を制御し、システムオーディオを録音。 [![][OSS]](https://github.com/kyleneideck/BackgroundMusic)
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - リアルタイムのワット数、アプリごとの電力消費、充電履歴、消耗分析でバッテリーを消耗している原因を100%ローカルで表示。 [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [BlueNap](https://app.needai.top/app/bluenap) - Macのスリープ時にBluetoothとWi-Fiを自動でオフにし、復帰時に復元するツール。SSIDごとの固定IP自動バインドにも対応。 [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]

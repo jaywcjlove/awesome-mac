@@ -160,6 +160,7 @@
 
 ## Other
 
+* [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - 只读命令行工具，在 Mac 变慢时说明 CPU、内存压力、交换区和存储情况，并且不会改动这台 Mac。 [![][OSS]](https://github.com/AI-Labz-AI/atlas-care-core) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - 告别又臭又长的路径名，一键直达任何目录。 [![][OSS]](https://github.com/wting/autojump) ![][FREE]
 * [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Autotouch AI B2B 销售互动平台的命令行工具，支持通过 Homebrew 安装，用于检索和管理潜在客户、企业信息与触达流程。 [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - 一个社区的 bash 的框架。![][OSS] ![][FREE]

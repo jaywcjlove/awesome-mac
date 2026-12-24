@@ -164,6 +164,7 @@ Awesome Command Line Apps
 * [Airlift](https://github.com/TheAcharya/Airlift) - 添付ファイル付きデータをAirtableにアップロード＆マージ。 [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
 * [archey-osx](http://obihann.github.io/archey-osx/) - OS X向けのarcheyスクリプト。 [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - ターミナルセッションを簡単に録画し、ターミナルやWebブラウザで再生。 [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
+* [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - Mac が遅いときに CPU、メモリ圧力、スワップ、ストレージを説明し、Mac 自体は変更しない読み取り専用のコマンドラインツール。 [![][OSS]](https://github.com/AI-Labz-AI/atlas-care-core) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - インテリジェントなautojumpで`cd`を置き換え。 [![][OSS]](https://github.com/wting/autojump) ![][FREE]
 * [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Homebrewでインストール可能なAutotouch AI B2B営業エンゲージメントプラットフォーム向けCLI。リードや企業情報の検索・管理、アウトリーチワークフローを端末から操作可能。 [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - bash版のoh-my-zsh。 ![][OSS] ![][FREE]
