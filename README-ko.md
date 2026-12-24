@@ -215,7 +215,7 @@ Awesome Mac
 * [Zed](https://zed.dev/) - Atom과 Tree-sitter 제작자들이 만든 고성능 멀티플레이어 코드 편집기. [![][OSS]](https://github.com/zed-industries/zed) ![][FREE]
 
 ### 오피스
-
+* [EverySlide](https://everyslide.co.uk) - 지원되는 수정 사항을 적용하고 개선된 사본을 저장하는 오픈소스 파워포인트 접근성 검사기. [![][OSS]](https://github.com/Chris210/OpenUXTools) ![][FREE] ![][NAT]
 * [Kantor](https://kantor.paparanai.id) - Excel, Word, PowerPoint 파일을 열고 저장하는 네이티브 오피스 스위트(Sheets, Docs, Slides). [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 멋진 프레젠테이션 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - 대규모 커뮤니티에서 매일 사용하고 테스트하는 무료 오픈 소스 오피스 소프트웨어. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
