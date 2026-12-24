@@ -1735,6 +1735,7 @@ Awesome Mac
 * [Table Habit](https://github.com/FriesI23/mhabit) – 성장 곡선과 오프라인 우선 동기화를 지원하는 습관 추적기. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream을 포크한 앱으로, 프랑스어와 영어 음성을 Mac에서만 따라가며 재촬영 감지와 음성 명령을 지원합니다. [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
 * [Textream](https://textream.fka.dev) - 실시간 단어 추적과 음성 활성화 스크롤링 기능을 갖춘 무료 텔레프롬프터. [![][OSS]](https://github.com/f/textream) ![][FREE]
+* [Time Over Scope](https://timeoverscope.com/?from=awesome-mac) - 작업 세션과 회의를 위한 타이머. 단계와 여유 시간을 계획하며, 초과분은 여유 시간에서 빠져 제시간에 끝납니다. ![][FREE]
 * [Timing](https://timingapp.com/) - 자동으로 시간을 기록하고 작업 분석을 돕는 도구.
 * [Trace](https://github.com/lxyeternal/Trace) - 앱, 창, 파일, 웹 페이지를 자동으로 기록하는 시간 추적기로, 모든 데이터는 Mac에만 저장됩니다. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [TripleClick](https://github.com/wilu222/tripleclick) - 트랙패드 세 손가락 클릭을 가운데 클릭으로 바꿔 주고 가운데 버튼 드래그도 지원하는 오픈 소스 메뉴 바 도구. [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
