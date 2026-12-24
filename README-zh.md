@@ -1095,6 +1095,7 @@ Awesome Mac
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify 和 Apple music 在状态菜单栏中显示。 [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
 * [Stremio](https://www.stremio.com/) - 用于电影、剧集、直播频道和流媒体源的媒体中心。 ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - 支持音频转换和标签编辑的音乐资料库管理工具。 [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
+* [TubeHaus](https://biolend83.github.io/tubehaus/) - 无需 Google 账号的 macOS YouTube 客户端，也可搭配自建服务器使用。 [![][OSS] ![][FREE]](https://github.com/biolend83/tubehaus)
 * [Tuneful](https://www.tuneful.dev) - 用于从菜单栏或迷你播放器控制 Spotify 和 Apple Music 的工具。 [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
 * [Stringed 2](http://stringed.buenosapps.com/) - 音频编辑处理工具。 [![][APP]](https://apps.apple.com/cn/app/stringed/id698710517?platform=mac)
 * [Synfig Studio](http://synfig.org) - 工业级、强大的 2D 矢量动画制作软件。[![][OSS]](https://github.com/synfig/synfig) ![][FREE]
