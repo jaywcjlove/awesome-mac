@@ -1318,6 +1318,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Songtide](https://songtide.dcoded.dev) - Native YouTube Music app with an equalizer, visualizer and synced lyrics. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - Unofficial lightweight SoundCloud app for macOS. [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
 * [SpatialAudio](https://github.com/vladsboev-web/SpatialAudio) - System-wide Apple HRTFHQ spatial soundstage and speaker virtualization for any headphones in the menu bar. [![][OSS]](https://github.com/vladsboev-web/SpatialAudio) ![][FREE]
+* [SpeedPlayer](https://zelonai.com/app/speedplayer) - Video and audio player with adjustable playback speed and A–B looping.
 * [Spotifly](https://github.com/ralph/Spotifly) - Lightweight Spotify player focused on fast playback control. [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify and iTunes in your menu bar. [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
 * [Spotube](https://spotube.org) - Cross-platform, open-source music streaming app powered by plugins, with synced lyrics and downloadable tracks. [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
