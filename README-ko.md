@@ -1394,6 +1394,7 @@ Awesome Mac
 * [Anvil](https://anvilformac.com/) - 로컬 정적 사이트와 Rack 앱을 손쉽게 띄우는 도구. ![][FREE]
 * [Atoll](https://github.com/Ebullioscopic/Atoll) - 노치를 미디어 제어, 라이브 활동, 빠른 유틸리티를 담은 다이내믹 아일랜드형 허브로 바꿔준다. [![][OSS]](https://github.com/Ebullioscopic/Atoll)
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - 앱별로 메뉴 바 아이콘을 숨기고 클릭, 마우스 오버, 단축키로 다시 표시하는 macOS 27용 메뉴 바 관리 도구. [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
+* [Barmony](https://bravely.dev/barmony) - 자주 쓰지 않는 메뉴 바 아이콘을 숨기고 한 번의 클릭으로 다시 보여 주는 메뉴 바 정리 도구.
 * [Bartender](https://www.macbartender.com/) - 메뉴 바 아이콘 정리 및 관리.
 * [Bartu](https://github.com/bvrtu/bartu) - macOS·iPhone 알림, 지금 재생 중, 라이브 활동, 파일 선반, 클립보드 기록, 코딩 에이전트 상태 카드을 노치에 모은 오픈 소스 다이내믹 아일랜드. [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - 실시간 와트 수, 앱별 에너지 사용량, 충전 기록, 배터리 소모 분석으로 무엇이 배터리를 소모하는지 100% 로컬로 보여주는 도구. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
