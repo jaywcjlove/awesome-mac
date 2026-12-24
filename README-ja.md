@@ -2267,6 +2267,7 @@ Awesome Mac
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - リアルタイムのワット数、アプリごとの電力消費、充電履歴、消耗分析でバッテリーを消耗している原因を100%ローカルで表示。 [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [BlueNap](https://app.needai.top/app/bluenap) - Macのスリープ時にBluetoothとWi-Fiを自動でオフにし、復帰時に復元するツール。SSIDごとの固定IP自動バインドにも対応。 [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Macのバッテリー情報と統計。
+* [DawonAX](https://whereisdw.github.io/dawonax-mac/?from=awesome-mac) - メニューバーから15分ごとに空き容量を確認し、設定した値を下回ると通知。1年分の日ごとの記録をMac内に保存します。 ![][FREE] ![][NAT]
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - AI対応の画面アクティビティタイムライン。 [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - マルチモニター環境でmacOSのDockを特定の画面に固定。 [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - Spotlightを使った高速ファイル検索。 [![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
