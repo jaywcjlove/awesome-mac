@@ -1671,6 +1671,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - Local-first clipboard manager with encrypted LAN sync across macOS, Windows & Android, file transfer, Android notification mirroring, screenshots and OCR. [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
 * [CoPanda](https://www.copanda.app/) - Open-source clipboard manager with a searchable local history, no account and no telemetry. [![][OSS]](https://github.com/rgdevment/CopyPaste) ![][FREE]
 * [Copia](https://geragaraza.com/apps/copia/) - Clipboard manager that keeps every copy and pastes several at once or one by one. [![][OSS]](https://github.com/geragarazagh/copia) ![][FREE] ![][NAT]
+* [Copylatch](https://github.com/Antka5/Copylatch) - Clipboard manager written in Rust that keeps its history on disk and uses about 35 MB of memory with 1,000 clips. [![][OSS]](https://github.com/Antka5/Copylatch) ![][FREE] ![][NAT]
 * [CopyQ](https://hluk.github.io/CopyQ) - Clipboard Manager with Advanced Features. [![][OSS]](https://github.com/hluk/CopyQ) ![][FREE]
 * [Cue](https://cue.hridya.tech) - Clipboard that reads the focused field and pastes the part of your clip that fits, such as an email address or a phone number. [![][OSS]](https://github.com/hridaya423/cue) ![][FREE] ![][NAT]
 * [Deck](https://deckclip.app/) - Clipboard manager with searchable local history, image text recognition (OCR), and a queue for pasting multiple items in order. ![][FREE] ![][NAT]
