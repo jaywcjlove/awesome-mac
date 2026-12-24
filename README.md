@@ -491,6 +491,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CodeKit](https://codekitapp.com/) - Web development tool for compiling and auto-refreshing.
 * [CodeMenu](https://extiri.com/codemenu.html) - Advanced snippets manager with IDE integration, natural language search, and more.
 * [Conduktor](https://www.conduktor.io) - Kafka desktop client.  ![][FREE]
+* [PrefixLens](https://prefixlens.com/) - Local zero-MITM LLM prompt-cache debugger with byte-level prefix diffing, Shadow Replay, and CI gates (MIT CLI + macOS app). [![][OSS]](https://github.com/bearcatty/prefixlens)
 * [Swifka](https://github.com/Ender-Wang/Swifka) - Read-only Kafka monitor for safely inspecting topics, messages, and consumer state. [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
 * [Configs](https://github.com/iHongRen/configEditor) - Configuration file manager for quickly viewing, editing and managing config files. [![][OSS]](https://github.com/iHongRen/configEditor) ![][FREE]
 * [ContextRing](https://github.com/vladsboev-web/ContextRing) - Native macOS floating context ring and menu bar token monitor for Google Antigravity 2.0, with local context breakdown and 24h/7d stats. [![][OSS]](https://github.com/vladsboev-web/ContextRing) ![][FREE] ![][NAT]
