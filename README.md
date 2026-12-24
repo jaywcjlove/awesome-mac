@@ -1458,7 +1458,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Murmela](https://murmela.com) - Open-source dictation, translation and file transcription that run entirely on the device, with no cloud mode and no account. [![][OSS]](https://github.com/0561joni/murmela-app) ![][FREE]
 * [OpenDictation](https://github.com/kdcokenny/OpenDictation) - Open-source dictation utility with local and cloud speech-to-text. [![][OSS]](https://github.com/kdcokenny/OpenDictation) ![][FREE]
 * [OpenQuack](https://github.com/larryxiao/openquack) - Privacy-first voice dictation tool that transcribes locally with WhisperKit and inserts text at the cursor with a hotkey. [![][OSS]](https://github.com/larryxiao/openquack) ![][FREE]
-* [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Open-source AI voice input that types polished text into any app. [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
+* [OpenTypeless](https://www.opentypeless.com/en) - Open-source desktop dictation with configurable speech providers and optional text rewriting. [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
 * [Ottex](https://ottex.ai) - AI dictation tool that formats text for the app or site you are using.
 * [ParrotFlow](https://parrotflow.io/) - Local dictation app that you can program with your rules, scripts, and vocabulary. [![][OSS]](https://github.com/znat/parrotflow) ![][FREE]
 * [Plainsay](https://plainsay.app/) - Open-source push-to-talk dictation that transcribes on-device with Whisper or Parakeet and pastes the text at the cursor. [![][OSS]](https://github.com/conrader/plainsay) ![][FREE]
