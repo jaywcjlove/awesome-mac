@@ -1100,6 +1100,7 @@ Awesome Mac
 * [Synfig Studio](http://synfig.org) - 工业级、强大的 2D 矢量动画制作软件。[![][OSS]](https://github.com/synfig/synfig) ![][FREE]
 * [TetherCam](https://tethercam.app/) - 通过 USB 将 iPhone 用作 Mac 的纯视频摄像头，或使用 OBS 插件接收视频和手机麦克风音频。 [![][OSS]](https://github.com/Kanevry/tethercam) ![][FREE]
 * [Tiny Player](https://www.catnapgames.com/tiny-player-for-mac/) - 正如其名, A tiny player. ![][FREE]
+* [UVCpipe](https://raydeoliveira.github.io/scoop-hardware/uvcpipe.html?src=awesome_mac#zh-CN) - 在搭载 Apple 芯片的 Mac 上，通过本机浏览器预览 UVC 采集卡输入的 HDMI 视频。
 * [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - 离线虚拟摄像头工具，在 Zoom、Teams 或 Google Meet 中比出剪刀手、合十或挥手手势即可化作 3D 烟雾消失，并支持自动退出会议。 [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
 * [VLC](http://www.videolan.org/) - 可播放多数音视频和流媒体格式的开源播放器。[![][OSS]](https://github.com/videolan/vlc) ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - 支持插件扩展的 YouTube Music 桌面播放器。 [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
