@@ -2067,6 +2067,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - Mostra o que está consumindo a bateria: watts em tempo real, energia por app, histórico de carga e análises de consumo. 100% local. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Informações e estatísticas da bateria do Mac.
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - Linha do tempo de atividades na tela com suporte a IA. [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
+* [Dilated](https://dilated.app) - Mantém o Mac acordado com temporizadores, gatilhos ou uma ferramenta de linha de comando, com um modo opcional de tampa fechada. [![][OSS]](https://github.com/CodesWhat/dilated) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - Trave o Dock do macOS em uma única tela em uma configuração com vários monitores. [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - Busca rápida de arquivos usando o Spotlight. [![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [ExtendFS](https://apps.kpchew.com/extendfs/) - Acesso somente leitura a sistemas de arquivos Linux ext2/3/4 no macOS Sequoia e versões posteriores, sem extensão de kernel. [![][OSS]](https://github.com/kthchew/ExtendFS) [![][APP]](https://apps.apple.com/us/app/mount-ext4-drives-extendfs/id6755664332?platform=mac)
