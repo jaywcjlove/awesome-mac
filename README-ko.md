@@ -561,6 +561,7 @@ Awesome Mac
 * [Postman](https://www.getpostman.com) - API 개발 플랫폼. ![][FREE]
 * [Reqable](https://reqable.com) - 차세대 API 개발 도구. ![][FREE]
 * [Specly](https://mac.knowns.dev/specly) - 실시간 OpenAPI 3.1 검증, GraphQL, SSE 및 WebSocket 스트리밍, 샌드박스 스크립트, Git용 일반 YAML 컬렉션을 지원하는 네이티브 macOS API 클라이언트. [![][OSS]](https://github.com/howznguyen/specly) ![][FREE] ![][NAT]
+* [Vola](https://xjrcode.github.io/falciot-vola/) - 컬렉션을 YAML 파일로 저장하고 로컬 수정 사항을 유지하면서 새 OpenAPI 엔드포인트를 자동으로 가져오는 REST 및 GraphQL 클라이언트. [![][OSS]](https://github.com/xjrcode/falciot-vola) ![][FREE] ![][NAT]
 * [Yaak](https://yaak.app) - 현대적인 API 클라이언트. [![][OSS]](https://github.com/mountain-loop/yaak)
 
 ### 네트워크 분석
