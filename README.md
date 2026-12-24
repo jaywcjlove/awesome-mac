@@ -721,6 +721,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Nik Collection](https://nikcollection.dxo.com/) - Nik Collection by DxO.
 * [Paintbrush](https://paintbrush.sourceforge.net/) - Bitmap image editor. [![Open-Source Software][OSS Icon]](https://sourceforge.net/projects/paintbrush/files/) ![Freeware][Freeware Icon]
 * [Pencil2D](https://www.pencil2d.org) - A easy, intuitive tool to make 2D hand-drawn animations. [![Open-Source Software][OSS Icon]](https://github.com/pencil2d/pencil) ![Freeware][Freeware Icon]
+* [Pixau](https://solashire.com/pixau/) - Lightweight photo editor for cropping, painting, color adjustments, and editable text and layers. ![][FREE] [![][APP]](https://apps.apple.com/app/id6823909290?platform=mac)
 * [Pixelmator](https://www.pixelmator.com/mac/) - Full-featured image editor for Mac.
 * [Pixen](https://pixenapp.com/mac/) - Native pixel art and animation editor for Mac.
 * [Principle](https://principleformac.com/) -  Application for designing animated and interactive user interfaces.

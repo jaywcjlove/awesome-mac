@@ -722,6 +722,7 @@ Awesome Mac
 * [Nik Collection](https://nikcollection.dxo.com/) - DxOによるNik Collection。
 * [Paintbrush](http://paintbrush.sourceforge.net/) - ビットマップ画像エディター。 [![Open-Source Software][OSS Icon]](https://sourceforge.net/projects/paintbrush/files/) ![Freeware][Freeware Icon]
 * [Pencil2D](https://www.pencil2d.org) - 2D手描きアニメーションを作成するための簡単で直感的なツール。 [![Open-Source Software][OSS Icon]](https://github.com/pencil2d/pencil) ![Freeware][Freeware Icon]
+* [Pixau](https://solashire.com/pixau/) - トリミング、描画、色調整、編集可能なテキストとレイヤーに対応する軽量の写真エディター。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6823909290?platform=mac)
 * [Pixelmator](http://www.pixelmator.com/mac/) - Mac用のフル機能画像エディター。
 * [Pixen](https://pixenapp.com/mac/) - Mac用のネイティブピクセルアートおよびアニメーションエディター。
 * [Principle](http://principleformac.com/) - アニメーションおよびインタラクティブなユーザーインターフェースをデザインするアプリケーション。
