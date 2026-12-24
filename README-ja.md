@@ -1995,7 +1995,7 @@ Awesome Mac
 * [OmniFocus](https://www.omnigroup.com/omnifocus/) - OmniGroups製の優れたGTDアプリ。
 * [One Task](https://sindresorhus.com/one-task) - 一度に一つのタスクに集中。 [![][APP]](https://apps.apple.com/app/id6465745322?platform=mac)
 * [Super Productivity](https://super-productivity.com) - タイムボクシングと時間追跡を備えたタスクマネージャー。 [![][OSS]](https://github.com/super-productivity/super-productivity) ![][FREE] [![][APP]](https://apps.apple.com/app/super-productivity/id1482572463?platform=mac)
-* [Taskade](https://www.taskade.com) - チーム向けリアルタイムコラボレーションエディター。
+* [Taskade](https://www.taskade.com) - プロジェクト、タスク、AI エージェント、自動化のためのワークスペース。
 * [TaskPaper](https://www.taskpaper.com/) - プレーンテキストベースのToDoリスト。
 * [Things](https://culturedcode.com/things/) - 使いやすく快適なタスクマネージャー。（**受賞歴のあるアプリ**）
 * [Todoist](https://todoist.com/mac) - クロスプラットフォームのToDoリストアプリ。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/todoist-to-do-list-tasks/id585829637?platform=mac)

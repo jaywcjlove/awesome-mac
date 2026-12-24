@@ -1951,7 +1951,7 @@ Awesome Mac
 * [Nozbe](https://nozbe.com) - 面向个人与团队的 GTD 任务管理器。[![][APP]](https://apps.apple.com/cn/app/nozbe-tasks-projects-team/id508957583?platform=mac)
 * [OmniFocus](https://www.omnigroup.com/omnifocus/) - 由 OmniGroups 制作的 Nice GTD 应用程序。
 * [Super Productivity](https://super-productivity.com) - 集成时间盒与时间跟踪的任务管理器。 [![][OSS]](https://github.com/super-productivity/super-productivity) ![][FREE] [![][APP]](https://apps.apple.com/app/super-productivity/id1482572463?platform=mac)
-* [Taskade](https://www.taskade.com) - 实时协作编辑器，协作简历任务管理器，大纲和笔记。
+* [Taskade](https://www.taskade.com) - 项目、任务、AI 智能体和自动化的工作区。
 * [TaskPaper](https://www.taskpaper.com/) - 漂亮的纯文本任务列表。
 * [Things](https://culturedcode.com/things/) - 令人愉快且易于使用的任务管理器。
 * [Todoist](https://www.todoist.com/downloads) - 跨平台的任务管理器与移动应用程序。
