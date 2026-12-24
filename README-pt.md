@@ -439,6 +439,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
   * [Rider](https://www.jetbrains.com/rider/) - IDE multiplataforma para C# com recursos do Resharper.
   * [WebStorm](https://www.jetbrains.com/webstorm/) - A IDE de JavaScript mais inteligente da JetBrains. **GRATUITA** para estudantes, veja [aqui](https://www.jetbrains.com/student/) mais informações.
 * [Haskell for Mac](https://haskellformac.com) - Um Ambiente de Desenvolvimento Moderno para Haskell. [![][APP]](https://apps.apple.com/app/haskell-development-platform/id841285201?platform=mac)
+* [NativeIDEA](https://nativeidea-dev.github.io/) - IDE desktop nativa, de código aberto e baixo consumo de memória feita em Go puro e NSGo (sem Electron/WebView), com Tree-sitter (60+ tipos de arquivo), LSP/DAP multilíngue, Git/merge de 3 vias, SSH remoto e plugins nativos assinados com Ed25519. [![][OSS]](https://github.com/nativeidea-dev/nativeidea) ![][FREE] ![][NAT]
 * [NetBeans IDE](https://netbeans.org/) - IDE gratuita e de código aberto para Java e outras linguagens. [![][OSS]](https://github.com/apache/netbeans) ![][FREE]
 * [Nimbalyst](https://nimbalyst.com/) - Um espaço de trabalho visual para gerenciar sessões de programação com IA, tarefas e arquivos de projeto.
 * [Nova](https://nova.app/) - Editor de código para Mac bonito, rápido e flexível, da [Panic](https://panic.com/).

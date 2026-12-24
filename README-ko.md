@@ -438,6 +438,7 @@ Awesome Mac
 * [WebStorm](https://www.jetbrains.com/webstorm/) - 가장 지능적인 JavaScript IDE.
 * [Windsurf](https://windsurf.com/) - 에이전트형 코딩, 자동 완성, MCP를 지원하는 AI 코드 편집기.
 * [Xcode](https://developer.apple.com/xcode/) - Swift 및 Objective-C용 IDE. ![][FREE]
+* [NativeIDEA](https://nativeidea-dev.github.io/) - 순수 Go와 NSGo로 만든 오픈소스·저메모리 네이티브 데스크톱 IDE(Electron/WebView 미사용). 60+ 파일 형식 Tree-sitter, 다국어 LSP/DAP, Git/3-way 병합, SSH 원격 개발, Ed25519 서명 네이티브 플러그인 지원. [![][OSS]](https://github.com/nativeidea-dev/nativeidea) ![][FREE] ![][NAT]
 * [Nimbalyst](https://nimbalyst.com/) - AI 코딩 세션, 작업, 프로젝트 파일을 관리하는 시각적 워크스페이스.
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 기존 CLI 구독으로 Claude Code, Codex, Gemini가 한 공간에서 상호 리뷰하고 git 기반 Markdown 공유 메모리를 함께 쓰는 로컬 우선 오픈소스 작업 공간. [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 여러 AI 코딩 에이전트를 각각 독립된 git 워크트리에서 병렬로 실행하는 오픈소스 IDE. [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
