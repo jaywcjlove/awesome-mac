@@ -549,6 +549,7 @@ Awesome Mac
 * [Amadine](https://amadine.com) - 一款矢量绘图应用程序，将图形设计师所需的一切包装在一个整洁直观的界面中。
 * [Art Text 3](https://www.belightsoft.com/art-text/) - 生成各种特效字体。
 * [Blender](https://www.blender.org/) - 全功能可扩展的跨平台 3D 内容套件。[![][OSS] ![][FREE]](https://developer.blender.org/)
+* [Chrovia](https://chrovia.art/) - 风格会随每张照片自动调整、让整组照片观感一致的照片编辑器，支持 RAW、胶片边框、批量编辑和设备端蒙版。[![][APP]](https://apps.apple.com/app/apple-store/id6796622323?pt=120882739&ct=awesome-mac&mt=8&platform=mac) ![][FREE] ![][NAT]
 * [Colorpicker](https://colorpicker.fr/) - 一个完整的开源颜色处理工具！ [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - 开源摄影工作流程应用程序和 RAW 开发工具。[![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Figma](https://www.figma.com/) - 一款基于 Web 的实时协作的云设计软件。 ![][FREE]

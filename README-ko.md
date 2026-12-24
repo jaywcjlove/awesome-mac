@@ -701,6 +701,7 @@ Awesome Mac
 * [Affinity Designer](https://affinity.serif.com/en-us/designer/) - 전문적인 그래픽 디자인 소프트웨어.
 * [Affinity Photo](https://affinity.serif.com/en-us/photo/) - 전문적인 이미지 편집 소프트웨어.
 * [Blender](https://www.blender.org/) - 무료 오픈 소스 3D 제작 소프트웨어. [![][OSS] ![][FREE]](https://developer.blender.org/)
+* [Chrovia](https://chrovia.art/) - 사진마다 맞춰지는 스타일로 촬영본 전체의 느낌을 통일하는 사진 편집기로, RAW, 필름 프레임, 일괄 편집, 온디바이스 마스크를 지원. [![][APP]](https://apps.apple.com/app/apple-store/id6796622323?pt=120882739&ct=awesome-mac&mt=8&platform=mac) ![][FREE] ![][NAT]
 * [Colorpicker](https://colorpicker.fr/) - 오픈 소스 색상 조작 및 선택 도구. [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - 오픈 소스 사진 워크플로우 및 RAW 현상 프로그램. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Figma](https://www.figma.com/) - 벡터 그래픽과 UI 프로토타이핑을 위한 협업 디자인 도구. ![][FREE]
