@@ -1480,6 +1480,7 @@ Awesome Mac
 * [iTranslate](http://www.itranslate.com/) - 支持文本、网页和多语言翻译的翻译应用。 ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - 基于 OpenAI 或 Gemini，对任意系统音频进行实时屏幕翻译。 [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - 语言搜索引擎，可帮助您用英语写得更好。
+* [Mochi Reader](https://mochireader.com) - 边滚动边翻译网页的浏览器，图片里的文字也能翻译。 [![][APP]](https://apps.apple.com/app/id6828931688?platform=mac) ![][NAT]
 * [MoePeek](https://github.com/cosZone/MoePeek) - 支持划词、OCR、剪贴板和手动输入的翻译工具。 [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - 快速AI翻译，附带清晰解释。
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - 基于 AI 模型的翻译应用和浏览器扩展。 [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
