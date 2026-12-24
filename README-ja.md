@@ -1654,6 +1654,7 @@ Awesome Mac
 * [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - macOS・Windows・Android 間の暗号化 LAN 同期、ファイル転送、Android 通知ミラーリング、スクリーンショット＆OCR を備えたローカルファーストのクリップボード管理ツール。 [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
 * [CoPanda](https://www.copanda.app/) - 検索できるローカル履歴を備えた、アカウント不要でテレメトリなしのオープンソースのクリップボードマネージャー。 [![][OSS]](https://github.com/rgdevment/CopyPaste) ![][FREE]
 * [Copia](https://geragaraza.com/apps/copia/) - すべてのコピーを保存し、複数をまとめて、または一つずつ貼り付けるクリップボードマネージャー。 [![][OSS]](https://github.com/geragarazagh/copia) ![][FREE] ![][NAT]
+* [Copylatch](https://github.com/Antka5/Copylatch) - 履歴をディスクに保存し、1,000 件あってもメモリ使用量が約 35 MB の Rust 製クリップボードマネージャー。 [![][OSS]](https://github.com/Antka5/Copylatch) ![][FREE] ![][NAT]
 * [CopyQ](https://hluk.github.io/CopyQ) - 高度な機能を備えたクリップボードマネージャー。 [![][OSS]](https://github.com/hluk/CopyQ) ![][FREE]
 * [Cue](https://cue.hridya.tech) - フォーカス中の入力欄を読み取り、メールアドレスや電話番号など、合う部分だけを貼り付けるクリップボード。 [![][OSS]](https://github.com/hridaya423/cue) ![][FREE] ![][NAT]
 * [Deck](https://deckclip.app/) - ローカル履歴の検索、画像内の文字認識（OCR）、複数の項目を順番に貼り付けるキューを備えたクリップボードマネージャー。 ![][FREE] ![][NAT]
