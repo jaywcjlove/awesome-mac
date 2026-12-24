@@ -1347,6 +1347,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - Transcrição local de código aberto para áudio, vídeo, YouTube e reuniões, com ditado em qualquer app. [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Whispering](https://epicenter.md/whispering/) - Conversão de fala em texto com vários provedores, transformações com IA e atalhos de teclado. [![][OSS]](https://github.com/EpicenterHQ/epicenter/tree/main/apps/whispering) ![][FREE]
 * [Willow Voice](https://willowvoice.com/) - Ditado por IA com edição automática, adaptação ao seu estilo e otimização de ruído.
+* [Witness](https://witnessmac.com/en) - Ditado local para Macs com Apple Silicon. Permite ouvir os trechos sinalizados para conferir o texto inserido.
 
 ## Navegadores
 
