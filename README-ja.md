@@ -327,6 +327,7 @@ Awesome Mac
 * [Revu](https://revu.cards/) - FSRSスケジューリングとAnkiインポートに対応したローカルファーストの間隔反復学習アプリ。 [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]
 * [Saber](https://saber.adil.hanney.org/) - クロスプラットフォームのスタイラスおよびテキストメモアプリ。画像やPDFのインポートに対応し、同期も可能。 [![][APP]](https://apps.apple.com/us/app/saber/id1671523739?platform=mac)[![][OSS]](https://github.com/adil192/saber)
 * [SideNotes](https://www.apptorium.com/sidenotes) - Markdownサポート付きの画面サイドクイックメモ。
+* [Spake](https://spake.app/) - 話しながら画面も録画し、端末上で文字起こしして、各メモをMarkdown、音声、動画、画面から認識したテキストのフォルダとして保存する音声メモアプリ。 ![][NAT]
 * [Standard Notes](https://standardnotes.com/) - デジタリストとプロフェッショナルのためのエンドツーエンド暗号化メモアプリ。 [![][OSS]](https://github.com/standardnotes/app) ![][FREE] [![][AL]](https://github.com/jonhadfield/awesome-standard-notes#readme)
 * [Stik](https://github.com/0xMassi/stik_app) - グローバルホットキーとAIセマンティック検索を備えた高速Markdownノートアプリ。 [![][OSS]](https://github.com/0xMassi/stik_app) ![][FREE]
 * [QOwnNotes](http://www.qownnotes.org/) - Markdownサポートとタスク管理機能を備えたオープンソースメモアプリ。 [![][OSS]](https://github.com/pbek/QOwnNotes) ![][FREE]
