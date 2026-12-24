@@ -708,6 +708,7 @@ Awesome Mac
 * [Figma](https://www.figma.com/) - 벡터 그래픽과 UI 프로토타이핑을 위한 협업 디자인 도구. ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 무료 오픈 소스 글꼴 편집기. [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - GNU 이미지 조작 프로그램. [![][OSS]](https://www.gimp.org/source/#gimp-source-code)
+* [Grids](https://geragaraza.com/apps/grids/) - 화면에 2분할, 4분할, 3분할, 황금비, 8pt 그리드를 겹쳐 보여 주고 클릭은 그대로 통과시키는 그리드 오버레이. [![][OSS]](https://github.com/geragarazagh/grids) ![][FREE] ![][NAT]
 * [Inkscape](https://inkscape.org/en/) - 전문적인 벡터 그래픽 편집기. [![][OSS]](https://launchpad.net/inkscape)
 * [ItsPaint](https://itspaintmac.com/) - 네이티브 페인트 및 스크린샷 마크업. 단계 배지, 픽셀화, 인스턴트 알파. 계정과 텔레메트리 없음. [![][OSS]](https://github.com/joshlin2201/itspaint) ![][FREE]
 * [Krita](https://krita.org/en/) - 컨셉 아티스트와 일러스트레이터를 위한 오픈 소스 페인팅 소프트웨어. [![][OSS]](https://github.com/KDE/krita) ![][FREE]
