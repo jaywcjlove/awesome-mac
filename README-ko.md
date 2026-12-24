@@ -689,6 +689,7 @@ Awesome Mac
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - 여러 프로젝트와 그 안의 코딩 에이전트를 한곳에서 다루며 어떤 에이전트가 입력을 기다리는지 보여 주는 터미널 작업 공간. [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - 순수 Rust로 작성된 GPU 렌더링 데몬 기반 터미널로, tmux 없이 세션을 유지합니다. [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]
 * [Vesta](https://github.com/vestaterm/Vesta) - libghostty 기반의 네이티브 macOS 터미널로, 코딩 에이전트를 병렬로 실행합니다. [![][OSS]](https://github.com/vestaterm/Vesta) ![][FREE]
+* [VolkTerm](https://github.com/volkoffio/volkterm) - libghostty 기반 터미널로, 여러 코딩 에이전트를 나란히 실행하고 상태를 보여주며 제어 API를 제공합니다. ![][FREE]
 * [Warp](https://www.warp.dev) - 현대적인 앱처럼 작동하도록 재설계된 빠른 터미널. [![][OSS]](https://www.github.com/warpdotdev/warp)
 * [Wave](https://github.com/wavetermdev/waveterm) - 파일 미리보기, 웹 브라우징, AI 도구를 갖춘 오픈 소스 터미널. [![][OSS]](https://github.com/wavetermdev/waveterm) ![][FREE]
 * [WezTerm](https://wezfurlong.org/wezterm/) - Rust로 구현된 GPU 가속 터미널. [![][OSS] ![][FREE]](https://github.com/wez/wezterm)
