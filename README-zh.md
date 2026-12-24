@@ -2121,6 +2121,7 @@ Awesome Mac
 * [BetterSnapTool](https://folivora.ai/bettersnaptool/) - 窗口管理工具，可通过快捷键或窗口拖动快速实现分屏。  [![][APP]](https://apps.apple.com/cn/app/dashlane-password-manager/id552383089?platform=mac)
 * [Contexts](https://contexts.co/)- 多显示器环境下更高效切换应用和窗口的工具。
 * [Defi](https://getdefi.app/) - 受 Niri 启发的快速原生滚动平铺式窗口管理器。 [![][OSS]](https://github.com/qeude/Defi) ![][FREE] ![][NAT]
+* [Deskmap](https://deskmap.holos-bios.com/) - 把所有显示器、桌面和窗口以地图形式显示在眼前屏幕上的菜单栏应用，可将任意窗口（包括全屏应用）拖到另一台显示器。 ![][NAT]
 * [Dimsum](https://github.com/nshi/dimsum) - 通过淡化非活动窗口来突出当前焦点窗口的极简菜单栏小工具。 [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
 * [DockDart](https://www.dockdart.com/zh) - 原生程序坞侧边栏，一键直达应用、已开浏览器标签页、AI 对话、Notion 笔记、窗口悬停预览及常用 Mac 系统工具。 ![][FREE] ![][NAT]
 * [DockFixer](https://reppden.github.io/dockfixer/) - 让窗口始终紧贴程序坞边缘、绝不被它遮挡，即使程序坞变大、变小或移到另一台显示器上。 [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
