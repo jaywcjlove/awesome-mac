@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:14:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:55:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CodexBuddy</title>
+      <link>https://github.com/duoduocats/codex-buddy</link>
+      <guid isPermaLink="false">1235b9296985a7c3e3d2bec9f67f32ea3d324087:CodexBuddy</guid>
+      <pubDate>Thu, 24 Dec 2026 12:55:19 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: CodexBuddy
+Description: 原生菜单栏工具，显示 Codex 剩余额度并预测能否用到下次重置。
+Open Source: https://github.com/duoduocats/codex-buddy
+Commit: Add CodexBuddy to AI Tools (#6155)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: CodexBuddy<br/>Description: 原生菜单栏工具，显示 Codex 剩余额度并预测能否用到下次重置。<br/>Open Source: https://github.com/duoduocats/codex-buddy<br/>Commit: Add CodexBuddy to AI Tools (#6155)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087]]></content:encoded>
+    </item>
     <item>
       <title>OxideTerm</title>
       <link>https://oxideterm.app</link>
@@ -722,20 +736,6 @@ Open Source: https://github.com/yahorbarkouski/screencap
 Commit: Add Screencap (#5999)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c15e082c372fcfb525c9443ad6e359ed9167a2a3</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Screencap<br/>Description: 查找在 Mac 屏幕上看过的内容，也可以问问你的智能体昨天做了什么。<br/>Website: https://screencaping.com<br/>Open Source: https://github.com/yahorbarkouski/screencap<br/>Commit: Add Screencap (#5999)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c15e082c372fcfb525c9443ad6e359ed9167a2a3]]></content:encoded>
-    </item>
-    <item>
-      <title>Ramo</title>
-      <link>https://ramogit.app</link>
-      <guid isPermaLink="false">2cd242d4dfbd2e91d1f58b853320fc78a362ab4f:Ramo</guid>
-      <pubDate>Fri, 18 Dec 2026 11:59:40 GMT</pubDate>
-      <category>开发者工具 / 版本控制 GUI</category>
-      <description>Category: 开发者工具 / 版本控制 GUI
-App: Ramo
-Description: 专为 macOS 打造的原生 Swift Git 客户端，支持 30 天撤销时间线、合并与变基模拟预览以及可视化冲突解决。
-Website: https://ramogit.app
-Commit: Add Ramo to Version Control (#5140)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 版本控制 GUI<br/>App: Ramo<br/>Description: 专为 macOS 打造的原生 Swift Git 客户端，支持 30 天撤销时间线、合并与变基模拟预览以及可视化冲突解决。<br/>Website: https://ramogit.app<br/>Commit: Add Ramo to Version Control (#5140)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f]]></content:encoded>
     </item>
   </channel>
 </rss>

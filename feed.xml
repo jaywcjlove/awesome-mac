@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:14:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:55:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>CodexBuddy</title>
+      <link>https://github.com/duoduocats/codex-buddy</link>
+      <guid isPermaLink="false">1235b9296985a7c3e3d2bec9f67f32ea3d324087:CodexBuddy</guid>
+      <pubDate>Thu, 24 Dec 2026 12:55:19 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: CodexBuddy
+Description: Native menu bar app that tracks Codex quotas and estimates whether they will last until the next reset.
+Open Source: https://github.com/duoduocats/codex-buddy
+Commit: Add CodexBuddy to AI Tools (#6155)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: CodexBuddy<br/>Description: Native menu bar app that tracks Codex quotas and estimates whether they will last until the next reset.<br/>Open Source: https://github.com/duoduocats/codex-buddy<br/>Commit: Add CodexBuddy to AI Tools (#6155)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087]]></content:encoded>
+    </item>
     <item>
       <title>OxideTerm</title>
       <link>https://oxideterm.app</link>
@@ -722,20 +736,6 @@ Open Source: https://github.com/yahorbarkouski/screencap
 Commit: Add Screencap (#5999)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c15e082c372fcfb525c9443ad6e359ed9167a2a3</description>
       <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Screencap<br/>Description: Find anything you saw on your Mac, or ask your agent what you did yesterday.<br/>Website: https://screencaping.com<br/>Open Source: https://github.com/yahorbarkouski/screencap<br/>Commit: Add Screencap (#5999)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c15e082c372fcfb525c9443ad6e359ed9167a2a3]]></content:encoded>
-    </item>
-    <item>
-      <title>Ramo</title>
-      <link>https://ramogit.app</link>
-      <guid isPermaLink="false">2cd242d4dfbd2e91d1f58b853320fc78a362ab4f:Ramo</guid>
-      <pubDate>Fri, 18 Dec 2026 11:59:40 GMT</pubDate>
-      <category>Developer Tools / Version Control</category>
-      <description>Category: Developer Tools / Version Control
-App: Ramo
-Description: Native Swift Git client for macOS with a 30-day undo timeline, merge/rebase dry-runs, and visual conflict resolution.
-Website: https://ramogit.app
-Commit: Add Ramo to Version Control (#5140)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f</description>
-      <content:encoded><![CDATA[Category: Developer Tools / Version Control<br/>App: Ramo<br/>Description: Native Swift Git client for macOS with a 30-day undo timeline, merge/rebase dry-runs, and visual conflict resolution.<br/>Website: https://ramogit.app<br/>Commit: Add Ramo to Version Control (#5140)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f]]></content:encoded>
     </item>
   </channel>
 </rss>
