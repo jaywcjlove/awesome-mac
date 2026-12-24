@@ -529,6 +529,7 @@ Awesome Mac
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - 兼容 PuTTY 的 SSH、Telnet 和串口终端，支持标签页、分屏、SFTP/SCP 文件管理器，并可一键导入 PuTTY 会话。 [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
 * [Tabby (formerly Terminus)](https://github.com/Eugeny/terminus) - 免费的终端工具，基于 Web 技术的终端，用 TypeScript 写成的跨平台终端工具。深受 hyper 启发。 [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
 * [Tako](https://takocore.com) - 原生 macOS 终端，带会话侧边栏、平铺与浮动窗格，可搜索所有标签页的历史；其 Rust 引擎也用于 iOS SSH 应用。 [![][OSS]](https://github.com/alex09x/tako) ![][FREE]
+* [Termhint](https://termhint.com/) - 在 22 款终端应用和 tmux 中，为 Zsh 在文本光标处显示 IDE 风格的自动补全弹窗，另有提示符主题、终端配色和运行时管理器（付费，7 天免费试用）。
 * [Termius](https://www.termius.com/) - 免费的终端工具，可以与 windows 平台的 xshell 媲美。 ![][FREE]
 * [Termstead](https://khorenyan.com/termstead/) - 原生 SSH 客户端，支持会话树、跳板机，终端旁即有 SFTP。 [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - 在一个窗口里管理多个项目及其中编程代理的终端工作区，会显示哪个代理正在等你。 [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
