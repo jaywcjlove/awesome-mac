@@ -2348,6 +2348,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - Native SwiftUI/AppKit Touch Bar customization studio with profiles, custom pixel widths, 3-in-1 brightness (Display/OLED/Keyboard), 6 built-in mini-apps, idle animations, and window snapping. [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
 * [Tuxera NTFS](https://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Full read-write compatibility with NTFS-formatted drives on a Mac.
 * [WattMate](https://wattmateapp.com) - See which apps and AI coding agents are draining your MacBook battery, right from the menu bar, in real watts and the minutes you get back by quitting one. [![][APP]](https://apps.apple.com/app/id6803641012)
+* [Windows to Mac Check](https://buymacbook.co/windows-to-mac) - Type the Windows programs, games and devices you use and see what each does on an Apple silicon Mac, with sources. ![][FREE]
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - Stop iTunes from opening when you connect your iPhone.
 
 ## Gaming Software
