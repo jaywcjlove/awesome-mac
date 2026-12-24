@@ -218,6 +218,7 @@ Awesome Mac
 
 * [Kantor](https://kantor.paparanai.id) - Excel, Word, PowerPoint 파일을 열고 저장하는 네이티브 오피스 스위트(Sheets, Docs, Slides). [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 멋진 프레젠테이션 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
+* [LeanDoc](https://abooodbah.github.io/leandoc/) - Word(.docx) 문서를 페이지 단위로 보여 주는 오픈 소스 읽기 전용 뷰어로, 매크로를 실행하지 않고 문서가 가리키는 외부 콘텐츠도 불러오지 않습니다(macOS 버전은 프리뷰). [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]
 * [LibreOffice](https://www.libreoffice.org) - 대규모 커뮤니티에서 매일 사용하고 테스트하는 무료 오픈 소스 오피스 소프트웨어. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/en-us/mac/microsoft-office-for-mac) - Mac용으로 설계된 확실한 Office. [![][APP]](https://www.apple.com/search/office?page=1&sel=accessories&f=software#!&f=software&fh=4649)
 * [Numbers](https://apps.apple.com/app/numbers/id361304891?platform=mac) - 인상적인 스프레드시트 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/numbers/id361304891?platform=mac)
