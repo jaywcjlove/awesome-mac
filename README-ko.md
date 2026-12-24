@@ -1369,6 +1369,7 @@ Awesome Mac
 * [Nimclip](https://hukdoesn.github.io/Nimclip/) - 검색, 태그, 이미지 기록을 지원하는 로컬 우선 클립보드 기록 관리자. [![][OSS]](https://github.com/hukdoesn/Nimclip) ![][FREE] ![][NAT]
 * [Paste It!](https://paste-it.app) - 시각적 카드, Apple Vision 스크린샷 OCR 검색, 커스텀 폴더, Paste Stack, 선택형 읽기 전용 로컬 MCP 서버를 갖춘 로컬 우선 네이티브 클립보드 매니저. [![][OSS]](https://github.com/yipeng-git/paste-it) ![][FREE] ![][NAT]
 * [Paste](https://pasteapp.io/) - 세계 최고의 클립보드 관리자.
+* [PasteFlow](https://pasteflow.ai) - ⌘를 두 번 눌러 열고 이미지 속 텍스트까지 검색하는 클립보드 및 스크린샷 기록 관리자. ![][FREE] ![][NAT]
 * [PastePlus](https://pasteplus.akang.store/en) - 네이티브 Swift 6 기반 클립보드 기록(빨래줄·카드·커서 추적), 스크린샷 주석 및 스크롤 캡처, 자동 줌 화면 녹화, 화면 고정 및 콜라주를 지원하는 로컬 우선 도구(macOS / Windows 지원). [![][OSS]](https://github.com/k7airos/PastePlus) ![][FREE] ![][NAT]
 * [Pastille](https://getpastille.pages.dev) - Mac과 GNOME용 오픈소스 키보드 중심 클립보드 관리자로, 이미지 속 텍스트 검색과 보드를 지원하며 기록은 디스크에 암호화됩니다. [![][OSS]](https://github.com/getpastille/pastille) ![][FREE] ![][NAT]
 * [Pesty](https://github.com/momenbasel/pesty) - 색상 구분된 슬라이딩 스트립으로 클립보드 기록을 보여주는 무료 오픈소스 클립보드 관리자. [![][OSS]](https://github.com/momenbasel/pesty) ![][FREE]

@@ -1776,6 +1776,7 @@ Awesome Mac
 * [Paste It!](https://paste-it.app) - 本地优先的原生剪贴板管理工具，支持视觉卡片、Apple Vision 截图 OCR 检索、自定义文件夹、顺序粘贴队列与可选的只读本地 MCP 服务。 [![][OSS]](https://github.com/yipeng-git/paste-it) ![][FREE] ![][NAT]
 * [PasteBar](https://github.com/PasteBar/PasteBarApp) - 无限制的免费剪贴板管理器,可对代码进行智能分类 [![][OSS]](https://github.com/mattDavo/Yippy) ![][FREE]
 * [PasteBot](https://tapbots.com/pastebot/) - 强大的剪贴板管理器。 [![][APP]](https://apps.apple.com/cn/app/pastebot-3/id6761201231?platform=mac)
+* [PasteFlow](https://pasteflow.ai) - 双击 ⌘ 即可打开的剪贴板与截图历史工具，可搜索图片中的文字。 ![][FREE] ![][NAT]
 * [PastePlus](https://pasteplus.akang.store) - 原生 Swift 6 剪贴板历史（晾衣架 / 卡片栏 / 跟随光标）、截图标注与长截图、自动运镜录屏、屏幕钉图与拼图工具，100% 本地存储，双端原生支持 macOS 与 Windows。 [![][OSS]](https://github.com/k7airos/PastePlus) ![][FREE] ![][NAT]
 * [Pastille](https://getpastille.pages.dev) - 开源、键盘优先的剪贴板管理器，支持 Mac 和 GNOME，可搜索图片中的文字，提供收藏板，历史记录加密存储。 [![][OSS]](https://github.com/getpastille/pastille) ![][FREE] ![Native App][NAT]
 * [Pesty](https://github.com/momenbasel/pesty) - 免费开源的剪贴板管理器，以色彩编码的滑动条形式展示剪贴板历史。 [![][OSS]](https://github.com/momenbasel/pesty) ![][FREE]
