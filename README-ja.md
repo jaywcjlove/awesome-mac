@@ -334,6 +334,7 @@ Awesome Mac
 * [Quiver](http://happenapps.com/#quiver) - テキスト、コード、Markdown、LaTeXをライブプレビュー付きで1つのノートに統合。
 * [Tisty](https://www.tisty.app/) - プレーンなMarkdownのメモ、ドキュメント、タスクを扱うローカルファーストのオープンソースワークスペース。任意の暗号化同期とローカルMCPサーバーに対応。 [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://app.vnote.fun/) - 洗練されたエディタを備えたオープンソースのMarkdownノートアプリ。 [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
+* [Whimbrel](https://whimbrelapp.com/) - ボットを参加させずに会議メモを作成し、クライアントごとに整理するアプリ。デバイス上での文字起こしとローカルモデルに対応し、メモは Mac に保存。 [![][OSS]](https://github.com/mpointer/whimbrel) ![][FREE]
 * [Zettel](https://github.com/AlexW00/Zettel) - Markdownとハッシュタグ整理に対応した、ミニマルで集中しやすいメモアプリ。 [![][OSS]](https://github.com/AlexW00/Zettel) [![][APP]](https://apps.apple.com/app/zettel-quick-notes/id6748525244?platform=mac)
 
 ### ジャーナリング
