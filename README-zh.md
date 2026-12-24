@@ -1177,6 +1177,7 @@ Awesome Mac
 * [Keynote 讲演](https://apps.apple.com/cn/app/keynote/id361285480?platform=mac) - 构建炫目的演示文稿。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - 免费开源的办公软件，广泛被用户社区日常使用和测试。[![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/zh-cn/mac) - 微软Office办公套件
+* [NidoOffice](https://office.nido-holdings.com) - 本地优先办公套件，支持 Word、Excel、PowerPoint、PDF、Markdown、离线 OCR、Rust 表格引擎与内置 MCP 服务器。 ![][FREE]
 * [Numbers 表格](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac) - 创建令人印象深刻的电子表格。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac)
 * [OnlyOffice](https://www.onlyoffice.com/) - 集成文档、表格和演示编辑器的办公套件。 [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages 文稿](https://apps.apple.com/cn/app/pages/id361309726?platform=mac) - 引人注目的文稿。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/pages/id361309726?platform=mac)
