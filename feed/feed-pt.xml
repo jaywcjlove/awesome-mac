@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:04:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:14:12 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OxideTerm</title>
+      <link>https://oxideterm.app</link>
+      <guid isPermaLink="false">5467b317bbb39c6b0f83f07b973417878783d094:OxideTerm</guid>
+      <pubDate>Thu, 24 Dec 2026 12:14:12 GMT</pubDate>
+      <category>Aplicativos de Terminal</category>
+      <description>Category: Aplicativos de Terminal
+App: OxideTerm
+Description: Cliente SSH e terminal nativo completo e de alto desempenho em Rust + GPUI, feito para gerenciar mais sessões com menos memória.
+Website: https://oxideterm.app
+Open Source: https://github.com/AnalyseDeCircuit/oxideterm
+Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094</description>
+      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: OxideTerm<br/>Description: Cliente SSH e terminal nativo completo e de alto desempenho em Rust + GPUI, feito para gerenciar mais sessões com menos memória.<br/>Website: https://oxideterm.app<br/>Open Source: https://github.com/AnalyseDeCircuit/oxideterm<br/>Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094]]></content:encoded>
+    </item>
     <item>
       <title>NimbleTab</title>
       <link>https://github.com/zzzziqi/nimbletab</link>
@@ -718,20 +733,6 @@ Open Source: https://github.com/mordamax/clipsa
 Commit: Add Clipsa to Clipboard Tools (#5848)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4981f7286b943dfde8df969edf36340468e16c12</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Área de Transferência<br/>App: Clipsa<br/>Description: Gerenciador de área de transferência que guarda o histórico criptografado no dispositivo, com busca e um seletor rápido por teclado.<br/>Website: https://clipsa.dev<br/>Open Source: https://github.com/mordamax/clipsa<br/>Commit: Add Clipsa to Clipboard Tools (#5848)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4981f7286b943dfde8df969edf36340468e16c12]]></content:encoded>
-    </item>
-    <item>
-      <title>Nightbar</title>
-      <link>https://nightbar.app</link>
-      <guid isPermaLink="false">bc0f898339c4071962c47ec248a21e16eb2e155c:Nightbar</guid>
-      <pubDate>Mon, 14 Dec 2026 08:56:09 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Nightbar
-Description: Deixa a barra de menus preta com ícones brancos em qualquer papel de parede, para que o notch se misture a ela.
-Website: https://nightbar.app
-Commit: Add Nightbar to Menu Bar Tools (#5843)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc0f898339c4071962c47ec248a21e16eb2e155c</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Nightbar<br/>Description: Deixa a barra de menus preta com ícones brancos em qualquer papel de parede, para que o notch se misture a ela.<br/>Website: https://nightbar.app<br/>Commit: Add Nightbar to Menu Bar Tools (#5843)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc0f898339c4071962c47ec248a21e16eb2e155c]]></content:encoded>
     </item>
   </channel>
 </rss>
