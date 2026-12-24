@@ -389,6 +389,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Capd](https://capd.jxd.dev) - Aplicativo de captura e favoritos de código aberto para salvar links, textos, notas e imagens com busca em texto completo. [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](https://www.hewbo.com/chm-reader.html) - Leia documentos Compiled HTML (.chm) no seu Mac. ![][FREE]
 * [Chmox](https://chmox.sourceforge.net/) - Leia documentos CHM no seu Mac. ![][FREE]
+* [Darkline](https://anoma.ly/darkline/) - Visualizador e editor de PDF offline e de código aberto feito em Rust, com anotações, preenchimento de formulários, OCR, tarja permanente, assinatura digital, CLI e servidor MCP. [![][OSS]](https://github.com/anomalyco/darkline) ![][FREE] ![][NAT]
 * [Highlights](https://highlightsapp.net) - O leitor de PDF para pesquisa no Mac, iPad e iPhone. ![][FREE]
 * [LeanRows](https://abooodbah.github.io/leanrows/) - Visualizador de código aberto para arquivos CSV, TSV, JSONL e de log grandes demais para o Excel, que mantém na memória apenas as linhas visíveis (a versão para macOS é uma prévia). [![][OSS]](https://github.com/abooodbah/leanrows) ![][FREE]
 * [Lemma](https://github.com/fus3r/lemma) - Leitor de PDF para livros e artigos de matemática que transforma referências a teoremas e equações em links, recolhe demonstrações e verifica as derivações que você escreve. [![][OSS]](https://github.com/fus3r/lemma) ![][FREE]

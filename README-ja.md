@@ -397,6 +397,7 @@ Awesome Mac
 * [Capd](https://capd.jxd.dev) - リンク、テキスト、メモ、画像を保存し、全文検索できるオープンソースのキャプチャ・ブックマークアプリ。 [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](http://www.hewbo.com/chm-reader.html) - MacでCompiled HTML（.chm）ドキュメントを読む。 ![][FREE]
 * [Chmox](http://chmox.sourceforge.net/) - MacでCHMドキュメントを読む。 ![][FREE]
+* [Darkline](https://anoma.ly/darkline/) - Rust 製のオープンソース・オフライン PDF ビューア兼エディタで、注釈、フォーム入力、OCR、墨消し、電子署名、CLI・MCP サーバーに対応します。 [![][OSS]](https://github.com/anomalyco/darkline) ![][FREE] ![][NAT]
 * [Garnet PDF](https://garnetpdf.com/) - オフラインで動作するオープンソースのPDFエディタで、PDF内のテキストや画像の編集、ページの並べ替え、フォームへの入力、署名、個人情報の墨消しができます。 [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
 * [Highlights](https://highlightsapp.net) - Mac、iPad、iPhone向けの研究用PDFリーダー。 ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - Web of Scienceのエクスポートデータを計量書誌学的に分析し、引用ネットワークを可視化するオープンソースツール。 [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
