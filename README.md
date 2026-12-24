@@ -2124,6 +2124,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Table Habit](https://github.com/FriesI23/mhabit) – Habit tracker with growth charts and offline-first sync. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Fork of Textream that follows your voice in French and English entirely on the Mac, with retake detection and voice commands. [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
 * [Time Out](https://www.dejal.com/timeout/) - Easy break reminders, with micro-break and flexible customization if you want it. ![][FREE] [![][APP]](https://apps.apple.com/us/app/time-out-break-reminders/id402592703?platform=mac)
+* [Time Over Scope](https://timeoverscope.com/?from=awesome-mac) - Timer for work sessions and meetings: plan steps with a buffer; overruns come out of the buffer, so it still ends on time. ![][FREE]
 * [TimeScribe](https://timescribe.app/) - Simple and free working time recording. [![][OSS] ![][FREE]](https://github.com/WINBIGFOX/TimeScribe)
 * [Timing](https://timingapp.com/) - Automatic time tracking with productivity insights and billing-friendly records.
 * [Textream](https://textream.fka.dev) - Free teleprompter with real-time word tracking and voice-activated scrolling. [![][OSS]](https://github.com/f/textream) ![][FREE]
