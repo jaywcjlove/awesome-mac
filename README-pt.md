@@ -1656,6 +1656,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Quickgif](https://quickgif.app/) - Encontre e compartilhe GIFs rapidamente. ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) - App simples para macOS na barra de menus para ver e interagir com lembretes. [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
 * [RewriteBar](https://rewritebar.com/) - Um app para macOS na barra de menus que ajuda você a escrever seu texto com a ajuda de IA.
+* [Ring Light Mirror](https://ringlightmirror.com/) - Transforma a borda da tela em um ring light suave, com um espelho de câmera flutuante para videochamadas. ![][FREE] [![][APP]](https://apps.apple.com/app/id6810977532?platform=mac)
 * [Second Clock](https://sindresorhus.com/second-clock) - Mostre um segundo relógio para outro fuso horário na barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
 * [Sheer](https://github.com/AzurLiu/sheer) - Traz a barra de menus transparente no estilo do macOS 26 para o macOS 15, deixando o papel de parede aparecer por trás dela. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
 * [Stash](https://github.com/brentc22/stash) - Ocultador de ícones da barra de menus de código aberto para macOS 27 que recolhe os itens de status atrás de uma única seta. [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]
