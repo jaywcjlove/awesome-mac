@@ -545,6 +545,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - Companion app for browsing Claude Code sessions, reviewing diffs, and rerunning commands. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
 * [Muxy](https://github.com/muxy-app/muxy) - AI-native GUI for managing AI coding sessions, projects, with split panes, Git integration, and AI usage tracking.
 * [PortKiller](https://github.com/productdevbook/port-killer) - Tool for inspecting ports, managing forwards and tunnels, and stopping bound processes. [![][OSS]](https://github.com/productdevbook/port-killer)
+* [Portwatch](https://github.com/elattariyassine/portwatch) - Open-source menu bar app that groups running dev servers by project, stops idle ones, and opens them on a phone with a QR code. [![][OSS]](https://github.com/elattariyassine/portwatch) ![][FREE] ![][NAT]
 * [PPRows](https://github.com/jkpang/PPRows) - Application to calculate how many lines of code you write. ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
 * [ProcessSpy](https://process-spy.app/) - A clean and powerful process monitor.
 * [Project Purge](https://github.com/Davin-X/project-purge) - Open-source app and CLI that finds build folders, package caches and Xcode data, and moves what you select to the Trash. [![][OSS]](https://github.com/Davin-X/project-purge) ![][FREE]

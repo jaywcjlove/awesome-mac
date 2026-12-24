@@ -545,6 +545,7 @@ Awesome Mac
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - Claude Codeセッションの閲覧、差分確認、コマンド再実行ができる補助ツール。 [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
 * [Muxy](https://github.com/muxy-app/muxy) - AI コーディングセッションとプロジェクト管理用の AI ネイティブ GUI。分割ペイン、Git 統合、AI 使用量追跡機能を備えています。
 * [PortKiller](https://github.com/productdevbook/port-killer) - ポート監視、転送・トンネル管理、プロセス終了のためのポート管理ツール。 [![][OSS]](https://github.com/productdevbook/port-killer)
+* [Portwatch](https://github.com/elattariyassine/portwatch) - 実行中の開発サーバーをプロジェクトごとに一覧表示し、放置されたサーバーの停止やQRコードによるスマートフォンでの表示ができるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/elattariyassine/portwatch) ![][FREE] ![][NAT]
 * [PPRows](https://github.com/jkpang/PPRows) - コードの行数を計算するアプリケーション。 ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
 * [ProcessSpy](https://process-spy.app/) - クリーンで強力なプロセスモニター。
 * [Project Purge](https://github.com/Davin-X/project-purge) - ビルドフォルダ、パッケージキャッシュ、Xcodeのデータを検出し、選択した項目をゴミ箱に移動するオープンソースのアプリとCLI。 [![][OSS]](https://github.com/Davin-X/project-purge) ![][FREE]
