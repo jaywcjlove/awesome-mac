@@ -633,6 +633,7 @@ Awesome Mac
 * [Lumela](https://github.com/mert-turkoglu/lumela) - 跨平台截图工具，通过本地 OCR 识别并模糊邮箱、银行卡号、IP 地址和 API 密钥，并美化截图。 [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - 支持录屏、滚动截图和 OCR 的截图标注工具。 [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
 * [MSnip（麦截）](https://msnip.online/) - 约 3 MB 的原生 Swift 菜单栏工具，集成截图标注、桌面贴图、双向滚动长截图、MP4/GIF 录屏裁剪、离线 OCR 与原位及划词翻译。 ![][FREE] ![][NAT]
+* [NotchLingo](https://notchlingo.app) - 截图后立即压缩并复制到剪贴板，并在刘海中保留剪贴板历史。 [![][APP]](https://apps.apple.com/app/id6832840446?mt=12) ![][NAT]
 * [OhMyShot](https://www.ohmyshot.org/) - 原生菜单栏截图与录屏工具，支持滚动截屏、标注、贴图、Studio 自动缩放剪辑和端侧 OCR。 [![][OSS]](https://github.com/MMFoundation/OhMyShot) ![][FREE] ![][NAT]
 * [Photon](https://www.piedol.top/photon/) - 开源的截图、标注和屏幕录制工具，支持 macOS 和 Windows，不含任何联网代码。 [![][OSS]](https://github.com/piedol/photon) ![][FREE] ![][NAT]
 * [Pinstill（钉图）](https://pinstill.echovic.com/) - 开源截图工具，在选区里就地标注，然后复制、保存，或把截图钉在桌面上。 [![][OSS]](https://github.com/echoVic/Pinstill) ![][FREE]
