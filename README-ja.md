@@ -2098,6 +2098,7 @@ Awesome Mac
 * [Table Habit](https://github.com/FriesI23/mhabit) – 成長曲線とオフライン同期に対応した習慣トラッカー。 ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textreamのフォーク版。フランス語と英語の声をMac上だけで追従し、撮り直しの検出と音声コマンドに対応。 [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
 * [Time Out](https://www.dejal.com/timeout/) - ミクロブレイクや柔軟なカスタマイズが可能な、簡単な休憩リマインダー。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/time-out-break-reminders/id402592703?platform=mac)
+* [Time Over Scope](https://timeoverscope.com/?from=awesome-mac) - 作業セッションと会議のためのタイマー。ステップとバッファを計画し、超過分はバッファから差し引かれるので、予定どおりに終わる。 ![][FREE]
 * [TimeScribe](https://timescribe.app/) - シンプルで無料の作業時間記録。 [![][OSS] ![][FREE]](https://github.com/WINBIGFOX/TimeScribe)
 * [Timing](https://timingapp.com/) - 自動で時間を記録し、作業分析や工数管理を支援するツール。
 * [Textream](https://textream.fka.dev) - リアルタイムの単語追跡と音声起動スクロールを備えた無料テレプロンプター。 [![][OSS]](https://github.com/f/textream) ![][FREE]
