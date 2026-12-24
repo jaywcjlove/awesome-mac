@@ -1879,6 +1879,7 @@ Awesome Mac
 * [Keelhaven](https://keelhaven.app) - 按计划把文件夹加密备份到本地磁盘、S3、SFTP 或 REST 服务器的菜单栏工具。 [![][OSS]](https://github.com/shenxianpeng/keelhaven) ![][FREE]
 * [KeyStats](https://keystats.vercel.app) - 统计每日按键、点击、移动和滚动数据的菜单栏工具。 [![][OSS]](https://github.com/debugtheworldbot/keyStats) ![][FREE]
 * [Ledge](https://ledgeapp.dev) - 将刘海区域变成灵动岛风格的状态区，显示正在播放、计时器、下一场会议、天气、备忘录和保持唤醒（需 macOS 26+）。[![][OSS]](https://github.com/egemertbalcik/Ledge) ![][FREE] ![][NAT]
+* [LiteBar](https://litebar.litechao.com/zh/) - 纯 Swift 原生 Mac 菜单栏收纳与效率工具，集成引导键指令模式、剪贴板历史、截屏贴图与实况文本 OCR、窗口切换及鼠标平滑滚动。 ![][FREE] ![][NAT]
 * [Logoer](https://github.com/lihaoyun6/Logoer) - 更换 macOS 菜单栏苹果 Logo 样式的小工具。[![][OSS]](https://github.com/lihaoyun6/Logoer) ![][FREE]
 * [LogoLight](https://logolight.app) - 从菜单栏关闭、调暗配备 PROLED XDR 显示屏的 MacBook Pro 背面的发光 Apple 标志，或为它添加呼吸等动画效果。[![][OSS]](https://github.com/Ark0N/LogoLight) ![][FREE] ![][NAT]
 * [MacQoL](https://github.com/ThiloICNS/MacQoL) - 开源菜单栏工具箱，可用于窗口吸附与布局、剪贴板历史、OCR，以及可实时更新的屏幕截图贴图。 [![][OSS]](https://github.com/ThiloICNS/MacQoL) ![][FREE] ![][NAT]
