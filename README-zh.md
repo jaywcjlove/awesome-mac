@@ -1287,6 +1287,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 一个开源的纯文本编辑器，专为写小说设计。它支持类似 Markdown 的最小语法来格式化文本。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [THORN](https://thorn.red) - 一站式个人写作与建站平台
 * [WonderPen](https://www.momothink.com/wonderpen) - 专注于写作的应用，支持 markdown，很多贴心细节，支持长文写作，可导出多种格式。[![][APP]](https://apps.apple.com/cn/app/wonderpen/id1173437104?platform=mac)
+* [QuillPress](https://wpoid.com/quillpress-pro/) - 3.7 MB 原生 SwiftUI macOS WordPress 写作工作室，支持 Gutenberg 区块、媒体库检索、SEO/AEO/GEO 检查以及自带密钥或本地 Ollama AI。[![][OSS]](https://github.com/arunpd/quillpress) ![][FREE] ![][NAT]
 
 ## 电子书
 
