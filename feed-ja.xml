@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:11:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:20:49 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Supervisor</title>
+      <link>https://www.parthjadhav.com/products/supervisor</link>
+      <guid isPermaLink="false">1d20ba885a520d9b40cf048038501b58e55257c3:Supervisor</guid>
+      <pubDate>Thu, 24 Dec 2026 07:20:49 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Supervisor
+Description: 複数の Claude Code セッションをキャンバス上に並べ、セッションごとにプロジェクトフォルダを指定できるアプリ。
+Website: https://www.parthjadhav.com/products/supervisor
+Open Source: https://github.com/ParthJadhav/Supervisor
+Commit: Add Supervisor to AI tools (#6146)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Supervisor<br/>Description: 複数の Claude Code セッションをキャンバス上に並べ、セッションごとにプロジェクトフォルダを指定できるアプリ。<br/>Website: https://www.parthjadhav.com/products/supervisor<br/>Open Source: https://github.com/ParthJadhav/Supervisor<br/>Commit: Add Supervisor to AI tools (#6146)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3]]></content:encoded>
+    </item>
     <item>
       <title>DockDart</title>
       <link>https://www.dockdart.com</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/z5396120-maker/edgedock
 Commit: Add EdgeDock to AI Tools (#5977)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: EdgeDock<br/>Description: 画面端にレールを表示し、Claude Code・Codex・Antigravity の各セッションの進捗確認、権限リクエストの承認、各社の使用量確認ができる Mac アプリ。<br/>Open Source: https://github.com/z5396120-maker/edgedock<br/>Commit: Add EdgeDock to AI Tools (#5977)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0081bf57ed890c4734d905ad6bd9b4597bddb71a]]></content:encoded>
-    </item>
-    <item>
-      <title>7-Zip for Mac</title>
-      <link>https://github.com/marekkijo/7zip-mac</link>
-      <guid isPermaLink="false">bb234c8aad40d44da38346d96c80683959eabbbe:7-Zip for Mac</guid>
-      <pubDate>Thu, 17 Dec 2026 14:26:14 GMT</pubDate>
-      <category>ユーティリティ / ファイル管理ツール</category>
-      <description>Category: ユーティリティ / ファイル管理ツール
-App: 7-Zip for Mac
-Description: 7-Zip ファイルマネージャーのネイティブ移植版。展開前にアーカイブの中身を閲覧でき、Finder メニューとチェックサムにも対応。
-Open Source: https://github.com/marekkijo/7zip-mac
-Commit: Add 7-Zip for Mac (#5976)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / ファイル管理ツール<br/>App: 7-Zip for Mac<br/>Description: 7-Zip ファイルマネージャーのネイティブ移植版。展開前にアーカイブの中身を閲覧でき、Finder メニューとチェックサムにも対応。<br/>Open Source: https://github.com/marekkijo/7zip-mac<br/>Commit: Add 7-Zip for Mac (#5976)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe]]></content:encoded>
     </item>
   </channel>
 </rss>
