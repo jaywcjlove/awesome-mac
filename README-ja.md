@@ -1383,6 +1383,7 @@ Awesome Mac
 * [Motrix](https://motrix.app/) - HTTP、FTP、BT、マグネットリンクなどに対応したダウンロードマネージャー。 [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - 最適化された転送エンジンを備えた軽量ダウンロードマネージャー。 ![][FREE]
 * [Prism](https://prismdl.site/) - 複数の並列接続で高速にダウンロードし、ブラウザのダウンロードの引き継ぎや動画の保存にも対応したオープンソースのダウンロードマネージャー。 [![][OSS]](https://github.com/FortoGraphy/prism-download-manager) ![][FREE]
+* [Pulli](https://pulli.app) - 正確なバイト単位のクラッシュ復旧、ブラウザのダウンロード取り込み、Torrent、ルールベースのスケジュール実行を備えた SwiftUI と Rust 製のネイティブダウンロードマネージャー。 ![][FREE] ![][NAT]
 * [qBittorrent](https://www.qbittorrent.org/) - µTorrentに代わるオープンソースソフトウェアを提供するプロジェクト。 [![][OSS]](https://github.com/qbittorrent/qBittorrent) ![][FREE]
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - マグネットリンク、Torrent、HTTP ファイル、YouTube・Bilibili・Douyin・小紅書の動画を一つのウィンドウでダウンロードできるネイティブのダウンロードマネージャー。ブラウザのダウンロード引き継ぎとダウンロード中の再生に対応（UI は中国語）。 [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
 * [Shuttle](https://fiplab.com/apps/download-shuttle-for-mac) - あらゆるリンクに対応する簡単なダウンロードマネージャー。

@@ -1156,6 +1156,7 @@ Awesome Mac
 * [Motrix](https://motrix.app/) - HTTP, FTP, BitTorrent, Magnet 등을 지원하는 모든 기능을 갖춘 다운로드 관리자. [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - 최적화된 전송 엔진을 갖춘 경량 다운로드 관리자. ![][FREE]
 * [Prism](https://prismdl.site/) - 여러 병렬 연결로 빠르게 내려받고 브라우저 다운로드 가로채기와 동영상 저장을 지원하는 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/FortoGraphy/prism-download-manager) ![][FREE]
+* [Pulli](https://pulli.app) - 정확한 바이트 단위 충돌 복구, 브라우저 다운로드 가로채기, 토렌트, 규칙 기반 예약 실행을 지원하는 SwiftUI와 Rust 기반 네이티브 다운로드 관리자. ![][FREE] ![][NAT]
 * [qBittorrent](https://www.qbittorrent.org/) - 인기 있는 비트토렌트 클라이언트. [![][OSS]](https://github.com/qbittorrent/qBittorrent) ![][FREE]
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - 마그넷 링크, 토렌트, HTTP 파일과 YouTube·Bilibili·Douyin·샤오훙수 동영상을 한 창에서 내려받는 네이티브 다운로드 관리자. 브라우저 다운로드 가로채기와 다운로드 중 재생을 지원 (UI는 중국어). [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
 * [TBD](https://tbd.yt/) - 같은 Wi-Fi의 휴대폰으로도 조작할 수 있는 yt-dlp 기반 오픈 소스 YouTube 동영상·오디오 다운로더. [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
