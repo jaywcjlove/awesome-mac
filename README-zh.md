@@ -879,6 +879,7 @@ Awesome Mac
 * [SpaceO](https://www.parthjadhav.com/products/spaceo) - 开源工具，让 AI 智能体在独立的虚拟显示器上操作 Mac 应用，不打断你的工作。 [![][OSS]](https://github.com/ParthJadhav/SpaceO) ![][FREE] ![][NAT]
 * [SpecWithCode](https://specwithcode.com) - 开源（MIT）桌面应用，可并排运行 Claude Code、Codex 和 GitHub Copilot 线程，带项目协调器，每个任务使用独立的 git worktree。 [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
 * [SpotAsk](https://github.com/shiquda/SpotAsk) - 原生 macOS 菜单栏 AI 提问工具：先记录问题，再使用自己配置的 AI 服务获得回答，或将问题发送给其他 AI、应用或终端命令。 [![][OSS] ![][FREE]](https://github.com/shiquda/SpotAsk)
+* [starfall](https://theskyfall.site) - 开源应用，通过语音或文字操作电脑上的其他应用，可使用已有的 Claude 或 ChatGPT 订阅、API 密钥或本地模型。 [![][OSS]](https://github.com/isonlycoolie/starfall) ![][FREE]
 * [SummonOS](https://sumonos.rohi-lab.org/) - 菜单栏应用和命令行工具，通过 MCP 为编程智能体提供 Mac 实时状态，并在修改受支持的系统设置前保存快照，以便撤销。 [![][OSS]](https://github.com/RohiRIK/SummonOS) ![][FREE] ![][NAT]
 * [Supervisor](https://www.parthjadhav.com/products/supervisor) - 在画布上排列多个 Claude Code 会话，并为每个会话指定项目文件夹。 [![][OSS]](https://github.com/ParthJadhav/Supervisor) ![][FREE]
 * [SwarmHub](https://swarmhub.org) - 开源原生应用，可在本机或 SSH 服务器上把 Claude Code、Codex、Gemini CLI (beta) 和 OpenCode 作为常驻聊天机器人运行。 [![][OSS]](https://github.com/conrader/swarmhub) ![][FREE] ![][NAT]
