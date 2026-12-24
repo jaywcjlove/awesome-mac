@@ -726,6 +726,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ElectroCRUD](https://garrylachman.github.io/ElectroCRUD/) - Modern MySQL CRUD application. [![][OSS] ![][FREE]](https://github.com/garrylachman/ElectroCRUD)
 * [FastoNoSQL](https://fastonosql.com/) - Cross-platform GUI client for various key-value databases. [![][OSS]](https://github.com/fastogt/fastonosql) ![][FREE]
 * [FastoRedis](https://github.com/fastogt/fastoredis) - Cross-platform professional GUI management tool for Redis. [![][OSS]](https://github.com/fastogt/fastoredis) ![][FREE]
+* [HopsDB](https://hopsdb.dev) - Mac GUI for databases only a terminal can reach (SSH/docker exec), $19.99. ![][APP]
 * [JackDB](https://www.jackdb.com/) - Secure, collaborative environment for your queries and data-driven insights. [![][OSS] ![][FREE]](https://github.com/yoichiro/chrome_mysql_admin)
 * [MDB Explorer](https://www.macexplorer.co/en/mdb-explorer.php) - MDB tool to open, read, export your MDB files to other formats and databases.
 * [Medis](https://getmedis.com) - GUI Manager for Redis. [![][OSS]](https://github.com/luin/medis)
