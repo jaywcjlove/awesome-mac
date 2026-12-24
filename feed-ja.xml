@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:04:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:14:12 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OxideTerm</title>
+      <link>https://oxideterm.app</link>
+      <guid isPermaLink="false">5467b317bbb39c6b0f83f07b973417878783d094:OxideTerm</guid>
+      <pubDate>Thu, 24 Dec 2026 12:14:12 GMT</pubDate>
+      <category>ターミナルアプリ</category>
+      <description>Category: ターミナルアプリ
+App: OxideTerm
+Description: より少ないメモリでより多くのセッションを管理できる、Rust + GPUI 製のオールインワン高性能ネイティブ SSH クライアント兼ターミナル。
+Website: https://oxideterm.app
+Open Source: https://github.com/AnalyseDeCircuit/oxideterm
+Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094</description>
+      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: OxideTerm<br/>Description: より少ないメモリでより多くのセッションを管理できる、Rust + GPUI 製のオールインワン高性能ネイティブ SSH クライアント兼ターミナル。<br/>Website: https://oxideterm.app<br/>Open Source: https://github.com/AnalyseDeCircuit/oxideterm<br/>Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094]]></content:encoded>
+    </item>
     <item>
       <title>NimbleTab</title>
       <link>https://github.com/zzzziqi/nimbletab</link>
@@ -721,20 +736,6 @@ Website: https://ramogit.app
 Commit: Add Ramo to Version Control (#5140)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f</description>
       <content:encoded><![CDATA[Category: 開発ツール / バージョン管理<br/>App: Ramo<br/>Description: 30日間の取り消しタイムライン、マージ/リベースのシミュレーション、視覚的な競合解決機能を備えたmacOS向けネイティブSwift製Gitクライアント。<br/>Website: https://ramogit.app<br/>Commit: Add Ramo to Version Control (#5140)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f]]></content:encoded>
-    </item>
-    <item>
-      <title>TidyLeft</title>
-      <link>https://github.com/seanay-sys/tidyleft</link>
-      <guid isPermaLink="false">67f4c9ab0de60d695ebc3059e56e61069c1ec7fe:TidyLeft</guid>
-      <pubDate>Fri, 18 Dec 2026 09:08:00 GMT</pubDate>
-      <category>ユーティリティ / クリーンアップとアンインストール</category>
-      <description>Category: ユーティリティ / クリーンアップとアンインストール
-App: TidyLeft
-Description: アプリを関連ファイルごとアンインストールし、削除済みアプリの残りファイルを見つけ、開発者キャッシュを消去し、ディスク使用量を表示して壊れた設定をリセットする、すべてゴミ箱へ移すオープンソースのクリーナー。
-Open Source: https://github.com/seanay-sys/tidyleft
-Commit: Add TidyLeft to Cleanup and Uninstall (#4820)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/67f4c9ab0de60d695ebc3059e56e61069c1ec7fe</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: TidyLeft<br/>Description: アプリを関連ファイルごとアンインストールし、削除済みアプリの残りファイルを見つけ、開発者キャッシュを消去し、ディスク使用量を表示して壊れた設定をリセットする、すべてゴミ箱へ移すオープンソースのクリーナー。<br/>Open Source: https://github.com/seanay-sys/tidyleft<br/>Commit: Add TidyLeft to Cleanup and Uninstall (#4820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/67f4c9ab0de60d695ebc3059e56e61069c1ec7fe]]></content:encoded>
     </item>
   </channel>
 </rss>
