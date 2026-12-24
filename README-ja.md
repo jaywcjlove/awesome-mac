@@ -1723,6 +1723,7 @@ Awesome Mac
 * [Perch](https://perchapp.dev) - Claude Code・Codex・OpenCode・piのセッションをまとめて扱うキーボード操作中心のMacBookノッチアプリで、各セッションの状況確認、ノッチからの返答、該当するウィンドウやターミナルペインへの移動ができる。 [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
 * [Polka](https://romabmstu.github.io/polka/) - MacBookのノッチを、VPN接続、各ブラウザのタブグループ、再生中のメディア、カレンダー、オンデバイス翻訳、クリップボード履歴をまとめたコントロールセンターに変える。 [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
 * [Relaycat](https://github.com/krutikJain/relaycat) - 複数の Claude デスクトップアカウントを使い分け、ワンクリックで切り替えてチャットを引き継ぎ、各アカウントのセッションと週間の使用上限を表示します。 [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
+* [Retablet](https://retablet.com) - 古いiPadやタブレットのブラウザを、Wi-Fi経由でMacを操作するコントロールデッキに変えるメニューバーアプリ。メディアキー、音量、全アプリ共通のマイクミュート、アプリ起動、ウィジェットに対応。 ![][FREE] ![][NAT]
 * [Roomie](https://lesheess.github.io/small-living-things/) - メニューバーに住み、操作に反応しながらノッチから飛び出して、目の休憩や散歩、就寝を促してくれる一対のカートゥーンの目。 ![][FREE] ![][NAT]
 * [SaneBar](https://sanebar.com) - 非表示ゾーンと自動化を備えたプライバシー重視のメニューバー管理ツール。 [![][OSS]](https://github.com/sane-apps/SaneBar) ![][FREE]
 * [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac) - ホットキーと自動化でBluetoothデバイスを管理するメニューバーツール。 [![][FREE]](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac)
