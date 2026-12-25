@@ -217,6 +217,7 @@ Awesome Mac
 * [Cate](https://cate.cero-ai.com) - 基于无限缩放画布的开源 IDE，可将编辑器、终端、浏览器和 AI 代理面板自由分布在空间化工作区中。 [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
 * [CodeEdit](https://www.codeedit.app/) - 专为Mac编写的原生编辑器，轻量化且利用Mac平台的特性。 [![][OSS]](https://github.com/CodeEditApp/CodeEdit) ![][FREE]
 * [Coincide](https://coincide.dev) - 开源的原生编程代理工作区（Claude Code、Codex、Cursor、Grok Build、OpenCode、Antigravity），同一个线程可以中途切换代理。 [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
+* [Coppice](https://getcoppice.app) - 开源的多代理编程本地桌面应用，在同一个看板上运行 Claude Code、Codex、Cursor 等 CLI，计划和 diff 都由你批准。 [![][OSS]](https://github.com/fertile-org/coppice) ![][FREE]
 * [CotEditor](https://coteditor.com) - 轻量级的纯文本编辑器。 [![][OSS]](https://github.com/coteditor/CotEditor/) ![][FREE]
 * [CresoEdit](https://github.com/cresohq/cresoedit) - 使用 Rust 构建的原生 GPU 渲染代码编辑器，内置 Git、终端和编程智能体聊天。 [![][OSS]](https://github.com/cresohq/cresoedit) ![][FREE] ![][NAT]
 * [Cursor](https://www.cursor.com/) - 支持自动补全、聊天和智能体能力的 AI 代码编辑器。 ![][FREE]
