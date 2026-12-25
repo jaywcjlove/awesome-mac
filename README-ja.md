@@ -1653,6 +1653,7 @@ Awesome Mac
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - 検索、ピン留め、⌘⇧V での復元に対応した無料のクリップボード履歴ツール。テキスト、リンク、画像、ファイルをローカルに保存。 [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]
 * [ClipHistory](https://github.com/weiykong/ClipHistory) - ホットキー即時表示、検索、ピン留め、テキスト/画像履歴に対応した軽量なネイティブクリップボードマネージャー。 [![][OSS]](https://github.com/weiykong/ClipHistory) ![][FREE]
 * [Clipivo](https://clipivo.jishnumahanta.in) - クリップボード履歴を検索しやすく整理し、プライベートに保つローカルファーストのネイティブクリップボードマネージャー。 ![][FREE] ![][NAT]
+* [ClipKeeper](https://getclipkeeper.pages.dev) - テキスト、リンク、画像、スクリーンショットを保存し、フォルダ、ピン留め、検索に対応したクリップボードマネージャー。 ![][NAT]
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - 入力しながら絞り込み、1キーで貼り付けできるキーボード重視のクリップボード履歴ポップアップ。 [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
 * [Clipsa](https://clipsa.dev) - 履歴を端末上で暗号化して保存し、検索とキーボード操作のクイックピッカーを備えたクリップボードマネージャー。 [![][OSS]](https://github.com/mordamax/clipsa) ![][FREE]
 * [Clipstack](https://chiranjeebhub.github.io/clipstack-site/) - 検索、種類別フィルター、ピン留め、オプションの iCloud 同期に対応したネイティブのクリップボード履歴アプリ。 [![][OSS]](https://github.com/chiranjeebhub/ClipStack) ![][FREE] ![][NAT]
