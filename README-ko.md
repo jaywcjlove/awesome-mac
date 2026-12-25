@@ -509,6 +509,7 @@ Awesome Mac
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - Apache, 사이트별 PHP 버전, 데이터베이스, 로컬 HTTPS를 제공하는 로컬 웹 개발 환경. [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
 * [NovaCast](https://app.needai.top/app/novacast) - Tailscale, Netbird, ZeroTier를 통해 다른 네트워크 간에도 Xcode 무선 iPhone 실기기 디버깅을 연결해 주는 메뉴 막대 브리지. ![][NAT]
 * [PaintCode](https://www.paintcodeapp.com/) - 코드를 생성하는 벡터 드로잉 앱.
+* [ParallelButler](https://parallelbutler.app/?ref=awesome-mac) - Claude Code, Codex, Cursor CLI 등 CLI 코딩 에이전트 중 어떤 것이 끝났거나 사용자를 기다리는지 보여 주고, 클릭하면 해당 터미널을 앞으로 가져오는 메뉴 막대 앱. ![][NAT]
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - Claude Code 세션을 탐색하고 diff를 확인하며 명령을 다시 실행하는 보조 도구. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
 * [Muxy](https://github.com/muxy-app/muxy) - AI 코딩 세션 및 프로젝트 관리용 AI 네이티브 GUI. 분할 창, Git 통합, AI 사용량 추적 기능을 포함합니다.
 * [PortKiller](https://github.com/productdevbook/port-killer) - 포트 모니터링, 포워딩·터널 관리, 프로세스 종료를 위한 포트 관리 도구. [![][OSS]](https://github.com/productdevbook/port-killer)
