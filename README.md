@@ -1414,6 +1414,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 *I recommend using online storage with Mac clients*
 
+* [Arklet](https://arklet.app/) - Native macOS encrypted incremental backup app powered by open-source restic, syncing to R2, B2, S3, NAS (SFTP), or cloud drives with zero lock-in (free tier + one-time purchase). ![][NAT]
 * [Arq](https://www.arqbackup.com/) - Cloud storage backup client that supports AWS, GCP, DropBox, and more.
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - Carbonite can protect your Mac from all of the most common forms of data loss.
 * [Dropbox](https://www.dropbox.com/) - Cloud storage and file synchronization service. ![][FREE]

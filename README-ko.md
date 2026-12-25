@@ -1170,6 +1170,7 @@ Awesome Mac
 
 ## 클라우드 스토리지
 
+* [Arklet](https://arklet.app/) - 오픈소스 restic 기반의 벤더 종속 없는 네이티브 macOS 암호화 증분 백업 앱으로, R2, B2, S3, NAS(SFTP) 및 클라우드 드라이브 동기화를 지원합니다(무료 플랜 + 일회성 구매). ![][NAT]
 * [Arq](https://www.arqbackup.com/) - AWS, GCP, Dropbox 등을 지원하는 클라우드 백업 클라이언트.
 * [Dropbox](https://www.dropbox.com/) - 클라우드 스토리지 및 파일 동기화 서비스. ![][FREE]
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Google Drive를 외장 디스크나 SMB NAS에 예약·읽기 전용·버전 기록과 함께 백업하는 앱으로, 복원 무결성 검증과 전환 가능한 Mac OS X 10.4 Tiger 테마를 지원합니다. [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
