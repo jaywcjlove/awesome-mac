@@ -1576,6 +1576,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Cryptomator](https://cryptomator.org/) -  Multi-platform transparent client-side encryption of your files in the cloud. [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - Open-source file encryption tool. [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [DotBGE](https://dotbge.app/macos) - Native file and folder encryption for macOS, with Finder Quick Actions, in-memory previews, and an open .bge format compatible with iOS and Android. [![][APP]](https://apps.apple.com/app/id6767758765?platform=mac) ![][NAT]
 
 ## Security Tools
 

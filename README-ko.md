@@ -1295,6 +1295,7 @@ Awesome Mac
 ## 암호화
 
 * [Cryptomator](https://cryptomator.org/) - 클라우드 파일의 투명한 클라이언트 측 암호화. [![][OSS]](https://github.com/cryptomator/cryptomator) ![][FREE]
+* [DotBGE](https://dotbge.app/macos) - Finder 빠른 동작, 메모리 내 미리보기, iOS 및 Android와 호환되는 개방형 .bge 형식을 지원하는 네이티브 macOS 파일·폴더 암호화 앱. [![][APP]](https://apps.apple.com/app/id6767758765?platform=mac) ![][NAT]
 
 ## 보안 도구
 
