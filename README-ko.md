@@ -1067,6 +1067,7 @@ Awesome Mac
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - 가상 오디오 드라이버. [![][OSS]](https://github.com/ExistentialAudio/BlackHole) ![][FREE]
 * [CamiTune](https://github.com/Shuail135/CamiTune) - macOS 13 이상을 지원하는 시스템 전체 오디오 이퀄라이저로, 파라메트릭 EQ, 앱별 오디오 제어, AutoEQ, AU/VST3 플러그인 및 고급 DSP 처리를 지원합니다. [![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
 * [Carbon](https://carbon.alexandrejoly.me) - 봇이나 클라우드 없이 회의를 기기에서 전사하고 각 회의를 Markdown 파일로 저장하는 메뉴 막대 앱. [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
+* [CleanOnce](https://zhaoyiming.top/cleanonce/) - 100% 오프라인 Apple Vision 사진 정리(유사·흐린 사진 분류) 및 일괄 하드웨어 HEVC 동영상 압축 도구(촬영일·GPS 유지, 무료 시작＋유연한 구독／평생 일회성 구매 선택 가능). [![][APP]](https://apps.apple.com/app/id6840869415) ![][NAT]
 * [CutVoke](https://github.com/frankShan001/CutVoke) - MCP 서버가 내장된 오픈소스 로컬 우선 동영상 편집기로, AI 에이전트와 같은 멀티트랙 타임라인을 함께 편집합니다. [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - 전문적인 비디오 편집 및 색교정 도구. ![][FREE]
 * [Digisensus Recorder](https://digisensus.com/call-recorder-mac/) - Zoom, Meet, Teams, FaceTime, WhatsApp 및 전화 통화를 녹음하고 봇 없이 AI 회의록을 작성하는 통화 녹음기. [![][OSS]](https://github.com/Digisensus/digisensus-recorder) ![][FREE]
