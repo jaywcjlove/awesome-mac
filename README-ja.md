@@ -896,6 +896,7 @@ Awesome Mac
 * [MSnip](https://msnip.online/?lang=en) - スクリーンショット、注釈、ピン留め、双方向スクロールキャプチャ、MP4/GIF 録画、オフライン OCR、インプレース・選択翻訳を備えた約 3 MB のネイティブ Swift メニューバーツール。 ![][FREE] ![][NAT]
 * [OhMyShot](https://www.ohmyshot.org/) - スクリーンショット、スクロールキャプチャ、注釈、ピン留め、Studio 自動ズーム録画、オンデバイス OCR を備えたネイティブなメニューバーツール。 [![][OSS]](https://github.com/MMFoundation/OhMyShot) ![][FREE] ![][NAT]
 * [Photon](https://www.piedol.top/photon/) - macOSとWindowsに対応した、ネットワーク通信を行わないオープンソースのスクリーンショット・注釈・画面録画ツール。 [![][OSS]](https://github.com/piedol/photon) ![][FREE] ![][NAT]
+* [Pixlift](https://geragaraza.com/apps/pixlift/) - スクリーンショットと画面録画を保存またはコピーし、画面上のテキストと色もコピーできるキャプチャアプリ。 [![][OSS]](https://github.com/geragarazagh/pixlift) ![][FREE] ![][NAT]
 * [Pinstill](https://pinstill.echovic.com/en/) - 選択範囲をその場で注釈し、コピー、保存、デスクトップへの貼り付けまでできるオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/echoVic/Pinstill) ![][FREE]
 * [Scap](https://wangchujiang.com/scap/) - ぼかし、モザイク、透かしに対応したスクリーンショット注釈・キャンバスツール。 [![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - スクロールキャプチャ、OCR、注釈、ピン留め、MP4 または GIF の画面録画に対応し、ネットワーク通信のコードを持たないオープンソースのメニューバー型スクリーンショットツール。 [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
