@@ -1290,6 +1290,7 @@ Awesome Mac
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 改写文本、修正语法，并编辑 Word、LaTeX 和 PDF 文件。 ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - 一个开源的纯文本编辑器，专为写小说设计。它支持类似 Markdown 的最小语法来格式化文本。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [THORN](https://thorn.red) - 一站式个人写作与建站平台
+* [Type Left](https://bloodkilory.github.io/type-left/) - 开源、无光标的打字机风格 macOS 小说写作应用，带向后卷曲的纸面、跟随打字头的夜间台灯、13 种灯头材质、物理晃动挂饰与纯文本本地存储。 [![][OSS]](https://github.com/bloodkilory/type-left) ![][FREE]
 * [WonderPen](https://www.momothink.com/wonderpen) - 专注于写作的应用，支持 markdown，很多贴心细节，支持长文写作，可导出多种格式。[![][APP]](https://apps.apple.com/cn/app/wonderpen/id1173437104?platform=mac)
 
 ## 电子书

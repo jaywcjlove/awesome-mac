@@ -328,6 +328,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 소설 작성을 위한 오픈 소스 일반 텍스트 편집기. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - 작가를 위한 전형적인 워드 프로세서.
 * [THORN](https://thorn.so) - 개인 쓰기 및 웹사이트 구축을 위한 모든 것.
+* [Type Left](https://bloodkilory.github.io/type-left/en/) - 커서가 없는 오픈 소스 macOS 타자기 스타일 소설 집필 앱. 말리는 종이, 따라오는 데스크 램프, 13가지 헤드 소재, 흔들리는 참 장식과 일반 텍스트 저장을 지원합니다. [![][OSS]](https://github.com/bloodkilory/type-left) ![][FREE]
 
 ### 전자책
 

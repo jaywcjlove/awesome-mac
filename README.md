@@ -356,6 +356,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [novelWriter](https://github.com/vkbo/novelWriter) - Open-source plain text editor for writing novels with minimal markdown-like syntax. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - The quintessential word processor for writers.
 * [THORN](https://thorn.so) - All you need to power personal writing and website building.
+* [Type Left](https://bloodkilory.github.io/type-left/en/) - Open-source, cursorless typewriter-style novel writing app for macOS with curled paper, a moving desk lamp, 13 lamp-head materials, swinging charms, and plain-text storage. [![][OSS]](https://github.com/bloodkilory/type-left) ![][FREE]
 
 ### Ebooks
 
