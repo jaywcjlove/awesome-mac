@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:44:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:52:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenDive</title>
+      <link>https://tony-sha.github.io/opendive/</link>
+      <guid isPermaLink="false">56136a967c3bdead52e7897fc41b71c1bff1aab9:OpenDive</guid>
+      <pubDate>Fri, 25 Dec 2026 07:52:21 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: OpenDive
+Description: 4 チャネルハイブリッド高速化（359ms 高速パス・Chrome/Arc CDP・ストリーミング一括 DSL）、Apple Liquid Glass HUD、その場確認リング、プライバシーシールド、ローカル SQLite メモリ、MCP、任意のライブ音声コンパニオンを備えたネイティブ macOS AI デスクトップエージェント。
+Website: https://tony-sha.github.io/opendive/
+Open Source: https://github.com/tony-sha/opendive
+Commit: Add OpenDive to AI Tools (EN/ZH/JA/KO/PT) (#6131)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/56136a967c3bdead52e7897fc41b71c1bff1aab9</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: OpenDive<br/>Description: 4 チャネルハイブリッド高速化（359ms 高速パス・Chrome/Arc CDP・ストリーミング一括 DSL）、Apple Liquid Glass HUD、その場確認リング、プライバシーシールド、ローカル SQLite メモリ、MCP、任意のライブ音声コンパニオンを備えたネイティブ macOS AI デスクトップエージェント。<br/>Website: https://tony-sha.github.io/opendive/<br/>Open Source: https://github.com/tony-sha/opendive<br/>Commit: Add OpenDive to AI Tools (EN/ZH/JA/KO/PT) (#6131)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/56136a967c3bdead52e7897fc41b71c1bff1aab9]]></content:encoded>
+    </item>
     <item>
       <title>dualsense-mac-bluetooth</title>
       <link>https://github.com/TxCsOffc/dualsense-mac-bluetooth</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/niyongsheng/PinShell
 Commit: Add PinShell to AI Tools (#6015)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: PinShell<br/>Description: AI エージェントが MCP や CLI 経由でコンテンツを表示し、質問し、ページイベントを受け取れるオープンソースの常時最前面 HTML ウィンドウ。<br/>Website: https://pinshell.looplooptech.com/<br/>Open Source: https://github.com/niyongsheng/PinShell<br/>Commit: Add PinShell to AI Tools (#6015)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be]]></content:encoded>
-    </item>
-    <item>
-      <title>RexPhone</title>
-      <link>https://github.com/lusor-ai/rexphone</link>
-      <guid isPermaLink="false">57c8826861664d8f478a692245c171afe0fe3b57:RexPhone</guid>
-      <pubDate>Sat, 19 Dec 2026 07:52:11 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: RexPhone
-Description: Rex のターミナルペインに Android 実機やエミュレーターの画面を表示し、操作できるツール。
-Open Source: https://github.com/lusor-ai/rexphone
-Commit: Add RexPhone to Developer Utilities (#6021)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/57c8826861664d8f478a692245c171afe0fe3b57</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: RexPhone<br/>Description: Rex のターミナルペインに Android 実機やエミュレーターの画面を表示し、操作できるツール。<br/>Open Source: https://github.com/lusor-ai/rexphone<br/>Commit: Add RexPhone to Developer Utilities (#6021)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/57c8826861664d8f478a692245c171afe0fe3b57]]></content:encoded>
     </item>
   </channel>
 </rss>
