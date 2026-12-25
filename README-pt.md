@@ -2022,6 +2022,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Lighter](https://github.com/416rehman/Lighter) - Aplicativo nativo em Rust de código aberto com ação no Finder, CLI e interface web local para comprimir e converter 136 formatos offline. [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
 * [fman](https://fman.io) - O primeiro gerenciador de arquivos de painel duplo a integrar recursos do Sublime Text.
 * [ForkLift](https://binarynights.com/forklift/) - O gerenciador de arquivos de painel duplo e cliente de transferência mais avançado para macOS.
+* [Née](https://purplelink.llc/nee/?utm_source=awesome-mac&utm_content=nee-awesome-mac-261208) - Segure Option ao arrastar arquivos no Finder para abrir um anel de ações adequadas a eles (converter ou reduzir imagens, ler o texto de uma imagem e mais); os resultados são salvos ao lado do original. ![][NAT]
 * [Path Finder](https://www.cocoatech.com/) - App de gerenciamento de arquivos.
 * [QSpace](https://qspace.awehunt.com) - Um gerenciador de arquivos com múltiplas visualizações, limpo e eficiente. [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - Adiciona novas funções ao menu de contexto do Finder do macOS.  [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
