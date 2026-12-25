@@ -1656,6 +1656,7 @@ Awesome Mac
 * [InputBridge](https://fourques.github.io/InputBridge/index-zh.html) - 在 Mac 和 Linux X11 之间共享键鼠，直接在 Finder 与 Nautilus 之间拖放文件。 [![][OSS]](https://github.com/Fourques/InputBridge) ![][FREE]
 * [iStat pro](https://bjango.com/mac/istatmenus/) - Mac OS 电脑硬件信息检测软件。
 * [Itsycal](https://www.mowglii.com/itsycal/) - 一款简洁实用的开源日历工具。[![][OSS]](https://github.com/sfsam/itsycal) ![][FREE]
+* [Jemre](https://github.com/tuna-kara/jemre) - 语音控制应用，可用语音打开应用、移动窗口、点击按钮和编辑文字，全程在本机运行，支持英语和土耳其语。 ![][FREE] ![][NAT]
 * [JUMP](https://alvaldes.github.io/jump/) - 开源工具，为每个可点击元素加上标签，让你用键盘在任意应用中点击、滚动和搜索。 [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - 在 macOS 上重映射按键并自定义键盘行为。 [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Maestro](http://www.keyboardmaestro.com) - 用触发器和宏自动执行重复操作。
