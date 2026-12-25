@@ -1596,6 +1596,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - Altera a cor e o formato da barra de menus do macOS com cores ao vivo correspondentes à tela, gradientes, um visualizador de música e perfis por app.
 * [DynamicHorizon](https://dynamichorizon.app) - Adiciona controles de mídia, notificações e indicadores do sistema à área do notch.
 * [Repose](https://github.com/fikrikarim/repose) - Cronômetro de pausas na barra de menus que escurece a tela e pausa durante chamadas. [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
+* [FanBar](https://getfanbar.com/) - App gratuito e de código aberto na barra de menus para monitorar temperaturas e controlar as ventoinhas em Macs Apple Silicon e Intel. [![][OSS]](https://github.com/helson-lin/FanBar) ![][FREE] ![][NAT]
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - Luzes de Natal sob a barra de menus e no Dock, com neve que se acumula sobre as janelas. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Fishing Funds](https://ff.1zilc.top) - Exibe tendências em tempo real de fundos chineses na barra de menus. [![][OSS]](https://github.com/1zilc/fishing-funds) ![][FREE]
 * [Frostline](https://yorben.me/frostline/) - Neve que se acumula sobre as janelas, e um pequeno limpa-neve vermelho que passa para a empurrar. Também para Windows. [![][OSS]](https://github.com/Yvsleyen00941/Frostline) ![][FREE]

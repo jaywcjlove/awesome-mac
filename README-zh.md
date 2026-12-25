@@ -1858,6 +1858,7 @@ Awesome Mac
 * [Notchly](https://notchly.xyz) - 适用于 macOS 的轻量级 Dynamic Island，支持 AI 编码代理通知。 [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - 将 MacBook 刘海变成实时活动和控制中心，集成音乐、文件、剪贴板、日历、笔记和工具。 [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - 通过 SSH 监控远程 NVIDIA GPU 服务器的开源菜单栏应用。 [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
+* [FanBar](https://getfanbar.com/) - 免费开源的 Mac 菜单栏温控与风扇控制工具，支持监控温度与自定义风扇曲线，适配 Apple Silicon 和 Intel 机型。 [![][OSS]](https://github.com/helson-lin/FanBar) ![][FREE] ![][NAT]
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - 在菜单栏下方和程序坞上挂起圣诞彩灯，还有会落在窗口上的雪花。 [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Fishing Funds](https://ff.1zilc.top) - 基金，大盘，股票状态栏实时显示。 [![][OSS]](https://github.com/1zilc/fishing-funds) ![][FREE]
 * [Frostline](https://yorben.me/frostline/) - 让雪堆积在每个窗口的顶部，一辆红色的小铲雪车会不时过来把雪推下去，也支持 Windows。 [![][OSS]](https://github.com/Yvsleyen00941/Frostline) ![][FREE]
