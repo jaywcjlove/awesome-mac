@@ -1029,6 +1029,7 @@ Awesome Mac
 * [Autark](https://openautark.com/) - マネージャーエージェントが編成した AI エージェントのチームが、互いにタスクを引き継ぎながらスケジュールに沿って作業する、手持ちの Claude または ChatGPT のプランで使えるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/teydra/OpenAutark) ![][FREE]
 * [BaseHalf](https://basehalf.com) - フォルダをノート、PDF、メディアのキャンバスとして開き、Claude CodeやCodexなどのAIエージェントが隣で同じファイルを扱えるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/Pointa-Labs/basehalf) ![][FREE]
 * [BitFun](https://openbitfun.com/) - タスクごとに専用のインタラクティブ画面を作り、チャットをライブ状態に連動させるオープンソースAIエージェント。 [![][OSS]](https://github.com/GCWing/BitFun) ![][FREE]
+* [Blinkline](https://github.com/Sumitroxx/blinkline) - 画面上部の細いラインに常駐し、手持ちのClaude Codeを使ってアプリ内でクリックや入力を行うオープンソースの音声ヘルパー。音楽、集中タイマー、ファイルシェルフのパネルも開ける。 [![][OSS]](https://github.com/Sumitroxx/blinkline) ![][FREE] ![][NAT]
 * [Bob the Notchling](https://notchling.souravdey.space) - Claude Codeのセッションを見守り、許可を得てからアプリでタスクを実行し、話した内容をカーソル位置に入力する、MacBookのノッチに住むオープンソースのAIコンパニオン（Claude、Gemini、ローカルモデルに対応）。 [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BoltAI](https://boltai.com) - Mac用の美しく強力なChatGPTアプリ。AIをワークフローに統合して一歩先へ。
 * [BotArk](https://qybaihe.github.io/botark/) - Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue、Hermes をひとつの画面に統合するオープンソース（MIT）のデスクトップワークスペース。マルチエージェント協働ルーム、アカウント別プロキシ隔離、承認制ローカル MCP に対応。 [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
