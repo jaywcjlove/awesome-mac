@@ -1561,6 +1561,7 @@ Awesome Mac
 
 * [Cryptomator](https://cryptomator.org/) - クラウド上のファイルのマルチプラットフォーム透過型クライアントサイド暗号化。 [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - オープンソースのファイル暗号化ツール。 [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [DotBGE](https://dotbge.app/macos) - Finder クイックアクション、RAM 内プレビュー、iOS・Android 互換のオープンな .bge 形式を備えたネイティブ macOS ファイル・フォルダ暗号化アプリ。 [![][APP]](https://apps.apple.com/app/id6767758765?platform=mac) ![][NAT]
 
 ## セキュリティツール
 

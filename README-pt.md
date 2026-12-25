@@ -1431,6 +1431,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Cryptomator](https://cryptomator.org/) - Criptografia transparente multiplataforma do lado do cliente para seus arquivos na nuvem. [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - Ferramenta de código aberto para criptografar arquivos. [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [DotBGE](https://dotbge.app/macos) - Criptografia nativa de arquivos e pastas para macOS, com Ações Rápidas do Finder, visualização em memória e formato aberto .bge compatível com iOS e Android. [![][APP]](https://apps.apple.com/app/id6767758765?platform=mac) ![][NAT]
 
 ## Ferramentas de Segurança
 
