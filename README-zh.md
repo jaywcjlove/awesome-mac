@@ -2118,7 +2118,7 @@ Awesome Mac
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - 基于 SwiftUI 和 AppKit 的原生 macOS Touch Bar 定制中心，支持多配置文件、自定义像素宽度、三合一亮度控制（屏幕/OLED/键盘）、6 款内置迷你应用、待机动画与窗口分屏。 [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
 * [Tuxera NTFS](http://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Mac 上的 NTFS 文件系统驱动。
 * [Uptick](https://chengffei.github.io/uptick/) - 开源的应用更新工具，从 App Store、Sparkle、Electron 更新源和 Homebrew 查找更新，安装前核对每个下载包。 [![][OSS]](https://github.com/chengffei/uptick) ![][FREE]
-* [WattMate](https://wattmateapp.com) - 在菜单栏中直接查看哪些应用和 AI 编程代理在消耗 MacBook 电池，显示真实瓦数，以及退出某个应用能换回的分钟数。 [![][APP]](https://apps.apple.com/app/id6803641012)
+* [WattMate](https://wattmateapp.com) - 指出拖慢 Mac 的应用或进程，说明这是否正常，并显示退出它能换回多少续航时间、内存和 CPU。 [![][APP]](https://apps.apple.com/app/id6803641012)
 
 ### 窗口管理
 
