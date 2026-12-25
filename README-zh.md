@@ -899,6 +899,7 @@ Awesome Mac
 * [Usage4Claude](https://github.com/f-is-h/Usage4Claude) - 实时监控 Claude 各类用量配额的工具。 [![][OSS]](https://github.com/f-is-h/Usage4Claude) ![][FREE]
 * [Usagebar](https://bullfighterstudio.com/usagebar) - 在菜单栏中显示 Claude Code、Codex、Cursor、Kimi Code、z.ai、Qwen 和 DeepSeek 的用量限制及重置时间。 [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [UsageSwitch](https://github.com/deximple/usageswitch) - 菜单栏应用，显示哪个 Claude 或 Codex 账号的额度可能在重置前耗尽，并建议接下来使用哪个账号。 [![][OSS]](https://github.com/deximple/usageswitch) ![][FREE] ![][NAT]
+* [Veto](https://github.com/tyagow/veto) - 阅读冗长的 AI 回答、邮件或网页时，先显示一句结论，再列出要点及其对应的原文段落，支持本地或云端模型。 [![][OSS]](https://github.com/tyagow/veto) ![][FREE] ![][NAT]
 * [Verre](https://github.com/EveningStudy/verre) - 约 14 MB 的开源 Rust 原生桌面与网页客户端，在同一窗口原样直连 Claude Code、Codex 等 22 种编程智能体 CLI，零提示词注入，支持原始 JSON 日志核验、父子会话并排查看与 Tailscale 手机远程审批。 [![][OSS]](https://github.com/EveningStudy/verre) ![][FREE]
 * [Warden](https://karatsidhu.gumroad.com/l/warden) - 原生 Swift 打造的 macOS 应用，可使用你的 API Key 运行多个大语言模型（LLM）。 [![][OSS] ![][FREE]](https://github.com/SidhuK/WardenApp)
 * [Wayfinder](https://wayfinder-ai.pages.dev/) - 本地优先的可视化航海图，保留 Codex 与 Claude Code 会话、分支、失败、决策和文件变更。 [![][OSS]](https://github.com/StayCurious-Xuan/wayfinder) ![][FREE]
