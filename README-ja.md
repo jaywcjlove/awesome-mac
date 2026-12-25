@@ -1326,6 +1326,7 @@ Awesome Mac
 * [Stringed 2](http://stringed.buenosapps.com/) - ユーザーがお気に入りの曲の演奏を学ぶのを助けるために設計された音楽練習ソフトウェア。
 * [Subele](https://github.com/carlostapiacl/subele) - ドライバ不要でシステム音量を100%以上に上げるメニューバーアプリ。macOS 14.2 の process tap API を使い、リミッターでクリッピングを防ぐ。 [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
 * [Synfig Studio](http://synfig.org) - 無料のオープンソース2Dアニメーションソフトウェア。 [![][OSS]](https://github.com/synfig/synfig) ![][FREE]
+* [Tasto](https://tasto.dev) - コンパニオンアプリ不要で、Mac のキーボードを Bluetooth HID メディアリモコンとして使い、近くの iPhone・iPad・Android の再生・一時停止、曲送り、音量を操作できるネイティブメニューバーアプリ。 [![][OSS]](https://github.com/siyo-ch/tasto) ![][NAT]
 * [TetherCam](https://tethercam.app/) - iPhoneをUSB接続でMacの映像専用カメラとして使うか、OBSプラグインで映像とiPhoneのマイク音声を受信するツール。 [![][OSS]](https://github.com/Kanevry/tethercam) ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - 音声変換とタグ編集に対応した音楽ライブラリ管理ツール。 [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
 * [Tiny Player](https://www.catnapgames.com/tiny-player-for-mac/) - 名前の通り、小さなプレイヤー。 ![][FREE]
