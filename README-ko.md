@@ -1316,6 +1316,7 @@ Awesome Mac
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Mac 보안 설정을 쉬운 말로 점검하고 Wi-Fi에 연결된 기기 목록을 보여 주는 도구. ![][FREE]
 * [Vulert](https://vulert.com) - 오픈 소스 의존성 취약점을 모니터링하는 서비스.
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - USB 포트를 무단 접근으로부터 보호하는 도구. [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
+* [Wardlume](https://wardlume.shipronin.com) - 화면은 보이게 둔 채 키보드, 마우스, 트랙패드를 잠가 AI 코딩 에이전트가 계속 작업하게 하고 Touch ID 또는 Apple Watch로 해제하는 입력 잠금 도구. ![][NAT]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - 파일의 코드 서명 정보를 보는 Finder 확장. ![][FREE]
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - 휴대폰 지문으로 인증할 수 있는 오픈 소스 도구. [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - macOS 통합 로그, Windows 이벤트 로그, Linux auth.log(실시간 또는 수집된 파일)에 Sigma 탐지 규칙을 실행하고 MITRE ATT&CK에 매핑된 보고서를 작성하는 오픈 소스 블루팀 도구. [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]

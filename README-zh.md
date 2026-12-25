@@ -1548,6 +1548,7 @@ Awesome Mac
 * [Vigie](https://github.com/Bouliw/vigie) - 开源蓝队工具，对 macOS 统一日志、Windows 事件日志和 Linux auth.log（实时或已收集的文件）运行 Sigma 检测规则，并生成映射到 MITRE ATT&CK 的报告。 [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
 * [Vulert](https://vulert.com) - 用于监控开源依赖漏洞的服务。
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - 用于保护 USB 端口免受未授权访问的工具。 [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
+* [Wardlume](https://wardlume.shipronin.com) - 在屏幕保持可见、AI 编程代理继续运行时锁定键盘、鼠标和触控板的输入锁工具，支持 Touch ID 和 Apple Watch 解锁。 ![][NAT]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - 用于查看文件代码签名信息的 Finder 扩展。 ![][FREE]
 
 ## 科学上网
