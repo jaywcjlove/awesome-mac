@@ -1143,6 +1143,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - Driver de áudio virtual de saída/entrada, freemium e de código aberto, para gravar e rotear o áudio interno. [![][OSS]](https://github.com/ExistentialAudio/BlackHole) [![][FREE]](https://github.com/ExistentialAudio/BlackHole)
 * [Camera Preview](https://sindresorhus.com/camera-preview) - Visualize sua webcam, tire fotos e use-a como espelho. ![][FREE] [![][APP]](https://apps.apple.com/app/id1632827132?platform=mac)
 * [Carol](https://github.com/AnaghSharma/Carol) - Um aplicativo de letras minimalista e bonito para macOS. [![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
+* [CleanCut for Mac](https://builtuseful.com/) - Silencia os palavrões dos filmes que você já tem em arquivo, no próprio Mac, e guarda o som original para você poder voltar atrás em qualquer um.
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - Criador de clipes gratuito e offline que transforma vídeos longos em clipes verticais curtos com legendas e sem marca-d’água. [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](https://cogx.org/) - Player de áudio gratuito e de código aberto. [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - Software gratuito e multiplataforma para edição de vídeo, correção de cor, efeitos de vídeo e edição de áudio.
