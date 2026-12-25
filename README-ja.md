@@ -1215,6 +1215,7 @@ Awesome Mac
 * [Dropshare](https://dropshare.app) - スクリーンショット、画面録画、その他のファイルを共有するツール。
 * [FileShipper](https://getapps.cafe/app/fileshipper) - ローカルWi-Fi経由でパソコンとスマートフォンの間でファイルをピアツーピア転送。 ![][FREE]
 * [Flow](http://fivedetails.com/flow/) - 受賞歴のある、美しく、高速で信頼性の高いFTP + SFTPクライアント。
+* [Foldpair](https://foldpair.com/) - クラウド保存不要で別ネットワーク上の Windows、Linux、Android とフォルダや書式付きクリップボードを暗号化同期し、最大 1 GiB のファイルを単発送信できるツール。 ![][FREE]
 * [LocalSend](https://localsend.org/) - AirDropに代わるオープンソースのクロスプラットフォームアプリ。 [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - 互換性のある Android デバイスとの双方向 Google Quick Share 転送に対応する独立した macOS メニューバーアプリで、USB MTP、Finder 共有、QR ツール、実験的な Windows 連携も備えています。 ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - macOS用の非公式Google Nearby Share/Quick Shareアプリ。 [![][OSS]](https://github.com/localsend/localsend) ![][FREE]

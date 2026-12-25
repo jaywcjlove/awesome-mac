@@ -1115,6 +1115,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dropshare](https://dropshare.app) - Ferramenta de compartilhamento de arquivos para capturas de tela, gravações de tela e outros arquivos.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - Transferência de arquivos ponto a ponto entre computadores e celulares pela rede Wi-Fi local. ![][FREE]
 * [Flow](https://fivedetails.com/flow/) - Cliente FTP + SFTP premiado, bonito, rápido e confiável.
+* [Foldpair](https://foldpair.com/) - Sincroniza pastas e área de transferência formatada com criptografia entre Windows, Linux e Android em redes diferentes, sem armazenamento em nuvem. ![][FREE]
 * [LocalSend](https://localsend.org/) - Uma alternativa multiplataforma e de código aberto ao AirDrop. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - App independente para a barra de menus do macOS que faz transferências bidirecionais com o Google Quick Share em dispositivos Android compatíveis, além de USB MTP, compartilhamento pelo Finder, ferramentas de QR e interoperabilidade experimental com Windows. ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - Um app não oficial do Google Nearby Share/Quick Share para macOS. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
