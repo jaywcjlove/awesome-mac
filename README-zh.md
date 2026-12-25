@@ -1039,6 +1039,7 @@ Awesome Mac
 * [Cue](https://heycue.io) - 桌面 AI 助手，提供语音输入、会议转写，并利用你提供的上下文处理支持范围内的 Agent 任务。
 * [Earshot](https://github.com/Bouliw/earshot) - 菜单栏应用，在设备上实时转写你选择的任意应用的音频，并在 Microsoft Teams 中显示说话人姓名。 [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
 * [EnviousWispr](https://enviouswispr.com/) - 本地 AI 语音转文本工具，可将语音快速整理成可直接粘贴的文本。 ![][FREE]
+* [Camerture](https://camerture.com) - 为每一台 Mac 摄像头补上缺失的设置：曝光、色彩、肤色和面部滤镜，适用于所有视频应用。
 * [Carol](https://github.com/AnaghSharma/Carol) - 为 macOS 提供最小化和美丽的歌词应用程序。[![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
 * [Cog](http://cogx.org/) - 一个免费的开源音频播放器。[![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/cog-kode54/id1630499622?platform=mac)
 * [CutVoke](https://github.com/frankShan001/CutVoke) - 开源、本地优先的视频剪辑软件，内置 MCP 服务器，AI 智能体和你编辑同一条多轨时间线。[![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
