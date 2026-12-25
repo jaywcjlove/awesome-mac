@@ -884,6 +884,7 @@ Awesome Mac
 * [SummonOS](https://sumonos.rohi-lab.org/) - 菜单栏应用和命令行工具，通过 MCP 为编程智能体提供 Mac 实时状态，并在修改受支持的系统设置前保存快照，以便撤销。 [![][OSS]](https://github.com/RohiRIK/SummonOS) ![][FREE] ![][NAT]
 * [Supervisor](https://www.parthjadhav.com/products/supervisor) - 在画布上排列多个 Claude Code 会话，并为每个会话指定项目文件夹。 [![][OSS]](https://github.com/ParthJadhav/Supervisor) ![][FREE]
 * [SwarmHub](https://swarmhub.org) - 开源原生应用，可在本机或 SSH 服务器上把 Claude Code、Codex、Gemini CLI (beta) 和 OpenCode 作为常驻聊天机器人运行。 [![][OSS]](https://github.com/conrader/swarmhub) ![][FREE] ![][NAT]
+* [THE EYE Citation MCP](https://github.com/lewis-hue/the-eye-citation-mcp) - 零依赖开源 Python stdio MCP 服务器与 Codex 插件，免 API Key 接入 Crossref 和 OpenAlex，用于校验学术 DOI、检测撤稿论文、审计 BibTeX/LaTeX/Markdown 引用并格式化 APA 7th、IEEE 与 BibTeX 文献。 [![][OSS] ![][FREE]](https://github.com/lewis-hue/the-eye-citation-mcp)
 * [Witsy](https://jan.ai/) - 桌面 AI 助手 / 通用 MCP 客户端。 [![][OSS] ![][FREE]](https://github.com/nbonamy/witsy)
 * [remio](https://www.remio.ai/?utm_source=github_list) - 基于个人知识库回答问题的本地优先 AI 聊天客户端。
   [![][FREE]](https://www.remio.ai/?utm_source=github_list)
