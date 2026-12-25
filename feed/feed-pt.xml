@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:02:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:31:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OwnTalk</title>
+      <link>https://github.com/nks-hub/nks-nextcloud-talk</link>
+      <guid isPermaLink="false">c0f6272acafa83c89972e6cafb313965734797f4:OwnTalk</guid>
+      <pubDate>Fri, 25 Dec 2026 06:31:05 GMT</pubDate>
+      <category>Comunicação / Colaboração e Ferramentas de Equipe</category>
+      <description>Category: Comunicação / Colaboração e Ferramentas de Equipe
+App: OwnTalk
+Description: Cliente do Nextcloud Talk para chat e chamadas, com contas em vários servidores.
+Open Source: https://github.com/nks-hub/nks-nextcloud-talk
+Commit: Add OwnTalk to Collaboration and Team Tools (#6170)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4</description>
+      <content:encoded><![CDATA[Category: Comunicação / Colaboração e Ferramentas de Equipe<br/>App: OwnTalk<br/>Description: Cliente do Nextcloud Talk para chat e chamadas, com contas em vários servidores.<br/>Open Source: https://github.com/nks-hub/nks-nextcloud-talk<br/>Commit: Add OwnTalk to Collaboration and Team Tools (#6170)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4]]></content:encoded>
+    </item>
     <item>
       <title>Dormant</title>
       <link>https://nexusstack.eu/en/dormant</link>
@@ -718,21 +732,6 @@ Open Source: https://github.com/elijah7x/tivano
 Commit: Add Tivano to AI Tools (#5873)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Tivano<br/>Description: Espaço de trabalho nativo para macOS que executa as CLIs de agentes de programação (Claude Code, Codex e outras) como uma equipe de agente líder e subagentes.<br/>Website: https://tivano.app/<br/>Open Source: https://github.com/elijah7x/tivano<br/>Commit: Add Tivano to AI Tools (#5873)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2]]></content:encoded>
-    </item>
-    <item>
-      <title>Listenjar</title>
-      <link>https://listenjar.com/</link>
-      <guid isPermaLink="false">d5757db1f1a3ef1430dc906b2d95319861b00f3a:Listenjar</guid>
-      <pubDate>Mon, 14 Dec 2026 13:50:27 GMT</pubDate>
-      <category>Ferramentas de Áudio e Vídeo</category>
-      <description>Category: Ferramentas de Áudio e Vídeo
-App: Listenjar
-Description: Aplicativo de podcasts que também reproduz vídeos do YouTube, com capítulos, transcrições e temporizador de sono.
-Website: https://listenjar.com/
-Open Source: https://github.com/listenjar/app
-Commit: Add Listenjar to Audio and Video Tools (#5857)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5757db1f1a3ef1430dc906b2d95319861b00f3a</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Listenjar<br/>Description: Aplicativo de podcasts que também reproduz vídeos do YouTube, com capítulos, transcrições e temporizador de sono.<br/>Website: https://listenjar.com/<br/>Open Source: https://github.com/listenjar/app<br/>Commit: Add Listenjar to Audio and Video Tools (#5857)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5757db1f1a3ef1430dc906b2d95319861b00f3a]]></content:encoded>
     </item>
   </channel>
 </rss>

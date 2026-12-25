@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:02:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:31:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OwnTalk</title>
+      <link>https://github.com/nks-hub/nks-nextcloud-talk</link>
+      <guid isPermaLink="false">c0f6272acafa83c89972e6cafb313965734797f4:OwnTalk</guid>
+      <pubDate>Fri, 25 Dec 2026 06:31:05 GMT</pubDate>
+      <category>通信</category>
+      <description>Category: 通信
+App: OwnTalk
+Description: Nextcloud Talk 客户端，支持聊天和通话，可同时使用多个服务器上的账号。
+Open Source: https://github.com/nks-hub/nks-nextcloud-talk
+Commit: Add OwnTalk to Collaboration and Team Tools (#6170)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4</description>
+      <content:encoded><![CDATA[Category: 通信<br/>App: OwnTalk<br/>Description: Nextcloud Talk 客户端，支持聊天和通话，可同时使用多个服务器上的账号。<br/>Open Source: https://github.com/nks-hub/nks-nextcloud-talk<br/>Commit: Add OwnTalk to Collaboration and Team Tools (#6170)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4]]></content:encoded>
+    </item>
     <item>
       <title>Dormant</title>
       <link>https://nexusstack.eu/en/dormant</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/dorianbayart/brasseur
 Commit: Add Brasseur to Package Managers (#6007)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158</description>
       <content:encoded><![CDATA[Category: 第三方应用市场APP / 正版<br/>App: Brasseur<br/>Description: 开源菜单栏应用，自动更新通过 Homebrew 安装的 App 和软件包，正在使用的会等到不再使用时再更新。<br/>Website: https://brasseur.0xdba.dev/<br/>Open Source: https://github.com/dorianbayart/brasseur<br/>Commit: Add Brasseur to Package Managers (#6007)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158]]></content:encoded>
-    </item>
-    <item>
-      <title>openSolid</title>
-      <link>https://github.com/winterlzd/openSolid</link>
-      <guid isPermaLink="false">d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0:openSolid</guid>
-      <pubDate>Fri, 18 Dec 2026 14:48:41 GMT</pubDate>
-      <category>设计和产品 / 设计工具</category>
-      <description>Category: 设计和产品 / 设计工具
-App: openSolid
-Description: 参数化 CAD 原型，可从草图创建零件并生成工程图。
-Open Source: https://github.com/winterlzd/openSolid
-Commit: Add openSolid to Design Tools (#6010)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 设计工具<br/>App: openSolid<br/>Description: 参数化 CAD 原型，可从草图创建零件并生成工程图。<br/>Open Source: https://github.com/winterlzd/openSolid<br/>Commit: Add openSolid to Design Tools (#6010)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:02:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:31:05 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OwnTalk</title>
+      <link>https://github.com/nks-hub/nks-nextcloud-talk</link>
+      <guid isPermaLink="false">c0f6272acafa83c89972e6cafb313965734797f4:OwnTalk</guid>
+      <pubDate>Fri, 25 Dec 2026 06:31:05 GMT</pubDate>
+      <category>Communication / Collaboration and Team Tools</category>
+      <description>Category: Communication / Collaboration and Team Tools
+App: OwnTalk
+Description: Nextcloud Talk client for chat and calls, with accounts on several servers.
+Open Source: https://github.com/nks-hub/nks-nextcloud-talk
+Commit: Add OwnTalk to Collaboration and Team Tools (#6170)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4</description>
+      <content:encoded><![CDATA[Category: Communication / Collaboration and Team Tools<br/>App: OwnTalk<br/>Description: Nextcloud Talk client for chat and calls, with accounts on several servers.<br/>Open Source: https://github.com/nks-hub/nks-nextcloud-talk<br/>Commit: Add OwnTalk to Collaboration and Team Tools (#6170)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4]]></content:encoded>
+    </item>
     <item>
       <title>Dormant</title>
       <link>https://nexusstack.eu/en/dormant</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/dorianbayart/brasseur
 Commit: Add Brasseur to Package Managers (#6007)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158</description>
       <content:encoded><![CDATA[Category: Third Party App Markets / Package Managers<br/>App: Brasseur<br/>Description: Open-source menu bar app that keeps Homebrew apps and packages up to date automatically, and leaves the ones in use until you&apos;re done with them.<br/>Website: https://brasseur.0xdba.dev/<br/>Open Source: https://github.com/dorianbayart/brasseur<br/>Commit: Add Brasseur to Package Managers (#6007)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158]]></content:encoded>
-    </item>
-    <item>
-      <title>openSolid</title>
-      <link>https://github.com/winterlzd/openSolid</link>
-      <guid isPermaLink="false">d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0:openSolid</guid>
-      <pubDate>Fri, 18 Dec 2026 14:48:41 GMT</pubDate>
-      <category>Design and Product / Design Tools</category>
-      <description>Category: Design and Product / Design Tools
-App: openSolid
-Description: Parametric CAD prototype for modeling parts from sketches and generating engineering drawings.
-Open Source: https://github.com/winterlzd/openSolid
-Commit: Add openSolid to Design Tools (#6010)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0</description>
-      <content:encoded><![CDATA[Category: Design and Product / Design Tools<br/>App: openSolid<br/>Description: Parametric CAD prototype for modeling parts from sketches and generating engineering drawings.<br/>Open Source: https://github.com/winterlzd/openSolid<br/>Commit: Add openSolid to Design Tools (#6010)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5c0b8aeb72d8869623c01aaa0d4bb37591ddbb0]]></content:encoded>
     </item>
   </channel>
 </rss>
