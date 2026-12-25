@@ -2086,6 +2086,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Gray](https://github.com/zenangst/Gray) - Alternador de modo claro/escuro por app. ![][FREE] [![][OSS]](https://github.com/zenangst/Gray)
 * [HandShaker](https://www.smartisan.com/apps/handshaker) - Gerencie o conteúdo do celular Android no Mac. ![][FREE]
 * [Healthy Battery](https://github.com/berkinefeavci/healthy-battery) - Limitador de carga de código aberto com fluxo de energia em tempo real e saúde da bateria a longo prazo para MacBooks com Apple Silicon. [![][OSS]](https://github.com/berkinefeavci/healthy-battery) ![][FREE]
+* [Helmlet](https://helmlet.app/en/) - App de barra de menus que mantém o MacBook funcionando com a tampa fechada, com leitura de temperatura e perfis de ventoinha para Apple Silicon. ![][NAT]
 * [IconCraft](https://iconcraft.co) - Dê a qualquer app do Mac o nome e o ícone que você já conhece. O app por trás não muda. [![][OSS]](https://github.com/gshipman223/IconCraft) ![][FREE]
 * [iStat Menus](https://bjango.com/mac/istatmenus/) - Monitor de sistema avançado para a barra de menus.
 * [iStats](https://github.com/Chris911/iStats) - Ferramenta de linha de comando para informações do sistema. [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
