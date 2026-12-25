@@ -476,6 +476,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DevHub](https://wangchujiang.com/DevHub/) - Aplicativo offline repleto de recursos para desenvolvedores. ![][OSS] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
 * [Dash](https://kapeli.com/dash) - Excelente navegador de documentação de APIs e gerenciador de trechos de código. ![][FREE]
 * [Deeplink Buddy](https://deeplinkbuddy.com) - Gerenciadores de deeplinks, feitos por desenvolvedores para desenvolvedores.
+* [DeskCandy](https://agentskin.whenitreset.com/en/) - Temas claros, transparentes e de vidro fosco com papéis de parede combinando para Codex, Antigravity, ZCode, DeepSeek Harness e WorkBuddy no macOS, usando apenas dados visuais e restauração offline em um clique.
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Espelhe, controle e teste emuladores e celulares Android, além de simuladores e iPhones iOS, lado a lado. [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
 * [DiffMerge](https://sourcegear.com/diffmerge/) - Aplicativo para comparar e mesclar arquivos visualmente. ![][FREE]
 * [Eleven](https://github.com/Zfinix/eleven) - Aplicativo de engenharia reversa de código aberto em que agentes de programação leem, renomeiam e corrigem binários, apps Android e kernels de GPU junto com você. [![][OSS]](https://github.com/Zfinix/eleven) ![][FREE]
