@@ -1416,6 +1416,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Arq](https://www.arqbackup.com/) - Cloud storage backup client that supports AWS, GCP, DropBox, and more.
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - Carbonite can protect your Mac from all of the most common forms of data loss.
+* [DriveCraft](https://drivecraft.fabrizioballiano.com/) - Open-source sync client for OneDrive, Dropbox, iCloud Drive, MEGA, and other cloud storage services, built on rclone. [![][OSS]](https://github.com/fballiano/drivecraft) ![][FREE]
 * [Dropbox](https://www.dropbox.com/) - Cloud storage and file synchronization service. ![][FREE]
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look. [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
 * [Mega](https://mega.nz) - Free cloud service, offers 50GB free storage. ![][FREE]
