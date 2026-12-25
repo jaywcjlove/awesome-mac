@@ -599,6 +599,7 @@ Awesome Mac
 * [Gitfox](https://www.gitfox.app) - 더 빠른 커밋과 우수한 diff.
 * [GitHalo](https://github.com/chobitsX/githalo) - Rust와 GPUI로 구축된 네이티브 Git 클라이언트. 다중 저장소 그룹 동기화 보드, 전용 Git Worktree 워크스페이스, 대화형 rebase, 3-way 충돌 편집기, hunk 단위 스테이징을 지원. [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - 공식 GitHub GUI. [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
+* [Gitika](https://gitika.app) - 아직 처리해야 할 GitHub 및 GitLab 알림을 보여 주는 메뉴 막대 앱으로, GitHub 풀 리퀘스트에 리뷰나 실패한 검사가 생기면 Claude Code와 Codex를 깨웁니다. [![][OSS]](https://github.com/pantafive/gitika) ![][FREE]
 * [GitKraken](https://www.gitkraken.com/) - 인기 있는 Git GUI.
 * [GitOS](https://gitos.angelsaikia.com/) - 저장소마다 올바른 GitHub 계정을 자동으로 선택하는 Git 클라이언트. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
 * [GitPico](https://github.com/WillSuo-Github/GitPico) - SwiftUI로 제작된 네이티브 macOS Git 클라이언트. 헝크/라인 단위 스테이징, 인터랙티브 리베이스, Worktree, 로컬 변경 복구를 지원합니다. ![][FREE] ![][NAT]
