@@ -584,6 +584,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Análise de Rede
 
 * [Charles](https://www.charlesproxy.com/) - Proxy/monitor HTTP para visualizar o tráfego HTTP e HTTPS.
+* [Culprit](https://github.com/elattariyassine/culprit) - App de código aberto para a barra de menus que identifica o que está deixando a conexão lenta e pausa o app suspeito para confirmar. [![][OSS]](https://github.com/elattariyassine/culprit) ![][FREE] ![][NAT]
 * [James](https://github.com/james-proxy/james) - Ferramenta de proxy de código aberto para verificar e mapear requisições tanto em http quanto em https. [![][OSS]](https://github.com/james-proxy/james) ![][FREE]
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - Monitor de rede com mapa-múndi para visualizar conexões de rede.
 * [mitmproxy](https://mitmproxy.org/) - Proxy HTTP interativo com interceptação para testadores de penetração e desenvolvedores de software. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
