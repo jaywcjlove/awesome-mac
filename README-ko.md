@@ -1834,6 +1834,7 @@ Awesome Mac
 * [Polymerium](https://polymerium.dearain.dev) - 독립된 인스턴스와 모드팩을 관리하고 Modrinth와 CurseForge에서 직접 모드를 찾을 수 있는 Apple Silicon Mac용 Minecraft Java 에디션 런처입니다. [![][OSS]](https://github.com/d3ara1n/Polymerium) ![][FREE]
 * [Soju](https://didimlabs.com) - Wine과 Apple GPTK로 Apple Silicon에 공식 Windows용 Battle.net, Steam, Epic, GOG, EA 앱, Rockstar, Ubisoft Connect를 설치하고, 모든 게임을 네이티브 라이브러리에서 관리합니다. [![][OSS] ![][FREE]](https://github.com/BCD1210/soju)
 * [Steam](https://store.steampowered.com/) - 게임 플랫폼 및 커뮤니티. ![][FREE]
+* [Uncork](https://uncorkmac.com/en/) - 호환성 계층을 통해 Steam 라이브러리의 Windows 게임을 Apple Silicon에서 실행합니다. ![][FREE]
 * [Whisky](https://github.com/frankea/Whisky) - macOS에서 Windows 앱을 실행하는 도구로, SwiftUI로 제작되었으며 D3DMetal 및 DXVK 백엔드를 지원합니다. [![][OSS] ![][FREE]](https://github.com/frankea/Whisky)
 
 ## 원격 로그인 소프트웨어
