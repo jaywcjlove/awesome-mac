@@ -1460,7 +1460,7 @@ Awesome Mac
 * [Stedding](https://stedding.dev/) - 基于 Chromium 的开源 Arc 风格浏览器，支持 Spaces、垂直标签页、置顶文件夹、命令栏和 Arc 导入。[![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 理解上下文、支持网页对话与任务自动化的 AI 原生浏览器。![][FREE]
 * [Tabry](https://tabry.maxoneai.com) - 原生 Safari 扩展套件，具备 58 万条规则广告拦截、用户脚本、网页视频控制与离线双语字幕，全部在本机运行。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6835284770)
-* * [Tarn](https://tarnbrowser.com/) - 开源浏览器，提供垂直标签页、基于配置文件的空间、分屏视图以及内置广告和跟踪器拦截，使用系统 WebKit，可按标签页选用 Chromium。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
+* [Tarn](https://tarnbrowser.com/) - 开源浏览器，提供垂直标签页、基于配置文件的空间、分屏视图以及内置广告和跟踪器拦截，使用系统 WebKit，可按标签页选用 Chromium。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium/) - ungoogled-chromium 移除了 Google 专有组件加强了隐私控制使其更加透明 [![][OSS]](https://github.com/ungoogled-software/ungoogled-chromium/) ![][FREE]
 * [Vivaldi](https://vivaldi.com/) - Opera 开发商出品新的浏览器。![][FREE]
 * [Web](https://github.com/nuance-dev/Web) - 为 macOS 打造的极简 AI 浏览器，基于 SwiftUI。 [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
