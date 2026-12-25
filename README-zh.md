@@ -1913,6 +1913,7 @@ Awesome Mac
 * [Profisor](https://github.com/yefga/Profisor) - 从菜单栏切换当前项目的 Xcode 描述文件。 [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - 在菜单栏实时显示 CPU、内存、温度、风扇、网络、磁盘、功耗和电池状态的系统监视器。 [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
 * [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) - 轻量级菜单栏监视器，用自家宠物的奔跑速度反映 CPU 负载，同时显示 GPU、内存和交换空间的使用情况。 [![][OSS]](https://github.com/aliaksandryasiukatsis/purrcore) ![][FREE] ![][NAT]
+* [Ring Light Mirror](https://ringlightmirror.com/) - 将屏幕边缘变成柔和的环形补光灯，并提供用于视频通话的悬浮摄像头镜子。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6810977532?platform=mac)
 * [Safelight](https://github.com/mopfaff/Safelight) - 开源菜单栏应用，按时间表调整颜色滤镜、亮度和浅色/深色外观，夜间将屏幕渐变为深红色。 [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [Shifty](http://shifty.natethompson.io) - 一款 macOS 菜单栏应用，让你更灵活地控制夜间模式。 [![][OSS]](https://github.com/thompsonate/Shifty)![][FREE]
 * [Sheer](https://github.com/AzurLiu/sheer) - 让 macOS 15 也拥有 macOS 26 风格的透明菜单栏：直接透出壁纸，并加一层淡淡的渐变保证文字清晰。 [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
