@@ -998,6 +998,7 @@ Awesome Mac
 * [HandBrake](https://handbrake.fr/) - 거의 모든 형식에서 비디오를 변환하는 오픈 소스 비디오 트랜스코더. [![][OSS]](https://github.com/HandBrake/HandBrake) ![][FREE]
 * [IINA](https://iina.io/) - macOS를 위한 현대적인 비디오 플레이어. [![][OSS]](https://github.com/iina/iina) ![][FREE]
 * [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) - 동영상 일괄 MP4 변환, 구간 자르기, 화면 자르기, 회전과 병합을 지원하는 네이티브 FFmpeg 프런트엔드. [![][OSS]](https://github.com/ixiehao/MP4Flow) ![][FREE]
+* [Recast](https://hellorecast.com) - 동영상, 오디오, 이미지, PDF, 스프레드시트를 오프라인에서 변환하고 압축하는 도구.
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - 동영상을 스토리보드 이미지로 정리하고, 자동 프레임 선택과 수동 조정, 로컬 PNG/JPG 내보내기를 지원하는 도구. [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
 * [VLC](https://www.videolan.org/vlc/) - 무료 오픈 소스 크로스 플랫폼 멀티미디어 플레이어. [![][OSS]](https://github.com/videolan/vlc) ![][FREE]
 
