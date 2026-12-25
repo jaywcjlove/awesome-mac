@@ -768,6 +768,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Amadine](https://amadine.com) - Aplicativo de desenho vetorial com interface intuitiva para designers gráficos.
 * [Art Text 3](https://www.belightsoft.com/art-text/) - Software de design gráfico para lettering, tipografia e efeitos de texto.
 * [Blender](https://www.blender.org/) - Software gratuito e aberto para criação em 3D. [![][OSS] ![][FREE]](https://developer.blender.org/)
+* [Cape](https://cape.so/) - Ferramenta de design para editar interfaces em HTML e CSS visualmente ou com um agente de programação.
 * [Colorpicker](https://colorpicker.fr/) - Colorpicker é uma ferramenta completa e de código aberto para manipulação de cores, com seletor de cores! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - darktable é um aplicativo de código aberto para fluxo de trabalho em fotografia e revelação de arquivos RAW. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - Removedor de fundo em lote offline para imagens.
