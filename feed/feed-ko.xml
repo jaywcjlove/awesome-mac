@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:17:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:21:21 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Top Frame</title>
+      <link>https://top-frame.github.io/top-frame/</link>
+      <guid isPermaLink="false">4dd64caa79ff8eac5d6720fc7d567706de6daaf7:Top Frame</guid>
+      <pubDate>Fri, 25 Dec 2026 07:21:21 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Top Frame
+Description: 메뉴 바 아이콘을 숨기고 시스템, 네트워크, 배터리 상태를 모니터링하는 오픈 소스 메뉴 바 앱.
+Website: https://top-frame.github.io/top-frame/
+Open Source: https://github.com/top-frame/top-frame
+Commit: Add Top Frame to Menu Bar Tools (#5856)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4dd64caa79ff8eac5d6720fc7d567706de6daaf7</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Top Frame<br/>Description: 메뉴 바 아이콘을 숨기고 시스템, 네트워크, 배터리 상태를 모니터링하는 오픈 소스 메뉴 바 앱.<br/>Website: https://top-frame.github.io/top-frame/<br/>Open Source: https://github.com/top-frame/top-frame<br/>Commit: Add Top Frame to Menu Bar Tools (#5856)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4dd64caa79ff8eac5d6720fc7d567706de6daaf7]]></content:encoded>
+    </item>
     <item>
       <title>tether</title>
       <link>https://github.com/p1e2r/tether</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/oozoofrog/cydeck
 Commit: Add Cydeck to Menu Bar Tools in five languages (#5995)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6a8f9924faf7136cfaba01bc162f2ad5122a010</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Cydeck<br/>Description: 기종별 내부 기판 도면, 권한 팝업 없는 외장 I/O 슬롯, AI 코딩 에이전트용 4 KiB 이내 로컬 MCP 서버를 갖춘 Swift Metal macOS 메뉴바 하드웨어 모니터.<br/>Open Source: https://github.com/oozoofrog/cydeck<br/>Commit: Add Cydeck to Menu Bar Tools in five languages (#5995)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6a8f9924faf7136cfaba01bc162f2ad5122a010]]></content:encoded>
-    </item>
-    <item>
-      <title>HyperFrames Studio</title>
-      <link>https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac</link>
-      <guid isPermaLink="false">65318e63c34208f6e06e0a61e600f5f3e166df94:HyperFrames Studio</guid>
-      <pubDate>Fri, 18 Dec 2026 15:58:30 GMT</pubDate>
-      <category>오디오 및 비디오 도구</category>
-      <description>Category: 오디오 및 비디오 도구
-App: HyperFrames Studio
-Description: 프롬프트, 직접 찍은 영상 또는 리메이크하고 싶은 영상으로 동영상을 만들고 편집하고 리메이크하며 애니메이션 자막과 사용 중인 Claude Code·Codex를 지원하는 AI 동영상 편집기로, 오픈 소스 HyperFrames 프레임워크를 기반으로 합니다.
-Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac
-Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94</description>
-      <content:encoded><![CDATA[Category: 오디오 및 비디오 도구<br/>App: HyperFrames Studio<br/>Description: 프롬프트, 직접 찍은 영상 또는 리메이크하고 싶은 영상으로 동영상을 만들고 편집하고 리메이크하며 애니메이션 자막과 사용 중인 Claude Code·Codex를 지원하는 AI 동영상 편집기로, 오픈 소스 HyperFrames 프레임워크를 기반으로 합니다.<br/>Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac<br/>Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94]]></content:encoded>
     </item>
   </channel>
 </rss>
