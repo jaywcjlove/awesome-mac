@@ -2245,6 +2245,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [FlowVision](https://github.com/netdcy/FlowVision) - RWaterfall-style Image Viewer for macOS. [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lighter](https://github.com/416rehman/Lighter) - Open-source native Rust desktop app, Finder Services action, CLI, and local web UI to compress and convert 136 file formats offline. [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
 * [Lokii](https://lokii.huangy.top) - Ultra-fast, lightweight native macOS instant file search tool like Everything for Mac. [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
+* [Cihai](http://www.jianqingteng.com/qingtengfang/app/cihai) - Local filename search with its own index: results in milliseconds, filter by type, modified time, size and folder from the sidebar. No account, no background connection. [![][OSS]](https://github.com/GinKingteng/cihai-search) ![][FREE]
 * [fman](https://fman.io) - The first dual-pane file manager to integrate features from Sublime Text.
 * [ForkLift](https://binarynights.com/forklift/) - The most advanced dual pane file manager and file transfer client for macOS.
 * [Path Finder](https://www.cocoatech.com/) - File management app.
