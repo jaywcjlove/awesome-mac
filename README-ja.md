@@ -1913,6 +1913,7 @@ Awesome Mac
 * [Archivator](https://github.com/davidpraznik/Archivator) - ドラッグしたファイルをホイールにドロップして圧縮・展開する、メニューバーのアーカイブツール。 [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [BetterZip](https://macitbetter.com/) - ZIP、TAR、TGZ、TBZ、TXZ（新規）、7-ZIP、RARをサポートするアーカイブツール。
 * [Dazzi](https://dazziapp.com/) - ドキュメント、チャット、メールの中身を検索し、出典付きで回答し、同じファイルの複数バージョンをまとめて表示するAIファイルマネージャー。
+* [DingWatch](https://dingkit.dev) - 570 KB のネイティブ macOS ローカルファースト知識ハブ＆ゼロ依存 stdio MCP ツール。オンデバイス Apple Vision OCR と SQLite FTS5 でローカルフォルダ・SMB 共有・Apple Mail・PDF を索引化し、ドライラン自動整理（ワンクリック復元）や読み取り専用セキュリティ監視に対応。 [![][OSS]](https://github.com/hoverwr-bit/DingWatch) ![][FREE] ![][NAT]
 * [DropKeeper](https://direcat.net/dropkeeper/) - 新しくダウンロードしたファイルに有効期限を設定し、期限切れのファイルをゴミ箱へ移動するオープンソースアプリ（取り消し可能）。 [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [eZip](http://ezip.awehunt.com) - ZIP、RAR、7Z などに対応した軽量な圧縮・解凍ツール。 ![][FREE]
 * [Fileside](https://www.fileside.app) - 無制限のペインを持つモダンなタイリングファイルマネージャー。

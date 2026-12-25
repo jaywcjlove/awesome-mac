@@ -2199,6 +2199,7 @@ Awesome Mac
 * [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) - 双栏文件管理器，支持 SFTP、FTP 和 S3，网络共享在睡眠后自动重新连接，支持 7z 和 RAR 压缩包，无需 macFUSE 即可通过 USB 访问 Android 手机。 [![][OSS]](https://github.com/TursiThePanda/bamboo-files) ![][FREE] ![][NAT]
 * [Blankly](https://github.com/Guf-Hub/blankly) - 通过快捷键或右键菜单在当前 Finder 文件夹中新建文件或文件夹，支持自定义模板。 [![][OSS]](https://github.com/Guf-Hub/blankly) ![][FREE] ![][NAT]
 * [Dazzi](https://dazziapp.com/) - AI 文件管理器，可搜索文档、聊天记录和邮件中的内容，回答附带出处，并将同一文件的多个版本堆叠在一起。
+* [DingWatch](https://dingkit.dev) - 仅 570 KB 的原生 macOS 本地知识枢纽与零依赖 stdio MCP 工具，用端侧 Apple Vision OCR 与 SQLite FTS5 索引本地目录、SMB 共享、Apple Mail 与 PDF，支持干跑智能归档一键撤销与只读外网暴露巡检。 [![][OSS]](https://github.com/hoverwr-bit/DingWatch) ![][FREE] ![][NAT]
 * [DropKeeper](https://direcat.net/dropkeeper/) - 开源工具，为每个新下载的文件设置过期时间，到期后移至废纸篓，并可一键撤销。 [![][OSS]](https://github.com/direcat/dropkeeper) ![][FREE]
 * [Explorer for Mac](https://github.com/vp-k/explorer-for-mac) - 像 Windows 11 文件资源管理器一样操作的原生文件管理器，支持 Enter 打开、F2 重命名、剪切粘贴，以及可直接输入路径的地址栏。 [![][OSS]](https://github.com/vp-k/explorer-for-mac) ![][FREE] ![][NAT]
 * [FileMint](https://github.com/FileMintApp/FileMint) - 原生 Finder 扩展，可通过右键菜单使用模板新建文件，个人及非商业用途免费。 ![][NAT]
