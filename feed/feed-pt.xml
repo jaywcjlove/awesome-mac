@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:27:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:30:23 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ScrCtl</title>
+      <link>https://bloodkilory.github.io/ScrCtl/en/</link>
+      <guid isPermaLink="false">79b590d2f8d1d7761dac018683bac3e25712253f:ScrCtl</guid>
+      <pubDate>Fri, 25 Dec 2026 07:30:23 GMT</pubDate>
+      <category>Design e Produto / Ferramentas de Captura de Tela</category>
+      <description>Category: Design e Produto / Ferramentas de Captura de Tela
+App: ScrCtl
+Description: Ferramenta nativa de código aberto em Swift na barra de menu para capturas congeladas em vários monitores, anotação com suavização de traço, captura com rolagem, fixação na mesa, gravação em MP4/GIF e edição local de imagens.
+Website: https://bloodkilory.github.io/ScrCtl/en/
+Open Source: https://github.com/bloodkilory/ScrCtl
+Commit: Add ScrCtl to Screenshot Tools (#6183)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79b590d2f8d1d7761dac018683bac3e25712253f</description>
+      <content:encoded><![CDATA[Category: Design e Produto / Ferramentas de Captura de Tela<br/>App: ScrCtl<br/>Description: Ferramenta nativa de código aberto em Swift na barra de menu para capturas congeladas em vários monitores, anotação com suavização de traço, captura com rolagem, fixação na mesa, gravação em MP4/GIF e edição local de imagens.<br/>Website: https://bloodkilory.github.io/ScrCtl/en/<br/>Open Source: https://github.com/bloodkilory/ScrCtl<br/>Commit: Add ScrCtl to Screenshot Tools (#6183)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79b590d2f8d1d7761dac018683bac3e25712253f]]></content:encoded>
+    </item>
     <item>
       <title>uvim</title>
       <link>https://www.uvim.app/</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/x0c/HandySwitch
 Commit: Add CoreWidgets to Menu Bar Tools (#5883)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: HandySwitch<br/>Description: Alternadores leves na barra de menus para modo escuro, impedir suspensão e direção de rolagem.<br/>Open Source: https://github.com/x0c/HandySwitch<br/>Commit: Add CoreWidgets to Menu Bar Tools (#5883)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0faec1b32bacfec008e87782a496bcce297c1a20]]></content:encoded>
-    </item>
-    <item>
-      <title>Luce Player</title>
-      <link>https://luce.d0d0d9.org/</link>
-      <guid isPermaLink="false">b84fb75a9926768b066e900d36e642e533d31718:Luce Player</guid>
-      <pubDate>Mon, 14 Dec 2026 16:30:28 GMT</pubDate>
-      <category>Ferramentas de Áudio e Vídeo</category>
-      <description>Category: Ferramentas de Áudio e Vídeo
-App: Luce Player
-Description: Player de vídeo de código aberto que reproduz Dolby Vision e HDR em MKV pelo pipeline HDR do próprio sistema, com cores iguais às do QuickTime.
-Website: https://luce.d0d0d9.org/
-Open Source: https://github.com/beyond009/luce-player
-Commit: Add Luce Player to Audio and Video Tools (#5875)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Luce Player<br/>Description: Player de vídeo de código aberto que reproduz Dolby Vision e HDR em MKV pelo pipeline HDR do próprio sistema, com cores iguais às do QuickTime.<br/>Website: https://luce.d0d0d9.org/<br/>Open Source: https://github.com/beyond009/luce-player<br/>Commit: Add Luce Player to Audio and Video Tools (#5875)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718]]></content:encoded>
     </item>
   </channel>
 </rss>
