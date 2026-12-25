@@ -1868,6 +1868,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Hammerspoon](https://www.hammerspoon.org/) - Ferramenta para automação poderosa no OSX com o motor de scripts Lua. [![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Adicione feedback háptico ao usar a Touch Bar. [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [HazeOver](https://hazeover.com) - App que escurece as janelas dos outros apps em segundo plano para você focar mais na tarefa principal! [![][APP]](https://apps.apple.com/ph/app/hazeover-distraction-dimmer/id430798174?platform=mac)
+* [Hocus](https://gethocus.com/) - Launcher de teclado com histórico da área de transferência, snippets, gerenciamento de janelas, extensões e chat de IA que usa seu próprio plano do ChatGPT ou Claude. ![][FREE] ![][NAT]
 * [Hook for Mac](https://hookproductivity.com/) - Relacione arquivos, e-mails e notas relacionados para navegação rápida.
 * [Hourmint](https://hourmint.abdur.tech) - Rastreador de tempo na barra de menus para freelancers, com registro de trabalho, planilhas de horas e faturas em PDF. [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Hungrymark](https://zhengying.github.io/hungrymark) - Salve arquivos, pastas e links nos favoritos para acesso rápido pela barra de menus.

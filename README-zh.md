@@ -1645,6 +1645,7 @@ Awesome Mac
 * [Glide](https://github.com/Vatsal057/Glide) - 免费、轻量的触控板手势、物理边缘滑块、TrackPoint 模式与全局快捷键工具。 [![][OSS]](https://github.com/Vatsal057/Glide) ![][FREE] ![][NAT]
 * [Hammerspoon](http://www.hammerspoon.org/) - 功能强大的自动化工具，Lua 脚本驱动，支持窗口管理。[![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - 为 Touch Bar 点击加入触觉反馈。 [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
+* [Hocus](https://gethocus.com/) - 键盘启动器，提供剪贴板历史、文本片段、窗口管理和扩展，AI 聊天可使用你已有的 ChatGPT 或 Claude 订阅。 ![][FREE] ![][NAT]
 * [Hook for Mac](https://hookproductivity.com/) - 关联文件、邮件和笔记，方便快速跳转。
 * [HTTrack](http://www.httrack.com) - 可以下载整个网站和离线浏览。![][FREE]
 * [Hue Configurator](https://github.com/syky27/hue-configurator) - 设置 Philips Hue 家居：房间和区域、场景、开关和人体感应器程序、固件更新以及网桥备份，只通过本地网络。 [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
