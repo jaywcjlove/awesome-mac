@@ -1053,6 +1053,7 @@ Awesome Mac
 * [HandBrake](https://handbrake.fr/) - 用于将媒体转换为现代格式的视频转码工具。[![][OSS]](https://github.com/HandBrake/HandBrake) ![][FREE]
 * [Hertzwise](https://zeetabit.github.io/Hertzwise/) - 菜单栏应用，根据 Apple Music 或 Tidal 的每首曲目自动切换 DAC 采样率，实现无损比特完美播放，并提供按设备启用的 AutoEq 耳机均衡器。 [![][OSS]](https://github.com/zeetabit/Hertzwise) ![][FREE]
 * [Hongguo Drama](https://github.com/jackotom/hongguo-drama) - 面向 Apple Silicon 与 Intel Mac 的非官方短剧播放器与下载器，支持红果、西饭和河马三个来源。 [![][OSS]](https://github.com/jackotom/hongguo-drama) ![][FREE]
+* [HotspotCast](https://github.com/j-boettcher/hotspot-cast) - 菜单栏应用，可将 Mac 的音频实时传输到 HomePod 和立体声组合，即使它们通过 Mac 自身的“互联网共享”联网也能使用。 [![][OSS]](https://github.com/j-boettcher/hotspot-cast) ![][FREE]
 * [Hydrogen](http://hydrogen-music.org/) - 专业鼓乐类工具，创建专业但简单而直观的鼓乐节目。[![][OSS]](https://github.com/hydrogen-music/hydrogen)
 * [HyperFrames Studio](https://hyperframes.studio/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - 基于开源 HyperFrames 框架的 AI 视频编辑器，可从一句提示、你自己的素材或任意想复刻的视频创建、剪辑和复刻视频，支持动态字幕，并可接入你自己的 Claude Code 或 Codex。 ![][FREE]
 * [IINA](https://github.com/iina/iina) - 基于[MPV](https://github.com/mpv-player/mpv)的，现代视频播放器，支持多点触摸控制。[![][OSS]](https://github.com/iina/iina) ![][FREE]
