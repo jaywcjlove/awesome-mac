@@ -2066,6 +2066,7 @@ Awesome Mac
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - 显示Mac中有关电池的实时信息。
 * [Core Tunnel](https://codinn.com/tunnel/) - 管理你的 SSH。 [![][APP]](https://apps.apple.com/cn/app/core-tunnel/id1354318707?platform=mac)
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - 将屏幕使用记录自动生成你的日程时间线，支持本地 AI 模型。 [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
+* [DiskBee](https://www.ntfs.pro/zh) - 基于 Apple FSKit 与 Rust 的原生 NTFS 读写与 BitLocker 全生命周期管理工具（创建、原地加密、解密、改密与恢复密钥管理），无需内核扩展，并内置磁盘测速与卷安全修复。 ![][NAT]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - 在多显示器环境中将 macOS 的 Dock 锁定在一个屏幕上。 [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - 一款高效的 macOS 文件搜索工具，基于原生 Spotlight 引擎，支持极速搜索。[![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [FixTim](https://github.com/Lakr233/FixTim) - 无须重启即可修复 macOS 上的所有运行时的 bug。[![][OSS] ![][FREE]](https://github.com/Lakr233/FixTim)
