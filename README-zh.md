@@ -366,6 +366,7 @@ Awesome Mac
 * [Vagrant Manager](http://vagrantmanager.com) - 管理你本地服务。[![][OSS] ![][FREE]](https://github.com/lanayotech/vagrant-manager/)
 * [Vagrant](https://www.vagrantup.com) - 用来构建虚拟开发环境的工具。 [![][OSS]](https://github.com/mitchellh/vagrant) ![][FREE] [![][AL]](https://github.com/iJackUA/awesome-vagrant#readme)
 * [WeFlow](https://weflow.io/) - 一个基于 [tmt-workflow](https://github.com/Tencent/tmt-workflow) 前端工作流的开发工具。[![][OSS] ![][FREE]](https://github.com/Tencent/WeFlow)
+* [Whatis](https://github.com/Cole-Godfrey/whatis-mac) - 解释你在任意应用中选中的值，例如 Unix 时间戳、cron 表达式、退出码、崩溃代码或魔数，无需联网。 [![][OSS]](https://github.com/Cole-Godfrey/whatis-mac) ![][FREE] ![][NAT]
 * [Woodpecker](http://www.woodpeck.cn) - 在Mac上查看、编辑iOS App的沙盒文件, UserDefaults, Keychain项 [![][APP]](https://apps.apple.com/cn/app/woodpecker/id1333548463?platform=mac)
 * [zeplin](https://www.zeplin.io/) - 前端与设计协同工作专用工具。![][FREE]
 * [He3](https://he3.app) - 免费智能的开发者万能工具箱. ![][FREE]
