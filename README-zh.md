@@ -2260,6 +2260,7 @@ Awesome Mac
 * [RealVNC](https://www.realvnc.com) 是一款免费的远程控制跨多平台的程序。 ![][FREE]
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 管理多种协议远程连接的客户端。 ![][FREE]
 * [RustDesk](https://rustdesk.com/) - 一个开源的远程桌面应用程序，为自托管而设计。[![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
+* [Skywire](https://skywireremote.com) - 菜单栏应用，通过 Wi-Fi 或 Tailscale 用 iPhone 以触控或语音查看并控制你的 Mac。
 * [Steam Link](https://apps.apple.com/cn/app/steam-link/id1246969117?platform=mac) - 通过局域网或互联网将您的 Steam 游戏串流到 Mac 上。[![][APP]](https://apps.apple.com/cn/app/steam-link/id1246969117?platform=mac) ![][FREE]
 * [Sunshine](https://github.com/LizardByte/Sunshine) - 自托管的游戏串流，用于 Moonlight。[![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com) - 用于远程协助和屏幕共享的工具。![][FREE]
