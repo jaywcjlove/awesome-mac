@@ -1402,6 +1402,7 @@ Awesome Mac
 
 *Macクライアントのあるオンラインストレージの使用をお勧めします*
 
+* [Arklet](https://arklet.app/) - オープンソースの restic を採用し、R2、B2、S3、NAS（SFTP）、クラウドドライブへベンダーロックインなしで同期できるネイティブ macOS 暗号化増分バックアップアプリ（無料プラン＋買い切り）。 ![][NAT]
 * [Arq](https://www.arqbackup.com/) - AWS、GCP、DropBoxなどをサポートするクラウドストレージバックアップクライアント。
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - Carboniteは最も一般的なデータ損失からMacを保護できる。
 * [Dropbox](https://www.dropbox.com/) - クラウドストレージとファイル同期サービス。 ![][FREE]

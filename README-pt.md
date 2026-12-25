@@ -1288,6 +1288,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 *Recomendo usar armazenamento online com clientes para Mac*
 
+* [Arklet](https://arklet.app/) - App nativo de backup incremental criptografado para macOS baseado no restic de código aberto, sincronizando com R2, B2, S3, NAS (SFTP) ou serviços de nuvem sem aprisionamento (plano gratuito + compra única). ![][NAT]
 * [Arq](https://www.arqbackup.com/) - Cliente de backup em nuvem que oferece suporte a AWS, GCP, DropBox e muito mais.
 * [Carbonite](https://www.carbonite.com/learn/how-to-backup-mac/) - O Carbonite pode proteger seu Mac contra as formas mais comuns de perda de dados.
 * [Dropbox](https://www.dropbox.com/) - Serviço de armazenamento em nuvem e sincronização de arquivos. ![][FREE]
