@@ -1321,6 +1321,7 @@ Awesome Mac
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - 파일의 코드 서명 정보를 보는 Finder 확장. ![][FREE]
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - 휴대폰 지문으로 인증할 수 있는 오픈 소스 도구. [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - macOS 통합 로그, Windows 이벤트 로그, Linux auth.log(실시간 또는 수집된 파일)에 Sigma 탐지 규칙을 실행하고 MITRE ATT&CK에 매핑된 보고서를 작성하는 오픈 소스 블루팀 도구. [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
+* [ward](https://whereisdw.github.io/ward/) - 로컬에 저장된 Claude Code와 Codex 세션 기록을 읽어 비밀 파일 접근, 키 노출, 파괴적인 명령, 네트워크 호출 횟수를 세는 명령줄 도구. [![][OSS]](https://github.com/whereisdw/ward) ![][FREE]
 
 ## 프록시 및 VPN 도구
 

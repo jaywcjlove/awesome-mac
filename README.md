@@ -1610,6 +1610,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - Explore all processes running on your Mac with TaskExplorer. [![][OSS]](https://github.com/objective-see/TaskExplorer)
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - Authenticate with your phone's fingerprint as a free Touch ID keyboard alternative. [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - Open-source blue team tool that runs Sigma detection rules on the macOS unified log, Windows event logs and Linux auth.log, live or on collected files, and writes a report mapped to MITRE ATT&CK. [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
+* [ward](https://whereisdw.github.io/ward/) - Command-line audit tool that reads local Claude Code and Codex session logs and counts secret file access, exposed keys, destructive commands, and network calls. [![][OSS]](https://github.com/whereisdw/ward) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - Finder extension for viewing a file's code-signing information. [![][OSS]](https://github.com/objective-see/WhatsYourSign) ![][FREE]
 
 ## Proxy and VPN Tools

@@ -1548,6 +1548,7 @@ Awesome Mac
 * [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - 使用 TaskExplorer 探索在 Mac 上运行的所有任务（进程）。
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - 使用手机指纹完成身份验证的开源工具。 [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - 开源蓝队工具，对 macOS 统一日志、Windows 事件日志和 Linux auth.log（实时或已收集的文件）运行 Sigma 检测规则，并生成映射到 MITRE ATT&CK 的报告。 [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
+* [ward](https://whereisdw.github.io/ward/) - 命令行审计工具，读取本地 Claude Code 和 Codex 会话日志，统计机密文件访问、密钥暴露、破坏性命令和网络调用的次数。 [![][OSS]](https://github.com/whereisdw/ward) ![][FREE]
 * [Vulert](https://vulert.com) - 用于监控开源依赖漏洞的服务。
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - 用于保护 USB 端口免受未授权访问的工具。 [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - 用于查看文件代码签名信息的 Finder 扩展。 ![][FREE]
