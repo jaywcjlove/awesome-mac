@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:31:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:35:24 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OwnNotes</title>
+      <link>https://github.com/nks-hub/ownnotes</link>
+      <guid isPermaLink="false">931c30cc718bc712d43a68b6cf9160794a791dce:OwnNotes</guid>
+      <pubDate>Fri, 25 Dec 2026 06:35:24 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Anotações</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Anotações
+App: OwnNotes
+Description: Cliente do Nextcloud Notes que mantém as notas disponíveis offline e as sincroniza como arquivos Markdown.
+Open Source: https://github.com/nks-hub/ownnotes
+Commit: Add OwnNotes to Note-taking (#6171)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/931c30cc718bc712d43a68b6cf9160794a791dce</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Anotações<br/>App: OwnNotes<br/>Description: Cliente do Nextcloud Notes que mantém as notas disponíveis offline e as sincroniza como arquivos Markdown.<br/>Open Source: https://github.com/nks-hub/ownnotes<br/>Commit: Add OwnNotes to Note-taking (#6171)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/931c30cc718bc712d43a68b6cf9160794a791dce]]></content:encoded>
+    </item>
     <item>
       <title>OwnTalk</title>
       <link>https://github.com/nks-hub/nks-nextcloud-talk</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/Derrors/iphone-control
 Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8</description>
       <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: iphone-control<br/>Description: Daemon Rust em binário único, servidor MCP e visualizador web de 60 fps para controlar iPhones e iPads reais via USB ou Wi-Fi sem Xcode ou jailbreak.<br/>Website: https://derrors.github.io/iphone-control/en/<br/>Open Source: https://github.com/Derrors/iphone-control<br/>Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8]]></content:encoded>
-    </item>
-    <item>
-      <title>Tivano</title>
-      <link>https://tivano.app/</link>
-      <guid isPermaLink="false">611086dcf2f83ee4e180dae3fec3ba4f853d32b2:Tivano</guid>
-      <pubDate>Mon, 14 Dec 2026 15:52:34 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: Tivano
-Description: Espaço de trabalho nativo para macOS que executa as CLIs de agentes de programação (Claude Code, Codex e outras) como uma equipe de agente líder e subagentes.
-Website: https://tivano.app/
-Open Source: https://github.com/elijah7x/tivano
-Commit: Add Tivano to AI Tools (#5873)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Tivano<br/>Description: Espaço de trabalho nativo para macOS que executa as CLIs de agentes de programação (Claude Code, Codex e outras) como uma equipe de agente líder e subagentes.<br/>Website: https://tivano.app/<br/>Open Source: https://github.com/elijah7x/tivano<br/>Commit: Add Tivano to AI Tools (#5873)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/611086dcf2f83ee4e180dae3fec3ba4f853d32b2]]></content:encoded>
     </item>
   </channel>
 </rss>
