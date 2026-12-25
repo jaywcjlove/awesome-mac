@@ -939,6 +939,7 @@ Awesome Mac
 * [Openpals](https://github.com/borjasolerme/Openpals) - 모든 연락처가 각자의 기억, 스킬, 자동화, 연결된 앱을 가진 AI 봇인 오픈 소스 셀프 호스팅 채팅 앱으로, 이미 쓰고 있는 Claude Code 또는 Codex 요금제로 실행. [![][OSS]](https://github.com/borjasolerme/Openpals) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - AI 어시스턴트를 Apple 앱에 연결하는 MCP 서버.
 * [Orchbee](https://orchbee.com) - Claude Code, Codex, Antigravity CLI 등 33개의 코딩 에이전트를 각자의 터미널에서 나란히 실행하고, 창을 닫아도 계속 작동하게 하는 오픈 소스 앱. [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
+* [Outlier](https://outlier.host/) - 오픈 모델을 내 컴퓨터에서 오프라인으로 실행하는 AI 채팅 및 코딩 에이전트.
 * [Oya Factory (Keel)](https://oyafactory.com) - 각각의 Git 브랜치에서 코딩 에이전트를 실행하고 변경 사항과 테스트 결과를 검토하는 데스크톱 소프트웨어 팩토리. [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - 컴파일된 PDF에 직접 주석을 달고, Claude Code, Codex, Cursor 같은 코딩 에이전트를 격리된 Git 워크트리에서 실행한 뒤, 조판된 전후 비교로 검토하고 병합하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
 * [PinShell](https://pinshell.looplooptech.com/) - AI 에이전트가 MCP 또는 CLI를 통해 콘텐츠를 표시하고 질문하며 페이지 이벤트를 받을 수 있는 오픈 소스 상시 최상위 HTML 창. [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
