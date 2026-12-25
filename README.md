@@ -1250,6 +1250,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [BitSpring](https://bitspring.app/) - Open-source bit-perfect music player with native DSD, per-track sample rates up to 768 kHz and AutoEQ headphone EQ. [![][OSS]](https://github.com/crash2bash/bitspring) ![][FREE]
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - Freemium, open-source virtual output/input audio driver for recording/routing internal audio. [![][OSS]](https://github.com/ExistentialAudio/BlackHole) [![][FREE]](https://github.com/ExistentialAudio/BlackHole)
 * [Camera Preview](https://sindresorhus.com/camera-preview) - Preview your webcam, take photos, and use it as a mirror. ![][FREE] [![][APP]](https://apps.apple.com/app/id1632827132?platform=mac)
+* [CamHold](https://camhold.app/) - Freemium menu bar virtual camera that freezes, loops, degrades, or hides your webcam in Zoom, Google Meet, and Teams. ![][FREE] [![][APP]](https://apps.apple.com/app/id6788598895?platform=mac)
 * [Carol](https://github.com/AnaghSharma/Carol) - A minimal and beautiful lyrics app for macOS. [![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - Free, offline clip maker that turns long videos into short vertical clips with captions and no watermark. [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](https://cogx.org/) - Free, open-source audio player. [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
