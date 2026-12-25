@@ -1704,6 +1704,7 @@ Awesome Mac
 * [Screencap](https://screencaping.com) - 查找在 Mac 屏幕上看过的内容，也可以问问你的智能体昨天做了什么。 [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - 开源菜单栏工具，只反转外接鼠标的滚动方向，触控板保持自然滚动，并可为每个鼠标单独开关。 [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - 菜单栏应用，可在设定时间前锁定分心网站和应用，提前退出需要等待。 [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
+* [Second Display](https://seconddisplay.app/) - 通过线缆或 Wi-Fi，把 iMac、另一台 Mac 或 iPad 用作 Mac 的扩展显示器。 ![][NAT]
 * [Seodisias](https://seodisias.com) - 用于扫描站点技术 SEO 问题的网站分析工具。 [![][FREE]](https://seodisias.com)
 * [Selectric](https://selectric.io/) - 在邮件、文档和聊天内容中进行本地搜索。
 * [SensibleSideButtons](http://sensible-side-buttons.archagon.net) - 让鼠标侧键在更多应用中支持前进后退。 [![][OSS]](https://github.com/archagon/sensible-side-buttons)
