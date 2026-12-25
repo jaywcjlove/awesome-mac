@@ -1752,6 +1752,7 @@ Awesome Mac
 * [Driftwall](https://driftwall.kamaldhital.com) - 어떤 동영상 파일이든 데스크톱 아이콘 뒤에서 반복 재생되는 라이브 배경화면으로 사용하세요. 모든 디스플레이를 지원합니다. [![][OSS]](https://github.com/dhitalkamal/driftwall) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - 링크를 열 때마다 어떤 브라우저, 브라우저 프로필 또는 Zen 스페이스로 열지 고르는 오픈 소스 링크 선택 도구. [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Google, iCloud, Outlook, Apple 미리 알림, Canvas 등 LMS 마감일, Todoist, Asana, Trello를 한곳에 모아 보여 주고 메뉴 막대에서 빠르게 추가할 수 있는 데스크톱 캘린더 위젯. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
+* [uvim](https://www.uvim.app/) - macOS 앱의 텍스트 필드에서 Vim 이동 및 편집 명령을 쓸 수 있게 해 주는 오픈 소스 메뉴 바 앱. [![][OSS]](https://github.com/celve/uvim) ![][FREE] ![][NAT]
 * [UsageOS](https://usageos.app/) - 앱, 웹사이트, 프로젝트별로 시간이 어디에 쓰였는지 보여 주고 모든 데이터를 Mac에 보관하는 오픈 소스 시간 추적 도구. [![][OSS]](https://github.com/f-gozie/usage-os) ![][FREE]
 * [Veil](https://yorben.me/veil/) - 작업 중인 한두 개의 앱만 남기고 화면 전체를 서리로 덮는 집중 도구. [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Verve](https://www.parthjadhav.com/products/verve) - 단축키로 앱, 파일, 폴더를 검색하고 계산도 할 수 있는 런처. [![][OSS]](https://github.com/ParthJadhav/Verve) ![][FREE]
