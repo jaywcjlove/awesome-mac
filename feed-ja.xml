@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:27:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:30:23 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ScrCtl</title>
+      <link>https://bloodkilory.github.io/ScrCtl/en/</link>
+      <guid isPermaLink="false">79b590d2f8d1d7761dac018683bac3e25712253f:ScrCtl</guid>
+      <pubDate>Fri, 25 Dec 2026 07:30:23 GMT</pubDate>
+      <category>デザインとプロダクト / スクリーンショットツール</category>
+      <description>Category: デザインとプロダクト / スクリーンショットツール
+App: ScrCtl
+Description: マルチディスプレイ静止画キャプチャ、曲線スムージング付き注釈、スクロールキャプチャ、デスクトップ固定、MP4/GIF 録画、ローカル画像編集に対応するオープンソースのネイティブ Swift メニューバーツール。
+Website: https://bloodkilory.github.io/ScrCtl/en/
+Open Source: https://github.com/bloodkilory/ScrCtl
+Commit: Add ScrCtl to Screenshot Tools (#6183)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79b590d2f8d1d7761dac018683bac3e25712253f</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: ScrCtl<br/>Description: マルチディスプレイ静止画キャプチャ、曲線スムージング付き注釈、スクロールキャプチャ、デスクトップ固定、MP4/GIF 録画、ローカル画像編集に対応するオープンソースのネイティブ Swift メニューバーツール。<br/>Website: https://bloodkilory.github.io/ScrCtl/en/<br/>Open Source: https://github.com/bloodkilory/ScrCtl<br/>Commit: Add ScrCtl to Screenshot Tools (#6183)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79b590d2f8d1d7761dac018683bac3e25712253f]]></content:encoded>
+    </item>
     <item>
       <title>uvim</title>
       <link>https://www.uvim.app/</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/btcmigrationkit/btc-migration-kit
 Commit: Add BTC Migration Kit to Security Tools in all four READMEs (#6031)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e983ab097956b08ebb84b53323f8964f10051fb</description>
       <content:encoded><![CDATA[Category: セキュリティツール<br/>App: BTC Migration Kit<br/>Description: 公開鍵がすでにチェーン上に現れているビットコインの出力（BIP 362）を見つけ、今使っている署名デバイスで移すための未署名 PSBT を作るオープンソースツール。<br/>Website: https://btcmigrationkit.com<br/>Open Source: https://github.com/btcmigrationkit/btc-migration-kit<br/>Commit: Add BTC Migration Kit to Security Tools in all four READMEs (#6031)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e983ab097956b08ebb84b53323f8964f10051fb]]></content:encoded>
-    </item>
-    <item>
-      <title>JTWingman</title>
-      <link>https://github.com/JingtianWu/jtwingman</link>
-      <guid isPermaLink="false">e1b95193dff4ad9d1bafe5bcaba26561bca677d9:JTWingman</guid>
-      <pubDate>Sat, 19 Dec 2026 05:02:36 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: JTWingman
-Description: 音声で Mac アプリを操作し、リアルタイムの図解やバックグラウンド作業を行う AI エージェント。
-Open Source: https://github.com/JingtianWu/jtwingman
-Commit: Add JTWingman to AI Tools (#6029)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1b95193dff4ad9d1bafe5bcaba26561bca677d9</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: JTWingman<br/>Description: 音声で Mac アプリを操作し、リアルタイムの図解やバックグラウンド作業を行う AI エージェント。<br/>Open Source: https://github.com/JingtianWu/jtwingman<br/>Commit: Add JTWingman to AI Tools (#6029)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e1b95193dff4ad9d1bafe5bcaba26561bca677d9]]></content:encoded>
     </item>
   </channel>
 </rss>
