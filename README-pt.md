@@ -1203,6 +1203,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Pulp](https://github.com/bazalp/pulp/releases) - Gerenciador de amostras de áudio. ![][FREE] [![][OSS]](https://github.com/bazalp/pulp)
 * [Radif](https://www.yuvrajangadsingh.com/radif) - Cliente não oficial e de código aberto do YouTube Music, feito com Tauri, com letras sincronizadas e modo de vídeo, que exige assinatura do YouTube Music Premium. [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) - Show de luzes para festas que sincroniza com a batida de qualquer música que o seu Mac estiver tocando, com luzes de palco, lasers e predefinições do MilkDrop. [![][OSS]](https://github.com/jedbrnth-eng/rave-live) ![][FREE]
+* [Recast](https://hellorecast.com) - Conversor e compressor offline de vídeos, áudio, imagens, PDFs e planilhas.
 * [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) - Transforma uma pasta de gravações de alguém falando para a câmera em um primeiro corte no Final Cut Pro, com transcrição Whisper no dispositivo e cortes escolhidos por um modelo de IA local ou na nuvem. [![][OSS]](https://github.com/Bouliw/fcpxml-roughcut) ![][FREE]
 * [Sangeet](https://github.com/YashvardhanATRgithub/Sangeet) - Um belo player de música para audiófilos, com equalizador de 10 bandas, modo karaokê e letras sincronizadas no tempo. ![][OSS] ![][FREE]
 * [ScreenFlow](https://www.telestream.net/screenflow/) - Software de gravação de tela e edição de vídeo.
