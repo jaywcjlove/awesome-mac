@@ -1656,6 +1656,7 @@ Awesome Mac
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - 入力しながら絞り込み、1キーで貼り付けできるキーボード重視のクリップボード履歴ポップアップ。 [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
 * [Clipsa](https://clipsa.dev) - 履歴を端末上で暗号化して保存し、検索とキーボード操作のクイックピッカーを備えたクリップボードマネージャー。 [![][OSS]](https://github.com/mordamax/clipsa) ![][FREE]
 * [Clipstack](https://chiranjeebhub.github.io/clipstack-site/) - 検索、種類別フィルター、ピン留め、オプションの iCloud 同期に対応したネイティブのクリップボード履歴アプリ。 [![][OSS]](https://github.com/chiranjeebhub/ClipStack) ![][FREE] ![][NAT]
+* [Clip Text Transform](https://cliptransform.com/ja/) - コピーしたテキストの大文字・小文字の変換、余分なスペースの削除、Markdown・HTML・リッチテキスト・プレーンテキストの相互変換ができるメニューバーアプリ。正規表現を使った自作スクリプトにも対応。 ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/clip-text-transform/id6757394485?platform=mac)
 * [ClipTools](https://macmost.com/cliptools) - コピー、ペースト、テキスト整形を手早くこなせるクリップボードツール集。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/cliptools/id1619348240?platform=mac)
 * [Clipy](https://clipy-app.com/) - ClipMenuをベースにしたmacOS用クリップボード拡張アプリ。 [![][OSS]](https://github.com/Clipy/Clipy) ![][FREE]
 * [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - macOS・Windows・Android 間の暗号化 LAN 同期、ファイル転送、Android 通知ミラーリング、スクリーンショット＆OCR を備えたローカルファーストのクリップボード管理ツール。 [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
