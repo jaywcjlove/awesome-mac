@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:30:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:37:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AtoBar</title>
+      <link>https://loc-dp.github.io/atobar/</link>
+      <guid isPermaLink="false">7ccc3ac2da1373f55471039492ad58a1d7e42d08:AtoBar</guid>
+      <pubDate>Fri, 25 Dec 2026 07:37:08 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: AtoBar
+Description: どのプロジェクトやコンテナがポートを使っているかを表示し、システム情報、バッテリー充電の上限設定、ファン制御も使えるメニューバーアプリ。
+Website: https://loc-dp.github.io/atobar/
+Open Source: https://github.com/loc-dp/atobar
+Commit: Add AtoBar to Menu Bar Tools (#6184)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ccc3ac2da1373f55471039492ad58a1d7e42d08</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: AtoBar<br/>Description: どのプロジェクトやコンテナがポートを使っているかを表示し、システム情報、バッテリー充電の上限設定、ファン制御も使えるメニューバーアプリ。<br/>Website: https://loc-dp.github.io/atobar/<br/>Open Source: https://github.com/loc-dp/atobar<br/>Commit: Add AtoBar to Menu Bar Tools (#6184)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ccc3ac2da1373f55471039492ad58a1d7e42d08]]></content:encoded>
+    </item>
     <item>
       <title>ScrCtl</title>
       <link>https://bloodkilory.github.io/ScrCtl/en/</link>
@@ -724,21 +739,6 @@ Open Source: https://github.com/banozz0/pilot
 Commit: Add Pilot to Window Management (#6027)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318</description>
       <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: Pilot<br/>Description: AI を備えたランチャー兼オープンソースのタイリングウィンドウマネージャー。キーボードの図のキーをクリックして Hyper キーの割り当てを設定でき、トップバー、Dock、カーソル、アプリのテーマをワンプレスで変更できる。<br/>Website: https://www.pilotformac.com<br/>Open Source: https://github.com/banozz0/pilot<br/>Commit: Add Pilot to Window Management (#6027)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318]]></content:encoded>
-    </item>
-    <item>
-      <title>BTC Migration Kit</title>
-      <link>https://btcmigrationkit.com</link>
-      <guid isPermaLink="false">8e983ab097956b08ebb84b53323f8964f10051fb:BTC Migration Kit</guid>
-      <pubDate>Sat, 19 Dec 2026 05:30:56 GMT</pubDate>
-      <category>セキュリティツール</category>
-      <description>Category: セキュリティツール
-App: BTC Migration Kit
-Description: 公開鍵がすでにチェーン上に現れているビットコインの出力（BIP 362）を見つけ、今使っている署名デバイスで移すための未署名 PSBT を作るオープンソースツール。
-Website: https://btcmigrationkit.com
-Open Source: https://github.com/btcmigrationkit/btc-migration-kit
-Commit: Add BTC Migration Kit to Security Tools in all four READMEs (#6031)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e983ab097956b08ebb84b53323f8964f10051fb</description>
-      <content:encoded><![CDATA[Category: セキュリティツール<br/>App: BTC Migration Kit<br/>Description: 公開鍵がすでにチェーン上に現れているビットコインの出力（BIP 362）を見つけ、今使っている署名デバイスで移すための未署名 PSBT を作るオープンソースツール。<br/>Website: https://btcmigrationkit.com<br/>Open Source: https://github.com/btcmigrationkit/btc-migration-kit<br/>Commit: Add BTC Migration Kit to Security Tools in all four READMEs (#6031)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e983ab097956b08ebb84b53323f8964f10051fb]]></content:encoded>
     </item>
   </channel>
 </rss>
