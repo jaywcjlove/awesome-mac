@@ -1259,6 +1259,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Fader](https://github.com/pantafive/fader) - Menu bar volume mixer with per-app volume, one-click output switching, and Bluetooth headphone control. [![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - Offline file toolbox to compress videos to a target size, convert HEIC photos, and merge, split or sign PDFs. [![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - Per-app volume controller with multi-device output and 10-band EQ. [![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
+* [FlacDeck](https://engineeredbyankit.in/app/flacdeck/) - FLAC and hi-res music player with bit-perfect playback, folder browsing, synced lyrics and an equalizer. [![][OSS]](https://github.com/engineeredbyankit/flacdeck) ![][FREE] ![][NAT]
 * [FreeTube](https://freetubeapp.io/) - Open source desktop YouTube client built with privacy in mind. [![][OSS]](https://github.com/FreeTubeApp/FreeTube) ![][FREE]
 * [Gifski](https://github.com/sindresorhus/gifski-app) - Convert videos to high-quality GIFs. ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/no/app/gifski/id1351639930?platform=mac)
 * [Gophony](https://chengaoshen.github.io/gophony/) - Open-source YouTube Music client for macOS, Windows and Linux with synced lyrics, desktop lyrics and a 10-band equalizer. [![][OSS]](https://github.com/ChengAoShen/gophony) ![][FREE]
