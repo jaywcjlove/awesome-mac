@@ -934,6 +934,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Kap](https://getkap.co/) - Open-source screen-recorder built with web technology. [![][OSS]](https://github.com/wulkano/kap) ![][FREE]
 * [KeyCastr](https://github.com/keycastr/keycastr) - KeyCastr, an open-source keystroke visualizer. [![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
 * [Kyapchar](https://github.com/vishaltelangre/Kyapchar) - Simple screen and microphone audio recorder for Mac. [![][OSS]](https://github.com/vishaltelangre/Kyapchar) ![][FREE]
+* [Laochen Studio](https://studio.chenyuxia.com/) - 7.0 MB native macOS screen recorder and editor with auto-zoom, scrolling-safe local privacy blur, replaceable screen/camera/audio segments, and AI-shared editing. [![][OSS]](https://github.com/FlashingChen/laochen-studio) ![][FREE] ![][NAT]
 * [Licecap](https://www.cockos.com/licecap/) - Screen recorder that exports directly to GIF. [![][OSS]](https://github.com/justinfrankel/licecap) ![][FREE]
 * [Monosnap](https://monosnap.com/) - Make screenshots. Draw on it. Shoot video and share your files. It's fast, easy and free. ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id540348655?platform=mac)
 * [Native Screen](https://nativescreen.app/) - Open-source screen recorder and editor with a multi-track timeline, auto-zoom, and on-device captions. [![][OSS]](https://github.com/maitrungduc1410/NativeScreen) ![][FREE]
