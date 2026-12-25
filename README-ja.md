@@ -1540,6 +1540,7 @@ Awesome Mac
 
 ## 教育
 
+* [Alopo](https://tryalopo.com/) - 英語を声に出して話す練習ができるアプリ。AI が電話のように返事をし、すべて Mac 上で動作し、アカウントも不要。Apple シリコンと macOS 15 が必要。 ![][FREE]
 * [Bento](https://takeitapart.app/) - ソフトウェアの仕組みを学べる。質問するとコードが実際に動くレッスンになり、GitHub リポジトリを貼るとアプリ全体を一枚の図とやさしい言葉で示す。 [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - ノッチに常駐する学習アシスタント。画面の内容を声で説明しながら、その上に書き込んで示す。 [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - ⌥A で PDF や画像を含む画面上の任意の単語を調べ、検索可能なローカル単語帳に保存。 ![][FREE]
