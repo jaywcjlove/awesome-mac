@@ -465,6 +465,7 @@ Awesome Mac
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - DerivedData, 캐시, 아카이브, 오래된 시뮬레이터와 런타임 등 Xcode가 남기는 데이터를 정리해 디스크 공간을 확보하는 오픈소스 도구입니다. [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - 컴파일 및 최적화 도구.
 * [CodeMenu](https://extiri.com/codemenu.html) - 고급 스니펫 관리자.
+* [Codemon](https://codemon.io/) - Codex, Claude Code, Antigravity 세션을 모니터링하고 읽지 않은 응답과 사용량을 알려주는 오픈 소스 메뉴 막대 앱입니다. [![][OSS]](https://github.com/Lingfei-Li/Codemon) ![][FREE] ![][NAT]
 * [CoilPad](https://coilpad.com) - 네이티브 Python 스크래치패드. ![][FREE]
 * [Conduktor](https://www.conduktor.io) - Kafka 데스크톱 클라이언트. ![][FREE]
 * [Swifka](https://github.com/Ender-Wang/Swifka) - 토픽, 메시지, 컨슈머 상태를 안전하게 확인할 수 있는 읽기 전용 Kafka 모니터. [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
