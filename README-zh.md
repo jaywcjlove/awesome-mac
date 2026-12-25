@@ -829,6 +829,7 @@ Awesome Mac
 * [Holler](https://fermium.ltd.uk/apps/holler/) - 为 AI agent 提供醒目响亮的通知：提示音、语音播报和屏幕大字，通过本地 MCP 服务器或 HTTP API 调用。 [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - 开源的 CLI 和 MCP 服务器，让 AI Agent 在后台操作任意 Mac 应用，每个动作约 178 毫秒，不抢焦点，也不移动你的鼠标指针。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
 * [Installory](https://installory.app/) - 只读检查 AI 编程工具安装和更改了什么，并审计 MCP 与智能体权限，给出安全的清理判定。 [![][OSS]](https://github.com/william-ricchiuti/Installory) ![][FREE] [![][APP]](https://apps.apple.com/us/app/installory/id6772879429?mt=12) ![][NAT]
+* [Isolario](https://glplabs.eu/en/isolario/) - 菜单栏应用，将 Claude Code、Codex、Grok Build (ex Cursor) 和 Antigravity 的对话以及 ChatGPT、Claude、Gemini 网页版导出的聊天收集到一个加密的本地归档中，输入一个词即可搜索全部内容。 ![Native App][Native Icon]
 * [Jan](https://jan.ai/) - 开源的 ChatGPT 替代方案，可完全离线在你的电脑上运行。 [![][OSS] ![][FREE]](https://github.com/menloresearch/jan)
 * [JoeBro](https://joebro.pages.dev) - 面向编码智能体（Claude Code、Codex、OpenCode）的原生 SwiftUI 工作区，文件在旁边打开，支持通过 MCP 共享记忆、夜间任务，以及本地或 API 模型。 [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
 * [JTWingman](https://github.com/JingtianWu/jtwingman) - 通过语音操作 Mac 应用、实时绘图讲解并在后台执行任务的 AI 助手。 [![][OSS]](https://github.com/JingtianWu/jtwingman) ![][FREE]

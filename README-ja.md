@@ -1070,6 +1070,7 @@ Awesome Mac
 * [Holler](https://fermium.ltd.uk/apps/holler/) - チャイム、読み上げ、画面いっぱいの大きな文字で知らせる AI エージェント向けの通知アプリで、ローカルの MCP サーバーまたは HTTP API から使える。 [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - AIエージェントがあらゆるMacアプリをバックグラウンドで操作できるオープンソースのCLI兼MCPサーバー。1アクション約178ミリ秒で、フォーカスを奪わず、ポインタも動かさない。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
 * [Installory](https://installory.app/) - AIコーディングツールがインストール・変更した内容を読み取り専用で点検し、MCPとエージェント権限を監査して、安全に削除できるか判定するツール。 [![][OSS]](https://github.com/william-ricchiuti/Installory) ![][FREE] [![][APP]](https://apps.apple.com/us/app/installory/id6772879429?mt=12) ![][NAT]
+* [Isolario](https://glplabs.eu/en/isolario/) - Claude Code、Codex、Grok Build (ex Cursor)、Antigravityとの会話と、ChatGPT・Claude・Geminiのウェブ版のエクスポートを、暗号化されたローカルアーカイブにまとめ、単語ひとつで検索できるメニューバーアプリ。 ![Native App][Native Icon]
 * [o8](https://o8.run) - コーディングエージェントの成果をレビューし、合格するまで差し戻し、合格後にマージするオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/o8-run/o8)
 * [Rakazo](https://rakazo.com) - 各エージェントに専用のコンピューター、メモリ、スケジュールタスクを備えたセルフホスト型のオープンソースAIエージェントアプリ。 [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
 * [Rapid-MLX](https://rapidmlx.com/) - Appleシリコン向けのオープンソースLLMサーバー兼Macアプリで、OpenAIとAnthropic互換のAPIを提供。 [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
