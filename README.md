@@ -2332,6 +2332,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MacFanPro](https://github.com/macfanpro/macfanpro) - Fan control for Apple Silicon Macs with a menu bar app, temperature-based profiles and a CLI. [![][OSS]](https://github.com/macfanpro/macfanpro) ![][FREE] ![][NAT]
 * [macUSB](https://github.com/Kruszoneq/macUSB) - A bootable macOS / OS X installer creator for Apple Silicon Macs. [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [MagicQuit](https://magicquit.com/) - Automatically quit inactive apps to reduce clutter and free resources. [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
+* [MakkuroScope](https://makkuroscope.app/) - System monitor for Apple Silicon Macs that shows USB-C link speeds and negotiated charging power. [![][OSS]](https://github.com/KohakuKirisame/MakkuroScope) ![][FREE] ![][NAT]
 * [Matcha](https://github.com/jakeantelis/Matcha) - Keep your Mac awake with a visual timer, a floating badge, and detection of AI coding agents. [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
 * [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - Three-finger trackpad gestures for middle-click and middle-drag on macOS. [![][OSS]](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) ![][FREE]
 * [Monny](https://monny.moduix.dev) - Open-source menu bar system monitor with process lookup and a battery charge limit. [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
