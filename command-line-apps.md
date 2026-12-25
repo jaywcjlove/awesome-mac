@@ -197,6 +197,7 @@ A curated list of useful command line apps
 * [Mole](https://github.com/tw93/Mole) - Clean, uninstall, analyze, optimize, and monitor your Mac from the terminal. [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [ndm](https://720kb.github.io/ndm/) - Manage [npm](http://npmjs.org/) straight from the couch. [![][OSS]](https://github.com/720kb/ndm) ![][FREE]
 * [nfd2nfc](https://github.com/elgar328/nfd2nfc) - Watches folders and converts NFD filenames to NFC in the background, with a TUI and CLI. [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
+* [nginr](https://github.com/svviitzerland/nginr) - Web server, reverse proxy, load balancer and AI gateway with automatic HTTPS, a short config file and an importer for nginx configs. [![][OSS]](https://github.com/svviitzerland/nginr) ![][FREE]
 * [nushell](https://github.com/nushell/nushell) - nushell is a modern, GitHub-era shell written in Rust. [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE]
 * [nvm](https://github.com/nvm-sh/nvm) - POSIX-compliant bash script to manage multiple active node.js versions. [![][OSS]](https://github.com/nvm-sh/nvm) ![][FREE]
 * [OpenBoot](https://github.com/openbootdotdev/openboot) - Mac dev environment manager that captures and restores Homebrew packages, casks, dotfiles, shell config, git settings, and macOS preferences. [![][OSS]](https://github.com/openbootdotdev/openboot) ![][FREE]

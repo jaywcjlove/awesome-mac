@@ -199,6 +199,7 @@ Awesome Command Line Apps
 * [Mole](https://github.com/tw93/Mole) - ターミナルから Mac をクリーンアップ・アンインストール・分析・最適化・監視するツール。 [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [ndm](https://720kb.github.io/ndm/) - ソファから直接[npm](http://npmjs.org/)を管理。 [![][OSS]](https://github.com/720kb/ndm) ![][FREE]
 * [nfd2nfc](https://github.com/elgar328/nfd2nfc) - 指定したフォルダを監視し、NFDファイル名（分離した濁点など）をバックグラウンドでNFCに変換するツール（TUI・CLI対応）。 [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
+* [nginr](https://github.com/svviitzerland/nginr) - 自動 HTTPS、短い設定ファイル、nginx 設定のインポートに対応した Web サーバー、リバースプロキシ、ロードバランサー兼 AI ゲートウェイ。 [![][OSS]](https://github.com/svviitzerland/nginr) ![][FREE]
 * [nushell](https://github.com/nushell/nushell) - Rustで書かれたモダンなGitHub時代のシェル。 [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE]
 * [nvm](https://github.com/nvm-sh/nvm) - 複数のアクティブなnode.jsバージョンを管理するPOSIX準拠のbashスクリプト。 [![][OSS]](https://github.com/nvm-sh/nvm) ![][FREE]
 * [OpenBoot](https://github.com/openbootdotdev/openboot) - Homebrewパッケージ、Cask、dotfiles、シェル設定、git設定、macOS環境設定をキャプチャ・復元するMac開発環境マネージャー。 [![][OSS]](https://github.com/openbootdotdev/openboot) ![][FREE]
