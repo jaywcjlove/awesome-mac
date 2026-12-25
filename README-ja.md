@@ -267,6 +267,7 @@ Awesome Mac
 * [JustMD](https://justmd.nuta.life/) - ローカルファイルを直接編集し、編集中の行以外の構文記号を隠すオープンソースのMarkdownエディタ。 [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
 * [MacDown](https://macdown.uranusjr.com/) - ライブプレビューおよびHTML/PDF出力に対応した、macOS向けのオープンソースMarkdownエディタ。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](http://marked2app.com/) - すべてのライターのための洗練された強力なツールセットを備えたMarkdownプレビュー。
+* [MarkRead](https://markread.cn/ja/) - ドキュメントを1〜4列のページとして並べて読める無料のMarkdownリーダー。Stack・Scrollモード、縦書き、PDF・Word・ePubなどへの書き出しに対応し、オプションのProで紙のテーマとMacとiPhone間の続きから読む機能を追加。 [![][APP]](https://apps.apple.com/jp/app/markread-markdown-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6803164224?platform=mac) ![][NAT]
 * [MarkText](https://github.com/marktext/marktext) - macOS、Windows、Linuxで動作する次世代Markdownエディタ。 [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - macOS向けのMarkdownビューア兼エディタ、AI支援編集機能付き。 ![][FREE]
 * [Marp](https://marp.app) - クロスプラットフォーム対応のMarkdownプレゼンテーション作成ツール。 [![][OSS]](https://github.com/marp-team/marp) ![][FREE]
