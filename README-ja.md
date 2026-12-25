@@ -1253,6 +1253,7 @@ Awesome Mac
 * [Fader](https://github.com/pantafive/fader) - アプリ別音量、ワンクリックの出力切り替え、Bluetoothヘッドホン操作に対応するメニューバー音量ミキサー。 [![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 動画を指定サイズに圧縮、HEIC 写真の変換、PDF の結合・分割・署名ができるオフラインのファイルツール。[![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - マルチデバイス出力と10バンドEQに対応したアプリ別音量コントロール。 [![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
+* [FlacDeck](https://engineeredbyankit.in/app/flacdeck/) - ビットパーフェクト再生、フォルダ表示、同期歌詞、イコライザーに対応したFLAC・ハイレゾ音楽プレーヤー。 [![][OSS]](https://github.com/engineeredbyankit/flacdeck) ![][FREE] ![][NAT]
 * [FreeTube](https://freetubeapp.io/) - プライバシーを重視して構築されたオープンソースのデスクトップYouTubeクライアント。 [![][OSS]](https://github.com/FreeTubeApp/FreeTube) ![][FREE]
 * [Gifski](https://github.com/sindresorhus/gifski-app) - 動画を高品質なGIFに変換。 ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/no/app/gifski/id1351639930?platform=mac)
 * [Gophony](https://chengaoshen.github.io/gophony/) - 同期歌詞、デスクトップ歌詞、10バンドイコライザーに対応した、macOS・Windows・Linux向けのオープンソースYouTube Musicクライアント。 [![][OSS]](https://github.com/ChengAoShen/gophony) ![][FREE]
