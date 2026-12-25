@@ -1425,6 +1425,7 @@ Awesome Mac
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - 拼音と注音に対応し、簡体字・繁体字向け辞書を備えた中国語入力メソッド。 [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
 * [Touch Emoji](https://github.com/lessmess-dev/touch-emoji) - MacBook Pro Touch Bar用の絵文字ピッカー。 [![][OSS]](https://github.com/lessmess-dev/touch-emoji)
 * [Type2Phone](https://www.houdah.com/type2Phone/) - MacをiPhone、iPad、Apple TVのキーボードとして使用。
+* [TypePilot](https://github.com/Adonis0123/typepilot) - Rust製の軽量なアプリ別入力ソース自動切り替えツール（macOS・Windows対応）。ブラウザ拡張なしでChromeのアドレスバーとWebページを別設定可能。 [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [betterglobekey](https://github.com/Serpentiel/betterglobekey) - macOSのGlobeキーをもっと便利に！ [![][OSS]](https://github.com/Serpentiel/betterglobekey) ![][FREE]
 * [InputSourcePro](https://inputsource.pro/) - アプリやWebサイトごとに入力ソースを自動切り替えするツール。 [![][OSS]](https://github.com/runjuu/InputSourcePro) ![][FREE]
 

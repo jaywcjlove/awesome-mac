@@ -1187,6 +1187,7 @@ Awesome Mac
 * [Retyper](https://geragaraza.com/apps/retyper/) - ghbdtn을 привет으로 바꿔 주는 키보드 레이아웃 교정 도구. 영어, 러시아어, 우크라이나어 지원. [![][OSS]](https://github.com/geragarazagh/retyper) ![][FREE] ![][NAT]
 * [Rocket](https://matthewpalmer.net/rocket/) - Slack 스타일의 단축키를 사용하여 이모지를 더 빠르게 입력. ![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - iPhone을 Mac이나 Windows PC의 무선 키보드, 트랙패드, 음성 입력으로 사용하는 도구. 로컬 Wi-Fi로 연결. [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
+* [TypePilot](https://github.com/Adonis0123/typepilot) - Rust로 작성된 가벼운 앱별 입력 소스 자동 전환 도구(macOS·Windows 지원). 확장 프로그램 없이 Chrome 주소창과 웹페이지를 따로 설정할 수 있습니다. [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - 병음과 주음 입력을 지원하며 간체자·번체자 전용 사전을 제공하는 중국어 입력기. [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
 * [InputSourcePro](https://inputsource.pro/) - 앱이나 웹사이트별로 입력 소스를 자동 전환하는 도구. [![][OSS]](https://github.com/runjuu/InputSourcePro) ![][FREE]
 
