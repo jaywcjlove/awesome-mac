@@ -1434,6 +1434,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Ferramentas de Segurança
 
+* [Aegisrook](https://aegisrook.com/) - Firewall e monitor de segurança que mostra quais apps acessam a internet, iniciam com o login ou usam a câmera e o microfone.
 * [AI Access Auditor](https://dirmedmr-alt.github.io/ai-access-auditor/) - Veja e revogue o acesso que agentes de programação com IA, como Claude Code, Codex e Cursor, têm no seu Mac. [![][OSS]](https://github.com/dirmedmr-alt/ai-access-auditor) ![][FREE]
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - Scanner de segurança contra malware, adware e ameaças da web. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1068435535?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - Eu: "Por favor, me avise sempre que algo for instalado de forma persistente." BlockBlock: "Pode deixar" [![][OSS]](https://github.com/objective-see/BlockBlock)

@@ -1300,6 +1300,7 @@ Awesome Mac
 ## 보안 도구
 
 * [Deadbolt](https://github.com/alichtman/deadbolt) - 오픈 소스 파일 암호화 도구. [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [Aegisrook](https://aegisrook.com/) - 어떤 앱이 인터넷에 연결하고, 로그인 시 실행되며, 카메라와 마이크를 사용하는지 보여주는 방화벽 및 보안 모니터링 도구.
 * [AI Access Auditor](https://dirmedmr-alt.github.io/ai-access-auditor/) - Claude Code, Codex, Cursor 같은 AI 코딩 에이전트가 Mac에서 접근할 수 있는 권한을 확인하고 철회하는 도구. [![][OSS]](https://github.com/dirmedmr-alt/ai-access-auditor) ![][FREE]
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/) - 악성코드, 애드웨어, 웹 위협을 검사하는 보안 도구. ![][FREE]
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 영구적인 설치가 발생할 때 경고. [![][OSS]](https://github.com/objective-see/BlockBlock)
