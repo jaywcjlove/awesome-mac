@@ -2141,6 +2141,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PlayCover](https://github.com/PlayCover/PlayCover) - Execute apps e jogos do iOS em Macs com Apple Silicon com suporte a mouse, teclado e controle. [![][OSS] ![][FREE]](https://github.com/PlayCover/PlayCover)
 * [Porting Kit](https://portingkit.com/) - Instale jogos do Windows® dentro do seu Mac. ![][FREE]
 * [PPSSPP](https://www.ppsspp.org) - Um excelente emulador de PSP para qualquer sistema operacional que você possa imaginar! [![][OSS] ![][FREE]](https://github.com/hrydgard/ppsspp)
+* [Puckpad](https://github.com/liborvyleta/Puckpad) - Air hockey no trackpad: seu dedo é o rebatedor, contra o computador ou um amigo no mesmo trackpad. [![][OSS] ![][FREE]](https://github.com/liborvyleta/Puckpad)
 * [RPCS3](https://rpcs3.net) - O Emulador de PlayStation 3 de Código Aberto [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
 * [Ryubing](https://github.com/Ryubing) - Um fork do emulador de Switch descontinuado, o Ryujinx. [![][OSS] ![][FREE]](https://github.com/Ryubing)
 * [Soju](https://didimlabs.com) - Instala os clientes oficiais do Windows para Battle.net, Steam, Epic, GOG, EA app, Rockstar e Ubisoft Connect em Macs com Apple Silicon, através do Wine e do GPTK da Apple, com uma biblioteca nativa de todos os seus jogos. [![][OSS] ![][FREE]](https://github.com/BCD1210/soju)

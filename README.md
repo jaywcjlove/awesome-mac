@@ -2383,6 +2383,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Polymerium](https://polymerium.dearain.dev) - Minecraft Java Edition launcher for Apple Silicon Macs with isolated instances, modpack management, and built-in support for Modrinth and CurseForge. [![][OSS]](https://github.com/d3ara1n/Polymerium) ![][FREE]
 * [Porting Kit](https://portingkit.com/) - Install Windows® Games inside your Mac. ![][FREE]
 * [PPSSPP](https://www.ppsspp.org) - A awesome PSP emulator for any OS you can dream of! [![][OSS] ![][FREE]](https://github.com/hrydgard/ppsspp)
+* [Puckpad](https://github.com/liborvyleta/Puckpad) - Air hockey on the trackpad: your finger is the mallet, against the computer or a friend sharing the same trackpad. [![][OSS] ![][FREE]](https://github.com/liborvyleta/Puckpad)
 * [RPCS3](https://rpcs3.net) - The Open-source PlayStation 3 Emulator [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
 * [Ryubing](https://github.com/Ryubing) - A fork of the discontinued Switch emulator, Ryujinx. [![][OSS] ![][FREE]](https://github.com/Ryubing)
 * [Soju](https://didimlabs.com) - Installs the official Windows Battle.net, Steam, Epic, GOG, EA app, Rockstar and Ubisoft Connect clients on Apple Silicon through Wine and Apple's GPTK, with a native library of all your games. [![][OSS] ![][FREE]](https://github.com/BCD1210/soju)
