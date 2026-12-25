@@ -1159,6 +1159,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Caprine](https://github.com/sindresorhus/caprine) - Third-party privacy-focused Facebook Messenger app. ![][OSS] ![][FREE]
 * [DingTalk](https://www.dingtalk.com/en) - Team communication and collaboration platform. ![][FREE]
 * [Discord](https://discordapp.com/) - Voice, text, and community chat platform.
+* [DooTask](https://www.dootask.com/) - Open-source self-hosted team workspace with tasks, encrypted chat, docs, mind maps, and permission-isolated AI employees. [![][OSS]](https://github.com/kuaifan/dootask) ![][FREE]
 * [Element](https://element.io/) - Create, share communicate. Chat and call securely. [![][OSS] ![][FREE]](https://github.com/vector-im)
 * [Ferdium](https://ferdium.org/) - Messaging workspace that combines multiple web apps in one place. [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
 * [FinchGram](https://www.finchgram.com/) - Unofficial open-source Telegram client built on TDLib, with a screenshot tool, WebDAV downloads and opt-in MCP access for AI assistants. [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
