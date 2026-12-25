@@ -1947,6 +1947,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - Archive utility with RAR support, batch extraction, and password-protected archives. [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
 * [PDF Archiver](https://github.com/JulianKahnert/PDF-Archiver) - Nice tool for tagging and archiving tasks. [![][OSS]](https://github.com/JulianKahnert/PDF-Archiver) [![][APP]](https://apps.apple.com/app/pdf-archiver/id1433801905?platform=mac)
 * [Rapidmg](https://rapidmg.branchseer.com/) 1-Click extracting apps from DMG images to the "Applications" folder. [![][APP]](https://apps.apple.com/app/rapidmg/id6451349778?platform=mac)
+* [RenamerX](https://renamerx.com/) - Local-first AI file renamer that uses reusable templates to propose reviewable names from file content, with a limited free plan.
 * [Shuffle](https://shuffleapp.co) - Fast, GPU-rendered file manager and Finder alternative built in Rust. [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
 * [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) - Open-source tool that repacks folders and archives into smaller 7z files, choosing the method for each file type and verifying every file before keeping the result. [![][OSS]](https://github.com/Camponotus-vagus/Squeeze7z) ![][FREE] ![][NAT]
 * [The Unarchiver](https://theunarchiver.com/) - Unarchive many different kinds of archive files. ![][FREE] [![][APP]](https://apps.apple.com/us/app/the-unarchiver/id425424353?platform=mac)

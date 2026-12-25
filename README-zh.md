@@ -2214,6 +2214,7 @@ Awesome Mac
 * [Quicklook-Plugins](https://github.com/sindresorhus/quick-look-plugins) - Finder 快速预览文件插件。
 * [QSpace](https://qspace.awehunt.com) - 一款简洁高效的多视图文件管理器。 [![][APP]](https://apps.apple.com/cn/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - 一款简洁实用的 Finder 右键菜单增强工具 [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
+* [RenamerX](https://renamerx.com/) - 本地优先的 AI 文件重命名工具，使用可复用模板根据文件内容生成可审阅的名称，并提供限额免费方案。
 * [SaneClick](https://saneclick.com) - 为 Finder 右键菜单增加文件处理、转换和开发者操作。 [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [Shuffle](https://shuffleapp.co) - 使用 Rust 构建的 GPU 渲染高速文件管理器，Finder 的替代品。 [![][OSS]](https://github.com/WizenPainter/shuffle) ![][FREE]
 * [Strata Files](https://stratafiles.app) - 开源文件管理器和 Finder 替代品，支持即时搜索、实时文件夹大小、磁盘占用图和双栏视图。 [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
