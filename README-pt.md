@@ -408,6 +408,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [texifier](https://www.texifier.com/) - Ótimo editor de LaTeX para Mac, com atualização automática do PDF e autocompletar de comandos LaTeX.
 * [UPDF](https://updf.com/) - Editor de PDF gratuito para ler, anotar e editar PDFs. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
 * [Zotero](https://www.zotero.org/) - Ferramenta gratuita para coletar, organizar, anotar, citar e compartilhar pesquisas. [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
+* [OniScholar](https://onischolar.com/desktop) - Gestão de referências, reinventada para agentes de IA, com diagramação integrada. O Codex ou o Claude Code encontra, lê e cita os seus artigos, e o rascunho vira um PDF pronto. ![][FREE]
 * [Collate](https://collate.one/get-started) - Ferramenta gratuita para coletar, resumir e consultar PDFs com IA. Tudo offline e gratuito. [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac) ![][FREE]
 * [PDFsail](https://pdfsail.com/) - Ferramenta completa para PDF, para editar, converter, mesclar, comprimir e fazer OCR.
 * [TableTool](https://tabletool.io/) - Navegador de CSV simples e sem esforço!

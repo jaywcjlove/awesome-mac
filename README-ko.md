@@ -392,6 +392,7 @@ Awesome Mac
 * [texifier](https://www.texifier.com/) - 자동 업데이트를 지원하는 LaTeX 편집기.
 * [UPDF](https://updf.com/) - PDF 읽기 및 편집을 위한 무료 편집기. ![][FREE] [![][APP]](https://apps.apple.com/app/id1619925971?platform=mac)
 * [Zotero](https://www.zotero.org/) - 연구 자료 수집 및 관리 도구. [![][OSS]](https://github.com/zotero/zotero/) ![][FREE]
+* [OniScholar](https://onischolar.com/desktop) - AI 에이전트를 위한 참고문헌 관리, 조판까지 하나의 앱에서. Codex나 Claude Code가 논문을 찾아 읽고 인용하며, 원고는 바로 완성된 PDF가 됩니다. ![][FREE]
 * [Collate](https://collate.one/get-started) - AI를 사용하여 PDF를 요약하고 쿼리하는 무료 도구. ![][FREE] [![][APP]](https://apps.apple.com/us/app/collateai/id6447429913?platform=mac)
 * [PDFsail](https://pdfsail.com/) - 편집, 변환, 병합, 압축, OCR을 지원하는 올인원 PDF 도구.
 * [TableTool](https://tabletool.io/) - 간편한 CSV 브라우저.
