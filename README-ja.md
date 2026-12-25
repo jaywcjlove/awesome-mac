@@ -987,6 +987,7 @@ Awesome Mac
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 切り抜き、リサイズ、注釈、PNG・JPG・WebP・HEIC変換に対応した画像ビューアー兼エディター。 ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - 画像を一括で変換・圧縮・リサイズ・リネームし、Web 向けの JPEG・PNG・WebP・AVIF に書き出すツール。レスポンシブ幅とプリセットに対応し、アップロードは一切なし。 [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [Preset Brewery](https://www.presetbrewery.com) - LightroomプリセットをAdobe Camera Rawに変換するツール。
+* [Qingluan](https://qingluan.app/) - 画像、動画、プロンプト、制作履歴、フォント、デザインファイルをローカル優先で一元管理できるAIクリエイティブアセットマネージャー。ブラウザ収集機能とローカルMCPサーバーに対応。
 * [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - 選択的なぼかし解除、一括書き出し、EXIF/GPS情報の自動削除に対応したオープンソースのオフライン顔・ナンバープレートぼかしアプリ。 [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 * [qView](https://interversehq.com/qview/) - ミニマリズムと使いやすさを念頭に設計された画像ビューアー。 [![][OSS] ![][FREE]](https://github.com/jurplel/qView)
 * [Refbin](https://github.com/unreadcode/refbin) - 画像・動画・フォントなどの参考素材をその場で整理し、OCR と色で検索できるオープンソースのライブラリ。 [![][OSS]](https://github.com/unreadcode/refbin) ![][FREE] ![][NAT]
