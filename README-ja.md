@@ -1943,6 +1943,7 @@ Awesome Mac
 * [DevKnife](https://devknife.app) - ネットワークスキャンからJSON整形まで、日々の開発タスクをこなすネイティブMacアプリ。
 * [DevToysMac](https://github.com/ObuchiYuki/DevToysMac) - 開発者の日常業務を支援するオフラインツールボックス。 ![][OSS] ![][FREE]
 * [DevUtils.app](https://devutils.com/) - 日常的なデータの整形、変換、デバッグをまとめて行える開発者ツールボックス。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
+* [Deskfluff](https://demirbase.github.io/deskfluff/ja/) - Claude、ChatGPT、Gemini が作業している間は一緒にキーを打ち、終わったら知らせてくれるドット絵のデスクトップペット（フリーミアム）。 ![][FREE] ![][NAT]
 * [Deskmark](https://apps.apple.com/app/Deskmark/6755948110?platform=mac) - デスクトップにウォーターマークを追加、動画録画に最適。 [![][APP]](https://apps.apple.com/app/Deskmark/6755948110?platform=mac)
 * [DIYPets](https://github.com/smresponsibilities/diypets) - クロスプラットフォームなRust製デスクトップマスコットエンジン。複数ペットの群れとスプライトスタジオを備え、コーディングエージェントが反応、吹き出し、おもちゃを起動できるMCPサーバーを内蔵。 [![][OSS]](https://github.com/smresponsibilities/diypets) ![][FREE] ![][NAT]
 * [Driftwall](https://driftwall.kamaldhital.com) - 任意の動画ファイルを、デスクトップアイコンの背後でループ再生するライブ壁紙に。すべてのディスプレイに対応。 [![][OSS]](https://github.com/dhitalkamal/driftwall) ![][FREE]
