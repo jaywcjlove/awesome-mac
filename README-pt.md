@@ -1166,6 +1166,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Kodi](https://kodi.tv/) - Central de mídia de código aberto para vídeos, músicas, imagens e muito mais. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [Listenjar](https://listenjar.com/) - Aplicativo de podcasts que também reproduz vídeos do YouTube, com capítulos, transcrições e temporizador de sono. [![][OSS]](https://github.com/listenjar/app) ![][FREE]
 * [LMMS](https://lmms.io) - Estação de trabalho de áudio digital de código aberto para produção musical. [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
+* [Longset](https://github.com/jettsba/Longset) - Mini player para mixes do YouTube, com lista de faixas a partir dos timestamps, visual de vinil e reprodução contínua. [![][OSS]](https://github.com/jettsba/Longset) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - Ferramenta multiplataforma para cortar vídeo e áudio de forma rápida e sem perda, usando ffmpeg. [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
 * [Luce Player](https://luce.d0d0d9.org/) - Player de vídeo de código aberto que reproduz Dolby Vision e HDR em MKV pelo pipeline HDR do próprio sistema, com cores iguais às do QuickTime. [![][OSS]](https://github.com/beyond009/luce-player) ![][FREE] ![][NAT]
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - Player de letras sincronizadas com efeitos de brilho palavra por palavra. [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
