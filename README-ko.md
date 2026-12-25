@@ -1704,6 +1704,7 @@ Awesome Mac
 * [iCMD](https://icmd.app) - 전역 퍼지 메뉴 검색과 Vim 스타일 탐색을 제공하는 도구.
 * [InputBridge](https://fourques.github.io/InputBridge/) - Mac의 키보드와 마우스로 Linux X11을 제어하고 Finder와 Nautilus 간에 파일을 끌어다 놓을 수 있는 도구. [![][OSS]](https://github.com/Fourques/InputBridge) ![][FREE]
 * [Journey Navigation](https://gowithjourney.com) - 날씨와 교통 정보를 함께 보여주는 경로 계획 도구. [![][APP]](https://apps.apple.com/us/app/journey-navigation/id1662059644?platform=mac)
+* [Jemre](https://github.com/tuna-kara/jemre) - 앱 실행, 창 이동, 버튼 클릭, 텍스트 편집을 음성으로 하는 음성 제어 앱. 모든 처리가 Mac에서 이루어지며 영어와 튀르키예어를 지원합니다. ![][FREE] ![][NAT]
 * [JUMP](https://alvaldes.github.io/jump/) - 클릭할 수 있는 모든 요소에 라벨을 붙여 어떤 앱에서든 키보드로 클릭, 스크롤, 검색할 수 있게 해 주는 오픈 소스 도구. [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - macOS에서 키를 재배치하고 키보드 동작을 사용자 지정하는 도구. [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Maestro](http://www.keyboardmaestro.com) - 트리거와 매크로로 반복 작업을 자동화하는 도구.

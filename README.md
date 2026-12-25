@@ -2079,6 +2079,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Hypermouse](https://github.com/Dazfasta/hypermouse) - Remap every button on any mouse per app, with macros, turbo, tap/hold and a live view of which button you press. [![][OSS]](https://github.com/Dazfasta/hypermouse) ![][FREE] ![][NAT]
 * [iCMD](https://icmd.app) - Global fuzzy menu search with Vim-style navigation.
 * [InputBridge](https://fourques.github.io/InputBridge/) - Share a Mac’s keyboard and mouse with a Linux X11 desktop and drag files between Finder and Nautilus. [![][OSS]](https://github.com/Fourques/InputBridge) ![][FREE]
+* [Jemre](https://github.com/tuna-kara/jemre) - Voice control app that opens apps, moves windows, clicks buttons and edits text, running entirely on your Mac, in English and Turkish. ![][FREE] ![][NAT]
 * [JUMP](https://alvaldes.github.io/jump/) - Open-source tool that labels every clickable element so you can click, scroll and search any app from the keyboard. [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - Remap keys and customize keyboard behavior on macOS. [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Cowboy](https://github.com/zenangst/KeyboardCowboy) - The missing keyboard shortcut utility for macOS. [![][OSS] ![][FREE]](https://github.com/zenangst/KeyboardCowboy)

@@ -2057,6 +2057,7 @@ Awesome Mac
 * [iCMD](https://icmd.app) - グローバルなあいまいメニュー検索とVim風ナビゲーションを提供するツール。
 * [InputBridge](https://fourques.github.io/InputBridge/) - Mac のキーボードとマウスで Linux X11 を操作し、Finder と Nautilus の間でファイルをドラッグ＆ドロップできるツール。 [![][OSS]](https://github.com/Fourques/InputBridge) ![][FREE]
 * [Journey Navigation](https://gowithjourney.com) - 天気や交通情報付きでルートを計画できるナビゲーションツール。 [![][APP]](https://apps.apple.com/us/app/journey-navigation/id1662059644?platform=mac)
+* [Jemre](https://github.com/tuna-kara/jemre) - アプリの起動、ウィンドウの移動、ボタンのクリック、テキスト編集を声で操作できる音声コントロールアプリ。処理はすべて Mac 内で完結（英語・トルコ語対応）。 ![][FREE] ![][NAT]
 * [JUMP](https://alvaldes.github.io/jump/) - クリックできる要素すべてにラベルを付け、どのアプリでもキーボードでクリック、スクロール、検索ができるオープンソースツール。 [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - macOSのキーを再割り当てし、キーボードの動作をカスタマイズできるツール。 [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Cowboy](https://github.com/zenangst/KeyboardCowboy) - macOSに欠けていたキーボードショートカットユーティリティ。 [![][OSS] ![][FREE]](https://github.com/zenangst/KeyboardCowboy)

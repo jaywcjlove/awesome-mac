@@ -1873,6 +1873,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Hungrymark](https://zhengying.github.io/hungrymark) - Salve arquivos, pastas e links nos favoritos para acesso rápido pela barra de menus.
 * [Hyperkey](https://hyperkey.app/) - Transforme o Caps Lock ou outra tecla modificadora em uma tecla Hyper. ![][FREE]
 * [iCMD](https://icmd.app) - Pesquisa global difusa no menu com navegação estilo Vim.
+* [Jemre](https://github.com/tuna-kara/jemre) - App de controle por voz que abre apps, move janelas, clica em botões e edita texto, funcionando inteiramente no seu Mac, em inglês e turco. ![][FREE] ![][NAT]
 * [JUMP](https://alvaldes.github.io/jump/) - Ferramenta de código aberto que rotula cada elemento clicável para você clicar, rolar e pesquisar em qualquer app pelo teclado. [![][OSS]](https://github.com/alvaldes/jump) ![][FREE] ![][NAT]
 * [Karabiner-Elements](https://karabiner-elements.pqrs.org/) - Remapeie teclas e personalize o comportamento do teclado no macOS. [![][OSS]](https://github.com/pqrs-org/Karabiner-Elements) ![][FREE]
 * [Keyboard Cowboy](https://github.com/zenangst/KeyboardCowboy) - O utilitário de atalhos de teclado que faltava no macOS. [![][OSS] ![][FREE]](https://github.com/zenangst/KeyboardCowboy)
