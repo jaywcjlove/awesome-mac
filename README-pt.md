@@ -774,6 +774,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Draw.io](https://github.com/jgraph/drawio-desktop) Drawio é um aplicativo de desktop para criar diagramas e quadros brancos [![][OSS]](https://github.com/jgraph/drawio-desktop)
 * [Figma](https://www.figma.com/) - A ferramenta colaborativa de design de interfaces, para gráficos vetoriais e prototipagem de UI. ![][FREE]
 * [FontForge](https://fontforge.github.io/) - Editor de fontes gratuito e de código aberto. [![][OSS]](https://github.com/fontforge) ![][FREE]
+* [GetFacade](https://getfacade.ai) - Experimente novos revestimentos, pinturas ou telhados numa foto da sua casa antes de reformar. [![][APP]](https://apps.apple.com/app/id6760267306?platform=mac)
 * [GIMP](https://www.gimp.org) - O GNU Image Manipulation Program. [![][OSS]](https://www.gimp.org/source/#gimp-source-code)
 * [inklet](https://tenonedesign.com/inklet.php) - Transforme o trackpad do seu Mac em uma prancheta de desenho.
 * [Inkscape](https://inkscape.org/en/) - Editor profissional de gráficos vetoriais. [![][OSS]](https://launchpad.net/inkscape)
