@@ -1340,6 +1340,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [VLC](https://www.videolan.org/index.html) - Open-source multimedia player for most audio, video, and streaming formats. [![][OSS] ![][FREE]](https://github.com/videolan/vlc)
 * [VOX Player](https://vox.rocks/mac-music-player) - High-definition audio player for Mac and iPhone. Music just sounds better! ![][FREE]
 * [VidCrop](https://apps.apple.com/app/VidCrop/6752624705?platform=mac) - A simple video cropping tool that supports multiple formats and precise trimming.
+* [Vupilo](https://vupilo.willsuo.com/) - Native SwiftUI 4K MKV, HDR & Dolby Vision video player with Emby, Jellyfin, Plex, SMB/WebDAV NAS, cloud drives, automatic poster wall, and dual subtitles. [![][APP]](https://apps.apple.com/app/id6799973101?platform=mac) ![][FREE] ![][NAT]
 * [XLD](https://tmkk.undo.jp/xld/index_e.html) - Tool to decode, convert and play various 'lossless' audio files. [![][OSS] ![][FREE]](https://code.google.com/archive/p/xld/source)
 * [Recordia](https://sindresorhus.com/recordia) - Record audio directly from the menu bar or with a global keyboard shortcut. [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
 * [Omniplayer](https://okaapps.com/product/1470926410#) - Best media player on Mac, support almost all format. [![][APP]](https://apps.apple.com/app/id1470926410?platform=mac)

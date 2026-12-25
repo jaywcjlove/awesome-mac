@@ -1141,6 +1141,7 @@ Awesome Mac
 * [Utter](https://github.com/h3x-levi/Utter) - whisper.cpp 및 Metal 기반의 100% 온디바이스 음성 받아쓰기 및 회의 전사 도구. [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]
 * [Vauta](https://vauta.vercel.app/) - 모든 통화를 기기에서 전사하고 화자를 구분하며, Apple Intelligence나 내 로컬 모델 서버로 출처가 달린 회의록을 작성하는 오픈 소스 회의 노트 앱. [![][OSS]](https://github.com/MaquinaTech/Vauta) ![][FREE]
 * [VoiceStudio](https://saadmsft.github.io/VoiceStudio/) - Swift 및 CoreAudio로 제작된 실시간 방송급 마이크 음성 프로세서로, 자연스러운 저음 깊이, 6밴드 EQ, 디에서 및 컴프레서를 제공하며 Discord, Zoom, Teams, OBS와 호환됩니다. [![][OSS]](https://github.com/saadmsft/VoiceStudio) ![][FREE]
+* [Vupilo](https://vupilo.willsuo.com/) - Emby·Jellyfin·Plex, SMB/WebDAV NAS, 클라우드 드라이브, 자동 포스터 월, 이중 자막을 지원하는 네이티브 SwiftUI 4K MKV·HDR·Dolby Vision 비디오 플레이어. [![][APP]](https://apps.apple.com/app/id6799973101?platform=mac) ![][FREE] ![][NAT]
 * [yovoice](https://yovoice.leemysw.com) - 텍스트 음성 변환, 음성 복제, 감정 조절, 노래 생성, MIDI 편곡을 모두 로컬에서 실행하는 음성 제작 도구. [![][OSS]](https://github.com/leemysw/yovoice) ![][FREE]
 * [Musicer](https://apps.apple.com/cn/app/musicer/6745227444?platform=mac) - 다양한 포맷과 AI 제어를 지원하는 복고풍 로컬 음악 플레이어.
 
