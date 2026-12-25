@@ -1043,6 +1043,7 @@ Awesome Mac
 * [Earshot](https://github.com/Bouliw/earshot) - 菜单栏应用，在设备上实时转写你选择的任意应用的音频，并在 Microsoft Teams 中显示说话人姓名。 [![][OSS]](https://github.com/Bouliw/earshot) ![][FREE]
 * [EnviousWispr](https://enviouswispr.com/) - 本地 AI 语音转文本工具，可将语音快速整理成可直接粘贴的文本。 ![][FREE]
 * [Carol](https://github.com/AnaghSharma/Carol) - 为 macOS 提供最小化和美丽的歌词应用程序。[![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
+* [CleanCut for Mac](https://builtuseful.com/) - 在本机为你已有的电影文件消除脏话，并保留原始音轨，任何一处静音都可以恢复。
 * [Cog](http://cogx.org/) - 一个免费的开源音频播放器。[![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/cog-kode54/id1630499622?platform=mac)
 * [CutVoke](https://github.com/frankShan001/CutVoke) - 开源、本地优先的视频剪辑软件，内置 MCP 服务器，AI 智能体和你编辑同一条多轨时间线。[![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - 免费、跨平台视频编辑、颜色分级、视频效果和音频编辑软件。
