@@ -1659,6 +1659,7 @@ Awesome Mac
 * [Terento](https://terento.app) - Garmin 시계와 Edge 자전거 컴퓨터에 무료 지도를 설치합니다. [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Time Machine 백업이 끝나면 백업 디스크를 추출하고, 예약된 백업 시간이 되면 다시 마운트하는 메뉴 바 앱. [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - 프로필, 사용자 지정 픽셀 너비, 3-in-1 밝기 제어(디스플레이/OLED/키보드), 6가지 내장 미니 앱, 유휴 애니메이션, 창 스냅을 지원하는 SwiftUI/AppKit 기반 네이티브 Touch Bar 커스터마이징 도구. [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
+* [USBview HS](https://github.com/poise52/USBview-HS) - 포트, 허브, 기기의 트리를 연결 속도 및 디스크립터와 함께 보여 주고, 케이블을 뽑지 않고 기기를 다시 연결하는 USB 검사 도구. [![][OSS]](https://github.com/poise52/USBview-HS) ![][FREE]
 
 ### 할 일 목록 (To-Do Lists)
 

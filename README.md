@@ -2354,6 +2354,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TMOP](https://tekikaito.github.io/tmop/) - Task manager and system monitor with CPU, memory, disk and network graphs and process management; also runs on Windows and Linux. [![][OSS]](https://github.com/tekikaito/tmop) ![][FREE]
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - Native SwiftUI/AppKit Touch Bar customization studio with profiles, custom pixel widths, 3-in-1 brightness (Display/OLED/Keyboard), 6 built-in mini-apps, idle animations, and window snapping. [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
 * [Tuxera NTFS](https://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Full read-write compatibility with NTFS-formatted drives on a Mac.
+* [USBview HS](https://github.com/poise52/USBview-HS) - USB inspector that shows the tree of ports, hubs and devices with link speeds and descriptors, and reconnects a device without unplugging it. [![][OSS]](https://github.com/poise52/USBview-HS) ![][FREE]
 * [WattMate](https://wattmateapp.com) - See which apps and AI coding agents are draining your MacBook battery, right from the menu bar, in real watts and the minutes you get back by quitting one. [![][APP]](https://apps.apple.com/app/id6803641012)
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - Stop iTunes from opening when you connect your iPhone.
 
