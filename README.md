@@ -2363,6 +2363,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tuxera NTFS](https://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Full read-write compatibility with NTFS-formatted drives on a Mac.
 * [WattMate](https://wattmateapp.com) - See which apps and AI coding agents are draining your MacBook battery, right from the menu bar, in real watts and the minutes you get back by quitting one. [![][APP]](https://apps.apple.com/app/id6803641012)
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - Stop iTunes from opening when you connect your iPhone.
+* [Restless](https://www.reliably.software/restless/) - Keeps the Mac awake for a set time, also with the lid closed on battery, and dims the screens while you are away. ![][FREE] ![][NAT]
 
 ## Gaming Software
 

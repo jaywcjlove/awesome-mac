@@ -2334,6 +2334,7 @@ Awesome Mac
 * [Tuxera NTFS](http://www.tuxera.com/products/tuxera-ntfs-for-mac/) - MacでNTFSフォーマットのドライブとの完全な読み書き互換性。
 * [WattMate](https://wattmateapp.com) - どのアプリやAIコーディングエージェントがMacBookのバッテリーを消耗しているかを、メニューバーから実際のワット数と、アプリを終了すると取り戻せる分数で確認できます。 [![][APP]](https://apps.apple.com/app/id6803641012)
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - iPhoneを接続した際にiTunesが起動するのを防止。
+* [Restless](https://www.reliably.software/restless/) - バッテリー駆動でふたを閉じた状態でも、指定した時間だけ Mac のスリープを防ぎ、離席中は画面を暗くします。 ![][FREE] ![][NAT]
 
 ## ゲームソフトウェア
 
