@@ -983,6 +983,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - Gateway MCP de banco de dados para desktop, de código aberto, que agrega vários bancos em um único ponto de acesso, com imposição de somente leitura e auditoria para agentes de IA. [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - Workspace de IA para desktop criado com o DeepSeek Harness para criar e reutilizar ferramentas WebMCP para tarefas em sites. [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
 * [Desktop Control](https://github.com/yaroshevych/desktopctl) - CLI acelerada por GPU para agentes de IA controlarem qualquer app do macOS por meio de tela, mouse e teclado.
+* [Empryo](https://empryo.com) - Agente de programação que mapeia o repositório, edita o código por símbolo e executa as verificações do projeto, com um agente líder que conduz várias tarefas em paralelo. ![][FREE]
 * [Enconvo](https://www.enconvo.com/) - Agente de IA que entende sua tela e conclui tarefas em vários apps.
 * [Fazm](https://fazm.ai) - Agente de IA de código aberto controlado por voz para apps, arquivos e fluxos de trabalho. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
 * [Flock](https://github.com/Divagation/flock) - Multiplexador de terminal para executar várias sessões do Claude Code e de shell em um único workspace. [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
