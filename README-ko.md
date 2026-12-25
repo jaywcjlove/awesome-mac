@@ -904,6 +904,7 @@ Awesome Mac
 * [JoeBro](https://joebro.pages.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode)를 위한 네이티브 SwiftUI 작업 공간. 파일을 옆에 열어 둔 채 MCP 공유 메모리, 야간 작업, 로컬 또는 API 모델을 지원합니다. [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
 * [JTWingman](https://github.com/JingtianWu/jtwingman) - 음성으로 Mac 앱을 제어하고 실시간으로 그림을 그려 설명하며 백그라운드 작업을 수행하는 AI 에이전트입니다. [![][OSS]](https://github.com/JingtianWu/jtwingman) ![][FREE]
 * [Kaeso](https://kaeso.app/mac) - 셀프 호스팅한 Kaeso AI 게이트웨이 사이를 전환하고 사용량과 요청 로그를 확인할 수 있는 네이티브 콘솔. [![][OSS]](https://github.com/logicplanes/kaeso/tree/dev/apps/desktop) ![][FREE] ![][NAT]
+* [Kalino](https://heykalino.com/) - OpenAI Skydive의 오픈 소스 대안으로, 말을 마치기 전부터 Mac을 조작하고 작업 중에도 사용자의 지시를 계속 듣습니다. [![][OSS]](https://github.com/anycua/kalino)
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - 네이티브 Metal 커널과 Neural Engine으로 동작하는 Apple 실리콘용 오픈 소스 LLM 추론 엔진으로, OpenAI 및 Anthropic 호환 API와 명령 하나로 시작하는 로컬 코딩 에이전트를 제공합니다. [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
 * [kwant](https://kwant.si) - 하나의 Rust 바이너리로 동작하는 셀프 호스팅 AI 봇 팀. 스페이스, 로컬 모델, 핸드오프, 승인을 지원합니다. [![][OSS]](https://github.com/alexsergivan/kwant) ![][FREE]
 * [Linggen](https://linggen.dev) - 음악, 돈, 건강, 놀이를 돌보는 로컬 우선 개인 AI 어시스턴트로, 이 모두에 걸쳐 하나의 기억을 공유하며 선택한 모델로 Mac에서 실행됩니다. [![][OSS]](https://github.com/linggen/linggen)
