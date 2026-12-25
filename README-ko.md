@@ -1507,6 +1507,7 @@ Awesome Mac
 * [FreeDisplay](https://github.com/hakanotal/FreeDisplay) - 메뉴 막대에서 외부 디스플레이의 밝기, HiDPI 모드, 해상도, 배치를 제어하는 도구. [![][OSS]](https://github.com/hakanotal/FreeDisplay) ![][FREE]
 * [MonitorControl](https://github.com/MonitorControl/MonitorControl/) - 외부 디스플레이의 밝기와 음량을 직접 제어하는 도구. [![][OSS]](https://github.com/MonitorControl/MonitorControl/) ![][FREE]
 * [Monny](https://monny.moduix.dev) - 프로세스 검색과 배터리 충전 한도 설정을 지원하는 오픈 소스 메뉴 막대 시스템 모니터. [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
+* [Moonglade](https://moonglade.josemi.me) - 실행 중, 입력 대기 중, 차단된 코딩 에이전트 세션을 MacBook 노치 주변에 표시하고 해당 터미널로 돌아가게 해 주는 앱. [![][OSS]](https://github.com/ixjosemi/Moonglade) ![][FREE] ![][NAT]
 * [Music Router](https://github.com/drumandbytes/music-router) - Music.app이 자동으로 실행되는 것을 막고 미디어 키를 실제로 사용 중인 앱으로 전달합니다. [![][OSS]](https://github.com/drumandbytes/music-router) ![][FREE]
 * [muxbar](https://github.com/1989v/muxbar) - 메뉴 바에서 tmux 세션을 나열·연결·종료하고 실시간 미리보기를 제공하는 도구로, 뚜껑을 닫은 채로 작업하는 모드도 지원합니다. [![][OSS]](https://github.com/1989v/muxbar) ![][FREE]
 * [mysa](https://github.com/alishansnsn/mysa) - 빠른 호흡 휴식을 위한 macOS 메뉴 바 앱으로, 프로스트 화면 오버레이와 손글씨 명언을 제공합니다. [![][OSS]](https://github.com/alishansnsn/mysa) ![][FREE]
