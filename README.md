@@ -1828,6 +1828,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - ⚙️ All-in-One menu bar app, hide 💻MacBook Pro's notch, dark mode, AirPods, Shortcuts[![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
 * [Pandan](https://sindresorhus.com/pandan) - Time awareness in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id1569600264?platform=mac)
 * [PanelBar](https://github.com/Retromadee/PanelBar) - Menu bar control panel for macOS 13 to 15 with controls you can move, resize, add and remove, plus your own Shortcuts and apps. [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
+* [Peek](https://peek.yuntianyou.cc) - Native menu bar app for live system and port monitoring, visual disk and AI agent storage analysis, and app uninstallation with leftover cleanup. [![][OSS]](https://github.com/athlan20/peek) ![][FREE] ![][NAT]
 * [Peninsula](https://github.com/Celve/Peninsula) - Dynamic Peninsula for macOS, focusing on window switching, notifications, and file storage. [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
 * [PowerMeister](https://naden.co) - Conserve energy and improve Battery-Life on your MacBook.
 * [Profisor](https://github.com/yefga/Profisor) - Switch Xcode provisioning profiles for the current project from the menu bar. [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
