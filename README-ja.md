@@ -1127,6 +1127,7 @@ Awesome Mac
 * [Openpals](https://github.com/borjasolerme/Openpals) - ボットごとに記憶・スキル・自動化・連携アプリを持ち、手持ちの Claude Code や Codex のプランで動く、連絡先がすべて AI ボットのセルフホスト型オープンソースチャットアプリ。 [![][OSS]](https://github.com/borjasolerme/Openpals) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - AIアシスタントをAppleアプリへ接続するMCPサーバー。
 * [Orchbee](https://orchbee.com) - Claude Code、Codex、Antigravity CLI など 33 のコーディングエージェントをそれぞれ専用のターミナルで並べて実行し、ウィンドウを閉じても動かし続けるオープンソースアプリ。 [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
+* [Ottante](https://glplabs.eu/en/ottante/) - Claude Code、Codex、Grok Build (ex Cursor)などのAIコーディングエージェントの作業を各セッションの終了時に確認するメニューバーアプリ。各プロジェクトを元になったテンプレートと比較し、新しい変更だけを知らせる。 ![Native App][Native Icon]
 * [Oya Factory (Keel)](https://oyafactory.com) - コーディングエージェントを個別の Git ブランチで実行し、変更とテスト結果を確認できるデスクトップのソフトウェアファクトリー。 [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - コンパイル済みの PDF に直接注釈を付け、Claude Code、Codex、Cursor などのコーディングエージェントを分離された Git ワークツリーで実行し、組版済みの前後差分でレビューしてマージできるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
 * [PinShell](https://pinshell.looplooptech.com/) - AI エージェントが MCP や CLI 経由でコンテンツを表示し、質問し、ページイベントを受け取れるオープンソースの常時最前面 HTML ウィンドウ。 [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
