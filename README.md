@@ -1823,6 +1823,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Notchly](https://notchly.xyz) - Lightweight Dynamic Island for macOS with AI coding agent notifications. [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - Turns the MacBook notch into live activities and a command center for music, files, clipboard, calendar, notes and tools. [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - Open-source menu bar app for monitoring remote NVIDIA GPU servers over SSH. [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
+* [OfficeSquats](https://officesquats.app) - Reminds you to take a squat break and counts reps with your Mac’s camera. The video stays on your Mac. [![][APP]](https://apps.apple.com/app/id6808981079?platform=mac)
 * [One Thing](https://sindresorhus.com/one-thing) - Put a single task or goal in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id1604176982?platform=mac)
 * [One Switch](https://fireball.studio/oneswitch) - Mac menu bar app that adds various switches to the Mac's menu bar.
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - ⚙️ All-in-One menu bar app, hide 💻MacBook Pro's notch, dark mode, AirPods, Shortcuts[![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]

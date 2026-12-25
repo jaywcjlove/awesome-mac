@@ -1510,6 +1510,7 @@ Awesome Mac
 * [Music Router](https://github.com/drumandbytes/music-router) - Music.app이 자동으로 실행되는 것을 막고 미디어 키를 실제로 사용 중인 앱으로 전달합니다. [![][OSS]](https://github.com/drumandbytes/music-router) ![][FREE]
 * [muxbar](https://github.com/1989v/muxbar) - 메뉴 바에서 tmux 세션을 나열·연결·종료하고 실시간 미리보기를 제공하는 도구로, 뚜껑을 닫은 채로 작업하는 모드도 지원합니다. [![][OSS]](https://github.com/1989v/muxbar) ![][FREE]
 * [mysa](https://github.com/alishansnsn/mysa) - 빠른 호흡 휴식을 위한 macOS 메뉴 바 앱으로, 프로스트 화면 오버레이와 손글씨 명언을 제공합니다. [![][OSS]](https://github.com/alishansnsn/mysa) ![][FREE]
+* [OfficeSquats](https://officesquats.app) - 정해 둔 시간에 스쿼트할 때를 알려 주고 Mac 카메라로 횟수를 셉니다. 영상은 Mac 밖으로 전송되지 않습니다. [![][APP]](https://apps.apple.com/app/id6808981079?platform=mac)
 * [Pulse](https://github.com/emgeorrk/pulse) - CPU, 메모리, 온도, 팬, 네트워크, 디스크, 전력, 배터리 상태를 실시간으로 보여주는 메뉴 막대 시스템 모니터. [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
 * [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) - CPU 부하에 따라 내 반려동물이 달리는 속도가 달라지고 GPU, 메모리, 스왑 사용량도 확인할 수 있는 가벼운 메뉴 막대 모니터. [![][OSS]](https://github.com/aliaksandryasiukatsis/purrcore) ![][FREE] ![][NAT]
 * [Thaw](https://github.com/stonerl/Thaw) - 메뉴 바 항목을 숨기고 표시하는 강력한 메뉴 바 관리 도구. [![][OSS]](https://github.com/stonerl/Thaw)
