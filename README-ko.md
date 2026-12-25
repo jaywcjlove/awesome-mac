@@ -1365,6 +1365,7 @@ Awesome Mac
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - 입력하면서 바로 필터링하고 키 하나로 붙여넣는 키보드 중심 클립보드 기록 팝업. [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
 * [Clipsa](https://clipsa.dev) - 기록을 기기에 암호화해 저장하고 검색과 키보드 퀵 피커를 지원하는 클립보드 관리자. [![][OSS]](https://github.com/mordamax/clipsa) ![][FREE]
 * [Clipstack](https://chiranjeebhub.github.io/clipstack-site/) - 검색, 유형별 필터, 고정, 선택적 iCloud 동기화를 지원하는 네이티브 클립보드 기록 앱. [![][OSS]](https://github.com/chiranjeebhub/ClipStack) ![][FREE] ![][NAT]
+* [ClipStash Pro](https://kikuai.dev/apps/clipstash/) - Mac에 저장된 클립보드 기록을 검색하고 선택한 항목을 마크다운이나 일반 텍스트로 내보낼 수 있습니다. [![][OSS]](https://github.com/kiku-jw/ClipStash) ![][FREE] [![][APP]](https://apps.apple.com/app/id6756281955)
 * [ClipTools](https://macmost.com/cliptools) - 복사, 붙여넣기, 텍스트 정리를 빠르게 처리하는 클립보드 유틸리티 모음. ![][FREE] [![][APP]](https://apps.apple.com/us/app/cliptools/id1619348240?platform=mac)
 * [Clipy](https://clipy-app.com/) - macOS용 클립보드 확장 프로그램. [![][OSS]](https://github.com/Clipy/Clipy) ![][FREE]
 * [Clipy (Cross-Platform)](https://github.com/JunWeiUp/Clipy) - macOS, Windows, Android 간 암호화된 LAN 동기화, 파일 전송, Android 알림 미러링, 스크린샷 및 OCR을 지원하는 로컬 우선 클립보드 관리자. [![][OSS]](https://github.com/JunWeiUp/Clipy) ![][FREE] ![][NAT]
