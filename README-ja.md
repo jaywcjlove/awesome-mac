@@ -2274,6 +2274,7 @@ Awesome Mac
 * [AirStats](https://airstats.app) - CPU、GPU、メモリ、ネットワーク、ディスク、バッテリー、温度を表示し、デスクトップウィジェットにも対応した軽量なメニューバー用システムモニター。 [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
 * [Background Music](https://github.com/kyleneideck/BackgroundMusic) - アプリの音量を制御し、システムオーディオを録音。 [![][OSS]](https://github.com/kyleneideck/BackgroundMusic)
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - リアルタイムのワット数、アプリごとの電力消費、充電履歴、消耗分析でバッテリーを消耗している原因を100%ローカルで表示。 [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
+* [Battery+](https://dakshgulecha.github.io/batteryplus/) - Mac 標準のバッテリーアイコンを置き換え、充電速度、電力を多く使うアプリ、バッテリーの状態をメニューに表示し、10〜100% の好きな残量で充電を止められるアプリ。 [![][OSS]](https://github.com/dakshgulecha/batteryplus) ![][FREE] ![][NAT]
 * [BlueNap](https://app.needai.top/app/bluenap) - Macのスリープ時にBluetoothとWi-Fiを自動でオフにし、復帰時に復元するツール。SSIDごとの固定IP自動バインドにも対応。 [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Macのバッテリー情報と統計。
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - AI対応の画面アクティビティタイムライン。 [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]

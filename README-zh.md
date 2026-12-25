@@ -2059,6 +2059,7 @@ Awesome Mac
 * [AirStats](https://airstats.app) - 轻量级菜单栏系统监视器，可查看 CPU、GPU、内存、网络、磁盘、电池和温度，并提供桌面小组件。 [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
 * [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic) - 自动暂停音乐、设置各个应用程序的音量并录制系统音频。![][OSS] ![][FREE]
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - 显示是什么在消耗电池：实时瓦数、各应用能耗、充电历史与耗电分析，100% 本地运行。 [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
+* [Battery+](https://dakshgulecha.github.io/batteryplus/) - 替代 Mac 自带的电池图标，点开菜单即可查看充电速度、耗电的应用和电池健康，还能让充电停在 10% 到 100% 的任意电量。 [![][OSS]](https://github.com/dakshgulecha/batteryplus) ![][FREE] ![][NAT]
 * [Better Wacom](https://github.com/myyccccc/Better-Wacom) - 为 Wacom Intuos Pro M（2025，PTK-670）设置按 App 切换的快捷键、长按动作和多模式波轮，与官方驱动一起运行。 [![][OSS]](https://github.com/myyccccc/Better-Wacom) ![][FREE] ![][NAT]
 * [BetterMouse](https://better-mouse.com) - 为第三方鼠标提供滚动、加速度、按键和手势自定义。
 * [BlueNap](https://app.needai.top/app/bluenap) - Mac 蓝牙与 Wi-Fi 休眠管理工具（蓝憩），合盖睡眠自动断连外设并在唤醒时恢复，支持按 Wi-Fi 自动绑定静态 IP。 [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]

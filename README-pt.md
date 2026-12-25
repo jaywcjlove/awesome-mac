@@ -2070,6 +2070,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [AirStats](https://airstats.app) - Monitor leve do sistema na barra de menus para CPU, GPU, memória, rede, disco, bateria e temperatura, com widget na área de trabalho. [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
 * [Background Music](https://github.com/kyleneideck/BackgroundMusic) - Controle o volume dos apps e grave o áudio do sistema. [![][OSS]](https://github.com/kyleneideck/BackgroundMusic)
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - Mostra o que está consumindo a bateria: watts em tempo real, energia por app, histórico de carga e análises de consumo. 100% local. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
+* [Battery+](https://dakshgulecha.github.io/batteryplus/) - Substitui o ícone de bateria do Mac por um menu que mostra a velocidade de carga, o que está gastando a bateria e a saúde dela, e permite parar a carga em qualquer nível de 10% a 100%. [![][OSS]](https://github.com/dakshgulecha/batteryplus) ![][FREE] ![][NAT]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Informações e estatísticas da bateria do Mac.
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - Linha do tempo de atividades na tela com suporte a IA. [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - Trave o Dock do macOS em uma única tela em uma configuração com vários monitores. [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
