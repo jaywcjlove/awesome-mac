@@ -1474,6 +1474,7 @@ Awesome Mac
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - 音声、動画、YouTube、会議をローカルで文字起こしし、任意のアプリへ音声入力もできるオープンソースツール。 [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Whispering](https://epicenter.md/whispering/) - AI変換とキーボードショートカットを備えたマルチプロバイダー音声テキスト変換。 [![][OSS]](https://github.com/EpicenterHQ/epicenter/tree/main/apps/whispering) ![][FREE]
 * [Willow Voice](https://willowvoice.com/) - 自動編集、スタイルマッチング、ノイズ最適化を備えたAIディクテーション。
+* [Zept](https://www.reliably.software/zept/) - Mac 本体または選んだサービスで、録音、動画、リンク、スクリーンショットを話者名とタイムスタンプ付きのテキストに変換します。
 
 ## ブラウザ
 
