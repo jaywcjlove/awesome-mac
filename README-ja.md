@@ -1084,6 +1084,7 @@ Awesome Mac
 * [SpecWithCode](https://specwithcode.com) - Claude Code、Codex、GitHub Copilot のスレッドを並べて実行できるオープンソース（MIT）のデスクトップアプリ。プロジェクトコーディネーターを備え、タスクごとに専用の git worktree を使います。 [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
 * [SpotAsk](https://github.com/shiquda/SpotAsk) - すばやい質問のためのネイティブ macOS メニューバー AI アシスタント。まず質問を記録し、自分で設定した AI サービスで回答を得るか、他の AI・アプリ・ターミナルコマンドに送れます。 [![][OSS] ![][FREE]](https://github.com/shiquda/SpotAsk)
 * [SummonOS](https://sumonos.rohi-lab.org/) - コーディングエージェントに MCP 経由で Mac のライブ情報を渡し、対応する設定の変更前にスナップショットを保存して元に戻せるようにする、メニューバーアプリと CLI。 [![][OSS]](https://github.com/RohiRIK/SummonOS) ![][FREE] ![][NAT]
+* [Superaligned](https://superaligned.to) - Claude Code、Codex、Cursor などの AI ツールで 1 つのメモリを共有できるオープンソースのコマンドラインツール。データは Mac に保存されます。 [![][OSS]](https://github.com/superaligned-to/superaligned) ![][FREE]
 * [Supervisor](https://www.parthjadhav.com/products/supervisor) - 複数の Claude Code セッションをキャンバス上に並べ、セッションごとにプロジェクトフォルダを指定できるアプリ。 [![][OSS]](https://github.com/ParthJadhav/Supervisor) ![][FREE]
 * [SwarmHub](https://swarmhub.org) - Claude Code、Codex、Gemini CLI (beta)、OpenCode を、自分の Mac や SSH サーバー上で常駐チャットボットとして動かせるオープンソースのネイティブアプリ。 [![][OSS]](https://github.com/conrader/swarmhub) ![][FREE] ![][NAT]
 * [Tally](https://tally-site.vercel.app) - Claude Code、Codex、Cursor、Grok、OpenCode の利用上限、リセット時刻、消費ペース、コストを表示し、AI コーディングを Wrapped 風に振り返れるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/PratikRai0101/tally) ![][FREE] ![][NAT]
