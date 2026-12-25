@@ -1655,6 +1655,7 @@ Awesome Mac
 * [NTFSTool](https://ntfstool.com) - 커널 확장 없이 Mac에서 NTFS를 읽고 쓰는 무료 오픈소스 도구. [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](https://www.titanium-software.fr/en/onyx.html) - 정리, 점검, 숨은 설정 변경을 묶은 시스템 유지보수 도구. ![][FREE]
 * [PowerLock](https://github.com/pandengyao/PowerLock) - 전원 연결 중에는 자동 잠금 없이 덮개를 닫아도 계속 동작하고, 배터리로 바뀌면 일반 절전으로 돌아가는 도구. [![][OSS]](https://github.com/pandengyao/PowerLock) ![][FREE] ![][NAT]
+* [Restless](https://www.reliably.software/restless/) - 배터리로 작동할 때 덮개를 닫아도 정해 둔 시간 동안 Mac이 잠자기 모드로 전환되지 않게 하고, 자리를 비우면 화면을 어둡게 합니다. ![][FREE] ![][NAT]
 * [Sensei](https://sensei.app/) - 모니터링, 정리, 하드웨어 진단을 제공하는 성능 관리 도구.
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - 덮개를 닫아도 절전을 막고 자동 종료 타이머와 배터리 하한 보호를 제공하는 도구. [![][OSS]](https://github.com/Aboudjem/Sleepless)
