@@ -642,6 +642,7 @@ Awesome Mac
 * [ScrCtl](https://bloodkilory.github.io/ScrCtl/) - 开源的原生 Swift 菜单栏截图与录屏工具，支持多屏冻结截图、外置自动隐身标注栏与平滑画笔、滚动长图、桌面贴图、MP4/GIF 录屏及本地图片编辑。 [![][OSS]](https://github.com/bloodkilory/ScrCtl) ![][FREE] ![][NAT]
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - 开源菜单栏截图工具，支持滚动截屏、OCR、标注、贴图以及 MP4 或 GIF 录屏，应用内不含任何联网代码。 [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
 * [Shookshok](https://shookshok.link/en/) - 免费屏幕工具，区域截图与标注、截图置顶、屏幕画笔、实时放大和剪贴板历史，每项功能一个快捷键。 [![][OSS]](https://github.com/djqanrudgns12/screen-ink) ![][FREE]
+* [ShotLite](https://github.com/projectartlist/ShotLite) - 开源原生 Swift 菜单栏截图与录屏工具，支持 60 FPS MP4/GIF 录制、滚动长图、离线 OCR、敏感信息自动脱敏以及前后像素对比，应用内不含任何联网代码。 [![][OSS]](https://github.com/projectartlist/ShotLite) ![][FREE] ![][NAT]
 * [Shottr](https://shottr.cc/) - 具备滚动截屏、OCR 和标注等功能的屏幕捕捉应用，支持多语OCR。
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 风格的截图工具，支持 ⌘C 直接复制到剪贴板、截图后自动任务、重新截取上次区域和滚动截屏。 [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - Skitch 风格的截图标注工具，支持锥形箭头、模糊和马赛克，完全离线运行。 [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
