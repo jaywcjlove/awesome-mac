@@ -355,6 +355,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 最小限のMarkdown風構文で小説を書くためのオープンソースプレーンテキストエディタ。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - ライターのための定番ワードプロセッサ。
 * [THORN](https://thorn.so) - パーソナルライティングとWebサイト構築に必要なすべてを。
+* [Type Left](https://bloodkilory.github.io/type-left/en/) - カーソルのないオープンソースの macOS 向けタイプライター風小説執筆アプリ。丸まる紙面、移動するデスクランプ、13 種のヘッド素材、揺れるチャーム、プレーンテキスト保存に対応。 [![][OSS]](https://github.com/bloodkilory/type-left) ![][FREE]
 
 ### 電子書籍
 
