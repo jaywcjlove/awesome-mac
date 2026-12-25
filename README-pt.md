@@ -1398,6 +1398,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Tradução em tempo real na tela de qualquer áudio do sistema (YouTube, podcasts, reuniões) usando OpenAI ou Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - Mecanismo de busca linguístico que ajuda você a escrever melhor em inglês.
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Traduza no Safari e em qualquer app no macOS entre 103 idiomas.
+* [Mochi Reader](https://mochireader.com) - Navegador que traduz as páginas enquanto você rola, inclusive o texto dentro das imagens. [![][APP]](https://apps.apple.com/app/id6828931688?platform=mac) ![][NAT]
 * [MoePeek](https://github.com/cosZone/MoePeek) - Ferramenta de tradução com seleção de texto, OCR, área de transferência e entrada manual. [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - Tradução rápida com IA e explicações.
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - App de tradução e extensão para navegador baseados em modelos de IA. [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
