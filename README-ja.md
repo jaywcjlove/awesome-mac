@@ -1565,6 +1565,7 @@ Awesome Mac
 
 ## セキュリティツール
 
+* [Aegisrook](https://aegisrook.com/) - どのアプリがインターネットに接続し、ログイン時に起動し、カメラやマイクを使用しているかを表示するファイアウォール兼セキュリティ監視ツール。
 * [AI Access Auditor](https://dirmedmr-alt.github.io/ai-access-auditor/) - Claude Code、Codex、Cursor などの AI コーディングエージェントが Mac 上でアクセスできるものを確認し、取り消せるツール。 [![][OSS]](https://github.com/dirmedmr-alt/ai-access-auditor) ![][FREE]
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - マルウェア、アドウェア、Web脅威を検出するセキュリティツール。 ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1068435535?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 何かが永続的にインストールされるたびにアラートを出す。 [![][OSS]](https://github.com/objective-see/BlockBlock)

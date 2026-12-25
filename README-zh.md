@@ -1522,6 +1522,7 @@ Awesome Mac
 ## 安全工具
 
 * [Deadbolt](https://github.com/alichtman/deadbolt) - 开源文件加密工具。 [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [Aegisrook](https://aegisrook.com/) - 防火墙与安全监控工具，显示哪些应用在联网、开机启动或使用摄像头和麦克风。
 * [AI Access Auditor](https://dirmedmr-alt.github.io/ai-access-auditor/) - 查看并撤销 Claude Code、Codex、Cursor 等 AI 编程代理在 Mac 上的访问权限。 [![][OSS]](https://github.com/dirmedmr-alt/ai-access-auditor) ![][FREE]
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - 用于扫描恶意软件、广告软件和网页威胁的安全工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/apple-store/id1068435535?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 恶意软件会自行安装，以确保它在重新引导时自动重新执行。
