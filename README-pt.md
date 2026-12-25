@@ -1820,6 +1820,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Fantastical](https://flexibits.com/fantastical) - O aplicativo de calendário sem o qual você não vai conseguir viver.
 * [Focus](https://meaningful-things.com/focus) - Gerenciador de tempo bonito baseado na técnica Pomodoro. [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)
 * [Focused Work: Focus Timer](https://focusedwork.app) - Um Timer de Foco simples e flexível. [![][APP]](https://apps.apple.com/us/app/focused-work-focus-timer/id1523968394?uo=4&platform=mac)
+* [Kanban Pro](https://goodguyapps.com/) - Gerenciador de projetos em Markdown, local-first, em que cada tarefa é um arquivo Markdown, com CLI e servidor MCP integrados para agentes de programação com IA. ![][FREE]
 * [Lunatask](https://lunatask.app) - Um aplicativo tudo-em-um criptografado para lista de tarefas, hábitos, humor, diário e anotações. ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunatask-a-better-to-do-list/id1583719331?platform=mac)
 * [Lotti](https://matthiasn.github.io/lotti/) - Diário privado para tarefas, controle de tempo, diário e hábitos, com sincronização criptografada de ponta a ponta e agentes de IA opcionais. [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
 * [Microsoft To-Do](https://www.microsoft.com/en-us/microsoft-365/microsoft-to-do-list-app) - A sucessora do Wunderlist, da Microsoft. ![][FREE] [![][APP]](https://apps.apple.com/de/app/microsoft-to-do/id1274495053?platform=mac)
