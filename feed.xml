@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:35:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:17:16 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>tether</title>
+      <link>https://github.com/p1e2r/tether</link>
+      <guid isPermaLink="false">9de20fcedbb6f56dc4a9b0553f373910ebe46283:tether</guid>
+      <pubDate>Fri, 25 Dec 2026 07:17:16 GMT</pubDate>
+      <category>Remote Login Software</category>
+      <description>Category: Remote Login Software
+App: tether
+Description: Self-hosted remote desktop and RustDesk alternative with a web console, user accounts and single sign-on.
+Open Source: https://github.com/p1e2r/tether
+Commit: Add tether to Remote Login Software (#6178)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9de20fcedbb6f56dc4a9b0553f373910ebe46283</description>
+      <content:encoded><![CDATA[Category: Remote Login Software<br/>App: tether<br/>Description: Self-hosted remote desktop and RustDesk alternative with a web console, user accounts and single sign-on.<br/>Open Source: https://github.com/p1e2r/tether<br/>Commit: Add tether to Remote Login Software (#6178)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9de20fcedbb6f56dc4a9b0553f373910ebe46283]]></content:encoded>
+    </item>
     <item>
       <title>OwnNotes</title>
       <link>https://github.com/nks-hub/ownnotes</link>
@@ -722,20 +736,6 @@ Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-li
 Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94</description>
       <content:encoded><![CDATA[Category: Audio and Video Tools<br/>App: HyperFrames Studio<br/>Description: AI video editor that creates, edits and remakes videos from a prompt, your own footage or any video you want to remake, with animated captions and your own Claude Code or Codex, built on the open-source HyperFrames framework.<br/>Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac<br/>Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94]]></content:encoded>
-    </item>
-    <item>
-      <title>Moltskin Browser</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <guid isPermaLink="false">1d290c25da3b7be2e6b3f79bb038d4051313c0bb:Moltskin Browser</guid>
-      <pubDate>Fri, 18 Dec 2026 15:32:03 GMT</pubDate>
-      <category>Browsers</category>
-      <description>Category: Browsers
-App: Moltskin Browser
-Description: Chromium browser with separate local profiles for testing web apps across multiple signed-in accounts.
-Open Source: https://github.com/yushui2022/Moltskin-Browser
-Commit: Add Moltskin Browser to Browsers in four languages (#6018)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d290c25da3b7be2e6b3f79bb038d4051313c0bb</description>
-      <content:encoded><![CDATA[Category: Browsers<br/>App: Moltskin Browser<br/>Description: Chromium browser with separate local profiles for testing web apps across multiple signed-in accounts.<br/>Open Source: https://github.com/yushui2022/Moltskin-Browser<br/>Commit: Add Moltskin Browser to Browsers in four languages (#6018)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d290c25da3b7be2e6b3f79bb038d4051313c0bb]]></content:encoded>
     </item>
   </channel>
 </rss>
