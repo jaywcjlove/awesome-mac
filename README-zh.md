@@ -1293,6 +1293,7 @@ Awesome Mac
 ## 电子书
 
 * [Calibre](http://calibre-ebook.com/) - 看似UI粗糙，但具有强大的电子书管理和转换功能。[![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
+* [Book Conqueror](https://bookconqueror.com) - 帮助你读完整本书的原生 PDF 阅读器，支持将标注导出到 Markdown、Obsidian 和 Logseq，并提供阅读徽章和朗读功能。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6811663571?platform=mac) ![][NAT]
 * [BookShelves](https://getbookshelves.app/) - 集电子书阅读与书库管理于一体的应用，提供公共领域书籍与同步功能。 ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - 漫画库浏览器和阅读器，支持 CBZ、CBR、CB7、CBT 和 PDF 文件。 [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [Comic2Books](https://github.com/manueldidonna/comic2books) - 将漫画转换为电子书的工具。[![][OSS]](https://github.com/manueldidonna/comic2books) ![][FREE]
