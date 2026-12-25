@@ -2247,6 +2247,7 @@ Awesome Mac
 * [Polymerium](https://polymerium.dearain.dev) - 适用于 Apple Silicon Mac 的 Minecraft Java 版启动器，支持实例隔离和整合包管理，可直接浏览 Modrinth 和 CurseForge 上的资源。 [![][OSS]](https://github.com/d3ara1n/Polymerium) ![][FREE]
 * [Porting Kit](http://portingkit.com/) - 在Mac中安装Windows®游戏。 ![][FREE]
 * [PPSSPP](https://www.ppsspp.org) - 一个很棒的 PSP 模拟器，适用于您梦寐以求的任何操作系统！ [![][OSS] ![][FREE]](https://github.com/hrydgard/ppsspp)
+* [Puckpad](https://github.com/liborvyleta/Puckpad) - 在触控板上玩的桌上冰球：手指就是击球器，可与电脑对战，也可两人共用一块触控板对战。 [![][OSS] ![][FREE]](https://github.com/liborvyleta/Puckpad)
 * [RPCS3](https://rpcs3.net) - 开源 PlayStation 3 模拟器 [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
 * [Ryubing](https://github.com/Ryubing) - 继承原Ryujinx项目的衣钵开发的开源任天堂 Switch 模拟器  [![][OSS] ![][FREE]](https://github.com/Ryubing)
 * [Steam](https://store.steampowered.com/about/) - Steam 是畅玩游戏、讨论游戏、创造游戏的快乐所在。

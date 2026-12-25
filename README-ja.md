@@ -2354,6 +2354,7 @@ Awesome Mac
 * [Polymerium](https://polymerium.dearain.dev) - インスタンスごとに環境を分けて Mod パックを管理でき、Modrinth と CurseForge から直接 Mod を探せる Apple Silicon Mac 向けの Minecraft Java 版ランチャー。 [![][OSS]](https://github.com/d3ara1n/Polymerium) ![][FREE]
 * [Porting Kit](http://portingkit.com/) - Mac内でWindows®ゲームをインストール。 ![][FREE]
 * [PPSSPP](https://www.ppsspp.org) - 考えうるあらゆるOS向けの素晴らしいPSPエミュレーター！ [![][OSS] ![][FREE]](https://github.com/hrydgard/ppsspp)
+* [Puckpad](https://github.com/liborvyleta/Puckpad) - トラックパッドで遊ぶエアホッケー。指がマレットになり、コンピューターや、同じトラックパッドを使う友だちと対戦できます。 [![][OSS] ![][FREE]](https://github.com/liborvyleta/Puckpad)
 * [RPCS3](https://rpcs3.net) - オープンソースのPlayStation 3エミュレーター。 [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
 * [Ryubing](https://github.com/Ryubing) - 開発終了したSwitchエミュレーターRyujinxのフォーク。 [![][OSS] ![][FREE]](https://github.com/Ryubing)
 * [Soju](https://didimlabs.com) - Wine と Apple の GPTK を使い、Apple Silicon に公式の Windows 版 Battle.net、Steam、Epic、GOG、EA app、Rockstar、Ubisoft Connect をインストールし、ネイティブのゲームライブラリで管理します。 [![][OSS] ![][FREE]](https://github.com/BCD1210/soju)
