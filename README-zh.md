@@ -1129,6 +1129,7 @@ Awesome Mac
 * [Kaset](https://github.com/sozercan/kaset) - 支持资料库、歌词和播客的开源 YouTube Music 客户端。 [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [Radif](https://www.yuvrajangadsingh.com/radif) - 基于 Tauri 的非官方开源 YouTube Music 客户端，支持同步歌词和视频模式，需要 YouTube Music Premium。 [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - 原生 YouTube Music 应用，带均衡器、可视化效果和同步歌词。 [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
+* [SonoKeep](https://sonokeep.com) - 原生本地音乐库管理与播放器，支持比特完美输出、标签编辑和智能播放列表。 [![][OSS]](https://github.com/yashashwi-s/sonokeep) ![][FREE] [![][APP]](https://apps.apple.com/app/id6843581481?platform=mac)
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - 非官方的轻量级 SoundCloud macOS 应用。 [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - 轻量级 Spotify 播放器，专注于快速播放控制。 [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [Spotify](https://www.spotify.com) - 全球流行的音乐流媒体服务，提供海量音乐和个性化推荐。

@@ -1210,6 +1210,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - Transforme vídeos em imagens de storyboard com seleção inteligente de quadros, refinamento manual e exportação local em PNG/JPG. [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - Player de música nativo com letras sincronizadas e controles de reprodução na barra de menus e no notch. [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - App nativo do YouTube Music com equalizador, visualizador e letras sincronizadas. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
+* [SonoKeep](https://sonokeep.com) - Player e gerenciador nativo de biblioteca para arquivos de música locais, com saída bit-perfect, edição de tags e playlists inteligentes. [![][OSS]](https://github.com/yashashwi-s/sonokeep) ![][FREE] [![][APP]](https://apps.apple.com/app/id6843581481?platform=mac)
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - App não oficial e leve do SoundCloud para macOS. [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - Player leve do Spotify focado em controle rápido da reprodução. [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify e iTunes na sua barra de menus. [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
