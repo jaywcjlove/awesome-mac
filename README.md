@@ -1217,6 +1217,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### File Sharing
 
+* [Bucketdeck](https://bucketdeck.com) - Open-source S3 browser for previewing, sharing, and restoring files in Amazon S3, Cloudflare R2, and other S3-compatible storage. [![][OSS]](https://github.com/koative/bucketdeck) ![][FREE]
 * [Cyberduck](https://cyberduck.io) - Free FTP, SFTP, WebDAV, S3, Backblaze B2, Azure and OpenStack Swift browser. ![][FREE]
 * [Dropshare](https://dropshare.app) - File sharing tool for screenshots, screen recordings, and other files.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - Peer-to-peer file transfer between computers and phones over local Wi-Fi. ![][FREE]

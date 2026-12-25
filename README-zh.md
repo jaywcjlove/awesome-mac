@@ -964,6 +964,7 @@ Awesome Mac
 
 ### 文件共享
 
+* [Bucketdeck](https://bucketdeck.com) - 开源 S3 浏览器，可预览、分享和恢复 Amazon S3、Cloudflare R2 及其他 S3 兼容存储中的文件。[![][OSS]](https://github.com/koative/bucketdeck) ![][FREE]
 * [Cyberduck](https://cyberduck.io) - 免费 FTP，SFTP，S3 和 WebDAV 客户端 & OpenStack Swift Client。![][FREE]
 * [Dropshare](https://dropshare.app) - 用于分享截图、录屏和其他文件的工具。
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 通过局域网 Wi-Fi 在电脑与手机之间点对点传输文件。![][FREE]

@@ -1041,6 +1041,7 @@ Awesome Mac
 
 ### 파일 공유
 
+* [Bucketdeck](https://bucketdeck.com) - Amazon S3, Cloudflare R2 등 S3 호환 스토리지의 파일을 미리 보고 공유하고 복원하는 오픈 소스 S3 브라우저. [![][OSS]](https://github.com/koative/bucketdeck) ![][FREE]
 * [Cyberduck](https://cyberduck.io/) - FTP, SFTP, WebDAV, S3 등을 지원하는 브라우저. [![][OSS]](https://github.com/iterate-ch/cyberduck) ![][FREE]
 * [Dropshare](https://dropshare.app) - 스크린샷, 화면 녹화, 기타 파일을 공유하는 도구.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 로컬 Wi-Fi로 컴퓨터와 휴대폰 사이에서 파일을 P2P 전송하는 도구. ![][FREE]

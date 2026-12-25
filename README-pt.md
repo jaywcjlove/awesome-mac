@@ -1111,6 +1111,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Compartilhamento de Arquivos
 
+* [Bucketdeck](https://bucketdeck.com) - Navegador S3 de código aberto para visualizar, compartilhar e restaurar arquivos no Amazon S3, Cloudflare R2 e outros armazenamentos compatíveis com S3. [![][OSS]](https://github.com/koative/bucketdeck) ![][FREE]
 * [Cyberduck](https://cyberduck.io) - Navegador gratuito para FTP, SFTP, WebDAV, S3, Backblaze B2, Azure e OpenStack Swift. ![][FREE]
 * [Dropshare](https://dropshare.app) - Ferramenta de compartilhamento de arquivos para capturas de tela, gravações de tela e outros arquivos.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - Transferência de arquivos ponto a ponto entre computadores e celulares pela rede Wi-Fi local. ![][FREE]
