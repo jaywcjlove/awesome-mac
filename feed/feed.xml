@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:30:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:37:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>AtoBar</title>
+      <link>https://loc-dp.github.io/atobar/</link>
+      <guid isPermaLink="false">7ccc3ac2da1373f55471039492ad58a1d7e42d08:AtoBar</guid>
+      <pubDate>Fri, 25 Dec 2026 07:37:08 GMT</pubDate>
+      <category>Utilities / Menu Bar Tools</category>
+      <description>Category: Utilities / Menu Bar Tools
+App: AtoBar
+Description: Menu bar app that shows which project or container is holding a port, alongside system stats, battery charge limiting and fan control.
+Website: https://loc-dp.github.io/atobar/
+Open Source: https://github.com/loc-dp/atobar
+Commit: Add AtoBar to Menu Bar Tools (#6184)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ccc3ac2da1373f55471039492ad58a1d7e42d08</description>
+      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: AtoBar<br/>Description: Menu bar app that shows which project or container is holding a port, alongside system stats, battery charge limiting and fan control.<br/>Website: https://loc-dp.github.io/atobar/<br/>Open Source: https://github.com/loc-dp/atobar<br/>Commit: Add AtoBar to Menu Bar Tools (#6184)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ccc3ac2da1373f55471039492ad58a1d7e42d08]]></content:encoded>
+    </item>
     <item>
       <title>ScrCtl</title>
       <link>https://bloodkilory.github.io/ScrCtl/en/</link>
@@ -724,21 +739,6 @@ Open Source: https://github.com/banozz0/pilot
 Commit: Add Pilot to Window Management (#6027)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318</description>
       <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: Pilot<br/>Description: Open-source tiling window manager and launcher with AI, where you set Hyper key binds by clicking a key on a picture of the keyboard and theme the top bar, dock, cursor and apps in one press.<br/>Website: https://www.pilotformac.com<br/>Open Source: https://github.com/banozz0/pilot<br/>Commit: Add Pilot to Window Management (#6027)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318]]></content:encoded>
-    </item>
-    <item>
-      <title>BTC Migration Kit</title>
-      <link>https://btcmigrationkit.com</link>
-      <guid isPermaLink="false">8e983ab097956b08ebb84b53323f8964f10051fb:BTC Migration Kit</guid>
-      <pubDate>Sat, 19 Dec 2026 05:30:56 GMT</pubDate>
-      <category>Security Tools</category>
-      <description>Category: Security Tools
-App: BTC Migration Kit
-Description: Open-source tool that finds the Bitcoin outputs whose public key is already on the chain (BIP 362) and prepares unsigned PSBTs to move them with the signer you already use.
-Website: https://btcmigrationkit.com
-Open Source: https://github.com/btcmigrationkit/btc-migration-kit
-Commit: Add BTC Migration Kit to Security Tools in all four READMEs (#6031)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e983ab097956b08ebb84b53323f8964f10051fb</description>
-      <content:encoded><![CDATA[Category: Security Tools<br/>App: BTC Migration Kit<br/>Description: Open-source tool that finds the Bitcoin outputs whose public key is already on the chain (BIP 362) and prepares unsigned PSBTs to move them with the signer you already use.<br/>Website: https://btcmigrationkit.com<br/>Open Source: https://github.com/btcmigrationkit/btc-migration-kit<br/>Commit: Add BTC Migration Kit to Security Tools in all four READMEs (#6031)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8e983ab097956b08ebb84b53323f8964f10051fb]]></content:encoded>
     </item>
   </channel>
 </rss>
