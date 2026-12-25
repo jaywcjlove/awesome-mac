@@ -322,6 +322,7 @@ Awesome Mac
 * [CC-Switch](https://github.com/farion1231/cc-switch) - 一款专为 Claude Code、Codex、OpenCode 等 AI Coding Agent 打造的跨平台桌面端配置与多模型切换助手。 [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
 * [Muxy](https://github.com/muxy-app/muxy) - AI 原生的 GUI，用于管理 AI 代码编写会话和项目，具有分割窗格、Git 集成和 AI 用量追踪功能。
 * [SaneHosts](https://sanehosts.com) - 基于 hosts 的广告与追踪器拦截工具。 [![][OSS]](https://github.com/sane-apps/SaneHosts)
+* [Shipyard Connect for ASC](https://apps.apple.com/us/app/shipyard-connect-for-asc/id6820384178) - 用于管理 App Store Connect 发布、TestFlight 构建版本、应用元数据和评论的原生客户端。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/shipyard-connect-for-asc/id6820384178) ![][NAT]
 * [Integrity](http://peacockmedia.software/mac/integrity/free.html) - 轻松找到无效链接。![][FREE]
 * [iphone-control](https://derrors.github.io/iphone-control/) - 单文件 Rust 守护进程、MCP 服务与 60 fps 网页控制台，无需 Xcode 或越狱即可通过 USB 或 Wi-Fi 控制真实 iPhone 和 iPad。 [![][OSS]](https://github.com/Derrors/iphone-control) ![][FREE]
 * [JET Pilot](https://jet-pilot.app/) - 开源的 Kubernetes 桌面客户端，可跨集群、命名空间和云账号统一管理。 [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
