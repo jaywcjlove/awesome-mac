@@ -1389,6 +1389,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Convoy](https://thedynamicpunk.github.io) - Open-source download manager with segmented downloads, browser integration, and HLS and DASH stream support. [![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - Video downloader for macOS with support for YouTube and other 1200 sites.
 * [Deluge](https://deluge-torrent.org/) - Deluge is a lightweight, Free Software, cross-platform BitTorrent client. [![][OSS]](https://dev.deluge-torrent.org/wiki/Development) ![][FREE]
+* [Downloader for GitHub](https://www.reliably.software/github-downloader/) - Safari extension that adds a Download button to GitHub's pages, for a folder or the files you tick, as one ZIP. [![][OSS]](https://github.com/rsdev-official/downloader-for-github) ![][FREE]
 * [FOLX](https://mac.eltima.com/download-manager.html) - Free download manager for Mac OS X with a true Mac-style interface. ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - A powerful, easy-to-use, and completely free download accelerator and manager. ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - Open-source download manager for HTTP(S), magnet links, and `.torrent` files. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]

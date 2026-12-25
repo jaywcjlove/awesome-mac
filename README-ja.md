@@ -1379,6 +1379,7 @@ Awesome Mac
 * [Convoy](https://thedynamicpunk.github.io) - 分割ダウンロード、ブラウザ連携、HLS/DASHストリームに対応したオープンソースのダウンロードマネージャー。 [![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - YouTubeをはじめ1200以上のサイトに対応したmacOS用ビデオダウンローダー。
 * [Deluge](https://deluge-torrent.org/) - 軽量でフリーソフトウェアのクロスプラットフォームBitTorrentクライアント。 [![][OSS]](https://dev.deluge-torrent.org/wiki/Development) ![][FREE]
+* [Downloader for GitHub](https://www.reliably.software/github-downloader/) - GitHub のページにダウンロードボタンを追加し、フォルダやチェックを入れたファイルを 1 つの ZIP にまとめてダウンロードできる Safari 拡張機能です。 [![][OSS]](https://github.com/rsdev-official/downloader-for-github) ![][FREE]
 * [FOLX](http://mac.eltima.com/download-manager.html) - 本物のMacスタイルのインターフェースを持つMac OS X用の無料ダウンロードマネージャー。 ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - 強力で使いやすく、完全に無料のダウンロードアクセラレータおよびマネージャー。 ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - HTTP(S)、マグネットリンク、`.torrent` ファイルに対応するオープンソースのダウンロードマネージャー。 [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
