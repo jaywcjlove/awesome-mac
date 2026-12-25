@@ -1493,7 +1493,7 @@ Awesome Mac
 * [Tlumach](https://github.com/jlab13/tlumach) - 键盘优先的菜单栏翻译工具，可翻译任意应用中选中的文本，支持 Google、DeepL 和 Apple 端侧离线翻译。 [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
 * [Tomoru](https://tomoru.acane.dev) - 为直播、生肉番剧、游戏和会议提供实时双语字幕与截屏文字翻译，支持按应用收音、专名词表防听错，可在 Mac 本地完全离线运行或使用云端。 [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
 * [Translate Tab](http://translate-tab.com/) - 菜单栏翻译插件，封装了谷歌翻译，支持自动识别语言。
-* [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - 开源菜单栏翻译工具，借助 Claude、ChatGPT 或 Grok 就地替换任意应用中选中的文本，并可套用你自己的写作风格。 [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
+* [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - 菜单栏应用，可直接翻译和改写选中的文字，也支持离线听写。 [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
 * [Translatium](https://translatium.app) - 支持 100 多种语言文字与图片翻译的应用。 [![][OSS]](https://github.com/webcatalog/translatium-desktop) [![][APP]](https://apps.apple.com/us/app/translatium-translator/id6541750489?platform=mac)
 * [辞海词典](http://cidian.dict.cn/mac.html) - 学单词、背单词、辞海词典。![][FREE]
 * [有道翻译](http://cidian.youdao.com/multi.html) - 有道词典桌面版。![][FREE]

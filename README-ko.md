@@ -1267,7 +1267,7 @@ Awesome Mac
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - AI 모델 기반 번역 앱과 브라우저 확장. [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
 * [Tlumach](https://github.com/jlab13/tlumach) - 키보드 중심의 메뉴바 번역 도구로, 어떤 앱에서든 선택한 텍스트를 Google, DeepL, Apple 온디바이스 엔진으로 번역. [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
 * [Tomoru](https://tomoru.acane.dev) - 방송, 애니메이션, 게임, 회의를 위한 실시간 이중 언어 자막 및 화면 텍스트 번역 도구로, 고유명사를 지키는 용어집과 Mac 온디바이스 오프라인 및 클라우드 실행을 지원. [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
-* [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - Claude, ChatGPT 또는 Grok으로 모든 앱에서 선택한 텍스트를 나만의 문체로 번역해 바로 바꿔 주는 오픈소스 메뉴 막대 번역 도구. [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
+* [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - 선택한 텍스트를 그 자리에서 번역하거나 다듬고 오프라인 받아쓰기도 할 수 있는 메뉴 막대 앱. [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
 * [Translatium](https://translatium.app) - 100개 이상의 언어로 텍스트와 이미지를 번역하는 앱. [![][OSS]](https://github.com/webcatalog/translatium-desktop) [![][APP]](https://apps.apple.com/us/app/translatium-translator/id6541750489?platform=mac)
 * [ScreenTranslate](https://screentranslate.filient.ai/) - 화면 영역 캡처 또는 텍스트 선택으로 즉시 번역하는 온디바이스 번역 도구. [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
 * [Seven](https://github.com/crismakes/Seven) - 스크린샷에서 원문 위치에 번역을 표시하고 주석과 온디바이스 OCR을 지원하는 메뉴 막대 도구. [![][OSS]](https://github.com/crismakes/Seven) ![][FREE]
