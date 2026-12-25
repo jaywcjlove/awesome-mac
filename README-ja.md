@@ -1208,7 +1208,7 @@ Awesome Mac
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - 内部オーディオの録音/ルーティング用のフリーミアムオープンソース仮想出力/入力オーディオドライバー。 [![][OSS]](https://github.com/ExistentialAudio/BlackHole) [![][FREE]](https://github.com/ExistentialAudio/BlackHole)
 * [Camera Preview](https://sindresorhus.com/camera-preview) - Webカメラのプレビュー、写真撮影、鏡として使用。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1632827132?platform=mac)
 * [Carol](https://github.com/AnaghSharma/Carol) - macOS用のミニマルで美しい歌詞アプリ。 [![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
-* [CleanOnce](https://zhaoyiming.top/cleanonce/ja/) - 撮影日時とGPSを保持したままローカルでドラッグ＆ドロップ圧縮できるハードウェアHEVC動画軽量化＆写真整理アプリ（1本ずつ処理・買い切り $5.99）。 [![][APP]](https://apps.apple.com/app/id6840869415) ![][NAT]
+* [CleanOnce](https://zhaoyiming.top/cleanonce/ja/) - 完全オフラインの Apple Vision 写真整理（類似・ピンボケ仕分け）＆一括ハードウェア HEVC 動画圧縮ツール（撮影日・GPS 保持、無料枠＋サブスク／買い切り選択可）。 [![][APP]](https://apps.apple.com/app/id6840869415) ![][NAT]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - 長い動画を字幕付きの縦型ショート動画に変換する、透かしなしの無料オフラインアプリ。 [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](http://cogx.org/) - 無料のオープンソースオーディオプレイヤー。 [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
 * [CutVoke](https://github.com/frankShan001/CutVoke) - MCP サーバーを内蔵したオープンソースのローカルファースト動画編集ソフト。AI エージェントと同じマルチトラックタイムラインを編集できます。 [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
