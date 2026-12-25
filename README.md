@@ -1560,6 +1560,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ## Finance
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Read-only Korean and US stock workspace in the style of Windows HTS apps, with a 10-level order book, four-chart layouts, watchlists and saved workspaces; live quotes need your own Kiwoom REST API key. ![][FREE]
+* [MarketBell](https://gvdb.dev/apps/marketbell/) - Menu bar countdown to the next open or close of six stock exchanges, from New York to Tokyo, with holidays, early closes, lunch breaks, alerts and widgets. [![][APP]](https://apps.apple.com/app/id6845313247?platform=mac) ![][FREE] ![][NAT]
 * [OpenWick](https://openwick.netlify.app) - Charting app for stocks, indices, crypto and forex in six markets, with 92 indicators, a screener, alerts and a trade journal; no account, and your data stays on your Mac. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - Offline-first open-source POS and billing software for retail shops and restaurants. [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - Native menu bar market tracker for US, Hong Kong and China stocks, crypto, indices, ETFs and portfolio P&L. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
