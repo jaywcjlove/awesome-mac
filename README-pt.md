@@ -1341,6 +1341,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Spokenly](https://spokenly.app/) - Voz para texto em mais de 100 idiomas, com modo offline e formatação com IA.
 * [Tambourine](https://tambourinevoice.com/) - Ditado por voz com IA de código aberto e personalizável que funciona em qualquer app. [![][OSS]](https://github.com/kstonekuan/tambourine-voice/) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - Ditado de código aberto no próprio dispositivo que roda modelos NVIDIA Parakeet na Neural Engine e digita no cursor em qualquer app. [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
+* [TypeVoice](https://github.com/bananapie228/type-voice) - Ditado gratuito de segurar para falar em inglês e russo que digita no cursor de qualquer app enquanto você fala, usando o reconhecimento de fala on-device do próprio macOS, sem chave de API nem conta. [![][OSS]](https://github.com/bananapie228/type-voice) ![][FREE] ![][NAT]
 * [TypeWhisper](https://www.typewhisper.com) - Conversão de fala em texto local baseada em Whisper, com atalho global. [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
 * [VoiceInk](https://tryvoiceink.com/) - App de conversão de fala em texto em tempo real. [![][OSS]](https://github.com/Beingpax/VoiceInk)
 * [Voltip](https://voltip.firlab.app/) - Ditado de código aberto com pressionar para falar, com reconhecimento no dispositivo ou na nuvem, revisão por IA e um celular Android pareado como microfone opcional. [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
