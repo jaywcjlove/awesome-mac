@@ -279,6 +279,7 @@ Awesome Mac
 * [Scratch](https://www.ericli.io/scratch) - WYSIWYGエディタとローカルAIエージェントをサポートした軽量オフラインファーストMarkdownメモアプリ。 [![][OSS]](https://github.com/erictli/scratch) ![][FREE]
 * [Splat](https://github.com/sventmueller/splat) - Rustで書かれたネイティブmacOS Markdownエディタ。ソースとライブプレビューのどちらでも直接編集できる。 [![][OSS]](https://github.com/sventmueller/splat) ![][FREE]
 * [Textus](https://textus.md) - 数式・表・Mermaidに対応し、クラウドやローカルモデルで使えるAI執筆アシスタントを備えたWYSIWYG Markdownエディタ。 [![][OSS]](https://github.com/CatVinci-Studio/Textus) ![][FREE]
+* [TextWrite](https://textwrite.app) - 並べ替えられるブロック、ライブアウトライン、表で書けるMarkdownエディタ。 ![][FREE]
 * [Typeset](https://typeset.md) - ファイル変更時にライブ再読み込みするネイティブmacOS Markdownリーダー。Finderクイックルック対応。 [![][OSS]](https://github.com/deeflect/typeset) ![][FREE] ![][NAT]
 * [Typora](http://www.typora.io/) - シームレスなライブプレビューを備えた真にミニマルなMarkdownエディタ。
 * [Ulysses](https://www.ulyssesapp.com/features/) - Mac、iPad、iPhone用の究極のライティングアプリ。
