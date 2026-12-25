@@ -1969,6 +1969,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DevKnife](https://devknife.app) - A native Mac app for dozens of daily dev tasks, from network scans to JSON formatting.
 * [DevToysMac](https://github.com/ObuchiYuki/DevToysMac) - Offline toolbox that helps developers in daily tasks. ![][OSS] ![][FREE]
 * [DevUtils.app](https://devutils.com/) - Developer toolbox for formatting, converting, and debugging everyday data. ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
+* [Deskfluff](https://demirbase.github.io/deskfluff/) - Pixel-art desktop pet that types along while Claude, ChatGPT or Gemini works and tells you when the job is done (freemium). ![][FREE] ![][NAT]
 * [Deskmark](https://apps.apple.com/app/Deskmark/6755948110?platform=mac) - Add watermarks to the desktop, ideal for recording videos. [![][APP]](https://apps.apple.com/app/Deskmark/6755948110?platform=mac)
 * [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform Rust desktop mascot engine with multi-pet herds, a sprite studio, and a built-in MCP server that lets coding agents trigger reactions, speech bubbles, and toys. [![][OSS]](https://github.com/smresponsibilities/diypets) ![][FREE] ![][NAT]
 * [Driftwall](https://driftwall.kamaldhital.com) - Play any video file as a looping live wallpaper behind your desktop icons, on every display. [![][OSS]](https://github.com/dhitalkamal/driftwall) ![][FREE]
