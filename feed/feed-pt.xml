@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:35:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:27:30 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>uvim</title>
+      <link>https://www.uvim.app/</link>
+      <guid isPermaLink="false">2eb8bb014dcc705be2af4fd35d322b595e43b875:uvim</guid>
+      <pubDate>Fri, 25 Dec 2026 07:27:30 GMT</pubDate>
+      <category>Utilitários / Produtividade</category>
+      <description>Category: Utilitários / Produtividade
+App: uvim
+Description: App de código aberto para a barra de menus que leva os movimentos e comandos de edição do Vim aos campos de texto dos apps do macOS.
+Website: https://www.uvim.app/
+Open Source: https://github.com/celve/uvim
+Commit: Add uvim to Productivity (#6181)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2eb8bb014dcc705be2af4fd35d322b595e43b875</description>
+      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: uvim<br/>Description: App de código aberto para a barra de menus que leva os movimentos e comandos de edição do Vim aos campos de texto dos apps do macOS.<br/>Website: https://www.uvim.app/<br/>Open Source: https://github.com/celve/uvim<br/>Commit: Add uvim to Productivity (#6181)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2eb8bb014dcc705be2af4fd35d322b595e43b875]]></content:encoded>
+    </item>
     <item>
       <title>OwnNotes</title>
       <link>https://github.com/nks-hub/ownnotes</link>
@@ -716,21 +731,6 @@ Open Source: https://github.com/beyond009/luce-player
 Commit: Add Luce Player to Audio and Video Tools (#5875)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718</description>
       <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: Luce Player<br/>Description: Player de vídeo de código aberto que reproduz Dolby Vision e HDR em MKV pelo pipeline HDR do próprio sistema, com cores iguais às do QuickTime.<br/>Website: https://luce.d0d0d9.org/<br/>Open Source: https://github.com/beyond009/luce-player<br/>Commit: Add Luce Player to Audio and Video Tools (#5875)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b84fb75a9926768b066e900d36e642e533d31718]]></content:encoded>
-    </item>
-    <item>
-      <title>iphone-control</title>
-      <link>https://derrors.github.io/iphone-control/en/</link>
-      <guid isPermaLink="false">41087f68e9115b27918ec3bdc0c45c8e0b5b07f8:iphone-control</guid>
-      <pubDate>Mon, 14 Dec 2026 16:03:37 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores</category>
-      <description>Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores
-App: iphone-control
-Description: Daemon Rust em binário único, servidor MCP e visualizador web de 60 fps para controlar iPhones e iPads reais via USB ou Wi-Fi sem Xcode ou jailbreak.
-Website: https://derrors.github.io/iphone-control/en/
-Open Source: https://github.com/Derrors/iphone-control
-Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: iphone-control<br/>Description: Daemon Rust em binário único, servidor MCP e visualizador web de 60 fps para controlar iPhones e iPads reais via USB ou Wi-Fi sem Xcode ou jailbreak.<br/>Website: https://derrors.github.io/iphone-control/en/<br/>Open Source: https://github.com/Derrors/iphone-control<br/>Commit: Add iphone-control to Developer Utilities (EN/ZH/JA/KO/PT) (#5878)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41087f68e9115b27918ec3bdc0c45c8e0b5b07f8]]></content:encoded>
     </item>
   </channel>
 </rss>
