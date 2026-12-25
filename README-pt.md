@@ -2071,6 +2071,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Background Music](https://github.com/kyleneideck/BackgroundMusic) - Controle o volume dos apps e grave o áudio do sistema. [![][OSS]](https://github.com/kyleneideck/BackgroundMusic)
 * [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) - Mostra o que está consumindo a bateria: watts em tempo real, energia por app, histórico de carga e análises de consumo. 100% local. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Informações e estatísticas da bateria do Mac.
+* [DawonAX](https://whereisdw.github.io/dawonax-mac/?from=awesome-mac) - Verifica o espaço livre em disco a cada 15 minutos na barra de menus, avisa quando fica abaixo do limite escolhido e guarda um ano de histórico diário no seu Mac. ![][FREE] ![][NAT]
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - Linha do tempo de atividades na tela com suporte a IA. [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - Trave o Dock do macOS em uma única tela em uma configuração com vários monitores. [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - Busca rápida de arquivos usando o Spotlight. [![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
