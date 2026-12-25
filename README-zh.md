@@ -673,6 +673,7 @@ Awesome Mac
 * [Grip](https://bestboy.dev/grip) - 可在点击处自动缩放、平滑光标，并在本地为语音生成字幕的开源录屏与编辑工具。 [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
 * [Kap](https://getkap.co/) - 轻量 GIF 录屏小工具。[![][OSS]](https://github.com/wulkano/kap) ![][FREE]
 * [KeyCastr](https://github.com/keycastr/keycastr) - 录屏好帮手，实时显示按键操作的小工具。[![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
+* [Laochen Studio（老陈录屏）](https://studio.chenyuxia.com/zh-cn/) - 7.0 MB 开源原生 Mac 录屏与剪辑工具，支持自动跟焦、跟随滚动不漂移的本地隐私模糊、屏幕/摄像头/音频片段替换与 AI 协作粗剪。 [![][OSS]](https://github.com/FlashingChen/laochen-studio) ![][FREE] ![][NAT]
 * [Licecap](http://www.cockos.com/licecap/) - 可直接导出 GIF 的录屏工具。[![][OSS]](https://github.com/justinfrankel/licecap) ![][FREE]
 * [Monosnap](https://monosnap.com/) - 制作截图，录制视频共享文件。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/monosnap/id540348655?platform=mac)
 * [Native Screen](https://nativescreen.app/) - 带多轨时间线、自动缩放和本地字幕的开源录屏与编辑工具。 [![][OSS]](https://github.com/maitrungduc1410/NativeScreen) ![][FREE]
