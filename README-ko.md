@@ -1550,6 +1550,7 @@ Awesome Mac
 * [Kipimo](https://www.piedol.top/kipimo/) - 캐시 정리, 남은 파일까지 포함한 앱 제거, 디스크 사용량 확인, 시작 항목 검토 도구를 갖춘 오픈 소스 메뉴 막대 시스템 모니터로, 삭제하는 항목은 모두 휴지통으로 옮깁니다. [![][OSS]](https://github.com/piedol/kipimo) ![][FREE] ![][NAT]
 * [Mac Clean](https://github.com/iliyami/MacClean) - 무료 오픈소스 정리, 최적화, 악성코드 검사 도구. [![][OSS]](https://github.com/iliyami/MacClean) ![][FREE]
 * [MAC-LIMPO](https://alexkads.github.io/MAC-LIMPO/) - Xcode, Docker, 시뮬레이터, node_modules 등 개발자 캐시를 정리하는 메뉴 막대 앱으로, 2D/3D 트리맵으로 디스크 사용량을 보여 줍니다. [![][OSS]](https://github.com/alexkads/MAC-LIMPO) ![][FREE]
+* [mac-ops](https://github.com/seunggabi/mac-ops) - launchd가 매시간 실행하는 오픈 소스 CLI로, 오래된 캐시, 임시 파일, 로그를 자체 휴지통으로 옮기며 72시간 동안 항목별 또는 실행 단위로 복원할 수 있습니다. [![][OSS]](https://github.com/seunggabi/mac-ops) ![][FREE]
 * [MacClean](https://github.com/jinglings/MacClean) - WeChat 미디어, 시스템 데이터, Xcode/AI 캐시를 확인한 뒤 삭제할 수 있는 무료 로컬 Mac 디스크 정리 도구. [![][OSS]](https://github.com/jinglings/MacClean) ![][FREE]
 * [MacDirStat](https://github.com/phalladar/MacDirStat) - 무엇이 공간을 차지하는지 인터랙티브 트리맵으로 보여 주는, WinDirStat에서 영감을 받은 오픈 소스 디스크 공간 분석기. [![][OSS]](https://github.com/phalladar/MacDirStat) ![][FREE]
 * [MacSift](https://lcharvol.github.io/MacSift/) - 파일을 앱별로 묶어 휴지통으로 옮기는 오픈 소스 디스크 정리 도구입니다. [![][OSS]](https://github.com/Lcharvol/MacSift) ![][FREE]
