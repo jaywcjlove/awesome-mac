@@ -1931,6 +1931,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Veil](https://yorben.me/veil/) - Ferramenta de foco que congela a tela inteira, exceto os um ou dois apps em que você está trabalhando. [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Velja](https://sindresorhus.com/velja) - Seletor de navegador que permite abrir links em um navegador específico ou em um aplicativo de desktop.  [![][APP]](https://apps.apple.com/app/id1607635845?platform=mac)
 * [Volant](https://usevolant.com) - Launcher privado e de código aberto para aplicativos, arquivos, cálculos, notas, histórico da área de transferência e agentes de programação. [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
+* [Windsify](https://windsify.com/pt-br/) - App de barra de menus para quem está mudando do Windows para o Mac usar os atalhos do Windows no Mac, como Ctrl+C/V para copiar e colar, Alt+Tab, Alt+F4 e Home/End, com janelas lado a lado por Win+seta na edição Pro paga; a edição Free é de código aberto. [![][OSS]](https://github.com/Fuzzy-and-Fluffy/windsify-free) ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - Launcher de código aberto multiplataforma com busca local rápida e extensibilidade por plugins. [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](https://xscopeapp.com/) - Conjunto de ferramentas para medir, inspecionar e testar layouts e gráficos na tela.
 * [Z](https://github.com/rupa/z) - Vá rapidamente para diretórios usados com frequência digitando parte do caminho.

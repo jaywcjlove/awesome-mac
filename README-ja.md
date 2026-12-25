@@ -2118,6 +2118,7 @@ Awesome Mac
 * [Verve](https://www.parthjadhav.com/products/verve) - キーボードでアプリやファイル、フォルダを検索し、その場で計算もできるランチャー。 [![][OSS]](https://github.com/ParthJadhav/Verve) ![][FREE]
 * [Volant](https://usevolant.com) - アプリ、ファイル、計算、メモ、クリップボード履歴、コーディングエージェントをまとめて扱える、プライバシー重視のオープンソースランチャー。 [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - アニメーションするウクライナ刺繍、天気予報、システム操作を備えたオープンソースの Touch Bar 置き換えツール。 [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]
+* [Windsify](https://windsify.com/ja/) - WindowsからMacに乗り換えた人が、Ctrl+C/Vのコピー＆ペースト、Alt+Tab、Alt+F4、Home/EndなどWindowsのショートカットキーをMacでそのまま使えるメニューバーアプリ。有料のPro版はWin+矢印キーの画面分割（ウィンドウスナップ）に対応し、Free版はオープンソース。 [![][OSS]](https://github.com/Fuzzy-and-Fluffy/windsify-free) ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - 高速なローカル検索とプラグイン拡張を備えたオープンソースのクロスプラットフォームランチャー。 [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 画面上のレイアウトやグラフィックを計測・検査するツールセット。
 * [Z](https://github.com/rupa/z) - 部分一致でよく使うディレクトリへ移動できるツール。
