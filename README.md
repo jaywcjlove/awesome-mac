@@ -2056,6 +2056,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CursorSense](https://www.plentycom.jp/en/cursorsense/index.html) - Mouse & trackpad driver that lets you tweak the acceleration curve and more.
 * [Day Progress](https://sindresorhus.com/day-progress) - Time remaining today in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450280202?platform=mac)
 * [Dayslats](https://github.com/stefankommm/dayslats) - Open-source countdown widgets for the desktop that show the days left to each deadline and how much of the wait is already over. [![][OSS]](https://github.com/stefankommm/dayslats) ![][FREE] ![][NAT]
+* [DoubleMouse](https://franxc.com/doublemouse/) - Use two mice, or a trackpad and a mouse, each with its own pointer that moves, clicks, scrolls, and drags. [![][OSS]](https://github.com/franciscoxc/DoubleMouse) ![][FREE] ![][NAT]
 * [Dropzone](https://aptonic.com) - Create a popup grid of customizable actions. Scriptable in Ruby & Python.
 * [escrcpy](https://github.com/viarotel-org/escrcpy) -📱 Graphical Scrcpy to display and control Android devices, powered by Electron.[![][OSS]](https://github.com/viarotel-org/escrcpy) ![][FREE]
 * [Ferrocast](https://ferrocast.app) - Fast keyboard launcher written in Rust, with clipboard history, snippets, window management and 275 local file conversions. [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
