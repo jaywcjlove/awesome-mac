@@ -756,6 +756,7 @@ Awesome Mac
 * [Photon](https://www.piedol.top/photon/) - macOS와 Windows를 지원하는 오픈 소스 스크린샷, 주석, 화면 녹화 도구로, 네트워크 코드가 없습니다. [![][OSS]](https://github.com/piedol/photon) ![][FREE] ![][NAT]
 * [Pinstill](https://pinstill.echovic.com/en/) - 선택 영역에 바로 주석을 달고 복사, 저장, 데스크톱 고정까지 할 수 있는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/echoVic/Pinstill) ![][FREE]
 * [Scap](https://wangchujiang.com/scap/) - 블러, 모자이크, 워터마크를 지원하는 스크린샷 주석 및 캔버스 도구. [![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
+* [ScrCtl](https://bloodkilory.github.io/ScrCtl/en/) - 멀티 디스플레이 정지 화면 캡처, 곡선 보정 주석, 스크롤 캡처, 데스크톱 고정, MP4/GIF 녹화, 로컬 이미지 편집을 지원하는 오픈 소스 네이티브 Swift 메뉴 막대 도구. [![][OSS]](https://github.com/bloodkilory/ScrCtl) ![][FREE] ![][NAT]
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - 스크롤 캡처, OCR, 주석, 고정, MP4 또는 GIF 화면 녹화를 지원하며 네트워크 코드가 없는 오픈 소스 메뉴 막대 스크린샷 도구. [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
 * [Shookshok](https://shookshok.link/) - 범위 캡처·표시, 캡처 고정, 화면 판서, 실시간 확대, 클립보드 기록을 단축키 하나씩으로 쓰는 무료 화면 도구. [![][OSS]](https://github.com/djqanrudgns12/screen-ink) ![][FREE]
 * [Shottr](https://shottr.cc/) - 스크롤 캡처, OCR 등 기능을 갖춘 캡처 앱.
