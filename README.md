@@ -1339,6 +1339,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tiny Player](https://www.catnapgames.com/tiny-player-for-mac/) - As the name suggests, a tiny player. ![][FREE]
 * [Tuneful](https://www.tuneful.dev) - Controller for Spotify and Apple Music from the menu bar or mini player. [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
 * [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Offline virtual camera that replaces you with a 3D volumetric smoke cloud in Zoom, Teams, or Google Meet on a peace sign, namaste, or wave gesture. [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
+* [ViralMint](https://github.com/openclaw-easy/ViralMint) - Open-source clipper that cuts long videos into captioned shorts, with on-device Whisper transcription and an MCP server for AI agents. [![][OSS]](https://github.com/openclaw-easy/ViralMint) ![][FREE]
 * [VLC](https://www.videolan.org/index.html) - Open-source multimedia player for most audio, video, and streaming formats. [![][OSS] ![][FREE]](https://github.com/videolan/vlc)
 * [VOX Player](https://vox.rocks/mac-music-player) - High-definition audio player for Mac and iPhone. Music just sounds better! ![][FREE]
 * [VidCrop](https://apps.apple.com/app/VidCrop/6752624705?platform=mac) - A simple video cropping tool that supports multiple formats and precise trimming.

@@ -1137,6 +1137,7 @@ Awesome Mac
 * [trax](https://github.com/nbonamy/trax) - 오디오 변환과 태그 편집을 지원하는 음악 라이브러리 관리 도구. [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
 * [Tuneful](https://www.tuneful.dev) - 메뉴 막대나 미니 플레이어에서 Spotify와 Apple Music을 제어하는 도구. [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)
 * [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Zoom, Teams, Google Meet에서 브이, 합장, 손 흔들기 제스처로 3D 연기 속에 사라지는 오프라인 가상 카메라 도구. [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
+* [ViralMint](https://github.com/openclaw-easy/ViralMint) - 긴 동영상을 자막이 있는 쇼츠로 잘라 주는 오픈 소스 도구. Whisper 음성 인식이 기기에서 실행되며 AI 에이전트용 MCP 서버를 제공합니다. [![][OSS]](https://github.com/openclaw-easy/ViralMint) ![][FREE]
 * [VLC](https://www.videolan.org/vlc/) - 다양한 오디오, 비디오, 스트리밍 포맷을 재생하는 오픈 소스 플레이어. [![][OSS]](https://github.com/videolan/vlc) ![][FREE]
 * [Kaset](https://github.com/sozercan/kaset) - 라이브러리, 가사, 팟캐스트를 지원하는 오픈 소스 YouTube Music 클라이언트입니다. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - 플러그인 확장을 지원하는 YouTube Music 데스크톱 플레이어. [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]

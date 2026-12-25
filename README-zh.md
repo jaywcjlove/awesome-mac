@@ -1107,6 +1107,7 @@ Awesome Mac
 * [TetherCam](https://tethercam.app/) - 通过 USB 将 iPhone 用作 Mac 的纯视频摄像头，或使用 OBS 插件接收视频和手机麦克风音频。 [![][OSS]](https://github.com/Kanevry/tethercam) ![][FREE]
 * [Tiny Player](https://www.catnapgames.com/tiny-player-for-mac/) - 正如其名, A tiny player. ![][FREE]
 * [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - 离线虚拟摄像头工具，在 Zoom、Teams 或 Google Meet 中比出剪刀手、合十或挥手手势即可化作 3D 烟雾消失，并支持自动退出会议。 [![][OSS]](https://github.com/Virtualriotc/Vanish-cam) ![][FREE]
+* [ViralMint](https://github.com/openclaw-easy/ViralMint) - 开源剪辑工具，可将长视频剪成带字幕的短视频，使用 Whisper 在本机转录，并内置可供 AI 智能体调用的 MCP 服务器。 [![][OSS]](https://github.com/openclaw-easy/ViralMint) ![][FREE]
 * [VLC](http://www.videolan.org/) - 可播放多数音视频和流媒体格式的开源播放器。[![][OSS]](https://github.com/videolan/vlc) ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - 支持插件扩展的 YouTube Music 桌面播放器。 [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
 * [VOX Player](https://vox.rocks/mac-music-player) - 免费全能音乐播放器，撸码之余听听歌是一种享受。![][FREE]
