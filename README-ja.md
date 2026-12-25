@@ -1045,6 +1045,7 @@ Awesome Mac
 * [CodePad](https://github.com/Himanshu8881212/codepad) - Xbox や PlayStation のコントローラーで Claude Code、Codex、OpenCode、Pi を操作でき、音声入力をデバイス上で処理するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - ログイン不要でOpenAI CodexとClaude Codeの使用状況を表示。 [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [CodexBuddy](https://github.com/duoduocats/codex-buddy) - Codex の残り使用枠を表示し、次のリセットまで持つかを予測するネイティブメニューバーアプリ。 [![][OSS]](https://github.com/duoduocats/codex-buddy) ![][FREE] ![][NAT]
+* [Commits.sh](https://commits.sh/download/mac) - コーディングエージェントのプランごとの利用上限、トークン使用量、推定費用を確認できるメニューバーアプリ。 ![][FREE]
 * [Cove](https://huyanxius.github.io/Cove/) - Claude Code と Codex 向けのネイティブ入力欄、セッションサイドバー、差分ビューアを備えた、Apple Silicon 用のオープンソースプレビュー版。 [![][OSS]](https://github.com/huyanxius/Cove) ![][FREE]
 * [CoWork OS](https://coworkosapp.com) - 自分のAPIキーやローカルモデルで動く、ファイル・ブラウザ・チャットアプリの作業をこなすオープンソースのデスクトップAIエージェント。 [![][OSS]](https://github.com/CoWork-OS/CoWork-OS) ![][FREE]
 * [Cursor Voice](https://cursorvoice.app) - カーソルのそばで動作し、画面を見て OpenAI Realtime API 経由でアプリを操作できる音声アシスタント。 [![][OSS]](https://github.com/cursorvoice/cursor-voice) ![][FREE]
