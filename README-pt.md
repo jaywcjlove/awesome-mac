@@ -1990,6 +1990,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Swift Shift](https://swiftshift.app) - Mova e redimensione janelas com atalhos de teclado e gestos do mouse. [![][OSS] ![][FREE]](https://github.com/pablopunk/swiftshift)
 * [StreamWindow](https://macdev.cn/) - Gerenciador de janelas 3D com visualizações intuitivas e transições fluidas.
 * [Switch](https://switch-dev.sanyamgarg.com) - Alternador de janelas por teclado que lista todas as janelas abertas em todos os Spaces e filtra conforme você digita. ![][FREE]
+* [TaskBay](https://gettaskbay.com) - Barra de tarefas nativa no estilo Windows para macOS com botões por janela, pré-visualizações ao vivo, alternador de Spaces, barras multimonitor e menus na bandeja do sistema. ![][NAT]
 * [Tiles](https://freemacsoft.net/tiles/) - Encaixe e reorganize janelas usando as bordas da tela, atalhos ou a barra de menus. ![][FREE]
 * [Topit](https://github.com/lihaoyun6/Topit) - Fixe qualquer janela no topo da sua tela [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](https://totalspaces.binaryage.com/) - Gerenciador de espaços de trabalho com atalhos de teclado e visão espacial.
