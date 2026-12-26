@@ -1099,6 +1099,7 @@ Awesome Mac
 * [Smorza](https://smorza.app) - 菜单栏音量混合器，可为每个应用单独设置音量、静音和输出设备。 [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - 原生音乐播放器，支持同步歌词、菜单栏选歌与顶部播放器。 [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify 和 Apple music 在状态菜单栏中显示。 [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
+* [StreamBridge for Plex](https://streambridgeforplex.com/) - 通过你自己的 debrid 账户，将 Stremio 目录和片单中的电影、剧集串流到 Plex，提供免费版本和一次性购买的 Pro 升级。
 * [Stremio](https://www.stremio.com/) - 用于电影、剧集、直播频道和流媒体源的媒体中心。 ![][FREE]
 * [trax](https://github.com/nbonamy/trax) - 支持音频转换和标签编辑的音乐资料库管理工具。 [![][OSS] ![][FREE]](https://github.com/nbonamy/trax)
 * [Tuneful](https://www.tuneful.dev) - 用于从菜单栏或迷你播放器控制 Spotify 和 Apple Music 的工具。 [![][APP]](https://apps.apple.com/app/tuneful/id6739804295?platform=mac)

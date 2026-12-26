@@ -1322,6 +1322,7 @@ Awesome Mac
 * [Spotifly](https://github.com/ralph/Spotifly) - 再生操作をすばやく行える軽量なSpotifyプレイヤー。 [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - メニューバーにSpotifyとiTunesを表示。 [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
 * [Spotube](https://spotube.org) - クロスプラットフォームのオープンソース音楽ストリーミングアプリ。プラグインで拡張でき、同期歌詞と曲のダウンロードに対応。 [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
+* [StreamBridge for Plex](https://streambridgeforplex.com/) - 自分のdebridアカウントを使い、Stremioのカタログやウォッチリストの映画・ドラマをPlexにストリーミングするアプリ。無料版と買い切りのProアップグレードあり。
 * [Stremio](https://www.stremio.com/) - 映画、テレビ、ライブ配信、各種ストリーミングソースをまとめて扱うメディアセンター。 ![][FREE]
 * [Stringed 2](http://stringed.buenosapps.com/) - ユーザーがお気に入りの曲の演奏を学ぶのを助けるために設計された音楽練習ソフトウェア。
 * [Subele](https://github.com/carlostapiacl/subele) - ドライバ不要でシステム音量を100%以上に上げるメニューバーアプリ。macOS 14.2 の process tap API を使い、リミッターでクリッピングを防ぐ。 [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
