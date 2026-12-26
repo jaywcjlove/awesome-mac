@@ -689,6 +689,7 @@ Awesome Mac
 * [Tako](https://takocore.com) - 세션 사이드바, 타일형·플로팅 창, 모든 탭의 기록 검색을 갖춘 네이티브 macOS 터미널. Rust 엔진은 iOS SSH 앱에서도 동작합니다. [![][OSS]](https://github.com/alex09x/tako) ![][FREE]
 * [Termstead](https://khorenyan.com/termstead/) - 세션 트리, 점프 호스트, 터미널 옆 SFTP를 갖춘 네이티브 SSH 클라이언트. [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - 여러 프로젝트와 그 안의 코딩 에이전트를 한곳에서 다루며 어떤 에이전트가 입력을 기다리는지 보여 주는 터미널 작업 공간. [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
+* [Tmuxer](https://github.com/ParthJadhav/Tmuxer) - 단축키로 tmux 세션을 검색하고 원하는 터미널에서 여는 런처입니다. [![][OSS]](https://github.com/ParthJadhav/Tmuxer) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - 순수 Rust로 작성된 GPU 렌더링 데몬 기반 터미널로, tmux 없이 세션을 유지합니다. [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]
 * [Vesta](https://github.com/vestaterm/Vesta) - libghostty 기반의 네이티브 macOS 터미널로, 코딩 에이전트를 병렬로 실행합니다. [![][OSS]](https://github.com/vestaterm/Vesta) ![][FREE]
 * [Warp](https://www.warp.dev) - 현대적인 앱처럼 작동하도록 재설계된 빠른 터미널. [![][OSS]](https://www.github.com/warpdotdev/warp)
