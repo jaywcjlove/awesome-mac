@@ -423,6 +423,7 @@ Awesome Mac
 * [Cornerstone](http://www.zennaware.com/cornerstone/) - Mac 上最佳的 SVN 管理工具。
 * [Fork](https://git-fork.com/) - 一个快速友好的 Git 客户端。
 * [GeeTree](https://geetree.app/) - 为超大仓库设计的专业 Git 客户端，使用 Rust 编写，纯 GPU 渲染。 ![][FREE]
+* [Git Glance](https://sovio.co/git-glance/) - 在菜单栏中显示等待你审阅的 GitHub 拉取请求和 GitLab 合并请求，以及你创建的请求。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6760653851?platform=mac)
 * [GitFinder](https://gitfinder.com/) - 一个快速和轻量级的 Git 客户端的 Mac 与 Finder 集成。
 * [gitā](https://getgita.app/) - 免费开源的原生 macOS Git 客户端，围绕提交历史整合了 GitHub PR 评审、Vercel 部署、Git worktrees 和 AI 编程代理状态追踪。 [![][OSS]](https://github.com/clever-mechanisms/gita) ![][FREE]
 * [GitX](https://rowanj.github.io/gitx/) - [Pieter's](https://github.com/pieter/gitx)的衍生版本，维护增强生产力和团队开发变化。 [![][OSS]](https://github.com/rowanj/gitx) ![][FREE]
