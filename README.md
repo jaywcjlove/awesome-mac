@@ -2117,6 +2117,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [QDuo](https://xueshi.dev/qduo/) - Popup at the cursor that runs your own actions on selected text in any app: AI prompts, search, text transforms, Shortcuts, and shell scripts. [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]
 * [Raycast](https://raycast.com?via=ae02) - Launcher and command palette with extensions, snippets, notes, and AI.
 * [Rebind](https://rebind.moduix.dev) - Open-source tool for remapping keys, mouse buttons and trackpad gestures to shortcuts and system actions. [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
+* [Retroglow](https://kombuchelada.github.io/retroglow/) - Open-source app for the Ducky Secret M Retro mouse that sets its lighting mode, a custom color and its DPI steps. Also for Windows and Linux. [![][OSS]](https://github.com/Kombuchelada/retroglow) ![][FREE] ![][NAT]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Open-source launcher with Raycast-compatible extensions, voice workflows, text-to-speech, memory, and AI actions. [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [Rustcast](https://rustcast.app) - Workflow launcher for modes, quick app access, file search, clipboard history, and more. [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
 * [RescueTime](https://www.rescuetime.com/) - Track time usage and get productivity reports.
