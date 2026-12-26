@@ -891,6 +891,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CloudApp](https://www.getcloudapp.com/) - Work at the speed of sight. ![][FREE]
 * [DingCode](https://dingkit.dev) - 885 KB native Swift/AppKit screen-pin overlay and zero-dependency stdio MCP server that hands Claude Code, Cursor, and Codex exact UI coordinates, on-device Vision OCR, and DOM selectors without wasting tokens on full-screen PNGs. [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
 * [Dropbox](https://www.dropbox.com/) - Dropbox app offers easy screenshot capturing and sharing ![][FREE]
+* [EzKapzy](https://isaworks.app) - Native menu bar screenshot tool that sends captures straight to your iPhone over Wi-Fi, with no cloud upload or account. ![][NAT]
 * [Flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software. ![][OSS] ![][FREE]
 * [Glint](https://github.com/brentc22/glint) - Open-source screenshot tool that finds and pixelates emails, IBANs, card numbers, and API keys on-device before you share. [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
 * [Lightshot](https://app.prntscr.com/) - The fastest way to take a customizable screenshot. ![][FREE]
