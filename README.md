@@ -815,6 +815,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Amadine](https://amadine.com) - Vector drawing app with an intuitive interface for graphic designers.
 * [Art Text 3](https://www.belightsoft.com/art-text/) - Graphic design software for lettering, typography, and text effects.
 * [Blender](https://www.blender.org/) - Free and open 3D creation software. [![][OSS] ![][FREE]](https://developer.blender.org/)
+* [Chrovia](https://chrovia.art/) - Photo editor whose styles adapt to each picture so a whole shoot matches, with RAW, film frames, batch edits and on-device masks. [![][APP]](https://apps.apple.com/app/apple-store/id6796622323?pt=120882739&ct=awesome-mac&mt=8&platform=mac) ![][FREE] ![][NAT]
 * [Colorpicker](https://colorpicker.fr/) - Colorpicker is a complete open-source colors manipulation tool with picking! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - darktable is an open source photography workflow application and raw developer. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - Offline batch background remover for images.
