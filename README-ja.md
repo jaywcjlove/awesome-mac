@@ -1872,6 +1872,7 @@ Awesome Mac
 * [Cleanzo](https://cleanzo.echovic.com/en/) - システムとディスクの使用状況を確認してから、キャッシュや大きなファイル、久しく更新していないビルド成果物を削除するオープンソースのクリーナー。 [![][OSS]](https://github.com/echoVic/cleanzo) ![][FREE]
 * [ClearDisk](https://github.com/bysiber/cleardisk) - 開発者キャッシュを可視化・整理して容量を確保するツール。 [![][OSS]](https://github.com/bysiber/cleardisk) ![][FREE]
 * [DaisyDisk](https://daisydiskapp.com/) - ディスク使用量の分析とクリーナー。
+* [DiskFox](https://diskfox.app/) - ストレージの履歴を日付ごとに記録し、何が増えたかとその推定原因を示し、確認したファイルをゴミ箱へ移すディスク容量分析ツール。 ![][NAT]
 * [DiskPilot](https://diskpilot.live) - 各フォルダ（Docker、node_modules、Xcode DerivedData、AI ツールのキャッシュ）が何かを説明し、安全に削除できるものを示して、すべてをまずゴミ箱へ移動する、開発者向けの無料・オープンソースのストレージ分析ツール。 [![][OSS]](https://github.com/Devanshgoel-123/diskpilot) ![][FREE]
 * [DiskWise](https://github.com/DreamOfXM/diskwise) - 削除手段をゴミ箱への移動のみに限定したオープンソースのディスククリーナー。セッション内の元に戻すと各キャッシュ項目の説明に対応。 [![][OSS]](https://github.com/DreamOfXM/diskwise) ![][FREE]
 * [Dormant](https://nexusstack.eu/en/dormant) - すべてプッシュ済みの場合にだけローカルのコピーを削除し、シークレットと未追跡ファイルを保管庫に残して、ワンクリックで元の場所に復元できる、使っていない Git プロジェクトを休眠させるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/NexusSync-Systems/dormant) ![][FREE]
