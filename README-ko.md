@@ -748,6 +748,7 @@ Awesome Mac
 * [CleanShot X](https://cleanshot.com/) - Mac 화면 캡처를 위한 최고의 방법.
 * [CloudApp](https://www.getcloudapp.com/) - 빠른 화면 캡처 및 공유. ![][FREE]
 * [DingCode](https://dingkit.dev) - 885 KB 네이티브 Swift/AppKit 화면 핀 오버레이 및 제로 의존성 stdio MCP 도구. `⌥⌘A`로 UI 요소를 클릭해 픽셀 좌표, 온디바이스 Vision OCR, DOM 셀렉터를 Claude Code·Cursor에 바로 전달합니다. [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
+* [EzKapzy](https://isaworks.app) - Wi-Fi를 통해 캡처한 화면을 바로 iPhone으로 전송하는 네이티브 메뉴 막대 스크린샷 도구. 클라우드 업로드나 계정이 필요 없습니다. ![][NAT]
 * [Glint](https://github.com/brentc22/glint) - 공유하기 전에 이메일, IBAN, 카드 번호, API 키를 기기에서 찾아 모자이크 처리하는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
 * [Lumela](https://github.com/mert-turkoglu/lumela) - 기기 내 OCR로 이메일, 카드 번호, IP 주소, API 키를 찾아 흐리게 처리하고 스크린샷을 보기 좋게 꾸며 주는 크로스 플랫폼 도구. [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - 화면 녹화, 스크롤 캡처, OCR을 지원하는 스크린샷 주석 도구. [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
