@@ -1008,7 +1008,7 @@ Awesome Mac
 ## AIツール
 
 * [AccordAgents](https://accordagents.com/) - Claude Code、Codex CLI、Gemini、オープンモデルが一つのプロジェクトチャットでコードの開発に協力し、ユーザーが操作を承認したり、複数のモデルが決定に署名したりできる無料のデスクトップアプリ。 [![][OSS]](https://github.com/juliakrivchikova/AccordAgents-desktop-app) ![][FREE]
-* [Aelunae](https://jiuyue0820.github.io/Aelunae/) - 指定したウィンドウを操作し、追加の質問に音声で答えられる AI アシスタント（Apple シリコン、macOS 13 以降、未公証のテスト版）。
+* [Aelunae](https://aelunae.com/) - 指定したウィンドウを操作し、追加の質問に音声で答えられる AI アシスタント（Apple シリコン、macOS 13 以降、未公証のテスト版）。
 * [Agent Duel](https://agentduel.com) - AI コーディングモデルをブラインドテストするオープンソースのデスクトップアプリ。名前を伏せた2つのモデルがプロジェクト内で同じプロンプトに並んで取り組み、良い方の結果を残せて、投票は公開リーダーボードに集計されます。 [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - チームメッセージ、タスクボード、コードレビューを通じて自律型 AI コーディングエージェントを連携させるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [AgentLens](https://github.com/amlun/agentlens) - Codex、Claude Code、Cursorのセッションをプロジェクトごとに閲覧し、メッセージ、コマンド、ファイルパスを検索し、トークン使用量と推定コストを確認できるオープンソースのローカルセッションビューア。 [![][OSS]](https://github.com/amlun/agentlens) ![][FREE] ![][NAT]

@@ -946,7 +946,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Ferramentas de IA
 
-* [Aelunae](https://jiuyue0820.github.io/Aelunae/) - Assistente de IA que opera na janela escolhida e permite responder a perguntas por voz (Apple silicon, macOS 13 ou superior, versão de teste sem notarização).
+* [Aelunae](https://aelunae.com/) - Assistente de IA que opera na janela escolhida e permite responder a perguntas por voz (Apple silicon, macOS 13 ou superior, versão de teste sem notarização).
 * [Agent Duel](https://agentduel.com) - App de desktop de código aberto para testes cegos de modelos de IA para programação. Dois modelos ocultos trabalham lado a lado no mesmo prompt no seu projeto, você fica com o melhor resultado e os votos formam um ranking público. [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - App de desktop de código aberto para coordenar agentes autônomos de programação com IA por meio de mensagens de equipe, quadros de tarefas e revisão de código. [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
 * [AgentLens](https://github.com/amlun/agentlens) - Visualizador local de código aberto para sessões do Codex, Claude Code e Cursor, que navega pelas sessões por projeto, pesquisa mensagens, comandos e caminhos de arquivos e mostra o uso de tokens e o custo estimado. [![][OSS]](https://github.com/amlun/agentlens) ![][FREE] ![][NAT]

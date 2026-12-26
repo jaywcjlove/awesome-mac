@@ -1009,7 +1009,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ## AI Tools
 
 * [AccordAgents](https://accordagents.com/) - Free desktop app where Claude Code, Codex CLI, Gemini, and open models work together on your code in one project chat with in-chat approvals and multi-model signed decisions. [![][OSS]](https://github.com/juliakrivchikova/AccordAgents-desktop-app) ![][FREE]
-* [Aelunae](https://jiuyue0820.github.io/Aelunae/) - AI assistant that works in a selected window and lets you answer follow-up questions by voice (Apple silicon, macOS 13+, unnotarized test build).
+* [Aelunae](https://aelunae.com/) - AI assistant that works in a selected window and lets you answer follow-up questions by voice (Apple silicon, macOS 13+, unnotarized test build).
 * [Agent Duel](https://agentduel.com) - Open-source desktop app for blind tests of coding models. Two hidden models work side by side on the same prompt in your project, you keep the better result, and the votes build a public leaderboard. [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Screen](https://agentscreen.app) - Menu bar app that gives AI agents dedicated virtual Mac displays, 1-click Takeover, and live Android/iOS phone screens while keeping your mouse free (macOS 15+). [![][OSS]](https://github.com/Fanzzzd/agent-screen) ![][FREE] ![][NAT]
 * [Agent Teams AI](https://agentteams.live/) - Open-source desktop app for coordinating autonomous AI coding agents through team messaging, task boards, and code review. [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
