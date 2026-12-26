@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:52:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:45:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MergeFolders</title>
+      <link>https://github.com/Davin-X/mergefolders</link>
+      <guid isPermaLink="false">98b6092b9bb110443c9cb29e2a23280d7488ec22:MergeFolders</guid>
+      <pubDate>Sat, 26 Dec 2026 11:45:15 GMT</pubDate>
+      <category>Utilities / Finder Tools</category>
+      <description>Category: Utilities / Finder Tools
+App: MergeFolders
+Description: Open-source Finder extension and CLI that merges folders and keeps same-named files instead of overwriting them.
+Open Source: https://github.com/Davin-X/mergefolders
+Commit: Add MergeFolders to Finder Tools (#6187)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22</description>
+      <content:encoded><![CDATA[Category: Utilities / Finder Tools<br/>App: MergeFolders<br/>Description: Open-source Finder extension and CLI that merges folders and keeps same-named files instead of overwriting them.<br/>Open Source: https://github.com/Davin-X/mergefolders<br/>Commit: Add MergeFolders to Finder Tools (#6187)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22]]></content:encoded>
+    </item>
     <item>
       <title>OpenDive</title>
       <link>https://tony-sha.github.io/opendive/</link>
@@ -724,21 +738,6 @@ Open Source: https://github.com/f-gozie/usage-os
 Commit: Add UsageOS to Productivity (#6042)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
       <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: UsageOS<br/>Description: Open-source time tracker that shows where your time goes by app, website and project, with all data kept on your Mac.<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
-    </item>
-    <item>
-      <title>PinShell</title>
-      <link>https://pinshell.looplooptech.com/</link>
-      <guid isPermaLink="false">bc326a6f35f31cd32324af0ca681b63ff8ca91be:PinShell</guid>
-      <pubDate>Sat, 19 Dec 2026 13:08:05 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: PinShell
-Description: Open-source always-on-top HTML window that lets AI agents show content, ask questions, and receive page events over MCP or CLI.
-Website: https://pinshell.looplooptech.com/
-Open Source: https://github.com/niyongsheng/PinShell
-Commit: Add PinShell to AI Tools (#6015)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: PinShell<br/>Description: Open-source always-on-top HTML window that lets AI agents show content, ask questions, and receive page events over MCP or CLI.<br/>Website: https://pinshell.looplooptech.com/<br/>Open Source: https://github.com/niyongsheng/PinShell<br/>Commit: Add PinShell to AI Tools (#6015)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be]]></content:encoded>
     </item>
   </channel>
 </rss>
