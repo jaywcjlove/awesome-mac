@@ -1993,6 +1993,7 @@ Awesome Mac
 * [Hourmint](https://hourmint.abdur.tech) - 面向自由职业者的菜单栏计时工具，提供工作日志、工时表和 PDF 发票。 [![][OSS]](https://github.com/abdurrahmanriyad/hourmint) ![][FREE]
 * [Veil](https://yorben.me/veil/) - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。 [![][OSS]](https://github.com/Yvsleyen00941/Veil) ![][FREE]
 * [Dayslats](https://github.com/stefankommm/dayslats) - 开源的桌面倒计时小组件，显示距离每个截止日期还剩多少天，以及等待已经过去了多少。 [![][OSS]](https://github.com/stefankommm/dayslats) ![][FREE] ![][NAT]
+* [My House, My Things](https://myhousemythings.com) - 无需账户、无需订阅，记录家中物品、收据、保修和定期维护事项的工具。 [![][APP]](https://apps.apple.com/app/id6812472034?platform=mac) ![][NAT]
 
 ### 清理卸载
 
