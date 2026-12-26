@@ -256,6 +256,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Downright](https://downright.cc/) - Leitor e editor de Markdown nativo e de código aberto para arquivos comuns, com pré-visualizações do Quick Look, miniaturas no Finder e recarregamento ao vivo quando outro app ou agente altera o arquivo. [![][OSS]](https://github.com/ezzy1630/Downright) ![][FREE] ![][NAT]
 * [Edmund](https://github.com/I7T5/Edmund) - Editor de Markdown minimalista e nativo para macOS, com pré-visualização ao vivo; funciona com seus arquivos existentes, sem cofre. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE] ![][NAT]
 * [EME](https://github.com/egoist/eme) - Editor de Markdown de código aberto com interface semelhante à do Chrome. ![][OSS]
+* [Glifa](https://glifa.app) - Editor de Markdown com pré-visualização ao vivo, fórmulas e Mermaid, que faz o que você pedir com Claude Code, Codex, Apple Intelligence, um modelo local ou sua própria chave de API.
 * [iA Writer](https://ia.net/writer/) - App de escrita com foco em simplicidade e design.
 * [Imark](https://github.com/migsilva89/imark) - Leitor de Markdown de código aberto que armazena seus comentários dentro do próprio documento como comentários HTML. [![][OSS]](https://github.com/migsilva89/imark) ![][FREE] ![][NAT]
 * [JustMD](https://justmd.nuta.life/) - Editor de Markdown de código aberto para arquivos locais que oculta a sintaxe fora da linha que está sendo editada. [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
