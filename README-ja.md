@@ -1788,6 +1788,7 @@ Awesome Mac
 * [MenubarX](https://menubarx.app/) - 強力なMacメニューバーブラウザ。Webページをアプリのようにピン留め。 [![][APP]](https://apps.apple.com/us/app/menubarx/id1575588022?platform=mac) ![][FREE]
 * [MenuScores](https://menuscores.vercel.app/) - リアルタイムのスポーツニュースとスコアを配信するメニューバーアプリ。 [![][OSS]](https://github.com/daniyalmaster693/MenuScores) ![][FREE]
 * [Mixio](https://github.com/RadixIV/Mixio) - アプリ・タブ別音量調整と10バンドEQに対応したネイティブスタイルのメニューバーアプリ。[![][OSS]](https://github.com/RadixIV/Mixio) ![][FREE]
+* [modaBar](https://modainnovation.com/modabar) - メニューバーのアイコンを隠したり、検索したり、整理したりできるオープンソースのメニューバー管理アプリ。 [![][OSS]](https://github.com/ModaInnovation/modabar) ![][FREE] ![][NAT]
 * [Mole Widget](https://github.com/bsnkhua/mole-widget) - CPU、メモリ、ディスク、ネットワーク、バッテリー、プロセス情報をリアルタイム表示する、メニューバー管理の軽量システムモニターウィジェット。 [![][OSS]](https://github.com/bsnkhua/mole-widget) ![][FREE]
 * [Repose](https://github.com/fikrikarim/repose) - 休憩時間に画面を暗くし、通話中は自動で一時停止するメニューバー休憩タイマー。 [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
 * [FreeAudio](https://github.com/hakanotal/FreeAudio) - アプリごとの音量とミュート、出力デバイスの切り替え、HDMI/DisplayPort モニターの音量調整ができるツール。 [![][OSS]](https://github.com/hakanotal/FreeAudio) ![][FREE]

@@ -1502,6 +1502,7 @@ Awesome Mac
 * [MenubarCC](https://github.com/ksterx/MenubarCC) - 메뉴 바의 게 캐릭터로 Claude Code 세션 상태를 한눈에 보여주며, 작업 중에는 걷고 입력을 기다릴 때는 뛰어오르는 도구. [![][OSS]](https://github.com/ksterx/MenubarCC) ![][FREE]
 * [MenuBarHome](https://github.com/jryang2026-code/MenuBarHome) - 메뉴 바에서 샤오미 미홈과 Home Assistant 기기를 제어하며 키보드 검색과 음성 명령을 지원합니다(구 MenuBarMijia). [![][OSS]](https://github.com/jryang2026-code/MenuBarHome) ![][FREE] ![][NAT]
 * [Mixio](https://github.com/RadixIV/Mixio) - 앱별·탭별 볼륨 조절과 10밴드 EQ를 지원하는 네이티브 스타일 메뉴바 앱. [![][OSS]](https://github.com/RadixIV/Mixio) ![][FREE]
+* [modaBar](https://modainnovation.com/modabar) - 메뉴 막대 아이콘을 숨기고, 검색하고, 정리하는 오픈 소스 메뉴 막대 관리 앱. [![][OSS]](https://github.com/ModaInnovation/modabar) ![][FREE] ![][NAT]
 * [Mole Widget](https://github.com/bsnkhua/mole-widget) - CPU, 메모리, 디스크, 네트워크, 배터리, 프로세스 정보를 실시간으로 보여주는 메뉴 바 관리형 경량 시스템 모니터 위젯. [![][OSS]](https://github.com/bsnkhua/mole-widget) ![][FREE]
 * [FreeAudio](https://github.com/hakanotal/FreeAudio) - 앱별 음량 및 음소거, 출력 장치 전환, HDMI/DisplayPort 모니터 음량 제어를 지원하는 도구. [![][OSS]](https://github.com/hakanotal/FreeAudio) ![][FREE]
 * [FreeDisplay](https://github.com/hakanotal/FreeDisplay) - 메뉴 막대에서 외부 디스플레이의 밝기, HiDPI 모드, 해상도, 배치를 제어하는 도구. [![][OSS]](https://github.com/hakanotal/FreeDisplay) ![][FREE]

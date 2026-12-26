@@ -1809,6 +1809,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MenubarX](https://menubarx.app/) - A powerful Mac menu bar browser, pin webpage like an App. [![][APP]](https://apps.apple.com/us/app/menubarx/id1575588022?platform=mac) ![][FREE]
 * [MenuScores](https://menuscores.vercel.app/) - A menu bar app that delivers real-time sports news and scores. [![][OSS]](https://github.com/daniyalmaster693/MenuScores) ![][FREE]
 * [Mixio](https://github.com/RadixIV/Mixio) - Menu bar app with per-app & tab volume control, 10-band EQ with native style UI. [![][OSS]](https://github.com/RadixIV/Mixio) ![][FREE]
+* [modaBar](https://modainnovation.com/modabar) - Open-source menu bar manager that hides, searches, and organizes menu bar icons. [![][OSS]](https://github.com/ModaInnovation/modabar) ![][FREE] ![][NAT]
 * [Mole Widget](https://github.com/bsnkhua/mole-widget) - Lightweight system monitor with live CPU, memory, disk, network, battery, and process stats in a resizable desktop widget managed from the menu bar. [![][OSS]](https://github.com/bsnkhua/mole-widget) ![][FREE]
 * [FreeAudio](https://github.com/hakanotal/FreeAudio) - Per-app volume and mute, output device switching, and volume control for HDMI/DisplayPort monitors. [![][OSS]](https://github.com/hakanotal/FreeAudio) ![][FREE]
 * [FreeDisplay](https://github.com/hakanotal/FreeDisplay) - Control external display brightness, HiDPI modes, resolution, and arrangement from the menu bar. [![][OSS]](https://github.com/hakanotal/FreeDisplay) ![][FREE]

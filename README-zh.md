@@ -1897,6 +1897,7 @@ Awesome Mac
 * [MenuScores](https://menuscores.vercel.app/) - 一在菜单栏实时呈现体育资讯与比分的应用。 [![][OSS]](https://github.com/daniyalmaster693/MenuScores) ![][FREE]
 * [Repose](https://github.com/fikrikarim/repose) - 一款会在休息时间调暗屏幕并在通话时自动暂停的菜单栏休息计时器。 [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
 * [Mixio](https://github.com/RadixIV/Mixio) - 支持按应用和标签页调节音量、内置10段均衡器的原生风格菜单栏应用。[![][OSS]](https://github.com/RadixIV/Mixio) ![][FREE]
+* [modaBar](https://modainnovation.com/modabar) - 开源菜单栏管理工具，可隐藏、搜索和整理菜单栏图标。 [![][OSS]](https://github.com/ModaInnovation/modabar) ![][FREE] ![][NAT]
 * [Mole Widget](https://github.com/bsnkhua/mole-widget) - 轻量级系统监控小组件，可在菜单栏管理的可调节桌面窗口中实时显示 CPU、内存、磁盘、网络、电池和进程信息。 [![][OSS]](https://github.com/bsnkhua/mole-widget) ![][FREE]
 * [FreeAudio](https://github.com/hakanotal/FreeAudio) - 按应用调节音量和静音，切换输出设备，并为 HDMI/DisplayPort 显示器提供音量控制。 [![][OSS]](https://github.com/hakanotal/FreeAudio) ![][FREE]
 * [FreeDisplay](https://github.com/hakanotal/FreeDisplay) - 在菜单栏控制外接显示器的亮度、HiDPI 模式、分辨率和排列。 [![][OSS]](https://github.com/hakanotal/FreeDisplay) ![][FREE]
