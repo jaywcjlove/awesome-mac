@@ -743,6 +743,7 @@ Awesome Mac
 
 * [Docker](https://www.docker.com/) - 开源的应用容器引擎。 [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
 * [Berthly](https://berthly.net) - Apple container 工具的原生 GUI，支持菜单栏实时监控与拖拽构建镜像。 [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
+* [Ferrovisor](https://louis-06.github.io/ferrovisor/) - 开源虚拟机应用，可在 Apple Silicon 上运行 Windows 11 ARM 和 Linux。[![][OSS] ![][FREE]](https://github.com/Louis-06/ferrovisor)
 * [Gantry](https://github.com/getgantry/gantry) - 支持本地与 SSH 远程主机的一站式 Docker 图形化管理工具，内置 MCP 服务端能力。 [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 无需虚拟机即可运行 Linux 图形应用的 Wayland 合成器。 [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Apple container 运行时的原生 SwiftUI 工作区，支持实时资源监控和集成终端。 [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]
