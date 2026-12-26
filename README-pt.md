@@ -1278,6 +1278,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - Gerenciador de downloads nativo que lida com links magnet, torrents, arquivos HTTP e vídeos do YouTube, Bilibili, Douyin e Xiaohongshu em uma única janela, com captura de downloads do navegador e reprodução durante o download (interface em chinês). [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
 * [Shuttle](https://fiplab.com/apps/download-shuttle-for-mac) - Gerenciador de downloads fácil para quaisquer links.
 * [Swads](https://swads.app/) - Cliente do Synology Download Station moderno, nativo e com design intuitivo.
+* [Swath](https://github.com/faisalsk0852/swath) - Gerenciador de downloads de código aberto que divide os arquivos em conexões paralelas, captura os downloads do navegador e continua após uma reinicialização. [![][OSS]](https://github.com/faisalsk0852/swath) ![][FREE]
 * [TBD](https://tbd.yt/) - Downloader de vídeo e áudio do YouTube de código aberto, baseado no yt-dlp, que também pode ser controlado por um celular na mesma rede Wi-Fi. [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - Cliente BitTorrent rápido, fácil e gratuito. [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
 * [XGetter](https://xgetter.com/) - Downloader de mídia de vídeo e áudio dos principais sites. ![][FREE]
