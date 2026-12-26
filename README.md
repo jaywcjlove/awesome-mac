@@ -1579,6 +1579,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Cryptomator](https://cryptomator.org/) -  Multi-platform transparent client-side encryption of your files in the cloud. [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - Open-source file encryption tool. [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [Permivault](https://permivault.mundalix.com) - Encryption tool for locking files, folders and apps with a password or Touch ID, and deciding which encrypted files AI tools can read. ![][FREE]
 
 ## Security Tools
 

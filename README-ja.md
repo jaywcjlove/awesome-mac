@@ -1564,6 +1564,7 @@ Awesome Mac
 
 * [Cryptomator](https://cryptomator.org/) - クラウド上のファイルのマルチプラットフォーム透過型クライアントサイド暗号化。 [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - オープンソースのファイル暗号化ツール。 [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [Permivault](https://permivault.mundalix.com) - ファイル、フォルダ、アプリをパスワードまたはTouch IDでロックし、AIツールが読める暗号化ファイルを自分で決められる暗号化ツール。 ![][FREE]
 
 ## セキュリティツール
 
