@@ -1502,6 +1502,7 @@ Awesome Mac
 * [qutebrowser](https://www.qutebrowser.org/) - PythonとQtベースのキーボード駆動のvimライクなブラウザ。 [![][OSS] ![][FREE]](https://github.com/qutebrowser/qutebrowser)
 * [Roar](https://roarbrowser.app/) - ローカルまたは自分のAIモデルを使い、ウェブページを開く・読む・入力まで代行するエージェント内蔵のオープンソースブラウザ。 [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
 * [Safari](https://www.apple.com/safari/) - Mac用のネイティブブラウザ。 ![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)
+* [Shannon Atlast](https://royjulien.github.io/shannon-atlast/) - AI CLI（Claude Code、Codex、Grok、Gemini）と WebKit ブラウザを 1 つにまとめたオープンソースアプリ。プロジェクトごとに専用のブラウザプロファイルを使います。 [![][OSS]](https://github.com/royjulien/shannon-atlast) ![][FREE]
 * [Stedding](https://stedding.dev/) - Chromiumベースのオープンソース Arc スタイルブラウザ。Spaces、垂直タブ、固定フォルダ、コマンドバー、Arc からのインポートに対応。 [![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 文脈を理解し、Webページとの対話やタスク自動化ができるAIネイティブブラウザ。 ![][FREE]
 * [Tarn](https://tarnbrowser.com/) - 垂直タブ、プロファイルごとのスペース、スプリットビュー、広告とトラッカーの内蔵ブロックを備えたオープンソースブラウザ。システムのWebKitを使い、タブごとにChromiumも選べる。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
