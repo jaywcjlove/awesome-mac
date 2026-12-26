@@ -543,6 +543,7 @@ Awesome Mac
 
 * [Patterns](http://krillapps.com/patterns/) - 정규 표현식 편집기.
 * [Regex](https://motionobj.com/regex/) - 간단한 정규 표현식 테스트 도구.
+* [RegEx Lab](https://sovio.co/regex-lab/) - 일치 항목과 캡처 그룹을 강조 표시하고 바꾸기와 치트 시트를 제공하는 정규 표현식 테스트 도구. [![][APP]](https://apps.apple.com/app/id1252988123?platform=mac)
 * [RegExRX](http://www.mactechnologies.com/index.php?page=downloads#regexrx) - 정규 표현식 개발 도구.
 * [RegexMate](https://apps.apple.com/app/6479819388?platform=mac) - 참조 가이드가 포함된 테스트 도구.
 
