@@ -165,6 +165,7 @@
 * [bash-it](https://github.com/Bash-it/bash-it) - 一个社区的 bash 的框架。![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - 带有语法高亮和Git集成的 `cat(1)` 克隆。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - macOS 命令行工具，用于限制电池最大充电量。 [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
+* [blip](https://github.com/picogeeks/blip) - 自适应多流终端网速测试工具（TUI 和 CLI），支持缓冲膨胀压力测试、负载延迟、UDP 丢包检测、本地 SQLite 历史记录以及 JSON/CSV/Markdown 输出。 [![][OSS]](https://github.com/picogeeks/blip) ![][FREE]
 * [Clipport](https://github.com/arihantsethia/clipport) - 将 Mac 剪贴板文本和截图粘贴到远程 iTerm SSH 会话中。 [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 一款复古风格的终端，非常酷炫。怀旧的命令行终端。[![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)
 * [Cakebrew](http://www.cakebrew.com) - [Homebrew](http://brew.sh) 的客户端软件。摆脱命令方便安装、查看、卸载软件。[![][OSS] ![][FREE]](https://github.com/brunophilipe/Cakebrew/)
