@@ -1110,6 +1110,7 @@ Awesome Mac
 * [LokalBot](https://www.lokalbot.com/) - macOS向けのオンデバイス会議ノート、音声入力、インライン自動補完、検索可能な仕事の記憶。 [![][OSS]](https://github.com/stevyhacker/lokalbot) ![][FREE]
 * [Loadout](https://loadout.migsilva.dev) - コーディングアシスタントが読み込む内容を確認・管理 — Claude Codeのスキル、サブエージェント、スラッシュコマンド、プラグイン、MCPサーバーを実際の使用回数付きで表示。 [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
 * [Lumilo](https://github.com/kotuke/lumilo) - Splash または llama.cpp サーバーを起動し、メモリと生成速度を表示し、Hugging Face からモデルをダウンロードするオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
+* [MacOverseas](https://yushu-ing.github.io/MacOverseas/) - Liquid Glass UI、SIP 無効化不要の Siri 任意 LLM ブリッジ（Claude・DeepSeek・GPT・Gemini 対応）、Apple News・海外版マップ・iCloud+ プライベートリレー診断、ワンクリック復元を備えたネイティブ Swift/AppKit 製 macOS クロスリージョン診断・解除ランチャー。 [![][OSS]](https://github.com/yushu-ing/MacOverseas) ![][FREE]
 * [Maestro](https://runmaestro.ai) - 仕様駆動ワークフローで複数のAIコーディングエージェントを連携させるツール。 [![][OSS]](https://github.com/pedramamini/Maestro)
 * [MiniClaw](https://miniclaw.bot) - 記憶機能と自動化機能を備えたローカルファーストの個人向けAIエージェント。 ![][FREE]
 * [Miolo](https://miolo.migsilva.dev) - それぞれが仕事の一部を担当し、実行前に確認を取り、学んだことを一つの記憶で共有する個人向けAIエージェントのオープンソースアプリ。 [![][OSS]](https://github.com/migsilva89/miolo) ![][FREE]

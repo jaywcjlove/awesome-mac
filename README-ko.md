@@ -912,6 +912,7 @@ Awesome Mac
 * [LokalBot](https://www.lokalbot.com/) - macOS용 온디바이스 회의 노트, 받아쓰기, 인라인 자동 완성, 검색 가능한 업무 메모리. [![][OSS]](https://github.com/stevyhacker/lokalbot) ![][FREE]
 * [Loadout](https://loadout.migsilva.dev) - 코딩 어시스턴트가 로드하는 항목을 확인하고 관리 — Claude Code의 스킬, 서브에이전트, 슬래시 명령, 플러그인, MCP 서버를 실제 사용 횟수와 함께 표시. [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
 * [Lumilo](https://github.com/kotuke/lumilo) - Splash 또는 llama.cpp 서버를 실행하고 메모리와 생성 속도를 보여 주며 Hugging Face에서 모델을 내려받는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
+* [MacOverseas](https://yushu-ing.github.io/MacOverseas/) - Liquid Glass UI, SIP 해제 없는 Siri 커스텀 LLM 브리지(Claude·DeepSeek·GPT·Gemini 지원), Apple News·글로벌 Apple 지도·iCloud+ 비공개 릴레이 진단 및 원클릭 복원을 제공하는 네이티브 Swift/AppKit macOS 진단·해제 런처. [![][OSS]](https://github.com/yushu-ing/MacOverseas) ![][FREE]
 * [Maestro](https://runmaestro.ai) - 명세 기반 워크플로로 여러 AI 코딩 에이전트를 협업시키는 도구. [![][OSS]](https://github.com/pedramamini/Maestro)
 * [o8](https://o8.run) - 코딩 에이전트의 작업을 리뷰하고, 통과할 때까지 되돌려 보낸 뒤 병합하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/o8-run/o8)
 * [Rakazo](https://rakazo.com) - 에이전트마다 전용 컴퓨터, 메모리, 예약 작업을 갖춘 셀프호스팅 AI 에이전트용 오픈 소스 앱. [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
