@@ -1469,6 +1469,7 @@ Awesome Mac
 * [LogoLight](https://logolight.app) - PROLED XDR 디스플레이를 탑재한 MacBook Pro 뒷면의 빛나는 Apple 로고를 끄거나 어둡게 하거나 애니메이션 효과를 줄 수 있는 메뉴 바 도구. [![][OSS]](https://github.com/Ark0N/LogoLight) ![][FREE] ![][NAT]
 * [MacQoL](https://github.com/ThiloICNS/MacQoL) - 창 스냅과 레이아웃, 클립보드 기록, OCR, 실시간으로 갱신되는 스크린샷 고정을 한곳에 모은 오픈 소스 메뉴 막대 도구 모음. [![][OSS]](https://github.com/ThiloICNS/MacQoL) ![][FREE] ![][NAT]
 * [MacTools](https://github.com/ggbond268/MacTools) - 디스플레이 제어, 시스템 토글, 정리, 기기 상태, 일상 유틸리티를 제공하는 확장 가능한 플러그인 시스템 기반의 오픈 소스 메뉴 바 도구 모음. [![][OSS]](https://github.com/ggbond268/MacTools) ![][FREE] ![][NAT]
+* [Margem](https://getmargem.com/) - PDF, 웹페이지, Slack 메시지, YouTube 타임스탬프 등 모든 Mac 앱의 원하는 위치에 로컬로 비공개 메모를 고정·검색하고, 카드 안에서 Claude나 ChatGPT에 질문하거나 CLI/MCP로 코딩 에이전트와 연동할 수 있는 메뉴 막대 앱입니다. ![][NAT]
 * [Repose](https://github.com/fikrikarim/repose) - 휴식 시간이 되면 화면을 어둡게 하고 통화 중에는 자동으로 멈추는 메뉴 바 휴식 타이머. [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
 * [Dimly](https://feuerbacher.me/projects/dimly) - 하나의 메뉴 막대 앱에서 여러 모니터의 밝기를 함께 제어하는 도구. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 * [RamDock](https://github.com/simonsruggi/RamDock) - 부하에 따라 색이 바뀌는 가벼운 메뉴 바 RAM·CPU 모니터. 프로세스 목록에서 자원을 많이 쓰는 프로세스를 종료하거나 강제 종료할 수 있음. [![][OSS]](https://github.com/simonsruggi/RamDock) ![][FREE] ![][NAT]
