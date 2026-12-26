@@ -1154,6 +1154,7 @@ Awesome Mac
 * [Downie](https://software.charliemonroe.net/downie.php) - YouTube 등 1200개 이상의 사이트를 지원하는 macOS용 비디오 다운로더.
 * [FOLX](https://mac.eltima.com/download-manager.html) - Mac 스타일 인터페이스를 갖춘 무료 다운로드 관리자. ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - 강력하고 사용하기 쉬운 무료 다운로드 가속기 및 관리자. ![][FREE]
+* [Fuselane](https://fuselane.app) - Wi-Fi, 이더넷, USB 테더링한 휴대폰을 동시에 사용해 하나의 파일을 나눠 받는 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/ArshPunisher/fuselane) ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - HTTP(S), 마그넷 링크, `.torrent` 파일을 지원하는 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
 * [JDownloader](http://jdownloader.org/) - 링크, 파일, 호스팅 콘텐츠를 위한 오픈 소스 다운로드 관리자. ![][FREE] ![][OSS]
 * [MacGet](https://macget.suryansh.work/) - 호스트별 연결 한도를 학습하고, 끊긴 다운로드를 이어받고, 브라우저 다운로드를 가져오며, 동영상과 BitTorrent도 지원하는 네이티브 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/Suryansh-Codes2209/Macget) ![][FREE] ![][NAT]
