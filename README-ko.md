@@ -382,6 +382,7 @@ Awesome Mac
 * [PDF Pals](https://pdfpals.com) - PDF와 채팅할 수 있는 앱.
 * [PDFgear](https://www.pdfgear.com/) - AI 통합 PDF 편집기. ![][FREE] [![][APP]](https://apps.apple.com/app/pdfgear-pdf-editor-reader/id6469021132?platform=mac)
 * [PDF Reader Pro](http://www.pdfreaderpro.com) - 보거나 제작, 서명, 압축 등을 할 수 있는 도구. [![][APP]](https://apps.apple.com/us/app/pdf-reader-pro-your-pdf-office/id825459243?platform=mac)
+* [Quill by Softquill](https://softquill.dev/quill) - 거의 모든 앱에서 입력하는 동안 이어질 문장을 회색 글자로 제안합니다. AI 모델은 Mac에서 실행됩니다. ![][FREE] ![][NAT]
 * [Saywing](https://www.christopherboebel.com/en/saywing) - 선택한 화면 영역을 로컬 OCR과 신경망 음성으로 읽어 주고 영어·독일어 오프라인 받아쓰기를 지원하는 오픈 소스 도구. [![][OSS]](https://github.com/ChrBoebel/saywing) ![][FREE]
 * [Skim](http://skim-app.sourceforge.net) - OS X용 PDF 리더 및 노트 작성 도구. [![][OSS]](https://sourceforge.net/projects/skim-app/) ![][FREE]
 * [SkyFonts](https://skyfonts.com/) - 글꼴 설치 및 관리 도구.

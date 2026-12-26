@@ -410,6 +410,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [PDF Pals](https://pdfpals.com) - Chat with PDF app for Mac. No file size limits!
 * [PDFgear](https://www.pdfgear.com/) - AI-integrated PDF editor. ![][FREE] [![][APP]](https://apps.apple.com/app/pdfgear-pdf-editor-reader/id6469021132?platform=mac)
 * [PDF Reader Pro](https://www.pdfreaderpro.com) - You Can view, create, sign, convert and compress any PDF documents. [![][APP]](https://apps.apple.com/us/app/pdf-reader-pro-your-pdf-office/id825459243?platform=mac)
+* [Quill by Softquill](https://softquill.dev/quill) - Grey text suggestions as you type in almost any app, from an AI model that runs on your Mac. ![][FREE] ![][NAT]
 * [Saywing](https://www.christopherboebel.com/en/saywing) - Open-source tool that reads selected screen regions aloud using local OCR and neural speech, with offline English and German dictation. [![][OSS]](https://github.com/ChrBoebel/saywing) ![][FREE]
 * [Skim](https://skim-app.sourceforge.net) - PDF reader and note-taker for OS X. [![][OSS]](https://sourceforge.net/projects/skim-app/) ![][FREE]
 * [SkyFonts](https://skyfonts.com/) - The simplest way to try, install, and manage fonts.
