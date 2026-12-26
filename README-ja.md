@@ -1776,6 +1776,7 @@ Awesome Mac
 * [Ledge](https://ledgeapp.dev) - ノッチを、再生中の曲・タイマー・次の予定・天気・メモ・スリープ防止を表示するDynamic Island風のステータス領域に変える（macOS 26以降）。 [![][OSS]](https://github.com/egemertbalcik/Ledge) ![][FREE] ![][NAT]
 * [LogoLight](https://logolight.app) - PROLED XDRディスプレイ搭載MacBook Proの背面で光るAppleロゴを、メニューバーからオフ・減光・アニメーションできるアプリ。 [![][OSS]](https://github.com/Ark0N/LogoLight) ![][FREE] ![][NAT]
 * [Lunavect](https://github.com/lovach/Lunavect) - Menu bar app and desktop widgets showing which Claude Code or Codex session is working, waiting for input, or done, with usage limits and activity. [![][OSS]](https://github.com/lovach/Lunavect) ![][FREE] ![][NAT]
+* [Lunille](https://lunille.com/?ref=gh-awesome-mac) - 音楽、ヘッドフォン、充電、音量に反応する小さな月「Luni」がノッチに住むアプリ。Luniは無料。周りのツール(音楽、通話、通知、カレンダー、ファイルトレイ)は最初の14日間すべて使え、その後は14.99ドルの買い切り。 ![][NAT]
 * [LuxShot](https://github.com/lukebuild/LuxShot) - ネイティブでプライバシーファーストのメニューバーOCRツール。 [![][OSS]](https://github.com/lukebuild/LuxShot) ![][FREE]
 * [MacQoL](https://github.com/ThiloICNS/MacQoL) - ウィンドウのスナップとレイアウト、クリップボード履歴、OCR、ライブ更新できるスクリーンショットのピン留めをまとめたオープンソースのメニューバーツールキット。 [![][OSS]](https://github.com/ThiloICNS/MacQoL) ![][FREE] ![][NAT]
 * [MacTools](https://github.com/ggbond268/MacTools) - ディスプレイ制御、システム切り替え、クリーンアップ、デバイス状態、日常ユーティリティを提供する、拡張可能なプラグインシステムを備えたオープンソースのメニューバーツールキット。 [![][OSS]](https://github.com/ggbond268/MacTools) ![][FREE] ![][NAT]
