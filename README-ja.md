@@ -1060,6 +1060,7 @@ Awesome Mac
 * [Fluent](https://fluentmac.app) - 各種アプリでモデルとコンテキストを使えるAIアシスタント。
 * [Footbridge](https://github.com/mrahmadt/footbridge) - ClaudeやChatGPTなどのMCPクライアントに、Macのメッセージ、iCloud Drive、リマインダー、メモ、メール、カレンダー、連絡先へのクライアント別アクセスを提供するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/mrahmadt/footbridge) ![][FREE] ![][NAT]
 * [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - Force Click ジェスチャーを Claude Code、Codex、Ollama、Gemini CLI やカスタムスクリプトなどのローカル AI CLI で動作する即時ルックアップポップオーバーに変えるネイティブメニューバーアプリ。 [![][OSS]](https://github.com/OptiGTO/ForceLookupAI) ![][FREE] ![][NAT]
+* [Forziere](https://glplabs.eu/en/forziere/) - プロジェクトやAIとのチャットに平文で残ったAPIキー、トークン、パスワードを見つけてmacOSのキーチェーンに移し、Claude Code、Codex、Grok Build (ex Cursor)、Antigravityに見せずにプロジェクトで使えるようにするメニューバーアプリ。 ![Native App][Native Icon]
 * [Frink](https://frink.dev) - すでに利用中の AI コーディングエージェントのプロバイダーをまたいで、並列エージェントと、スケジュール、Webhook、または Linear や Sentry などのツールからのイベントをトリガーに実行されるマルチステップのカスタムワークフローを動かせる、デスクトップファーストのオープンソース（MIT）アプリケーション。 [![][OSS]](https://github.com/benord-labs/frink) ![][FREE]
 * [frugl](https://github.com/ambujone/frugl) - 学習を始める前にメモリを計画し、Apple Silicon、CPU、CUDA で小規模モデルを学習できる、LLM を構築するためのオープンソースのプログラミング言語兼コンパイラ。 [![][OSS]](https://github.com/ambujone/frugl) ![][FREE]
 * [Gemini Collector](https://github.com/FirenzeLor/gemini-collector) - Google Geminiの会話・添付ファイル・AI生成メディアをJSONとしてローカルにバックアップ。 [![][OSS]](https://github.com/FirenzeLor/gemini-collector) ![][FREE]
