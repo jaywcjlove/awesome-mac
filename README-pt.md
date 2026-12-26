@@ -1773,6 +1773,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [AirServer](https://www.airserver.com/Download) - Software receptor de espelhamento de tela mais avançado para Mac, PC e Xbox One.
 * [Cadran](https://cadranapp.com) - Exibe 22 relógios personalizáveis no papel de parede e no protetor de tela do seu Mac.
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - Um alterador de DNS e ferramenta de teste de desempenho para dispositivos Apple (macOS e iOS). ![][FREE] [![][APP]](https://apps.apple.com/us/app/dns-optimizer/id6741016224?platform=mac)
+* [Deskmap](https://softquill.dev/deskmap) - Coloca um mapa da sua cidade atrás dos ícones da área de trabalho, em todas as telas. ![][FREE] [![][APP]](https://apps.apple.com/app/deskmap/id6829303646?platform=mac) ![][NAT]
 * [DevKnife](https://devknife.app) - Um app nativo para Mac com dezenas de tarefas diárias para desenvolvedores, de varreduras de rede à formatação de JSON.
 * [DevToysMac](https://github.com/ObuchiYuki/DevToysMac) - Caixa de ferramentas offline que ajuda desenvolvedores em tarefas do dia a dia. ![][OSS] ![][FREE]
 * [DevUtils.app](https://devutils.com/) - Caixa de ferramentas para desenvolvedores, para formatar, converter e depurar dados do dia a dia. ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)

@@ -1938,6 +1938,7 @@ Awesome Mac
 * [AirServer](http://www.airserver.com/Download) - Mac、PC、Xbox One向けの最も先進的な画面ミラーリングソフトウェアレシーバー。
 * [Cadran](https://cadranapp.com) - Macのデスクトップ壁紙とスクリーンセーバーに22種類のカスタマイズ可能な時計を表示。
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - Appleデバイス（macOS & iOS）向けのDNS変更およびパフォーマンスベンチマークツール。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/dns-optimizer/id6741016224?platform=mac)
+* [Deskmap](https://softquill.dev/deskmap) - すべてのディスプレイで、デスクトップアイコンの背後に自分の街の地図を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/deskmap/id6829303646?platform=mac) ![][NAT]
 * [Desktop Control](https://desktopctl.com/) - AIエージェント向けに画面・マウス・キーボードで任意のアプリを操作できるローカルCLI。 [![][OSS]](https://github.com/yaroshevych/desktopctl) ![][FREE]
 * [DeskWeb](https://github.com/FernandoWahl/deskweb) - 任意の Web ページをデスクトップの壁紙にします。ディスプレイごとに URL を設定でき、Vue で書くライブウィジェットも置けます。 ![][FREE]
 * [DevKnife](https://devknife.app) - ネットワークスキャンからJSON整形まで、日々の開発タスクをこなすネイティブMacアプリ。
