@@ -1812,6 +1812,7 @@ Awesome Mac
 * [PanelBar](https://github.com/Retromadee/PanelBar) - macOS 13〜15向けのメニューバー用コントロールパネル。コントロールの移動、サイズ変更、追加、削除ができ、自分のショートカットやアプリも追加可能。 [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
 * [Peninsula](https://github.com/Celve/Peninsula) - ウィンドウ切り替え、通知、ファイルストレージに焦点を当てたmacOS用ダイナミックペニンシュラ。 [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
 * [PowerMeister](https://naden.co) - MacBookのエネルギーを節約し、バッテリー寿命を改善。
+* [ProcessX](https://avantigroupai.github.io/processx-web/) - ライブの CPU、GPU、メモリを表示し、バックグラウンドの高負荷プロセスを macOS のバックグラウンド帯へワンクリックで可逆的に移し、ハード CPU 上限とディスク空き容量の診断も備えた無料のメニューバー型プロセスエクスプローラー。 [![][OSS]](https://github.com/avantigroupai/ProcessX) ![][FREE] ![][NAT]
 * [Profisor](https://github.com/yefga/Profisor) - メニューバーから現在のプロジェクトの Xcode プロビジョニングプロファイルを切り替え。 [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - CPU、メモリ、温度、ファン、ネットワーク、ディスク、電力、バッテリーの状態をリアルタイム表示するメニューバー型システムモニター。 [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
 * [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) - 自分のペットが CPU 負荷に合わせて走る軽量なメニューバーモニターで、GPU・メモリ・スワップの使用状況も確認できます。 [![][OSS]](https://github.com/aliaksandryasiukatsis/purrcore) ![][FREE] ![][NAT]
