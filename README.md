@@ -1060,6 +1060,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Enconvo](https://www.enconvo.com/) - AI agent that understands your screen and completes tasks across apps.
 * [Even](https://even.dev) - Desktop workspace that runs Claude Code, Codex, opencode and Grok in real terminal panes, each in its own git worktree, with a built-in browser agents drive over MCP. ![][FREE]
 * [Fazm](https://fazm.ai) - Open-source voice-controlled AI agent for apps, files, and workflows. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
+* [FigmaMCP](https://figmamcp.dev) - Mac app and Figma plugin that let Claude Code or Codex read and edit the Figma file you have open, with no Figma API token and no call quota. ![][FREE]
 * [Flock](https://github.com/Divagation/flock) - Terminal multiplexer for running multiple Claude Code and shell sessions in one workspace. [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - AI assistant that works across apps with model and context integration.
 * [Footbridge](https://github.com/mrahmadt/footbridge) - Open-source menu bar app that gives MCP clients such as Claude and ChatGPT per-client access to Messages, iCloud Drive, Reminders, Notes, Mail, Calendar, and Contacts on your Mac. [![][OSS]](https://github.com/mrahmadt/footbridge) ![][FREE] ![][NAT]
