@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:45:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:17:04 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Meet Float</title>
+      <link>https://github.com/chdominguez/meet-float</link>
+      <guid isPermaLink="false">9c729106259dbaafecc4dfd94475c291f4204b10:Meet Float</guid>
+      <pubDate>Sat, 26 Dec 2026 12:17:04 GMT</pubDate>
+      <category>Communication / Collaboration and Team Tools</category>
+      <description>Category: Communication / Collaboration and Team Tools
+App: Meet Float
+Description: Open-source always-on-top floating window with call controls for Google Meet in Safari.
+Open Source: https://github.com/chdominguez/meet-float
+Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10</description>
+      <content:encoded><![CDATA[Category: Communication / Collaboration and Team Tools<br/>App: Meet Float<br/>Description: Open-source always-on-top floating window with call controls for Google Meet in Safari.<br/>Open Source: https://github.com/chdominguez/meet-float<br/>Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10]]></content:encoded>
+    </item>
     <item>
       <title>MergeFolders</title>
       <link>https://github.com/Davin-X/mergefolders</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/abooodbah/leanrows
 Commit: Add LeanRows to Others (#6034)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0</description>
       <content:encoded><![CDATA[Category: Reading and Writing Tools / Others<br/>App: LeanRows<br/>Description: Open-source viewer for CSV, TSV, JSONL and log files too large for Excel that keeps only the visible rows in memory (the macOS build is a preview).<br/>Website: https://abooodbah.github.io/leanrows/<br/>Open Source: https://github.com/abooodbah/leanrows<br/>Commit: Add LeanRows to Others (#6034)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0]]></content:encoded>
-    </item>
-    <item>
-      <title>UsageOS</title>
-      <link>https://usageos.app/</link>
-      <guid isPermaLink="false">15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b:UsageOS</guid>
-      <pubDate>Sun, 20 Dec 2026 08:00:38 GMT</pubDate>
-      <category>Utilities / Productivity</category>
-      <description>Category: Utilities / Productivity
-App: UsageOS
-Description: Open-source time tracker that shows where your time goes by app, website and project, with all data kept on your Mac.
-Website: https://usageos.app/
-Open Source: https://github.com/f-gozie/usage-os
-Commit: Add UsageOS to Productivity (#6042)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
-      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: UsageOS<br/>Description: Open-source time tracker that shows where your time goes by app, website and project, with all data kept on your Mac.<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
     </item>
   </channel>
 </rss>
