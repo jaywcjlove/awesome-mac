@@ -229,6 +229,7 @@ Awesome Mac
 * [Neovim](https://github.com/neovim/neovim) - 拡張性と使いやすさに重点を置いたVimフォーク。 [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [Nova](https://nova.app/) - Panic製の美しく、高速で、柔軟なネイティブMacコードエディタ。
 * [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - シンプルで集中できるメモ帳。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
+* [Skyed](https://skyed.skyak.tech) - シンタックスハイライトを備えた、小さくて高速なプレーンテキストエディタ。 [![][OSS]](https://github.com/skyaktech/skyed) ![][FREE]
 * [Sublime Text](http://www.sublimetext.com/3) - 高速なインターフェースと豊富なプラグインを備えたテキストエディタ。プラグインの詳細は[Sublime Text Plugins](editor-plugin-ja.md#sublime-text-plugin)をご覧ください。 [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)
 * [SubEthaEdit](https://subethaedit.net/) - いつでもどこでもコーディング、ライティング、コラボレーションができる強力なエディタ！ [![][OSS]](https://github.com/subethaedit/SubEthaEdit)
 * [Textida](https://github.com/nks-hub/textida) - 16進数、Markdown、構造化データの表示に対応した大容量ファイル向けテキストエディタ。 [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
