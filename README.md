@@ -588,6 +588,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Patterns](https://krillapps.com/patterns/) - Regular expression editor.
 * [Regex](https://motionobj.com/regex/) - Regular expression testing tool with an emphasis on simplicity.
+* [RegEx Lab](https://sovio.co/regex-lab/) - Regular expression tester that highlights matches and capture groups, with replace and a cheat sheet. [![][APP]](https://apps.apple.com/app/id1252988123?platform=mac)
 * [RegExRX](https://www.mactechnologies.com/index.php?page=downloads#regexrx) - Development tool for regular expressions.
 * [RegexMate](https://apps.apple.com/app/6479819388?platform=mac) - A regular expression testing tool with a built-in quick reference guide.
 

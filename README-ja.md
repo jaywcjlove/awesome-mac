@@ -589,6 +589,7 @@ Awesome Mac
 
 * [Patterns](http://krillapps.com/patterns/) - 正規表現エディター。
 * [Regex](https://motionobj.com/regex/) - シンプルさを重視した正規表現テストツール。
+* [RegEx Lab](https://sovio.co/regex-lab/) - マッチとキャプチャグループをハイライト表示し、置換とチートシートも備えた正規表現テストツール。 [![][APP]](https://apps.apple.com/app/id1252988123?platform=mac)
 * [RegExRX](http://www.mactechnologies.com/index.php?page=downloads#regexrx) - 正規表現用の開発ツール。
 * [RegexMate](https://apps.apple.com/app/6479819388?platform=mac) - クイックリファレンスガイドを内蔵した正規表現テストツール。
 
