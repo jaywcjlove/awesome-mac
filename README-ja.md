@@ -2188,6 +2188,7 @@ Awesome Mac
 * [Topit](https://github.com/lihaoyun6/Topit) - 任意のウィンドウを画面の最前面に固定。 [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](http://totalspaces.binaryage.com/) - ワークスペースの切り替えや把握をしやすくする管理ツール。
 * [WindowShade](https://windowshade.aaronlau.me/en/) - タイトルバーをダブルクリックすると、ウィンドウがその場で細いバーに巻き上がります。ピン留めプレビューとピクチャ・イン・ピクチャにも対応。 [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
+* [WindSpace](https://windseed.app/windspace) - キーボードによるウィンドウスナップ、マルチディスプレイ配置、クリップボード履歴、高速アプリ切替を備えたネイティブ macOS 生産性ツール。 ![][NAT]
 * [WinPlug](https://winplug.app/) - Windowsから乗り換えた人向けに、ウィンドウプレビュー付きのWindows風タスクバー、ウィンドウ単位のAlt-Tab、スクリーンショットツール、Ctrlショートカットをひとつにまとめたアプリ。
 * [yabai](https://github.com/koekeishiya/yabai) - キーボード操作中心のタイル型ウィンドウマネージャー。 [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
 
