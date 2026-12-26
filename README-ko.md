@@ -893,6 +893,7 @@ Awesome Mac
 * [Frink](https://frink.dev) - 이미 사용 중인 AI 코딩 에이전트 프로바이더 전반에서 병렬 에이전트와, 스케줄, 웹훅 또는 Linear, Sentry 같은 도구의 이벤트로 트리거되는 다단계 커스텀 워크플로를 실행하는 데스크톱 우선 오픈 소스(MIT) 애플리케이션. [![][OSS]](https://github.com/benord-labs/frink) ![][FREE]
 * [frugl](https://github.com/ambujone/frugl) - 학습을 시작하기 전에 메모리를 계획하고 Apple Silicon, CPU, CUDA에서 소형 모델을 학습하는, LLM 구축을 위한 오픈 소스 프로그래밍 언어이자 컴파일러. [![][OSS]](https://github.com/ambujone/frugl) ![][FREE]
 * [Gemini Collector](https://github.com/FirenzeLor/gemini-collector) - Google Gemini 대화, 첨부 파일, AI 생성 미디어를 JSON으로 로컬에 백업. [![][OSS]](https://github.com/FirenzeLor/gemini-collector) ![][FREE]
+* [Gemini Web Studio](https://github.com/Luckycat133/gemini-web-app) - 원클릭 설정으로 Codex, Claude Code, OpenCode, Zed를 로컬 Gemini Web 세션으로 라우팅하고 실시간 TTFT/큐 텔레메트리 및 MCP 관리를 지원하는 네이티브 macOS SwiftUI 컨트롤 허브 겸 메뉴바 앱. [![][OSS]](https://github.com/Luckycat133/gemini-web-app) ![][FREE] ![][NAT]
 * [Gesher](https://github.com/EphraimElgrabli/gesher) - AI 어시스턴트가 Apple 메모, 미리 알림, 캘린더, 연락처, 지도, 날씨, Freeform을 읽고 편집할 수 있게 해 주는 오픈 소스 MCP 서버 및 CLI. [![][OSS]](https://github.com/EphraimElgrabli/gesher) ![][FREE]
 * [Godmode Bot](https://usegodmode.com) - Claude 구독을 전용 브라우저에서 사용자의 로그인 정보로 컴퓨터 작업을 처리하는 상주 에이전트 팀으로 바꿔 주는 AI 동료.
 * [GroAsk](https://groask.com) - 선택한 텍스트를 AI 어시스턴트와 CLI 에이전트로 보내는 메뉴 막대 런처.
