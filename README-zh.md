@@ -1479,6 +1479,7 @@ Awesome Mac
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - 使用设备端 Apple Intelligence 就地翻译或改写所选文本，可选正式或非正式语气。 [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - 简洁的词典与翻译工具，用于查词和翻译文本。 [![][OSS]](https://github.com/tisfeng/Easydict)
 * [eudic](https://www.eudic.net/v4/en/app/download) - 欧路词典,权威的英语词典软件 英语学习者必备的工具
+* [Gramfix](https://gramfix.app/) - 使用键盘快捷键修正所选文本的语法和拼写，支持内置服务或自备 OpenAI API 密钥。 ![][FREE]
 * [Grammarly](https://app.grammarly.com/) - 修正英语语法及用语
 * [iText](https://toolinbox.net/iText/) - 截图识别文字、翻译  [![][APP]](https://apps.apple.com/cn/app/itext-ocr-translator/id1314980676?platform=mac)
 * [iTranslate](http://www.itranslate.com/) - 支持文本、网页和多语言翻译的翻译应用。 ![][FREE]
