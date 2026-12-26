@@ -1642,6 +1642,7 @@ Awesome Mac
 * [Final2x](https://github.com/Tohrusky/Final2x) - 这是一个强大的工具，允许使用多种模型对图像进行任意大小的超分辨率处理，旨在提高图像的分辨率和质量，使其更加清晰和详细。[![][OSS]](https://github.com/Tohrusky/Final2x) ![][FREE]
 * [f.lux](https://justgetflux.com/) - 自动调整您的电脑屏幕，以匹配亮度。![][FREE]
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - 通过菜单栏或快捷键快速切换灰度显示。 [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
+* [Flick (Oarlight)](https://github.com/Oarlight/flick) - 开源快捷动作面板，按鼠标侧键在光标旁呼出，下半区随当前应用切换。 [![][OSS]](https://github.com/Oarlight/flick) ![][FREE]
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - 在菜单栏快速调用功能键。 [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - 按项目整理应用、链接和文件的工作台。 [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
 * [Glide](https://github.com/Vatsal057/Glide) - 免费、轻量的触控板手势、物理边缘滑块、TrackPoint 模式与全局快捷键工具。 [![][OSS]](https://github.com/Vatsal057/Glide) ![][FREE] ![][NAT]
