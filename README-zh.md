@@ -1857,6 +1857,7 @@ Awesome Mac
 * [DynamicHorizon](https://dynamichorizon.app) - 为刘海区域加入媒体控制、通知和系统状态。
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - 以 MacBook 刘海为中心的控制中心，包含系统指标、媒体控制、快速笔记、屏幕录制和任务配置。 [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
 * [Notchly](https://notchly.xyz) - 适用于 macOS 的轻量级 Dynamic Island，支持 AI 编码代理通知。 [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
+* [Notchme](https://notchme.xyz) - 开源刘海应用，显示编码代理会话，无需回到终端即可批准权限请求和回答问题。 [![][OSS]](https://github.com/capybara-brain346/notchme) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - 将 MacBook 刘海变成实时活动和控制中心，集成音乐、文件、剪贴板、日历、笔记和工具。 [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - 通过 SSH 监控远程 NVIDIA GPU 服务器的开源菜单栏应用。 [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - 在菜单栏下方和程序坞上挂起圣诞彩灯，还有会落在窗口上的雪花。 [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]

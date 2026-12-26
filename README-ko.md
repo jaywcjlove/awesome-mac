@@ -1490,6 +1490,7 @@ Awesome Mac
 * [Nightbar](https://nightbar.app) - 어떤 배경화면에서도 메뉴 막대를 검은 바탕에 흰색 아이콘으로 표시해 노치가 자연스럽게 섞이도록 합니다. ![][FREE] ![][NAT]
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - 시스템 지표, 미디어 제어, 빠른 메모, 화면 녹화, 작업 프로필을 갖춘 MacBook 노치 중심의 컨트롤 센터. [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
 * [Notchly](https://notchly.xyz) - AI 코딩 에이전트 알림을 지원하는 macOS용 경량 Dynamic Island입니다. [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
+* [Notchme](https://notchme.xyz) - 코딩 에이전트 세션을 노치에 표시하고, 터미널로 돌아가지 않고도 권한 요청을 승인하고 질문에 답할 수 있는 오픈 소스 앱. [![][OSS]](https://github.com/capybara-brain346/notchme) ![][FREE] ![][NAT]
 * [NotificationNanny](https://chessper53.github.io/NotificationNanny/) - 알림 배너의 위치와 모양을 바꾸고 알림 센터 패널을 사용자 지정 패널로 대체할 수 있는 앱. [![][OSS]](https://github.com/chessper53/NotificationNanny) ![][FREE] ![][NAT]
 * [PanelBar](https://github.com/Retromadee/PanelBar) - macOS 13~15용 메뉴 막대 제어 패널로, 컨트롤을 이동, 크기 조절, 추가, 제거하고 직접 만든 단축어와 앱도 추가할 수 있음. [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
 * [Pokelet](https://smcnab1.github.io/pokelet/) - 애니메이션 캐릭터와 클릭 효과, 사운드로 마우스 커서에 개성을 더하는 가볍고 재미있는 macOS 앱. [![][OSS]](https://github.com/smcnab1/pokelet) ![][FREE] ![][NAT]
