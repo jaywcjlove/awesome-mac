@@ -537,7 +537,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Mailtrap Local](https://github.com/mailtrap/mailtrap-local) - Open-source local email sandbox that catches every email your app sends over SMTP, with a web UI and JSON API to inspect them. [![][OSS]](https://github.com/mailtrap/mailtrap-local) ![][FREE]
 * [Medio](https://github.com/nuance-dev/medio) - A native, lightweight text diff tool with a clean UI and real-time highlighting. [![][OSS] ![][FREE]](https://github.com/nuance-dev/medio)
 * [mirroir-mcp](https://mirroir.dev) - Open-source MCP server and CLI that lets AI agents see, tap, swipe and type on a real iPhone through iPhone Mirroring, without Developer Mode or Xcode. [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
-* [MJML](https://mjmlio.github.io/mjml-app/) - Create responsive emails with a semantic syntax and rich components. [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
+* [MJML](https://mjmlio.github.io/mjml-app/) - Create responsive emails with a semantic syntax and rich components. [![OSS][OSS Icon]](https://github.com/mjmlio/mjml) ![][FREE]
+* [MirrorDroid](https://zaynstack.com/en/apps/mirrordroid/) - Mirror and control an Android phone from a Mac: USB or Wi-Fi, screen recording, camera and desktop modes, with a game mode for controllers. ![][FREE]
 * [NameQuick](https://namequick.app) - AI-powered file renaming tool for macOS
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - Local web development environment with Apache, per-site PHP versions, databases and local HTTPS. [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
 * [NovaCast](https://app.needai.top/app/novacast) - Menu bar bridge that keeps Xcode wireless iPhone debugging working across subnets over Tailscale, Netbird, or ZeroTier. ![][NAT]
@@ -1931,6 +1932,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Sweep](https://github.com/amlun/sweep) - Open-source cleanup and space-organization tool that lists caches, logs, developer-tool and AI-tool data for review; scans are read-only, results stay unchecked by default, and nothing moves to the Trash until you confirm. [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - Open-source cleaner that uninstalls apps with their files, finds leftovers of apps you already deleted, clears developer caches, shows disk usage and resets broken settings, moving everything to the Trash. [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - Open-source disk cleaner that only moves items to the Trash and checks whether your project scripts still reference a duplicate before removing it. [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [ZaynCleaner](https://zaynstack.com/en/apps/zayncleaner/) - Mac cleaner that lists every cache, developer and AI tool leftover with its size and deletes nothing without approval; includes an uninstaller, a live disk map and a plain-language system monitor. ![][FREE]
 
 ### File Organization Tools
 
