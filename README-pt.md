@@ -1893,6 +1893,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Magic Switch](https://magic-switch.com/) - Alterne o Magic Keyboard, o Mouse e o Trackpad da Apple entre vários Macs.
 * [MagicInput](https://bullfighterstudio.com/magicinput) - Compartilhe um teclado e um mouse entre um Mac e um PC com Windows movendo o ponteiro além da borda da tela, com sincronização da área de transferência e transferência de arquivos. [![][OSS]](https://github.com/betoxf/Magicinput) ![][FREE]
 * [nnScreenshots](https://www.nearnorthsoftware.com/software/screenshots.php) - Capture capturas de tela periódicas para revisar o seu dia e preencher folhas de horas.
+* [Nova Health](https://softquill.dev/nova-health) - Mostra passos, sono, coração e treinos do Apple Health, Ultrahuman, Withings e Strava em um único painel, com os dados no seu Mac. ![][FREE]
 * [OmniPlan](https://www.omnigroup.com/omniplan/) - A melhor forma de visualizar, manter e simplificar os seus projetos. Gestão de projetos facilitada.
 * [OpenClip](https://getopenclip.app) - Barra de ação flutuante leve para macOS que transforma o texto selecionado em ações instantâneas. [![][OSS]](https://github.com/ganeshmshetty/openclip) ![][FREE]
 * [OpenIn](https://loshadki.app/openin4/) - Assuma o controle dos apps instalados no seu Mac [![][APP]](https://apps.apple.com/us/app/openin-4-advanced-link-handler/id1643649331?platform=mac)
