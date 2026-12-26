@@ -1659,6 +1659,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) - Monitor leve que mostra seu pet correndo na barra de menus no ritmo da CPU e exibe o uso de GPU, memória e swap. [![][OSS]](https://github.com/aliaksandryasiukatsis/purrcore) ![][FREE] ![][NAT]
 * [Quickgif](https://quickgif.app/) - Encontre e compartilhe GIFs rapidamente. ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) - App simples para macOS na barra de menus para ver e interagir com lembretes. [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
+* [Reset Bell](https://ericrolph.com/reset-bell.html) - Notificações silenciosas na barra de menus quando Anthropic, OpenAI ou Google redefinem os limites de uso do Claude Code, Codex ou Antigravity. [![][OSS]](https://github.com/eric-rolph/reset-bell) ![][FREE] ![][NAT]
 * [RewriteBar](https://rewritebar.com/) - Um app para macOS na barra de menus que ajuda você a escrever seu texto com a ajuda de IA.
 * [Second Clock](https://sindresorhus.com/second-clock) - Mostre um segundo relógio para outro fuso horário na barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
 * [Sheer](https://github.com/AzurLiu/sheer) - Traz a barra de menus transparente no estilo do macOS 26 para o macOS 15, deixando o papel de parede aparecer por trás dela. [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
