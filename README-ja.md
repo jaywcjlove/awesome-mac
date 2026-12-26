@@ -1815,6 +1815,7 @@ Awesome Mac
 * [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) - 自分のペットが CPU 負荷に合わせて走る軽量なメニューバーモニターで、GPU・メモリ・スワップの使用状況も確認できます。 [![][OSS]](https://github.com/aliaksandryasiukatsis/purrcore) ![][FREE] ![][NAT]
 * [Quickgif](https://quickgif.app/) - GIFを素早く見つけて共有。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) - リマインダーを表示・操作するシンプルなmacOSメニューバーアプリ。 [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
+* [Reset Bell](https://ericrolph.com/reset-bell.html) - Anthropic、OpenAI、GoogleがClaude Code、Codex、Antigravityの使用上限をリセットした際に通知する静かなメニューバーアプリ。 [![][OSS]](https://github.com/eric-rolph/reset-bell) ![][FREE] ![][NAT]
 * [RewriteBar](https://rewritebar.com/) - AIの支援でテキストを書くのを助けるmacOSメニューバーアプリ。
 * [Second Clock](https://sindresorhus.com/second-clock) - メニューバーに別のタイムゾーンの時計を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
 * [Sheer](https://github.com/AzurLiu/sheer) - macOS 15 に macOS 26 風の透明なメニューバーをもたらし、壁紙を透かして表示します。 [![][OSS]](https://github.com/AzurLiu/sheer) ![][FREE] ![][NAT]
