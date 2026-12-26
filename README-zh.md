@@ -1954,6 +1954,7 @@ Awesome Mac
 ### 待办事项工具
 
 * [2Do](http://www.2doapp.com/) - 比较好的 TODO 应用程序。
+* [ASMO](https://asmo.entropinia.com/zh/) - 像写文档一样用的计划本，和苹果日历、提醒事项双向同步，编程 agent 可以通过命令行和 MCP 使用。 [![][OSS]](https://github.com/realAllenSong/ASMO) ![][FREE]
 * [Day-O 2](http://www.shauninman.com/archive/2016/10/20/day_o_2_mac_menu_bar_clock) - 菜单日历更换内置日历。![][FREE]
 * [Fantastical](https://flexibits.com/fantastical) - 日历应用程序，你将管理好生活。
 * [Focus](https://masterbuilders.io) - 一个漂亮的番茄工作法为基础的时间管理工具。 [![][APP]](https://apps.apple.com/cn/app/focus-productivity-timer/id777233759?platform=mac)
