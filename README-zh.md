@@ -1644,6 +1644,7 @@ Awesome Mac
 * [Freeter](https://freeter.io/) - 按项目整理应用、链接和文件的工作台。 [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
 * [Glide](https://github.com/Vatsal057/Glide) - 免费、轻量的触控板手势、物理边缘滑块、TrackPoint 模式与全局快捷键工具。 [![][OSS]](https://github.com/Vatsal057/Glide) ![][FREE] ![][NAT]
 * [Hammerspoon](http://www.hammerspoon.org/) - 功能强大的自动化工具，Lua 脚本驱动，支持窗口管理。[![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
+* [Hangar](https://softquill.dev/hangar) - 适用于 macOS 26 的 Launchpad 替代品，支持文件夹、搜索、触发角和 iCloud 同步。 ![][FREE] ![][NAT]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - 为 Touch Bar 点击加入触觉反馈。 [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [Hook for Mac](https://hookproductivity.com/) - 关联文件、邮件和笔记，方便快速跳转。
 * [HTTrack](http://www.httrack.com) - 可以下载整个网站和离线浏览。![][FREE]
