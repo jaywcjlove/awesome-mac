@@ -1338,6 +1338,7 @@ Awesome Mac
 * [Recordia](https://sindresorhus.com/recordia) - メニューバーまたはグローバルキーボードショートカットで直接オーディオを録音。 [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
 * [Omniplayer](https://okaapps.com/product/1470926410#) - Mac上で最高のメディアプレイヤー。ほぼすべてのフォーマットに対応。 [![][APP]](https://apps.apple.com/app/id1470926410?platform=mac)
 * [Kaset](https://github.com/sozercan/kaset) - ライブラリ、歌詞、ポッドキャストに対応したオープンソースのYouTube Musicクライアント。 [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
+* [YAMS Analyzer](https://yams.zhuwenq.cc/en/analyzer/) - 動画ファイルやライブ配信をフレーム単位で解析し、参照画像を比較して必要な区間を書き出せるツール。 [![][OSS]](https://github.com/Leonezz/media-server) ![][FREE]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - プラグイン拡張に対応したYouTube Musicデスクトッププレーヤー。 [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
 * [YouTube Music Desktop](https://ytmdesktop.app/) - YouTube Music用の無料クロスプラットフォームデスクトッププレイヤー。 [![][OSS]](https://github.com/ytmdesktop/ytmdesktop) ![][FREE]
 * [YPlayer](https://www.engineerdraft.com/en/yplayer/) - ライブキャプション、オーディオ/ビデオ文字起こし、字幕翻訳のための多機能アプリ。
