@@ -2348,6 +2348,7 @@ Awesome Mac
 * [Highball](https://gethighball.com) - Wine を通じて Apple Silicon で Windows ゲームを実行し、オープンな互換性データベースからゲームごとにグラフィックス層（DXMT、DXVK、D3DMetal）を選びます。 [![][OSS] ![][FREE]](https://github.com/gauthierpiarrette/highball)
 * [InputConfig](https://inputconfig.com) - ゲームコントローラーやアダプティブコントローラーをマウスとキーボードとして使えるようにする、アクセシビリティのために作られたオープンソースのコントローラー・MIDI・キーボードマッピングツール。 [![][OSS] ![][FREE]](https://github.com/ryleighnewman/InputConfig) [![][APP]](https://apps.apple.com/us/app/inputconfig/id6777759147)
 * [KChess](https://ketansingrole.github.io/KChess/) - Stockfish との対局や Lichess でのレート戦、Stockfish による対局の振り返り、Lichess のパズルでのトレーニングができるオープンソースのチェスアプリ。 [![][OSS] ![][FREE]](https://github.com/ketansingrole/KChess)
+* [Obelisk](https://getobelisk.app/) - Apple Silicon Mac 向けの統合ゲームランチャーで、Steam、Epic Games、GOG、Xbox のライブラリをまとめ、対応する Windows ゲームを自動でセットアップします。 [![][OSS] ![][FREE]](https://github.com/Zagrios/Obelisk)
 * [OpenEmu](http://openemu.org/) - 複数の家庭用ゲーム機に対応したレトロゲーム向けエミュレーターフロントエンド。 [![][OSS] ![][FREE]](https://github.com/OpenEmu/OpenEmu)
 * [Pause Anything](https://hollowbit.dev/pause-anything/) - キーを 1 回押すだけで、ムービーシーンや Wine で動く Windows ゲームも含め、ゲームを一時停止します。ウィンドウが氷に覆われ、再開すると砕けます。 [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/pause-anything)
 * [PlayCover](https://github.com/PlayCover/PlayCover) - Apple Silicon MacでiOSアプリやゲームをマウス、キーボード、コントローラーのサポート付きで実行。 [![][OSS] ![][FREE]](https://github.com/PlayCover/PlayCover)
