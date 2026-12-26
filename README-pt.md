@@ -901,6 +901,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Anthora](https://barryanders.github.io/anthora/) - Biblioteca local de fotos e vídeos para navegar, pesquisar e revisar duplicatas em pastas e unidades montadas. [![][OSS]](https://github.com/barryanders/Anthora) ![][FREE]
 * [APNGb](https://github.com/mancunianetz/APNGb) - App montador/desmontador de imagens PNG. [![][OSS]](https://github.com/mancunianetz/APNGb) ![][FREE]
 * [Apolo](https://apolo.webcafeina.com/en/) - Otimizador de imagens de código aberto que comprime e converte para WebP, AVIF, JPEG XL, JPEG e PNG, mostrando a perda e sua pontuação SSIMULACRA 2 antes de salvar. [![][OSS]](https://github.com/webcafeina/Apolo) ![][FREE]
+* [Arbor](https://arborcurator.com/) - Organizador de imagens que nomeia e arquiva fotos e capturas de tela no seu dispositivo com as regras que você define, com planos gratuito e pago. ![][NAT]
 * [Aspect](https://aspect.bildhuus.com) - App de organização de fotos com sincronização ponto a ponto. ![][FREE]
 * [Lap](https://github.com/julyx10/lap) - Gerenciador local de fotos para navegar e organizar bibliotecas de mídia pessoais offline. [![][OSS]](https://github.com/julyx10/lap) ![][FREE]
 * [Couleurs](https://couleursapp.com) - App simples para capturar e ajustar as cores que você vê na tela. ![][FREE]

@@ -960,6 +960,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Anthora](https://barryanders.github.io/anthora/) - Local photo and video library for browsing, searching, and reviewing duplicates across folders and mounted drives. [![][OSS]](https://github.com/barryanders/Anthora) ![][FREE]
 * [APNGb](https://github.com/mancunianetz/APNGb) - PNG image assembler/disassembler app. [![][OSS]](https://github.com/mancunianetz/APNGb) ![][FREE]
 * [Apolo](https://apolo.webcafeina.com/en/) - Open-source image optimizer that compresses and converts to WebP, AVIF, JPEG XL, JPEG and PNG, showing the loss and its SSIMULACRA 2 score before saving. [![][OSS]](https://github.com/webcafeina/Apolo) ![][FREE]
+* [Arbor](https://arborcurator.com/) - Picture organizer that names and files photos and screenshots on your device using rules you set, with free and paid plans. ![][NAT]
 * [Aspect](https://aspect.bildhuus.com) - Photo organization app with peer-to-peer sync. ![][FREE]
 * [Lap](https://github.com/julyx10/lap) - Local photo manager for browsing and organizing personal media libraries offline. [![][OSS]](https://github.com/julyx10/lap) ![][FREE]
 * [Couleurs](https://couleursapp.com) - Simple app for grabbing and tweaking the colors you see on your screen. ![][FREE]
