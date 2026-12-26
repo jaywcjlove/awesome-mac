@@ -891,6 +891,7 @@ Awesome Mac
 * [Dropbox](https://www.dropbox.com/) - Dropboxアプリは簡単なスクリーンショットのキャプチャと共有を提供。 ![][FREE]
 * [Flameshot](https://github.com/flameshot-org/flameshot) - 強力でありながらシンプルなスクリーンショットソフトウェア。 ![][OSS] ![][FREE]
 * [Glint](https://github.com/brentc22/glint) - 共有する前に、メールアドレス、IBAN、カード番号、APIキーをデバイス上で検出してモザイク処理するオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
+* [Kare](https://kare.dmparis.fr) - 画面の任意の範囲にある文字や表をコピーするメニューバーアプリ。Excel や Numbers に貼り付けると値が 1 つずつセルに入り、macOS のオンデバイス認識を使い、アカウントは不要。
 * [Lightshot](https://app.prntscr.com/) - カスタマイズ可能なスクリーンショットを撮る最速の方法。 ![][FREE]
 * [Lumela](https://github.com/tw4/lumela) - メールアドレス、カード番号、IPアドレス、APIキーをデバイス上のOCRで検出してぼかし、スクリーンショットを美しく整えるクロスプラットフォームのツール。 [![][OSS]](https://github.com/tw4/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - 画面録画、スクロールキャプチャ、OCRに対応したスクリーンショット注釈ツール。 [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
