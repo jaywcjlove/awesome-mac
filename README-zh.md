@@ -1527,6 +1527,7 @@ Awesome Mac
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 恶意软件会自行安装，以确保它在重新引导时自动重新执行。
 * [BTC Migration Kit](https://btcmigrationkit.com) - 开源工具，找出公钥已在链上公开的比特币输出（BIP 362），并生成未签名的 PSBT，用你现有的签名设备转移它们。 [![][OSS]](https://github.com/btcmigrationkit/btc-migration-kit)
 * [ClearanceKit](https://craigjbass.github.io/clearancekit/) - 用于受保护路径的策略式文件访问控制工具。 [![][OSS]](https://github.com/craigjbass/clearancekit) ![][NAT]
+* [Curtain](https://clydetools.com/) - 面向 AI 屏幕代理（OpenAI Skydive、Claude CUA）与屏幕共享的原生 Swift 6 隐私黑幕与防误触护盾，无需录屏权限。 ![][NAT]
 * [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - 用于扫描 dylib 劫持风险应用的工具。 ![][FREE]
 * [Encrypto](https://macpaw.com/encrypto) - 免费加密工具，用于加密文件和文件夹
 * [fob](https://getfob.app) - 将 SSH 密钥保存在 Secure Enclave 中、每次使用都需 Touch ID 验证的菜单栏 SSH 代理。 [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]

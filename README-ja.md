@@ -1570,6 +1570,7 @@ Awesome Mac
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - 何かが永続的にインストールされるたびにアラートを出す。 [![][OSS]](https://github.com/objective-see/BlockBlock)
 * [BTC Migration Kit](https://btcmigrationkit.com) - 公開鍵がすでにチェーン上に現れているビットコインの出力（BIP 362）を見つけ、今使っている署名デバイスで移すための未署名 PSBT を作るオープンソースツール。 [![][OSS]](https://github.com/btcmigrationkit/btc-migration-kit)
 * [ClearanceKit](https://craigjbass.github.io/clearancekit/) - 保護パス向けのポリシーベースファイルアクセス制御ツール。 [![][OSS]](https://github.com/craigjbass/clearancekit) ![][NAT]
+* [Curtain](https://clydetools.com/) - OpenAI SkydiveやClaude CUAなどのAIスクリーンエージェントや画面共有向けの、画面収録権限不要なネイティブSwift 6プライバシー遮蔽・誤クリック防止ツール。 ![][NAT]
 * [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - dylibハイジャックの危険があるアプリを検査するツール。 [![][OSS]](https://github.com/objective-see/DylibHijackScanner) ![][FREE]
 * [fob](https://getfob.app) - SSH鍵をSecure Enclaveに保存し、使用のたびにTouch IDで認証するメニューバー型SSHエージェント。 [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
 * [Hey Mac](https://heymacapp.com/) - デバイス上の顔認識でロック画面を解除し、選択したアプリをプライバシーシールドで保護するツール。 [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]

@@ -1585,6 +1585,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - Me: "Please alert me whenever anything is persistently installed." BlockBlock: "You got it" [![][OSS]](https://github.com/objective-see/BlockBlock)
 * [BTC Migration Kit](https://btcmigrationkit.com) - Open-source tool that finds the Bitcoin outputs whose public key is already on the chain (BIP 362) and prepares unsigned PSBTs to move them with the signer you already use. [![][OSS]](https://github.com/btcmigrationkit/btc-migration-kit)
 * [ClearanceKit](https://craigjbass.github.io/clearancekit/) - Policy-based file access control tool for protected paths. [![][OSS]](https://github.com/craigjbass/clearancekit) ![][NAT]
+* [Curtain](https://clydetools.com/) - Native Swift 6 privacy blackout and click-blocking shield for AI screen agents (OpenAI Skydive, Claude CUA) and screen sharing, with zero Screen Recording permission. ![][NAT]
 * [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - Utility for scanning apps vulnerable to dylib hijacking. [![][OSS]](https://github.com/objective-see/DylibHijackScanner) ![][FREE]
 * [fob](https://getfob.app) - Menu bar SSH agent that keeps keys in the Secure Enclave and gates every use behind Touch ID. [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
 * [Hey Mac](https://heymacapp.com/) - On-device face unlock for the lock screen and privacy shields for selected apps. [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]
