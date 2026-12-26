@@ -2404,6 +2404,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [RealVNC](https://www.realvnc.com) - The original and best software for remote access across desktop and mobile.
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - Remote connection manager for multiple protocols. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - Yet another remote desktop software. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
+* [Skywire](https://skywireremote.com) - Menu bar app for seeing and controlling your Mac from your iPhone by touch or voice, over Wi-Fi or Tailscale.
 * [Steam Link](https://apps.apple.com/us/app/steam-link/id1246969117?platform=mac) - The Steam Link app allows you to play your Steam games across all your computers. ![][FREE]
 * [Sunshine](https://github.com/LizardByte/Sunshine) - Self-hosted game stream host for Moonlight. [![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/en) - Remote support and screen sharing tool. ![][FREE]
