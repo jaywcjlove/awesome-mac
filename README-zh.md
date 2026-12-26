@@ -2262,6 +2262,7 @@ Awesome Mac
 * [Glass](https://glassdesk.dev) - 面向 Mac 和 Linux 的低延迟远程桌面，可通过任意浏览器查看，查看端无需安装任何软件。[![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - 专为远程 Mac、Tailscale 发现、屏幕共享和 SSH 设计的轻量级菜单栏启动器。 [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - 开源的远程桌面与远程协助工具，会话端到端加密。[![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
+* [KVMate](https://kvmate.s7i.dev) - 开源应用，可控制支持 Intel AMT 的电脑的屏幕、键盘和电源，在 BIOS 设置中也能使用。[![][OSS]](https://github.com/s7i-labs/kvmate) ![][FREE]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRP 的 GUI 客户端，一键将本地服务发布到互联网。 [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - 高画质且低延时的游戏串流 [![][OSS] ![][FREE]](https://github.com/moonlight-stream/moonlight-qt)
 * [Parsec](https://parsec.app/) - 低延迟远程桌面与游戏串流工具。
