@@ -1583,6 +1583,7 @@ Awesome Mac
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - マルウェアを検出・除去するセキュリティツール。 ![][FREE]
 * [Mana Security](https://github.com/manasecurity/mana-security-app) - 個人向けの脆弱性管理アプリ。 [![][OSS]](https://github.com/manasecurity/mana-security-app)
 * [Vulert](https://vulert.com) - オープンソース依存関係の脆弱性を監視するサービス。
+* [Monogrove](https://monogrove.com) - すべてのJavaScriptプロジェクトから古いnpmパッケージや脆弱性のあるnpmパッケージを見つけ、更新コマンドを実行前に確認できるアプリ。 [![][OSS]](https://github.com/howells/monogrove) ![][FREE] ![][NAT]
 * [OffSight](https://storiinnovations.github.io/OffSight/) - ライブ映像を許可するまで会議アプリに「カメラオフ」画像を表示する、ソフトウェア製のカメラシャッター。 [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - マイクとWebカメラのアクセスを監視するツール。 [![][OSS]](https://github.com/objective-see/OverSight) ![][FREE]
 * [ParetoSecurity](https://paretosecurity.com/) - Macの基本的なセキュリティ衛生を自動的に監査するメニューバーアプリ。 [![][OSS]](https://github.com/ParetoSecurity/pareto-mac)
