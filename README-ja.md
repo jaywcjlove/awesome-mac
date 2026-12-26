@@ -2037,6 +2037,7 @@ Awesome Mac
 * [CursorSense](https://www.plentycom.jp/en/cursorsense/index.html) - アクセラレーションカーブなどを調整できるマウス＆トラックパッドドライバー。
 * [Day Progress](https://sindresorhus.com/day-progress) - メニューバーに今日の残り時間を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6450280202?platform=mac)
 * [Dayslats](https://github.com/stefankommm/dayslats) - 締め切りまでの残り日数と経過した割合をデスクトップに表示する、オープンソースのカウントダウンウィジェット。 [![][OSS]](https://github.com/stefankommm/dayslats) ![][FREE] ![][NAT]
+* [DoubleMouse](https://franxc.com/doublemouse/) - 2台のマウス、またはトラックパッドとマウスを、それぞれ独立したポインターで同時に使えるツール。移動、クリック、スクロール、ドラッグに対応。 [![][OSS]](https://github.com/franciscoxc/DoubleMouse) ![][FREE] ![][NAT]
 * [Dropzone](https://aptonic.com) - カスタマイズ可能なアクションのポップアップグリッドを作成。RubyとPythonでスクリプト可能。
 * [escrcpy](https://github.com/viarotel-org/escrcpy) - Electronを使用した、Androidデバイスの表示と制御のためのグラフィカルなScrcpy。 [![][OSS]](https://github.com/viarotel-org/escrcpy) ![][FREE]
 * [Ferrocast](https://ferrocast.app) - Rust製の高速キーボードランチャー。クリップボード履歴、スニペット、ウィンドウ管理、275種類のローカルファイル変換を備えています。 [![][OSS]](https://github.com/drumst0ck/ferrocast) ![][FREE]
