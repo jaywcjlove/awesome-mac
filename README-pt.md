@@ -589,9 +589,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [mitmproxy](https://mitmproxy.org/) - Proxy HTTP interativo com interceptação para testadores de penetração e desenvolvedores de software. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
 * [Proxie](https://proxie.app) - Proxy de depuração HTTP.
 * [Proxyman](https://proxyman.app) - Proxy de depuração HTTP moderno e intuitivo para macOS. ![][FREE]
-* [Rockxy](https://rockxy.io) - Proxy de depuração HTTP(S) de código aberto para interceptar, inspecionar, modificar e reenviar requisições. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Aplicativo para monitorar o tráfego da sua rede com conforto. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
-* [Tracexy](https://rockxy.io/tracexy) - Inteligência de rede de código aberto baseada em sessões para capturar tráfego em tempo real e investigar arquivos PCAP/PCAPNG localmente. [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - Analisador de Wi-Fi e aplicativo de diagnóstico de rede nativo e de código aberto, com varredura de espectro em tempo real, visualização de congestionamento de canais e rastreamento de dispositivos BLE. [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - O analisador de protocolos de rede mais renomado e amplamente utilizado. [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
 * [Apidog](https://www.apidog.com/) - Espaço de trabalho completo para design de API, documentação, depuração, simulação e testes.
@@ -1162,7 +1160,6 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [IINA](https://iina.io/) - O player de vídeo moderno para macOS. Baseado no mpv, o poderoso projeto de player de mídia. [![][OSS]](https://github.com/iina/iina) ![][FREE]
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - Player IPTV nativo para Xtream Codes e M3U, com busca instantânea, reprodução via mpv, Picture in Picture e downloads. [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - O Sistema de Mídia de Software Livre. [![][OSS]](https://jellyfin.org) ![][FREE]
-* [Kaset](https://github.com/sozercan/kaset) - Cliente nativo do YouTube Music para macOS. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [Kodi](https://kodi.tv/) - Central de mídia de código aberto para vídeos, músicas, imagens e muito mais. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [Listenjar](https://listenjar.com/) - Aplicativo de podcasts que também reproduz vídeos do YouTube, com capítulos, transcrições e temporizador de sono. [![][OSS]](https://github.com/listenjar/app) ![][FREE]
 * [LMMS](https://lmms.io) - Estação de trabalho de áudio digital de código aberto para produção musical. [![][OSS]](https://github.com/lmms/lmms) ![][FREE]
@@ -1572,7 +1569,6 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ClickSound](https://github.com/bananapie228/click-sound) - Toca gravações reais de switches de teclado mecânico enquanto você digita, com silêncio por app e silêncio automático durante chamadas. [![][OSS]](https://github.com/bananapie228/click-sound) ![][FREE] ![][NAT]
 * [CodexIsland](https://github.com/ericjypark/codex-island) - Transforma o notch do MacBook em uma atividade ao vivo estilo Dynamic Island para os limites de uso e gastos do Claude Code e do Codex CLI, calculados localmente sem telemetria. [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
 * [CoreWidgets](https://ckesid.gr/corewidgets/) - Controles de música, volume e brilho no notch, um launcher com ⌥ Space e histórico da área de transferência, widgets de mesa e um pet em pixel no Dock. [![][OSS]](https://github.com/xSaliva/corewidgets) ![][FREE] ![][NAT]
-* [HandySwitch](https://github.com/x0c/HandySwitch) - Alternadores leves na barra de menus para modo escuro, impedir suspensão e direção de rolagem. [![][OSS]](https://github.com/x0c/HandySwitch) ![][FREE] ![][NAT]
 * [Konverter](https://github.com/davidpraznik/Konverter) - Conversor de arquivos e compressor de imagens na barra de menus, operado arrastando arquivos para uma roda radial. [![][OSS]](https://github.com/davidpraznik/Konverter) ![][FREE] ![][NAT]
 * [Kumquat](https://github.com/TheAlexRay/kumquat) - Conversor de arquivos na barra de menus: arraste arquivos, toque em Shift e solte-os em uma roda para converter imagens, áudio, vídeo e documentos, comprimir, fazer OCR, cortar e anotar. [![][OSS]](https://github.com/TheAlexRay/kumquat) ![][FREE]
 * [Openbar](https://openbar.run) - Lista as sessões do Claude Code, do Codex e de mais 29 agentes de programação no notch, onde você aprova chamadas de ferramentas vendo o comando ou o diff completo, responde perguntas e envia respostas. Inclui um kit de ferramentas para a barra de menus. [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
