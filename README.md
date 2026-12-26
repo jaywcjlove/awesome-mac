@@ -371,6 +371,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Readest](https://github.com/readest/readest) - Open-source ebook reader with a clean interface and powerful reading tools. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - AI-powered e-book reader with semantic search, chat, and note management. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
 * [Rime](https://yorben.me/rime/) - PDF reader for studying where only the page is left: everything around it freezes over into frosted ice. [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
+* [Rosier](https://github.com/nao1215/rosier) - Viewer for folders of comics, pictures, and videos, with support for CBZ, CBR, CB7, and PDF files. [![][OSS]](https://github.com/nao1215/rosier) ![][FREE]
 * [Scribus](https://www.scribus.net/) - Professional layout and publishing software. [![][OSS]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - Multi-platform EPUB ebook Editor. [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - EBook reader for PDF, CBZ, and CBR formats with Live Text search. [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)

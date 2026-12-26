@@ -1306,6 +1306,7 @@ Awesome Mac
 * [Readest](https://readest.com) - 开源电子书阅读器，界面清爽并提供丰富阅读工具。 [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - 一款支持语义搜索、AI 问答和笔记管理的电子书阅读器。[![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
 * [Rime](https://yorben.me/rime/) - 专为学习设计的 PDF 阅读器，只留下页面，周围的一切都会冻结成一层磨砂冰霜。 [![][OSS]](https://github.com/Yvsleyen00941/Rime) ![][FREE] ![][NAT]
+* [Rosier](https://github.com/nao1215/rosier) - 用于浏览文件夹中漫画、图片和视频的查看器，支持 CBZ、CBR、CB7 和 PDF 文件。 [![][OSS]](https://github.com/nao1215/rosier) ![][FREE]
 * [Scribus](https://www.scribus.net/) - 开源电子杂志制作软件。 [![][OSS]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - 多平台 EPUB 编辑器。 [![][OSS]](https://github.com/Sigil-Ebook/Sigil) ![][FREE]
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - 支持PDF、CBZ和CBR格式的电子书阅读器，带有Live Text搜索功能。 [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
