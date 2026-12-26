@@ -1587,6 +1587,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ClearanceKit](https://craigjbass.github.io/clearancekit/) - Policy-based file access control tool for protected paths. [![][OSS]](https://github.com/craigjbass/clearancekit) ![][NAT]
 * [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - Utility for scanning apps vulnerable to dylib hijacking. [![][OSS]](https://github.com/objective-see/DylibHijackScanner) ![][FREE]
 * [fob](https://getfob.app) - Menu bar SSH agent that keeps keys in the Secure Enclave and gates every use behind Touch ID. [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
+* [HARD](https://hard.fyi) - Blocks phishing and lookalike sites, pauses risky payments, and checks scam texts and calls, for the whole family.
 * [Hey Mac](https://heymacapp.com/) - On-device face unlock for the lock screen and privacy shields for selected apps. [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]
 * [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS, with credential management. [![][OSS]](https://github.com/Re13orn/IPA-Decrypt) ![][FREE]
 * [KextViewer](https://objective-see.com/products/kextviewr.html) - View all modules on that are loaded in the OS kernel. [![][OSS]](https://github.com/objective-see/KextViewr)
