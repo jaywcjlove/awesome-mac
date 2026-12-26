@@ -870,6 +870,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Capty](https://capty.app/) - Ferramenta de captura e gravação de tela com edição e anotações integradas.
 * [Caplo](https://github.com/icloudza/caplo) - Gravador e editor de tela com movimentos automáticos de câmera, efeitos de cursor, canvas e legendas.
 * [Capso](https://github.com/lzhgus/Capso) - Ferramenta de captura de tela e gravação de código aberto, com anotações, OCR e sobreposição de webcam. [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
+* [Ferrocast](https://ferrocast.clearcraftlabs.com) - Estúdio de transmissão de código aberto que transmite para Twitch, YouTube e Kick ao mesmo tempo, com alertas, sobreposições e um chat unificado. [![][OSS]](https://github.com/ArshPunisher/ferrocast) ![][FREE]
 * [Gifox](https://gifox.app) - Gravação e compartilhamento de GIFs.
 * [Grip](https://bestboy.dev/grip) - Gravador e editor de tela de código aberto que dá zoom onde você clica, suaviza o cursor e gera legendas da sua voz no dispositivo. [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
 * [Kap](https://getkap.co/) - Gravador de tela de código aberto construído com tecnologias web. [![][OSS]](https://github.com/wulkano/kap) ![][FREE]
