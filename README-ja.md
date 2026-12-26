@@ -913,6 +913,7 @@ Awesome Mac
 * [Snipaste](https://www.snipaste.com) - シンプルだが強力なスニッピングツール。 ![][FREE]
 * [SnipTick](https://sniptick.soaring-labs.com/) - 注釈、画像のピン留め、スクロールキャプチャ、オンデバイス OCR に対応したオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/SoaringLabs/SnipTick) ![][FREE] ![][NAT]
 * [Teampaper Snap](http://teampaper.me/snap/) - スクリーンショットに語らせよう。 ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
+* [TShot](https://github.com/rilwis/tshot) - ⌘⇧4 を置き換える軽量なネイティブスクリーンショットツール。画面上で直接注釈を付け、PNG、JPEG、WebP のうち最小の形式で保存します。 ![][OSS] ![][FREE] ![][NAT]
 * [Tuji](https://tuji.app/) - スクリーンショットを撮り、注釈を付け、美しくする。 [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - 注釈、カスタムフレーム、ローカルOCRに対応した無料のネイティブスクリーンショットエディター（Apple未公証のプレビュー版）。 [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
 * [WellSnap](https://wellsnap.net/) - macOSとWindowsに対応した、矢印、番号付きコールアウト、隠した部分のピクセルを使わないぼかしを備えたオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
