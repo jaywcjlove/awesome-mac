@@ -1291,6 +1291,7 @@ Awesome Mac
 * [novelWriter](https://github.com/vkbo/novelWriter) - 一个开源的纯文本编辑器，专为写小说设计。它支持类似 Markdown 的最小语法来格式化文本。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [THORN](https://thorn.red) - 一站式个人写作与建站平台
 * [WonderPen](https://www.momothink.com/wonderpen) - 专注于写作的应用，支持 markdown，很多贴心细节，支持长文写作，可导出多种格式。[![][APP]](https://apps.apple.com/cn/app/wonderpen/id1173437104?platform=mac)
+* [Wordhoard](https://wordhoard.simonilincev.com) - 开源的日记与小说稿件编辑器，两者的字数计入同一个每日目标。 [![][OSS]](https://github.com/Destaq/wordhoard) ![][FREE]
 
 ## 电子书
 
