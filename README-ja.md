@@ -1723,6 +1723,7 @@ Awesome Mac
 * [Lafz Prompter](https://lafz.waqasrana.space/) - MacBook のノッチ下に表示されるプロンプター。画面共有から隠すことができ、話すのに合わせてスクロールし、ウルドゥー語をナスタアリーク体で表示します。 [![][OSS]](https://github.com/ranawaqas-ai/lafz-prompter) ![][FREE] ![][NAT]
 * [Nook](https://github.com/siliconile/Nook) - あらゆるプレーヤー（ブラウザを含む）に対応した再生コントロール、音量・輝度 HUD、集中タイマー、リマインダー、タスク、Markdown メモ、ファイルシェルフをノッチにまとめるオープンソースアプリ。 [![][OSS]](https://github.com/siliconile/Nook) ![][FREE] ![][NAT]
 * [Notch Studio](https://dark-shaun.github.io/NotchStudio/) - フォーカスタイマー、再生中の曲、次の予定、文字数目標などのウィジェットを並べて自分だけのノッチアイランドをデザインし、実際のノッチに表示できるオープンソースのエディタ。 [![][OSS]](https://github.com/Dark-Shaun/NotchStudio) ![][FREE] ![][NAT]
+* [NotchAny](https://notchany.com/en/) - MacBook のノッチに画像をドラッグして、圧縮、形式変換、テキスト抽出ができるツール。
 * [Openbar](https://openbar.run) - Claude Code、Codex など31種類のコーディングエージェントのセッションをノッチに一覧表示し、コマンドや差分を確認しながらツール実行の許可、質問への回答、返信ができるアプリ。メニューバーツール集付き。 [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
 * [OSX Stats Nano](https://hefeicoder.github.io/osx_stats_nano/) - CPU、メモリ、GPU の使用率とネットワークの送受信速度をメニューバーの1か所に表示する超軽量システムモニター。 [![][OSS]](https://github.com/hefeicoder/osx_stats_nano) ![][FREE] ![][NAT]
 * [Out to Sea](https://sea.cwdx.md) - メニューバーの休憩リマインダー。休憩の時間になるとリアルタイムに描画された海が画面に広がり、遠くを見るよう促し、1分間のゆっくりした呼吸を案内します。 [![][OSS]](https://github.com/cwdx/out-to-sea) ![][FREE]
