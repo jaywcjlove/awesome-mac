@@ -571,6 +571,7 @@ Awesome Mac
 * [mitmproxy](https://mitmproxy.org/) - 인터랙티브 가로채기 HTTP 프록시. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
 * [Proxyman](https://proxyman.app) - 현대적이고 직관적인 HTTP 디버깅 프록시. ![][FREE]
 * [Rockxy](https://rockxy.io) - 요청 가로채기, 검사, 수정, 재전송을 지원하는 오픈 소스 HTTP(S) 디버깅 프록시입니다. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
+* [SharePath](https://github.com/delarc0/sharepath) - SMB 트래픽이 흐르는 네트워크 인터페이스와 공유 볼륨의 마운트 경로 변경을 확인할 수 있는 메뉴 막대 앱과 CLI. [![][OSS]](https://github.com/delarc0/sharepath) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - 네트워크 트래픽 모니터링 앱. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
 * [Tracexy](https://rockxy.io/tracexy) - 실시간 트래픽 캡처와 PCAP/PCAPNG 파일의 로컬 분석을 지원하는 오픈 소스 세션 중심 네트워크 인텔리전스 도구. [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - 네이티브 오픈소스 Wi-Fi 분석기 및 네트워크 진단 앱으로, 실시간 스펙트럼 스캔, 채널 혼잡 시각화, BLE 기기 추적을 지원합니다. [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
