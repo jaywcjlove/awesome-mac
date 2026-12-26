@@ -316,6 +316,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Notion](https://www.notion.so/) - Workspace tudo-em-um para notas, tarefas, wikis e bancos de dados.
 * [OATS](https://github.com/ariso-ai/oats) - Aplicativo de código aberto, local-first, para anotações de reuniões no macOS, com transcrição ao vivo, identificação de falantes, resumos com IA e um modo totalmente offline no dispositivo. [![][OSS]](https://github.com/ariso-ai/oats) ![][FREE]
 * [OneNote](https://www.onenote.com/) - Aplicativo de anotações da Microsoft. ![][FREE]
+* [orgstar](https://krz.sh/apps/orgstar/) - Editor e agenda para Org mode que usa os mesmos arquivos .org de texto simples do Emacs, também no iPhone e iPad. [![][APP]](https://apps.apple.com/app/id6821552018?platform=mac) ![][FREE] ![][NAT]
 * [OutlineEdit 3](https://outlineedit.com) - Editor de tópicos com todos os recursos, para quem adora notas estruturadas.
 * [OwnNotes](https://github.com/nks-hub/ownnotes) - Cliente do Nextcloud Notes que mantém as notas disponíveis offline e as sincroniza como arquivos Markdown. [![][OSS]](https://github.com/nks-hub/ownnotes) ![][FREE]
 * [Revu](https://revu.cards/) - Aplicativo local-first de repetição espaçada com agendamento FSRS e importação do Anki. [![][OSS]](https://github.com/JuliusBrussee/revu-swift) ![][NAT]

@@ -295,6 +295,7 @@ Awesome Mac
 * [Notion](https://www.notion.so/) - 노트, 작업, 위키, 데이터베이스를 위한 올인원 워크스페이스.
 * [OATS](https://github.com/ariso-ai/oats) - 실시간 전사, 화자 라벨, AI 요약, 완전 오프라인 온디바이스 모드를 지원하는 오픈 소스 로컬 우선 회의 노트 앱. [![][OSS]](https://github.com/ariso-ai/oats) ![][FREE]
 * [OneNote](https://www.onenote.com/) - Microsoft의 노트 앱. ![][FREE]
+* [orgstar](https://krz.sh/apps/orgstar/) - Emacs와 동일한 일반 텍스트 .org 파일을 그대로 사용하는 Org mode 편집기 겸 일정 관리 앱. iPhone과 iPad도 지원. [![][APP]](https://apps.apple.com/app/id6821552018?platform=mac) ![][FREE] ![][NAT]
 * [OutlineEdit 3](https://outlineedit.com) - 훌륭한 구조의 노트를 선호하는 사람들을 위한 아웃라인 편집기.
 * [OwnNotes](https://github.com/nks-hub/ownnotes) - 메모를 오프라인에서도 쓸 수 있고 Markdown 파일로 동기화하는 Nextcloud Notes 클라이언트. [![][OSS]](https://github.com/nks-hub/ownnotes) ![][FREE]
 * [Pinto Notes](https://pintonotes.com/) - ChatGPT, Claude 등 AI 어시스턴트가 MCP로 검색하고 편집할 수 있으며, AI 편집을 강조 표시하고 되돌릴 수 있는 오픈 소스 노트 앱. [![][OSS]](https://github.com/pinto-notes/pinto-notes) ![][FREE] ![][NAT]
