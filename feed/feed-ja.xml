@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:04:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:05:35 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Riffle</title>
+      <link>https://github.com/khlq29/riffle</link>
+      <guid isPermaLink="false">82a5926f834527dd79f266a7164e185d2f5e14fe:Riffle</guid>
+      <pubDate>Sat, 26 Dec 2026 21:05:35 GMT</pubDate>
+      <category>デザインとプロダクト / その他のツール</category>
+      <description>Category: デザインとプロダクト / その他のツール
+App: Riffle
+Description: 写真を1枚開くだけで、スワイプ・スクロール・矢印キーでフォルダ内の写真をすべて閲覧できる、オープンソースのフルスクリーン写真ビューアー。
+Open Source: https://github.com/khlq29/riffle
+Commit: Add Riffle to Other Tools (#6200)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / その他のツール<br/>App: Riffle<br/>Description: 写真を1枚開くだけで、スワイプ・スクロール・矢印キーでフォルダ内の写真をすべて閲覧できる、オープンソースのフルスクリーン写真ビューアー。<br/>Open Source: https://github.com/khlq29/riffle<br/>Commit: Add Riffle to Other Tools (#6200)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe]]></content:encoded>
+    </item>
     <item>
       <title>Shotty</title>
       <link>https://sanyyxx.github.io/Shotty/</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/getguruhat/CleanOverride
 Commit: Add CleanOverride to Menu Bar Tools (#6058)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: CleanOverride<br/>Description: macOS 27.3 の Protection Override のピルと、代替のメニューバーアイコンを非表示にする。root 権限や SIP の変更は不要。<br/>Website: https://guruhat.com/apps/cleanoverride/?ref=awesome<br/>Open Source: https://github.com/getguruhat/CleanOverride<br/>Commit: Add CleanOverride to Menu Bar Tools (#6058)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55]]></content:encoded>
-    </item>
-    <item>
-      <title>Fidget</title>
-      <link>https://omesser.github.io/fidget/</link>
-      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
-      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
-      <category>ユーティリティ / 一般ツール</category>
-      <description>Category: ユーティリティ / 一般ツール
-App: Fidget
-Description: つついたり、投げたり、憑依してプラットフォーマーのようにデスクトップ上で操作できるデスクトップペット。普段使っているAIエージェントを通じて、キャラクターらしい口調で話すこともできる。
-Website: https://omesser.github.io/fidget/
-Open Source: https://github.com/omesser/fidget
-Commit: Add Fidget to General Tools (#6043)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Fidget<br/>Description: つついたり、投げたり、憑依してプラットフォーマーのようにデスクトップ上で操作できるデスクトップペット。普段使っているAIエージェントを通じて、キャラクターらしい口調で話すこともできる。<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
     </item>
   </channel>
 </rss>
