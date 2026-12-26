@@ -877,6 +877,7 @@ Awesome Mac
 * [QuotaView](https://quotaview.app/zh-hans/) - 在 Mac 灵动岛查看 17 个 AI 编程 Agent 的任务、处理 Claude Code 审批和跟踪 Codex 重置卡，提供独立的开源版和正式版。 [![][OSS]](https://github.com/Duoasa/QuotaView)
 * [Sesame](https://github.com/qiwei66/sesame) - 开源工具，在本机收录 Claude Code 和 Codex 交付过的看板、报告、网站、PR 和文件，打几个字或说一句话就能重新打开。 [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 * [Seshka](https://seshka.dev) - 开源菜单栏应用，找出已关闭的 Claude Code 会话遗留的开发服务器、监听进程和浏览器，并将其结束。 [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
+* [SmartReminder](https://github.com/Teneva-ai/smartreminder) - 开源菜单栏应用，接收 Claude Code 和 Codex 的通知及审批请求，并可选配 ESP32 硬件通过实体按键响应。 [![][OSS]](https://github.com/Teneva-ai/smartreminder) ![][FREE] ![][NAT]
 * [SnipToss](https://github.com/Moy339339/SnipToss) - 开源工具，在图片、视频或屏幕上的任何内容上钉批注，以一张图或 Claude Code、Codex 能直接读取的文件交给 AI。 [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
 * [SpaceO](https://www.parthjadhav.com/products/spaceo) - 开源工具，让 AI 智能体在独立的虚拟显示器上操作 Mac 应用，不打断你的工作。 [![][OSS]](https://github.com/ParthJadhav/SpaceO) ![][FREE] ![][NAT]
 * [SpecWithCode](https://specwithcode.com) - 开源（MIT）桌面应用，可并排运行 Claude Code、Codex 和 GitHub Copilot 线程，带项目协调器，每个任务使用独立的 git worktree。 [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
