@@ -2322,6 +2322,7 @@ Awesome Mac
 * [stats](https://github.com/exelban/stats) - メニューバー用の無料Macシステムモニター。 [![][OSS]](https://github.com/exelban/stats)
 * [Sensei](https://sensei.app/) - 監視、クリーンアップ、診断を行うパフォーマンス管理ツール。
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
+* [SleepControl](https://github.com/himanzero/macos-sleep-control) - 限定範囲の pmset 権限でふたを閉じたままでもスリープを防ぎ、AC電源連動の自動切替とワンクリック権限解除を備えたネイティブメニューバーツール。 [![][OSS]](https://github.com/himanzero/macos-sleep-control) ![][FREE] ![][NAT]
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - ふたを閉じたままでもスリープを防ぎ、自動オフタイマーとバッテリー下限保護を備えるツール。 [![][OSS]](https://github.com/Aboudjem/Sleepless)
 * [Sleepr](https://sleepr.app/) - macOSにスリープタイマーを復活。 [![][APP]](https://apps.apple.com/us/app/sleepr-app/id6465683427?platform=mac)
 * [Sloth](https://sveinbjorn.org/sloth/) - 実行中のすべてのプロセスが使用している開いているファイル、ディレクトリ、ソケット、パイプ、デバイスを表示。 [![][OSS]](https://github.com/sveinbjornt/Sloth/) ![][FREE]
