@@ -687,6 +687,7 @@ Awesome Mac
 * [Berthly](https://berthly.net) - Appleのcontainerツール向けネイティブGUI。メニューバーでのライブ監視とドラッグ&ドロップでのイメージビルドに対応。 [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
 * [Gantry](https://github.com/getgantry/gantry) - ローカルと SSH リモートホストを一元管理できる Docker GUI クライアントで、MCP サーバーを内蔵。 [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 仮想マシンなしでLinux GUIアプリを動かせるWaylandコンポジター。 [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
+* [Colima](https://github.com/abiosoft/colima) - 最小限の設定で macOS 上にコンテナランタイムを提供し、Docker と Kubernetes に対応。[![OSS]](https://github.com/abiosoft/colima) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Appleのcontainerランタイム向けネイティブSwiftUIワークスペースで、リアルタイムのリソース監視と統合ターミナルに対応。 [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]
 * [GhostVM](https://github.com/groundwater/GhostVM) - 隔離されたmacOS仮想マシンワークスペースを作成・管理するための仮想化ツール。 ![][FREE]
 * [Hangar](https://hangar.bot) - AI コーディングエージェントを macOS、Linux、Windows の仮想マシンで動かすツールで、許可リスト方式のネットワーク制限とスナップショットに対応。 [![][OSS]](https://github.com/baseguard/hangar) ![][FREE] ![][NAT]
