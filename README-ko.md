@@ -1846,6 +1846,7 @@ Awesome Mac
 * [Glass](https://glassdesk.dev) - 어떤 브라우저에서든 볼 수 있고, 보는 쪽에는 아무것도 설치할 필요가 없는 Mac 및 Linux용 저지연 원격 데스크톱. [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - 원격 Mac, Tailscale 검색, 화면 공유 및 SSH를 위한 메뉴 막대 런처. [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - 종단간 암호화를 지원하는 오픈 소스 원격 데스크톱 및 원격 지원 도구. [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
+* [KVM Remote](https://apps.apple.com/us/app/kvm/id6825457720?platform=mac) - KVM 장치(NanoKVM, PiKVM, TinyPilot, BliKVM), VNC 또는 전용 Mac 앱으로 Mac, iPhone, iPad에서 Mac이나 PC를 제어. Tailscale 내장. ![][FREE] [![][APP]](https://apps.apple.com/us/app/kvm/id6825457720?platform=mac) ![][NAT]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRP의 GUI 클라이언트. 클릭 한 번으로 로컬 서비스를 인터넷에 공개. [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
 * [Parsec](https://parsec.app/) - 저지연 원격 데스크톱 및 게임 스트리밍 도구.
 * [paneshare](https://nexobe.github.io/paneshare/) - 개별 macOS 창을 다른 Mac에서 네이티브 창으로 공유합니다. [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
