@@ -150,6 +150,7 @@
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - 适用于 Apple silicon 原生 container 运行时、兼容 Docker Compose 的 CLI。 [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
 * [httpie](https://httpie.org) - HTTPie 是一个让你微笑的命令行 HTTP 客户端。 [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
+* [loadcap](https://ibrahem-al.github.io/loadcap/) - 让并行编程 Agent 启动的构建和测试排队，等 CPU 和内存足够时再运行，并可实时限制 CPU 占用、暂停单个任务。 [![][OSS]](https://github.com/Ibrahem-al/loadcap) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - 快速、基于 DAG 并行的 macOS 更新编排工具，支持 Homebrew、开发工具链、编辑器扩展与桌面应用，提供 Bubble Tea 终端界面、静默 launchd 自动更新和离线回滚。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - 一个用于处理 Markdown 文件的命令行工具。下载图片、翻译文件等。 ![][OSS] ![][FREE]
 * [Mercury CLI](https://mercury-cli.ai) - 适用于 macOS、Linux 和 Windows 的开源终端 AI 编程代理，支持并行会话、隔离 git worktree 子代理、80 多家模型提供商、跨会话项目记忆、LSP 与 DAP 调试器。 [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]

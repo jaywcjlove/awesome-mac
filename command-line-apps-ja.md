@@ -150,6 +150,7 @@ Awesome Command Line Apps
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Apple siliconのネイティブcontainerランタイム向けDocker Compose互換CLI。 [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
 * [httpie](https://httpie.org) - モダンなコマンドラインHTTPクライアント。 [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - JSON Schemaを扱うためのCLI。フォーマット、リンティング、テスト、バンドリングなど、ローカル開発からCI/CDパイプラインまでカバー。 [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
+* [loadcap](https://ibrahem-al.github.io/loadcap/) - 並列で動くコーディングエージェントが始めるビルドやテストを、CPUとメモリに空きができるまで待たせるツール。CPU上限の変更やジョブごとの一時停止にも対応。 [![][OSS]](https://github.com/Ibrahem-al/loadcap) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Homebrew、開発ツールチェーン、エディタ拡張機能、macOSアプリを高速に並列更新するDAGオーケストレーター。Bubble Tea TUI、静かなlaunchdオートパイロット、オフラインロールバックに対応。 [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - Markdownファイルを処理するためのコマンドラインツール。画像のダウンロード、ファイルの翻訳など。 ![][OSS] ![][FREE]
 * [Mercury CLI](https://mercury-cli.ai) - macOS、Linux、Windows向けのオープンソースのターミナルAIコーディングエージェント。並列セッション、分離されたgit worktreeのサブエージェント、80以上のモデルプロバイダー、セッションをまたぐプロジェクトメモリ、LSP、DAPデバッガーを備える。 [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
