@@ -769,6 +769,7 @@ Awesome Mac
 * [Agent Duel](https://agentduel.com) - 盲测 AI 编码模型的开源桌面应用。两个匿名模型在你的项目中针对同一提示并排工作，你保留更好的结果，投票汇总为公开排行榜。 [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Screen](https://agentscreen.app) - 给 AI agent 单开独立 Mac 虚拟屏并支持一键接手与手机实时画面的菜单栏工具，不抢鼠标，需要 macOS 15 或更高版本。[![][OSS]](https://github.com/Fanzzzd/agent-screen) ![][FREE] ![][NAT]
 * [Agent Teams AI](https://agentteams.live/) - 通过团队消息、任务看板和代码审查协调自主 AI 编码代理的开源桌面应用。 [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
+* [AgentAwake](https://syncedge.tech/en/agentawake/) - 菜单栏应用，在 Claude Code、Codex 等 AI 编程代理工作时让合盖的 MacBook 保持运行，任务结束后再让它休眠。 ![][NAT]
 * [AgentLens](https://github.com/amlun/agentlens) - 开源的本地会话查看器，用于查看 Codex、Claude Code 和 Cursor 的会话，可按项目浏览会话，搜索消息、命令和文件路径，并查看 Token 用量和估算费用。 [![][OSS]](https://github.com/amlun/agentlens) ![][FREE] ![][NAT]
 * [AgentBox](https://agent-box.sh) - 开源菜单栏应用和 CLI，可并行运行 Claude Code、Codex 或任意代理，每个代理都在你 Mac 上或云端的独立盒子中运行，并带上你的技能、记忆和订阅。 [![][OSS]](https://github.com/madarco/agentbox) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - 本地优先的 TUI，可检查 AI 编程代理会话、成本、Token、延迟、工具失败、健康度和差异。 [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
