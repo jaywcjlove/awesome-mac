@@ -524,6 +524,7 @@ Awesome Mac
 * [OxideTerm](https://oxideterm.app) - 基于 Rust + GPUI 构建的一体化高性能原生 SSH 客户端与终端，以更低内存管理更多会话。 [![][OSS]](https://github.com/AnalyseDeCircuit/oxideterm) ![][FREE] ![][NAT]
 * [PzzaCode](https://code.pzza.works) - 开源网格终端管理器，在基于 tmux 的窗格中运行 shell 和编程智能体 CLI，支持 git worktree 任务、差异审查以及通过 SSH 连接的远程设备。 [![][OSS]](https://github.com/pzzaworks/pzza-code) ![][FREE]
 * [Qeepl](https://github.com/halinskiy/qeepl) - 在无限画布上摆放终端和编码代理（Claude Code、Codex），笔记作为代理的任务板，终端在重启后继续运行。 [![][OSS]](https://github.com/halinskiy/qeepl) ![][NAT]
+* [ServerPulse](https://3ar-soft.com/server-pulse/) - 基于 Rust + GPUI 构建的原生 SSH 和 Telnet 客户端，支持多分屏、双栏 SFTP/FTP/FTPS、无代理服务器监控、Docker 管理和内置 RDP/VNC。 ![][NAT]
 * [ShellLeap](https://shellleap.com) - 开源 SSH 和 SFTP 客户端，支持分组保存主机、标签页、分屏、双栏文件浏览器、跳板机、端口转发和加密的本地保险库。 [![][OSS]](https://github.com/shareefsakk2/shellleap) ![][FREE]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - 跨平台 SSH 客户端，集成终端、会话管理器和跟随当前目录的 SFTP 文件浏览器。 [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - 兼容 PuTTY 的 SSH、Telnet 和串口终端，支持标签页、分屏、SFTP/SCP 文件管理器，并可一键导入 PuTTY 会话。 [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
