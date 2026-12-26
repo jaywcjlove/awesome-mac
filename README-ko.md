@@ -1730,6 +1730,7 @@ Awesome Mac
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Raycast 호환 확장, 음성 워크플로, TTS, 메모리, AI 액션을 제공하는 오픈소스 런처. [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [Rewind](https://www.rewind.ai/) - 화면과 오디오 기록을 검색 가능한 히스토리로 남기는 도구.
 * [RescueTime](https://www.rescuetime.com/) - 시간 사용 기록과 생산성 리포트를 제공하는 도구.
+* [PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) - 무료 버전에서 시간 제한 없이 원고를 직접 스크롤할 수 있고 Pro 버전에서는 오프라인 음성 추적과 PowerPoint 발표자 노트를 지원하는 텔레프롬프터. [![][OSS]](https://github.com/srdjankotarlic/prompterdeck) ![][FREE]
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - Finder 우클릭 메뉴에 더 많은 작업을 추가하는 도구. [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
 * [Rize](https://rize.io/) - AI로 시간을 추적하고 집중 습관 개선을 돕는 도구.
 * [Rustcast](https://rustcast.app) - 모드 전환, 빠른 앱 실행, 파일 검색, 클립보드 기록 등을 한곳에서 다루는 워크플로 도구. [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]

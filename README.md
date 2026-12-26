@@ -2119,6 +2119,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rebind](https://rebind.moduix.dev) - Open-source tool for remapping keys, mouse buttons and trackpad gestures to shortcuts and system actions. [![][OSS]](https://github.com/Blinks44/rebind) ![][FREE]
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Open-source launcher with Raycast-compatible extensions, voice workflows, text-to-speech, memory, and AI actions. [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [Rustcast](https://rustcast.app) - Workflow launcher for modes, quick app access, file search, clipboard history, and more. [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
+* [PrompterDeck](https://srdjankotarlic.github.io/prompterdeck/) - Teleprompter with free manual scrolling and no time limit, plus offline voice tracking and PowerPoint speaker notes in Pro. [![][OSS]](https://github.com/srdjankotarlic/prompterdeck) ![][FREE]
 * [RescueTime](https://www.rescuetime.com/) - Track time usage and get productivity reports.
 * [SuperCorners](https://supercorners.vercel.app/) - Turn Hot Corners into custom workflow triggers. [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
 * [Rize](https://rize.io/) - AI time tracker that helps you focus and build better work habits.
