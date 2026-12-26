@@ -501,6 +501,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Integrity](https://peacockmedia.software/mac/integrity/free.html) - Verificador gratuito de links de sites para Mac. ![][FREE]
 * [iphone-control](https://derrors.github.io/iphone-control/en/) - Daemon Rust em binário único, servidor MCP e visualizador web de 60 fps para controlar iPhones e iPads reais via USB ou Wi-Fi sem Xcode ou jailbreak. [![][OSS]](https://github.com/Derrors/iphone-control) ![][FREE]
 * [JET Pilot](https://jet-pilot.app/) - Cliente desktop de Kubernetes de código aberto para trabalhar com vários clusters, namespaces e contas de nuvem. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
+* [Jig Screen](https://github.com/HammaRidgeVentures/jig-ui-macos) - Tela de status de código aberto que aparece quando o Mac está ocioso e mostra quais sessões do Claude Code estão esperando por você, em andamento ou concluídas. [![][OSS]](https://github.com/HammaRidgeVentures/jig-ui-macos) ![][FREE] ![][NAT]
 * [JsonStudio](https://jsonstudio.js.org/) - Espaço de trabalho JSON local-first para formatar, editar, comparar, converter, validar e extrair JSON de logs. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - Compare textos, imagens e pastas.
 * [Koala](https://koala-app.com) - Aplicativo com interface gráfica para compilar Less, Sass, Compass e CoffeeScript. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)

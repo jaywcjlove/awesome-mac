@@ -495,6 +495,7 @@ Awesome Mac
 * [iphone-control](https://derrors.github.io/iphone-control/en/) - Xcode나 탈옥 없이 USB 또는 Wi-Fi로 실제 iPhone과 iPad를 제어하는 단일 바이너리 Rust 데몬, MCP 서버 및 60 fps 브라우저 뷰어. [![][OSS]](https://github.com/Derrors/iphone-control) ![][FREE]
 * [Itsyconnect](https://github.com/nickustinov/itsyconnect-macos) - 메타데이터, TestFlight, 리뷰, 분석, 현지화를 관리하는 App Store Connect 도구. [![][OSS]](https://github.com/nickustinov/itsyconnect-macos)
 * [JET Pilot](https://jet-pilot.app/) - 여러 클러스터, 네임스페이스, 클라우드 계정을 넘나들며 작업할 수 있는 오픈 소스 Kubernetes 데스크톱 클라이언트. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
+* [Jig Screen](https://github.com/HammaRidgeVentures/jig-ui-macos) - Mac이 유휴 상태일 때 어떤 Claude Code 세션이 응답을 기다리는지, 작업 중인지, 완료되었는지 전체 화면으로 보여주는 오픈 소스 상태 화면. [![][OSS]](https://github.com/HammaRidgeVentures/jig-ui-macos) ![][FREE] ![][NAT]
 * [JsonStudio](https://jsonstudio.js.org/) - JSON 포맷팅, 편집, 비교, 변환, 검증, 로그 추출을 지원하는 로컬 우선 JSON 워크스페이스. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - 텍스트, 이미지 및 폴더 비교.
 * [Koala](http://koala-app.com) - Less, Sass, Compass 컴파일 도구. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
