@@ -1248,6 +1248,7 @@ Awesome Mac
 * [Pilion](https://pilion.echovic.com/en/) - Claude Code, Codex 등 ACP 에이전트가 MCP를 통해 로그인된 탭을 조작할 수 있고 승인과 즉시 인수를 지원하는 오픈 소스 브라우저. [![][OSS]](https://github.com/echoVic/pilion-browser) ![][FREE]
 * [Roar](https://roarbrowser.app/) - 로컬 또는 자신의 AI 모델로 웹을 대신 열고 읽고 입력하는 에이전트 내장 오픈소스 브라우저. [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
 * [Safari](https://www.apple.com/safari/) - Mac용 네이티브 브라우저. ![][FREE]
+* [Shannon Atlast](https://royjulien.github.io/shannon-atlast/) - AI CLI(Claude Code, Codex, Grok, Gemini)와 WebKit 브라우저를 하나로 합친 오픈 소스 앱. 프로젝트마다 전용 브라우저 프로필을 유지합니다. [![][OSS]](https://github.com/royjulien/shannon-atlast) ![][FREE]
 * [Stedding](https://stedding.dev/) - Chromium 기반 오픈소스 Arc 스타일 브라우저. Spaces, 세로 탭, 고정 폴더, 명령 바, Arc 가져오기 지원. [![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 문맥을 이해하고 웹페이지 대화와 작업 자동화를 지원하는 AI 네이티브 브라우저. ![][FREE]
 * [Tarn](https://tarnbrowser.com/) - 세로 탭, 프로필 기반 스페이스, 분할 보기, 광고 및 추적기 차단 기능을 내장한 오픈소스 브라우저. 시스템 WebKit을 사용하며 탭별로 Chromium을 선택할 수 있음. [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]

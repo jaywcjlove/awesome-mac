@@ -1457,6 +1457,7 @@ Awesome Mac
 * [QQ浏览器](http://browser.qq.com/mac/) - QQ 浏览器－腾讯出品。![][FREE]
 * [Roar](https://roarbrowser.app/) - 用本地或自带 AI 模型替你打开网页、阅读与填表的开源智能体浏览器。 [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
 * [Safari](http://www.apple.com/cn/safari/) - Mac 预装自带浏览器。![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)
+* [Shannon Atlast](https://royjulien.github.io/shannon-atlast/) - 将 AI 命令行工具（Claude Code、Codex、Grok、Gemini）与 WebKit 浏览器合为一体的开源应用，每个项目固定使用自己的浏览器配置文件。 [![][OSS]](https://github.com/royjulien/shannon-atlast) ![][FREE]
 * [Stedding](https://stedding.dev/) - 基于 Chromium 的开源 Arc 风格浏览器，支持 Spaces、垂直标签页、置顶文件夹、命令栏和 Arc 导入。[![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
 * [Tabbit](https://tabbitbrowser.com/) - 理解上下文、支持网页对话与任务自动化的 AI 原生浏览器。![][FREE]
 * [Tarn](https://tarnbrowser.com/) - 开源浏览器，提供垂直标签页、基于配置文件的空间、分屏视图以及内置广告和跟踪器拦截，使用系统 WebKit，可按标签页选用 Chromium。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
