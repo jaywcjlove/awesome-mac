@@ -2225,6 +2225,7 @@ Awesome Mac
 * [FlowVision](https://github.com/netdcy/FlowVision) - macOS向けのウォーターフォールスタイル画像ビューアー。 [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
 * [Lighter](https://github.com/416rehman/Lighter) - 136 種類のファイルをオフラインで圧縮・変換できる、Rust 製のオープンソースネイティブアプリ、Finder クイックアクション、CLI、ローカル Web UI。 [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
 * [Lokii](https://lokii.huangy.top) - Everything のような高速な検索体験を提供する、Rust と AppKit で構築されたネイティブ macOS 向け即時ファイル検索ツール。 [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
+* [MergeFolders](https://github.com/Davin-X/mergefolders) - フォルダを結合し、同名ファイルを上書きせずに残す、オープンソースのFinder拡張機能とCLI。 [![][OSS]](https://github.com/Davin-X/mergefolders) ![][FREE]
 * [fman](https://fman.io) - Sublime Textの機能を統合した初のデュアルペインファイルマネージャー。
 * [ForkLift](http://binarynights.com/forklift/) - macOS向けの最も先進的なデュアルペインファイルマネージャー＆ファイル転送クライアント。
 * [Path Finder](http://www.cocoatech.com/pathfinder/) - ファイル管理アプリ。
