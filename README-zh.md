@@ -1243,6 +1243,7 @@ Awesome Mac
 
 * [AFFiNE](https://affine.pro/) - 面向专业人士的下一代协作知识库，融合文档、白板和数据库，本地优先、开源且可免费使用。 [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
 * [AliYuQue](https://www.yuque.com/install/desktop) - 一款基于云的知识管理与协作平台，支持Markdown写作、流程图、代码渲染等功能，由阿里巴巴蚂蚁金服开发。 ![][FREE]
+* [Anchoris](https://anchoris.app/) - 在本地项目文件夹中管理笔记、PDF 和电子表格，支持版本历史。 ![][FREE]
 * [Anytype](https://anytype.io/) - 本地优先的笔记与知识管理应用。 ![][FREE]
 * [Devot](https://devot.online) - 本地优先的 Markdown 笔记应用，支持端到端加密同步，并提供双向 Markdown 文件夹供外部编辑器使用。
 * [EdgeEver](https://edgeever.org/) - 开源笔记与知识管理工作区，支持自托管、多端同步和 MCP 集成。 [![][OSS]](https://github.com/tianma-if/edgeever) ![][FREE]
