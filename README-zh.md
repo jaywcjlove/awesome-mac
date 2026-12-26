@@ -1150,6 +1150,7 @@ Awesome Mac
 * [EQ](https://dylenq.github.io/macos-parametric-eq/) - 免费开源的系统级参数均衡器，可导入 AutoEq 配置，无需安装音频驱动。 [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
 * [GarageBand](https://www.apple.com.cn/mac/garageband/) - 用于录音和音乐制作的数字音频工作站。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/garageband/id682658836?l=zh&ls=1&platform=mac)
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - 在菜单栏中为全部系统音频应用 JamesDSP 音效，包括均衡器、AutoEQ、卷积器、交叉馈送和 ViPER-DDC。 [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
+* [Lansy Notetaker](https://lansy.ai/desk) - 无需会议机器人即可录制通话，并生成摘要以及包含负责人和截止日期的任务。
 * [Local Transcriber](https://transcriber.teconomix.net) - 在菜单栏中录制通话和会议，并使用 Whisper 在设备上完成转写，支持说话人识别、通话检测以及在任意应用中听写。 [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
 * [Logic Pro X](https://www.apple.com.cn/logic-pro/) - 用于音乐创作和音频制作的专业数字音频工作站。 [![][APP]](https://apps.apple.com/cn/app/logic-pro-x/id634148309?l=zh&platform=mac)
 * [Meeting Me](https://github.com/Zonghang-FU/Meeting-Me) - 免费开源的原生 Swift Mac 会议助手，支持 Apple Silicon MLX 与 Apple Speech 本地转录、实时双语字幕、结合上下文的 AI 问答、macOS 钥匙串密钥管理与窗口保护。 [![][OSS]](https://github.com/Zonghang-FU/Meeting-Me) ![][FREE] ![][NAT]
