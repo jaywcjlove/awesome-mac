@@ -662,6 +662,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Gitfox](https://www.gitfox.app) - Commit faster, improve your code quality with superior diffs - and look good doing it. [![][APP]](https://apps.apple.com/app/gitfox/id1475511261?platform=mac)
 * [GitHalo](https://github.com/chobitsX/githalo) - Native desktop Git client built with Rust and GPUI, featuring a grouped multi-repo sync board, dedicated Git Worktree workspace, interactive rebase, 3-way conflict editor, and hunk staging. [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - The official GitHub GUI. [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
+* [Gitika](https://gitika.app) - Menu bar app for the GitHub and GitLab notifications that still need you, which also wakes Claude Code and Codex on reviews and failed checks of their GitHub pull requests. [![][OSS]](https://github.com/pantafive/gitika) ![][FREE]
 * [GitKraken](https://www.gitkraken.com/) - The most popular Git GUI for Windows, Mac and Linux.
 * [GitOS](https://gitos.angelsaikia.com/) - Git client that automatically picks the right GitHub account for every repository. [![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
 * [GitPico](https://github.com/WillSuo-Github/GitPico) - Native SwiftUI Git client for macOS with hunk/line staging, interactive rebase, worktrees, and local recovery. ![][FREE] ![][NAT]

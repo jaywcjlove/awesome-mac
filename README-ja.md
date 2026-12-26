@@ -662,6 +662,7 @@ Awesome Mac
 * [Gitfox](https://www.gitfox.app) - 優れた差分表示で素早くコミットし、コード品質を向上。 [![][APP]](https://apps.apple.com/app/gitfox/id1475511261?platform=mac)
 * [GitHalo](https://github.com/chobitsX/githalo) - Rust と GPUI で構築されたネイティブ Git クライアント。複数リポジトリのグループ同期ボード、専用 Git Worktree ワークスペース、インタラクティブ rebase、3-way コンフリクトエディタに対応。 [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - 公式GitHub GUI。 [![][FREE] ![][OSS]](https://github.com/desktop/desktop)
+* [Gitika](https://gitika.app) - 対応が必要なGitHubとGitLabの通知を表示するメニューバーアプリ。GitHubのプルリクエストにレビューやチェックの失敗があるとClaude CodeとCodexを再開させる。 [![][OSS]](https://github.com/pantafive/gitika) ![][FREE]
 * [GitKraken](https://www.gitkraken.com/) - Windows、Mac、Linux向けの最も人気のあるGit GUI。
 * [GitOS](https://gitos.angelsaikia.com/) - リポジトリごとに正しいGitHubアカウントを自動で選ぶGitクライアント。[![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
 * [GitPico](https://github.com/WillSuo-Github/GitPico) - SwiftUI で構築されたネイティブ macOS Git クライアント。ハンク/行単位のステージング、インタラクティブリベース、Worktree、ローカル変更の復元に対応。 ![][FREE] ![][NAT]

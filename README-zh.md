@@ -429,6 +429,7 @@ Awesome Mac
 * [Gitbar](https://github.com/Shikkic/gitbar) - 开源，在你的菜单栏上显示 GitHub 贡献统计。[![][OSS] ![][FREE]](https://github.com/Shikkic/gitbar)
 * [GitHalo](https://github.com/chobitsX/githalo) - 使用 Rust 和 GPUI 构建的开源原生 Git 客户端，自带多仓分组同步看板、独立 Git Worktree 工作区、交互式 rebase、三方冲突编辑器与按 hunk 暂存。 [![][OSS]](https://github.com/chobitsX/githalo) ![][FREE] ![][NAT]
 * [GitHub Desktop](https://desktop.github.com/) - 使用 GitHub 的 GUI 应用。![][FREE]
+* [Gitika](https://gitika.app) - 菜单栏应用，显示仍需你处理的 GitHub 和 GitLab 通知，并在 GitHub 拉取请求收到评审或检查失败时唤醒 Claude Code 和 Codex。 [![][OSS]](https://github.com/pantafive/gitika) ![][FREE]
 * [GitUp](http://gitup.co/) - 一个简单功能强大的 Git 客户端。[![][OSS]](https://github.com/git-up/GitUp) ![][FREE]
 * [GitKraken](https://www.gitkraken.com/) - 最流行的图形用户界面的 git 管理工具。
 * [GitOS](https://gitos.angelsaikia.com/) - 为每个仓库自动选择正确 GitHub 账号的 Git 客户端。[![][OSS]](https://github.com/Dhunu/gitOS) ![][FREE]
