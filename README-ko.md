@@ -1742,7 +1742,7 @@ Awesome Mac
 * [StrokeMouse](https://strokemouse.com) - 트리거 버튼을 누른 채 궤적을 그려 단축키, 앱 실행, 창 작업, Shell/AppleScript 등을 실행하는 마우스 제스처 도구. [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
 * [SuperCorners](https://supercorners.vercel.app/) - 화면 모서리를 사용자 정의 워크플로 트리거로 바꾸는 도구. [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - 맞춤형 작업 막대와 AI 확장을 갖춘 텍스트 효율 도구. [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
-* [Table Habit](https://github.com/FriesI23/mhabit) – 성장 곡선과 오프라인 우선 동기화를 지원하는 습관 추적기. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
+* [Table Habit](https://github.com/FriesI23/mhabit) - 성장 곡선과 오프라인 우선 동기화를 지원하는 습관 추적기. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream을 포크한 앱으로, 프랑스어와 영어 음성을 Mac에서만 따라가며 재촬영 감지와 음성 명령을 지원합니다. [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
 * [Textream](https://textream.fka.dev) - 실시간 단어 추적과 음성 활성화 스크롤링 기능을 갖춘 무료 텔레프롬프터. [![][OSS]](https://github.com/f/textream) ![][FREE]
 * [Timing](https://timingapp.com/) - 자동으로 시간을 기록하고 작업 분석을 돕는 도구.

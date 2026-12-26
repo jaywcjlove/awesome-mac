@@ -1898,7 +1898,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [OpenIn](https://loshadki.app/openin4/) - Assuma o controle dos apps instalados no seu Mac [![][APP]](https://apps.apple.com/us/app/openin-4-advanced-link-handler/id1643649331?platform=mac)
 * [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) - Alternativa de código aberto ao Razer Synapse para o Naga V2 HyperSpeed que remapeia os botões laterais e define o DPI e a taxa de polling. [![][OSS]](https://github.com/Zer0codestuff/OpenNaga) ![][FREE]
 * [PaletteBrain](https://palettebrain.com) - Acesse o poder do ChatGPT em todos os seus aplicativos Mac com o pressionar de um atalho.
-* [Pie Menu](https://www.pie-menu.com) – Controle suas ferramentas com um menu radial personalizado para o aplicativo ativo.
+* [Pie Menu](https://www.pie-menu.com) - Controle suas ferramentas com um menu radial personalizado para o aplicativo ativo.
 * [Perplexity](https://www.perplexity.ai/) - Busca e descoberta com IA.
 * [Pomodoro Cycle](https://github.com/jet8a/pomodoro-cycle-app) - Rastreador Pomodoro
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - Use um único quadro para gerenciar todas as informações de seus projetos com eficiência.[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
@@ -1919,7 +1919,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Strategr](https://khrykin.github.io/strategr/) - Planejador com blocos de tempo para estruturar o seu dia. [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - Gestos personalizados do mouse que podem acionar atalhos de teclado, abrir aplicativos, executar ações de janela, rodar comandos de shell ou executar AppleScript após desenhar um traço. [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - Ferramenta de produtividade para texto com barra de ações personalizável e extensões de IA. [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
-* [Table Habit](https://github.com/FriesI23/mhabit) – Rastreador de hábitos com gráficos de progresso e sincronização offline. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
+* [Table Habit](https://github.com/FriesI23/mhabit) - Rastreador de hábitos com gráficos de progresso e sincronização offline. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Fork do Textream que acompanha a sua voz em francês e inglês inteiramente no Mac, com detecção de regravações e comandos de voz. [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
 * [Time Out](https://www.dejal.com/timeout/) - Lembretes fáceis de pausas, com micropausas e personalização flexível, se você quiser. ![][FREE] [![][APP]](https://apps.apple.com/us/app/time-out-break-reminders/id402592703?platform=mac)
 * [TimeScribe](https://timescribe.app/) - Registro de tempo de trabalho simples e gratuito. [![][OSS] ![][FREE]](https://github.com/WINBIGFOX/TimeScribe)
