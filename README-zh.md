@@ -1543,6 +1543,7 @@ Awesome Mac
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - 用于扫描和移除恶意软件的安全工具。 ![][FREE]
 * [OffSight](https://storiinnovations.github.io/OffSight/) - 软件实现的摄像头快门，在你批准实时视频之前，会议应用只能看到“摄像头已关闭”画面。 [![][OSS]](https://github.com/StoriInnovations/OffSight) [![][APP]](https://apps.apple.com/us/app/offsight/id6821906917)
 * [OverSight](https://objective-see.com/products/oversight.html) - 用于监控麦克风和摄像头访问的工具。 ![][FREE]
+* [Parole](https://parole.sh) - 让 Claude Code、Codex、Cursor 等 AI 编程代理接触不到真实 API 密钥：.env 中只放假密钥，本地代理按主机替换为真实密钥，高风险请求需 Touch ID 确认。 [![][OSS]](https://github.com/singularityguild/parole)
 * [RansomWhere?](https://objective-see.com/products/ransomwhere.html) - 通用 Ransomware 检测。
 * [Safe Lock](https://github.com/Vjex/SafeLock) - 当别人打开你的 Slack 或你离开座位时自动锁定 Mac，人脸检查完全在本机完成。 [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
 * [Santa](https://northpole.security/) - 二进制与文件访问授权系统。 [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
