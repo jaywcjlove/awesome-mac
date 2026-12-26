@@ -625,6 +625,7 @@ Awesome Mac
 ### 截图工具
 
 * [AInnotator](https://github.com/porco-rs/ainnotator) - 截图标注工具，将编号标记、备注和涂黑区域合成一张无需额外说明的图片，可粘贴到 Claude Code、Codex 或 ChatGPT，SSH 远程场景同样支持。 [![][OSS]](https://github.com/porco-rs/ainnotator) ![][FREE]
+* [Boardshot](https://github.com/phukijnat/boardshot) - 开源原生 Swift 截图架工具，将近期 macOS 截图移出桌面，按 ⇧⌘Space 呼出面板即可单选或多选拖拽到任意应用。 [![][OSS]](https://github.com/phukijnat/boardshot) ![][FREE] ![][NAT]
 * [capcap](https://capcap.skyrin.fun) - 原生菜单栏截图工具，支持双击 Command 截图、标注、长截图、美化、钉图和图床上传。 [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - 像专业人士一样捕捉你的 Mac 屏幕。
 * [DingCode](https://dingkit.dev) - 仅 885 KB 的原生 Swift/AppKit 屏幕定位钉与零依赖 stdio MCP 工具，按 `⌥⌘A` 点击任意界面控件即可把像素坐标、端侧 Vision OCR 与 DOM 选择器交给 Claude Code / Cursor / Codex，默认免截图省 Token。 [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
