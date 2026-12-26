@@ -822,6 +822,7 @@ Awesome Mac
 * [Frink](https://frink.dev) - 桌面优先的开源（MIT）应用，可在你已经在用的各家 AI 编程服务商上运行并行智能体，以及由定时调度、Webhook 或 Linear、Sentry 等工具的事件触发的多步骤自定义工作流。 [![][OSS]](https://github.com/benord-labs/frink) ![][FREE]
 * [frugl](https://github.com/ambujone/frugl) - 用于构建大语言模型的开源编程语言与编译器，在训练开始前规划内存，并可在 Apple Silicon、CPU 和 CUDA 上训练小型模型。 [![][OSS]](https://github.com/ambujone/frugl) ![][FREE]
 * [Gemini Collector](https://github.com/FirenzeLor/gemini-collector) - 将 Google Gemini 对话、附件与 AI 生成媒体以 JSON 格式备份到本地。 [![][OSS]](https://github.com/FirenzeLor/gemini-collector) ![][FREE]
+* [Gemini Web Studio](https://github.com/Luckycat133/gemini-web-app) - 原生 macOS SwiftUI 控制中心与菜单栏应用，通过一键配置将 Codex、Claude Code、OpenCode 和 Zed 接入本地 Gemini Web 会话，支持实时 TTFT/队列遥测与 MCP 管理。 [![][OSS]](https://github.com/Luckycat133/gemini-web-app) ![][FREE] ![][NAT]
 * [Gesher](https://github.com/EphraimElgrabli/gesher) - 开源 MCP 服务与命令行工具，让 AI 助手读取和编辑 Apple 备忘录、提醒事项、日历、通讯录、地图、天气和无边记。 [![][OSS]](https://github.com/EphraimElgrabli/gesher) ![][FREE]
 * [Godmode Bot](https://usegodmode.com) - 把 Claude 订阅变成一组常驻智能体的 AI 同事，可在专属浏览器中用你的登录信息完成电脑上的工作。
 * [GroAsk](https://groask.com) - 可将选中文本发送给 AI 助手和命令行 Agent 的菜单栏启动器。
