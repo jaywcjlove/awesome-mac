@@ -1172,6 +1172,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Krisp](https://krisp.ai/) - An AI-powered noise cancelling app that mutes background noise during calls.
 * [Lark](https://www.larksuite.com/en_us/) - The Next-Gen Collaboration Suite. All your chats, meetings, calendars, docs, and emails in one place. ![][FREE]
 * [LimeChat](https://limechat.net/mac/) - Open-source IRC client for Mac OS X. [![][OSS] ![][FREE]](https://github.com/psychs/limechat)
+* [Lupyd](https://www.lupyd.com/) - Team workspace with channels, calls, and file sharing; messages and files are end-to-end encrypted. ![][FREE]
 * [Mastodon](https://mastodon.social/) - Your self-hosted, globally interconnected microblogging community [![][FREE]](https://joinmastodon.org/apps) [![][OSS]](https://github.com/mastodon/mastodon)
 * [Matrix](https://matrix.org/) - An open network for secure, decentralised communication! ![][FREE] ![][OSS]
 * [Mattermost](https://mattermost.com/download/) - Open-source team collaboration platform. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]

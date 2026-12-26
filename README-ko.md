@@ -1017,6 +1017,7 @@ Awesome Mac
 * [Franz](http://meetfranz.com/) - 여러 채팅 서비스를 한곳에 모아 쓰는 메시징 앱. ![][FREE]
 * [Gitter](https://gitter.im) - 개발자와 GitHub 커뮤니티를 위한 채팅 플랫폼. ![][FREE]
 * [Lark](https://www.larksuite.com/en_us/) - 올인원 협업 스위트. ![][FREE]
+* [Lupyd](https://www.lupyd.com/) - 채널, 통화, 파일 공유를 갖춘 팀 워크스페이스. 메시지와 파일은 종단 간 암호화됩니다. ![][FREE]
 * [Mattermost](https://mattermost.com/) - 오픈 소스 팀 협업 플랫폼. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
 * [Meet Float](https://github.com/chdominguez/meet-float) - 통화 컨트롤을 갖춘 Safari용 Google Meet 오픈 소스 항상 위 플로팅 창. [![][OSS]](https://github.com/chdominguez/meet-float) ![][FREE]
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - 채팅과 통화를 지원하고 여러 서버의 계정을 함께 쓸 수 있는 Nextcloud Talk 클라이언트. [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]

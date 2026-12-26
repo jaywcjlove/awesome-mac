@@ -1066,6 +1066,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Krisp](https://krisp.ai/) - Aplicativo com IA que cancela ruídos e silencia sons de fundo durante chamadas.
 * [Lark](https://www.larksuite.com/en_us/) - A Suíte de Colaboração de Próxima Geração. Todos os seus chats, reuniões, calendários, documentos e e-mails em um só lugar. ![][FREE]
 * [LimeChat](https://limechat.net/mac/) - Cliente IRC de código aberto para Mac OS X. [![][OSS] ![][FREE]](https://github.com/psychs/limechat)
+* [Lupyd](https://www.lupyd.com/) - Espaço de trabalho para equipes com canais, chamadas e compartilhamento de arquivos; mensagens e arquivos têm criptografia de ponta a ponta. ![][FREE]
 * [Mastodon](https://mastodon.social/) - Sua comunidade de microblogging hospedada por você mesmo e interconectada globalmente [![][FREE]](https://joinmastodon.org/apps) [![][OSS]](https://github.com/mastodon/mastodon)
 * [Matrix](https://matrix.org/) - Uma rede aberta para comunicação segura e descentralizada! ![][FREE] ![][OSS]
 * [Mattermost](https://mattermost.com/download/) - Plataforma de colaboração em equipe de código aberto. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
