@@ -164,6 +164,7 @@
 * [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Autotouch AI B2B 销售互动平台的命令行工具，支持通过 Homebrew 安装，用于检索和管理潜在客户、企业信息与触达流程。 [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - 一个社区的 bash 的框架。![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - 带有语法高亮和Git集成的 `cat(1)` 克隆。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
+* [battcap](https://github.com/mkopen/battcap) - 通过命令行限制 MacBook 的电池充电量，不在后台驻留任何程序。 [![][OSS]](https://github.com/mkopen/battcap) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - macOS 命令行工具，用于限制电池最大充电量。 [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
 * [Clipport](https://github.com/arihantsethia/clipport) - 将 Mac 剪贴板文本和截图粘贴到远程 iTerm SSH 会话中。 [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 一款复古风格的终端，非常酷炫。怀旧的命令行终端。[![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)

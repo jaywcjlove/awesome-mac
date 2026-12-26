@@ -164,6 +164,7 @@
 * [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Homebrew로 설치할 수 있는 Autotouch AI B2B 세일즈 인게이지먼트 플랫폼용 CLI 도구로, 리드·기업 검색 및 아웃리치 워크플로를 터미널에서 관리합니다. [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - 커뮤니티 기반의 bash 프레임워크.![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - 구문 강조 및 Git 통합 기능이 있는 `cat(1)` 클론. [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
+* [battcap](https://github.com/mkopen/battcap) - 명령줄에서 MacBook의 배터리 충전량을 제한하며, 백그라운드에 아무것도 남기지 않습니다. [![][OSS]](https://github.com/mkopen/battcap) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - 배터리 최대 충전량을 제한하는 macOS 명령줄 도구. [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
 * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - 향수를 불러일으키는 빈티지 스타일의 터미널. [![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)
 * [Cakebrew](http://www.cakebrew.com) - [Homebrew](http://brew.sh)를 위한 GUI 클라이언트. 명령어를 사용하지 않고도 소프트웨어 설치, 확인, 제거 가능. [![][OSS] ![][FREE]](https://github.com/brunophilipe/Cakebrew/)

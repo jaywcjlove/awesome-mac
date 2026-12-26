@@ -168,6 +168,7 @@ Awesome Command Line Apps
 * [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Homebrewでインストール可能なAutotouch AI B2B営業エンゲージメントプラットフォーム向けCLI。リードや企業情報の検索・管理、アウトリーチワークフローを端末から操作可能。 [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - bash版のoh-my-zsh。 ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - シンタックスハイライトとGit統合を備えた`cat(1)`クローン。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
+* [battcap](https://github.com/mkopen/battcap) - コマンドラインからMacBookのバッテリー充電量を制限。バックグラウンドには何も常駐しない。 [![][OSS]](https://github.com/mkopen/battcap) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - バッテリーの最大充電量を制限するmacOSコマンドラインユーティリティ。 [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
 * [Clipport](https://github.com/arihantsethia/clipport) - MacのクリップボードテキストやスクリーンショットをリモートのiTerm SSHセッションへ貼り付け。 [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [ccat](https://github.com/jingweno/ccat) - catと同様に動作するが、シンタックスハイライト付きでコンテンツを表示するカラーリングcat。 [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
