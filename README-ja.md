@@ -814,6 +814,7 @@ Awesome Mac
 * [Art Text 3](https://www.belightsoft.com/art-text/) - レタリング、タイポグラフィ、テキストエフェクト用のグラフィックデザインソフトウェア。
 * [Blender](https://www.blender.org/) - 無料でオープンな3D制作ソフトウェア。 [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - ピッキング機能付きの完全なオープンソースカラー操作ツール! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
+* [Crystal](https://crystal.design/) - 無料で使えるオープンソースのUIデザインツールで、AIエージェントと一緒に同じレイヤーやコンポーネントを編集できます。 [![][OSS]](https://github.com/crystal-inc/crystal) ![][FREE]
 * [darktable](https://www.darktable.org) - オープンソースの写真ワークフローアプリケーションおよびRAW現像ソフト。 [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - 画像の背景をオフラインで一括削除できるツール。
 * [Draw.io](https://github.com/jgraph/drawio-desktop) ダイアグラムとホワイトボード用のデスクトップアプリ [![][OSS]](https://github.com/jgraph/drawio-desktop)
