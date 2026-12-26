@@ -2275,6 +2275,7 @@ Awesome Mac
 * [Sunshine](https://github.com/LizardByte/Sunshine) - 自托管的游戏串流，用于 Moonlight。[![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com) - 用于远程协助和屏幕共享的工具。![][FREE]
 * [tether](https://github.com/p1e2r/tether) - 自托管的远程桌面，RustDesk 的替代品，带网页控制台、用户账户和单点登录。[![][OSS]](https://github.com/p1e2r/tether) ![][FREE]
+* [Traversal](https://usetraversal.app/) - 在 iPhone 或 iPad 上查看并控制自己的 Mac，支持 Mac 的程序坞、App 搜索和声音。
 * [Windows App](https://apps.apple.com/cn/app/windows-app/id1295203466?platform=mac) - 微软官方的远程桌面连接工具 [![][APP]](https://apps.apple.com/cn/app/windows-app/id1295203466?platform=mac) [![][FREE]](https://go.microsoft.com/fwlink/?linkid=868963)
 
 ## QuickLook插件
