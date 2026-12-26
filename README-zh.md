@@ -1986,6 +1986,7 @@ Awesome Mac
 * [Textream](https://textream.fka.dev) - 免费提词器，具有实时单词跟踪和语音激活滚动功能。[![][OSS]](https://github.com/f/textream) ![][FREE]
 * [Trace](https://trace.techulus.xyz) - 开源的 Spotlight 替代品和快捷工具套件。 [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)
 * [Trace](https://github.com/lxyeternal/Trace) - 自动记录应用、窗口、文件和网页的时间追踪工具，数据全部保存在本机。 [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
+* [打字记录 Typing Journal](https://lowpower.me/projects/input-journal/) - 本地输入日记，按天保存你在各应用里输入的文字，可跨日期搜索、按应用回看并导出 Markdown。 ![][NAT]
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - 通过一个面板来帮助你高效管理所有项目信息。[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - 桌面日历小组件，汇总 Google、iCloud、Outlook、Apple 提醒事项、Canvas 等学习平台的截止日期以及 Todoist、Asana、Trello，并支持菜单栏快速添加。 [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [uvim](https://www.uvim.app/) - 开源菜单栏应用，让 macOS 应用的文本框支持 Vim 的移动与编辑命令。 [![][OSS]](https://github.com/celve/uvim) ![][FREE] ![][NAT]
