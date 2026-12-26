@@ -362,6 +362,7 @@ Awesome Mac
 * [TeXstudio](http://www.texstudio.org) - 集成创建 LaTeX 文档的写作环境。 [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]
 * [Tokenfield](https://github.com/Lysandrazyq/tokenfield) - 开源原生菜单栏工具，本地监控 Claude Code、Codex、Gemini CLI、Cursor 和 Antigravity 的实时进度与 5h/7d 额度，并支持本地生成 GitHub 主页 Token 统计卡片。 [![][OSS]](https://github.com/Lysandrazyq/tokenfield) ![][FREE] ![][NAT]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - 现代化 SSH 隧道与端口转发管理工具，支持本地转发、远程转发与动态 SOCKS5 代理。 [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
+* [VibeNotch](https://github.com/foundervoskres/vibenotch) - 开源迷你面板，位于刘海或菜单栏，按“谁在等你”排列 Claude、Codex 和 DeepSeek 对话，可直接允许或拒绝 Claude 的权限请求，并在下方显示其计划任务。 [![][OSS]](https://github.com/foundervoskres/vibenotch) ![][FREE] ![][NAT]
 * [uTools](https://u.tools/) - 一款基于插件的程序员效率工具，包含非常多的实用插件，如图床、UUID、密码、翻译、JSON格式化等。[![][FREE]](https://u.tools/)
 * [Vagrant Manager](http://vagrantmanager.com) - 管理你本地服务。[![][OSS] ![][FREE]](https://github.com/lanayotech/vagrant-manager/)
 * [Vagrant](https://www.vagrantup.com) - 用来构建虚拟开发环境的工具。 [![][OSS]](https://github.com/mitchellh/vagrant) ![][FREE] [![][AL]](https://github.com/iJackUA/awesome-vagrant#readme)

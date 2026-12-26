@@ -544,6 +544,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TeXstudio](https://www.texstudio.org) - Ambiente de escrita integrado para criar documentos LaTeX. [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]
 * [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) - Use a Touch Bar em qualquer Mac. ![][OSS] ![][FREE]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - Gerenciador moderno de túneis SSH e encaminhamento de portas, com suporte a encaminhamentos locais, remotos e SOCKS5 dinâmicos. [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
+* [VibeNotch](https://github.com/foundervoskres/vibenotch) - Mini painel de código aberto no notch ou na barra de menus que ordena os chats do Claude, Codex e DeepSeek por quem está esperando você, com Permitir e Negar para os pedidos de permissão do Claude e a agenda dele logo abaixo. [![][OSS]](https://github.com/foundervoskres/vibenotch) ![][FREE] ![][NAT]
 * [Visual Paradigm](https://www.visual-paradigm.com/) - Plataforma completa de modelagem UML, SysML e BPMN.
 * [Woodpecker](https://www.woodpeck.cn) - Visualize os arquivos Sandbox, UserDefaults e itens do Keychain de apps iOS em um Mac. [![][APP]](https://apps.apple.com/app/woodpecker/id1333548463?platform=mac)
 * [WWDC](https://github.com/insidegui/WWDC) - App não oficial da WWDC para macOS. [![][OSS] ![][FREE]](https://github.com/insidegui/WWDC)
