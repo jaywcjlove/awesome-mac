@@ -2288,6 +2288,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [NotificationNanny](https://chessper53.github.io/NotificationNanny/) - Moves and restyles notification banners and can replace the Notification Center panel with a customizable one. [![][OSS]](https://github.com/chessper53/NotificationNanny) ![][FREE] ![][NAT]
 * [Pokelet](https://smcnab1.github.io/pokelet/) - A playful, lightweight macOS app that brings your cursor to life with animated characters, click effects and sounds. [![][OSS]](https://github.com/smcnab1/pokelet) ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - Open-source menu bar app that schedules the color filter, brightness, and Light/Dark appearance, fading the screen to deep red at night. [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
+* [ScreenArrange](https://screenarrange.roylive.com/) - Save and switch Mac display layouts from the menu bar, with an optional virtual display for presentations. ![][NAT]
 * [Shifty](https://shifty.natethompson.io) - A macOS menu bar app that gives you more control over Night Shift. [![][OSS]](https://github.com/thompsonate/Shifty)
 * [Snap](https://apps.apple.com/us/app/snap/id418073146) - Launch an app in a snap. Ridiculously easy shortcut management. ![][FREE] [![][APP]](https://apps.apple.com/app/id418073146?platform=mac)
 * [Shareful](https://sindresorhus.com/shareful) - Supercharge the system share menu with copy, save, and open actions. ![][FREE] [![][APP]](https://apps.apple.com/app/id1522267256?platform=mac)
