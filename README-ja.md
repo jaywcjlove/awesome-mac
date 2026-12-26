@@ -398,6 +398,7 @@ Awesome Mac
 * [Capd](https://capd.jxd.dev) - リンク、テキスト、メモ、画像を保存し、全文検索できるオープンソースのキャプチャ・ブックマークアプリ。 [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](http://www.hewbo.com/chm-reader.html) - MacでCompiled HTML（.chm）ドキュメントを読む。 ![][FREE]
 * [Chmox](http://chmox.sourceforge.net/) - MacでCHMドキュメントを読む。 ![][FREE]
+* [EasySeal](https://seal.oncebench.com/ja) - 完全オフラインで動作するオープンソースの電子印鑑作成・実物ハンコ切り抜き・PDF押印（割印・手書き署名対応）アプリ（Mac Catalyst / iOS / Web）。 [![][OSS]](https://github.com/youyinian288/EasySeal-ios-opensource) ![][FREE] [![][APP]](https://apps.apple.com/jp/app/id1539241240)
 * [Garnet PDF](https://garnetpdf.com/) - オフラインで動作するオープンソースのPDFエディタで、PDF内のテキストや画像の編集、ページの並べ替え、フォームへの入力、署名、個人情報の墨消しができます。 [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
 * [Highlights](https://highlightsapp.net) - Mac、iPad、iPhone向けの研究用PDFリーダー。 ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - Web of Scienceのエクスポートデータを計量書誌学的に分析し、引用ネットワークを可視化するオープンソースツール。 [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
