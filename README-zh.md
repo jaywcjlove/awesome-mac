@@ -1013,6 +1013,7 @@ Awesome Mac
 * [Lowspeak](https://github.com/sventmueller/lowspeak) - 原生、极速的 AI 听写工具，使用 Rust 编写：按住 fn 即可在任意应用中用 35 种语言语音输入，可用自己的 Groq 密钥免费在线转写，也可通过 Whisper 和 Parakeet 离线运行。 [![][OSS]](https://github.com/sventmueller/lowspeak) ![][FREE]
 * [Murmela](https://murmela.com) - 开源的听写、翻译和文件转写工具，全部在本机运行，没有云端模式，也无需账户。 [![][OSS]](https://github.com/0561joni/murmela-app) ![][FREE]
 * [OpenDictation](https://github.com/kdcokenny/OpenDictation) - 支持本地与云端语音转文字的开源听写工具。 [![][OSS]](https://github.com/kdcokenny/OpenDictation) ![][FREE]
+* [OpenLess](https://openless.top) - 开源跨平台语音输入工具，支持本地和云端语音识别、AI 润色、翻译以及结构化提示词生成。 [![][OSS]](https://github.com/Open-Less/openless) ![][FREE]
 * [OpenQuack](https://github.com/larryxiao/openquack) - 注重隐私的语音听写工具，使用热键说话后由 WhisperKit 本地转写并将文本插入光标位置。 [![][OSS]](https://github.com/larryxiao/openquack) ![][FREE]
 * [OpenTypeless](https://github.com/tover0314-w/opentypeless) - 开源 AI 语音输入工具，可将润色后的文本输入到任意应用。 [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]
 * [ParrotFlow](https://parrotflow.io/) - 可用你的规则、脚本和词汇编程的本地语音听写应用。 [![][OSS]](https://github.com/znat/parrotflow) ![][FREE]
