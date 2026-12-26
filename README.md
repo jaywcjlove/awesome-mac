@@ -1214,6 +1214,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Spool](https://joedesigns.com/spool) - Keyboard-driven email client written in Rust on gpui, the framework Zed is built with. [![][OSS]](https://github.com/wes/spool) ![][FREE]
 * [ThunderBird](https://www.mozilla.org/en-US/thunderbird/) - Software that makes email easier. ![][FREE]
 * [Tutanota](https://tutanota.com/) - Encrypted email focused on security and privacy. [![][OSS]](https://github.com/tutao/tutanota) ![][FREE]
+* [Ugot](https://ugotmai.co) - Keyboard-driven email client written in Rust that puts Gmail, Outlook, iCloud and any IMAP account in one inbox, encrypted on your Mac. [![][OSS]](https://github.com/WizenPainter/ugot) ![][FREE]
 * [Edison Mail](https://mail.edison.tech/mac) - A customisable, simple, and beautiful email client. ![][FREE]
 * [Skiff Mail](https://skiff.com/mail) - Encrypted & Decentralized Email -- available on web, iOS/Android, and macOS. ![][FREE] [![][OSS]](https://github.com/skiff-org/skiff-mail)
 

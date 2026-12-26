@@ -1208,6 +1208,7 @@ Awesome Mac
 * [Spool](https://joedesigns.com/spool) - キーボード操作中心のメールクライアント。Zed と同じ GPU UI フレームワーク gpui を使い Rust で書かれています。 [![][OSS]](https://github.com/wes/spool) ![][FREE]
 * [ThunderBird](https://www.mozilla.org/en-US/thunderbird/) - メールをより簡単にするソフトウェア。 ![][FREE]
 * [Tutanota](https://tutanota.com/) - セキュリティとプライバシーに重点を置いた暗号化メール。 [![][OSS]](https://github.com/tutao/tutanota) ![][FREE]
+* [Ugot](https://ugotmai.co) - キーボード操作中心のメールクライアント。Rust 製で、Gmail、Outlook、iCloud、IMAP アカウントを一つの受信トレイにまとめ、Mac 上で暗号化して保存します。 [![][OSS]](https://github.com/WizenPainter/ugot) ![][FREE]
 * [Edison Mail](https://mail.edison.tech/mac) - カスタマイズ可能でシンプル、美しいメールクライアント。 ![][FREE]
 * [Skiff Mail](https://skiff.com/mail) - 暗号化＆分散型メール -- Web、iOS/Android、macOSで利用可能。 ![][FREE] [![][OSS]](https://github.com/skiff-org/skiff-mail)
 

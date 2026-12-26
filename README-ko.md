@@ -1040,6 +1040,7 @@ Awesome Mac
 * [Spark](https://sparkmailapp.com/) - 스마트한 이메일 클라이언트. ![][FREE]
 * [Spool](https://joedesigns.com/spool) - 키보드 중심의 이메일 클라이언트. Zed가 사용하는 GPU UI 프레임워크 gpui 위에 Rust로 작성되었습니다. [![][OSS]](https://github.com/wes/spool) ![][FREE]
 * [Thunderbird](https://www.thunderbird.net/) - 무료 오픈 소스 이메일 클라이언트. [![][OSS]](https://github.com/mozilla/thunderbird) ![][FREE]
+* [Ugot](https://ugotmai.co) - 키보드 중심의 이메일 클라이언트. Rust로 작성되었으며 Gmail, Outlook, iCloud와 모든 IMAP 계정을 하나의 받은편지함에 모으고 Mac에 암호화해 저장합니다. [![][OSS]](https://github.com/WizenPainter/ugot) ![][FREE]
 
 ### 파일 공유
 
