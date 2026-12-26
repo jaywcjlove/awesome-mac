@@ -1394,6 +1394,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DeepL](https://www.deepl.com/en/app/) - Traduções de melhor qualidade ![][FREE]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - Um dicionário e tradutor conciso para consultar palavras e traduzir textos. [![][OSS]](https://github.com/tisfeng/Easydict)
+* [Emebal](https://github.com/ArnaudDerosin/emebal) - Tradutor na barra de menus que mostra a tradução natural do Claude (pelo seu próprio Claude Code), a tradução local da Apple ou as duas lado a lado ao pressionar ⌘C duas vezes, e permite traduzir textos que não dá para copiar, como slides e imagens, selecionando qualquer área da tela. [![][OSS]](https://github.com/ArnaudDerosin/emebal) ![][FREE] ![][NAT]
 * [Grammarly](https://app.grammarly.com/) - Aprimore seu inglês
 * [iTranslate](https://www.itranslate.com/) - Aplicativo de tradução de textos e páginas web em vários idiomas. ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Tradução em tempo real na tela de qualquer áudio do sistema (YouTube, podcasts, reuniões) usando OpenAI ou Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
