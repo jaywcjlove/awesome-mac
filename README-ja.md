@@ -2123,6 +2123,7 @@ Awesome Mac
 * [Velja](https://sindresorhus.com/velja) - 特定のブラウザやデスクトップアプリでリンクを開けるブラウザピッカー。 [![][APP]](https://apps.apple.com/app/id1607635845?platform=mac)
 * [Verve](https://www.parthjadhav.com/products/verve) - キーボードでアプリやファイル、フォルダを検索し、その場で計算もできるランチャー。 [![][OSS]](https://github.com/ParthJadhav/Verve) ![][FREE]
 * [Volant](https://usevolant.com) - アプリ、ファイル、計算、メモ、クリップボード履歴、コーディングエージェントをまとめて扱える、プライバシー重視のオープンソースランチャー。 [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
+* [WE Time Tracker](https://github.com/JaffarSk24/WE-Time-Tracker) - クライアントとプロジェクトごとの時給、支払い台帳と残高、CSV レポートに対応し、実行中のタイマーをメニューバーに表示する時間トラッカー。 [![Open-Source Software][OSS Icon]](https://github.com/JaffarSk24/WE-Time-Tracker) ![Freeware][Freeware Icon]
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - アニメーションするウクライナ刺繍、天気予報、システム操作を備えたオープンソースの Touch Bar 置き換えツール。 [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - 高速なローカル検索とプラグイン拡張を備えたオープンソースのクロスプラットフォームランチャー。 [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 画面上のレイアウトやグラフィックを計測・検査するツールセット。
