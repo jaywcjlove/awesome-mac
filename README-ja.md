@@ -1789,6 +1789,7 @@ Awesome Mac
 * [MenuBarHome](https://github.com/jryang2026-code/MenuBarHome) - メニューバーから Xiaomi Mi Home と Home Assistant の機器を操作でき、キーボード検索と音声コマンドに対応（旧称 MenuBarMijia）。 [![][OSS]](https://github.com/jryang2026-code/MenuBarHome) ![][FREE] ![][NAT]
 * [MenubarX](https://menubarx.app/) - 強力なMacメニューバーブラウザ。Webページをアプリのようにピン留め。 [![][APP]](https://apps.apple.com/us/app/menubarx/id1575588022?platform=mac) ![][FREE]
 * [MenuScores](https://menuscores.vercel.app/) - リアルタイムのスポーツニュースとスコアを配信するメニューバーアプリ。 [![][OSS]](https://github.com/daniyalmaster693/MenuScores) ![][FREE]
+* [MiraLente](https://miralente.com/en/mac/) - MacBook のノッチ下に表示され、声に合わせてスクロールし、画面共有中は非表示になるプロンプター。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6840404967?platform=mac)
 * [Mixio](https://github.com/RadixIV/Mixio) - アプリ・タブ別音量調整と10バンドEQに対応したネイティブスタイルのメニューバーアプリ。[![][OSS]](https://github.com/RadixIV/Mixio) ![][FREE]
 * [Mole Widget](https://github.com/bsnkhua/mole-widget) - CPU、メモリ、ディスク、ネットワーク、バッテリー、プロセス情報をリアルタイム表示する、メニューバー管理の軽量システムモニターウィジェット。 [![][OSS]](https://github.com/bsnkhua/mole-widget) ![][FREE]
 * [Repose](https://github.com/fikrikarim/repose) - 休憩時間に画面を暗くし、通話中は自動で一時停止するメニューバー休憩タイマー。 [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
