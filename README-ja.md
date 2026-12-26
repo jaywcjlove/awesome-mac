@@ -288,6 +288,7 @@ Awesome Mac
 
 * [Affine](https://affine.pro/) - プロフェッショナル向けの次世代コラボレーションナレッジベース。 [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
 * [Agenda](https://agenda.com/) - プロジェクトの計画と記録のための日付重視のメモアプリ。 [![][APP]](https://apps.apple.com/app/id1287445660?platform=mac)
+* [Anchoris](https://anchoris.app/) - ノート、PDF、表計算ファイルをプロジェクトごとにまとめ、変更履歴を確認できるローカルワークスペース。 ![][FREE]
 * [Anytype](https://anytype.io/) - ローカルファーストのノート・知識管理アプリ。 ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Notionのオープンソース代替。 [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](http://www.bear-writer.com/) - ノートと散文を作成するための美しく柔軟なライティングアプリ。 [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
