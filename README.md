@@ -530,6 +530,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [JsonStudio](https://jsonstudio.js.org/) - Local-first JSON workspace for formatting, editing, diffing, converting, validating, and extracting JSON from logs. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - Compare text, images, and folders.
 * [Koala](https://koala-app.com) - GUI application for Less, Sass, Compass and CoffeeScript compilation. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
+* [Lanternhex](https://github.com/jai-bhardwaj/lanternhex) - Kubernetes client that keeps Secret values masked, hides revealed ones after 30 seconds and clears copied ones from the clipboard. [![][OSS]](https://github.com/jai-bhardwaj/lanternhex) ![][FREE] ![][NAT]
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - Analyze, review, and edit app translations.
 * [LINQPad](https://www.linqpad.net/) - .NET scratchpad for running code, queries, and database exploration. ![][FREE]
 * [Loupe](https://github.com/britchie4/Loupe) - Accessibility inspector that generates AI-agent-ready output. [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
