@@ -958,6 +958,7 @@ Awesome Mac
 * [Anthora](https://barryanders.github.io/anthora/) - フォルダやマウント済みドライブ内の写真と動画を閲覧・検索し、重複を確認できるローカルライブラリ。 [![][OSS]](https://github.com/barryanders/Anthora) ![][FREE]
 * [APNGb](https://github.com/mancunianetz/APNGb) - PNG画像のアセンブラー/ディスアセンブラーアプリ。 [![][OSS]](https://github.com/mancunianetz/APNGb) ![][FREE]
 * [Apolo](https://apolo.webcafeina.com/en/) - WebP、AVIF、JPEG XL、JPEG、PNG への圧縮・変換を行い、保存前に画質の劣化と SSIMULACRA 2 スコアを表示するオープンソースの画像最適化ツール。 [![][OSS]](https://github.com/webcafeina/Apolo) ![][FREE]
+* [Arbor](https://arborcurator.com/) - 自分で決めたルールに沿って、写真やスクリーンショットの名前付けと整理を端末上で行う画像整理アプリ。無料プランと有料プランあり。 ![][NAT]
 * [Aspect](https://aspect.bildhuus.com) - ピアツーピア同期を備えた写真整理アプリ。 ![][FREE]
 * [Assetizr](https://assetizr.com) - Webおよびモバイルアプリケーション向けの画像リサイズと最適化。 ![][FREE]
 * [Couleurs](http://couleursapp.com) - 画面に表示される色を取得・調整するシンプルなアプリ。 ![][FREE]
