@@ -1801,6 +1801,7 @@ Awesome Mac
 * [Nightbar](https://nightbar.app) - どの壁紙でもメニューバーを黒地に白いアイコンで表示し、ノッチを目立たなくします。 ![][FREE] ![][NAT]
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - システム指標、メディア操作、クイックメモ、画面収録、タスクプロファイルを備えた、MacBookのノッチを中心としたコントロールセンター。 [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
 * [Notchly](https://notchly.xyz) - AIコーディングエージェント通知に対応した、macOS向けの軽量なDynamic Island。 [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
+* [Notchme](https://notchme.xyz) - コーディングエージェントのセッションをノッチに表示し、ターミナルに戻らずに権限リクエストの承認や質問への回答ができるオープンソースアプリ。 [![][OSS]](https://github.com/capybara-brain346/notchme) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - MacBookのノッチを、音楽・ファイル・クリップボード・カレンダー・メモ・ツールをまとめたライブアクティビティとコマンドセンターに変えるアプリ。 [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - SSH経由でリモートのNVIDIA GPUサーバーを監視するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
 * [One Thing](https://sindresorhus.com/one-thing) - メニューバーに1つのタスクや目標を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1604176982?platform=mac)
