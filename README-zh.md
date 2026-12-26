@@ -1063,6 +1063,7 @@ Awesome Mac
 * [LazyTune](https://github.com/Vic3z/LazyTune) - 轻量级菜单栏应用级音量混音器与通用媒体键（F7/F8/F9）控制器，支持浏览器网页与桌面播放器。 [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
 * [Listenjar](https://listenjar.com/) - 也能播放 YouTube 视频的播客应用，支持章节、文字稿和睡眠定时器。 [![][OSS]](https://github.com/listenjar/app) ![][FREE]
 * [LMMS](https://lmms.io) - 用于音乐制作的开源数字音频工作站。[![][OSS]](https://github.com/lmms/lmms) ![][FREE]
+* [Loopea](https://useloopea.com) - 免费的无版权费采样浏览器，支持 BPM 与调性预览，并可直接拖入 DAW。 ![][FREE]
 * [LyricGlow](https://github.com/ateymoori/lyricglow) - 支持逐词发光效果的同步歌词播放器。 [![][OSS]](https://github.com/ateymoori/lyricglow) ![][FREE]
 * [LosslessCut](https://github.com/mifi/lossless-cut) - 跨平台工具，使用ffmpeg进行快速无损的视频和音频修剪。 [![][OSS] ![][FREE]](https://github.com/mifi/lossless-cut)
 * [Luce Player](https://luce.d0d0d9.org/) - 开源视频播放器，MKV 里的杜比视界和 HDR 交给系统的 HDR 管线渲染，颜色与 QuickTime 一致。 [![][OSS]](https://github.com/beyond009/luce-player) ![][FREE] ![][NAT]
