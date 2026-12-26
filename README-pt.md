@@ -837,6 +837,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas de Captura de Tela
 
+* [Boardshot](https://github.com/phukijnat/boardshot) - Prateleira nativa em Swift de código aberto que tira as capturas recentes do macOS da mesa e abre um painel com ⇧⌘Space para arrastar uma ou várias imagens para qualquer app. [![][OSS]](https://github.com/phukijnat/boardshot) ![][FREE] ![][NAT]
 * [capcap](https://capcap.skyrin.fun) - Ferramenta nativa de captura de tela na barra de menu, com captura ao pressionar Command duas vezes, anotação, captura com rolagem, embelezamento, fixação e envio de imagens para hospedagem. [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Descubra uma forma superior de capturar a tela do seu Mac.
 * [CloudApp](https://www.getcloudapp.com/) - Trabalhe na velocidade do olhar. ![][FREE]
