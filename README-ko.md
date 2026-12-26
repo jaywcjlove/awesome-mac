@@ -1074,6 +1074,7 @@ Awesome Mac
 * [CutVoke](https://github.com/frankShan001/CutVoke) - MCP 서버가 내장된 오픈소스 로컬 우선 동영상 편집기로, AI 에이전트와 같은 멀티트랙 타임라인을 함께 편집합니다. [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - 전문적인 비디오 편집 및 색교정 도구. ![][FREE]
 * [Digisensus Recorder](https://digisensus.com/call-recorder-mac/) - Zoom, Meet, Teams, FaceTime, WhatsApp 및 전화 통화를 녹음하고 봇 없이 AI 회의록을 작성하는 통화 녹음기. [![][OSS]](https://github.com/Digisensus/digisensus-recorder) ![][FREE]
+* [Duophonic](https://duophonic.be4th.com/) - Mac의 소리를 AirPods 두 쌍 등 두 개의 출력 장치로 동시에 재생하고 각각의 음량을 조절할 수 있는 메뉴 막대 앱. [![][OSS]](https://github.com/juri1212/Duophonic) ![][FREE] [![][APP]](https://apps.apple.com/app/id6836431356?platform=mac)
 * [Earpiece](https://github.com/AllanLotta/earpiece) - 통화를 기기에서 전사하고 나에게 향한 질문을 감지해 통화 중 노치에 답변 제안을 보여 주는 메뉴 막대 통화 코파일럿. Claude 구독을 사용. [![][OSS]](https://github.com/AllanLotta/earpiece) ![][FREE]
 * [EQ](https://dylenq.github.io/macos-parametric-eq/) - AutoEq 프로필을 불러올 수 있고 오디오 드라이버가 필요 없는 무료 오픈 소스 시스템 전체 파라메트릭 이퀄라이저. [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
 * [Fader](https://github.com/pantafive/fader) - 앱별 볼륨, 원클릭 출력 전환, 블루투스 헤드폰 제어를 지원하는 메뉴 막대 볼륨 믹서. [![][OSS]](https://github.com/pantafive/fader) ![][FREE]

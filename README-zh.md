@@ -1046,6 +1046,7 @@ Awesome Mac
 * [Cog](http://cogx.org/) - 一个免费的开源音频播放器。[![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/cog-kode54/id1630499622?platform=mac)
 * [CutVoke](https://github.com/frankShan001/CutVoke) - 开源、本地优先的视频剪辑软件，内置 MCP 服务器，AI 智能体和你编辑同一条多轨时间线。[![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - 免费、跨平台视频编辑、颜色分级、视频效果和音频编辑软件。
+* [Duophonic](https://duophonic.be4th.com/) - 菜单栏应用，可将 Mac 的声音同时播放到两个输出设备（例如两副 AirPods），并可分别调节音量。[![][OSS]](https://github.com/juri1212/Duophonic) ![][FREE] [![][APP]](https://apps.apple.com/app/id6836431356?platform=mac)
 * [Fader](https://github.com/pantafive/fader) - 菜单栏音量混音器，支持应用级音量、一键切换输出设备和蓝牙耳机控制。[![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - 支持多设备输出和 10 段均衡器的应用级音量控制工具。[![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - 支持多种音视频格式的媒体播放器。
