@@ -154,6 +154,7 @@
 * [mdctl](https://github.com/samzong/mdctl) - 一个用于处理 Markdown 文件的命令行工具。下载图片、翻译文件等。 ![][OSS] ![][FREE]
 * [Mercury CLI](https://mercury-cli.ai) - 适用于 macOS、Linux 和 Windows 的开源终端 AI 编程代理，支持并行会话、隔离 git worktree 子代理、80 多家模型提供商、跨会话项目记忆、LSP 与 DAP 调试器。 [![][OSS]](https://github.com/Whq02/MercuryCLI) ![][FREE]
 * [quokka](https://github.com/dutradotdev/quokka) - 在终端中检查和清理通过 USB 连接的 iPhone：存储、应用、媒体和实时系统日志查看器。无需越狱。 [![][OSS]](https://github.com/dutradotdev/quokka) ![][FREE]
+* [run-bounded](https://github.com/elfenomenokim/run-bounded) - 限制命令的运行时间、无输出时间和输出量，超时后连同其子进程一起停止。 [![][OSS]](https://github.com/elfenomenokim/run-bounded) ![][FREE]
 * [say-it](https://pronounce.renlab.ai) - 朗读开发者术语的正确发音 — 社区发音词典，收录 1650+ 带出处的词条（kubectl、nginx、GIF、JSON），基于 macOS say 命令。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 查询剩余额度并一键切换 Claude Code、Codex、Cursor、Kimi Code 与 OpenCode 多账号，无需重复登录。 [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
