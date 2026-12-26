@@ -779,6 +779,7 @@ Awesome Mac
 * [Capty](https://capty.app/) - 편집과 주석 기능을 갖춘 화면 캡처 및 녹화 도구.
 * [Caplo](https://github.com/icloudza/caplo) - 녹화 직후 편집할 수 있으며 자동 카메라 움직임, 커서 효과, 캔버스와 자막을 지원합니다.
 * [Capso](https://github.com/lzhgus/Capso) - 주석, OCR, 웹캠 오버레이를 지원하는 오픈 소스 스크린샷 및 화면 녹화 도구입니다. [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
+* [Ferrocast](https://ferrocast.clearcraftlabs.com) - Twitch, YouTube, Kick에 동시에 방송할 수 있는 오픈 소스 스트리밍 스튜디오. 알림, 오버레이, 통합 채팅 기본 제공. [![][OSS]](https://github.com/ArshPunisher/ferrocast) ![][FREE]
 * [Gifox](https://gifox.app) - GIF 녹화 및 공유.
 * [Grip](https://bestboy.dev/grip) - 클릭한 곳을 확대하고 커서를 부드럽게 다듬으며 음성 자막을 기기에서 만드는 오픈 소스 화면 녹화 및 편집 도구입니다. [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
 * [Kap](https://getkap.co/) - 웹 기술로 만든 오픈 소스 화면 녹화기. [![][OSS]](https://github.com/wulkano/kap) ![][FREE]

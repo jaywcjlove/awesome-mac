@@ -927,6 +927,7 @@ Awesome Mac
 * [Caplo](https://github.com/icloudza/caplo) - 録画後すぐに編集でき、自動カメラワーク、カーソル装飾、キャンバスや字幕に対応。
 * [CamiTune](https://github.com/Shuail135/CamiTune) - macOS 13以降に対応したシステム全体用オーディオイコライザーで、パラメトリックEQ、アプリ別オーディオ制御、AutoEQ、AU/VST3プラグイン、高度なDSP処理をサポート。[![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
 * [Capso](https://github.com/lzhgus/Capso) - 注釈、OCR、Webcamオーバーレイに対応したオープンソースのスクリーンショット・画面録画ツール。 [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
+* [Ferrocast](https://ferrocast.clearcraftlabs.com) - Twitch、YouTube、Kick へ同時に配信できるオープンソースの配信スタジオ。アラート、オーバーレイ、統合チャットを内蔵。 [![][OSS]](https://github.com/ArshPunisher/ferrocast) ![][FREE]
 * [Gifox](https://gifox.app) - GIF録画と共有。
 * [Grip](https://bestboy.dev/grip) - クリック位置への自動ズーム、カーソルの平滑化、オンデバイスでの音声字幕に対応したオープンソースの画面録画・編集ツール。 [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
 * [Kap](https://getkap.co/) - Web技術で構築されたオープンソースのスクリーンレコーダー。 [![][OSS]](https://github.com/wulkano/kap) ![][FREE]
