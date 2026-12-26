@@ -1535,6 +1535,7 @@ Awesome Mac
 * [ScreenTranslate](https://screentranslate.filient.ai/) - 画面領域キャプチャやテキスト選択をその場で翻訳できるオンデバイス翻訳ツール。 [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
 * [Seven](https://github.com/crismakes/Seven) - スクリーンショット上の元の位置に翻訳を表示し、注釈とオンデバイスOCRにも対応するメニューバーツール。 [![][OSS]](https://github.com/crismakes/Seven) ![][FREE]
 * [SwaprTrans](https://linrol.github.io/swapr-trans/) - スペースキーで選択テキストを翻訳し、Enterキーでその場で上書き翻訳できる超軽量（2MB未満）ネイティブメニューバーツール。Appleのオンデバイスモデル対応。 [![][OSS]](https://github.com/linrol/swapr-trans) ![][FREE]
+* [Tingdong](https://tingdong.app/) - Mac の再生音とマイクの音声にリアルタイムで二言語の字幕を表示。63 言語に対応し、会議後には議事録を確認できます。 [![][APP]](https://apps.apple.com/app/id6793778971)
 * [Tlumach](https://github.com/jlab13/tlumach) - キーボード操作中心のメニューバー翻訳ツール。任意のアプリで選択したテキストを、Google・DeepL・Apple のオンデバイス翻訳で翻訳。 [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
 * [Tomoru](https://tomoru.acane.dev) - 配信・アニメ・ゲーム・会議向けのリアルタイム二言語字幕＆画面内テキスト翻訳。固有名詞を守る用語集を備え、Mac 上での完全オフライン動作にもクラウドにも対応。 [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
 * [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - Claude、ChatGPT、Grok を使って任意のアプリで選択したテキストを自分の文体で翻訳・置換するオープンソースのメニューバー翻訳ツール。 [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
