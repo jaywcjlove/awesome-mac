@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:52:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:45:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MergeFolders</title>
+      <link>https://github.com/Davin-X/mergefolders</link>
+      <guid isPermaLink="false">98b6092b9bb110443c9cb29e2a23280d7488ec22:MergeFolders</guid>
+      <pubDate>Sat, 26 Dec 2026 11:45:15 GMT</pubDate>
+      <category>유틸리티 / 파일 정리 도구</category>
+      <description>Category: 유틸리티 / 파일 정리 도구
+App: MergeFolders
+Description: 이름이 같은 파일을 덮어쓰지 않고 보존하며 폴더를 병합하는 오픈 소스 Finder 확장 프로그램 및 CLI.
+Open Source: https://github.com/Davin-X/mergefolders
+Commit: Add MergeFolders to Finder Tools (#6187)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: MergeFolders<br/>Description: 이름이 같은 파일을 덮어쓰지 않고 보존하며 폴더를 병합하는 오픈 소스 Finder 확장 프로그램 및 CLI.<br/>Open Source: https://github.com/Davin-X/mergefolders<br/>Commit: Add MergeFolders to Finder Tools (#6187)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22]]></content:encoded>
+    </item>
     <item>
       <title>OpenDive</title>
       <link>https://tony-sha.github.io/opendive/</link>
@@ -724,21 +738,6 @@ Open Source: https://github.com/f-gozie/usage-os
 Commit: Add UsageOS to Productivity (#6042)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: UsageOS<br/>Description: 앱, 웹사이트, 프로젝트별로 시간이 어디에 쓰였는지 보여 주고 모든 데이터를 Mac에 보관하는 오픈 소스 시간 추적 도구.<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
-    </item>
-    <item>
-      <title>PinShell</title>
-      <link>https://pinshell.looplooptech.com/</link>
-      <guid isPermaLink="false">bc326a6f35f31cd32324af0ca681b63ff8ca91be:PinShell</guid>
-      <pubDate>Sat, 19 Dec 2026 13:08:05 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: PinShell
-Description: AI 에이전트가 MCP 또는 CLI를 통해 콘텐츠를 표시하고 질문하며 페이지 이벤트를 받을 수 있는 오픈 소스 상시 최상위 HTML 창.
-Website: https://pinshell.looplooptech.com/
-Open Source: https://github.com/niyongsheng/PinShell
-Commit: Add PinShell to AI Tools (#6015)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: PinShell<br/>Description: AI 에이전트가 MCP 또는 CLI를 통해 콘텐츠를 표시하고 질문하며 페이지 이벤트를 받을 수 있는 오픈 소스 상시 최상위 HTML 창.<br/>Website: https://pinshell.looplooptech.com/<br/>Open Source: https://github.com/niyongsheng/PinShell<br/>Commit: Add PinShell to AI Tools (#6015)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be]]></content:encoded>
     </item>
   </channel>
 </rss>
