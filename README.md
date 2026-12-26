@@ -1994,6 +1994,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MirrorAct](https://mirroract.com) - Open-source app for mirroring, framing and recording an iPhone, iPad or Android phone over a cable or wirelessly. [![][OSS]](https://github.com/sopitz/MirrorAct) ![][FREE] ![][NAT]
 * [Mirrorcord](https://az-13.github.io/mirrorcord/) - Open-source app for seeing and controlling a USB-connected iPhone in a window, for Macs that can't run iPhone Mirroring. [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
 * [Nifro](https://github.com/PathGao/Nifro) - Turn websites into configurable desktop wallpapers, with separate views for each display. [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
+* [NOCTURNE](https://github.com/batuhansume/nocturne) - Native macOS Liquid Glass app updater that checks Sparkle and Homebrew Cask feeds, verifies SHA-256 and Developer Team ID, and updates apps in one click. [![][OSS]](https://github.com/batuhansume/nocturne) ![][FREE] ![][NAT]
 * [Numi](https://numi.io/) - Beautiful calculator app for Mac. ![][FREE]
 * [NextDNS](https://nextdns.io/) - The new firewall for the modern Internet. ![][FREE]
 * [OpenDisplay](https://opendisplay.app) - Use a spare iPhone or iPad as a second display for your Mac, wired (USB) or over WiFi, with touch input. [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
