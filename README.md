@@ -1521,6 +1521,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tarn](https://tarnbrowser.com/) - Open-source browser with vertical tabs, spaces backed by profiles, Split View and built-in ad and tracker blocking, on the system WebKit with Chromium optional per tab. [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [Tor Browser](https://www.torproject.org/projects/torbrowser.html) - Privacy browser designed for anonymous web browsing. [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/tor-browser/)
 * [Mullvad Browser](https://mullvad.net/en/download/browser/) - Privacy browser focused on anti-fingerprinting protection. [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/mullvad-browser/)
+* [Vapor Browser](https://vapor.town/browser) - Separate WebKit browser for coding agents such as Claude Code and Codex, with shared signed-in profiles, a sign-in handoff window, an MCP server and built-in actions for 13 sites. ![][FREE] ![][NAT]
 * [Web](https://github.com/nuance-dev/Web) - Minimal AI browser for macOS, built with SwiftUI. [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
 * [Vivaldi](https://vivaldi.com) - The browser that puts you in control. ![][FREE]
 * [Yalqen](https://yalqen.com/) - Open-source Chromium browser for developers with vertical tabs, a keyboard-first command bar, built-in developer tools, and ad and tracker blocking. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]

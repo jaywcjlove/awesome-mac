@@ -1507,6 +1507,7 @@ Awesome Mac
 * [Tarn](https://tarnbrowser.com/) - 垂直タブ、プロファイルごとのスペース、スプリットビュー、広告とトラッカーの内蔵ブロックを備えたオープンソースブラウザ。システムのWebKitを使い、タブごとにChromiumも選べる。 [![][OSS]](https://github.com/Quavon-dev/tarn-browser) ![][FREE]
 * [Tor Browser](https://www.torproject.org/projects/torbrowser.html) - 匿名ブラウジング向けのプライバシーブラウザ。 [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/tor-browser/)
 * [Mullvad Browser](https://mullvad.net/en/download/browser/) - フィンガープリント対策に重点を置いたプライバシーブラウザ。 [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/mullvad-browser/)
+* [Vapor Browser](https://vapor.town/browser) - Claude Code や Codex などのコーディングエージェント向けの独立した WebKit ブラウザ。ログイン済みプロファイルの共有、サインイン引き継ぎウィンドウ、MCP サーバー、13 サイト向けの組み込みアクションを備える。 ![][FREE] ![][NAT]
 * [Web](https://github.com/nuance-dev/Web) - SwiftUIで構築されたmacOS用のミニマルAIブラウザ。 [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
 * [Vivaldi](https://vivaldi.com) - あなたが主導権を握るブラウザ。 ![][FREE]
 * [Yalqen](https://yalqen.com/) - 垂直タブ、キーボード中心のコマンドバー、組み込みの開発者ツール、広告とトラッカーのブロック機能を備えた、開発者向けのオープンソースChromiumブラウザ。 [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
