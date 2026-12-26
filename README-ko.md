@@ -1103,6 +1103,7 @@ Awesome Mac
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - 영화와 영상 콘텐츠를 검색하고 스트리밍하거나 오프라인 다운로드하는 도구. [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
 * [mpv](https://www.mpv.io/) - 무료 오픈 소스 멀티미디어 플레이어. [![][OSS]](https://github.com/mpv-player/mpv) ![][FREE]
 * [Mooziac](https://mooziac.pages.dev) - YouTube Music 및 로컬 오디오를 지원하는 가벼운 네이티브 macOS 메뉴 막대 플레이어. [![][OSS]](https://github.com/shirkeharsh/mooziac) ![][FREE]
+* [myPresenter](https://mypresenter.gkbj.org) - 예배용 오픈 소스 프레젠테이션 소프트웨어. 가사, 성경 구절, 슬라이드, 동영상을 디스플레이와 NDI로 회중석, 무대, 방송 화면에 출력. [![][OSS]](https://github.com/blackshrub/myPresenter) ![][FREE]
 * [MySpotify](https://margbug01.github.io/MySpotify/en.html) - Go(MyGo)로 제작된 가벼운 비공식 네이티브 Spotify 데스크톱 클라이언트. 플로팅 데스크톱 가사, 동기화 가사 보완, 뮤직비디오, 비디오 팟캐스트, 노치 플레이어를 지원합니다. [![][OSS]](https://github.com/margbug01/MySpotify) ![][FREE] ![][NAT]
 * [Natron](https://natrongithub.github.io/) - 오픈 소스 노드 기반 합성 도구. [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nightingale](https://nightingale.cafe) - 보유한 음악 라이브러리에서 보컬을 분리하고 가사 싱크를 맞춘 뒤 음정을 채점하는 오픈소스 노래방 플레이어. [![][OSS]](https://github.com/rzru/nightingale) ![][FREE]

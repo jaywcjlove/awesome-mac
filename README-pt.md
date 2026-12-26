@@ -1185,6 +1185,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MuseScore](https://musescore.org/) - Software gratuito e de código aberto para notação musical. [![][OSS]](https://github.com/musescore/MuseScore) ![][FREE]
 * [Museeks](https://museeks.io) - Um player de música simples, limpo e multiplataforma. [![][OSS]](https://github.com/martpie/museeks) ![][FREE]
 * [Muxie](https://muxie.duhnnie.com) - Scrobbler do Last.fm para Apple Music, Spotify Desktop, iPod Classic, dispositivos Rockbox e alguns outros. ![][FREE]
+* [myPresenter](https://mypresenter.gkbj.org) - Software de apresentação de código aberto para cultos, com letras, versículos, slides e vídeo nas telas do público, do palco e da transmissão, por monitores e NDI. [![][OSS]](https://github.com/blackshrub/myPresenter) ![][FREE]
 * [Natron](https://natrongithub.github.io/) - Software de composição baseado em nós e de código aberto. [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - Cliente nativo do SoundCloud com reprodução contínua sem pausas, fila com arrastar e soltar, Chromecast e um player de vinil em tela cheia. [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
 * [Needle](https://yorben.me/needle/) - Mostra o que está tocando no canto vazio ao lado do Dock: a capa e o título na cor da capa. Funciona com Música, Spotify e qualquer app em Reproduzindo Agora. [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]

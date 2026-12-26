@@ -1012,6 +1012,7 @@ Awesome Mac
 * [LocalScribe](https://github.com/maddylaneeee/ShengJi) - 面向麦克风、媒体文件和 Mac 系统音频的开源本地转录与字幕编辑器。 [![][OSS]](https://github.com/maddylaneeee/ShengJi) ![][FREE]
 * [Lowspeak](https://github.com/sventmueller/lowspeak) - 原生、极速的 AI 听写工具，使用 Rust 编写：按住 fn 即可在任意应用中用 35 种语言语音输入，可用自己的 Groq 密钥免费在线转写，也可通过 Whisper 和 Parakeet 离线运行。 [![][OSS]](https://github.com/sventmueller/lowspeak) ![][FREE]
 * [Murmela](https://murmela.com) - 开源的听写、翻译和文件转写工具，全部在本机运行，没有云端模式，也无需账户。 [![][OSS]](https://github.com/0561joni/murmela-app) ![][FREE]
+* [myPresenter](https://mypresenter.gkbj.org) - 开源的教会敬拜投影软件，可将歌词、经文、幻灯片和视频通过显示器和 NDI 输出到会场、舞台和直播画面。 [![][OSS]](https://github.com/blackshrub/myPresenter) ![][FREE]
 * [OpenDictation](https://github.com/kdcokenny/OpenDictation) - 支持本地与云端语音转文字的开源听写工具。 [![][OSS]](https://github.com/kdcokenny/OpenDictation) ![][FREE]
 * [OpenQuack](https://github.com/larryxiao/openquack) - 注重隐私的语音听写工具，使用热键说话后由 WhisperKit 本地转写并将文本插入光标位置。 [![][OSS]](https://github.com/larryxiao/openquack) ![][FREE]
 * [OpenTypeless](https://github.com/tover0314-w/opentypeless) - 开源 AI 语音输入工具，可将润色后的文本输入到任意应用。 [![][OSS]](https://github.com/tover0314-w/opentypeless) ![][FREE]

@@ -1295,6 +1295,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MuseScore](https://musescore.org/) - Free, open-source music notation software. [![][OSS]](https://github.com/musescore/MuseScore) ![][FREE]
 * [Museeks](https://museeks.io) - A simple, clean and cross-platform music player. [![][OSS]](https://github.com/martpie/museeks) ![][FREE]
 * [Muxie](https://muxie.duhnnie.com) - Last.fm scrobbler for Apple Music, Spotify Desktop, iPod Classic, Rockbox devices and some others. ![][FREE]
+* [myPresenter](https://mypresenter.gkbj.org) - Open-source presentation software for worship services, with lyrics, Bible verses, slides, and video on the room, stage, and stream screens over displays and NDI. [![][OSS]](https://github.com/blackshrub/myPresenter) ![][FREE]
 * [Natron](https://natrongithub.github.io/) - Open-source node-based compositing software. [![][OSS]](https://github.com/MrKepzie/Natron) ![][FREE]
 * [Nightingale](https://nightingale.cafe) - Open-source karaoke player that separates vocals and syncs lyrics from your own music library, then scores your pitch. [![][OSS]](https://github.com/rzru/nightingale) ![][FREE]
 * [Nimbus](https://github.com/Dearonski/Nimbus) - Native SoundCloud client with gapless playback, a drag-and-drop queue, Chromecast and a full-screen vinyl player. [![][OSS]](https://github.com/Dearonski/Nimbus) ![][FREE]
