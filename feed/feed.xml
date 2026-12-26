@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:05:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:11:31 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Skyrocket</title>
+      <link>https://skyrocket-downloads.pages.dev/</link>
+      <guid isPermaLink="false">0f5edf5422d5a4938bdc86e4f5f9109726b491de:Skyrocket</guid>
+      <pubDate>Sat, 26 Dec 2026 21:11:31 GMT</pubDate>
+      <category>Finance</category>
+      <description>Category: Finance
+App: Skyrocket
+Description: Floating Mac window for stock prices, intraday charts, and target-price alerts.
+Website: https://skyrocket-downloads.pages.dev/
+Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases
+Commit: Add Skyrocket (#6201)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de</description>
+      <content:encoded><![CDATA[Category: Finance<br/>App: Skyrocket<br/>Description: Floating Mac window for stock prices, intraday charts, and target-price alerts.<br/>Website: https://skyrocket-downloads.pages.dev/<br/>Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases<br/>Commit: Add Skyrocket (#6201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de]]></content:encoded>
+    </item>
     <item>
       <title>Riffle</title>
       <link>https://github.com/khlq29/riffle</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/SoaringLabs/SnipTick
 Commit: Add SnipTick screenshot tool (#6066)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/473e962563ac24ee645676a5c5be062ffacf9b29</description>
       <content:encoded><![CDATA[Category: Design and Product / Screenshot Tools<br/>App: SnipTick<br/>Description: Open-source screenshot tool with annotation, pinned captures, scrolling capture, and on-device OCR.<br/>Website: https://sniptick.soaring-labs.com/<br/>Open Source: https://github.com/SoaringLabs/SnipTick<br/>Commit: Add SnipTick screenshot tool (#6066)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/473e962563ac24ee645676a5c5be062ffacf9b29]]></content:encoded>
-    </item>
-    <item>
-      <title>CleanOverride</title>
-      <link>https://guruhat.com/apps/cleanoverride/?ref=awesome</link>
-      <guid isPermaLink="false">4d44f72dc1b144036b81bc2a1c7b2a2213b55c55:CleanOverride</guid>
-      <pubDate>Mon, 21 Dec 2026 03:14:32 GMT</pubDate>
-      <category>Utilities / Menu Bar Tools</category>
-      <description>Category: Utilities / Menu Bar Tools
-App: CleanOverride
-Description: Hides the macOS 27.3 Protection Override pill and its fallback menu bar icon, with no root or SIP changes.
-Website: https://guruhat.com/apps/cleanoverride/?ref=awesome
-Open Source: https://github.com/getguruhat/CleanOverride
-Commit: Add CleanOverride to Menu Bar Tools (#6058)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55</description>
-      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: CleanOverride<br/>Description: Hides the macOS 27.3 Protection Override pill and its fallback menu bar icon, with no root or SIP changes.<br/>Website: https://guruhat.com/apps/cleanoverride/?ref=awesome<br/>Open Source: https://github.com/getguruhat/CleanOverride<br/>Commit: Add CleanOverride to Menu Bar Tools (#6058)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55]]></content:encoded>
     </item>
   </channel>
 </rss>
