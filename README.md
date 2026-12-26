@@ -620,6 +620,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Little Snitch](https://www.obdev.at/products/littlesnitch/download.html) - Network monitor with a world map for visualizing network connections.
 * [mitmproxy](https://mitmproxy.org/) - Interactive intercepting HTTP proxy for penetration testers and software developers. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
 * [Proxie](https://proxie.app) - HTTP debugging proxy.
+* [ProxyDude](https://github.com/hasanalsehlawi/ProxyDude) - Open-source HTTP/HTTPS debugging proxy with a Rust core. [![][OSS]](https://github.com/hasanalsehlawi/ProxyDude) ![][FREE]
 * [Proxyman](https://proxyman.app) - Modern and intuitive HTTP debugging proxy for macOS. ![][FREE]
 * [Rockxy](https://rockxy.io) - Open-source HTTP(S) debugging proxy for intercepting, inspecting, modifying, and replaying requests. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Application to comfortably monitor your network traffic. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
