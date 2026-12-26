@@ -2079,6 +2079,7 @@ Awesome Mac
 * [Magic Switch](https://magic-switch.com/) - 複数のMac間でMagic Keyboard、Mouse、Trackpadを切り替えるツール。
 * [MagicInput](https://bullfighterstudio.com/magicinput) - 画面の端からポインタを移動するだけで、MacとWindows PCの間で1組のキーボードとマウスを共有するツール。クリップボード同期とファイル転送にも対応。 [![][OSS]](https://github.com/betoxf/Magicinput) ![][FREE]
 * [nnScreenshots](https://www.nearnorthsoftware.com/software/screenshots.php) - 定期スクリーンショットで一日の作業を振り返れるツール。
+* [Nova Health](https://softquill.dev/nova-health) - Apple Health、Ultrahuman、Withings、Stravaの歩数・睡眠・心拍・ワークアウトを1つのダッシュボードにまとめて表示し、データはMacに保存します。 ![][FREE]
 * [OmniPlan](https://www.omnigroup.com/omniplan/) - プロジェクトを視覚化、管理、簡素化する最良の方法。プロジェクト管理を簡単に。
 * [OpenClip](https://getopenclip.app) - 選択したテキストから即座にアクションを実行できる、macOS向けの軽量フローティングアクションバー。 [![][OSS]](https://github.com/ganeshmshetty/openclip) ![][FREE]
 * [OpenGestures](https://github.com/01wil/OpenGestures) - トラックパッドのジェスチャーをウィンドウ、アプリ、ショートカット、スクリプトの操作に割り当てるオープンソースツール。 [![][OSS]](https://github.com/01wil/OpenGestures) ![][FREE]
