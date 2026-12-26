@@ -1504,6 +1504,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
   * [LibreWolf](https://librewolf.net) - A fork of Firefox, focused on privacy, security and freedom. [![][OSS]](https://gitlab.com/librewolf-community) ![][FREE]
 * [Helium](https://helium.computer/) - Privacy-focused Chromium browser with built-in ad blocking. [![][OSS]](https://github.com/imputnet/helium) ![][FREE]
 * [Lilo](https://getlilo.app/) - Native WebKit browser with Arc-style spaces, Chrome extensions, terminal tabs in the sidebar, and a built-in MCP server for AI agents. [![][OSS]](https://github.com/Alexays/Lilo) ![][FREE]
+* [Lino](https://thelino.org/) - Native WebKit browser with isolated Spaces, each with its own proxy, fingerprint, and Passkey support. [![][OSS]](https://github.com/the-lino/LinoBrowser) ![][FREE] ![][NAT]
 * [Lun](https://lunbrowser.com/) - Small, quiet WebKit browser with tabs down the side, spaces, Split View, Chrome extensions and Arc import. [![][OSS]](https://github.com/petterblaasmo/lun) ![][FREE]
 * [Meridian](https://undermove.github.io/meridian-browser/) - Open-source Arc-style browser on Chromium with spaces, pinned tabs, a command bar, one-click Arc and Chrome import, and a built-in MCP server for AI agents. [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
 * [Microsoft Edge](https://www.microsoft.com/edge) - Microsoft Edge, based on Chromium, but built by MS ![][FREE]
