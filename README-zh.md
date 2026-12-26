@@ -365,6 +365,7 @@ Awesome Mac
 * [uTools](https://u.tools/) - 一款基于插件的程序员效率工具，包含非常多的实用插件，如图床、UUID、密码、翻译、JSON格式化等。[![][FREE]](https://u.tools/)
 * [Vagrant Manager](http://vagrantmanager.com) - 管理你本地服务。[![][OSS] ![][FREE]](https://github.com/lanayotech/vagrant-manager/)
 * [Vagrant](https://www.vagrantup.com) - 用来构建虚拟开发环境的工具。 [![][OSS]](https://github.com/mitchellh/vagrant) ![][FREE] [![][AL]](https://github.com/iJackUA/awesome-vagrant#readme)
+* [VeloUtils](https://veloutils.app) - 用于格式化、预览、比较和解码常见开发数据的离线工具箱。 ![][FREE] [![][APP]](https://apps.apple.com/app/veloutils/id6816421505?platform=mac) ![][NAT]
 * [WeFlow](https://weflow.io/) - 一个基于 [tmt-workflow](https://github.com/Tencent/tmt-workflow) 前端工作流的开发工具。[![][OSS] ![][FREE]](https://github.com/Tencent/WeFlow)
 * [Woodpecker](http://www.woodpeck.cn) - 在Mac上查看、编辑iOS App的沙盒文件, UserDefaults, Keychain项 [![][APP]](https://apps.apple.com/cn/app/woodpecker/id1333548463?platform=mac)
 * [zeplin](https://www.zeplin.io/) - 前端与设计协同工作专用工具。![][FREE]
