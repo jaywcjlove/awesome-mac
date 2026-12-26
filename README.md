@@ -2093,6 +2093,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TaBear](https://www.tabear.app/) - Open-source browser picker that asks which browser or browser profile should open each link, with rules by site or by the app the link came from. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [LinkUnbound](https://www.linkunbound.app/) - Open-source browser picker that asks which browser or browser profile should open each link, with rules by site or by the app the link came from. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [LoopIt](https://itchworks.net/en/loopit) - Records keyboard and mouse actions once and plays them back as many times as you like, with F8 to record and F9 to play. [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
+* [LucidPad](https://pandeyvishwas51-oss.github.io/LucidPad/) - Open-source trackpad control pad that opens under the notch for volume, brightness, app launching, and screen or voice recording. [![][OSS]](https://github.com/pandeyvishwas51-oss/LucidPad) ![][FREE]
 * [Macaify](https://macaify.com) - Fast use of ChatGPT, lightweight, clean, keyboard-first. ![][FREE]
 * [Mac Mouse Fix](https://macmousefix.com) - A simple way to make your mouse better. [![][OSS]](https://github.com/noah-nuebling/mac-mouse-fix) ![][FREE]
 * [Memo Widget](https://sindresorhus.com/memo-widget) - Sticky notes on your desktop. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465682248?platform=mac)
