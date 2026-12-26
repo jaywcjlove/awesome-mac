@@ -1169,6 +1169,7 @@ Awesome Mac
 * [Mastodon](https://mastodon.social/) - セルフホスト型で、グローバルに相互接続されたマイクロブログコミュニティ [![][FREE]](https://joinmastodon.org/apps) [![][OSS]](https://github.com/mastodon/mastodon)
 * [Matrix](https://matrix.org/) - セキュアで分散型のコミュニケーションのためのオープンネットワーク！ ![][FREE] ![][OSS]
 * [Mattermost](https://mattermost.com/download/) - オープンソースのチームコラボレーションプラットフォーム。 [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
+* [Meet Float](https://github.com/chdominguez/meet-float) - Safari の Google Meet 用に、通話操作ボタン付きで常に最前面に表示されるオープンソースのフローティングウィンドウ。 [![][OSS]](https://github.com/chdominguez/meet-float) ![][FREE]
 * [Misskey](https://misskey-hub.net/) - 🌎 完全に無料でオープンな惑星間マイクロブログプラットフォーム 🚀 [![][OSS]](https://github.com/misskey-dev/misskey)
 * [Muzzle](https://muzzleapp.com/) - 画面共有中に恥ずかしい通知を非表示にするシンプルなMacアプリ。
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk のクライアント。チャットと通話に対応し、複数のサーバーのアカウントを同時に使えます。 [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]

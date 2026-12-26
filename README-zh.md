@@ -923,6 +923,7 @@ Awesome Mac
 * [Maipo脉搏](http://weiboformac.sinaapp.com/) - 微博第三方 Mac 应用。![][FREE] [![][APP]](https://apps.apple.com/cn/app/weibox/id789066512?platform=mac)
 * [Mastodon](https://mastodon.social/) - 一个自由开源的去中心化的分布式微博客社交网络。[![][FREE]](https://joinmastodon.org/zh/apps) [![][OSS]](https://github.com/tootsuite/mastodon)
 * [Matrix](https://matrix.org/) - 一个用于安全、去中心化通信的开放网络。![][FREE] ![][OSS]
+* [Meet Float](https://github.com/chdominguez/meet-float) - 开源的 Safari 版 Google Meet 置顶悬浮窗，带通话控制按钮。 [![][OSS]](https://github.com/chdominguez/meet-float) ![][FREE]
 * [Microsoft Teams](https://www.microsoft.com/zh-cn/microsoft-teams/group-chat-software/) - Microsoft Teams是一个通信和协作软件，它集成了聊天、视频会议、 文件存储 、Office 365等功能。
 * [Misskey](https://misskey-hub.net/) - Misskey是一个去中心化开源社交平台。[![][OSS]](https://github.com/misskey-dev/misskey)
 * [Mattermost](https://mattermost.com/download/) - 开源团队协作平台。 [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
