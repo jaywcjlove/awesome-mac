@@ -655,6 +655,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Fork](https://git-fork.com/) - Fast and friendly Git client for Mac.
 * [GeeTree](https://geetree.app/) - Professional Git client for very large repositories, written in Rust and rendered on the GPU. ![][FREE]
 * [Git Cola](https://git-cola.github.io/) - Powerful, Fast, Lightweight and Friendly Git GUI. For those caffeine adicting users. ![][OSS]
+* [Git Grove](https://github.com/MUWINGWANG/git-grove) - Read-only Git review companion with a floating or docked commit graph, file diffs, and branch tracking for recognized AI coding conversations. [![][OSS]](https://github.com/MUWINGWANG/git-grove) ![][FREE]
 * [Gitbar](https://github.com/Shikkic/gitbar) - Open-source，display GitHub contribution statistics on your menu bar. [![][OSS] ![][FREE]](https://github.com/Shikkic/gitbar)
 * [GitButler](https://gitbutler.com/) - Change management with parallel and stacked branches, unlimited undo, agent integrations. [![][OSS]](https://github.com/gitbutlerapp/gitbutler) ![][FREE]
 * [GitFinder](https://gitfinder.com/) - Fast and lightweight Git client for Mac with Finder integration.
