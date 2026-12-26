@@ -1183,6 +1183,7 @@ Awesome Mac
 ## 입력기
 
 * [AllInOneIME](https://allinoneime.com) - 텍스트 입력란에서 @improve, @translate, @question 같은 AI 명령을 사용할 수 있는 입력기로, 중국어 병음 입력도 지원합니다. ![][FREE] ![][NAT]
+* [Durn 启椟](https://github.com/haxitag/durn) - 중국어와 영어 혼합 입력을 지원하는 로컬 우선 병음 입력기로, 개인화된 후보 순위와 선택적 백그라운드 LLM 향상 기능을 제공. [![][OSS]](https://github.com/haxitag/durn) ![][FREE]
 * [Kawa](https://github.com/utatti/kawa) - OS X용 단축키 기반 입력 소스 전환기. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - 러시아어/영어 키보드 레이아웃 전환기로, 잘못된 레이아웃으로 입력한 단어를 다시 입력하고 레이아웃을 전환합니다. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - 물리 키보드마다 입력 소스를 지정해 두고, 입력 중인 키보드에 맞춰 자동으로 전환해 주는 오픈 소스 도구. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
