@@ -1886,6 +1886,7 @@ Awesome Mac
 * [MacClean](https://github.com/jinglings/MacClean) - WeChat メディア、システムデータ、Xcode や AI のキャッシュを確認してから削除できる無料のローカル Mac ディスククリーナー。 [![][OSS]](https://github.com/jinglings/MacClean) ![][FREE]
 * [MacDirStat](https://github.com/phalladar/MacDirStat) - 何が容量を占めているかをインタラクティブなツリーマップで表示する、WinDirStatに着想を得たオープンソースのディスク容量アナライザー。 [![][OSS]](https://github.com/phalladar/MacDirStat) ![][FREE]
 * [MacSift](https://lcharvol.github.io/MacSift/) - ファイルをアプリごとにまとめてゴミ箱へ移動するオープンソースのディスククリーナー。 [![][OSS]](https://github.com/Lcharvol/MacSift) ![][FREE]
+* [MacWrench](https://macwrench.app) - Mac アプリの更新、Homebrew パッケージの管理、システム状態の監視に対応し、削除前にファイルを確認できるメンテナンスツール。 ![][NAT]
 * [MangoDisk](https://mangodisk.app/ja) - ローカルでスキャンし、削除前にパスとサイズを確認できる無料・オープンソースのディスククリーナー兼容量分析ツール。 [![][OSS]](https://github.com/harry0703/MangoDisk) ![][FREE]
 * [Metanoia Clean](https://github.com/juanfraguirao/metanoia-clean) - ジャンク、大きなファイル、重複ファイル、アプリの残骸を掃除できる無料・オープンソースのSwiftUIクリーナー。サンバースト型のディスクマップを備え、削除はすべてゴミ箱へ移動し、保護フォルダには触れません。 [![][OSS]](https://github.com/juanfraguirao/metanoia-clean) ![][FREE] ![][NAT]
 * [Mole](https://mole.fit/) - クリーンアップ、アプリ管理、ディスク分析、システム監視に対応するネイティブMacメンテナンスツール。 ![][NAT]
