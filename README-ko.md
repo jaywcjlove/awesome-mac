@@ -768,6 +768,7 @@ Awesome Mac
 * [Snipaste](https://www.snipaste.com) - 단순하지만 강력한 캡처 도구. ![][FREE]
 * [SnipTick](https://sniptick.soaring-labs.com/) - 주석, 스크린샷 고정, 스크롤 캡처 및 온디바이스 OCR을 지원하는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/SoaringLabs/SnipTick) ![][FREE] ![][NAT]
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - 주석, 사용자 지정 프레임, 로컬 OCR을 지원하는 무료 네이티브 스크린샷 편집기이며 Apple 공증 전 미리보기 버전입니다. [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
+* [WE Screenshot](https://github.com/JaffarSk24/WE-Screenshot) - 영역 스크린샷, 주석, 인쇄, 본인의 Google Drive 업로드를 지원하는 메뉴 막대 도구. [![Open-Source Software][OSS Icon]](https://github.com/JaffarSk24/WE-Screenshot) ![Freeware][Freeware Icon]
 * [WellSnap](https://wellsnap.net/) - macOS와 Windows를 지원하는 오픈 소스 스크린샷 도구로, 화살표, 번호 콜아웃, 가려진 픽셀을 사용하지 않는 블러를 제공합니다. [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
 * [Xnip](http://xnipapp.com/) - 편리한 스크린샷 앱. ![][FREE]
 * [Shotbox](https://box.gatheon.com) - 캡처한 화면의 글자를 기기 안에서 인식해 자동으로 제목을 붙이고, 이미지 속 단어로 나중에 다시 찾을 수 있는 메뉴 막대 스크린샷 도구. 스크롤 캡처 지원. [![][OSS]](https://github.com/depthsky2016/shotbox) ![][FREE]

@@ -917,6 +917,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Teampaper Snap](https://teampaper.me/) - Let your screenshots speak up. ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
 * [Tuji](https://tuji.app/) - Take a screenshot, annotate it, and beautify it. [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - Free native screenshot editor with annotations, custom frames and local OCR (unnotarized preview). [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
+* [WE Screenshot](https://github.com/JaffarSk24/WE-Screenshot) - Menu bar tool for area screenshots with annotation, printing and upload to your own Google Drive. [![Open-Source Software][OSS Icon]](https://github.com/JaffarSk24/WE-Screenshot) ![Freeware][Freeware Icon]
 * [WellSnap](https://wellsnap.net/) - Open-source screenshot tool for macOS and Windows with arrows, numbered callouts, and a blur that never uses the hidden pixels. [![][OSS]](https://github.com/hashtriton/wellsnap) ![][FREE]
 * [Xnip](https://xnipapp.com/) - Handy Screenshot App. [![][APP]](https://apps.apple.com/app/xnip-handy-screenshot-app/id1221250572?platform=mac) ![][FREE]
 * [Shotbox](https://box.gatheon.com) - Menu bar screenshot tool that reads the text in every capture on-device, titles it automatically and lets you find it later by any word in the image; includes scrolling capture. [![][OSS]](https://github.com/depthsky2016/shotbox) ![][FREE]
