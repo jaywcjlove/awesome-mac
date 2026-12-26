@@ -1391,6 +1391,7 @@ Awesome Mac
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - マグネットリンク、Torrent、HTTP ファイル、YouTube・Bilibili・Douyin・小紅書の動画を一つのウィンドウでダウンロードできるネイティブのダウンロードマネージャー。ブラウザのダウンロード引き継ぎとダウンロード中の再生に対応（UI は中国語）。 [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
 * [Shuttle](https://fiplab.com/apps/download-shuttle-for-mac) - あらゆるリンクに対応する簡単なダウンロードマネージャー。
 * [Swads](https://swads.app/) - Synology Download Stationクライアント。モダンでネイティブ、直感的に再設計。
+* [Swath](https://github.com/faisalsk0852/swath) - ファイルを複数の接続に分けてダウンロードし、ブラウザのダウンロードを取り込み、再起動後も続きから再開できるオープンソースのダウンロードマネージャー。 [![][OSS]](https://github.com/faisalsk0852/swath) ![][FREE]
 * [TBD](https://tbd.yt/) - 同じWi-Fi上のスマートフォンからも操作できる、yt-dlpベースのオープンソースYouTube動画・音声ダウンローダー。 [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - 高速で簡単、無料のBitTorrentクライアント。 [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
 * [VODForge](https://getvodforge.com/?ref=awesome-mac) - YouTubeの動画と音声をダウンロードし、メディアライブラリを閲覧できるオープンソースツール。 [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
