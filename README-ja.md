@@ -2372,6 +2372,7 @@ Awesome Mac
 * [AnyDesk](https://anydesk.com) - 複数のマシン間でリモートアクセスを提供。
 * [ClawTank](https://github.com/HMAKT99/ClawTank) - Windows App や mstsc などの標準的なリモートデスクトップクライアントから Mac に接続できるオープンソースの RDP サーバー。 [![][OSS]](https://github.com/HMAKT99/ClawTank) ![][FREE]
 * [Glass](https://glassdesk.dev) - Mac と Linux 向けの低遅延リモートデスクトップ。任意のブラウザから操作でき、操作する側には何もインストール不要。 [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
+* [Glowbridge](https://glowbridge.app) - 自分の Mac や Windows PC を別のコンピュータから表示・操作でき、同じネットワーク内なら無料。 ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - リモートMac、Tailscale検出、画面共有、SSH用の軽量メニューバーランチャー。 [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - エンドツーエンド暗号化に対応したオープンソースのリモートデスクトップ/リモートサポートツール。 [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRPのGUIクライアント。ワンクリックでローカルサービスをインターネットに公開。 [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
