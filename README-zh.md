@@ -918,6 +918,7 @@ Awesome Mac
 * [BearyChat](https://bearychat.com/) - 互联网团队协作，沟通工具。
 * [Bellcote](https://github.com/ahmetmemiguven/Bellcote) - 非官方的 WhatsApp Web 原生菜单栏客户端，使用 SwiftUI 构建，采用 Liquid Glass 弹出窗口。 [![][OSS]](https://github.com/ahmetmemiguven/Bellcote) ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 可在录屏或共享时即时模糊屏幕敏感内容的工具。
+* [Cuimhne](https://crueber.github.io/cuimhne/) - 本地优先的加密桌面应用，可离线浏览、搜索和归档 Signal 聊天记录。 [![][OSS]](https://github.com/crueber/cuimhne) ![][FREE]
 * [Discord](https://discordapp.com/) - 集语音、文字和社区于一体的聊天平台。
 * [Franz](http://meetfranz.com/) - 将多个聊天服务整合到一起的通讯工具。![][FREE]
 * [Ferdium](https://ferdium.org/) - 将多个 Web 应用整合到一起的消息工作区。 [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
