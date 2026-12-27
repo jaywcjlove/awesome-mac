@@ -354,6 +354,7 @@ Awesome Mac
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 文章の書き換えと文法の修正ができ、Word・LaTeX・PDF ファイルも編集できるエディタ。 ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - 最小限のMarkdown風構文で小説を書くためのオープンソースプレーンテキストエディタ。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - ライターのための定番ワードプロセッサ。
+* [TextWatcher](https://aslamanver.github.io/textwatcher/) - どのアプリでも文章の後に `.,` と入力すると、Gemini が段落をその場で修正するオープンソースの文法・スペル修正ツール。自分の API キーを使用。 [![][OSS]](https://github.com/aslamanver/textwatcher) ![][FREE] ![][NAT]
 * [THORN](https://thorn.so) - パーソナルライティングとWebサイト構築に必要なすべてを。
 
 ### 電子書籍
