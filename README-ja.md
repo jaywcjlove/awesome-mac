@@ -2114,7 +2114,7 @@ Awesome Mac
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - カスタマイズ可能な操作バーとAI拡張を備えたテキスト効率化ツール。 [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
 * [Table Habit](https://github.com/FriesI23/mhabit) – 成長曲線とオフライン同期に対応した習慣トラッカー。 ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textreamのフォーク版。フランス語と英語の声をMac上だけで追従し、撮り直しの検出と音声コマンドに対応。 [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
-* [TalkRoll](https://talkroll.app/) - 声に合わせてスクロールするテレプロンプター。カメラの近くに浮かび、一時停止すると待機し、録音したナレーションにも追従します。 ![][NAT] [![][APP]](https://apps.apple.com/app/id6834957147?platform=mac)
+* [TalkRoll](https://talkroll.app/) - 声に合わせてスクロールするテレプロンプター。カメラの近くに浮かび、一時停止すると待機し、録音したナレーションにも追従します。 [![][APP]](https://apps.apple.com/app/id6834957147?platform=mac)
 * [Time Out](https://www.dejal.com/timeout/) - ミクロブレイクや柔軟なカスタマイズが可能な、簡単な休憩リマインダー。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/time-out-break-reminders/id402592703?platform=mac)
 * [TimeScribe](https://timescribe.app/) - シンプルで無料の作業時間記録。 [![][OSS] ![][FREE]](https://github.com/WINBIGFOX/TimeScribe)
 * [Timing](https://timingapp.com/) - 自動で時間を記録し、作業分析や工数管理を支援するツール。
