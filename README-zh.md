@@ -1981,7 +1981,7 @@ Awesome Mac
 * [LoopIt](https://itchworks.net/en/loopit) - 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。 [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
 * [Table Habit](https://github.com/FriesI23/mhabit) – 带成长曲线和离线优先同步的习惯追踪器。![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream 的分支版本，完全在 Mac 本地跟随你的法语和英语语音，支持重拍检测和语音命令。 [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
-* [TalkRoll](https://talkroll.app/) - 跟随声音滚动的提词器，悬浮在摄像头附近，停顿时自动等待，还可跟随录制好的旁白播放。 ![][NAT] [![][APP]](https://apps.apple.com/app/id6834957147?platform=mac)
+* [TalkRoll](https://talkroll.app/) - 跟随声音滚动的提词器，悬浮在摄像头附近，停顿时自动等待，还可跟随录制好的旁白播放。 [![][APP]](https://apps.apple.com/app/id6834957147?platform=mac)
 * [Rustcast](https://rustcast.app) - 集模式切换、快速启动、文件搜索和剪贴板历史于一体的工作流工具。 [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
 * [Cockpit](https://yorben.me/cockpit/) - 把一整天放进一个窗口：24 小时表盘汇总日历和 Notion 任务，邮件和消息只留下需要回复的，并显示正在播放的音乐。也支持 Windows。 ![][FREE] ![][NAT]
 * [CurrentKey](https://currentkey.com) - 为空间添加自定义名称和图标，并统计各应用使用时长。 [![][APP]](https://apps.apple.com/cn/app/currentkey/id1456226992?mt=12)
