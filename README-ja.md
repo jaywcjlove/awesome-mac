@@ -2256,6 +2256,7 @@ Awesome Mac
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - メニューバーやショートカットからグレースケール表示を切り替えるツール。 [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [Hyperduck](https://sindresorhus.com/hyperduck) - iOSおよびvisionOSデバイスからリンクを受信。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [KeyCastr](https://github.com/keycastr/keycastr) - オープンソースのキーストロークビジュアライザー。 [![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
+* [Lantern by Khaos Studios](https://khaosstudio.com/lantern/) - Macの画面と、ペアリングしたWindows PCの画面の明るさをメニューバーから個別に調整。 ![][NAT]
 * [Luminescent](https://naden.co) - MacBookにキーボードバックライトのショートカットを復活。
 * [MaCursor](https://github.com/writronic/MaCursor) - macOS用のカスタムカーソルテーマ。 [![][OSS]](https://github.com/writronic/MaCursor) ![][FREE]
 * [Lunar](https://lunar.fyi/) - 外部ディスプレイの輝度、コントラスト、音量の調整をサポート。 [![][OSS]](https://github.com/alin23/Lunar) ![][FREE]
