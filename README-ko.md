@@ -1268,6 +1268,7 @@ Awesome Mac
 * [Easydict](https://github.com/tisfeng/Easydict) - 단어 검색과 텍스트 번역을 간편하게 해주는 사전·번역 도구. [![][OSS]](https://github.com/tisfeng/Easydict)
 * [iTranslate](http://www.itranslate.com/) - 텍스트와 웹페이지를 여러 언어로 번역하는 앱. ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - OpenAI 또는 Gemini를 사용해 시스템 오디오를 화면에서 실시간 번역하는 도구. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
+* [Mimeet](https://github.com/mondegreens/mimeet) - 통화에 봇을 참여시키지 않고 양방향으로 내 목소리로 음성 번역하고 회의록까지 작성하는 앱. [![][OSS]](https://github.com/mondegreens/mimeet) ![][FREE]
 * [MoePeek](https://github.com/cosZone/MoePeek) - 선택 텍스트, OCR, 클립보드, 수동 입력을 지원하는 번역 도구. [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - AI 모델 기반 번역 앱과 브라우저 확장. [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
 * [Tlumach](https://github.com/jlab13/tlumach) - 키보드 중심의 메뉴바 번역 도구로, 어떤 앱에서든 선택한 텍스트를 Google, DeepL, Apple 온디바이스 엔진으로 번역. [![][OSS]](https://github.com/jlab13/tlumach) ![][FREE]
