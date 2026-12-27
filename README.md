@@ -220,6 +220,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CamSwitch** - Record and stream with multiple cameras, capture your screen, and edit recordings on Mac.
   * Website: [camswitch.app](https://camswitch.app/)
   * Download: [camswitch.app/download](https://camswitch.app/download/)
+* **Chroma Audio** - Native Universal macOS AUv2 and VST3 audio plugin suite for Logic Pro, Ableton Live, and REAPER. ChromaWidener is free; full suite paid after a 14-day trial.
+  * Website: [haidood.github.io/chroma-release](https://haidood.github.io/chroma-release/)
+  * Releases: [github.com/haidood/chroma-release/releases](https://github.com/haidood/chroma-release/releases)
 * **DESIGN:OS Studio** - Free native design editor written in Rust that opens and saves .fig files on your Mac, with a local MCP server so coding agents can edit the open file. Source-available (PolyForm Shield).
   * Website: [jangtrinh.github.io/design-os-studio](https://jangtrinh.github.io/design-os-studio/)
   * Releases: [github.com/jangtrinh/design-os-studio/releases](https://github.com/jangtrinh/design-os-studio/releases)
