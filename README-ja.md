@@ -1160,6 +1160,7 @@ Awesome Mac
 * [Caprine](https://github.com/sindresorhus/caprine) - プライバシー重視のサードパーティFacebook Messengerアプリ。 ![][OSS] ![][FREE]
 * [DingTalk](https://www.dingtalk.com/en) - チーム向けのコミュニケーションとコラボレーションのプラットフォーム。 ![][FREE]
 * [Discord](https://discordapp.com/) - 音声、テキスト、コミュニティ向けのチャットプラットフォーム。
+* [Dual App Master](https://www.ipctools.com/en/weclone.html) - 対応するチャットアプリを仕事用と個人用に分け、それぞれに名前を付けて起動できるツール。 [![][APP]](https://apps.apple.com/app/id6768003543?mt=12)
 * [Element](https://element.io/) - 作成、共有、コミュニケーション。安全なチャットと通話。 [![][OSS] ![][FREE]](https://github.com/vector-im)
 * [Ferdium](https://ferdium.org/) - 複数のWebアプリを1つにまとめて使えるメッセージングワークスペース。 [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
 * [FinchGram](https://www.finchgram.com/) - スクリーンショットツール、WebDAVダウンロード、AIアシスタント向けのオプトインMCP接続を備えた、TDLibベースの非公式オープンソースTelegramクライアント。 [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
