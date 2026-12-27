@@ -1335,7 +1335,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify and iTunes in your menu bar. [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
 * [Spotube](https://spotube.org) - Cross-platform, open-source music streaming app powered by plugins, with synced lyrics and downloadable tracks. [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
 * [Stremio](https://www.stremio.com/) - Media center for movies, TV, live channels, and streaming sources. ![][FREE]
-* [StoreScore](https://github.com/office212/storescore) - Free, open-source music production and performance engine for macOS, Windows, Linux and Android, with multitrack recording, real-time effects and a hardware-style mixer. [![][OSS]](https://github.com/office212/storescore) ![][FREE]
+* [StoreScore](https://github.com/office212/storescore) - Royalty-free background music engine for stores, cafes and restaurants; generates and plays mood-matched music offline. [![][OSS]](https://github.com/office212/storescore) ![][FREE]
 * [Stringed 2](https://apps.apple.com/us/app/stringed-2/id698710517) - Music practice software designed to help users learn how to play their favorite songs.
 * [Subele](https://github.com/carlostapiacl/subele) - Menu bar app that raises the system volume past 100% without a driver, using the macOS 14.2 process tap API and a limiter that prevents clipping. [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
 * [Synfig Studio](https://synfig.org) - Synfig Studio is free, open-source 2D animation software. [![][OSS]](https://github.com/synfig/synfig) ![][FREE]
