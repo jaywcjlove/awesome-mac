@@ -1007,6 +1007,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [AppIconBuilder](https://apps.apple.com/app/shotbuilder/id1294179975?platform=mac) - Export icons for multi-platform[![][APP]](https://apps.apple.com/app/shotbuilder/id1294179975?platform=mac)
 * [uPic](https://github.com/gee1k/uPic) - macOS native app, powerful terse image hosting client. [![][OSS] ![][FREE]](https://github.com/gee1k/uPic)
 * [Vaquero](https://github.com/BitWise-0x/Vaquero) - Learns a face from a few photos, then finds every photo and video of that person in your folders, fully offline. [![][OSS]](https://github.com/BitWise-0x/Vaquero) ![][FREE]
+* [VistoGallery](https://github.com/Davin-X/visto-gallery) - Open-source gallery to browse, view and play your photos and videos, edit RAW files, and find duplicates and bursts. [![][OSS]](https://github.com/Davin-X/visto-gallery) ![][FREE]
 * [Zipic](https://zipic.app/) - Batch image compression tool with presets and automation.
 
 ## AI Tools
