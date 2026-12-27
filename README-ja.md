@@ -1006,6 +1006,7 @@ Awesome Mac
 * [AppIconBuilder](https://apps.apple.com/app/shotbuilder/id1294179975?platform=mac) - マルチプラットフォーム用のアイコンをエクスポート[![][APP]](https://apps.apple.com/app/shotbuilder/id1294179975?platform=mac)
 * [uPic](https://github.com/gee1k/uPic) - macOSネイティブの強力で簡潔な画像ホスティングクライアント。 [![][OSS] ![][FREE]](https://github.com/gee1k/uPic)
 * [Vaquero](https://github.com/BitWise-0x/Vaquero) - 数枚の写真から顔を学習し、フォルダ内でその人物が写るすべての写真と動画を完全オフラインで見つけ出すアプリ。 [![][OSS]](https://github.com/BitWise-0x/Vaquero) ![][FREE]
+* [Vitrine](https://www.joinvitrine.com) - Claude CodeやCodexなどのAIコーディングエージェントがMCP経由で閲覧できるデザイン参考資料ボード。 ![][NAT]
 * [Zipic](https://zipic.app/) - プリセットと自動化に対応した一括画像圧縮ツール。
 
 ## AIツール
