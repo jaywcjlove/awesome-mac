@@ -192,6 +192,7 @@
 * [Serial](https://www.decisivetactics.com/products/serial/) - 为工程师和系统管理员嵌入式硬件更容易。
 * [spaceship](https://github.com/denysdovhan/spaceship-prompt) - 一个简约，功能强大且极易定制的Zsh提示。 [![][OSS]](https://github.com/denysdovhan/spaceship-prompt) ![][FREE]
 * [Summon](https://github.com/juan294/summon) - 用一条命令在 Ghostty 或 Rex 中启动可配置多窗格项目工作区的命令行工具，无需 tmux。 [![][OSS]](https://github.com/juan294/summon) ![][FREE]
+* [terminalhinter](https://erykkozyra.github.io/terminalhinter/) - 适用于 zsh、bash、fish 和 PowerShell 的自动补全下拉列表，在输入时补全 700 多个命令行工具。 [![][OSS]](https://github.com/ErykKozyra/terminalhinter) ![][FREE]
 * [thefuck](https://github.com/nvbn/thefuck) - 一个纠正错误命令的工具，输入错误命令后，输入fuck就可以修正成正确的命令行命令，支持自定义的bash_profile命令。[![][OSS]](https://github.com/nvbn/thefuck)
 * [tmux](https://github.com/tmux/tmux) - 一个优秀的终端复用器类自由软件。[![][OSS]](https://github.com/tmux/tmux)
 * [tmuxinator](https://github.com/tmuxinator/tmuxinator) - Tmux的配置管理工具。 [![][OSS]](https://github.com/tmuxinator/tmuxinator)

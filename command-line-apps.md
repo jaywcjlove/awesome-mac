@@ -216,6 +216,7 @@ highlighting. [![][OSS]](https://github.com/dbcli/pgcli) ![][FREE]
 * [Summon](https://github.com/juan294/summon) - CLI that launches configurable multi-pane project workspaces in Ghostty or Rex with one command, without tmux. [![][OSS]](https://github.com/juan294/summon) ![][FREE]
 * [Taskbook](https://github.com/klaussinani/taskbook) - Tasks, boards & notes for the command-line habitat. [![][OSS]](https://github.com/klaussinani/taskbook) ![][FREE]
 * [Television](https://github.com/alexpasmantier/television) - A very fast general purpose fuzzy finder TUI. [![][OSS]](https://github.com/alexpasmantier/television) ![][FREE]
+* [terminalhinter](https://erykkozyra.github.io/terminalhinter/) - Autocomplete dropdown for zsh, bash, fish and PowerShell that completes 700+ command-line tools as you type. [![][OSS]](https://github.com/ErykKozyra/terminalhinter) ![][FREE]
 * [TextQL](https://github.com/dinedal/textql) - Execute SQL against structured text like CSV or TSV. [![][OSS]](https://github.com/dinedal/textql) ![][FREE]
 * [thefuck](https://github.com/nvbn/thefuck) - A interesting software that corrects errors in previous console commands. [![][OSS]](https://github.com/nvbn/thefuck)
 * [tldr](https://tldr.sh/) - Collaborative cheatsheets for console commands. [![][OSS]](https://github.com/tldr-pages/tldr) ![][FREE]
