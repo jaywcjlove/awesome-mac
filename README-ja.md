@@ -1651,6 +1651,7 @@ Awesome Mac
 
 ### クリップボードツール
 
+* [Abbracadabra](https://abbracadabra.app) - 略語を入力すると、どのアプリでも保存した定型文に展開するテキスト展開ツール。iPhone と iPad 用のキーボードもあります。 ![][FREE] ![][NAT]
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - 画像OCRとブックマークに対応した軽量なネイティブクリップボードマネージャー。 [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - macOS史上最もクリーンなクリップボードマネージャー！ ![][FREE]
 * [Clipboard](https://getclipboard.app/) - すべてのプラットフォーム対応の使いやすいターミナルクリップボードマネージャー。 [![][OSS]](https://github.com/Slackadays/Clipboard) ![][FREE]

@@ -1759,6 +1759,7 @@ Awesome Mac
 
 ### 剪贴板工具
 
+* [Abbracadabra](https://abbracadabra.app) - 文本扩展工具，在任何应用中输入缩写即可展开已保存的片段，并提供 iPhone 和 iPad 键盘。 ![][FREE] ![][NAT]
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - 轻量的原生剪贴板管理工具，支持图片 OCR 和书签。 [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - 最简洁的剪贴板管理器。 ![][FREE]
 * [ClipMenu](http://www.clipmenu.com) - 一个剪贴板操作的管理器。[![][OSS]](https://github.com/naotaka/ClipMenu) ![][FREE]
