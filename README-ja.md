@@ -776,6 +776,7 @@ Awesome Mac
 * [Farol](https://github.com/snowztech/farol) - libghostty 上に構築されたターミナル。各コーディングエージェントが作業中、待機中、完了のどれかを表示します。 [![][OSS]](https://github.com/snowztech/farol) ![][FREE]
 * [Ghostty](https://github.com/ghostty-org/ghostty) - 高速なGPUアクセラレーション対応ターミナルエミュレーター。 [![][OSS]](https://github.com/ghostty-org/ghostty) ![][FREE]
 * [ghostty-designer](https://github.com/reemus-dev/ghostty-designer) - Ghosttyのテーマ、フォント、UI設定をライブプレビューしながら編集できるエディター。 [![][OSS]](https://github.com/reemus-dev/ghostty-designer) ![][FREE]
+* [Hatoba](https://hatoba.fog.moe) - 各ターミナルの横にAIアシスタントを備え、自分のCloudflareアカウントやサーバーを通じてエンドツーエンド暗号化で同期できるSSHクライアント。 [![][OSS]](https://github.com/scarletkc/Hatoba) ![][FREE]
 * [hyper](https://hyper.is) - Web技術で構築されたターミナル。 [![][OSS]](https://github.com/zeit/hyper) ![][FREE]
 * [iTerm2](http://www.iterm2.com) - OS X用の素晴らしいターミナルエミュレーター。 [![][OSS]](https://github.com/gnachman/iTerm2) ![][FREE]
 * [kitty](https://github.com/kovidgoyal/kitty) - クロスプラットフォームで高速、フル機能のGPUベースターミナルエミュレーター。 [![][OSS]](https://github.com/kovidgoyal/kitty) ![][FREE]

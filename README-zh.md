@@ -514,6 +514,7 @@ Awesome Mac
 * [Farol](https://github.com/snowztech/farol) - 基于 libghostty 构建的终端，显示每个编码 agent 正在工作、等待还是已完成。 [![][OSS]](https://github.com/snowztech/farol) ![][FREE]
 * [Ghostty](https://github.com/ghostty-org/ghostty) - 快速的 GPU 加速终端模拟器。 [![][OSS]](https://github.com/ghostty-org/ghostty) ![][FREE]
 * [ghostty-designer](https://github.com/reemus-dev/ghostty-designer) - 可实时预览的 Ghostty 主题、字体和界面设置编辑器。 [![][OSS]](https://github.com/reemus-dev/ghostty-designer) ![][FREE]
+* [Hatoba](https://hatoba.fog.moe) - SSH 客户端，每个终端旁都有 AI 助手，并通过你自己的 Cloudflare 账号或服务器进行端到端加密同步。 [![][OSS]](https://github.com/scarletkc/Hatoba) ![][FREE]
 * [hyper](https://hyper.is) - 基于 Web 技术的终端，直接替代自带的 Terminal。[![][OSS]](https://github.com/zeit/hyper) ![][FREE]
 * [iTerm2](http://www.iterm2.com) - 免费的终端工具，直接替代自带的 Terminal，有非常多惊人的特性。[![][OSS]](https://github.com/gnachman/iTerm2) ![][FREE]
 * [kitty](https://github.com/kovidgoyal/kitty) - A cross-platform, fast, feature full, GPU based terminal emulator. [![][OSS]](https://github.com/kovidgoyal/kitty) ![][FREE]

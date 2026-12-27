@@ -672,6 +672,7 @@ Awesome Mac
 * [Farol](https://github.com/snowztech/farol) - libghostty 기반 터미널로, 각 코딩 에이전트가 작업 중인지, 대기 중인지, 완료했는지 보여줍니다. [![][OSS]](https://github.com/snowztech/farol) ![][FREE]
 * [Ghostty](https://github.com/ghostty-org/ghostty) - 빠른 GPU 가속 터미널 에뮬레이터. [![][OSS]](https://github.com/ghostty-org/ghostty) ![][FREE]
 * [ghostty-designer](https://github.com/reemus-dev/ghostty-designer) - Ghostty 테마, 글꼴, UI 설정을 실시간으로 미리 보며 편집하는 에디터. [![][OSS]](https://github.com/reemus-dev/ghostty-designer) ![][FREE]
+* [Hatoba](https://hatoba.fog.moe) - 각 터미널 옆에 AI 어시스턴트가 있고, 자신의 Cloudflare 계정이나 서버를 통해 종단 간 암호화로 동기화하는 SSH 클라이언트. [![][OSS]](https://github.com/scarletkc/Hatoba) ![][FREE]
 * [Hyper](https://hyper.is) - 웹 기술로 빌드된 터미널. [![][OSS]](https://github.com/zeit/hyper) ![][FREE]
 * [iTerm2](http://www.iterm2.com) - macOS용 놀라운 터미널 에뮬레이터. [![][OSS]](https://github.com/gnachman/iTerm2) ![][FREE]
 * [Kitty](https://github.com/kovidgoyal/kitty) - GPU 기반의 고성능 터미널 에뮬레이터. [![][OSS]](https://github.com/kovidgoyal/kitty) ![][FREE]
