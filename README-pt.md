@@ -288,6 +288,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Bear Writer](https://www.bear-writer.com/) - App de escrita bonito e flexível para criar notas e textos. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
 * [Boostnote](https://boostnote.io/) - App de anotações feito para programadores. [![][OSS]](https://github.com/BoostIO/Boostnote)
 * [Craft](https://www.craft.do/) - Anotações e escrita com muito design. [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
+* [DBB](https://thomasdlv0.github.io/dbb-rs/) - App de anotações de código aberto que encontra seus comandos, soluções e anotações de aula em poucas letras, a partir de um atalho de teclado. [![][OSS]](https://github.com/ThomasDlv0/dbb-rs) ![][FREE]
 * [Dnote](https://www.getdnote.com/) - Um bloco de notas simples de linha de comando, com sincronização entre dispositivos e interface web. [![][OSS]](https://github.com/dnote/dnote) ![][FREE]
 * [Email Me](https://emailmeapp.net/) - Envie e-mails para você mesmo e muito mais com um toque, nativo para macOS, iOS e WatchOS. [![][APP]](https://apps.apple.com/us/app/email-me-notes-in-one-tap/id1090744587?platform=mac)
 * [Evernote](https://evernote.com/) - App de anotações famoso, disponível em muitas plataformas. ![][FREE]
