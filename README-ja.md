@@ -2317,6 +2317,7 @@ Awesome Mac
 * [Mounty](http://enjoygineering.com/mounty/) - Mac OS X 10.9以降で書き込み保護されたNTFSボリュームを読み書きモードで再マウントする小さなツール。 ![][FREE]
 * [NitroShare](https://nitroshare.net/) - クロスプラットフォームのネットワークファイル転送ユーティリティ。 [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - カーネル拡張なしで Mac から NTFS を読み書きできる、無料のオープンソースツール。 [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
+* [OneBlock](https://planhub.kr/oneblock/ja) - Mac、iPhone、iPadのSafariで広告とトラッカーをブロックし、YouTubeショートやコメントを非表示にすることもできるアプリ。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6827072246?platform=mac)
 * [OnyX](https://www.titanium-software.fr/en/onyx.html) - クリーニング、検証、隠し設定変更をまとめたシステム保守ツール。 ![][FREE]
 * [PowerLock](https://github.com/pandengyao/PowerLock) - 電源接続中は自動ロックせず、ふたを閉じても動作を続け、バッテリーに切り替わると通常のスリープに戻すツール。 [![][OSS]](https://github.com/pandengyao/PowerLock) ![][FREE] ![][NAT]
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - macOS SierraでNTFSへの読み書きアクセス。
