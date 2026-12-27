@@ -1326,6 +1326,7 @@ Awesome Mac
 * [Vulert](https://vulert.com) - 오픈 소스 의존성 취약점을 모니터링하는 서비스.
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - USB 포트를 무단 접근으로부터 보호하는 도구. [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - 파일의 코드 서명 정보를 보는 Finder 확장. ![][FREE]
+* [ten-second-burglar](https://github.com/vanthienha199/ten-second-burglar) - 악성 npm 또는 pip 패키지가 읽을 수 있는 SSH 키, 토큰, 클라우드 로그인 정보를 세고 항목마다 해결 방법을 하나씩 알려 주며, 네트워크와 쓰기가 막힌 샌드박스에서 실행되는 명령줄 도구. [![][OSS]](https://github.com/vanthienha199/ten-second-burglar) ![][FREE]
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - 휴대폰 지문으로 인증할 수 있는 오픈 소스 도구. [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - macOS 통합 로그, Windows 이벤트 로그, Linux auth.log(실시간 또는 수집된 파일)에 Sigma 탐지 규칙을 실행하고 MITRE ATT&CK에 매핑된 보고서를 작성하는 오픈 소스 블루팀 도구. [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
 
