@@ -997,6 +997,7 @@ Awesome Mac
 * [Resize Master](http://www.boltnev.com/resizemaster/) - 画像のバッチリサイズと透かしを高速かつ簡単に。 [![][APP]](https://apps.apple.com/app/resize-master/id1025306797?platform=mac)
 * [Riffle](https://github.com/khlq29/riffle) - 写真を1枚開くだけで、スワイプ・スクロール・矢印キーでフォルダ内の写真をすべて閲覧できる、オープンソースのフルスクリーン写真ビューアー。 [![][OSS]](https://github.com/khlq29/riffle) ![][FREE] ![][NAT]
 * [RightFont](http://rightfontapp.com/) - Mac、Dropbox、Google Drive上のフォントのプレビュー、同期、インストール、管理。
+* [Sift](https://dashaansinghvi.github.io/sift/) - 2秒以内に撮影した写真や動画を1つのまとまりとして表示し、キー1つで最良の1枚だけを残すか、まとめて外せるセレクト（カルリング）ツール。 [![][OSS]](https://github.com/dashaansinghvi/sift) ![][FREE] ![][NAT]
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - SwiftとMetalで書かれた、Appleシリコン向けのローカルAI画像生成と指示による画像編集のオープンソースアプリ。 [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 * [Snagit](https://www.techsmith.com/snagit.html) - シンプルで強力な画面キャプチャソフトウェアおよびスクリーンレコーダー。
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - Seedance 2.5またはWan 2.2 Animateで動画のキャラクターを差し替え、Appleシリコン上で前処理を行うオープンソースツール。 [![][OSS]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![][FREE]
