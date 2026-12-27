@@ -2170,6 +2170,7 @@ Awesome Mac
 * [Magnet](http://magnet.crowdcafe.com/) - ワークスペースを整理するウィンドウマネージャー。 [![][APP]](https://apps.apple.com/us/app/id441258766?platform=mac)
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - 画面端をポインター操作で使えるクイックアクション領域に拡張するツール。 ![][OSS] [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
 * [mFix](https://github.com/Zingzy/mFix) - キーボードとドラッグでのウィンドウスナップ、スナップレイアウト、ライブプレビュー付きの Cmd+Tab ウィンドウスイッチャー、Dock のウィンドウプレビューを備えたオープンソースのウィンドウマネージャー。 [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
+* [MinoTabs](https://minodeck.com/minotabs) - ホットキーで開いている Chrome のタブを検索できるグリッドに並べ、ほかのアプリでは同じキーでそのアプリのウィンドウを一覧表示するスイッチャー。 ![][FREE] ![][NAT]
 * [Moom](http://manytricks.com/moom/) - ウィンドウの移動、リサイズ、レイアウト保存を行うツール。
 * [NimbleTab](https://github.com/zzzziqi/nimbletab) - ライブプレビュー付きのオープンソースウィンドウスイッチャー。コーディングエージェントから使えるコマンドラインも備えています。 [![][OSS]](https://github.com/zzzziqi/nimbletab) ![][FREE] ![][NAT]
 * [Nudge](https://nudge.run) - キーボードショートカットとドラッグジェスチャーでウィンドウを管理するツール。[![][OSS]](https://github.com/mikusnuz/nudge) ![][FREE]
