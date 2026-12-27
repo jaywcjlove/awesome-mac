@@ -1514,6 +1514,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Microsoft Edge](https://www.microsoft.com/edge) - Microsoft Edge, based on Chromium, but built by MS ![][FREE]
 * [Min](https://minbrowser.org/) -  Fast, minimal browser that protects your privacy. [![][OSS]](https://github.com/minbrowser/min) ![][FREE]
 * [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - Chromium browser with separate local profiles for testing web apps across multiple signed-in accounts. [![][OSS] ![][FREE]](https://github.com/yushui2022/Moltskin-Browser)
+* [Ody](https://odybrowser.com/) - Open-source Chromium browser that imports Spaces, nested folders, and Split Views from Arc's sidebar. [![][OSS]](https://github.com/odybrowser/ody) ![][FREE]
 * [Opera](https://www.opera.com) - Experience faster, distraction-free browsing with Ad blocking, and browse privately. ![][FREE]
 * [Ora](https://github.com/the-ora/browser) - Open-source browser with spaces, tab management, and a vertical sidebar. [![][OSS]](https://github.com/the-ora/browser) ![][FREE]
 * [Orion](https://browser.kagi.com/) - Lightweight WebKit-based browser with support for Chrome and Firefox extensions. ![][FREE]
