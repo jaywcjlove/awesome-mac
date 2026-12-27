@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:24:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:36:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Vahren</title>
+      <link>https://vahren.rall.digital/</link>
+      <guid isPermaLink="false">1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc:Vahren</guid>
+      <pubDate>Sun, 27 Dec 2026 13:36:26 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Vahren
+Description: ローカル優先の暗号化プライベート AI チャット、RAM 専用エフェメラルチャット、およびノート・PDF・音声メモ向けの XChaCha20-Poly1305 暗号化ボールト（Apple Silicon Metal ローカル AI・Touch ID・オプションの E2EE 同期対応）。
+Website: https://vahren.rall.digital/
+Open Source: https://github.com/ericrall/vahren
+Commit: Add Vahren to AI Tools in four languages (#6205)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Vahren<br/>Description: ローカル優先の暗号化プライベート AI チャット、RAM 専用エフェメラルチャット、およびノート・PDF・音声メモ向けの XChaCha20-Poly1305 暗号化ボールト（Apple Silicon Metal ローカル AI・Touch ID・オプションの E2EE 同期対応）。<br/>Website: https://vahren.rall.digital/<br/>Open Source: https://github.com/ericrall/vahren<br/>Commit: Add Vahren to AI Tools in four languages (#6205)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc]]></content:encoded>
+    </item>
     <item>
       <title>Corbase</title>
       <link>https://corbase.app</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/Kelvanic/deckle
 Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Deckle<br/>Description: クリック操作を妨げずに Mac の画面に紙の質感を重ねるメニューバーアプリ。<br/>Website: https://kelvanic.com/products/deckle/<br/>Open Source: https://github.com/Kelvanic/deckle<br/>Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Intercom</title>
-      <link>https://github.com/Bill-Fei/ai-intercom</link>
-      <guid isPermaLink="false">2d2b505e3154de3eb35b6ce6f9983666956f254a:AI Intercom</guid>
-      <pubDate>Mon, 21 Dec 2026 03:29:27 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: AI Intercom
-Description: 中国語（普通話）をデバイス上で認識し、OpenAI 互換モデルを選べる音声アシスタント。
-Open Source: https://github.com/Bill-Fei/ai-intercom
-Commit: Add AI Intercom to AI Tools (#6068)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: AI Intercom<br/>Description: 中国語（普通話）をデバイス上で認識し、OpenAI 互換モデルを選べる音声アシスタント。<br/>Open Source: https://github.com/Bill-Fei/ai-intercom<br/>Commit: Add AI Intercom to AI Tools (#6068)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a]]></content:encoded>
     </item>
   </channel>
 </rss>
