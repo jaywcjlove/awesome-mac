@@ -1768,6 +1768,7 @@ Awesome Mac
 * [Volant](https://usevolant.com) - 앱, 파일, 계산, 메모, 클립보드 기록과 코딩 에이전트를 한곳에서 다루는 프라이버시 중심의 오픈소스 런처. [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - 움직이는 우크라이나 자수, 날씨 예보, 시스템 제어를 갖춘 오픈 소스 Touch Bar 대체 도구. [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - 빠른 로컬 검색과 플러그인 확장을 제공하는 오픈소스 크로스 플랫폼 런처. [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
+* [XianCalc](https://github.com/KKKKeybird/XianCalc) - LaTeX 입력과 대화형 그래프를 지원하는 Apple Silicon용 오프라인 기호 계산기입니다. [![][OSS]](https://github.com/KKKKeybird/XianCalc) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 화면 레이아웃과 그래픽을 측정하고 검사하는 도구 모음.
 * [Z](https://github.com/rupa/z) - 경로 일부만 입력해 자주 쓰는 디렉터리로 이동하는 도구.
 
