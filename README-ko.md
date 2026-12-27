@@ -477,6 +477,7 @@ Awesome Mac
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Android 에뮬레이터와 기기, iOS 시뮬레이터와 iPhone을 나란히 미러링하고 제어하며 테스트하는 도구. [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
 * [Devtop](https://github.com/islandboymv/devtop) - 모든 개발 서버, 포트, 프로젝트, 컨테이너, 데이터베이스를 보여주고 시작하거나 중지할 수 있는 개발자용 프로세스 및 포트 모니터. [![][OSS]](https://github.com/islandboymv/devtop) ![][FREE] ![][NAT]
 * [DiffMerge](http://sourcegear.com/diffmerge/) - 파일 비교 및 병합 도구. ![][FREE]
+* [Dure](https://www.dureai.dev/ko/) - Claude Code, Codex, Gemini CLI 등 여러 AI 코딩 에이전트와 각각의 다계정을 한곳에서 실행하고, 리드 에이전트가 작업자를 관리하며 SSH 서버와 iPhone까지 이어주는 오픈소스 워크스페이스입니다. [![][OSS]](https://github.com/hebbianai/dure) ![][FREE]
 * [DevHub](https://wangchujiang.com/DevHub/) - 개발자를 위한 기능 풍부한 오프라인 앱. ![][OSS] [![][APP]](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
 * [EasyAlias](https://easyalias.org) - 예약 실행과 전역 단축키를 지원하는 셸 별칭 및 다단계 터미널 자동화 관리용 오픈소스 도구. [![][OSS]](https://github.com/hannesgnann-hub/easyalias) ![][FREE] [![][APP]](https://apps.apple.com/app/easyalias/id6794944241)
 * [Eleven](https://github.com/Zfinix/eleven) - AI 에이전트가 바이너리, Android 앱, GPU 커널을 읽고 이름을 바꾸고 패치하는 오픈소스 리버스 엔지니어링 앱. [![][OSS]](https://github.com/Zfinix/eleven) ![][FREE]

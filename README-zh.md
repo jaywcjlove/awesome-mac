@@ -300,6 +300,7 @@ Awesome Mac
 * [DevUtils.app](https://devutils.com/) - 用于格式化、转换和调试常见数据的开发者工具箱。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
 * [Dash](https://kapeli.com/dash) - 强大到你无法想象的 API 离线文档软件。![][FREE]
 * [DiffMerge](http://sourcegear.com/diffmerge/) - 可视化的文件比较（也可进行目录比较）与合并工具。![][FREE]
+* [Dure](https://www.dureai.dev/) - 开源桌面端、CLI 与 iPhone 编程智能体工作台，在同一列表中并行运行 Claude Code、Codex、Gemini CLI 及各自多账号，支持 SSH 远程服务器与主智能体统筹子智能体协作。 [![][OSS]](https://github.com/hebbianai/dure) ![][FREE]
 * [EasyAlias](https://easyalias.org) - 开源的 Shell 别名与多步骤终端自动化管理工具，支持定时运行和全局快捷键。 [![][OSS]](https://github.com/hannesgnann-hub/easyalias) ![][FREE] [![][APP]](https://apps.apple.com/app/easyalias/id6794944241)
 * [Eleven](https://github.com/Zfinix/eleven) - 开源逆向工程工具，AI 智能体可在你身旁阅读、重命名和修补二进制文件、Android 应用和 GPU 内核。[![][OSS]](https://github.com/Zfinix/eleven) ![][FREE]
 * [EnvPane](https://github.com/hschmidt/EnvPane) - 图形终端查看环境变量的应用工具。[![][OSS] ![][FREE]](https://github.com/hschmidt/EnvPane)
