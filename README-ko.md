@@ -1634,6 +1634,7 @@ Awesome Mac
 * [Mirrorcord](https://az-13.github.io/mirrorcord/) - iPhone 미러링을 쓸 수 없는 Mac에서 USB로 연결한 iPhone을 창에 띄워 보고 조작하는 오픈 소스 앱입니다. [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
 * [Nifro](https://github.com/PathGao/Nifro) - 웹사이트를 설정 가능한 데스크톱 배경화면으로 바꾸고, 디스플레이마다 별도 화면을 설정할 수 있습니다. [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
 * [DisplayBuddy](https://displaybuddy.app) - 외부 디스플레이의 밝기, 대비, 입력 소스를 제어하는 도구.
+* [Omarchy Themes for Mac](https://crueber.github.io/apple-omarchy-themes/) - 900개가 넘는 Omarchy 테마와 움직이는 비디오 배경화면을 둘러보고 미리 보고 적용하는 메뉴 막대 앱. [![][OSS]](https://github.com/crueber/apple-omarchy-themes) ![][FREE]
 * [OpenDisplay](https://opendisplay.app) - 여분의 iPhone이나 iPad를 USB 또는 WiFi로 Mac의 보조 디스플레이로 사용하는 도구 (터치 입력 지원). [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
 * [Pake](https://pake.run/) - 웹사이트를 자체 아이콘, 창, Dock 항목을 갖춘 가벼운 데스크톱 앱으로 바꿔 주는 도구.
 * [Panoply](https://github.com/anzal1/panoply) - PDF, 이미지, 동영상과 오디오, OCR, 증명사진, 즉시 파일 검색, 디스크 맵을 제공하는 기기 내 무료 파일 도구 모음. [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]

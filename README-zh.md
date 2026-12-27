@@ -1696,6 +1696,7 @@ Awesome Mac
 * [NoSleep](https://www.macupdate.com/app/mac/37991/nosleep) - 合上盖子不休眠，可根据是否连接电源单独设置。
 * [Nifro](https://github.com/PathGao/Nifro) - 将网站变为可配置的桌面壁纸，每块显示器可使用独立视图。 [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
 * [Numi](http://numi.io/) - 漂亮的计算器应用。![][FREE]
+* [Omarchy Themes for Mac](https://crueber.github.io/apple-omarchy-themes/) - 菜单栏应用，用于浏览、预览并应用 900 多个 Omarchy 主题和动态视频壁纸。 [![][OSS]](https://github.com/crueber/apple-omarchy-themes) ![][FREE]
 * [OmniPlan](https://www.omnigroup.com/omniplan/) - 项目管理软件。
 * [OpenClip](https://getopenclip.app) - 适用于 macOS 的轻量级浮动操作栏，选中文字即可即时执行操作。 [![][OSS]](https://github.com/ganeshmshetty/openclip) ![][FREE]
 * [OpenGestures](https://github.com/01wil/OpenGestures) - 开源触控板手势工具，可将手势映射为窗口、应用、快捷键和脚本操作。 [![][OSS]](https://github.com/01wil/OpenGestures) ![][FREE]

@@ -1975,6 +1975,7 @@ Awesome Mac
 * [Nifro](https://github.com/PathGao/Nifro) - Webサイトを設定可能なデスクトップ壁紙に変え、ディスプレイごとに別の表示を設定できます。 [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
 * [Numi](http://numi.io/) - Mac用の美しい電卓アプリ。 ![][FREE]
 * [NextDNS](https://nextdns.io/) - 現代のインターネットのための新しいファイアウォール。 ![][FREE]
+* [Omarchy Themes for Mac](https://crueber.github.io/apple-omarchy-themes/) - 900 以上の Omarchy テーマとアニメーション動画壁紙を閲覧、プレビュー、適用するメニューバーアプリ。 [![][OSS]](https://github.com/crueber/apple-omarchy-themes) ![][FREE]
 * [OpenDisplay](https://opendisplay.app) - 余ったiPhoneやiPadをUSBまたはWiFi経由でMacのセカンドディスプレイとして利用（タッチ入力対応）。 [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
 * [Pake](https://pake.run/) - 任意のWebサイトを、専用のアイコン、ウィンドウ、Dock項目を持つ軽量なデスクトップアプリに変換。
 * [Panoply](https://github.com/anzal1/panoply) - PDF、画像、動画と音声、OCR、証明写真、即時ファイル検索、ディスクマップを備えた、端末上で動作する無料のファイルツール。 [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]
