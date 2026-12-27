@@ -2263,6 +2263,7 @@ Awesome Mac
 * [Lunar](https://lunar.fyi/) - 外部ディスプレイの輝度、コントラスト、音量の調整をサポート。 [![][OSS]](https://github.com/alin23/Lunar) ![][FREE]
 * [LuxCurve](https://github.com/nonml/LuxCurve) - 内蔵ディスプレイの自動輝度調整を、自分の好みに合わせて校正した輝度と色温度のカーブで置き換えるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/nonml/LuxCurve) ![][FREE] ![][NAT]
 * [NotificationNanny](https://chessper53.github.io/NotificationNanny/) - 通知バナーの位置や見た目を変え、通知センターのパネルをカスタマイズできるものに置き換えられるアプリ。 [![][OSS]](https://github.com/chessper53/NotificationNanny) ![][FREE] ![][NAT]
+* [Papiro](https://github.com/jpdominguez/papiro) - 色合い、グレースケール、紙の質感で画面を紙のように見せ、時間帯ごとに切り替えられるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/jpdominguez/papiro) ![][FREE]
 * [Pokelet](https://smcnab1.github.io/pokelet/) - アニメーションキャラクター、クリックエフェクト、効果音でマウスカーソルに遊び心を加える、軽量なmacOSアプリ。 [![][OSS]](https://github.com/smcnab1/pokelet) ![][FREE] ![][NAT]
 * [Safelight](https://github.com/mopfaff/Safelight) - カラーフィルタ、明るさ、ライト/ダークの外観をスケジュールで切り替え、夜は画面を深い赤へと変えていくオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/mopfaff/Safelight) ![][FREE] ![][NAT]
 * [Shifty](http://shifty.natethompson.io) - Night Shiftをより細かく制御できるmacOSメニューバーアプリ。 [![][OSS]](https://github.com/thompsonate/Shifty)
