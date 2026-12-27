@@ -1632,6 +1632,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Lantern](https://getlantern.org) - Free application that delivers fast, reliable and secure access to the open internet. [![][OSS] ![][FREE]](https://github.com/getlantern/lantern)
 * [LockPlus](https://github.com/steiale/lockplus) - WireGuard and OpenVPN client with a kill switch that macOS itself enforces. [![][OSS]](https://github.com/steiale/lockplus) ![][FREE] ![][NAT]
 * [Mullvad VPN](https://mullvad.net) - Privacy-focused VPN service with anonymous accounts and flat-rate access. [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
+* [Nardeboon](https://nardeboon.io/) - Menu bar app for connecting devices on a private network and accessing remote hosts by name over SSH. ![][FREE]
 * [Outline](https://getoutline.org/) - Outline makes it easy to create a VPN server, giving anyone access to the free and open internet. [![][OSS]](https://github.com/Jigsaw-Code) ![][FREE]
 * [Pax Connect](https://paxproxy.org/) - Native Pure AppKit sing-box proxy client with per-executable TUN routing, fail-closed pinned routes, local AI CLI usage analysis, and 59 local MCP tools. [![][OSS]](https://github.com/Moore-developers/pax-connect-app) ![][FREE] ![][NAT]
 * [Rayfish](https://rayfish.xyz/) - Open-source peer-to-peer mesh VPN over iroh that connects devices without an account or control server. [![][OSS]](https://github.com/rayfish/rayfish) ![][FREE] ![][NAT]
