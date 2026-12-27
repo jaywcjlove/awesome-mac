@@ -1286,6 +1286,7 @@ Awesome Mac
 * [Mp3tag](https://mp3tag.app/) - オーディオファイルのメタデータを編集するための強力で使いやすいツール。 [![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](http://mixxx.org/) - 最も高度な無料DJソフトウェア。 [![][OSS] ![][FREE]](https://github.com/mixxxdj/mixxx)
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - 映画や動画を検索し、視聴やオフライン保存ができるツール。 [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
+* [Movie Duo](https://github.com/khondamir-rasulov/movie-duo) - Macの音声を2組のヘッドフォンで同時に再生し、音量をまとめて調整できるオープンソースのメニューバーアプリ。ノイズキャンセリング中もお互いに会話できます。 [![][OSS]](https://github.com/khondamir-rasulov/movie-duo) ![][FREE] ![][NAT]
 * [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) - 動画の一括 MP4 変換、トリミング、クロップ、回転、結合に対応するネイティブの FFmpeg フロントエンド。 [![][OSS]](https://github.com/ixiehao/MP4Flow) ![][FREE]
 * [mpv](https://www.mpv.io/) - 無料のオープンソース、クロスプラットフォームメディアプレイヤー。 [![][OSS]](https://github.com/mpv-player/mpv) ![][FREE]
 * [Mooziac](https://mooziac.pages.dev) - YouTube Musicとローカル音声に対応した軽量なmacOSメニューバー音楽プレイヤー。 [![][OSS]](https://github.com/shirkeharsh/mooziac) ![][FREE]

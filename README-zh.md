@@ -1078,6 +1078,7 @@ Awesome Mac
 * [Mp3tag](https://mp3tag.app/) - 一个功能强大且易于使用的工具，用于编辑音频文件的元数据。[![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](http://mixxx.org/) - 免费的DJ软件，给你一切你需要的表演组合，名副其实的替代 Traktor。[![][OSS]](https://github.com/mixxxdj/mixxx) ![][FREE]
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - 用于搜索、在线播放和离线下载影视内容的工具。 [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
+* [Movie Duo](https://github.com/khondamir-rasulov/movie-duo) - 开源菜单栏应用，将 Mac 的声音同时播放到两副耳机并统一调节音量，开启降噪时两人也能互相交谈。 [![][OSS]](https://github.com/khondamir-rasulov/movie-duo) ![][FREE] ![][NAT]
 * [mpv](https://www.mpv.io/) - 一个免费、开源和跨平台的媒体播放器。[![][OSS]](https://github.com/mpv-player/mpv) ![][FREE]
 * [Mooziac](https://mooziac.pages.dev) - 原生 macOS 4K YouTube 视频播放器与菜单栏音乐播放器，支持硬件加速、Hero Player 全画幅模式和 SponsorBlock。 [![][OSS]](https://github.com/shirkeharsh/mooziac) ![][FREE]
 * [MuseScore](https://musescore.org/) - 免费的作曲与乐谱软件。[![][OSS]](https://github.com/musescore/MuseScore) ![][FREE]

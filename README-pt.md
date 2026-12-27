@@ -1180,6 +1180,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Mp3tag](https://mp3tag.app/) - Uma ferramenta poderosa e fácil de usar para editar metadados de arquivos de áudio. [![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](https://mixxx.org/) - O software de DJ gratuito mais avançado. [![][OSS] ![][FREE]](https://github.com/mixxxdj/mixxx)
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - Ferramenta para buscar, transmitir e baixar filmes para assistir offline. [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
+* [Movie Duo](https://github.com/khondamir-rasulov/movie-duo) - App de código aberto para a barra de menus que reproduz o áudio do Mac em dois fones de ouvido com um único volume e permite que as duas pessoas conversem com o cancelamento de ruído ativado. [![][OSS]](https://github.com/khondamir-rasulov/movie-duo) ![][FREE] ![][NAT]
 * [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) - Interface nativa do FFmpeg para conversão em lote de vídeos para MP4, com corte, recorte, rotação e junção. [![][OSS]](https://github.com/ixiehao/MP4Flow) ![][FREE]
 * [mpv](https://www.mpv.io/) - Player de mídia gratuito, de código aberto e multiplataforma. [![][OSS]](https://github.com/mpv-player/mpv) ![][FREE]
 * [Mooziac](https://mooziac.pages.dev) - Player nativo e leve na barra de menus do macOS para YouTube Music e áudio local. [![][OSS]](https://github.com/shirkeharsh/mooziac) ![][FREE]
