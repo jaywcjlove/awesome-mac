@@ -34,32 +34,25 @@ const getSoftwareName = (obj, result = { title: '' }) => {
   return result
 }
 
+const iconTypes = {
+  oss: 'oss',
+  free: 'freeware',
+  app: 'app-store',
+  al: 'awesome-list',
+}
+
 const getIconDetail = (data, url = '') => {
-  if (data.type === 'imageReference' && data.identifier) {
-    const identifier = data.identifier.toLocaleLowerCase()
-    if (/^(freeware\s+icon|oss\s+icon|app-store\s+icon|awesome-list\s+icon)/.test(identifier)) {
-      let type = ''
-      if (/^(freeware\s+icon)/.test(identifier)) {
-        type = 'freeware'
-      }
-      if (/^(oss\s+icon)/.test(identifier)) {
-        type = 'oss'
-      }
-      if (/^(app-store\s+icon)/.test(identifier)) {
-        type = 'app-store'
-      }
-      if (/^(awesome-list\s+icon)/.test(identifier)) {
-        type = 'awesome-list'
-      }
-      return { type, url }
-    }
+  if (data.type !== 'imageReference' || !data.identifier) {
     return false
   }
+  const type = iconTypes[data.identifier.toLocaleLowerCase()]
+  if (!type) return false
+  return { type, url }
 }
 
 /**
  * ```markdown
- * * [Atom](https://atom.io) - xxxxxxx. [![Open-Source Software][OSS Icon]](https://xxx) ![Freeware][Freeware Icon] [![Awesome List][awesome-list Icon]](https://xxx)
+ * * [Atom](https://atom.io) - xxxxxxx. [![][OSS]](https://xxx) ![][FREE] [![][AL]](https://xxx)
  * ```
  */
 const getMarkIcons = (arr = [], parent = {}) => {
