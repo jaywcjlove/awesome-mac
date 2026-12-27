@@ -1199,6 +1199,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Playback](https://mafintosh.github.io/playback/) - Player de vídeo experimental. ![][FREE] [![][OSS]](https://github.com/mafintosh/playback)
 * [Plug](https://plugformac.com) - Descubra e ouça músicas do Hype Machine. [![][OSS]](https://github.com/wulkano/Plug) ![][FREE] [![][APP]](https://apps.apple.com/app/id1514182074?platform=mac)
 * [Petrichor](https://github.com/kushalpandya/Petrichor) - Player de música offline com amplo suporte a formatos, letras, playlists e gerenciamento de fila. [![][OSS]](https://github.com/kushalpandya/Petrichor) ![][FREE]
+* [Petunia](https://petunia.tuguidragos.com/) - App não oficial do YouTube Music com letras sincronizadas e vídeo, em uma janela que assume as cores do que está tocando. [![][OSS]](https://github.com/TuguiDragos/Petunia) ![][FREE] ![][NAT]
 * [Popcorn Time](https://popcorn-time.site/) - App de streaming para navegar e assistir filmes baseados em torrent.[![][OSS]](https://github.com/popcorn-official/popcorn-desktop) ![][FREE]
 * [Potplayer X](https://okaapps.com/product/1612400976) - um player de áudio e vídeo. ![][FREE] [![][APP]](https://apps.apple.com/cn/app/potplayer-x-%E9%9F%B3%E8%A7%86%E9%A2%91%E6%92%AD%E6%94%BE%E5%99%A8/id1612400976?platform=mac)
 * [Pulp](https://github.com/bazalp/pulp/releases) - Gerenciador de amostras de áudio. ![][FREE] [![][OSS]](https://github.com/bazalp/pulp)

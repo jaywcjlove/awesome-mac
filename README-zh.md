@@ -1132,6 +1132,7 @@ Awesome Mac
 * [MySpotify](https://margbug01.github.io/MySpotify/) - 基于 Go（MyGo）原生界面的轻量非官方 Spotify 桌面客户端，支持桌面悬浮歌词、歌词翻译、MV、视频播客与刘海播放器。 [![][OSS]](https://github.com/margbug01/MySpotify) ![][FREE] ![][NAT]
 * [QQ 音乐](https://y.qq.com/download/index.html) ![][FREE]
 * [Kaset](https://github.com/sozercan/kaset) - 支持资料库、歌词和播客的开源 YouTube Music 客户端。 [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
+* [Petunia](https://petunia.tuguidragos.com/) - 非官方 YouTube Music 应用，支持同步歌词和视频，窗口会随正在播放的内容变换颜色。 [![][OSS]](https://github.com/TuguiDragos/Petunia) ![][FREE] ![][NAT]
 * [Radif](https://www.yuvrajangadsingh.com/radif) - 基于 Tauri 的非官方开源 YouTube Music 客户端，支持同步歌词和视频模式，需要 YouTube Music Premium。 [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - 原生 YouTube Music 应用，带均衡器、可视化效果和同步歌词。 [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - 非官方的轻量级 SoundCloud macOS 应用。 [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
