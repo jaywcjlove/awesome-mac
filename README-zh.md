@@ -2274,6 +2274,7 @@ Awesome Mac
 * [Parsec](https://parsec.app/) - 低延迟远程桌面与游戏串流工具。
 * [paneshare](https://nexobe.github.io/paneshare/) - 在多台 Mac 之间以原生窗口共享单个 macOS 窗口。[![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
 * [RealVNC](https://www.realvnc.com) 是一款免费的远程控制跨多平台的程序。 ![][FREE]
+* [Remote Control](https://github.com/Peteroooooooo/remote-control) - 基于 Rust 和 QUIC 构建的免账号、P2P 优先跨平台远程桌面、终端与文件传输工具。[![][OSS]](https://github.com/Peteroooooooo/remote-control) ![][FREE]
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 管理多种协议远程连接的客户端。 ![][FREE]
 * [RustDesk](https://rustdesk.com/) - 一个开源的远程桌面应用程序，为自托管而设计。[![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [Steam Link](https://apps.apple.com/cn/app/steam-link/id1246969117?platform=mac) - 通过局域网或互联网将您的 Steam 游戏串流到 Mac 上。[![][APP]](https://apps.apple.com/cn/app/steam-link/id1246969117?platform=mac) ![][FREE]

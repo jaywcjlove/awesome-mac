@@ -2161,6 +2161,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - Cliente GameStream para PCs (Windows, Mac, Linux e Steam Link). [![][OSS]](https://github.com/moonlight-stream/moonlight-qt) ![][FREE]
 * [Parsec](https://parsec.app) - Ferramenta de área de trabalho remota e streaming de jogos de baixa latência.
 * [RealVNC](https://www.realvnc.com) - O software original e melhor para acesso remoto em desktop e dispositivos móveis.
+* [Remote Control](https://github.com/Peteroooooooo/remote-control) - Área de trabalho remota, terminal e transferência de arquivos multiplataforma sem conta e com foco em P2P, construído em Rust sobre QUIC. [![][OSS]](https://github.com/Peteroooooooo/remote-control) ![][FREE]
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - Gerenciador de conexões remotas para vários protocolos. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - Mais um software de área de trabalho remota. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [Steam Link](https://apps.apple.com/us/app/steam-link/id1246969117?platform=mac) - O app Steam Link permite que você jogue seus jogos da Steam em todos os seus computadores. ![][FREE]
