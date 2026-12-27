@@ -1717,6 +1717,7 @@ Awesome Mac
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - 菜单栏应用，可在设定时间前锁定分心网站和应用，提前退出需要等待。 [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Seodisias](https://seodisias.com) - 用于扫描站点技术 SEO 问题的网站分析工具。 [![][FREE]](https://seodisias.com)
 * [Selectric](https://selectric.io/) - 在邮件、文档和聊天内容中进行本地搜索。
+* [Selkie](https://yorben.me/selkie/) - 按住一个键，触控板的边缘就变成音量和亮度滑块，顶部还有四个按钮。 [![][OSS]](https://github.com/Yvsleyen00941/Selkie) ![][FREE] ![][NAT]
 * [SensibleSideButtons](http://sensible-side-buttons.archagon.net) - 让鼠标侧键在更多应用中支持前进后退。 [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [Strategr](https://khrykin.github.io/strategr/) - 用时间盒规划一天的时间管理工具。 [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - 自定义鼠标手势：按住触发键绘制轨迹后执行快捷键、打开应用、窗口操作、Shell 或 AppleScript。 [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]

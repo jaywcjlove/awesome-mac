@@ -2133,6 +2133,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - Open-source menu bar tool that reverses scroll direction for external mice only, so the trackpad keeps natural scrolling, with an on/off switch per mouse. [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - Menu bar app that locks distracting sites and apps until a set time, with a wait if you leave early. [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Selectric](https://selectric.io/) - Private search across email, documents, and chat apps.
+* [Selkie](https://yorben.me/selkie/) - Hold a key and the edges of the trackpad become sliders for volume and brightness, with four buttons along the top. [![][OSS]](https://github.com/Yvsleyen00941/Selkie) ![][FREE] ![][NAT]
 * [SensibleSideButtons](https://sensible-side-buttons.archagon.net) - Make mouse side buttons work for back and forward in more apps. [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [skhd](https://github.com/koekeishiya/skhd) - Simple hotkey daemon for macOS. [![][OSS] ![][FREE]](https://github.com/koekeishiya/skhd)
 * [Strategr](https://khrykin.github.io/strategr/) - Time-boxing planner for structuring your day. [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
