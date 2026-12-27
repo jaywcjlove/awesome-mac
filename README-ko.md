@@ -1069,6 +1069,7 @@ Awesome Mac
 * [Adapter](https://macroplant.com/adapter) - 무료 오디오, 비디오, 이미지 변환 소프트웨어. ![][FREE]
 * [akou](https://geiserx.github.io/akou/) - 통화와 회의를 녹음해 화자 라벨과 함께 기기에서 전사하고, Claude Code나 Codex가 MCP로 통화 내용을 질의할 수 있는 오픈 소스 녹음기. [![][OSS]](https://github.com/GeiserX/akou) ![][FREE]
 * [Audacity](https://www.audacityteam.org/) - 오픈 소스 멀티트랙 오디오 편집기. [![][OSS]](https://github.com/audacity/audacity) ![][FREE]
+* [Audiliberate](https://crueber.github.io/audiliberate/) - Audible 라이브러리를 책마다 태그와 챕터가 있는 무손실 M4B 하나로 변환하는 데스크톱 앱과 CLI. [![][OSS]](https://github.com/crueber/audiliberate) ![][FREE]
 * [Audio Hijack](https://www.rogueamoeba.com/audiohijack/) - 모든 앱의 오디오를 녹음.
 * [AudioAnchor](https://github.com/wata/AudioAnchor) - 선택한 기기(예: AirPods)에 사운드 출력을 고정하고, macOS가 바꾸면 다시 되돌리는 메뉴 바 앱. [![][OSS]](https://github.com/wata/AudioAnchor) ![][FREE] ![][NAT]
 * [AudioSync](https://github.com/yassersutojoyo/audiosync) - Mac의 오디오를 AirPlay, Google Cast 및 로컬 스피커에서 동시에 동기화하여 재생. [![][OSS]](https://github.com/yassersutojoyo/audiosync) ![][FREE]
