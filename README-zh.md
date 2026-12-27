@@ -1376,6 +1376,7 @@ Awesome Mac
 * [Motrix](https://motrix.app/) - 支持 HTTP、FTP、BT、磁力链等协议的下载管理器。 [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - 具备优化传输引擎的轻量下载管理器。![][FREE]
 * [Prism](https://prismdl.site/) - 多连接并行下载、可接管浏览器下载并保存视频的开源下载管理器。 [![][OSS]](https://github.com/FortoGraphy/prism-download-manager) ![][FREE]
+* [PurePT](https://github.com/meqiangxu/PurePT) - 原生 SwiftUI 打造的私有追踪器（PT）客户端，支持原版 Transmission 与 qBittorrent，默认启用 PT 安全模式、H&R 防误删保护及多服务器舰队总览。 [![][OSS]](https://github.com/meqiangxu/PurePT) ![][FREE] ![][NAT]
 * [qBittorrent](https://www.qbittorrent.org/) - 一个替代 μTorrent 的开源软件。 [![][OSS]](https://github.com/qbittorrent/qBittorrent) ![][FREE]
 * [Shandian](https://github.com/chenmozhe008/shandian-download) - 原生下载工具，磁力链接、种子、HTTP 文件与 YouTube、B 站、抖音、小红书视频在同一窗口下载，支持接管浏览器下载和边下边播。 [![][OSS]](https://github.com/chenmozhe008/shandian-download) ![][FREE] ![][NAT]
 * [Swads](https://swads.app/) - 群晖 Download Station 客户端，现代、原生、凭直觉再设计。
