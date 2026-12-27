@@ -2035,6 +2035,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Strata Files](https://stratafiles.app) - Gerenciador de arquivos de código aberto e alternativa ao Finder, com busca instantânea, tamanho de pastas em tempo real, mapa de uso do disco e painel duplo. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - Extensão do Finder para abrir arquivos ou pastas selecionados com atalhos de apps personalizados.
 * [TotalFinder](https://totalfinder.binaryage.com/) - Substituto do Finder com visual do Chrome.
+* [VimCommander](https://github.com/vim4all/VimCommander) - Gerenciador de arquivos de dois painéis controlado com teclas do Vim, com pré-visualização de código, PDFs, gráficos e modelos 3D. [![][OSS]](https://github.com/vim4all/VimCommander) ![][FREE]
 * [XtraFinder](https://www.trankynam.com/xtrafinder/) - Adiciona abas e recortar ao Finder do Mac. ![][FREE]
 
 ### Melhorias de Qualidade de Vida
