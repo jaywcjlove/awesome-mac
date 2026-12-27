@@ -2139,6 +2139,7 @@ Awesome Mac
 * [DockDart](https://www.dockdart.com/zh) - 原生程序坞侧边栏，一键直达应用、已开浏览器标签页、AI 对话、Notion 笔记、窗口悬停预览及常用 Mac 系统工具。 ![][FREE] ![][NAT]
 * [DockFixer](https://reppden.github.io/dockfixer/) - 让窗口始终紧贴程序坞边缘、绝不被它遮挡，即使程序坞变大、变小或移到另一台显示器上。 [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - 一个应用集成程序坞窗口列表（含浏览器标签页）、Flip 3D 风格的 ⌘Tab 窗口切换和 Windows 式窗口贴靠。 [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
+* [DockFlow](https://minosssh1.github.io/) - 点击 Dock 图标即可最小化或恢复窗口，并可选择在关闭窗口时退出应用。 [![OSS][OSS] ![FREE][FREE]](https://github.com/minosssh1/DockFlow)
 * [Dockit](https://dockit-docs.pages.dev/) - 一款可以将任何窗口停靠到屏幕边缘的应用程序。 [![][OSS] ![][FREE]](https://github.com/XiCheng148/Dockit)
 * [Docklane](https://github.com/mertdurukan/docklane) - 开源菜单栏应用，可实时预览所有桌面上每个窗口的缩略图，并提供 ⌘Tab 窗口切换器。 [![][OSS] ![][FREE]](https://github.com/mertdurukan/docklane)
 * [DockLens](https://github.com/firstfu/DockLens-app) - 鼠标停在 Dock 图标上，即可预览该应用所有窗口的实时缩略图，并可切换、关闭或最小化。 [![][OSS] ![][FREE]](https://github.com/firstfu/DockLens-app)
