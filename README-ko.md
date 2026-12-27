@@ -1357,6 +1357,7 @@ Awesome Mac
 
 ## 유틸리티
 
+* [Circularity](https://circularity.pages.dev/) - 파일을 드래그하는 중에 Shift, Command 또는 Control을 누르고 휠에 놓으면 형식 변환, 이메일·채팅 용량 제한에 맞춘 압축, 텍스트 복사를 할 수 있습니다. [![][OSS]](https://github.com/kunal12krishna/Circularity) ![][FREE] ![][NAT]
 * [Convertino](https://github.com/hasanzadee/convertino) - 파일을 드래그하다가 Shift를 누르고 원형 메뉴에 놓아 변환하거나 편집합니다. [![][OSS]](https://github.com/hasanzadee/convertino) ![][FREE]
 * [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) - DNS 제공자나 사용자 지정 리졸버를 빠르게 전환하는 메뉴 막대 도구. [![][OSS]](https://github.com/glinford/dns-easy-switcher) ![][FREE]
 * [Dropover](https://dropoverapp.com/) - 드래그한 파일, 텍스트, 링크를 잠시 모아 두고 옮길 수 있는 임시 선반. [![][APP]](https://apps.apple.com/us/app/dropover-easier-drag-drop/id1355679052?platform=mac)

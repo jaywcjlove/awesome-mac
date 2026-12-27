@@ -1659,6 +1659,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ## Utilities
 
+* [Circularity](https://circularity.pages.dev/) - Tap Shift, Command or Control while dragging a file and drop it on a wheel to convert it, shrink it to fit an email or chat limit, or copy its text. [![][OSS]](https://github.com/kunal12krishna/Circularity) ![][FREE] ![][NAT]
 * [Convertino](https://github.com/hasanzadee/convertino) - Drag a file, tap Shift and drop it on a radial menu to convert or edit it. [![][OSS]](https://github.com/hasanzadee/convertino) ![][FREE]
 * [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) - Menu bar tool for switching DNS providers or custom resolvers. [![][OSS]](https://github.com/glinford/dns-easy-switcher) ![][FREE]
 * [Dropshelf](https://pilotmoon.com/dropshelf/) - A drag and drop helper app for macOS. ![][FREE]

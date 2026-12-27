@@ -1631,6 +1631,7 @@ Awesome Mac
 * [Dimmerly](https://dimmerly.olujic.in.rs/) - 开源菜单栏应用，可分别调节每块显示器的亮度、色温和对比度，支持预设、定时切换和 DDC/CI 显示器控制。 [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
 * [DockTwin](https://github.com/docktwin356/DockTwin) - 开源应用，在第二块显示器上实时镜像程序坞，包含相同的应用、放大效果、浅色/深色模式，并支持触摸屏。 [![][OSS]](https://github.com/docktwin356/DockTwin) ![][FREE] ![][NAT]
 * [DNS Heaven](https://github.com/greenboxal/dns-heaven) - 可以令基于 glibc 的 macOS 应用直接使用原生栈来解析 DNS，主要适用于 VPN。 [![][OSS]](https://github.com/greenboxal/dns-heaven) ![][FREE]
+* [Circularity](https://circularity.pages.dev/) - 拖动文件时按一下 Shift、Command 或 Control，把它放到转盘上即可转换格式、压缩到邮件或聊天的大小限制以内，或复制其中的文字。 [![][OSS]](https://github.com/kunal12krishna/Circularity) ![][FREE] ![][NAT]
 * [Convertino](https://github.com/hasanzadee/convertino) - 拖动文件时按下 Shift，把它放到环形菜单上即可转换或编辑。 [![][OSS]](https://github.com/hasanzadee/convertino) ![][FREE]
 * [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) - 快速切换 DNS 提供商或自定义解析器的菜单栏工具。 [![][OSS]](https://github.com/glinford/dns-easy-switcher) ![][FREE]
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - 一款适用于 Apple 设备（macOS 与 iOS）的 DNS 切换与性能基准测试工具。![][FREE] [![][APP]](https://apps.apple.com/cn/app/dns-optimizer/id6741016224?platform=mac)
