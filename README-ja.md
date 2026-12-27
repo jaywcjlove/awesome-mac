@@ -1697,6 +1697,7 @@ Awesome Mac
 
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - Apple シリコン向けの軽量なメニューバー型システムモニター。CPU、メモリ、温度を表示し、使っていないアプリの終了やファン速度の手動調整ができる。 [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
 * [AgentBar](https://github.com/michalstrnadel/AgentBar) - メニューバーとノッチにAIコーディングエージェント（Claude Code、Codex、Cursor、Gemini CLI、Copilot CLI）の状態を表示し、Claude Code・Codex・Copilotの権限リクエストをワンクリックで許可または拒否できるアプリ。 [![][OSS]](https://github.com/michalstrnadel/AgentBar) ![][FREE]
+* [AgentMeter](https://a-nkt.github.io/agentmeter/en/) - Claude Code、Codex、Gemini CLI、Copilot CLI、OpenCodeの使用量とリセット時刻を、サインインなしでローカルのログからメニューバーに表示するメーター。メーターは無料、レポートとスマホ通知は有料。 ![][NAT]
 * [AI Footprint](https://stanczykwyatt.github.io/ai-footprint/) - AIコーディングツールがMacに残すディスク使用量、バックグラウンドプロセス、MCPサーバー、ログイン項目を表示し、アップデートごとに変更内容を記録する読み取り専用のメニューバーアプリ。 [![][OSS]](https://github.com/stanczykwyatt/ai-footprint) ![][FREE] ![][NAT]
 * [AI Meter](https://github.com/getguruhat/ai-meter) - Claude CodeまたはCodexの残り使用量とリセット時刻をメニューバーに表示するツール。 [![][OSS]](https://github.com/getguruhat/ai-meter) ![][FREE]
 * [AI Token Bar](https://serefkaynak.github.io/AITokenBar/) - ClaudeとChatGPTのプラン上限を2つのリングでメニューバーに表示し、Claude Code、Codex、Copilot、Gemini CLIなどのAIツールのトークン数、コスト、予算、履歴も確認できるツール。 [![][OSS]](https://github.com/serefkaynak/AITokenBar) ![][FREE] ![][NAT]

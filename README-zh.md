@@ -1806,6 +1806,7 @@ Awesome Mac
 * [Iris](https://harshwardhangalande.github.io/Iris/) - 原生 macOS 20-20-20 护眼与休息提醒工具，支持液态毛玻璃界面、计划休息日程与触控板触觉反馈。 [![][OSS]](https://github.com/harshwardhangalande/Iris) ![][FREE] ![][NAT]
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - 适用于 Apple 芯片的轻量菜单栏系统监视器，显示 CPU、内存和温度，可关闭不用的应用，并支持手动调节风扇转速。 [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
 * [AgentBar](https://github.com/michalstrnadel/AgentBar) - 在菜单栏和刘海中显示 AI 编程代理（Claude Code、Codex、Cursor、Gemini CLI、Copilot CLI）的实时状态，并可一键允许或拒绝 Claude Code、Codex 和 Copilot 的权限请求。 [![][OSS]](https://github.com/michalstrnadel/AgentBar) ![][FREE]
+* [AgentMeter](https://a-nkt.github.io/agentmeter/en/) - 在菜单栏显示 Claude Code、Codex、Gemini CLI、Copilot CLI 和 OpenCode 的用量与重置时间，从本地日志读取，无需登录；用量显示免费，报告和手机通知需付费。 ![][NAT]
 * [AI Footprint](https://stanczykwyatt.github.io/ai-footprint/) - 只读的菜单栏应用，显示 AI 编程工具在 Mac 上留下的磁盘占用、后台进程、MCP 服务器和登录项，并为每次更新生成变更清单。 [![][OSS]](https://github.com/stanczykwyatt/ai-footprint) ![][FREE] ![][NAT]
 * [AI Meter](https://github.com/getguruhat/ai-meter) - 在菜单栏显示 Claude Code 或 Codex 的剩余用量和重置时间。 [![][OSS]](https://github.com/getguruhat/ai-meter) ![][FREE]
 * [AI Token Bar](https://serefkaynak.github.io/AITokenBar/) - 在菜单栏以两个圆环显示 Claude 和 ChatGPT 的套餐限额，并提供 Claude Code、Codex、Copilot、Gemini CLI 等 AI 工具的令牌用量、费用、预算和历史记录。 [![][OSS]](https://github.com/serefkaynak/AITokenBar) ![][FREE] ![][NAT]
