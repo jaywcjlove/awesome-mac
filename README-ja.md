@@ -1320,6 +1320,7 @@ Awesome Mac
 * [ScreenFlow](http://www.telestream.net/screenflow/) - スクリーンキャストとビデオ編集ソフトウェア。
 * [Shotcut](https://www.shotcut.org) - 無料のオープンソースビデオエディター。 [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - 動画を絵コンテ画像にまとめ、自動コマ選択、手動調整、ローカルでの PNG/JPG 書き出しに対応。 [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
+* [Sift Clips](https://siftclips.com/) - 映っているもの、話された言葉、登場する人物から、すべてのドライブにある動画素材を検索できるツール。検索は Mac 上で行われます。
 * [Smorza](https://smorza.app) - アプリごとに音量、ミュート、出力デバイスを設定できるメニューバーの音量ミキサー。 [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - 同期歌詞とメニューバー・ノッチの再生操作に対応したネイティブ音楽プレイヤー。 [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - イコライザー、ビジュアライザー、同期歌詞を備えたネイティブYouTube Musicアプリ。 [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
