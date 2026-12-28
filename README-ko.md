@@ -1797,6 +1797,7 @@ Awesome Mac
 * [NimbleTab](https://github.com/zzzziqi/nimbletab) - 실시간 미리보기를 제공하는 오픈 소스 창 전환기로, 코딩 에이전트가 사용할 수 있는 명령줄도 지원합니다. [![][OSS]](https://github.com/zzzziqi/nimbletab) ![][FREE] ![][NAT]
 * [Nudge](https://nudge.run) - 키보드 단축키와 드래그 제스처로 창을 관리하는 도구. [![][OSS]](https://github.com/mikusnuz/nudge) ![][FREE]
 * [Open Contexts](https://opencontexts.app/) - 상시 표시되는 앱 바와 저장 가능한 창 그룹을 제공하는 오픈 소스 창 전환 도구. [![][OSS]](https://github.com/zshnb/open-contexts) ![][FREE]
+* [OptTab](https://mtskf.github.io/opt-tab/) - 현재 앱의 창을 제목 목록으로 보여 주는 창 전환 도구로, 화면 기록 권한이 필요 없습니다. [![][OSS]](https://github.com/mtskf/opt-tab) ![][FREE]
 * [ordino](https://ordino-app.github.io/ordino/) - 단축키 하나로 디스플레이의 모든 창을 정렬하는 메뉴 막대 앱으로, 창 개수와 화면 형태에 맞춰 레이아웃을 고릅니다. [![][OSS]](https://github.com/ordino-app/ordino) ![][FREE]
 * [Pilot](https://www.pilotformac.com) - AI 런처를 갖춘 오픈 소스 타일링 창 관리자로, 키보드 그림에서 키를 클릭해 Hyper 키 단축키를 설정하고 상단 바, Dock, 커서, 앱의 테마를 한 번에 바꿉니다. [![][OSS]](https://github.com/banozz0/pilot) ![][FREE] ![][NAT]
 * [Plonk](https://github.com/ostapondo/plonk) - 스냅 영역, 단축키, 앱을 다시 실행해 각 창을 원래 디스플레이로 되돌리는 워크스페이스를 갖춘 메뉴 바 창 관리자. MCP를 통해 AI 에이전트도 조작할 수 있습니다. [![][OSS]](https://github.com/ostapondo/plonk) ![][FREE]
