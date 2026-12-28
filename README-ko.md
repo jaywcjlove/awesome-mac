@@ -724,6 +724,7 @@ Awesome Mac
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - 화면의 원하는 영역을 별도 창에서 픽셀 단위로 정확하게 실시간 확대해 보여주는 오픈 소스 돋보기. [![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [Sketch](http://www.sketchapp.com/) - 전문적인 네이티브 디지털 디자인 도구.
 * [SketchBook](https://www.sketchbook.com/) - 드로잉 및 페인팅 소프트웨어. ![][FREE]
+* [SparkLine Studio](https://sparkline.studio/en/) - 레이저 절단 및 각인을 위한 오픈 소스 2D CAD 소프트웨어. [![][OSS]](https://github.com/FerX/sparkline-studio) ![][FREE]
 * [System Color Picker](https://github.com/sindresorhus/System-Color-Picker) - 향상된 기능을 제공하는 macOS 색상 선택기 앱. [![][OSS]](https://github.com/sindresorhus/System-Color-Picker) ![][FREE]
 
 ### 프로토타이핑 및 마인드맵 도구
@@ -760,6 +761,7 @@ Awesome Mac
 * [Screenshots](https://ciromaciel.click/tools/screenshots) - 스크롤 캡처, OCR, 주석, 고정, MP4 또는 GIF 화면 녹화를 지원하며 네트워크 코드가 없는 오픈 소스 메뉴 막대 스크린샷 도구. [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
 * [Shookshok](https://shookshok.link/) - 범위 캡처·표시, 캡처 고정, 화면 판서, 실시간 확대, 클립보드 기록을 단축키 하나씩으로 쓰는 무료 화면 도구. [![][OSS]](https://github.com/djqanrudgns12/screen-ink) ![][FREE]
 * [Shottr](https://shottr.cc/) - 스크롤 캡처, OCR 등 기능을 갖춘 캡처 앱.
+* [Shotty](https://sanyyxx.github.io/Shotty/) - 캡처를 바로 클립보드로 보내고, 드래그로 꺼낼 수 있는 떠 있는 기록, 스크롤 캡처, 흐림, OCR, GIF 또는 MP4 녹화를 지원하는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/sanyyxx/Shotty) ![][FREE] ![][NAT]
 * [Shutterbar](https://github.com/mucahitimre/Shutterbar) - ShareX 스타일 스크린샷 도구. ⌘C로 클립보드에 바로 복사, 캡처 후 작업 자동 실행, 마지막 영역 다시 캡처, 스크롤 캡처 지원. [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 * [Sitch](https://phalladar.github.io/Sitch/) - 테이퍼드 화살표, 블러, 모자이크를 지원하며 완전히 오프라인으로 동작하는 Skitch 스타일 스크린샷 주석 도구. [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
 * [SnapApp](https://snapapp.im/) - Windows 캡처 도구처럼 쓰는 무료 화면 캡처 도구로, 캡처한 이미지를 바로 편집기에서 화살표, 도형, 텍스트, 형광펜으로 표시할 수 있습니다(흐림, 가리기, OCR은 Pro). [![][APP]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![][NAT]
@@ -829,6 +831,7 @@ Awesome Mac
 * [Pixtamer](https://pixtamer.pages.dev) - 이미지를 일괄 변환·압축·크기 조정·이름 변경하여 웹용 JPEG, PNG, WebP, AVIF로 내보내는 도구. 반응형 너비와 프리셋을 지원하며 아무것도 업로드하지 않습니다. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
 * [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - 선택적 블러 해제, 일괄 내보내기, EXIF/GPS 자동 제거를 지원하는 오픈 소스 오프라인 얼굴·번호판 블러 앱. [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 * [Refbin](https://github.com/unreadcode/refbin) - 이미지, 동영상, 글꼴 등 참고 자료를 원래 위치에서 정리하고 OCR과 색상으로 검색하는 오픈 소스 라이브러리. [![][OSS]](https://github.com/unreadcode/refbin) ![][FREE] ![][NAT]
+* [Riffle](https://github.com/khlq29/riffle) - 사진 한 장을 열면 스와이프, 스크롤, 화살표 키로 폴더 전체를 넘겨 볼 수 있는 오픈 소스 전체 화면 사진 뷰어. [![][OSS]](https://github.com/khlq29/riffle) ![][FREE] ![][NAT]
 * [RightFont](http://rightfontapp.com/) - 글꼴 관리 및 동기화 앱.
 * [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - Swift와 Metal로 작성된 Apple 실리콘용 로컬 AI 이미지 생성 및 지시 기반 이미지 편집 오픈 소스 앱. [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 * [Swapjutsu](https://jutsustudio.com/swapjutsu/) - Seedance 2.5 또는 Wan 2.2 Animate로 영상 속 캐릭터를 교체하고 Apple 실리콘에서 전처리를 수행하는 오픈 소스 도구. [![][OSS]](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) ![][FREE]
@@ -967,6 +970,7 @@ Awesome Mac
 * [Usage4Claude](https://github.com/f-is-h/Usage4Claude) - Claude의 다양한 사용량 한도를 실시간으로 모니터링하는 도구. [![][OSS]](https://github.com/f-is-h/Usage4Claude) ![][FREE]
 * [Usagebar](https://bullfighterstudio.com/usagebar) - Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen, DeepSeek의 사용량 한도와 초기화 시간을 메뉴 바에 표시하는 도구. [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [UsageSwitch](https://github.com/deximple/usageswitch) - 리셋 전에 한도가 바닥날 수 있는 Claude나 Codex 계정을 알려 주고, 다음에 쓸 계정을 추천하는 메뉴 바 앱. [![][OSS]](https://github.com/deximple/usageswitch) ![][FREE] ![][NAT]
+* [Vahren](https://vahren.rall.digital/) - Apple Silicon Metal 로컬 AI, RAM 전용 임시 채팅, Touch ID 및 선택적 E2EE 동기화를 지원하는 로컬 우선 프라이빗 AI 채팅 및 XChaCha20-Poly1305 암호화 노트·PDF·음성 금고 앱. [![][OSS]](https://github.com/ericrall/vahren) ![][FREE]
 * [Verre](https://github.com/EveningStudy/verre) - 프롬프트 주입 없이 Claude Code, Codex 등 22개 코딩 에이전트 CLI를 한 창에서 실행하고, 원본 JSON 로그 확인, 하위 세션 나란히 보기, Tailscale 모바일 원격 승인을 지원하는 약 14 MB Rust 기반 오픈 소스 클라이언트. [![][OSS]](https://github.com/EveningStudy/verre) ![][FREE]
 * [Witsy](https://github.com/nbonamy/witsy) - 데스크톱 AI 어시스턴트 및 유니버설 MCP 클라이언트. [![][OSS]](https://github.com/nbonamy/witsy) ![][FREE]
 * [remio](https://www.remio.ai/?utm_source=github_list) - 개인 지식 기반으로 답변하는 로컬 우선 AI 채팅 클라이언트. [![][FREE]](https://www.remio.ai/?utm_source=github_list)
@@ -1018,6 +1022,7 @@ Awesome Mac
 * [Gitter](https://gitter.im) - 개발자와 GitHub 커뮤니티를 위한 채팅 플랫폼. ![][FREE]
 * [Lark](https://www.larksuite.com/en_us/) - 올인원 협업 스위트. ![][FREE]
 * [Mattermost](https://mattermost.com/) - 오픈 소스 팀 협업 플랫폼. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
+* [Meet Float](https://github.com/chdominguez/meet-float) - 통화 컨트롤을 갖춘 Safari용 Google Meet 오픈 소스 항상 위 플로팅 창. [![][OSS]](https://github.com/chdominguez/meet-float) ![][FREE]
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - 채팅과 통화를 지원하고 여러 서버의 계정을 함께 쓸 수 있는 Nextcloud Talk 클라이언트. [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]
 * [Signal](https://signal.org/download/) - 빠르고 단순하며 안전한 메시징 앱. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/) - 팀 커뮤니케이션 및 협업 도구. ![][FREE]
@@ -1288,6 +1293,7 @@ Awesome Mac
 * [OpenWick](https://openwick.netlify.app) - 6개 시장의 주식, 지수, 암호화폐, 외환을 위한 차트 앱. 92개 지표, 스크리너, 알림, 매매 일지를 제공하며 계정이 필요 없고 데이터는 Mac에만 저장됨. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 소매점과 레스토랑을 위한 오프라인 우선 오픈 소스 POS 및 청구 소프트웨어. [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 미국·홍콩·중국 주식, 암호화폐, 지수, ETF 및 포트폴리오 손익을 보여주는 네이티브 메뉴 막대 시세 도구. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
+* [Skyrocket](https://skyrocket-downloads.pages.dev/) - 주가, 장중 차트, 목표가 알림을 보여주는 Mac용 작은 창. [![][OSS]](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases) ![][FREE]
 * [SubManager](https://submanager.app/) - 갱신 알림을 제공하는 구독 관리 도구. [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)
 * [SubList](https://apps.apple.com/app/sublist-subscription-list/id6757860829?platform=mac) - 알림, 분석 및 iCloud 동기화를 통해 한 곳에서 구독, 갱신 및 지출을 추적.
 * [StockDock](https://github.com/simonsruggi/StockDock) - 메뉴 바에서 주식, ETF, 암호화폐 실시간 시세를 보여주는 도구. 포트폴리오 손익과 다중 통화를 지원하며, 개인정보 보호에 중점을 둔 계정 불필요. [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]
@@ -1595,6 +1601,7 @@ Awesome Mac
 * [Findly](https://findly.rocavence.com) - 단축키로 화면 가장자리에서 꺼내고 다른 앱으로 전환하면 자동으로 숨는 Finder 스타일 파일 서랍. [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]
 * [Lighter](https://github.com/416rehman/Lighter) - 136가지 파일 형식을 오프라인에서 압축·변환하는 Rust 기반 오픈 소스 네이티브 앱, Finder 빠른 동작, CLI 및 로컬 웹 UI. [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
 * [Lokii](https://lokii.huangy.top) - Everything과 같은 빠른 검색 경험을 제공하는 Rust 및 AppKit 기반의 초고속 macOS 네이티브 파일 검색 도구. [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
+* [MergeFolders](https://github.com/Davin-X/mergefolders) - 이름이 같은 파일을 덮어쓰지 않고 보존하며 폴더를 병합하는 오픈 소스 Finder 확장 프로그램 및 CLI. [![][OSS]](https://github.com/Davin-X/mergefolders) ![][FREE]
 * [Modal File Manager](https://github.com/raguay/ModalFileManager/) - Vim 스타일 단축키를 갖춘 듀얼 패널 파일 관리자. [![][OSS]](https://GitHub.com/raguay/ModalFileManager) ![][FREE]
 * [neatly](https://alpozaydin.github.io/neatly/) - 다운로드, 스크린샷, 사진의 내용을 보고 자동으로 이름을 붙이는 AI 파일 이름 변경 도구. Apple Intelligence로 기기에서 실행. [![][OSS]](https://github.com/alpozaydin/neatly) ![][FREE] ![][NAT]
 * [cmd+x](https://apps.apple.com/app/cmd-x/id6754665762?platform=mac) - Ctrl+Opt+Delete로 활동 모니터를 실행하고 Finder에서 Cmd+X로 파일을 잘라 이동.
@@ -1614,6 +1621,7 @@ Awesome Mac
 
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - 어떤 동영상이든 잠금 화면과 데스크톱용 네이티브 Aerial 배경화면으로 바꿔 시스템 설정의 전용 그룹에 추가합니다. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [Aman Check](https://github.com/MidZai/aman_check) - 중고 Mac의 날짜가 기록된 정직한 상태 보고서: 잠금, 배터리, SSD, 안내형 하드웨어 테스트. [![][OSS]](https://github.com/MidZai/aman_check) ![][FREE] ![][NAT]
+* [Corbase](https://corbase.app) - 내장 DuckDB를 기반으로 Apple Health 회복, 수면, 지구력 훈련 데이터를 로컬에서 분석하는 데스크톱 앱. [![][OSS]](https://github.com/apogex/corbase) ![][FREE]
 * [Crisp](https://didriksg.github.io/Crisp/) - 메뉴 막대에서 외부 디스플레이 관리: HiDPI 스케일링, DDC 밝기, 색상 및 프리셋. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [Earth Now](https://hensobo.github.io/earth-now/) - 실제 태양 위치, 도시 불빛, 위성 구름을 반영한 실시간 3D 지구를 데스크톱 배경화면으로 사용하세요. [![][OSS]](https://github.com/Hensobo/earth-now) ![][FREE]
 * [Freshen](https://freshen.gatheon.com) - 응용 프로그램 폴더의 모든 앱을 각 앱의 자체 업데이트 피드, Homebrew, GitHub, App Store에서 업데이트하고, 이전 버전을 3일간 보관해 되돌릴 수 있으며, 개발자 서명을 확인한 앱 목록도 제공합니다. [![][OSS]](https://github.com/depthsky2016/freshen) ![][FREE] ![][NAT]

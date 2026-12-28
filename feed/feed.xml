@@ -5,9 +5,126 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:52:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:36:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Vahren</title>
+      <link>https://vahren.rall.digital/</link>
+      <guid isPermaLink="false">1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc:Vahren</guid>
+      <pubDate>Sun, 27 Dec 2026 13:36:26 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: Vahren
+Description: Sovereign local-first Private AI Chat, RAM-only Ephemeral Chat, and XChaCha20-Poly1305 encrypted vault for notes, PDFs, and voice memos with bundled Apple Silicon Metal AI, Touch ID, and optional client-side E2EE sync.
+Website: https://vahren.rall.digital/
+Open Source: https://github.com/ericrall/vahren
+Commit: Add Vahren to AI Tools in four languages (#6205)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: Vahren<br/>Description: Sovereign local-first Private AI Chat, RAM-only Ephemeral Chat, and XChaCha20-Poly1305 encrypted vault for notes, PDFs, and voice memos with bundled Apple Silicon Metal AI, Touch ID, and optional client-side E2EE sync.<br/>Website: https://vahren.rall.digital/<br/>Open Source: https://github.com/ericrall/vahren<br/>Commit: Add Vahren to AI Tools in four languages (#6205)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc]]></content:encoded>
+    </item>
+    <item>
+      <title>Corbase</title>
+      <link>https://corbase.app</link>
+      <guid isPermaLink="false">26444bdb63e092534973ca65bca633d514dc4b03:Corbase</guid>
+      <pubDate>Sun, 27 Dec 2026 13:24:58 GMT</pubDate>
+      <category>Utilities / General Tools</category>
+      <description>Category: Utilities / General Tools
+App: Corbase
+Description: Local-first desktop app for Apple Health recovery, sleep, and endurance analytics powered by embedded DuckDB.
+Website: https://corbase.app
+Open Source: https://github.com/apogex/corbase
+Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03</description>
+      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Corbase<br/>Description: Local-first desktop app for Apple Health recovery, sleep, and endurance analytics powered by embedded DuckDB.<br/>Website: https://corbase.app<br/>Open Source: https://github.com/apogex/corbase<br/>Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03]]></content:encoded>
+    </item>
+    <item>
+      <title>Skyrocket</title>
+      <link>https://skyrocket-downloads.pages.dev/</link>
+      <guid isPermaLink="false">0f5edf5422d5a4938bdc86e4f5f9109726b491de:Skyrocket</guid>
+      <pubDate>Sat, 26 Dec 2026 21:11:31 GMT</pubDate>
+      <category>Finance</category>
+      <description>Category: Finance
+App: Skyrocket
+Description: Floating Mac window for stock prices, intraday charts, and target-price alerts.
+Website: https://skyrocket-downloads.pages.dev/
+Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases
+Commit: Add Skyrocket (#6201)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de</description>
+      <content:encoded><![CDATA[Category: Finance<br/>App: Skyrocket<br/>Description: Floating Mac window for stock prices, intraday charts, and target-price alerts.<br/>Website: https://skyrocket-downloads.pages.dev/<br/>Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases<br/>Commit: Add Skyrocket (#6201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de]]></content:encoded>
+    </item>
+    <item>
+      <title>Riffle</title>
+      <link>https://github.com/khlq29/riffle</link>
+      <guid isPermaLink="false">82a5926f834527dd79f266a7164e185d2f5e14fe:Riffle</guid>
+      <pubDate>Sat, 26 Dec 2026 21:05:35 GMT</pubDate>
+      <category>Design and Product / Other Tools</category>
+      <description>Category: Design and Product / Other Tools
+App: Riffle
+Description: Open-source full-screen photo viewer: open one photo, then swipe, scroll or use the arrow keys to go through the whole folder.
+Open Source: https://github.com/khlq29/riffle
+Commit: Add Riffle to Other Tools (#6200)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe</description>
+      <content:encoded><![CDATA[Category: Design and Product / Other Tools<br/>App: Riffle<br/>Description: Open-source full-screen photo viewer: open one photo, then swipe, scroll or use the arrow keys to go through the whole folder.<br/>Open Source: https://github.com/khlq29/riffle<br/>Commit: Add Riffle to Other Tools (#6200)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe]]></content:encoded>
+    </item>
+    <item>
+      <title>Shotty</title>
+      <link>https://sanyyxx.github.io/Shotty/</link>
+      <guid isPermaLink="false">c5b0c852b095dcff78094e39acc606e7ada8cca7:Shotty</guid>
+      <pubDate>Sat, 26 Dec 2026 21:04:46 GMT</pubDate>
+      <category>Design and Product / Screenshot Tools</category>
+      <description>Category: Design and Product / Screenshot Tools
+App: Shotty
+Description: Open-source clipboard-first screenshot tool with a floating drag-out history, scrolling capture, blur, OCR, and GIF or MP4 recording.
+Website: https://sanyyxx.github.io/Shotty/
+Open Source: https://github.com/sanyyxx/Shotty
+Commit: Add Shotty to Screenshot Tools (#6199)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7</description>
+      <content:encoded><![CDATA[Category: Design and Product / Screenshot Tools<br/>App: Shotty<br/>Description: Open-source clipboard-first screenshot tool with a floating drag-out history, scrolling capture, blur, OCR, and GIF or MP4 recording.<br/>Website: https://sanyyxx.github.io/Shotty/<br/>Open Source: https://github.com/sanyyxx/Shotty<br/>Commit: Add Shotty to Screenshot Tools (#6199)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7]]></content:encoded>
+    </item>
+    <item>
+      <title>SparkLine Studio</title>
+      <link>https://sparkline.studio/en/</link>
+      <guid isPermaLink="false">fff694f5fdfa7fb98d4b15f000a0a4812d9a5299:SparkLine Studio</guid>
+      <pubDate>Sat, 26 Dec 2026 14:11:23 GMT</pubDate>
+      <category>Design and Product / Design Tools</category>
+      <description>Category: Design and Product / Design Tools
+App: SparkLine Studio
+Description: Open-source 2D CAD for laser cutting and engraving.
+Website: https://sparkline.studio/en/
+Open Source: https://github.com/FerX/sparkline-studio
+Commit: Add SparkLine Studio to Design Tools (#6190)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299</description>
+      <content:encoded><![CDATA[Category: Design and Product / Design Tools<br/>App: SparkLine Studio<br/>Description: Open-source 2D CAD for laser cutting and engraving.<br/>Website: https://sparkline.studio/en/<br/>Open Source: https://github.com/FerX/sparkline-studio<br/>Commit: Add SparkLine Studio to Design Tools (#6190)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299]]></content:encoded>
+    </item>
+    <item>
+      <title>Meet Float</title>
+      <link>https://github.com/chdominguez/meet-float</link>
+      <guid isPermaLink="false">9c729106259dbaafecc4dfd94475c291f4204b10:Meet Float</guid>
+      <pubDate>Sat, 26 Dec 2026 12:17:04 GMT</pubDate>
+      <category>Communication / Collaboration and Team Tools</category>
+      <description>Category: Communication / Collaboration and Team Tools
+App: Meet Float
+Description: Open-source always-on-top floating window with call controls for Google Meet in Safari.
+Open Source: https://github.com/chdominguez/meet-float
+Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10</description>
+      <content:encoded><![CDATA[Category: Communication / Collaboration and Team Tools<br/>App: Meet Float<br/>Description: Open-source always-on-top floating window with call controls for Google Meet in Safari.<br/>Open Source: https://github.com/chdominguez/meet-float<br/>Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10]]></content:encoded>
+    </item>
+    <item>
+      <title>MergeFolders</title>
+      <link>https://github.com/Davin-X/mergefolders</link>
+      <guid isPermaLink="false">98b6092b9bb110443c9cb29e2a23280d7488ec22:MergeFolders</guid>
+      <pubDate>Sat, 26 Dec 2026 11:45:15 GMT</pubDate>
+      <category>Utilities / Finder Tools</category>
+      <description>Category: Utilities / Finder Tools
+App: MergeFolders
+Description: Open-source Finder extension and CLI that merges folders and keeps same-named files instead of overwriting them.
+Open Source: https://github.com/Davin-X/mergefolders
+Commit: Add MergeFolders to Finder Tools (#6187)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22</description>
+      <content:encoded><![CDATA[Category: Utilities / Finder Tools<br/>App: MergeFolders<br/>Description: Open-source Finder extension and CLI that merges folders and keeps same-named files instead of overwriting them.<br/>Open Source: https://github.com/Davin-X/mergefolders<br/>Commit: Add MergeFolders to Finder Tools (#6187)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22]]></content:encoded>
+    </item>
     <item>
       <title>OpenDive</title>
       <link>https://tony-sha.github.io/opendive/</link>
@@ -621,124 +738,6 @@ Open Source: https://github.com/Kelvanic/deckle
 Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928</description>
       <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Deckle<br/>Description: Menu bar app that adds a click-through paper texture to your Mac displays.<br/>Website: https://kelvanic.com/products/deckle/<br/>Open Source: https://github.com/Kelvanic/deckle<br/>Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Intercom</title>
-      <link>https://github.com/Bill-Fei/ai-intercom</link>
-      <guid isPermaLink="false">2d2b505e3154de3eb35b6ce6f9983666956f254a:AI Intercom</guid>
-      <pubDate>Mon, 21 Dec 2026 03:29:27 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: AI Intercom
-Description: Mandarin voice assistant with on-device speech recognition and a choice of OpenAI-compatible models.
-Open Source: https://github.com/Bill-Fei/ai-intercom
-Commit: Add AI Intercom to AI Tools (#6068)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: AI Intercom<br/>Description: Mandarin voice assistant with on-device speech recognition and a choice of OpenAI-compatible models.<br/>Open Source: https://github.com/Bill-Fei/ai-intercom<br/>Commit: Add AI Intercom to AI Tools (#6068)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a]]></content:encoded>
-    </item>
-    <item>
-      <title>SnipTick</title>
-      <link>https://sniptick.soaring-labs.com/</link>
-      <guid isPermaLink="false">473e962563ac24ee645676a5c5be062ffacf9b29:SnipTick</guid>
-      <pubDate>Mon, 21 Dec 2026 03:17:28 GMT</pubDate>
-      <category>Design and Product / Screenshot Tools</category>
-      <description>Category: Design and Product / Screenshot Tools
-App: SnipTick
-Description: Open-source screenshot tool with annotation, pinned captures, scrolling capture, and on-device OCR.
-Website: https://sniptick.soaring-labs.com/
-Open Source: https://github.com/SoaringLabs/SnipTick
-Commit: Add SnipTick screenshot tool (#6066)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/473e962563ac24ee645676a5c5be062ffacf9b29</description>
-      <content:encoded><![CDATA[Category: Design and Product / Screenshot Tools<br/>App: SnipTick<br/>Description: Open-source screenshot tool with annotation, pinned captures, scrolling capture, and on-device OCR.<br/>Website: https://sniptick.soaring-labs.com/<br/>Open Source: https://github.com/SoaringLabs/SnipTick<br/>Commit: Add SnipTick screenshot tool (#6066)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/473e962563ac24ee645676a5c5be062ffacf9b29]]></content:encoded>
-    </item>
-    <item>
-      <title>CleanOverride</title>
-      <link>https://guruhat.com/apps/cleanoverride/?ref=awesome</link>
-      <guid isPermaLink="false">4d44f72dc1b144036b81bc2a1c7b2a2213b55c55:CleanOverride</guid>
-      <pubDate>Mon, 21 Dec 2026 03:14:32 GMT</pubDate>
-      <category>Utilities / Menu Bar Tools</category>
-      <description>Category: Utilities / Menu Bar Tools
-App: CleanOverride
-Description: Hides the macOS 27.3 Protection Override pill and its fallback menu bar icon, with no root or SIP changes.
-Website: https://guruhat.com/apps/cleanoverride/?ref=awesome
-Open Source: https://github.com/getguruhat/CleanOverride
-Commit: Add CleanOverride to Menu Bar Tools (#6058)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55</description>
-      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: CleanOverride<br/>Description: Hides the macOS 27.3 Protection Override pill and its fallback menu bar icon, with no root or SIP changes.<br/>Website: https://guruhat.com/apps/cleanoverride/?ref=awesome<br/>Open Source: https://github.com/getguruhat/CleanOverride<br/>Commit: Add CleanOverride to Menu Bar Tools (#6058)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55]]></content:encoded>
-    </item>
-    <item>
-      <title>Fidget</title>
-      <link>https://omesser.github.io/fidget/</link>
-      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
-      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
-      <category>Utilities / General Tools</category>
-      <description>Category: Utilities / General Tools
-App: Fidget
-Description: A desktop pet you can poke, throw, or possess and drive like a platformer game on your desktop, and that talks with you in character through the AI agent you already use.
-Website: https://omesser.github.io/fidget/
-Open Source: https://github.com/omesser/fidget
-Commit: Add Fidget to General Tools (#6043)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
-      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Fidget<br/>Description: A desktop pet you can poke, throw, or possess and drive like a platformer game on your desktop, and that talks with you in character through the AI agent you already use.<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
-    </item>
-    <item>
-      <title>Stay Awake Timer</title>
-      <link>https://github.com/sailjkeee/stay-awake-timer</link>
-      <guid isPermaLink="false">32657159288af4f5af586fca400246bd7e47fe97:Stay Awake Timer</guid>
-      <pubDate>Mon, 21 Dec 2026 02:53:30 GMT</pubDate>
-      <category>Utilities / System Related Tools</category>
-      <description>Category: Utilities / System Related Tools
-App: Stay Awake Timer
-Description: Keep your Mac awake for a set time and see the countdown in the menu bar.
-Open Source: https://github.com/sailjkeee/stay-awake-timer
-Commit: Add Stay Awake Timer to System Related Tools (#6022)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97</description>
-      <content:encoded><![CDATA[Category: Utilities / System Related Tools<br/>App: Stay Awake Timer<br/>Description: Keep your Mac awake for a set time and see the countdown in the menu bar.<br/>Open Source: https://github.com/sailjkeee/stay-awake-timer<br/>Commit: Add Stay Awake Timer to System Related Tools (#6022)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97]]></content:encoded>
-    </item>
-    <item>
-      <title>LeanRows</title>
-      <link>https://abooodbah.github.io/leanrows/</link>
-      <guid isPermaLink="false">a52376d837a21ede6e0a84a51f580daea3d9e4b0:LeanRows</guid>
-      <pubDate>Sun, 20 Dec 2026 08:42:42 GMT</pubDate>
-      <category>Reading and Writing Tools / Others</category>
-      <description>Category: Reading and Writing Tools / Others
-App: LeanRows
-Description: Open-source viewer for CSV, TSV, JSONL and log files too large for Excel that keeps only the visible rows in memory (the macOS build is a preview).
-Website: https://abooodbah.github.io/leanrows/
-Open Source: https://github.com/abooodbah/leanrows
-Commit: Add LeanRows to Others (#6034)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0</description>
-      <content:encoded><![CDATA[Category: Reading and Writing Tools / Others<br/>App: LeanRows<br/>Description: Open-source viewer for CSV, TSV, JSONL and log files too large for Excel that keeps only the visible rows in memory (the macOS build is a preview).<br/>Website: https://abooodbah.github.io/leanrows/<br/>Open Source: https://github.com/abooodbah/leanrows<br/>Commit: Add LeanRows to Others (#6034)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0]]></content:encoded>
-    </item>
-    <item>
-      <title>UsageOS</title>
-      <link>https://usageos.app/</link>
-      <guid isPermaLink="false">15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b:UsageOS</guid>
-      <pubDate>Sun, 20 Dec 2026 08:00:38 GMT</pubDate>
-      <category>Utilities / Productivity</category>
-      <description>Category: Utilities / Productivity
-App: UsageOS
-Description: Open-source time tracker that shows where your time goes by app, website and project, with all data kept on your Mac.
-Website: https://usageos.app/
-Open Source: https://github.com/f-gozie/usage-os
-Commit: Add UsageOS to Productivity (#6042)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
-      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: UsageOS<br/>Description: Open-source time tracker that shows where your time goes by app, website and project, with all data kept on your Mac.<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
-    </item>
-    <item>
-      <title>PinShell</title>
-      <link>https://pinshell.looplooptech.com/</link>
-      <guid isPermaLink="false">bc326a6f35f31cd32324af0ca681b63ff8ca91be:PinShell</guid>
-      <pubDate>Sat, 19 Dec 2026 13:08:05 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: PinShell
-Description: Open-source always-on-top HTML window that lets AI agents show content, ask questions, and receive page events over MCP or CLI.
-Website: https://pinshell.looplooptech.com/
-Open Source: https://github.com/niyongsheng/PinShell
-Commit: Add PinShell to AI Tools (#6015)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: PinShell<br/>Description: Open-source always-on-top HTML window that lets AI agents show content, ask questions, and receive page events over MCP or CLI.<br/>Website: https://pinshell.looplooptech.com/<br/>Open Source: https://github.com/niyongsheng/PinShell<br/>Commit: Add PinShell to AI Tools (#6015)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be]]></content:encoded>
     </item>
   </channel>
 </rss>

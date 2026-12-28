@@ -5,9 +5,126 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:52:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:36:26 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Vahren</title>
+      <link>https://vahren.rall.digital/</link>
+      <guid isPermaLink="false">1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc:Vahren</guid>
+      <pubDate>Sun, 27 Dec 2026 13:36:26 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Vahren
+Description: ローカル優先の暗号化プライベート AI チャット、RAM 専用エフェメラルチャット、およびノート・PDF・音声メモ向けの XChaCha20-Poly1305 暗号化ボールト（Apple Silicon Metal ローカル AI・Touch ID・オプションの E2EE 同期対応）。
+Website: https://vahren.rall.digital/
+Open Source: https://github.com/ericrall/vahren
+Commit: Add Vahren to AI Tools in four languages (#6205)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Vahren<br/>Description: ローカル優先の暗号化プライベート AI チャット、RAM 専用エフェメラルチャット、およびノート・PDF・音声メモ向けの XChaCha20-Poly1305 暗号化ボールト（Apple Silicon Metal ローカル AI・Touch ID・オプションの E2EE 同期対応）。<br/>Website: https://vahren.rall.digital/<br/>Open Source: https://github.com/ericrall/vahren<br/>Commit: Add Vahren to AI Tools in four languages (#6205)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1b15b8beb68b3cd58b0b40d4c778daad8ef4d0cc]]></content:encoded>
+    </item>
+    <item>
+      <title>Corbase</title>
+      <link>https://corbase.app</link>
+      <guid isPermaLink="false">26444bdb63e092534973ca65bca633d514dc4b03:Corbase</guid>
+      <pubDate>Sun, 27 Dec 2026 13:24:58 GMT</pubDate>
+      <category>ユーティリティ / 一般ツール</category>
+      <description>Category: ユーティリティ / 一般ツール
+App: Corbase
+Description: 組み込み DuckDB を活用し、Apple Health の回復・睡眠・持久力トレーニングをローカルで分析するデスクトップアプリ。
+Website: https://corbase.app
+Open Source: https://github.com/apogex/corbase
+Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Corbase<br/>Description: 組み込み DuckDB を活用し、Apple Health の回復・睡眠・持久力トレーニングをローカルで分析するデスクトップアプリ。<br/>Website: https://corbase.app<br/>Open Source: https://github.com/apogex/corbase<br/>Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03]]></content:encoded>
+    </item>
+    <item>
+      <title>Skyrocket</title>
+      <link>https://skyrocket-downloads.pages.dev/</link>
+      <guid isPermaLink="false">0f5edf5422d5a4938bdc86e4f5f9109726b491de:Skyrocket</guid>
+      <pubDate>Sat, 26 Dec 2026 21:11:31 GMT</pubDate>
+      <category>ファイナンス</category>
+      <description>Category: ファイナンス
+App: Skyrocket
+Description: 株価、日中チャート、目標価格の通知を表示する Mac 用の小さなウィンドウ。
+Website: https://skyrocket-downloads.pages.dev/
+Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases
+Commit: Add Skyrocket (#6201)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de</description>
+      <content:encoded><![CDATA[Category: ファイナンス<br/>App: Skyrocket<br/>Description: 株価、日中チャート、目標価格の通知を表示する Mac 用の小さなウィンドウ。<br/>Website: https://skyrocket-downloads.pages.dev/<br/>Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases<br/>Commit: Add Skyrocket (#6201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de]]></content:encoded>
+    </item>
+    <item>
+      <title>Riffle</title>
+      <link>https://github.com/khlq29/riffle</link>
+      <guid isPermaLink="false">82a5926f834527dd79f266a7164e185d2f5e14fe:Riffle</guid>
+      <pubDate>Sat, 26 Dec 2026 21:05:35 GMT</pubDate>
+      <category>デザインとプロダクト / その他のツール</category>
+      <description>Category: デザインとプロダクト / その他のツール
+App: Riffle
+Description: 写真を1枚開くだけで、スワイプ・スクロール・矢印キーでフォルダ内の写真をすべて閲覧できる、オープンソースのフルスクリーン写真ビューアー。
+Open Source: https://github.com/khlq29/riffle
+Commit: Add Riffle to Other Tools (#6200)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / その他のツール<br/>App: Riffle<br/>Description: 写真を1枚開くだけで、スワイプ・スクロール・矢印キーでフォルダ内の写真をすべて閲覧できる、オープンソースのフルスクリーン写真ビューアー。<br/>Open Source: https://github.com/khlq29/riffle<br/>Commit: Add Riffle to Other Tools (#6200)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe]]></content:encoded>
+    </item>
+    <item>
+      <title>Shotty</title>
+      <link>https://sanyyxx.github.io/Shotty/</link>
+      <guid isPermaLink="false">c5b0c852b095dcff78094e39acc606e7ada8cca7:Shotty</guid>
+      <pubDate>Sat, 26 Dec 2026 21:04:46 GMT</pubDate>
+      <category>デザインとプロダクト / スクリーンショットツール</category>
+      <description>Category: デザインとプロダクト / スクリーンショットツール
+App: Shotty
+Description: 撮影した画像を直接クリップボードへ送り、ドラッグで取り出せるフローティング履歴、スクロールキャプチャ、ぼかし、OCR、GIF または MP4 録画に対応したオープンソースのスクリーンショットツール。
+Website: https://sanyyxx.github.io/Shotty/
+Open Source: https://github.com/sanyyxx/Shotty
+Commit: Add Shotty to Screenshot Tools (#6199)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: Shotty<br/>Description: 撮影した画像を直接クリップボードへ送り、ドラッグで取り出せるフローティング履歴、スクロールキャプチャ、ぼかし、OCR、GIF または MP4 録画に対応したオープンソースのスクリーンショットツール。<br/>Website: https://sanyyxx.github.io/Shotty/<br/>Open Source: https://github.com/sanyyxx/Shotty<br/>Commit: Add Shotty to Screenshot Tools (#6199)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7]]></content:encoded>
+    </item>
+    <item>
+      <title>SparkLine Studio</title>
+      <link>https://sparkline.studio/en/</link>
+      <guid isPermaLink="false">fff694f5fdfa7fb98d4b15f000a0a4812d9a5299:SparkLine Studio</guid>
+      <pubDate>Sat, 26 Dec 2026 14:11:23 GMT</pubDate>
+      <category>デザインとプロダクト / デザインツール</category>
+      <description>Category: デザインとプロダクト / デザインツール
+App: SparkLine Studio
+Description: レーザー切断と彫刻のためのオープンソースの 2D CAD ソフトウェア。
+Website: https://sparkline.studio/en/
+Open Source: https://github.com/FerX/sparkline-studio
+Commit: Add SparkLine Studio to Design Tools (#6190)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299</description>
+      <content:encoded><![CDATA[Category: デザインとプロダクト / デザインツール<br/>App: SparkLine Studio<br/>Description: レーザー切断と彫刻のためのオープンソースの 2D CAD ソフトウェア。<br/>Website: https://sparkline.studio/en/<br/>Open Source: https://github.com/FerX/sparkline-studio<br/>Commit: Add SparkLine Studio to Design Tools (#6190)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299]]></content:encoded>
+    </item>
+    <item>
+      <title>Meet Float</title>
+      <link>https://github.com/chdominguez/meet-float</link>
+      <guid isPermaLink="false">9c729106259dbaafecc4dfd94475c291f4204b10:Meet Float</guid>
+      <pubDate>Sat, 26 Dec 2026 12:17:04 GMT</pubDate>
+      <category>コミュニケーション / コラボレーションとチームツール</category>
+      <description>Category: コミュニケーション / コラボレーションとチームツール
+App: Meet Float
+Description: Safari の Google Meet 用に、通話操作ボタン付きで常に最前面に表示されるオープンソースのフローティングウィンドウ。
+Open Source: https://github.com/chdominguez/meet-float
+Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10</description>
+      <content:encoded><![CDATA[Category: コミュニケーション / コラボレーションとチームツール<br/>App: Meet Float<br/>Description: Safari の Google Meet 用に、通話操作ボタン付きで常に最前面に表示されるオープンソースのフローティングウィンドウ。<br/>Open Source: https://github.com/chdominguez/meet-float<br/>Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10]]></content:encoded>
+    </item>
+    <item>
+      <title>MergeFolders</title>
+      <link>https://github.com/Davin-X/mergefolders</link>
+      <guid isPermaLink="false">98b6092b9bb110443c9cb29e2a23280d7488ec22:MergeFolders</guid>
+      <pubDate>Sat, 26 Dec 2026 11:45:15 GMT</pubDate>
+      <category>ユーティリティ / Finderツール</category>
+      <description>Category: ユーティリティ / Finderツール
+App: MergeFolders
+Description: フォルダを結合し、同名ファイルを上書きせずに残す、オープンソースのFinder拡張機能とCLI。
+Open Source: https://github.com/Davin-X/mergefolders
+Commit: Add MergeFolders to Finder Tools (#6187)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / Finderツール<br/>App: MergeFolders<br/>Description: フォルダを結合し、同名ファイルを上書きせずに残す、オープンソースのFinder拡張機能とCLI。<br/>Open Source: https://github.com/Davin-X/mergefolders<br/>Commit: Add MergeFolders to Finder Tools (#6187)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22]]></content:encoded>
+    </item>
     <item>
       <title>OpenDive</title>
       <link>https://tony-sha.github.io/opendive/</link>
@@ -621,124 +738,6 @@ Open Source: https://github.com/Kelvanic/deckle
 Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928</description>
       <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Deckle<br/>Description: クリック操作を妨げずに Mac の画面に紙の質感を重ねるメニューバーアプリ。<br/>Website: https://kelvanic.com/products/deckle/<br/>Open Source: https://github.com/Kelvanic/deckle<br/>Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Intercom</title>
-      <link>https://github.com/Bill-Fei/ai-intercom</link>
-      <guid isPermaLink="false">2d2b505e3154de3eb35b6ce6f9983666956f254a:AI Intercom</guid>
-      <pubDate>Mon, 21 Dec 2026 03:29:27 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: AI Intercom
-Description: 中国語（普通話）をデバイス上で認識し、OpenAI 互換モデルを選べる音声アシスタント。
-Open Source: https://github.com/Bill-Fei/ai-intercom
-Commit: Add AI Intercom to AI Tools (#6068)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: AI Intercom<br/>Description: 中国語（普通話）をデバイス上で認識し、OpenAI 互換モデルを選べる音声アシスタント。<br/>Open Source: https://github.com/Bill-Fei/ai-intercom<br/>Commit: Add AI Intercom to AI Tools (#6068)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a]]></content:encoded>
-    </item>
-    <item>
-      <title>SnipTick</title>
-      <link>https://sniptick.soaring-labs.com/</link>
-      <guid isPermaLink="false">473e962563ac24ee645676a5c5be062ffacf9b29:SnipTick</guid>
-      <pubDate>Mon, 21 Dec 2026 03:17:28 GMT</pubDate>
-      <category>デザインとプロダクト / スクリーンショットツール</category>
-      <description>Category: デザインとプロダクト / スクリーンショットツール
-App: SnipTick
-Description: 注釈、画像のピン留め、スクロールキャプチャ、オンデバイス OCR に対応したオープンソースのスクリーンショットツール。
-Website: https://sniptick.soaring-labs.com/
-Open Source: https://github.com/SoaringLabs/SnipTick
-Commit: Add SnipTick screenshot tool (#6066)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/473e962563ac24ee645676a5c5be062ffacf9b29</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: SnipTick<br/>Description: 注釈、画像のピン留め、スクロールキャプチャ、オンデバイス OCR に対応したオープンソースのスクリーンショットツール。<br/>Website: https://sniptick.soaring-labs.com/<br/>Open Source: https://github.com/SoaringLabs/SnipTick<br/>Commit: Add SnipTick screenshot tool (#6066)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/473e962563ac24ee645676a5c5be062ffacf9b29]]></content:encoded>
-    </item>
-    <item>
-      <title>CleanOverride</title>
-      <link>https://guruhat.com/apps/cleanoverride/?ref=awesome</link>
-      <guid isPermaLink="false">4d44f72dc1b144036b81bc2a1c7b2a2213b55c55:CleanOverride</guid>
-      <pubDate>Mon, 21 Dec 2026 03:14:32 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: CleanOverride
-Description: macOS 27.3 の Protection Override のピルと、代替のメニューバーアイコンを非表示にする。root 権限や SIP の変更は不要。
-Website: https://guruhat.com/apps/cleanoverride/?ref=awesome
-Open Source: https://github.com/getguruhat/CleanOverride
-Commit: Add CleanOverride to Menu Bar Tools (#6058)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: CleanOverride<br/>Description: macOS 27.3 の Protection Override のピルと、代替のメニューバーアイコンを非表示にする。root 権限や SIP の変更は不要。<br/>Website: https://guruhat.com/apps/cleanoverride/?ref=awesome<br/>Open Source: https://github.com/getguruhat/CleanOverride<br/>Commit: Add CleanOverride to Menu Bar Tools (#6058)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4d44f72dc1b144036b81bc2a1c7b2a2213b55c55]]></content:encoded>
-    </item>
-    <item>
-      <title>Fidget</title>
-      <link>https://omesser.github.io/fidget/</link>
-      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
-      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
-      <category>ユーティリティ / 一般ツール</category>
-      <description>Category: ユーティリティ / 一般ツール
-App: Fidget
-Description: つついたり、投げたり、憑依してプラットフォーマーのようにデスクトップ上で操作できるデスクトップペット。普段使っているAIエージェントを通じて、キャラクターらしい口調で話すこともできる。
-Website: https://omesser.github.io/fidget/
-Open Source: https://github.com/omesser/fidget
-Commit: Add Fidget to General Tools (#6043)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Fidget<br/>Description: つついたり、投げたり、憑依してプラットフォーマーのようにデスクトップ上で操作できるデスクトップペット。普段使っているAIエージェントを通じて、キャラクターらしい口調で話すこともできる。<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
-    </item>
-    <item>
-      <title>Stay Awake Timer</title>
-      <link>https://github.com/sailjkeee/stay-awake-timer</link>
-      <guid isPermaLink="false">32657159288af4f5af586fca400246bd7e47fe97:Stay Awake Timer</guid>
-      <pubDate>Mon, 21 Dec 2026 02:53:30 GMT</pubDate>
-      <category>ユーティリティ / システム関連ツール</category>
-      <description>Category: ユーティリティ / システム関連ツール
-App: Stay Awake Timer
-Description: 指定した時間だけ Mac の自動スリープを防ぎ、メニューバーに残り時間を表示します。
-Open Source: https://github.com/sailjkeee/stay-awake-timer
-Commit: Add Stay Awake Timer to System Related Tools (#6022)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / システム関連ツール<br/>App: Stay Awake Timer<br/>Description: 指定した時間だけ Mac の自動スリープを防ぎ、メニューバーに残り時間を表示します。<br/>Open Source: https://github.com/sailjkeee/stay-awake-timer<br/>Commit: Add Stay Awake Timer to System Related Tools (#6022)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97]]></content:encoded>
-    </item>
-    <item>
-      <title>LeanRows</title>
-      <link>https://abooodbah.github.io/leanrows/</link>
-      <guid isPermaLink="false">a52376d837a21ede6e0a84a51f580daea3d9e4b0:LeanRows</guid>
-      <pubDate>Sun, 20 Dec 2026 08:42:42 GMT</pubDate>
-      <category>読み書きツール / その他</category>
-      <description>Category: 読み書きツール / その他
-App: LeanRows
-Description: Excelでは大きすぎるCSV、TSV、JSONL、ログファイルを開けるオープンソースのビューア。表示中の行だけをメモリに保持します（macOS版はプレビュー版）。
-Website: https://abooodbah.github.io/leanrows/
-Open Source: https://github.com/abooodbah/leanrows
-Commit: Add LeanRows to Others (#6034)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0</description>
-      <content:encoded><![CDATA[Category: 読み書きツール / その他<br/>App: LeanRows<br/>Description: Excelでは大きすぎるCSV、TSV、JSONL、ログファイルを開けるオープンソースのビューア。表示中の行だけをメモリに保持します（macOS版はプレビュー版）。<br/>Website: https://abooodbah.github.io/leanrows/<br/>Open Source: https://github.com/abooodbah/leanrows<br/>Commit: Add LeanRows to Others (#6034)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0]]></content:encoded>
-    </item>
-    <item>
-      <title>UsageOS</title>
-      <link>https://usageos.app/</link>
-      <guid isPermaLink="false">15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b:UsageOS</guid>
-      <pubDate>Sun, 20 Dec 2026 08:00:38 GMT</pubDate>
-      <category>ユーティリティ / 生産性ツール</category>
-      <description>Category: ユーティリティ / 生産性ツール
-App: UsageOS
-Description: アプリ・Web サイト・プロジェクトごとに時間の使い道を表示し、すべてのデータを Mac 内に保存するオープンソースの時間追跡ツール。
-Website: https://usageos.app/
-Open Source: https://github.com/f-gozie/usage-os
-Commit: Add UsageOS to Productivity (#6042)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: UsageOS<br/>Description: アプリ・Web サイト・プロジェクトごとに時間の使い道を表示し、すべてのデータを Mac 内に保存するオープンソースの時間追跡ツール。<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
-    </item>
-    <item>
-      <title>PinShell</title>
-      <link>https://pinshell.looplooptech.com/</link>
-      <guid isPermaLink="false">bc326a6f35f31cd32324af0ca681b63ff8ca91be:PinShell</guid>
-      <pubDate>Sat, 19 Dec 2026 13:08:05 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: PinShell
-Description: AI エージェントが MCP や CLI 経由でコンテンツを表示し、質問し、ページイベントを受け取れるオープンソースの常時最前面 HTML ウィンドウ。
-Website: https://pinshell.looplooptech.com/
-Open Source: https://github.com/niyongsheng/PinShell
-Commit: Add PinShell to AI Tools (#6015)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: PinShell<br/>Description: AI エージェントが MCP や CLI 経由でコンテンツを表示し、質問し、ページイベントを受け取れるオープンソースの常時最前面 HTML ウィンドウ。<br/>Website: https://pinshell.looplooptech.com/<br/>Open Source: https://github.com/niyongsheng/PinShell<br/>Commit: Add PinShell to AI Tools (#6015)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bc326a6f35f31cd32324af0ca681b63ff8ca91be]]></content:encoded>
     </item>
   </channel>
 </rss>
