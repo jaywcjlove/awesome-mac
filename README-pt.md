@@ -1137,6 +1137,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Adapter](https://macroplant.com/adapter) - Software gratuito para conversão de áudio, vídeo e imagens. ![][FREE]
 * [Aegisub](https://github.com/Aegisub/Aegisub) - Editor de legendas de código aberto com ferramentas de sincronização e estilo. [![][OSS]](https://github.com/Aegisub/Aegisub/) ![][FREE]
+* [Alocut](https://alocut.com/) - Editor de vídeo sem janela de edição que faz um vídeo gravado em casa com o celular parecer filmado em estúdio, bastando pedir ao Claude, ChatGPT ou Codex. ![][FREE]
 * [Ardour](https://ardour.org/) - Software de áudio multiplataforma para gravação e edição multipista. [![][OSS]](https://github.com/Ardour/ardour)
 * [Audacity](https://www.audacityteam.org/) - Software de áudio gratuito, de código aberto e multiplataforma para gravação e edição multipista. [![][OSS] ![][FREE]](https://github.com/audacity/audacity)
 * [Audio Hijack](https://www.rogueamoeba.com/audiohijack/) - Grave o áudio de qualquer aplicativo, incluindo chamadas VoIP do Skype, transmissões da web no Safari e muito mais.

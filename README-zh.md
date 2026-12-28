@@ -998,6 +998,7 @@ Awesome Mac
 
 * [Adapter](https://macroplant.com/adapter) - 视频，音频和图像转换工具。![][FREE]
 * [Aegisub](https://github.com/Aegisub/Aegisub) - 支持时间轴和样式编辑的开源字幕编辑器。 [![][OSS]](https://github.com/Aegisub/Aegisub/) ![][FREE]
+* [Alocut](https://alocut.com/) - 没有编辑窗口的视频剪辑工具，只需向 Claude、ChatGPT 或 Codex 提出要求，就能让在家用手机拍摄的视频看起来像在演播室拍的。 ![][FREE]
 * [Amical](https://amical.ai) - 开源 AI 语音输入与笔记应用，可在任何应用中输入文字，并按当前应用调整格式，支持本地 Whisper 或 Parakeet 模型。 [![][OSS]](https://github.com/amicalhq/amical)
 * [AMR](https://amraudio.app) - 面向 Apple Music 的菜单栏无损音频服务端，支持自动切换 DAC 采样率（最高 192 kHz）、64 位 DSD256/PCM DSP、房间 Auto-PEQ 校准，以及手机与平板远程控制。 [![][OSS]](https://github.com/1orgar/amr) ![][FREE]
 * [ani](https://github.com/open-ani/ani) 一站式在线弹幕追番平台：全自动 BT + 在线多数据源聚合，离线缓存，Bangumi 收藏同步，弹幕云过滤 [![][OSS]](https://github.com/open-ani/ani) ![][FREE]
