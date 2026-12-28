@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:12:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:13:03 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Detour</title>
+      <link>https://detourssh.com/</link>
+      <guid isPermaLink="false">7971fd5e65a6e4d098ccc23e37ad86d4348e5c12:Detour</guid>
+      <pubDate>Mon, 28 Dec 2026 08:13:03 GMT</pubDate>
+      <category>Terminal Apps</category>
+      <description>Category: Terminal Apps
+App: Detour
+Description: SSH and SFTP client with encrypted sync over Git or shared folders and per-host access permissions.
+Website: https://detourssh.com/
+Open Source: https://github.com/INotSleep/Detour
+Commit: Add Detour to Terminal Apps (#6217)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7971fd5e65a6e4d098ccc23e37ad86d4348e5c12</description>
+      <content:encoded><![CDATA[Category: Terminal Apps<br/>App: Detour<br/>Description: SSH and SFTP client with encrypted sync over Git or shared folders and per-host access permissions.<br/>Website: https://detourssh.com/<br/>Open Source: https://github.com/INotSleep/Detour<br/>Commit: Add Detour to Terminal Apps (#6217)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7971fd5e65a6e4d098ccc23e37ad86d4348e5c12]]></content:encoded>
+    </item>
     <item>
       <title>Isola</title>
       <link>https://github.com/petanikajj/Isola</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/Dazfasta/hypermouse
 Commit: Add Hypermouse to Productivity (#6087)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/10e0da4e5af3c176796b378041913237b44b3eb0</description>
       <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Hypermouse<br/>Description: Remap every button on any mouse per app, with macros, turbo, tap/hold and a live view of which button you press.<br/>Open Source: https://github.com/Dazfasta/hypermouse<br/>Commit: Add Hypermouse to Productivity (#6087)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/10e0da4e5af3c176796b378041913237b44b3eb0]]></content:encoded>
-    </item>
-    <item>
-      <title>OSMates</title>
-      <link>https://osmates.com/</link>
-      <guid isPermaLink="false">c2cb8d5ce70bac2fe9416519488c80d540a64e3e:OSMates</guid>
-      <pubDate>Mon, 21 Dec 2026 07:14:28 GMT</pubDate>
-      <category>Developer Tools / Virtualization</category>
-      <description>Category: Developer Tools / Virtualization
-App: OSMates
-Description: Virtual machine manager for Windows 11, Linux and macOS guests on Apple silicon, with a command line and an MCP server for AI agents.
-Website: https://osmates.com/
-Open Source: https://github.com/osmates/osmates
-Commit: Add OSMates to Virtualization (#6086)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2cb8d5ce70bac2fe9416519488c80d540a64e3e</description>
-      <content:encoded><![CDATA[Category: Developer Tools / Virtualization<br/>App: OSMates<br/>Description: Virtual machine manager for Windows 11, Linux and macOS guests on Apple silicon, with a command line and an MCP server for AI agents.<br/>Website: https://osmates.com/<br/>Open Source: https://github.com/osmates/osmates<br/>Commit: Add OSMates to Virtualization (#6086)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2cb8d5ce70bac2fe9416519488c80d540a64e3e]]></content:encoded>
     </item>
   </channel>
 </rss>
