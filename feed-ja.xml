@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:56:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:58:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TypePilot</title>
+      <link>https://github.com/Adonis0123/typepilot</link>
+      <guid isPermaLink="false">84ecc549c4105d9690ba64848cd89de7bd52f050:TypePilot</guid>
+      <pubDate>Mon, 28 Dec 2026 12:58:46 GMT</pubDate>
+      <category>入力方法</category>
+      <description>Category: 入力方法
+App: TypePilot
+Description: Rust製の軽量なアプリ別入力ソース自動切り替えツール（macOS・Windows対応）。ブラウザ拡張なしでChromeのアドレスバーとWebページを別設定可能。
+Open Source: https://github.com/Adonis0123/typepilot
+Commit: Add TypePilot to Input Methods (#6243)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/84ecc549c4105d9690ba64848cd89de7bd52f050</description>
+      <content:encoded><![CDATA[Category: 入力方法<br/>App: TypePilot<br/>Description: Rust製の軽量なアプリ別入力ソース自動切り替えツール（macOS・Windows対応）。ブラウザ拡張なしでChromeのアドレスバーとWebページを別設定可能。<br/>Open Source: https://github.com/Adonis0123/typepilot<br/>Commit: Add TypePilot to Input Methods (#6243)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/84ecc549c4105d9690ba64848cd89de7bd52f050]]></content:encoded>
+    </item>
     <item>
       <title>Superagent</title>
       <link>https://superagent.computer/</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/geragarazagh/retyper
 Commit: Add Retyper to Input Methods (#4494)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a70041bc1230b71e00636a0a41a7945e001c7d6b</description>
       <content:encoded><![CDATA[Category: 入力方法<br/>App: Retyper<br/>Description: ghbdtn を привет に直すキーボードレイアウト修正ツール。英語、ロシア語、ウクライナ語に対応。<br/>Website: https://geragaraza.com/apps/retyper/<br/>Open Source: https://github.com/geragarazagh/retyper<br/>Commit: Add Retyper to Input Methods (#4494)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a70041bc1230b71e00636a0a41a7945e001c7d6b]]></content:encoded>
-    </item>
-    <item>
-      <title>Shookshok</title>
-      <link>https://shookshok.link/en/</link>
-      <guid isPermaLink="false">91bdb5acfbf32d46f62aae2f95182d39fe1ee61e:Shookshok</guid>
-      <pubDate>Mon, 21 Dec 2026 18:29:04 GMT</pubDate>
-      <category>デザインとプロダクト / スクリーンショットツール</category>
-      <description>Category: デザインとプロダクト / スクリーンショットツール
-App: Shookshok
-Description: 範囲キャプチャと注釈、スクリーンショットのピン留め、画面への書き込み、ライブ拡大、クリップボード履歴をそれぞれ1つのショートカットで使える無料の画面ツール。
-Website: https://shookshok.link/en/
-Open Source: https://github.com/djqanrudgns12/screen-ink
-Commit: Add Shookshok to Screenshot Tools (#5838)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/91bdb5acfbf32d46f62aae2f95182d39fe1ee61e</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: Shookshok<br/>Description: 範囲キャプチャと注釈、スクリーンショットのピン留め、画面への書き込み、ライブ拡大、クリップボード履歴をそれぞれ1つのショートカットで使える無料の画面ツール。<br/>Website: https://shookshok.link/en/<br/>Open Source: https://github.com/djqanrudgns12/screen-ink<br/>Commit: Add Shookshok to Screenshot Tools (#5838)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/91bdb5acfbf32d46f62aae2f95182d39fe1ee61e]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:56:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:58:46 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TypePilot</title>
+      <link>https://github.com/Adonis0123/typepilot</link>
+      <guid isPermaLink="false">84ecc549c4105d9690ba64848cd89de7bd52f050:TypePilot</guid>
+      <pubDate>Mon, 28 Dec 2026 12:58:46 GMT</pubDate>
+      <category>Métodos de Entrada</category>
+      <description>Category: Métodos de Entrada
+App: TypePilot
+Description: Alternador leve de método de entrada por aplicativo em Rust para macOS e Windows, com regras separadas para barra de endereço e páginas do Chrome sem extensão.
+Open Source: https://github.com/Adonis0123/typepilot
+Commit: Add TypePilot to Input Methods (#6243)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/84ecc549c4105d9690ba64848cd89de7bd52f050</description>
+      <content:encoded><![CDATA[Category: Métodos de Entrada<br/>App: TypePilot<br/>Description: Alternador leve de método de entrada por aplicativo em Rust para macOS e Windows, com regras separadas para barra de endereço e páginas do Chrome sem extensão.<br/>Open Source: https://github.com/Adonis0123/typepilot<br/>Commit: Add TypePilot to Input Methods (#6243)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/84ecc549c4105d9690ba64848cd89de7bd52f050]]></content:encoded>
+    </item>
     <item>
       <title>Superagent</title>
       <link>https://superagent.computer/</link>
@@ -719,20 +733,6 @@ Open Source: https://github.com/tairabun/supermessage
 Commit: Add Supermessage to Communication (#5961)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d577bc69df7760d8cc8c3405c851217759d1a10</description>
       <content:encoded><![CDATA[Category: Comunicação / Colaboração e Ferramentas de Equipe<br/>App: Supermessage<br/>Description: Cliente do Apple Mensagens focado no teclado, com busca local rápida e assistente de IA opcional com o seu próprio modelo.<br/>Open Source: https://github.com/tairabun/supermessage<br/>Commit: Add Supermessage to Communication (#5961)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d577bc69df7760d8cc8c3405c851217759d1a10]]></content:encoded>
-    </item>
-    <item>
-      <title>Lighter</title>
-      <link>https://github.com/416rehman/Lighter</link>
-      <guid isPermaLink="false">3310266ef736d35314caa122e28b6a5a5caf078b:Lighter</guid>
-      <pubDate>Thu, 17 Dec 2026 04:02:36 GMT</pubDate>
-      <category>Utilitários / Ferramentas do Finder</category>
-      <description>Category: Utilitários / Ferramentas do Finder
-App: Lighter
-Description: Aplicativo nativo em Rust de código aberto com ação no Finder, CLI e interface web local para comprimir e converter 136 formatos offline.
-Open Source: https://github.com/416rehman/Lighter
-Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas do Finder<br/>App: Lighter<br/>Description: Aplicativo nativo em Rust de código aberto com ação no Finder, CLI e interface web local para comprimir e converter 136 formatos offline.<br/>Open Source: https://github.com/416rehman/Lighter<br/>Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b]]></content:encoded>
     </item>
   </channel>
 </rss>
