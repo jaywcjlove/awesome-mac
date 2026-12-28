@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:02:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:06:49 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>NexQ</title>
+      <link>https://getnexq.com/</link>
+      <guid isPermaLink="false">fec58f8618c97cfcf4f6f4e010bedd7109838f30:NexQ</guid>
+      <pubDate>Mon, 28 Dec 2026 13:06:49 GMT</pubDate>
+      <category>音频和视频 / 音频录制与编辑</category>
+      <description>Category: 音频和视频 / 音频录制与编辑
+App: NexQ
+Description: 开源会议助手，实时转写通话双方的声音，无需机器人加入，可使用本地模型或你自己的 AI 服务商。
+Website: https://getnexq.com/
+Open Source: https://github.com/naxhq/NexQ
+Commit: Add NexQ to Audio Record and Process (#6252)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fec58f8618c97cfcf4f6f4e010bedd7109838f30</description>
+      <content:encoded><![CDATA[Category: 音频和视频 / 音频录制与编辑<br/>App: NexQ<br/>Description: 开源会议助手，实时转写通话双方的声音，无需机器人加入，可使用本地模型或你自己的 AI 服务商。<br/>Website: https://getnexq.com/<br/>Open Source: https://github.com/naxhq/NexQ<br/>Commit: Add NexQ to Audio Record and Process (#6252)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fec58f8618c97cfcf4f6f4e010bedd7109838f30]]></content:encoded>
+    </item>
     <item>
       <title>Link Director</title>
       <link>https://itsmrakhil.github.io/link-director/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/jeremiah123-luma/live-wallpaper
 Commit: Add Live Wallpaper to General Tools (#6117)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Live Wallpaper<br/>Description: 菜单栏应用，在桌面图标后方播放 Lukyan Art 创作的 4K 像素风动态场景，并按设定间隔自动切换。<br/>Open Source: https://github.com/jeremiah123-luma/live-wallpaper<br/>Commit: Add Live Wallpaper to General Tools (#6117)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28]]></content:encoded>
-    </item>
-    <item>
-      <title>Bob the Notchling</title>
-      <link>https://notchling.souravdey.space</link>
-      <guid isPermaLink="false">4aafcaad8aa10b667d7e247a3279e39bd0797c69:Bob the Notchling</guid>
-      <pubDate>Tue, 22 Dec 2026 04:02:41 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Bob the Notchling
-Description: 驻留在 MacBook 刘海中的开源 AI 伙伴，可查看 Claude Code 会话状态、经你允许后在各个应用中执行任务，并把你的口述输入到光标处，支持 Claude、Gemini 或本地模型。
-Website: https://notchling.souravdey.space
-Open Source: https://github.com/Souravdey777/notchling
-Commit: Add Bob the Notchling to AI Tools (EN/ZH/JA/KO/PT) (#6116)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4aafcaad8aa10b667d7e247a3279e39bd0797c69</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Bob the Notchling<br/>Description: 驻留在 MacBook 刘海中的开源 AI 伙伴，可查看 Claude Code 会话状态、经你允许后在各个应用中执行任务，并把你的口述输入到光标处，支持 Claude、Gemini 或本地模型。<br/>Website: https://notchling.souravdey.space<br/>Open Source: https://github.com/Souravdey777/notchling<br/>Commit: Add Bob the Notchling to AI Tools (EN/ZH/JA/KO/PT) (#6116)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4aafcaad8aa10b667d7e247a3279e39bd0797c69]]></content:encoded>
     </item>
   </channel>
 </rss>
