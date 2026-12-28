@@ -2243,6 +2243,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Enpass](https://www.enpass.io/) - Cross-platform password management tool with cloud integration. [![][APP]](https://apps.apple.com/us/app/enpass-password-manager/id455566716?platform=mac)
 * [Keyzer](https://apps.apple.com/app/Keyzer/6500434773?platform=mac) - Simple password manager that supports saving portable password files.
 * [Keeweb](https://keeweb.info/) - Free, cross-platform password manager compatible with KeePass. [![][OSS]](https://github.com/keeweb/keeweb) ![][FREE]
+* [KyVault](https://ky.webkubor.online/) - Local-first encrypted password vault, clipboard history, and safe secret-alias injection CLI for developers and AI agents. [![][OSS]](https://github.com/webkubor/kyvault) ![][FREE]
 * [KeepassXC](https://keepassxc.org/) - Free, open source, cross-platform password manager. [![][OSS]](https://github.com/keepassxreboot/keepassxc) ![][FREE]
 * [MacPass](https://macpass.github.io/) - Open-source KeePass Mac OS client. [![][OSS] ![][FREE]](https://github.com/mstarke/MacPass)
 * [Mactokio](https://github.com/dalirnet/mactokio) - Native TOTP/HOTP authenticator that imports accounts by webcam QR scan and keeps secrets AES-256 encrypted on device. [![][OSS]](https://github.com/dalirnet/mactokio) ![][FREE] ![][NAT]
