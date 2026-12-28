@@ -463,9 +463,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [github.com/fainir/mac-keepawake](https://github.com/fainir/mac-keepawake)
 * **MacClean** - Freemium Mac disk cleaner for WeChat caches, Xcode DerivedData, and storage clutter with review-before-clean.
   * Website: [thulem.com](https://thulem.com/)
-* **MacOSCleaner** - Free native cleaner and app uninstaller for Apple Silicon that shows everything before deleting. Source available (GPLv3 + Commons Clause).
+* **MacOSCleaner** - Native cleaner, app uninstaller, and Privacy Inspector for Apple Silicon that shows everything before deleting. Free for personal non-commercial use; source-available (GPLv3 + Commons Clause).
   * Website: [alextkdev.github.io/MacOSCleaner](https://alextkdev.github.io/MacOSCleaner/)
-  * Releases: [Releases](https://github.com/AlexTkDev/MacOSCleaner/releases)
+  * Releases: [Releases](https://github.com/AlexTkDev/MacOSCleaner/releases/latest)
 * **MagicInput** - Share one keyboard and mouse between a Mac and a Windows PC, or two Macs, by moving the pointer past the screen edge, with clipboard sync and file transfer. Free for personal use.
   * Website: [bullfighterstudio.com/magicinput](https://bullfighterstudio.com/magicinput)
   * Releases: [Releases](https://github.com/betoxf/Magicinput/releases)
