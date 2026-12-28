@@ -1496,6 +1496,7 @@ Awesome Mac
 * [Dranslate](https://itchworks.net/en/dranslate) - 菜单栏翻译工具，在所选文字旁边的小窗口中显示译文，使用 Apple 翻译，也可选用 Gemini。 [![][OSS]](https://github.com/taeStyle/Dranslate) ![][FREE] ![][NAT]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - 使用设备端 Apple Intelligence 就地翻译或改写所选文本，可选正式或非正式语气。 [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - 简洁的词典与翻译工具，用于查词和翻译文本。 [![][OSS]](https://github.com/tisfeng/Easydict)
+* [Emebal](https://github.com/ArnaudDerosin/emebal) - 菜单栏翻译工具，连按两次 ⌘C 即可显示 Claude 的自然译文（通过你自己的 Claude Code）、Apple 设备端翻译，或将两者并排显示；幻灯片、图片等无法复制的文字，也能框选屏幕任意区域来翻译。 [![][OSS]](https://github.com/ArnaudDerosin/emebal) ![][FREE] ![][NAT]
 * [eudic](https://www.eudic.net/v4/en/app/download) - 欧路词典,权威的英语词典软件 英语学习者必备的工具
 * [Grammarly](https://app.grammarly.com/) - 修正英语语法及用语
 * [iText](https://toolinbox.net/iText/) - 截图识别文字、翻译  [![][APP]](https://apps.apple.com/cn/app/itext-ocr-translator/id1314980676?platform=mac)
