@@ -573,7 +573,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - Free and open-source app for hosts management & switching. [![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
 * [Switzy](https://github.com/yefga/Switzy) - Open-source tool for switching Git identities and managing SSH keys. [![][OSS]](https://github.com/yefga/Switzy) ![][FREE]
 * [SYM](https://github.com/zqqf16/SYM) - GUI Application to symbolicate iOS crash log. [![][OSS] ![][FREE]](https://github.com/zqqf16/SYM)
-* [TapCap](https://tapcap.dev) - Shows every touch in a UI automation with Metal shader effects that glow, throw sparks, and bend the screen like water, and turns it into an App Store preview or demo video. [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
+* [TapCap](https://tapcap.dev) - Shows every touch in a UI automation with customizable Metal shader effects, and records it as an App Store preview or demo video. [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
 * [tapflow](https://tapflow.dev) - Self-hosted tool for testing iOS simulators and Android emulators from the browser, on Macs your team already owns. [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - Tool for converting XCTest test suites to Swift Testing.
 * [TeXstudio](https://www.texstudio.org) - Integrated writing environment for creating LaTeX documents. [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]

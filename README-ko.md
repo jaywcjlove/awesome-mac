@@ -536,7 +536,7 @@ Awesome Mac
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - 호스트 관리 및 전환 앱. [![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
 * [Switzy](https://github.com/yefga/Switzy) - Git 신원 전환과 SSH 키 관리를 위한 오픈 소스 도구입니다. [![][OSS]](https://github.com/yefga/Switzy) ![][FREE]
 * [SYM](https://github.com/zqqf16/SYM) - iOS 크래시 로그 심볼화 앱. [![][OSS] ![][FREE]](https://github.com/zqqf16/SYM)
-* [TapCap](https://tapcap.dev) - UI 자동화의 모든 터치를 빛나고, 불꽃이 튀고, 화면을 물처럼 휘게 하는 Metal 셰이더 효과로 보여 주고, App Store 미리보기나 데모 영상으로 만들어 주는 도구. [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
+* [TapCap](https://tapcap.dev) - UI 자동화의 모든 터치를 맞춤 설정할 수 있는 Metal 셰이더 효과로 보여 주고, App Store 미리보기나 데모 영상으로 녹화하는 도구. [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
 * [tapflow](https://tapflow.dev) - 팀이 이미 가진 Mac에서 iOS 시뮬레이터와 Android 에뮬레이터를 브라우저로 테스트하는 셀프 호스팅 도구. [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - XCTest 테스트를 Swift Testing으로 변환하는 도구.
 * [Tokenfield](https://github.com/Lysandrazyq/tokenfield) - Claude Code, Codex, Gemini CLI, Cursor, Antigravity의 실시간 진행 상태와 5시간/7일 할당량을 로컬에서 모니터링하고 GitHub 프로필용 SVG 사용량 카드를 생성하는 오픈 소스 네이티브 메뉴 막대 앱. [![][OSS]](https://github.com/Lysandrazyq/tokenfield) ![][FREE] ![][NAT]
