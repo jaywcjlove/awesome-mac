@@ -1718,6 +1718,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Maccy](https://maccy.app/) - Lightweight clipboard manager for macOS. [![][OSS]](https://github.com/p0deje/Maccy) ![][FREE]
 * [Nimclip](https://hukdoesn.github.io/Nimclip/) - Local-first clipboard history manager with search, tags, and image support. [![][OSS]](https://github.com/hukdoesn/Nimclip) ![][FREE] ![][NAT]
 * [OneClip](https://github.com/Wcowin/OneClip) - A simple and professional macOS clipboard manager. [![][OSS]](https://github.com/Wcowin/OneClip) ![][FREE]
+* [Ten](https://tenclipboard.app/) - Clipboard manager that keeps the last ten copies and shows each copy in the MacBook notch. ![][FREE]
 * [uPaste](https://okaapps.com/product/1503649026) - Clipboard history and snippets manager for organizing reusable copied content. [![][APP]](https://apps.apple.com/app/id1503649026?pt=119209922&ct=github)
 * [Yippy](https://github.com/mattDavo/Yippy) - Clipboard manager with user-friendly UI. [![][OSS]](https://github.com/mattDavo/Yippy) ![][FREE]
 * [ClipFlow](https://github.com/praneeth552/clipflow) - Free clipboard history manager with terminal-style navigation. [![][OSS]](https://github.com/praneeth552/clipflow) ![][FREE]
