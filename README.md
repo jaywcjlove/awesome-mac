@@ -241,7 +241,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Zed](https://zed.dev/) - A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. [![][OSS]](https://github.com/zed-industries/zed) ![][FREE]
 
 ### Office
-
+* 
+[EverySlide](https://everyslide.co.uk) - Open-source PowerPoint accessibility checker that applies supported fixes and saves an improved copy. [![][OSS]](https://github.com/Chris210/OpenUXTools) ![][FREE] ![][NAT]
 * [Kantor](https://kantor.paparanai.id) - Native office suite (Sheets, Docs, Slides) that opens and saves Excel, Word and PowerPoint files. [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - Build stunning presentations. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LibreOffice](https://www.libreoffice.org) - Free, open-source office software used and tested daily by a large community. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
