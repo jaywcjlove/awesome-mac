@@ -348,6 +348,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [novelWriter](https://github.com/vkbo/novelWriter) - Editor de texto simples de código aberto para escrever romances, com sintaxe mínima semelhante ao Markdown. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - O processador de texto por excelência para escritores.
 * [THORN](https://thorn.so) - Tudo o que você precisa para escrever e criar sites.
+* [Type Left](https://bloodkilory.github.io/type-left/en/) - Aplicativo de escrita de romances em estilo máquina de escrever de código aberto para macOS, sem cursor, com papel enrolado, luminária móvel, 13 materiais, pingentes e armazenamento em texto simples. [![][OSS]](https://github.com/bloodkilory/type-left) ![][FREE]
 
 ### Ebooks
 
