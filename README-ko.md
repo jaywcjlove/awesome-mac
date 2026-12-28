@@ -689,6 +689,7 @@ Awesome Mac
 * [OxideTerm](https://oxideterm.app) - 더 적은 메모리로 더 많은 세션을 관리할 수 있는 Rust + GPUI 기반 올인원 고성능 네이티브 SSH 클라이언트 겸 터미널. [![][OSS]](https://github.com/AnalyseDeCircuit/oxideterm) ![][FREE] ![][NAT]
 * [PzzaCode](https://code.pzza.works) - 셸과 코딩 에이전트 CLI를 tmux 기반 타일에서 실행하고 git worktree 작업, diff 리뷰, SSH 원격 기기를 지원하는 오픈소스 그리드 터미널 관리자. [![][OSS]](https://github.com/pzzaworks/pzza-code) ![][FREE]
 * [Qeepl](https://github.com/halinskiy/qeepl) - 터미널과 코딩 에이전트(Claude Code, Codex)를 무한 캔버스에 배치하는 앱. 노트가 에이전트의 작업 보드가 되고, 터미널은 재시작 후에도 이어집니다. [![][OSS]](https://github.com/halinskiy/qeepl) ![][NAT]
+* [ServerPulse](https://3ar-soft.com/server-pulse/) - 멀티 페인 분할, 듀얼 페인 SFTP/FTP/FTPS, 에이전트리스 서버 모니터링, Docker 관리, 내장 RDP/VNC를 갖춘 Rust + GPUI 네이티브 SSH·Telnet 클라이언트. ![][NAT]
 * [ShellLeap](https://shellleap.com) - 그룹별 호스트 저장, 탭, 분할 창, 2창 파일 브라우저, 점프 호스트, 포트 포워딩, 암호화된 로컬 보관소를 갖춘 오픈소스 SSH·SFTP 클라이언트. [![][OSS]](https://github.com/shareefsakk2/shellleap) ![][FREE]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - 터미널, 세션 관리자, 현재 디렉터리를 따라가는 SFTP 브라우저를 갖춘 크로스 플랫폼 SSH 클라이언트. [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - 탭, 분할 창, SFTP/SCP 파일 관리자를 갖추고 PuTTY 세션을 클릭 한 번으로 가져오는 PuTTY 호환 SSH·Telnet·시리얼 터미널. [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
