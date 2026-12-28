@@ -269,6 +269,7 @@ Awesome Mac
 * [Nimbalyst](https://nimbalyst.com/) - 一款用于管理 AI 编码会话、任务和项目文件的可视化工作区。
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 开源、本地优先的多编程代理工作区（Claude Code、Codex、Gemini），沿用本机已有 CLI 订阅，支持跨模型互审、git 追踪的共享 Markdown 记忆与按代理增量读取。 [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 开源 IDE，支持并行运行多个 AI 编程代理，每个代理在独立的 git worktree 中。 [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
+* [Oyakata](https://getoyakata.com/) - 开源桌面应用，可并排运行 Claude Code、Codex 等编程代理 CLI，为每项工作保存窗格布局，并把待批准的请求集中在一处。 [![][OSS]](https://github.com/harady/oyakata) ![][FREE]
 * [Piⁿ](https://github.com/zhexusun10/Pi-n) - 开源编程工作台，支持用一个 Pi 写代码，也能把任务拆给多个 Pi 并行执行。 [![][OSS]](https://github.com/zhexusun10/Pi-n) ![][FREE]
 * [Sikemux](https://sikemux.com) - 开源的原生编程代理工作区（Claude Code、Codex、OpenCode、Pi），每个对话旁都有终端、Git、编辑器和浏览器标签页。 [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
 * [Superagent](https://superagent.computer/) - 开源的编程代理桌面应用（Claude Code、Codex、Antigravity），由一个 Conductor 对话指挥一组代理并行工作，每个代理在独立的 git 分支上，内置真实浏览器、iOS 模拟器和 iPhone 应用。 [![][OSS]](https://github.com/pungme/superagent-desktop) ![][FREE]
