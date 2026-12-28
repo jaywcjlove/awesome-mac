@@ -348,6 +348,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [novelWriter](https://github.com/vkbo/novelWriter) - Editor de texto simples de código aberto para escrever romances, com sintaxe mínima semelhante ao Markdown. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - O processador de texto por excelência para escritores.
 * [THORN](https://thorn.so) - Tudo o que você precisa para escrever e criar sites.
+* [QuillPress](https://wpoid.com/quillpress-pro/) - Estúdio de escrita nativo em SwiftUI (3.7 MB) para WordPress no macOS com blocos Gutenberg, biblioteca de mídia, checklist SEO/AEO/GEO e IA via BYOK ou Ollama local. [![][OSS]](https://github.com/arunpd/quillpress) ![][FREE] ![][NAT]
 
 ### Ebooks
 
