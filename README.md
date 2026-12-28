@@ -461,6 +461,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [lidnight.app](https://lidnight.app/en/?from=sad-c-xymac)
 * **mac-keepawake** - Keeps a MacBook fully awake with the lid closed (automatic on AC power, on demand on battery) and dims the backlight while it is shut.
   * Website: [github.com/fainir/mac-keepawake](https://github.com/fainir/mac-keepawake)
+* **Lunille** - Luni, a little moon, lives in the MacBook's notch and reacts to your music, headphones and charging. Luni is free; the tools around it, such as lyrics, calendar, file tray and clipboard history, are $14.99 once after 14 days with everything open.
+  * Website: [lunille.com](https://lunille.com)
 * **MacClean** - Freemium Mac disk cleaner for WeChat caches, Xcode DerivedData, and storage clutter with review-before-clean.
   * Website: [thulem.com](https://thulem.com/)
 * **MacOSCleaner** - Native cleaner, app uninstaller, and Privacy Inspector for Apple Silicon that shows everything before deleting. Free for personal non-commercial use; source-available (GPLv3 + Commons Clause).
