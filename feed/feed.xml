@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:32:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:08:02 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Drop2Read</title>
+      <link>https://escapism-commits.github.io/Drop2Read/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_mac&amp;utm_content=en</link>
+      <guid isPermaLink="false">a342ba2f8e6a3fbbc6e5893e0d1129667dba49a8:Drop2Read</guid>
+      <pubDate>Mon, 28 Dec 2026 07:08:02 GMT</pubDate>
+      <category>Reading and Writing Tools / Ebooks</category>
+      <description>Category: Reading and Writing Tools / Ebooks
+App: Drop2Read
+Description: Send books and documents from Finder to your Kindle using Apple Mail.
+Website: https://escapism-commits.github.io/Drop2Read/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_mac&amp;utm_content=en
+Open Source: https://github.com/escapism-commits/Drop2Read
+Commit: Add Drop2Read to Ebooks (#6194)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a342ba2f8e6a3fbbc6e5893e0d1129667dba49a8</description>
+      <content:encoded><![CDATA[Category: Reading and Writing Tools / Ebooks<br/>App: Drop2Read<br/>Description: Send books and documents from Finder to your Kindle using Apple Mail.<br/>Website: https://escapism-commits.github.io/Drop2Read/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_mac&amp;utm_content=en<br/>Open Source: https://github.com/escapism-commits/Drop2Read<br/>Commit: Add Drop2Read to Ebooks (#6194)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a342ba2f8e6a3fbbc6e5893e0d1129667dba49a8]]></content:encoded>
+    </item>
     <item>
       <title>Tabletist</title>
       <link>https://igor.works/tabletist/</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/rayfish/rayfish
 Commit: Add Rayfish to Proxy and VPN Tools (#6079)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/76654b05ec7fd04a877e306505938a3d23b76c67</description>
       <content:encoded><![CDATA[Category: Proxy and VPN Tools<br/>App: Rayfish<br/>Description: Open-source peer-to-peer mesh VPN over iroh that connects devices without an account or control server.<br/>Website: https://rayfish.xyz/<br/>Open Source: https://github.com/rayfish/rayfish<br/>Commit: Add Rayfish to Proxy and VPN Tools (#6079)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/76654b05ec7fd04a877e306505938a3d23b76c67]]></content:encoded>
-    </item>
-    <item>
-      <title>AgentBox</title>
-      <link>https://agent-box.sh</link>
-      <guid isPermaLink="false">592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd:AgentBox</guid>
-      <pubDate>Mon, 21 Dec 2026 04:01:06 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: AgentBox
-Description: Open-source menu bar app and CLI that runs Claude Code, Codex or any agent in parallel, each in an isolated box on your Mac or in the cloud, with your skills, memories and subscription.
-Website: https://agent-box.sh
-Open Source: https://github.com/madarco/agentbox
-Commit: Add AgentBox to AI Tools (#6074)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: AgentBox<br/>Description: Open-source menu bar app and CLI that runs Claude Code, Codex or any agent in parallel, each in an isolated box on your Mac or in the cloud, with your skills, memories and subscription.<br/>Website: https://agent-box.sh<br/>Open Source: https://github.com/madarco/agentbox<br/>Commit: Add AgentBox to AI Tools (#6074)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd]]></content:encoded>
     </item>
   </channel>
 </rss>
