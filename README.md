@@ -1531,6 +1531,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Ora](https://github.com/the-ora/browser) - Open-source browser with spaces, tab management, and a vertical sidebar. [![][OSS]](https://github.com/the-ora/browser) ![][FREE]
 * [Orion](https://browser.kagi.com/) - Lightweight WebKit-based browser with support for Chrome and Firefox extensions. ![][FREE]
 * [Pilion](https://pilion.echovic.com/en/) - Open-source browser that lets Claude Code, Codex and other ACP agents drive your signed-in tabs over MCP, with approvals and one-click takeover. [![][OSS]](https://github.com/echoVic/pilion-browser) ![][FREE]
+* [Quorum Browser](https://quorumproof.com/browser/) - Open-source desktop browser for side-by-side page comparison, text fingerprint change checks, and workflow verification. [![][OSS]](https://github.com/Quorum-Proof/quorum-browser) ![][FREE]
 * [qutebrowser](https://www.qutebrowser.org/) - A keyboard-driven, vim-like browser based on Python and Qt. [![][OSS] ![][FREE]](https://github.com/qutebrowser/qutebrowser)
 * [Roar](https://roarbrowser.app/) - Open-source agentic browser that uses local or bring-your-own AI models to navigate, read and fill the web for you. [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
 * [Safari](https://www.apple.com/safari/) - Native browser for Macs. ![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)
