@@ -1380,6 +1380,7 @@ Awesome Mac
 * [Downie](https://software.charliemonroe.net/downie.php) - 支持多达近 1200 个视频站点的视频下载工具。
 * [FDM](https://www.freedownloadmanager.org/) -一款跨平台的下载管理器 ![][FREE]
 * [FOLX](http://mac.eltima.com/download-manager.html) - 一个 Mac osx 系统风格界面的下载管理工具。 ![][FREE]
+* [Fuselane](https://fuselane.app) - 开源下载管理器，可同时使用 Wi-Fi、以太网和 USB 共享网络的手机来分段下载同一个文件。 [![][OSS]](https://github.com/ArshPunisher/fuselane) ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - 支持 HTTP(S)、磁力链接和 `.torrent` 文件的开源下载管理器。 [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
 * [Hydra Torrent](https://hydratorrent.org/mac.html) - 开源 BitTorrent 客户端，带 VPN 断网保护（kill switch）、自动整理到 Plex 和 Jellyfin，并可从 qBittorrent 导入。已签名并经过公证，常驻菜单栏。 [![][OSS]](https://github.com/DelCtrlAlt33/hydra-torrent) ![][FREE]
 * [JDownloader](http://jdownloader.org/) - 用于链接、文件和网盘内容的下载管理器。![][FREE]

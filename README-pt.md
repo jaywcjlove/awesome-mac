@@ -1274,6 +1274,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Deluge](https://deluge-torrent.org/) - Deluge é um cliente BitTorrent leve, de Software Livre e multiplataforma. [![][OSS]](https://dev.deluge-torrent.org/wiki/Development) ![][FREE]
 * [FOLX](https://mac.eltima.com/download-manager.html) - Gerenciador de downloads gratuito para Mac OS X com uma interface verdadeiramente no estilo Mac. ![][FREE]
 * [Free Download Manager](https://www.freedownloadmanager.org/) - Um acelerador e gerenciador de downloads poderoso, fácil de usar e totalmente gratuito. ![][FREE]
+* [Fuselane](https://fuselane.app) - Gerenciador de downloads de código aberto que divide um download entre Wi-Fi, Ethernet e um celular conectado por USB ao mesmo tempo. [![][OSS]](https://github.com/ArshPunisher/fuselane) ![][FREE]
 * [Harbor](https://github.com/thsnkhn/harbor) - Gerenciador de downloads de código aberto para HTTP(S), links magnet e arquivos `.torrent`. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
 * [Hydra Torrent](https://hydratorrent.org/mac.html) - Cliente BitTorrent de código aberto com kill switch de VPN, organização automática para Plex e Jellyfin e importação do qBittorrent. Assinado e notarizado, fica na barra de menus. [![][OSS]](https://github.com/DelCtrlAlt33/hydra-torrent) ![][FREE]
 * [JDownloader](https://jdownloader.org/) - Gerenciador de downloads de código aberto para links, arquivos e conteúdo hospedado. ![][FREE] ![][OSS]
