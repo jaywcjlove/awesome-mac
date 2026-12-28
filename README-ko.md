@@ -878,6 +878,7 @@ Awesome Mac
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - Claude Code용 메뉴 막대 블록 피커 및 세션 브라우저. [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
 * [Cherry Studio](https://www.cherry-ai.com/) - 여러 LLM 어시스턴트를 지원하는 데스크톱 클라이언트. [![][OSS]](https://github.com/CherryHQ/cherry-studio) ![][FREE]
 * [Chatbox](https://chatboxai.app) - 여러 AI 모델을 지원하는 사용자 친화적 클라이언트. [![][OSS]](https://github.com/chatboxai/chatbox) ![][FREE]
+* [CodeBuddy](https://yasaricli.github.io/codebuddy/) - Claude Code 세션마다 화면에 픽셀 캐릭터를 띄워 작업 중, 대기 중, 완료 상태를 보여주고 클릭하면 채팅을 여는 오픈소스 데스크톱 앱. [![][OSS]](https://github.com/yasaricli/codebuddy) ![][FREE]
 * [CodePad](https://github.com/Himanshu8881212/codepad) - Xbox 또는 PlayStation 컨트롤러로 Claude Code, Codex, OpenCode, Pi를 조작하고 음성 인식을 기기에서 처리하는 오픈소스 메뉴 막대 앱. [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - 로그인 없이 OpenAI Codex와 Claude Code의 사용 통계를 표시. [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [CodexBuddy](https://github.com/duoduocats/codex-buddy) - Codex의 남은 사용 한도를 표시하고 다음 초기화까지 버틸 수 있는지 예측하는 네이티브 메뉴 막대 앱. [![][OSS]](https://github.com/duoduocats/codex-buddy) ![][FREE] ![][NAT]

@@ -1048,6 +1048,7 @@ Awesome Mac
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - Claude Code向けのメニューバー型ブロックピッカーおよびセッションブラウザ。 [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
 * [Cherry Studio](https://www.cherry-ai.com/) - 複数の大規模言語モデル（LLM）プロバイダーをサポートするデスクトップクライアント。 [![][OSS] ![][FREE]](https://github.com/CherryHQ/cherry-studio)
 * [Chatbox](https://chatboxai.app) - AIモデル/LLM（GPT、Claude、Gemini、Ollama...）向けのユーザーフレンドリーなデスクトップクライアントアプリ。 [![][OSS] ![][FREE]](https://github.com/chatboxai/chatbox)
+* [CodeBuddy](https://yasaricli.github.io/codebuddy/) - Claude Codeの各セッションを画面上のピクセルキャラクターにし、作業中・待機中・完了を表示して、クリックでチャットを開けるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/yasaricli/codebuddy) ![][FREE]
 * [CodePad](https://github.com/Himanshu8881212/codepad) - Xbox や PlayStation のコントローラーで Claude Code、Codex、OpenCode、Pi を操作でき、音声入力をデバイス上で処理するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - ログイン不要でOpenAI CodexとClaude Codeの使用状況を表示。 [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [CodexBuddy](https://github.com/duoduocats/codex-buddy) - Codex の残り使用枠を表示し、次のリセットまで持つかを予測するネイティブメニューバーアプリ。 [![][OSS]](https://github.com/duoduocats/codex-buddy) ![][FREE] ![][NAT]
