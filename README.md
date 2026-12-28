@@ -323,6 +323,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Notion](https://www.notion.so/) - All-in-one workspace for notes, tasks, wikis, and databases.
 * [OATS](https://github.com/ariso-ai/oats) - Open-source local-first meeting-notes app for macOS with live transcription, speaker labels, AI summaries, and a fully offline on-device mode. [![][OSS]](https://github.com/ariso-ai/oats) ![][FREE]
 * [OneNote](https://www.onenote.com/) - Note-taking app by Microsoft. ![][FREE]
+* [orgstar](https://krz.sh/apps/orgstar/) - Org mode editor and agenda that works on the same plain-text .org files as Emacs, also on iPhone and iPad. [![][APP]](https://apps.apple.com/app/id6821552018?platform=mac) ![][FREE] ![][NAT]
 * [OutlineEdit 3](https://outlineedit.com) - Fully-featured outline editor, for everyone who loves great structured notes.
 * [OwnNotes](https://github.com/nks-hub/ownnotes) - Nextcloud Notes client that keeps notes available offline and syncs them as Markdown files. [![][OSS]](https://github.com/nks-hub/ownnotes) ![][FREE]
 * [Pinto Notes](https://pintonotes.com/) - Open-source notes app that ChatGPT, Claude and other AI assistants can search and edit over MCP, with each AI edit highlighted and undoable. [![][OSS]](https://github.com/pinto-notes/pinto-notes) ![][FREE] ![][NAT]
