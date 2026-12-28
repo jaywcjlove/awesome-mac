@@ -56,6 +56,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Gitika** - Free, open source menu bar app for the GitHub and GitLab notifications that still need you. It also wakes Claude Code and Codex on reviews and failed checks of their GitHub pull requests.
   * Website: [gitika.app](https://gitika.app)
   * Releases: [Releases](https://github.com/pantafive/gitika/releases)
+* **Kaeso** - Native Mac window for the console of each Kaeso gateway install.
+  * Website: [kaeso.app/desktop](https://kaeso.app/desktop)
+  * Releases: [Releases](https://github.com/logicplanes/kaeso/releases)
 * **Kilobat CLI** - macOS command-line network diagnostics and monitoring with JSON output and a local MCP server.
   * Website: [github.com/seifip/kilobat-cli](https://github.com/seifip/kilobat-cli)
 * **NKS WebDev Console** - Local web development environment that runs Apache, PHP, MySQL or MariaDB, SSL certificates and .test domains for each site.
