@@ -221,6 +221,7 @@ Awesome Mac
 * [LibreOffice](https://www.libreoffice.org) - 대규모 커뮤니티에서 매일 사용하고 테스트하는 무료 오픈 소스 오피스 소프트웨어. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/en-us/mac/microsoft-office-for-mac) - Mac용으로 설계된 확실한 Office. [![][APP]](https://www.apple.com/search/office?page=1&sel=accessories&f=software#!&f=software&fh=4649)
 * [Numbers](https://apps.apple.com/app/numbers/id361304891?platform=mac) - 인상적인 스프레드시트 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/numbers/id361304891?platform=mac)
+* [OmniDoc](https://omnidoc.top/ko/) - PDF, Word(.docx), PowerPoint(.pptx), Excel(.xlsx), LaTeX, EPUB 등 22개 형식과 259개 언어를 지원하는 레이아웃 유지 AI 문서 번역·편집 및 로컬 MCP 지원 무료 오피스 스위트. ![][FREE]
 * [OnlyOffice](https://www.onlyoffice.com/) - 문서, 스프레드시트, 프레젠테이션 편집기를 갖춘 오피스 스위트. [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages](https://apps.apple.com/app/pages/id361309726?platform=mac) - 돋보이는 문서 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/pages/id361309726?platform=mac)
 * [SoftMaker Office](https://www.softmaker.com/en/softmaker-office) - Microsoft Office 문서와 완전한 호환성을 목표로 하는 오피스 스위트.
