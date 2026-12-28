@@ -850,6 +850,7 @@ Awesome Mac
 * [AccordAgents](https://accordagents.com/) - Claude Code, Codex CLI, Gemini, 오픈 모델이 하나의 프로젝트 채팅에서 함께 코드를 작성하고, 사용자가 작업을 승인하며 여러 모델이 결정에 서명할 수 있는 무료 데스크톱 앱. [![][OSS]](https://github.com/juliakrivchikova/AccordAgents-desktop-app) ![][FREE]
 * [Agent Duel](https://agentduel.com) - AI 코딩 모델을 블라인드 테스트하는 오픈 소스 데스크톱 앱. 이름이 가려진 두 모델이 프로젝트에서 같은 프롬프트로 나란히 작업하고, 더 나은 결과를 골라 이어서 쓰며, 투표는 공개 리더보드에 반영됩니다. [![][OSS]](https://github.com/bottomless/agent-duel) ![][FREE]
 * [Agent Teams AI](https://agentteams.live/) - 팀 메시징, 작업 보드, 코드 리뷰를 통해 자율 AI 코딩 에이전트를 조율하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/777genius/agent-teams-ai) ![][FREE]
+* [AgentAwake](https://syncedge.tech/en/agentawake/) - Claude Code, Codex 같은 AI 코딩 에이전트가 작업하는 동안 덮개를 닫은 MacBook을 계속 실행하고, 작업이 끝나면 잠자기로 전환하는 메뉴 막대 앱. ![][NAT]
 * [AgentLens](https://github.com/amlun/agentlens) - Codex, Claude Code, Cursor 세션을 프로젝트별로 살펴보고, 메시지·명령·파일 경로를 검색하며, 토큰 사용량과 예상 비용을 보여 주는 오픈 소스 로컬 세션 뷰어입니다. [![][OSS]](https://github.com/amlun/agentlens) ![][FREE] ![][NAT]
 * [AgentBox](https://agent-box.sh) - Claude Code, Codex 등 모든 에이전트를 Mac이나 클라우드의 격리된 박스에서 병렬로 실행하고 내 스킬, 메모리, 구독을 그대로 쓰는 오픈 소스 메뉴 막대 앱 및 CLI. [![][OSS]](https://github.com/madarco/agentbox) ![][FREE]
 * [Agenttrace](https://luoyuctl.github.io/agenttrace/) - AI 코딩 에이전트 세션, 비용, 토큰, 지연, 도구 실패, 상태, diff를 점검하는 로컬 우선 TUI. [![][OSS]](https://github.com/luoyuctl/agenttrace) ![][FREE]
