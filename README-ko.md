@@ -445,6 +445,7 @@ Awesome Mac
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 기존 CLI 구독으로 Claude Code, Codex, Gemini가 한 공간에서 상호 리뷰하고 git 기반 Markdown 공유 메모리를 함께 쓰는 로컬 우선 오픈소스 작업 공간. [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
 * [Orca](https://onorca.dev) - 여러 AI 코딩 에이전트를 각각 독립된 git 워크트리에서 병렬로 실행하는 오픈소스 IDE. [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Piⁿ](https://github.com/zhexusun10/Pi-n) - Pi 에이전트 하나로 코드를 작성하거나 작업을 나눠 여러 Pi 에이전트로 병렬 실행할 수 있는 오픈소스 개발 환경. [![][OSS]](https://github.com/zhexusun10/Pi-n) ![][FREE]
+* [Relais](https://getrelais.app) - Claude Code와 Codex 세션을 프로젝트별로 정리하고, 사용 한도에 도달하면 Claude 계정을 전환하며, 자체 브라우저와 루틴을 갖춘 에이전트를 실행하는 데스크톱 앱.
 * [Sikemux](https://sikemux.com) - 각 채팅 옆에 터미널, Git, 편집기, 브라우저 탭을 갖춘 코딩 에이전트(Claude Code, Codex, OpenCode, Pi)용 오픈소스 네이티브 작업 공간. [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
 * [Superagent](https://superagent.computer/) - 코딩 에이전트(Claude Code, Codex, Antigravity)를 위한 오픈소스 데스크톱 앱. 하나의 Conductor 채팅이 에이전트 팀을 각자의 git 브랜치에서 실행하며, 실제 브라우저, iOS 시뮬레이터, iPhone 앱을 제공한다. [![][OSS]](https://github.com/pungme/superagent-desktop) ![][FREE]
 * [Threadlines](https://www.threadlines.dev) - 코딩 에이전트(Claude Code, Codex, OpenCode, Cursor)를 위한 오픈소스 데스크톱 앱. 여러 에이전트가 하나의 스레드를 함께 쓰고, 스레드마다 독립된 git 워크트리를 사용한다. [![][OSS]](https://github.com/Threadlines/threadlines) ![][FREE]
