@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:32:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:12:16 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Isola</title>
+      <link>https://github.com/petanikajj/Isola</link>
+      <guid isPermaLink="false">2e8e34a5e1ce03078d3467fc011fe3f1944b63b3:Isola</guid>
+      <pubDate>Mon, 28 Dec 2026 07:12:16 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: Isola
+Description: App de código-fonte disponível que transforma o notch do MacBook em uma Dynamic Island para o que está tocando, indicadores de volume e brilho, uma prateleira de arquivos e widgets.
+Open Source: https://github.com/petanikajj/Isola
+Commit: Add Isola to Menu Bar Tools (#5543)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2e8e34a5e1ce03078d3467fc011fe3f1944b63b3</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Isola<br/>Description: App de código-fonte disponível que transforma o notch do MacBook em uma Dynamic Island para o que está tocando, indicadores de volume e brilho, uma prateleira de arquivos e widgets.<br/>Open Source: https://github.com/petanikajj/Isola<br/>Commit: Add Isola to Menu Bar Tools (#5543)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2e8e34a5e1ce03078d3467fc011fe3f1944b63b3]]></content:encoded>
+    </item>
     <item>
       <title>Tabletist</title>
       <link>https://igor.works/tabletist/</link>
@@ -717,21 +731,6 @@ Open Source: https://github.com/Fermium/peel-good-inc
 Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Peel Good Inc.<br/>Description: Aplicativo de barra de menus que imprime qualquer PDF, captura de tela ou SVG como etiqueta de impressora térmica, com suporte nativo a Zebra ZPL.<br/>Website: https://fermium.ltd.uk/apps/peel-good-inc/<br/>Open Source: https://github.com/Fermium/peel-good-inc<br/>Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144]]></content:encoded>
-    </item>
-    <item>
-      <title>Hyperbox</title>
-      <link>https://hyperbox.email</link>
-      <guid isPermaLink="false">ab3d575f5a9a7d02addb4e4c27298a91407f75fc:Hyperbox</guid>
-      <pubDate>Wed, 16 Dec 2026 09:22:15 GMT</pubDate>
-      <category>Comunicação / Clientes de E-mail</category>
-      <description>Category: Comunicação / Clientes de E-mail
-App: Hyperbox
-Description: Cliente de e-mail e calendário de código aberto escrito em Rust e Qt, com busca offline e e-mails HTML desenhados sem web view.
-Website: https://hyperbox.email
-Open Source: https://github.com/daedlock/hyperbox
-Commit: Add Hyperbox to Email Clients (#5939)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc</description>
-      <content:encoded><![CDATA[Category: Comunicação / Clientes de E-mail<br/>App: Hyperbox<br/>Description: Cliente de e-mail e calendário de código aberto escrito em Rust e Qt, com busca offline e e-mails HTML desenhados sem web view.<br/>Website: https://hyperbox.email<br/>Open Source: https://github.com/daedlock/hyperbox<br/>Commit: Add Hyperbox to Email Clients (#5939)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc]]></content:encoded>
     </item>
   </channel>
 </rss>

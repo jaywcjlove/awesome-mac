@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:08:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:12:16 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Isola</title>
+      <link>https://github.com/petanikajj/Isola</link>
+      <guid isPermaLink="false">2e8e34a5e1ce03078d3467fc011fe3f1944b63b3:Isola</guid>
+      <pubDate>Mon, 28 Dec 2026 07:12:16 GMT</pubDate>
+      <category>ユーティリティ / メニューバーツール</category>
+      <description>Category: ユーティリティ / メニューバーツール
+App: Isola
+Description: MacBook のノッチを、再生中の曲、音量・明るさの表示、ファイルシェルフ、ウィジェットのための Dynamic Island に変える、ソースコード公開のアプリ。
+Open Source: https://github.com/petanikajj/Isola
+Commit: Add Isola to Menu Bar Tools (#5543)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2e8e34a5e1ce03078d3467fc011fe3f1944b63b3</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: Isola<br/>Description: MacBook のノッチを、再生中の曲、音量・明るさの表示、ファイルシェルフ、ウィジェットのための Dynamic Island に変える、ソースコード公開のアプリ。<br/>Open Source: https://github.com/petanikajj/Isola<br/>Commit: Add Isola to Menu Bar Tools (#5543)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2e8e34a5e1ce03078d3467fc011fe3f1944b63b3]]></content:encoded>
+    </item>
     <item>
       <title>Drop2Read</title>
       <link>https://escapism-commits.github.io/Drop2Read/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome_mac&amp;utm_content=ja</link>
@@ -723,21 +737,6 @@ Open Source: https://github.com/osmates/osmates
 Commit: Add OSMates to Virtualization (#6086)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2cb8d5ce70bac2fe9416519488c80d540a64e3e</description>
       <content:encoded><![CDATA[Category: 開発ツール / 仮想化<br/>App: OSMates<br/>Description: Apple シリコン搭載 Mac で Windows 11、Linux、macOS の仮想マシンを動かすアプリで、コマンドラインツールと AI エージェント向けの MCP サーバーに対応。<br/>Website: https://osmates.com/<br/>Open Source: https://github.com/osmates/osmates<br/>Commit: Add OSMates to Virtualization (#6086)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2cb8d5ce70bac2fe9416519488c80d540a64e3e]]></content:encoded>
-    </item>
-    <item>
-      <title>Rayfish</title>
-      <link>https://rayfish.xyz/</link>
-      <guid isPermaLink="false">76654b05ec7fd04a877e306505938a3d23b76c67:Rayfish</guid>
-      <pubDate>Mon, 21 Dec 2026 06:06:21 GMT</pubDate>
-      <category>プロキシ・VPNツール</category>
-      <description>Category: プロキシ・VPNツール
-App: Rayfish
-Description: アカウントや制御サーバー不要で端末同士を接続できる、irohベースのオープンソースP2PメッシュVPN。
-Website: https://rayfish.xyz/
-Open Source: https://github.com/rayfish/rayfish
-Commit: Add Rayfish to Proxy and VPN Tools (#6079)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/76654b05ec7fd04a877e306505938a3d23b76c67</description>
-      <content:encoded><![CDATA[Category: プロキシ・VPNツール<br/>App: Rayfish<br/>Description: アカウントや制御サーバー不要で端末同士を接続できる、irohベースのオープンソースP2PメッシュVPN。<br/>Website: https://rayfish.xyz/<br/>Open Source: https://github.com/rayfish/rayfish<br/>Commit: Add Rayfish to Proxy and VPN Tools (#6079)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/76654b05ec7fd04a877e306505938a3d23b76c67]]></content:encoded>
     </item>
   </channel>
 </rss>
