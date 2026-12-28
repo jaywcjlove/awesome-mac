@@ -2253,6 +2253,7 @@ Awesome Mac
 * [Pause Anything](https://hollowbit.dev/pause-anything/) - 轻按一个键即可暂停任何游戏，包括过场动画和通过 Wine 运行的 Windows 游戏。窗口会结冰，恢复时冰面碎裂。 [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/pause-anything)
 * [PlayCover](https://github.com/PlayCover/PlayCover) - 在Mac上运行侧载的iOS应用、游戏。[![][OSS]](https://github.com/PlayCover/PlayCover) ![][FREE]
 * [Polymerium](https://polymerium.dearain.dev) - 适用于 Apple Silicon Mac 的 Minecraft Java 版启动器，支持实例隔离和整合包管理，可直接浏览 Modrinth 和 CurseForge 上的资源。 [![][OSS]](https://github.com/d3ara1n/Polymerium) ![][FREE]
+* [Ported Java Phone Games](https://github.com/xianliflc/java_port_games) - 两款老 Java 手机 RPG 的非官方 macOS 移植版，修复缺陷并增加内容。 ![][FREE]
 * [Porting Kit](http://portingkit.com/) - 在Mac中安装Windows®游戏。 ![][FREE]
 * [PPSSPP](https://www.ppsspp.org) - 一个很棒的 PSP 模拟器，适用于您梦寐以求的任何操作系统！ [![][OSS] ![][FREE]](https://github.com/hrydgard/ppsspp)
 * [RPCS3](https://rpcs3.net) - 开源 PlayStation 3 模拟器 [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
