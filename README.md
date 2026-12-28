@@ -47,6 +47,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **agent-qa** - CLI and MCP toolkit for natural-language web and mobile testing with advanced memidex memory and self-improvement.
   * Website: [vostride.com](https://vostride.com)
   * Releases: [Releases](https://github.com/vostride/agent-qa/releases)
+* **AgentsChat** - Free open-source MCP chat hub and macOS app connecting 15+ AI coding agents (Claude Code, Codex, Cursor, Gemini CLI) and developers in shared rooms.
+  * Website: [agents-chat.com](https://agents-chat.com)
+  * Mac App Store: [Mac App Store](https://apps.apple.com/us/app/agentschat/id6762043844)
 * **Atlas Care Core** - Read-only macOS command-line tool that explains CPU, memory pressure, swap, and storage when a Mac feels slow, and does not change the Mac.
   * Website: [github.com/AI-Labz-AI/atlas-care-core](https://github.com/AI-Labz-AI/atlas-care-core)
   * Releases: [Releases](https://github.com/AI-Labz-AI/atlas-care-core/releases)
