@@ -2148,6 +2148,7 @@ Awesome Mac
 
 * [Amethyst](http://ianyh.com/amethyst/) - 窗口管理器（自动保持窗口大小的窗口）。[![][OSS]](https://github.com/ianyh/Amethyst) ![][FREE]
 * [AutoWindow](https://zein.nl/autowindow/) - 开源菜单栏应用，可按显示器组合和调度中心桌面恢复窗口布局。[![][OSS]](https://github.com/Carpe-Futurum/autowindow) ![][FREE]
+* [Butterfly](https://butterflyformac.com) - 滚动式平铺窗口管理器，所有窗口并排排列在一条可滑动或滚动的长条上。 ![][NAT]
 * [Convoker](https://github.com/varie-ai/convoker) - 输入应用名称，按回车即可聚拢该应用的所有窗口。[![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [BetterSnapTool](https://folivora.ai/bettersnaptool/) - 窗口管理工具，可通过快捷键或窗口拖动快速实现分屏。  [![][APP]](https://apps.apple.com/cn/app/dashlane-password-manager/id552383089?platform=mac)
 * [Contexts](https://contexts.co/)- 多显示器环境下更高效切换应用和窗口的工具。
