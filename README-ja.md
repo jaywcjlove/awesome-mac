@@ -1179,6 +1179,7 @@ Awesome Mac
 * [Krisp](https://krisp.ai/) - 通話中の背景ノイズをミュートするAI搭載のノイズキャンセリングアプリ。
 * [Lark](https://www.larksuite.com/en_us/) - 次世代コラボレーションスイート。チャット、会議、カレンダー、ドキュメント、メールをすべて1か所に。 ![][FREE]
 * [LimeChat](http://limechat.net/mac/) - Mac OS X用のオープンソースIRCクライアント。 [![][OSS] ![][FREE]](https://github.com/psychs/limechat)
+* [Lupyd](https://www.lupyd.com/) - チャンネル、通話、ファイル共有を備えたチーム向けワークスペース。メッセージとファイルはエンドツーエンドで暗号化されます。 ![][FREE]
 * [Mastodon](https://mastodon.social/) - セルフホスト型で、グローバルに相互接続されたマイクロブログコミュニティ [![][FREE]](https://joinmastodon.org/apps) [![][OSS]](https://github.com/mastodon/mastodon)
 * [Matrix](https://matrix.org/) - セキュアで分散型のコミュニケーションのためのオープンネットワーク！ ![][FREE] ![][OSS]
 * [Mattermost](https://mattermost.com/download/) - オープンソースのチームコラボレーションプラットフォーム。 [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
