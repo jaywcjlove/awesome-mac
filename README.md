@@ -401,6 +401,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Capd](https://capd.jxd.dev) - Open-source capture and bookmarking app for saving links, text, notes, and images with full-text search. [![][OSS]](https://github.com/jamiedavenport/capd) ![][FREE]
 * [CHM Reader](https://www.hewbo.com/chm-reader.html) - Read Compiled HTML (.chm) documents on your Mac. ![][FREE]
 * [Chmox](https://chmox.sourceforge.net/) - Read CHM documents on your Mac. ![][FREE]
+* [EasySeal](https://seal.oncebench.com/) - Offline open-source electronic seal studio, physical stamp cutout tool, and PDF stamper with cross-page seals and handwritten signatures (Mac Catalyst / iOS / Web). [![][OSS]](https://github.com/youyinian288/EasySeal-ios-opensource) ![][FREE] [![][APP]](https://apps.apple.com/app/id1539241240)
 * [Garnet PDF](https://garnetpdf.com/) - Open-source offline PDF editor for editing the text and pictures in a PDF, rearranging pages, filling in forms, signing and blacking out private details. [![][OSS]](https://github.com/garnetpdf/garnet-pdf) ![][FREE]
 * [Highlights](https://highlightsapp.net) - The PDF Reader for Research on Mac, iPad & iPhone. ![][FREE]
 * [HistCite Mac](https://github.com/yangnim21029/histcite-mac) - Open-source bibliometric analysis and citation network visualization for Web of Science exports. [![][OSS]](https://github.com/yangnim21029/histcite-mac) ![][FREE]
