@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:54:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:07:48 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Rustyard</title>
+      <link>https://rustyard.store</link>
+      <guid isPermaLink="false">e0ddc559e2e6efddd23e26093adfdd3cf3b53e25:Rustyard</guid>
+      <pubDate>Mon, 28 Dec 2026 09:07:48 GMT</pubDate>
+      <category>Mercados de Apps de Terceiros / Gerenciadores de Pacotes</category>
+      <description>Category: Mercados de Apps de Terceiros / Gerenciadores de Pacotes
+App: Rustyard
+Description: Loja de apps e gerenciador de pacotes de código aberto para apps escritos em Rust, que mostra quais programas conhecidos cada app substitui.
+Website: https://rustyard.store
+Open Source: https://github.com/rustyardorg/rustyard
+Commit: Add Rustyard to Package Managers (#6226)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e0ddc559e2e6efddd23e26093adfdd3cf3b53e25</description>
+      <content:encoded><![CDATA[Category: Mercados de Apps de Terceiros / Gerenciadores de Pacotes<br/>App: Rustyard<br/>Description: Loja de apps e gerenciador de pacotes de código aberto para apps escritos em Rust, que mostra quais programas conhecidos cada app substitui.<br/>Website: https://rustyard.store<br/>Open Source: https://github.com/rustyardorg/rustyard<br/>Commit: Add Rustyard to Package Managers (#6226)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e0ddc559e2e6efddd23e26093adfdd3cf3b53e25]]></content:encoded>
+    </item>
     <item>
       <title>Hop Browser</title>
       <link>https://hop.800liangshan.com/</link>
@@ -717,21 +732,6 @@ Open Source: https://github.com/Moy339339/SnipToss
 Commit: Add SnipToss to AI Tools (#4198)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: SnipToss<br/>Description: App de código aberto para fixar notas em imagens, vídeos ou qualquer coisa na tela e entregá-las à IA como uma única imagem ou como arquivos que o Claude Code e o Codex conseguem ler.<br/>Open Source: https://github.com/Moy339339/SnipToss<br/>Commit: Add SnipToss to AI Tools (#4198)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d]]></content:encoded>
-    </item>
-    <item>
-      <title>Pi Bot</title>
-      <link>https://pibot.space</link>
-      <guid isPermaLink="false">cc3d506a692e7adea33ee83cf4b8c239710f0d6b:Pi Bot</guid>
-      <pubDate>Thu, 17 Dec 2026 03:44:50 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: Pi Bot
-Description: Aplicativo de código aberto e local-first para equipes de agentes de IA que executa Claude Code, Codex, Cursor, Ollama e suas próprias chaves em sandbox do sistema, com rotinas de verificação com 0 tokens, MCP e aprovação no celular.
-Website: https://pibot.space
-Open Source: https://github.com/w01fb0ss/PiBot
-Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Pi Bot<br/>Description: Aplicativo de código aberto e local-first para equipes de agentes de IA que executa Claude Code, Codex, Cursor, Ollama e suas próprias chaves em sandbox do sistema, com rotinas de verificação com 0 tokens, MCP e aprovação no celular.<br/>Website: https://pibot.space<br/>Open Source: https://github.com/w01fb0ss/PiBot<br/>Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b]]></content:encoded>
     </item>
   </channel>
 </rss>
