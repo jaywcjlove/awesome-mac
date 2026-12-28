@@ -288,6 +288,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Affine](https://affine.pro/) - Affine is the next-generation collaborative knowledge base for professionals. [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
 * [Agenda](https://agenda.com/) - Date-focused note taking app for both planning and documenting your projects. [![][APP]](https://apps.apple.com/app/id1287445660?platform=mac)
+* [Anchoris](https://anchoris.app/) - Local workspace for notes, PDFs and spreadsheets with built-in version history. ![][FREE]
 * [Anytype](https://anytype.io/) - Local-first note-taking and knowledge management app. ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Open-source alternative to Notion. [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](https://www.bear-writer.com/) - Beautiful, flexible writing app for crafting notes and prose. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)

@@ -261,6 +261,7 @@ Awesome Mac
 
 * [Affine](https://affine.pro/) - 전문가를 위한 차세대 협업 지식 베이스. [![][OSS]](https://github.com/toeverything/AFFiNE) ![][FREE]
 * [Agenda](https://agenda.com/) - 프로젝트 계획 및 문서화를 위한 날짜 중심 노트 앱. [![][APP]](https://apps.apple.com/app/id1287445660?platform=mac)
+* [Anchoris](https://anchoris.app/) - 노트, PDF, 스프레드시트를 프로젝트별로 관리하고 버전 기록을 확인할 수 있는 로컬 작업 공간입니다. ![][FREE]
 * [Anytype](https://anytype.io/) - 로컬 우선의 노트 및 지식 관리 앱. ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Notion의 오픈 소스 대안. [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
 * [Bear Writer](http://www.bear-writer.com/) - 노트와 산문을 작성하기 위한 아름답고 유연한 쓰기 앱. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?platform=mac)
