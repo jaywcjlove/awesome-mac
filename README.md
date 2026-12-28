@@ -220,6 +220,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CamSwitch** - Record and stream with multiple cameras, capture your screen, and edit recordings on Mac.
   * Website: [camswitch.app](https://camswitch.app/)
   * Download: [camswitch.app/download](https://camswitch.app/download/)
+* **Carousel Studio** - Turns a topic into a researched, designed Instagram carousel and 9:16 reel, generated on your Mac with your own AI key. Paid, one-time purchase.
+  * Website: [carousel-studio.richexplorer.com](https://carousel-studio.richexplorer.com/)
 * **Chroma Audio** - Native Universal macOS AUv2 and VST3 audio plugin suite for Logic Pro, Ableton Live, and REAPER. ChromaWidener is free; full suite paid after a 14-day trial.
   * Website: [haidood.github.io/chroma-release](https://haidood.github.io/chroma-release/)
   * Releases: [github.com/haidood/chroma-release/releases](https://github.com/haidood/chroma-release/releases)
@@ -236,6 +238,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
 * **OrkasVideoStudio** - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
   * Website: [github.com/Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)
+* **VibeRoll** - Edits a raw talking-head video into a vertical reel with word-synced captions, b-roll and cut silences, running locally on your Mac. $29 once.
+  * Website: [viberoll.richexplorer.com](https://viberoll.richexplorer.com/)
 * **XShots** - Design and localize store screenshot sets on one Mac canvas and export them in batches. Paid after a three-day trial.
   * Website: [selfark.com/xshots](https://selfark.com/xshots/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6789394140)
