@@ -571,6 +571,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [snapapp.im](https://snapapp.im/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/id6817683799)
   * Download: [Download](https://snapapp.im/download)
+* **Selkie** - Turns the edges of the trackpad into sliders: hold right ⌘ and slide for volume and brightness. Free and open source.
+  * Website: [yorben.me/selkie](https://yorben.me/selkie/)
+  * Releases: [Releases](https://github.com/Yvsleyen00941/Selkie/releases)
 
 ## Security
 *Encryption, Password Manager and other tools for your safety*
