@@ -1932,6 +1932,7 @@ Awesome Mac
 * [PanelBar](https://github.com/Retromadee/PanelBar) - 适用于 macOS 13 至 15 的菜单栏控制面板，可移动、缩放、添加和移除控件，并可加入自己的快捷指令和应用。 [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
 * [Peninsula](https://github.com/Celve/Peninsula) - macOS 的灵动岛，专注于窗口切换、通知和文件存储。 [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
 * [Pokelet](https://smcnab1.github.io/pokelet/) - 一款轻量有趣的 macOS 应用，通过动画角色、点击特效和音效让鼠标光标更生动。 [![][OSS]](https://github.com/smcnab1/pokelet) ![][FREE] ![][NAT]
+* [ProcessX](https://avantigroupai.github.io/processx-web/) - 免费的 macOS 菜单栏进程浏览器，显示实时 CPU、GPU 和内存，可一键把后台高占用进程移入 macOS 后台资源带并可撤销，并提供硬 CPU 上限和磁盘余量诊断。 [![][OSS]](https://github.com/avantigroupai/ProcessX) ![][FREE] ![][NAT]
 * [Profisor](https://github.com/yefga/Profisor) - 从菜单栏切换当前项目的 Xcode 描述文件。 [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - 在菜单栏实时显示 CPU、内存、温度、风扇、网络、磁盘、功耗和电池状态的系统监视器。 [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
 * [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) - 轻量级菜单栏监视器，用自家宠物的奔跑速度反映 CPU 负载，同时显示 GPU、内存和交换空间的使用情况。 [![][OSS]](https://github.com/aliaksandryasiukatsis/purrcore) ![][FREE] ![][NAT]
