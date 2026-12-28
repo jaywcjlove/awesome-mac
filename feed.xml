@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:13:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:18:11 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Sidelight</title>
+      <link>https://github.com/second-light/sidelight</link>
+      <guid isPermaLink="false">8059a000d72b5e08a4c3e1b425468f4d86a64774:Sidelight</guid>
+      <pubDate>Mon, 28 Dec 2026 08:18:11 GMT</pubDate>
+      <category>Utilities / General Tools</category>
+      <description>Category: Utilities / General Tools
+App: Sidelight
+Description: Free sideloader that installs IPAs on your Apple devices, renews them before the 7 days run out and keeps them updated from GitHub.
+Open Source: https://github.com/second-light/sidelight
+Commit: Add Sidelight to General Tools in four languages (#6216)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8059a000d72b5e08a4c3e1b425468f4d86a64774</description>
+      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Sidelight<br/>Description: Free sideloader that installs IPAs on your Apple devices, renews them before the 7 days run out and keeps them updated from GitHub.<br/>Open Source: https://github.com/second-light/sidelight<br/>Commit: Add Sidelight to General Tools in four languages (#6216)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8059a000d72b5e08a4c3e1b425468f4d86a64774]]></content:encoded>
+    </item>
     <item>
       <title>Detour</title>
       <link>https://detourssh.com/</link>
@@ -723,20 +737,6 @@ Open Source: https://github.com/lius24/kumori
 Commit: Add Kumori to Productivity (#6088)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f704bc58c4d036ca92164f0352b22b463d7de72</description>
       <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Kumori<br/>Description: Open-source tool that opens a ring of actions when you tap Shift while dragging a file, to convert images and Word files, copy text from images and PDFs, zip, AirDrop, and more.<br/>Open Source: https://github.com/lius24/kumori<br/>Commit: Add Kumori to Productivity (#6088)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7f704bc58c4d036ca92164f0352b22b463d7de72]]></content:encoded>
-    </item>
-    <item>
-      <title>Hypermouse</title>
-      <link>https://github.com/Dazfasta/hypermouse</link>
-      <guid isPermaLink="false">10e0da4e5af3c176796b378041913237b44b3eb0:Hypermouse</guid>
-      <pubDate>Mon, 21 Dec 2026 07:24:06 GMT</pubDate>
-      <category>Utilities / Productivity</category>
-      <description>Category: Utilities / Productivity
-App: Hypermouse
-Description: Remap every button on any mouse per app, with macros, turbo, tap/hold and a live view of which button you press.
-Open Source: https://github.com/Dazfasta/hypermouse
-Commit: Add Hypermouse to Productivity (#6087)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/10e0da4e5af3c176796b378041913237b44b3eb0</description>
-      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Hypermouse<br/>Description: Remap every button on any mouse per app, with macros, turbo, tap/hold and a live view of which button you press.<br/>Open Source: https://github.com/Dazfasta/hypermouse<br/>Commit: Add Hypermouse to Productivity (#6087)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/10e0da4e5af3c176796b378041913237b44b3eb0]]></content:encoded>
     </item>
   </channel>
 </rss>
