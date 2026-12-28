@@ -1452,6 +1452,7 @@ Awesome Mac
 
 *这里放Mac的浏览器应用*
 
+* [AnyProfile](https://anytools.world/en/anyprofile) - 本地优先的开源反检测浏览器、轻量级 Android 12.1 虚拟机（约 1 GiB/VM）及 AI 代理实时 MCP 服务器。 [![][OSS]](https://github.com/D0bby999/anyprofile) ![][FREE]
 * [Arc](https://arc.net) - 采用工作区式界面的浏览器。 ![][FREE]
 * [Brave](https://brave.com/) - 用 Brave 浏览更快更安全。 ![][FREE]
 * [Brk](https://github.com/cyang2020/brk) - 用 Swift 和 AppKit 原生重做的 Arc，基于 Chromium，带 Raycast 风格的命令栏，AI 直接用你自己的 Claude Code 或 Codex 订阅和本机模型。 [![][OSS]](https://github.com/cyang2020/brk) ![][FREE]
