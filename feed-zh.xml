@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:29:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:32:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tabletist</title>
+      <link>https://igor.works/tabletist/</link>
+      <guid isPermaLink="false">99a371a9141d769be11391941a9c5755664848fd:Tabletist</guid>
+      <pubDate>Mon, 28 Dec 2026 06:32:29 GMT</pubDate>
+      <category>开发者工具 / 数据库</category>
+      <description>Category: 开发者工具 / 数据库
+App: Tabletist
+Description: 快速的原生数据库客户端，支持 PostgreSQL、MySQL、MariaDB、SQLite、BigQuery、Redis，以及 CSV/Parquet/JSON/Excel 文件。
+Website: https://igor.works/tabletist/
+Open Source: https://github.com/igor-alexandrov/tabletist
+Commit: Add Tabletist to Databases in five languages (#6208)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99a371a9141d769be11391941a9c5755664848fd</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 数据库<br/>App: Tabletist<br/>Description: 快速的原生数据库客户端，支持 PostgreSQL、MySQL、MariaDB、SQLite、BigQuery、Redis，以及 CSV/Parquet/JSON/Excel 文件。<br/>Website: https://igor.works/tabletist/<br/>Open Source: https://github.com/igor-alexandrov/tabletist<br/>Commit: Add Tabletist to Databases in five languages (#6208)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99a371a9141d769be11391941a9c5755664848fd]]></content:encoded>
+    </item>
     <item>
       <title>Hone</title>
       <link>https://github.com/dvd90/hone</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/madarco/agentbox
 Commit: Add AgentBox to AI Tools (#6074)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: AgentBox<br/>Description: 开源菜单栏应用和 CLI，可并行运行 Claude Code、Codex 或任意代理，每个代理都在你 Mac 上或云端的独立盒子中运行，并带上你的技能、记忆和订阅。<br/>Website: https://agent-box.sh<br/>Open Source: https://github.com/madarco/agentbox<br/>Commit: Add AgentBox to AI Tools (#6074)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd]]></content:encoded>
-    </item>
-    <item>
-      <title>KChess</title>
-      <link>https://ketansingrole.github.io/KChess/</link>
-      <guid isPermaLink="false">e6635da3589bcf9e5da92168051fbcfbc7835392:KChess</guid>
-      <pubDate>Mon, 21 Dec 2026 03:54:26 GMT</pubDate>
-      <category>游戏软件</category>
-      <description>Category: 游戏软件
-App: KChess
-Description: 开源国际象棋应用，可与 Stockfish 对弈或在 Lichess 上进行积分对局，用 Stockfish 复盘对局，并用 Lichess 谜题训练。
-Website: https://ketansingrole.github.io/KChess/
-Commit: Add KChess to Gaming Software (#6073)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392</description>
-      <content:encoded><![CDATA[Category: 游戏软件<br/>App: KChess<br/>Description: 开源国际象棋应用，可与 Stockfish 对弈或在 Lichess 上进行积分对局，用 Stockfish 复盘对局，并用 Lichess 谜题训练。<br/>Website: https://ketansingrole.github.io/KChess/<br/>Commit: Add KChess to Gaming Software (#6073)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392]]></content:encoded>
     </item>
   </channel>
 </rss>
