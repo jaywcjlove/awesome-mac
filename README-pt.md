@@ -2040,6 +2040,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MergeFolders](https://github.com/Davin-X/mergefolders) - Extensão do Finder e CLI de código aberto que mescla pastas e mantém arquivos com o mesmo nome em vez de sobrescrevê-los. [![][OSS]](https://github.com/Davin-X/mergefolders) ![][FREE]
 * [fman](https://fman.io) - O primeiro gerenciador de arquivos de painel duplo a integrar recursos do Sublime Text.
 * [ForkLift](https://binarynights.com/forklift/) - O gerenciador de arquivos de painel duplo e cliente de transferência mais avançado para macOS.
+* [Narani](https://github.com/roypark0520/Narani) - Gerenciador de arquivos de painel duplo com abas, conjuntos de pastas salvos, renomeação em lote e atalhos no estilo macOS ou Windows. ![][FREE] ![][NAT]
 * [Path Finder](https://www.cocoatech.com/) - App de gerenciamento de arquivos.
 * [QSpace](https://qspace.awehunt.com) - Um gerenciador de arquivos com múltiplas visualizações, limpo e eficiente. [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
 * [RClick](https://github.com/wflixu/RClick) - Adiciona novas funções ao menu de contexto do Finder do macOS.  [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
