@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:07:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:56:27 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Superagent</title>
+      <link>https://superagent.computer/</link>
+      <guid isPermaLink="false">731134a2d4c0dcacaadbe9fcd8b8ce4f13530fba:Superagent</guid>
+      <pubDate>Mon, 28 Dec 2026 12:56:27 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / IDEs</category>
+      <description>Category: Ferramentas para Desenvolvedores / IDEs
+App: Superagent
+Description: Aplicativo de desktop de código aberto para agentes de programação (Claude Code, Codex, Antigravity), em que um único chat Conductor coordena uma equipe de agentes, cada um em seu próprio branch git, com um navegador real, um Simulador iOS e um app para iPhone.
+Website: https://superagent.computer/
+Open Source: https://github.com/pungme/superagent-desktop
+Commit: Add Superagent to IDEs in all five READMEs (#2759)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/731134a2d4c0dcacaadbe9fcd8b8ce4f13530fba</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / IDEs<br/>App: Superagent<br/>Description: Aplicativo de desktop de código aberto para agentes de programação (Claude Code, Codex, Antigravity), em que um único chat Conductor coordena uma equipe de agentes, cada um em seu próprio branch git, com um navegador real, um Simulador iOS e um app para iPhone.<br/>Website: https://superagent.computer/<br/>Open Source: https://github.com/pungme/superagent-desktop<br/>Commit: Add Superagent to IDEs in all five READMEs (#2759)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/731134a2d4c0dcacaadbe9fcd8b8ce4f13530fba]]></content:encoded>
+    </item>
     <item>
       <title>Rustyard</title>
       <link>https://rustyard.store</link>
@@ -718,20 +733,6 @@ Open Source: https://github.com/416rehman/Lighter
 Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas do Finder<br/>App: Lighter<br/>Description: Aplicativo nativo em Rust de código aberto com ação no Finder, CLI e interface web local para comprimir e converter 136 formatos offline.<br/>Open Source: https://github.com/416rehman/Lighter<br/>Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b]]></content:encoded>
-    </item>
-    <item>
-      <title>SnipToss</title>
-      <link>https://github.com/Moy339339/SnipToss</link>
-      <guid isPermaLink="false">24580bb70e9ce51022ef5c682ebed793e522d25d:SnipToss</guid>
-      <pubDate>Thu, 17 Dec 2026 03:51:00 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: SnipToss
-Description: App de código aberto para fixar notas em imagens, vídeos ou qualquer coisa na tela e entregá-las à IA como uma única imagem ou como arquivos que o Claude Code e o Codex conseguem ler.
-Open Source: https://github.com/Moy339339/SnipToss
-Commit: Add SnipToss to AI Tools (#4198)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: SnipToss<br/>Description: App de código aberto para fixar notas em imagens, vídeos ou qualquer coisa na tela e entregá-las à IA como uma única imagem ou como arquivos que o Claude Code e o Codex conseguem ler.<br/>Open Source: https://github.com/Moy339339/SnipToss<br/>Commit: Add SnipToss to AI Tools (#4198)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d]]></content:encoded>
     </item>
   </channel>
 </rss>
