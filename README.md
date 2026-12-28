@@ -392,6 +392,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Cmdr** - Damn fast and feature-rich two-pane file manager in the spirit of Total Commander, with _optional_ AI features. Free for personal use. Source available.
   * Website: [getcmdr.com?r=ghamx](https://getcmdr.com?r=ghamx)
   * Download: [Download](https://getcmdr.com/download)
+* **DawonAX** - Free menu bar app that checks free disk space every 15 minutes, alerts you below a threshold you pick, and keeps a year of daily history on your Mac. macOS 14+, Apple silicon.
+  * Website: [whereisdw.github.io/dawonax-mac](https://whereisdw.github.io/dawonax-mac/)
+  * Releases: [Releases](https://github.com/whereisdw/dawonax-mac/releases)
 * **Dilated** - Free, open-source menu bar app that keeps your Mac awake with timers, triggers and a CLI. macOS 26+, Apple silicon.
   * Website: [dilated.app](https://dilated.app)
   * Releases: [Releases](https://github.com/CodesWhat/dilated/releases)
