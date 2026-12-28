@@ -2403,6 +2403,7 @@ Awesome Mac
 * [Sunshine](https://github.com/LizardByte/Sunshine) - Moonlight用のセルフホスト型ゲームストリームホスト。 [![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/en) - リモートサポートと画面共有のためのツール。 ![][FREE]
 * [tether](https://github.com/p1e2r/tether) - Web コンソール、ユーザーアカウント、シングルサインオンを備えた、RustDesk の代わりになるセルフホスト型リモートデスクトップ。 [![][OSS]](https://github.com/p1e2r/tether) ![][FREE]
+* [Traversal](https://usetraversal.app/) - iPhone や iPad から自分の Mac を表示して操作できるアプリ。Mac の Dock、アプリ検索、サウンドにも対応。
 * [Windows App](https://apps.apple.com/us/app/windows-app/id1295203466?platform=mac) - リモートPCまたは管理者が利用可能にした仮想アプリやデスクトップに接続。 ![][FREE]
 
 ## クイックルックプラグイン
