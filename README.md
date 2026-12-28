@@ -676,6 +676,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Ramo](https://ramogit.app) - Native Swift Git client for macOS with a 30-day undo timeline, merge/rebase dry-runs, and visual conflict resolution.
 * [RelaGit](https://rela.dev/) - The elegant solution to graphical version control. Built by developers, for developers. [![][OSS]](https://github.com/relagit/relagit) ![][FREE]
 * [SmartGit](https://www.syntevo.com/smartgit/) - Git client with support.
+* [Smooth Git](https://smooth-git.com/) - Git client that can undo merges, rebases and deleted branches. ![][FREE]
 * [SourceTree](https://www.sourcetreeapp.com/) - Free Git & Mercurial client for Windows or Mac. ![][FREE]
 * [Sublime Merge](https://www.sublimemerge.com/) -  Git client, from the makers of Sublime Text.
 * [Changes](https://github.com/maoyama/Changes) - GUI Git client. Replace the Git CLI with a clear UI and AI assist. [![][FREE] ![][OSS]](https://github.com/maoyama/Changes)

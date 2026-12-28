@@ -441,6 +441,7 @@ Awesome Mac
 * [Ramo](https://ramogit.app) - 专为 macOS 打造的原生 Swift Git 客户端，支持 30 天撤销时间线、合并与变基模拟预览以及可视化冲突解决。
 * [SourceTree](https://www.sourcetreeapp.com/) - 强大的 Git 跨平台客户端。![][FREE]
 * [SmartGit](http://www.syntevo.com/smartgit/) - 非商业用途免费，全平台支持，集成 GitHub 服务。
+* [Smooth Git](https://smooth-git.com/) - 可以撤销合并、变基和删除分支的 Git 客户端。 ![][FREE]
 * [Sublime Merge](https://www.sublimemerge.com/) - Git客户端，来自Sublime Text的制造商。
 * [Changes](https://github.com/maoyama/Changes) - GUI Git 客户端，用清晰的界面和 AI 辅助替代 Git 命令行。 [![][FREE] ![][OSS]](https://github.com/maoyama/Changes)
 * [teebe](https://teebe.io) - 原生的 Git worktree 管理工具，实时显示文件变更标记和内联差异。 [![][OSS] ![][FREE]](https://github.com/klein-t/teebe)

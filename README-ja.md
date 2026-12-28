@@ -676,6 +676,7 @@ Awesome Mac
 * [Ramo](https://ramogit.app) - 30日間の取り消しタイムライン、マージ/リベースのシミュレーション、視覚的な競合解決機能を備えたmacOS向けネイティブSwift製Gitクライアント。
 * [RelaGit](https://rela.dev/) - グラフィカルなバージョン管理のためのエレガントなソリューション。開発者による開発者のために構築。 [![][OSS]](https://github.com/relagit/relagit) ![][FREE]
 * [SmartGit](http://www.syntevo.com/smartgit/) - サポート付きのGitクライアント。
+* [Smooth Git](https://smooth-git.com/) - マージ、リベース、ブランチの削除を元に戻せるGitクライアント。 ![][FREE]
 * [SourceTree](https://www.sourcetreeapp.com/) - WindowsまたはMac用の無料Git & Mercurialクライアント。 ![][FREE]
 * [Sublime Merge](https://www.sublimemerge.com/) - Sublime Textの開発者によるGitクライアント。
 * [Changes](https://github.com/maoyama/Changes) - GUI Gitクライアント。明確なUIとAIアシストでGit CLIを置き換え。 [![][FREE] ![][OSS]](https://github.com/maoyama/Changes)
