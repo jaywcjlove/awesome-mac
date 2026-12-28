@@ -1844,6 +1844,7 @@ Awesome Mac
 
 ## 게임 소프트웨어
 
+* [Aurum](https://mavox-labs.com/aurum/) - Windows 가상 머신 없이 자신의 Steam 계정으로 Apple Silicon Mac에서 Counter-Strike 2를 플레이합니다. [![][PAID]](https://mavox-labs.com/aurum/)
 * [Bedrock Launcher](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS) - 로컬에서 빌드한 WineGDK와 DXMT를 통해 직접 소유한 Windows용 Minecraft 베드락 에디션을 Apple Silicon에서 완전히 오프라인으로 실행합니다. [![][OSS] ![][FREE]](https://github.com/pragyaangaur/Minecraft-Bedrock-macOS)
 * [Borne](https://borne.pasahome.org) - MAMEUI의 흐름을 잇는 MAME 및 클래식 PC 게임(Doom, Quake, Duke Nukem 3D)용 네이티브 프런트엔드로, 에뮬레이터와 게임 엔진을 함께 제공합니다. [![][OSS] ![][FREE]](https://github.com/gpasa/borne)
 * [ChessCafe](https://getapps.cafe/app/chesscafe) - 3단계 AI와 다양한 기물 디자인, 핫시트 대전을 지원하는 3D 애니메이션 체스. ![][FREE]
