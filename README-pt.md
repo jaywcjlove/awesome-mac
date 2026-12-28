@@ -1805,6 +1805,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [LaunchNext](https://github.com/RoversX/LaunchNext) - A experiência clássica do Launchpad, reviva o macOS antigo. [![][OSS]](https://github.com/RoversX/LaunchNext) ![][FREE]
 * [lo-rain](https://lo.cafe/lo-rain) - Crie uma chuva personalizável sobre a área de trabalho e os apps, com respingos sobre o Dock.
 * [Memo](https://memo-app.net/) - App simples e elegante. Desbloqueie suas notas ainda mais rápido usando Touch ID. ![][FREE] [![][APP]](https://apps.apple.com/app/id1212409035?platform=mac)
+* [MultiRun](https://github.com/TTsWorld/multi-run) - Abra vários perfis do mesmo app lado a lado, cada um com sua própria conta, no Claude Desktop e no Codex. [![][OSS]](https://github.com/TTsWorld/multi-run) ![][FREE] ![][NAT]
 * [Nifro](https://github.com/PathGao/Nifro) - Transforme sites em papéis de parede configuráveis para a área de trabalho, com visualizações separadas para cada tela. [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
 * [Numi](https://numi.io/) - Aplicativo de calculadora bonito para Mac. ![][FREE]
 * [NextDNS](https://nextdns.io/) - O novo firewall para a Internet moderna. ![][FREE]
