@@ -1479,6 +1479,7 @@ Awesome Mac
 * [Spokenly](https://spokenly.app/) - 100以上の言語、オフラインモード、AI搭載のフォーマットを備えた音声テキスト変換。
 * [Tambourine](https://tambourinevoice.com/) - あらゆるアプリで動作するオープンソースのカスタマイズ可能なAI音声ディクテーション。 [![][OSS]](https://github.com/kstonekuan/tambourine-voice/) ![][FREE]
 * [Tamka](https://www.piedol.top/tamka/) - Neural EngineでNVIDIA Parakeetモデルを動かし、あらゆるアプリのカーソル位置に入力する、オープンソースのオンデバイス音声入力ツール。 [![][OSS]](https://github.com/piedol/tamka) ![][FREE] ![][NAT]
+* [Tironian Notes](https://tironian.sheremetov.com/) - ボットを参加させずに通話の双方の音声を録音でき、録音をデバイス上で文字起こしする会議レコーダー。 ![][FREE]
 * [Transcripted](https://transcripted.app) - 会議メモとプッシュトゥトーク音声入力をデバイス上で行い、結果を普通の Markdown として保存し、ローカルの読み取り専用 MCP サーバーも備えた無料オープンソースの Mac メニューバーアプリ。 [![][OSS]](https://github.com/r3dbars/transcripted) ![][FREE] ![][NAT]
 * [TypeWhisper](https://www.typewhisper.com) - Whisperベースのローカル音声テキスト変換ツール。 [![][OSS]](https://github.com/TypeWhisper/typewhisper-mac) ![][FREE]
 * [VoiceBridge](https://github.com/diegoyleowu/VoiceBridge) - スマホのキーボードの音声入力で、ローカルネットワーク経由で Mac のフォーカス中の入力欄に文字を入力できるツール。スマホアプリ、アカウント、クラウドは不要。 [![][OSS]](https://github.com/diegoyleowu/VoiceBridge) ![][FREE]
