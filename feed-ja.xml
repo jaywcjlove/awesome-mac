@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:02:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:06:49 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>NexQ</title>
+      <link>https://getnexq.com/</link>
+      <guid isPermaLink="false">fec58f8618c97cfcf4f6f4e010bedd7109838f30:NexQ</guid>
+      <pubDate>Mon, 28 Dec 2026 13:06:49 GMT</pubDate>
+      <category>オーディオ・ビデオツール / オーディオ録音・処理</category>
+      <description>Category: オーディオ・ビデオツール / オーディオ録音・処理
+App: NexQ
+Description: 通話の双方の音声をリアルタイムで文字起こしするオープンソースの会議アシスタント。ボットは参加せず、ローカルモデルまたは自分の AI プロバイダーを使えます。
+Website: https://getnexq.com/
+Open Source: https://github.com/naxhq/NexQ
+Commit: Add NexQ to Audio Record and Process (#6252)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fec58f8618c97cfcf4f6f4e010bedd7109838f30</description>
+      <content:encoded><![CDATA[Category: オーディオ・ビデオツール / オーディオ録音・処理<br/>App: NexQ<br/>Description: 通話の双方の音声をリアルタイムで文字起こしするオープンソースの会議アシスタント。ボットは参加せず、ローカルモデルまたは自分の AI プロバイダーを使えます。<br/>Website: https://getnexq.com/<br/>Open Source: https://github.com/naxhq/NexQ<br/>Commit: Add NexQ to Audio Record and Process (#6252)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fec58f8618c97cfcf4f6f4e010bedd7109838f30]]></content:encoded>
+    </item>
     <item>
       <title>Link Director</title>
       <link>https://itsmrakhil.github.io/link-director/</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/jeremiah123-luma/live-wallpaper
 Commit: Add Live Wallpaper to General Tools (#6117)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Live Wallpaper<br/>Description: Lukyan Art による 4K ピクセルアートのアニメーションをデスクトップアイコンの背後で再生し、一定間隔で切り替えるメニューバーアプリ。<br/>Open Source: https://github.com/jeremiah123-luma/live-wallpaper<br/>Commit: Add Live Wallpaper to General Tools (#6117)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28]]></content:encoded>
-    </item>
-    <item>
-      <title>Bob the Notchling</title>
-      <link>https://notchling.souravdey.space</link>
-      <guid isPermaLink="false">4aafcaad8aa10b667d7e247a3279e39bd0797c69:Bob the Notchling</guid>
-      <pubDate>Tue, 22 Dec 2026 04:02:41 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Bob the Notchling
-Description: Claude Codeのセッションを見守り、許可を得てからアプリでタスクを実行し、話した内容をカーソル位置に入力する、MacBookのノッチに住むオープンソースのAIコンパニオン（Claude、Gemini、ローカルモデルに対応）。
-Website: https://notchling.souravdey.space
-Open Source: https://github.com/Souravdey777/notchling
-Commit: Add Bob the Notchling to AI Tools (EN/ZH/JA/KO/PT) (#6116)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4aafcaad8aa10b667d7e247a3279e39bd0797c69</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Bob the Notchling<br/>Description: Claude Codeのセッションを見守り、許可を得てからアプリでタスクを実行し、話した内容をカーソル位置に入力する、MacBookのノッチに住むオープンソースのAIコンパニオン（Claude、Gemini、ローカルモデルに対応）。<br/>Website: https://notchling.souravdey.space<br/>Open Source: https://github.com/Souravdey777/notchling<br/>Commit: Add Bob the Notchling to AI Tools (EN/ZH/JA/KO/PT) (#6116)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4aafcaad8aa10b667d7e247a3279e39bd0797c69]]></content:encoded>
     </item>
   </channel>
 </rss>

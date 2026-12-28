@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:02:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:06:49 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>NexQ</title>
+      <link>https://getnexq.com/</link>
+      <guid isPermaLink="false">fec58f8618c97cfcf4f6f4e010bedd7109838f30:NexQ</guid>
+      <pubDate>Mon, 28 Dec 2026 13:06:49 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio</category>
+      <description>Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio
+App: NexQ
+Description: Assistente de reuniões de código aberto que transcreve os dois lados de uma chamada em tempo real, sem bot entrando na chamada, com modelos locais ou o seu próprio provedor de IA.
+Website: https://getnexq.com/
+Open Source: https://github.com/naxhq/NexQ
+Commit: Add NexQ to Audio Record and Process (#6252)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fec58f8618c97cfcf4f6f4e010bedd7109838f30</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio<br/>App: NexQ<br/>Description: Assistente de reuniões de código aberto que transcreve os dois lados de uma chamada em tempo real, sem bot entrando na chamada, com modelos locais ou o seu próprio provedor de IA.<br/>Website: https://getnexq.com/<br/>Open Source: https://github.com/naxhq/NexQ<br/>Commit: Add NexQ to Audio Record and Process (#6252)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fec58f8618c97cfcf4f6f4e010bedd7109838f30]]></content:encoded>
+    </item>
     <item>
       <title>Link Director</title>
       <link>https://itsmrakhil.github.io/link-director/</link>
@@ -720,20 +735,6 @@ Open Source: https://github.com/marekkijo/7zip-mac
 Commit: Add 7-Zip for Mac (#5976)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Organização de Arquivos<br/>App: 7-Zip for Mac<br/>Description: Port nativo do gerenciador de arquivos do 7-Zip que permite navegar em arquivos compactados antes de extrair, com menu no Finder e checksums.<br/>Open Source: https://github.com/marekkijo/7zip-mac<br/>Commit: Add 7-Zip for Mac (#5976)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe]]></content:encoded>
-    </item>
-    <item>
-      <title>PianoFlow</title>
-      <link>https://github.com/samuelsluiter-cyber/PianoFlow</link>
-      <guid isPermaLink="false">64f7dbbe608e89dbc8f9dd430184d806e2256de5:PianoFlow</guid>
-      <pubDate>Thu, 17 Dec 2026 13:47:22 GMT</pubDate>
-      <category>Educação</category>
-      <description>Category: Educação
-App: PianoFlow
-Description: Aplicativo macOS em SwiftUI sem dependências para aprender piano, com partituras vetoriais, visão cascata, teclado MIDI e detecção acústica de notas por microfone, além de catálogo gratuito do Mutopia.
-Open Source: https://github.com/samuelsluiter-cyber/PianoFlow
-Commit: Add PianoFlow to Education (#5965)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5</description>
-      <content:encoded><![CDATA[Category: Educação<br/>App: PianoFlow<br/>Description: Aplicativo macOS em SwiftUI sem dependências para aprender piano, com partituras vetoriais, visão cascata, teclado MIDI e detecção acústica de notas por microfone, além de catálogo gratuito do Mutopia.<br/>Open Source: https://github.com/samuelsluiter-cyber/PianoFlow<br/>Commit: Add PianoFlow to Education (#5965)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5]]></content:encoded>
     </item>
   </channel>
 </rss>
