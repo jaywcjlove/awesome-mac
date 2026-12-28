@@ -573,7 +573,7 @@ Awesome Mac
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - hosts管理・切り替え用の無料オープンソースアプリ。 [![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
 * [Switzy](https://github.com/yefga/Switzy) - Gitアイデンティティの切り替えとSSHキー管理のためのオープンソースツール。 [![][OSS]](https://github.com/yefga/Switzy) ![][FREE]
 * [SYM](https://github.com/zqqf16/SYM) - iOSクラッシュログをシンボリケートするGUIアプリケーション。 [![][OSS] ![][FREE]](https://github.com/zqqf16/SYM)
-* [TapCap](https://tapcap.dev) - UI の自動操作を App Store プレビューやデモ動画に変換し、すべてのタッチを描画するツール。 [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
+* [TapCap](https://tapcap.dev) - UI の自動操作のすべてのタッチを、光る、火花が散る、画面が水のようにゆがむといった Metal シェーダーのエフェクトで表示し、App Store プレビューやデモ動画にするツール。 [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
 * [tapflow](https://tapflow.dev) - チームが既に持っている Mac 上で、iOS シミュレーターと Android エミュレーターをブラウザからテストできるセルフホスト型ツール。 [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - XCTestのテストをSwift Testingへ変換するツール。
 * [TeXstudio](http://www.texstudio.org) - LaTeXドキュメントを作成するための統合執筆環境。 [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]

@@ -540,7 +540,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - App gratuito e de código aberto para gerenciar e alternar hosts. [![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
 * [Switzy](https://github.com/yefga/Switzy) - Ferramenta de código aberto para alternar identidades Git e gerenciar chaves SSH. [![][OSS]](https://github.com/yefga/Switzy) ![][FREE]
 * [SYM](https://github.com/zqqf16/SYM) - Aplicativo com interface gráfica para simbolicar logs de falhas de apps iOS. [![][OSS] ![][FREE]](https://github.com/zqqf16/SYM)
-* [TapCap](https://tapcap.dev) - Transforma automações de UI em prévias da App Store e vídeos de demonstração, com cada toque desenhado. [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
+* [TapCap](https://tapcap.dev) - Mostra cada toque de uma automação de UI, com efeitos de shaders Metal que brilham, soltam faíscas e deformam a tela como água. Transforma a automação em prévia da App Store ou vídeo de demonstração. [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
 * [tapflow](https://tapflow.dev) - Ferramenta self-hosted para testar simuladores iOS e emuladores Android pelo navegador, em Macs que sua equipe já possui. [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - Ferramenta para converter suítes de testes XCTest para Swift Testing.
 * [TeXstudio](https://www.texstudio.org) - Ambiente de escrita integrado para criar documentos LaTeX. [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]
