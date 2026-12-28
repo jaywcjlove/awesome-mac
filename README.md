@@ -2423,6 +2423,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - GameStream client for PCs (Windows, Mac, Linux, and Steam Link). [![][OSS]](https://github.com/moonlight-stream/moonlight-qt) ![][FREE]
 * [Parsec](https://parsec.app) - Low-latency remote desktop and game streaming tool.
 * [paneshare](https://nexobe.github.io/paneshare/) - Share individual macOS windows between Macs as native windows. [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
+* [Proteus](https://argonixy.com/proteus/) - Shows and controls Apple silicon Macs and Ubuntu desktops from another Mac over the local network, including an old iMac used as a wireless monitor (paid).
 * [RealVNC](https://www.realvnc.com) - The original and best software for remote access across desktop and mobile.
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - Remote connection manager for multiple protocols. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - Yet another remote desktop software. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
