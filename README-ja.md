@@ -1834,6 +1834,7 @@ Awesome Mac
 * [Pulse](https://github.com/emgeorrk/pulse) - CPU、メモリ、温度、ファン、ネットワーク、ディスク、電力、バッテリーの状態をリアルタイム表示するメニューバー型システムモニター。 [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
 * [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) - 自分のペットが CPU 負荷に合わせて走る軽量なメニューバーモニターで、GPU・メモリ・スワップの使用状況も確認できます。 [![][OSS]](https://github.com/aliaksandryasiukatsis/purrcore) ![][FREE] ![][NAT]
 * [Quickgif](https://quickgif.app/) - GIFを素早く見つけて共有。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6744745027?platform=mac)
+* [Receiver Bar](https://tomfranssen.nl/apps/receiverbar/) - Denon、Marantz、Yamaha、Onkyo、Pioneer、IntegraのAVレシーバーをローカルネットワーク経由で操作するリモコン。 [![][APP]](https://apps.apple.com/app/id6832269660?platform=mac) ![][NAT]
 * [Reminders MenuBar](https://github.com/DamascenoRafael/reminders-menubar/) - リマインダーを表示・操作するシンプルなmacOSメニューバーアプリ。 [![][OSS]](https://github.com/DamascenoRafael/reminders-menubar/) ![][FREE]
 * [RewriteBar](https://rewritebar.com/) - AIの支援でテキストを書くのを助けるmacOSメニューバーアプリ。
 * [Second Clock](https://sindresorhus.com/second-clock) - メニューバーに別のタイムゾーンの時計を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6450279539?platform=mac)
