@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:55:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:01:16 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>apksim</title>
+      <link>https://apksim.dev</link>
+      <guid isPermaLink="false">9d63a91f6bde857d806142bacf4d97f2229d1f82:apksim</guid>
+      <pubDate>Mon, 28 Dec 2026 14:01:16 GMT</pubDate>
+      <category>开发者工具 / 开发者实用工具</category>
+      <description>Category: 开发者工具 / 开发者实用工具
+App: apksim
+Description: 开源工具，在 Apple Silicon 上以单个进程运行 Android APK 及其 UI 测试，无需 Android 模拟器或虚拟机。
+Website: https://apksim.dev
+Open Source: https://github.com/aglose/apksim
+Commit: Add apksim to Developer Utilities (#6266)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9d63a91f6bde857d806142bacf4d97f2229d1f82</description>
+      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: apksim<br/>Description: 开源工具，在 Apple Silicon 上以单个进程运行 Android APK 及其 UI 测试，无需 Android 模拟器或虚拟机。<br/>Website: https://apksim.dev<br/>Open Source: https://github.com/aglose/apksim<br/>Commit: Add apksim to Developer Utilities (#6266)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9d63a91f6bde857d806142bacf4d97f2229d1f82]]></content:encoded>
+    </item>
     <item>
       <title>MyDay</title>
       <link>https://trymyday.com</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/d3ara1n/Polymerium
 Commit: Add Polymerium to Gaming Software (#6129)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/566b548ea72bbf1024fc000cf4a1258aab3d2372</description>
       <content:encoded><![CDATA[Category: 游戏软件<br/>App: Polymerium<br/>Description: 适用于 Apple Silicon Mac 的 Minecraft Java 版启动器，支持实例隔离和整合包管理，可直接浏览 Modrinth 和 CurseForge 上的资源。<br/>Website: https://polymerium.dearain.dev<br/>Open Source: https://github.com/d3ara1n/Polymerium<br/>Commit: Add Polymerium to Gaming Software (#6129)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/566b548ea72bbf1024fc000cf4a1258aab3d2372]]></content:encoded>
-    </item>
-    <item>
-      <title>Notchi</title>
-      <link>https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen</link>
-      <guid isPermaLink="false">5b6c6631a0e329f312a266d2fb11218fb83fab5c:Notchi</guid>
-      <pubDate>Tue, 22 Dec 2026 09:06:15 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: Notchi
-Description: Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key.
-Website: https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen
-Open Source: https://github.com/cyrus-cai/notchi
-Commit: Add Notchi to AI Tools (#6126)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5b6c6631a0e329f312a266d2fb11218fb83fab5c</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: Notchi<br/>Description: Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key.<br/>Website: https://notch.website/?utm_source=awesome-mac&amp;utm_medium=listing&amp;utm_campaign=evergreen<br/>Open Source: https://github.com/cyrus-cai/notchi<br/>Commit: Add Notchi to AI Tools (#6126)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5b6c6631a0e329f312a266d2fb11218fb83fab5c]]></content:encoded>
     </item>
   </channel>
 </rss>
