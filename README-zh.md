@@ -359,6 +359,7 @@ Awesome Mac
 * [Swiftify](https://objectivec2swift.com/#/xcode-extension/) - Xcode ＆ Finder 扩展 Objective-C 转 Swift 代码转换器
 * [Switzy](https://github.com/yefga/Switzy) - 用于切换 Git 身份并管理 SSH 密钥的开源工具。 [![][OSS]](https://github.com/yefga/Switzy) ![][FREE]
 * [SYM](https://github.com/zqqf16/SYM) - 一个图形化的崩溃日志解析工具。 [![][OSS] ![][FREE]](https://github.com/zqqf16/SYM)
+* [TapCap](https://tapcap.dev) - 将 UI 自动化流程变成 App Store 预览和演示视频，并绘制出每一次触摸。 [![][OSS]](https://github.com/AdeptusAstartes/TapCap) ![][FREE] ![][NAT]
 * [tapflow](https://tapflow.dev) - 自托管工具，在团队已有的 Mac 上通过浏览器测试 iOS 模拟器和 Android 模拟器。 [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - 将 XCTest 测试转换为 Swift Testing 的工具。
 * [TeXstudio](http://www.texstudio.org) - 集成创建 LaTeX 文档的写作环境。 [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]
