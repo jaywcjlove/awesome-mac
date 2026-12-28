@@ -750,6 +750,7 @@ Awesome Mac
 
 * [Docker](https://www.docker.com/) - 开源的应用容器引擎。 [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
 * [Berthly](https://berthly.net) - Apple container 工具的原生 GUI，支持菜单栏实时监控与拖拽构建镜像。 [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
+* [Burner](https://github.com/johnsusek/burner-mac-desktops-mcp) - 在后台运行额外的 macOS 桌面，AI 代理和 UI 测试无需虚拟机即可点击、输入和截图。 [![][OSS]](https://github.com/johnsusek/burner-mac-desktops-mcp) ![][FREE] ![][NAT]
 * [Gantry](https://github.com/getgantry/gantry) - 支持本地与 SSH 远程主机的一站式 Docker 图形化管理工具，内置 MCP 服务端能力。 [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 无需虚拟机即可运行 Linux 图形应用的 Wayland 合成器。 [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Apple container 运行时的原生 SwiftUI 工作区，支持实时资源监控和集成终端。 [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]

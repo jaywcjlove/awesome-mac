@@ -621,6 +621,7 @@ Awesome Mac
 
 * [Docker](https://www.docker.com/) - 운영체제 수준의 가상화. [![][OSS]](https://github.com/docker) ![][FREE]
 * [Berthly](https://berthly.net) - Apple container 도구용 네이티브 GUI. 메뉴바 실시간 모니터링과 드래그 앤 드롭 이미지 빌드 지원. [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
+* [Burner](https://github.com/johnsusek/burner-mac-desktops-mcp) - 추가 macOS 데스크톱을 백그라운드에서 실행해 AI 에이전트와 UI 테스트가 가상 머신 없이 클릭, 입력, 스크린샷 촬영을 할 수 있습니다. [![][OSS]](https://github.com/johnsusek/burner-mac-desktops-mcp) ![][FREE] ![][NAT]
 * [Gantry](https://github.com/getgantry/gantry) - 로컬과 SSH 원격 호스트를 통합 관리하는 Docker GUI 클라이언트로, MCP 서버를 내장. [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 가상 머신 없이 Linux GUI 앱을 실행할 수 있는 Wayland 컴포지터. [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - 실시간 리소스 모니터링과 통합 터미널을 제공하는 Apple container 런타임용 네이티브 SwiftUI 작업 공간. [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]

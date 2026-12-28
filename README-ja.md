@@ -690,6 +690,7 @@ Awesome Mac
 
 * [Docker](https://www.docker.com/) - 強力なOSレベルの仮想化を実行するツール。 [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
 * [Berthly](https://berthly.net) - Appleのcontainerツール向けネイティブGUI。メニューバーでのライブ監視とドラッグ&ドロップでのイメージビルドに対応。 [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
+* [Burner](https://github.com/johnsusek/burner-mac-desktops-mcp) - 追加の macOS デスクトップをバックグラウンドで動かし、AI エージェントや UI テストが仮想マシンなしでクリック、入力、スクリーンショット撮影を行えるツール。 [![][OSS]](https://github.com/johnsusek/burner-mac-desktops-mcp) ![][FREE] ![][NAT]
 * [Gantry](https://github.com/getgantry/gantry) - ローカルと SSH リモートホストを一元管理できる Docker GUI クライアントで、MCP サーバーを内蔵。 [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 仮想マシンなしでLinux GUIアプリを動かせるWaylandコンポジター。 [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Appleのcontainerランタイム向けネイティブSwiftUIワークスペースで、リアルタイムのリソース監視と統合ターミナルに対応。 [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]

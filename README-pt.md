@@ -650,6 +650,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Docker](https://www.docker.com/) - Poderoso, realiza virtualização em nível de sistema operacional. [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
 * [Berthly](https://berthly.net) - GUI nativa para a ferramenta de contêineres da Apple, com monitoramento na barra de menus e criação de imagens por arrastar e soltar. [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
+* [Burner](https://github.com/johnsusek/burner-mac-desktops-mcp) - Executa áreas de trabalho macOS adicionais em segundo plano, onde agentes de IA e testes de UI podem clicar, digitar e fazer capturas de tela sem máquina virtual. [![][OSS]](https://github.com/johnsusek/burner-mac-desktops-mcp) ![][FREE] ![][NAT]
 * [Gantry](https://github.com/getgantry/gantry) - Cliente de gerenciamento do Docker para hosts locais e remotos via SSH, com suporte integrado a servidor MCP para fluxos de agentes. [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - Compositor Wayland para executar apps GUI do Linux sem máquina virtual. [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Workspace SwiftUI nativo para o runtime de contêineres da Apple, com monitoramento de recursos em tempo real e terminal integrado. [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]
