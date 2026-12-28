@@ -210,7 +210,7 @@ Awesome Mac
 * [Alook](https://alook.ai/) - 开源、本地优先的群聊，让人与 Claude Code、Codex 等编程代理在共享房间协作。 [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Android 的官方 IDE，基于 Intellij IDEA。 [![][OSS]](http://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Aurora Editor](https://auroraeditor.com/) - 适用于 macOS 的轻量级代码编辑器 (IDE)。 [![][OSS]](https://github.com/AuroraEditor/AuroraEditor)
-* [Brackets](http://brackets.io) - Adobe 推出的 Brackets 免费/开源编辑器。[![][OSS]](https://github.com/adobe/brackets/) ![][FREE]
+* [Brackets](http://brackets.io) - Adobe 推出的 Brackets 免费/开源编辑器。[![][OSS]](https://github.com/brackets-cont/brackets/) ![][FREE]
 * [BBEdit](http://www.barebones.com/products/bbedit/) - 强大的文件编辑器，用于编辑文件，文本文件及程序源代码。
 * [Neovim](https://github.com/neovim/neovim) - 专注于可扩展性和可用性的 Vim 分支。 [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [Nova](https://nova.app/) - 用于编写 Web 应用，长得漂亮的编辑器，Coda2 下一代编辑器。
