@@ -133,6 +133,7 @@
 
 * [mycli](https://github.com/dbcli/mycli) - 자동 완성 및 구문 강조 기능이 있는 MySQL용 CLI. [![][OSS]](https://github.com/dbcli/mycli) ![][FREE]
 * [pgcli](https://www.pgcli.com) - 자동 완성 및 구문 강조 기능이 있는 Postgres용 명령줄 인터페이스.
+* [RowSafe](https://rowsafe.sh) - 데이터베이스에 직접 연결하여 PostgreSQL 상태 점검, 쿼리 진단 및 튜닝을 수행하는 Apache-2.0 라이선스 CLI입니다. [![][OSS]](https://github.com/rowsafe/rowsafe) ![][FREE]
 
 ## 미디어
 

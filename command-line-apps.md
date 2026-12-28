@@ -131,6 +131,7 @@ A curated list of useful command line apps
 
 * [mycli](https://github.com/dbcli/mycli) - CLI for MySQL that can do auto-completion and syntax highlighting. [![][OSS]](https://github.com/dbcli/mycli) ![][FREE]
 * [pgcli](https://www.pgcli.com) - Pgcli is a command line interface for Postgres with auto-completion and syntax
+* [RowSafe](https://rowsafe.sh) - Apache-2.0 CLI for PostgreSQL health checks, query diagnostics and tuning through a direct database connection. [![][OSS]](https://github.com/rowsafe/rowsafe) ![][FREE]
 
 ## Media
 
