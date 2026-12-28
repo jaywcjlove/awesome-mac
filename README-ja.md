@@ -1132,6 +1132,7 @@ Awesome Mac
 * [Orchbee](https://orchbee.com) - Claude Code、Codex、Antigravity CLI など 33 のコーディングエージェントをそれぞれ専用のターミナルで並べて実行し、ウィンドウを閉じても動かし続けるオープンソースアプリ。 [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
 * [Oya Factory (Keel)](https://oyafactory.com) - コーディングエージェントを個別の Git ブランチで実行し、変更とテスト結果を確認できるデスクトップのソフトウェアファクトリー。 [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - コンパイル済みの PDF に直接注釈を付け、Claude Code、Codex、Cursor などのコーディングエージェントを分離された Git ワークツリーで実行し、組版済みの前後差分でレビューしてマージできるオープンソースのデスクトップアプリ。 [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
+* [Phosphene](https://phosphene.video/ja/) - Apple MLX ネイティブのオープンソース完全オフライン Mac 制作スタジオ。非破壊マルチレイヤー写真編集、音声付き動画生成、24 言語音声合成、オフライン楽曲生成、10 ツール構成のローカル MCP サーバーを搭載。 [![][OSS]](https://github.com/mrbizarro/Phosphene) ![][FREE]
 * [PinShell](https://pinshell.looplooptech.com/) - AI エージェントが MCP や CLI 経由でコンテンツを表示し、質問し、ページイベントを受け取れるオープンソースの常時最前面 HTML ウィンドウ。 [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
 * [Pi Bot](https://pibot.space) - OS サンドボックス内で Claude Code、Codex、Cursor、Ollama や自分の API キーを動かせるオープンソースのローカルファースト AI エージェントチームアプリ。変化検知のみの 0 トークン定期実行、MCP、モバイル承認に対応。 [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
 * [PodLocal](https://podlocal.madvincent.app/ja/) - Apple公証済みのオープンソースSwiftUIポッドキャストクライアント＆ローカルAIノートスタジオ。Apple Siliconで75倍速のMLX/CoreML話者分離文字起こし、バイリンガル要約、ライブラリ横断Q&A、Obsidian/Notion/Ankiなど11形式の出力に対応。 [![][OSS]](https://github.com/JinghaoZhao/podlocal) ![][FREE] ![][NAT]
