@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:29:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:32:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Tabletist</title>
+      <link>https://igor.works/tabletist/</link>
+      <guid isPermaLink="false">99a371a9141d769be11391941a9c5755664848fd:Tabletist</guid>
+      <pubDate>Mon, 28 Dec 2026 06:32:29 GMT</pubDate>
+      <category>Developer Tools / Databases</category>
+      <description>Category: Developer Tools / Databases
+App: Tabletist
+Description: Fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite, BigQuery, Redis and CSV/Parquet/JSON/Excel files.
+Website: https://igor.works/tabletist/
+Open Source: https://github.com/igor-alexandrov/tabletist
+Commit: Add Tabletist to Databases in five languages (#6208)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99a371a9141d769be11391941a9c5755664848fd</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Databases<br/>App: Tabletist<br/>Description: Fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite, BigQuery, Redis and CSV/Parquet/JSON/Excel files.<br/>Website: https://igor.works/tabletist/<br/>Open Source: https://github.com/igor-alexandrov/tabletist<br/>Commit: Add Tabletist to Databases in five languages (#6208)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/99a371a9141d769be11391941a9c5755664848fd]]></content:encoded>
+    </item>
     <item>
       <title>Hone</title>
       <link>https://github.com/dvd90/hone</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/madarco/agentbox
 Commit: Add AgentBox to AI Tools (#6074)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: AgentBox<br/>Description: Open-source menu bar app and CLI that runs Claude Code, Codex or any agent in parallel, each in an isolated box on your Mac or in the cloud, with your skills, memories and subscription.<br/>Website: https://agent-box.sh<br/>Open Source: https://github.com/madarco/agentbox<br/>Commit: Add AgentBox to AI Tools (#6074)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd]]></content:encoded>
-    </item>
-    <item>
-      <title>KChess</title>
-      <link>https://ketansingrole.github.io/KChess/</link>
-      <guid isPermaLink="false">e6635da3589bcf9e5da92168051fbcfbc7835392:KChess</guid>
-      <pubDate>Mon, 21 Dec 2026 03:54:26 GMT</pubDate>
-      <category>Gaming Software</category>
-      <description>Category: Gaming Software
-App: KChess
-Description: Open-source chess app to play Stockfish or rated games on Lichess, review games with Stockfish, and train with Lichess puzzles.
-Website: https://ketansingrole.github.io/KChess/
-Commit: Add KChess to Gaming Software (#6073)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392</description>
-      <content:encoded><![CDATA[Category: Gaming Software<br/>App: KChess<br/>Description: Open-source chess app to play Stockfish or rated games on Lichess, review games with Stockfish, and train with Lichess puzzles.<br/>Website: https://ketansingrole.github.io/KChess/<br/>Commit: Add KChess to Gaming Software (#6073)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392]]></content:encoded>
     </item>
   </channel>
 </rss>
