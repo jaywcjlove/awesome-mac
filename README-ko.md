@@ -967,6 +967,7 @@ Awesome Mac
 * [Tivano](https://tivano.app/) - Claude Code, Codex 등 코딩 에이전트 CLI를 리드 에이전트와 서브 에이전트 팀으로 실행하는 네이티브 macOS 작업 공간. [![][OSS]](https://github.com/elijah7x/tivano) ![][FREE] ![][NAT]
 * [TokenMeter](https://priyans-hu.github.io/tokenmeter/) - Claude Code 사용량, 속도 제한, 비용, 활동 히트맵을 추적하는 도구. [![][OSS]](https://github.com/Priyans-hu/tokenmeter) ![][FREE]
 * [TokenTracker](https://www.tokentracker.cc) - 20개 이상의 AI 코딩 도구의 토큰 사용량과 비용을 추적하는 로컬 우선 메뉴바 앱과 CLI 도구. [![][OSS]](https://github.com/mm7894215/TokenTracker) ![][FREE]
+* [TokPulse](https://redbridgestudio.com/tokpulse/) - Claude Code, Codex CLI, Cursor의 실시간 토큰 사용량, 구독 ROI, 활성 서브 에이전트를 로컬에서 추적하는 865 KB 초경량 네이티브 macOS 플로팅 HUD 및 메뉴 막대 앱. ![][NAT]
 * [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) - Claude와 Codex의 사용 한도와 초기화 시간을 보여 주고, Fn으로 상태 및 앱 독 레이어로 전환할 수 있는 오픈 소스 Touch Bar 앱. [![][OSS]](https://github.com/Genesius001/touchbar-layers) ![][FREE] ![][NAT]
 * [Tura](https://turaai.net/) - Tura는 모호한 역량 주장, 근거 없는 토큰 절약 확장 프로그램, 저장소를 이해하기 전에 변경하는 에이전트에 지친 개발자를 위한 로컬 오픈 소스 코딩 에이전트입니다. [![][OSS]](https://github.com/Tura-AI/tura) ![][FREE]
 * [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - 저사양 8 GB M 시리즈 Mac에서도 Google의 Gemma AI(26B-A4B MoE)를 사용자 기기에서 프라이버시를 보호하며 실행하는 ChatGPT 스타일의 네이티브 Mac 앱. [![][OSS]](https://github.com/drumih/turbo-fieldfare) ![][FREE] ![][NAT]
