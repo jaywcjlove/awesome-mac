@@ -171,6 +171,7 @@ Awesome Command Line Apps
 * [bash-it](https://github.com/Bash-it/bash-it) - bash版のoh-my-zsh。 ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - シンタックスハイライトとGit統合を備えた`cat(1)`クローン。 [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - バッテリーの最大充電量を制限するmacOSコマンドラインユーティリティ。 [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
+* [bowltop](https://github.com/studysnack/bowltop) - 実行中のプロセスが魚になって泳ぎ、ポートを使うプログラムを探して残ったサーバーを終了できるオープンソースのターミナル水槽。 [![][OSS]](https://github.com/studysnack/bowltop) ![][FREE]
 * [Clipport](https://github.com/arihantsethia/clipport) - MacのクリップボードテキストやスクリーンショットをリモートのiTerm SSHセッションへ貼り付け。 [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [ccat](https://github.com/jingweno/ccat) - catと同様に動作するが、シンタックスハイライト付きでコンテンツを表示するカラーリングcat。 [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
 * [ClamAV](https://www.clamav.net/) - クロスプラットフォームのオープンソースアンチウイルスエンジン。 [![][OSS]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
