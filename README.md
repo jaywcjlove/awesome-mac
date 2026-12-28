@@ -22,6 +22,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 - [Games](#games)
 - [IDE (Integrated development environment)](#ide-integrated-development-environment)
 - [Messaging](#messaging)
+- [Music](#music)
 - [Organisational](#organisational)
 - [Photo and Video](#photo-and-video)
 - [Productivity](#productivity)
@@ -198,6 +199,13 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Download: [Download](https://desktop.telegram.org)
 * **Textual** - The world's most popular application for interacting with IRC on OS X.
   * Website: [codeux.com/textual](https://www.codeux.com/textual)
+
+## Music
+*Apps to listen to your music*
+
+* **Petunia** - Unofficial YouTube Music app with synced lyrics and video, in a window that takes the colors of whatever is playing. Free and open source.
+  * Website: [petunia.tuguidragos.com](https://petunia.tuguidragos.com/)
+  * Releases: [Releases](https://github.com/TuguiDragos/Petunia/releases)
 
 ## Organisational
 *Apps to organize your life like calendars or task lists*
