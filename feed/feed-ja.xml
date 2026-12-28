@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:12:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:13:03 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Detour</title>
+      <link>https://detourssh.com/</link>
+      <guid isPermaLink="false">7971fd5e65a6e4d098ccc23e37ad86d4348e5c12:Detour</guid>
+      <pubDate>Mon, 28 Dec 2026 08:13:03 GMT</pubDate>
+      <category>ターミナルアプリ</category>
+      <description>Category: ターミナルアプリ
+App: Detour
+Description: Git や共有フォルダ経由の暗号化同期に対応し、ホストごとにアクセス権を設定できる SSH・SFTP クライアント。
+Website: https://detourssh.com/
+Open Source: https://github.com/INotSleep/Detour
+Commit: Add Detour to Terminal Apps (#6217)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7971fd5e65a6e4d098ccc23e37ad86d4348e5c12</description>
+      <content:encoded><![CDATA[Category: ターミナルアプリ<br/>App: Detour<br/>Description: Git や共有フォルダ経由の暗号化同期に対応し、ホストごとにアクセス権を設定できる SSH・SFTP クライアント。<br/>Website: https://detourssh.com/<br/>Open Source: https://github.com/INotSleep/Detour<br/>Commit: Add Detour to Terminal Apps (#6217)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7971fd5e65a6e4d098ccc23e37ad86d4348e5c12]]></content:encoded>
+    </item>
     <item>
       <title>Isola</title>
       <link>https://github.com/petanikajj/Isola</link>
@@ -722,21 +737,6 @@ Open Source: https://github.com/Dazfasta/hypermouse
 Commit: Add Hypermouse to Productivity (#6087)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/10e0da4e5af3c176796b378041913237b44b3eb0</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Hypermouse<br/>Description: どんなマウスでもアプリごとに全ボタンを割り当て直せるツール。マクロ、連射、タップ/長押しに対応し、押したボタンをリアルタイムで表示。<br/>Open Source: https://github.com/Dazfasta/hypermouse<br/>Commit: Add Hypermouse to Productivity (#6087)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/10e0da4e5af3c176796b378041913237b44b3eb0]]></content:encoded>
-    </item>
-    <item>
-      <title>OSMates</title>
-      <link>https://osmates.com/</link>
-      <guid isPermaLink="false">c2cb8d5ce70bac2fe9416519488c80d540a64e3e:OSMates</guid>
-      <pubDate>Mon, 21 Dec 2026 07:14:28 GMT</pubDate>
-      <category>開発ツール / 仮想化</category>
-      <description>Category: 開発ツール / 仮想化
-App: OSMates
-Description: Apple シリコン搭載 Mac で Windows 11、Linux、macOS の仮想マシンを動かすアプリで、コマンドラインツールと AI エージェント向けの MCP サーバーに対応。
-Website: https://osmates.com/
-Open Source: https://github.com/osmates/osmates
-Commit: Add OSMates to Virtualization (#6086)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2cb8d5ce70bac2fe9416519488c80d540a64e3e</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 仮想化<br/>App: OSMates<br/>Description: Apple シリコン搭載 Mac で Windows 11、Linux、macOS の仮想マシンを動かすアプリで、コマンドラインツールと AI エージェント向けの MCP サーバーに対応。<br/>Website: https://osmates.com/<br/>Open Source: https://github.com/osmates/osmates<br/>Commit: Add OSMates to Virtualization (#6086)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c2cb8d5ce70bac2fe9416519488c80d540a64e3e]]></content:encoded>
     </item>
   </channel>
 </rss>
