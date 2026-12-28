@@ -2047,6 +2047,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [2Do](https://www.2doapp.com/) - Nice todo app.
 * [Fantastical](https://flexibits.com/fantastical) - The calendar app you won't be able to live without.
 * [Focus](https://meaningful-things.com/focus) - Beautiful pomodoro-based time manager. [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)
+* [Focused](https://github.com/YSCCC-learner/Focused) - Standalone native SwiftUI productivity suite with floating radial todo orb, Focus Sticky Bar, local reminders, routine countdowns, and expense tracker. [![][OSS]](https://github.com/YSCCC-learner/Focused) ![][FREE] ![][NAT]
 * [Focused Work: Focus Timer](https://focusedwork.app) - A simple, flexible Focus Timer. [![][APP]](https://apps.apple.com/us/app/focused-work-focus-timer/id1523968394?uo=4&platform=mac)
 * [Lunatask](https://lunatask.app) - An all-in-one encrypted to-do list, habit and mood tracker, journaling and notes app. ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunatask-a-better-to-do-list/id1583719331?platform=mac)
 * [Lotti](https://matthiasn.github.io/lotti/) - Private logbook for tasks, time tracking, journaling and habits, with end-to-end encrypted sync and optional AI agents. [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]

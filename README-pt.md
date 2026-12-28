@@ -1834,6 +1834,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [2Do](https://www.2doapp.com/) - Aplicativo de tarefas legal.
 * [Fantastical](https://flexibits.com/fantastical) - O aplicativo de calendário sem o qual você não vai conseguir viver.
 * [Focus](https://meaningful-things.com/focus) - Gerenciador de tempo bonito baseado na técnica Pomodoro. [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)
+* [Focused](https://github.com/YSCCC-learner/Focused) - Suíte de produtividade nativa em SwiftUI independente com esfera radial de tarefas flutuante, barra de foco fixa, lembretes locais, contagem regressiva e controle de despesas. [![][OSS]](https://github.com/YSCCC-learner/Focused) ![][FREE] ![][NAT]
 * [Focused Work: Focus Timer](https://focusedwork.app) - Um Timer de Foco simples e flexível. [![][APP]](https://apps.apple.com/us/app/focused-work-focus-timer/id1523968394?uo=4&platform=mac)
 * [Lunatask](https://lunatask.app) - Um aplicativo tudo-em-um criptografado para lista de tarefas, hábitos, humor, diário e anotações. ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunatask-a-better-to-do-list/id1583719331?platform=mac)
 * [Lotti](https://matthiasn.github.io/lotti/) - Diário privado para tarefas, controle de tempo, diário e hábitos, com sincronização criptografada de ponta a ponta e agentes de IA opcionais. [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
