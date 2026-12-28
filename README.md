@@ -367,6 +367,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **OfferWoo** - Resume-grounded interview prep and real-time coaching app for macOS.
   * Website: [offerwoo.com/en](https://offerwoo.com/en/)
   * Download: [Download](https://offerwoo.com/en/download/)
+* [Whispur](https://whispur.app) - Menu-bar voice dictation for macOS with local-first NVIDIA Parakeet and Apple STT, optional cloud providers, and optional AI cleanup. [![][OSS]](https://github.com/sophiie-ai/whispur) ![][FREE]
 
 ## Utilities
 *A list of tools to ease up your work with Mac OS X*
