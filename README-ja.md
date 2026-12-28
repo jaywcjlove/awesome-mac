@@ -2253,6 +2253,7 @@ Awesome Mac
 * [MergeFolders](https://github.com/Davin-X/mergefolders) - フォルダを結合し、同名ファイルを上書きせずに残す、オープンソースのFinder拡張機能とCLI。 [![][OSS]](https://github.com/Davin-X/mergefolders) ![][FREE]
 * [fman](https://fman.io) - Sublime Textの機能を統合した初のデュアルペインファイルマネージャー。
 * [ForkLift](http://binarynights.com/forklift/) - macOS向けの最も先進的なデュアルペインファイルマネージャー＆ファイル転送クライアント。
+* [OtterSeek](https://www.otterpier.com/ja/otterseek/) - 取り外した外付けドライブのファイルも探せて、どのドライブを接続すればよいかがわかるファイル検索アプリ。 ![][FREE]
 * [Path Finder](http://www.cocoatech.com/pathfinder/) - ファイル管理アプリ。
 * [PC Mode](https://github.com/getguruhat/PCMode) - Windowsの操作感をMacに持ち込む無料アプリ。Deleteキーで Finder から削除、⌘X と ⌘V でファイルを切り取り・移動、⌘Tab でウィンドウごとに切り替え。 [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [QSpace](https://qspace.awehunt.com) - クリーンで効率的なマルチビューファイルマネージャー。 [![][APP]](https://apps.apple.com/us/app/id1469774098?platform=mac)
