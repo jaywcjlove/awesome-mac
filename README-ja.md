@@ -790,6 +790,7 @@ Awesome Mac
 * [ShellLeap](https://shellleap.com) - グループで保存できるホスト、タブ、分割ペイン、2 ペインのファイルブラウザー、ジャンプホスト、ポートフォワーディング、暗号化されたローカル保管庫を備えたオープンソースの SSH・SFTP クライアント。 [![][OSS]](https://github.com/shareefsakk2/shellleap) ![][FREE]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - ターミナル、セッション管理、現在のディレクトリに追従する SFTP ブラウザを備えたクロスプラットフォームの SSH クライアント。 [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - タブ、分割ペイン、SFTP/SCP ファイルマネージャーを備え、PuTTY のセッションをワンクリックで取り込める PuTTY 互換の SSH・Telnet・シリアルターミナル。 [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
+* [SSH Tool](https://github.com/CNVioletTech/ssh-tool) - デュアルペイン SFTP、エージェントレス Linux 監視、内蔵ポートフォワーディング、オフライン優先 AI アシスタント、任意のセルフホスト E2EE クラウド同期を備えた Rust + GPUI 製クロスプラットフォームネイティブ SSH・SFTP・Telnet・シリアル・RDP クライアント。 [![][OSS]](https://github.com/CNVioletTech/ssh-tool) ![][FREE]
 * [Tabby (formerly Terminus)](https://github.com/Eugeny/tabby) - TypeScriptで構築された無料のターミナルツール。Hyperに強く触発されている。 [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
 * [Tako](https://takocore.com) - セッションサイドバー、タイル型とフローティングのペイン、全タブの履歴検索を備えたネイティブ macOS ターミナル。Rust 製エンジンは iOS の SSH アプリでも動作。 [![][OSS]](https://github.com/alex09x/tako) ![][FREE]
 * [Termius](https://www.termius.com/) - Mac用の美しいSSHおよびSFTPクライアント。モバイルでも利用可能。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/termius-terminal-ssh-client/id549039908?platform=mac)

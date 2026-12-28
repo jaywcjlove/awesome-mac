@@ -527,6 +527,7 @@ Awesome Mac
 * [ShellLeap](https://shellleap.com) - 开源 SSH 和 SFTP 客户端，支持分组保存主机、标签页、分屏、双栏文件浏览器、跳板机、端口转发和加密的本地保险库。 [![][OSS]](https://github.com/shareefsakk2/shellleap) ![][FREE]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - 跨平台 SSH 客户端，集成终端、会话管理器和跟随当前目录的 SFTP 文件浏览器。 [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - 兼容 PuTTY 的 SSH、Telnet 和串口终端，支持标签页、分屏、SFTP/SCP 文件管理器，并可一键导入 PuTTY 会话。 [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
+* [SSH Tool](https://github.com/CNVioletTech/ssh-tool) - 基于 Rust + GPUI 的跨平台原生 SSH、SFTP、Telnet、串口与 RDP 桌面客户端，内置双栏 SFTP、免 Agent Linux 实时监控、端口转发、离线优先 AI 运维助手与可选自建端到端加密云同步。 [![][OSS]](https://github.com/CNVioletTech/ssh-tool) ![][FREE]
 * [Tabby (formerly Terminus)](https://github.com/Eugeny/terminus) - 免费的终端工具，基于 Web 技术的终端，用 TypeScript 写成的跨平台终端工具。深受 hyper 启发。 [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
 * [Tako](https://takocore.com) - 原生 macOS 终端，带会话侧边栏、平铺与浮动窗格，可搜索所有标签页的历史；其 Rust 引擎也用于 iOS SSH 应用。 [![][OSS]](https://github.com/alex09x/tako) ![][FREE]
 * [Termius](https://www.termius.com/) - 免费的终端工具，可以与 windows 平台的 xshell 媲美。 ![][FREE]
