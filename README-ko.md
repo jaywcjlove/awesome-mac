@@ -1619,6 +1619,7 @@ Awesome Mac
 * [nodh](https://nodh.dev) - BLAKE3 무결성 검증, S3 호환 스토리지 지원, 드라이브 연결 해제 상태에서도 오프라인 검색이 가능한 Rust 기반 오픈 소스 일반 파일 백업 앱 및 CLI. [![][OSS]](https://github.com/uttam-gelot/nodh) ![][FREE]
 * [neatly](https://alpozaydin.github.io/neatly/) - 다운로드, 스크린샷, 사진의 내용을 보고 자동으로 이름을 붙이는 AI 파일 이름 변경 도구. Apple Intelligence로 기기에서 실행. [![][OSS]](https://github.com/alpozaydin/neatly) ![][FREE] ![][NAT]
 * [cmd+x](https://apps.apple.com/app/cmd-x/id6754665762?platform=mac) - Ctrl+Opt+Delete로 활동 모니터를 실행하고 Finder에서 Cmd+X로 파일을 잘라 이동.
+* [Nuclr Commander](https://nuclr.dev) - 로컬 디스크, SFTP, S3, 데이터베이스, Kubernetes를 다루며 모든 변경 전에 확인을 요청하는 AI 코딩 에이전트를 내장한 듀얼 패널 파일 관리자. ![][FREE]
 * [Oka Unarchiver](https://okaapps.com/product/1441507725) - RAR와 암호 보호 압축 파일까지 다루는 압축 해제 도구. [![][APP]](https://apps.apple.com/app/id1441507725?pt=119209922&ct=github)
 * [PC Mode](https://github.com/getguruhat/PCMode) - Windows 사용 습관을 Mac으로 가져오는 무료 앱. Delete 키로 Finder에서 삭제하고, ⌘X와 ⌘V로 파일을 잘라 이동하며, ⌘Tab으로 창 단위로 전환. [![][OSS]](https://github.com/getguruhat/PCMode) ![][FREE] ![][NAT]
 * [SaneClick](https://saneclick.com) - Finder 우클릭 메뉴에 파일 작업, 변환, 개발자 액션을 추가하는 확장. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
