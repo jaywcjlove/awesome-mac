@@ -366,6 +366,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Comic Commander](https://krocon.de/products/comiccommander/) - Comic library browser and reader for CBZ, CBR, CB7, CBT, and PDF files. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [Drop2Read](https://escapism-commits.github.io/Drop2Read/en/?utm_source=github&utm_medium=referral&utm_campaign=awesome_mac&utm_content=en) - Send books and documents from Finder to your Kindle using Apple Mail. [![][OSS]](https://github.com/escapism-commits/Drop2Read) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - Ebook reader for CHM (Microsoft Compiled HTML help) files. [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
+* [Kerno](https://readkerno.com/) - Offline EPUB, PDF, FB2, MOBI, and CBZ reader for Safari and web with highlights, notes, and Obsidian/Anki export. ![][FREE] [![][APP]](https://apps.apple.com/us/app/kerno-epub-reader-for-safari/id6844272051?platform=mac)
 * [Kindle App](https://www.amazon.com/l/16571048011) - Amazon official reading app of kindle.
 * [Klib](https://klib.me/) - New way to manage highlights for Kindle and iBooks. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?platform=mac)
 * [Koodo Reader](https://www.koodoreader.com/en) - All-in-one eBook reader supporting over 15 formats. ![][FREE] [![][OSS]](https://github.com/koodo-reader/koodo-reader)
