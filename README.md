@@ -1261,6 +1261,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CutVoke](https://github.com/frankShan001/CutVoke) - Open-source, local-first video editor with a built-in MCP server, so AI agents and you edit the same multi-track timeline. [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - Free, cross-platform video editing, color grading, video effects and audio editing software.
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - Media player with broad audio and video format support.
+* [EncoX](https://encox.app) - Zero-settings video converter that turns MKV, AVI, MTS, and TS files into Apple-native MP4s for QuickTime, Photos, and Files on Apple Silicon Mac, iPhone, and iPad (26.6+). [![][APP]](https://apps.apple.com/app/id6828687837?ct=encox_awesomemac&pt=129146656&mt=8)
 * [Fader](https://github.com/pantafive/fader) - Menu bar volume mixer with per-app volume, one-click output switching, and Bluetooth headphone control. [![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - Offline file toolbox to compress videos to a target size, convert HEIC photos, and merge, split or sign PDFs. [![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - Per-app volume controller with multi-device output and 10-band EQ. [![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
