@@ -2392,6 +2392,7 @@ Awesome Mac
 * [Glass](https://glassdesk.dev) - Mac と Linux 向けの低遅延リモートデスクトップ。任意のブラウザから操作でき、操作する側には何もインストール不要。 [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - リモートMac、Tailscale検出、画面共有、SSH用の軽量メニューバーランチャー。 [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - エンドツーエンド暗号化に対応したオープンソースのリモートデスクトップ/リモートサポートツール。 [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
+* [KVM Remote](https://apps.apple.com/us/app/kvm/id6825457720?platform=mac) - KVMデバイス（NanoKVM、PiKVM、TinyPilot、BliKVM）、VNC、または専用のMacアプリで、Mac、iPhone、iPadからMacやPCを操作。Tailscale内蔵。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/kvm/id6825457720?platform=mac) ![][NAT]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRPのGUIクライアント。ワンクリックでローカルサービスをインターネットに公開。 [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - PC（Windows、Mac、Linux、Steam Link）向けGameStreamクライアント。 [![][OSS]](https://github.com/moonlight-stream/moonlight-qt) ![][FREE]
 * [Parsec](https://parsec.app) - 低遅延のリモートデスクトップ兼ゲームストリーミングツール。
