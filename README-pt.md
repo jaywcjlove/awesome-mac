@@ -757,6 +757,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Warp](https://www.warp.dev) - Warp é um terminal baseado em Rust, extremamente rápido, reimaginado do zero para funcionar como um aplicativo moderno. [![][OSS]](https://www.github.com/warpdotdev/warp)
 * [Wave](https://github.com/wavetermdev/waveterm) - Terminal de código aberto com visualização de arquivos, navegação web e ferramentas de IA integradas. [![][OSS]](https://github.com/wavetermdev/waveterm) ![][FREE]
 * [WezTerm](https://wezfurlong.org/wezterm/) - Emulador de terminal e multiplexador multiplataforma, acelerado por GPU, implementado em Rust. [![][OSS] ![][FREE]](https://github.com/wez/wezterm)
+* [XCOM-Mac](https://github.com/R-0xy/xcom-mac-serial) - Terminal serial para enviar e receber texto ou dados em hexadecimal e controlar os sinais DTR e RTS. [![][OSS]](https://github.com/R-0xy/xcom-mac-serial) ![][FREE] ![][NAT]
 * [Xylem](https://xylem.t1nkl.dev) - Terminal nativo para o Claude Code com abas que retomam suas sessões, acompanhamento de contexto e custo e um painel com as skills, MCP e git do projeto. [![][OSS]](https://github.com/t1nkl/xylem) ![][FREE]
 
 ## Design e Produto

@@ -697,6 +697,7 @@ Awesome Mac
 * [Warp](https://www.warp.dev) - 현대적인 앱처럼 작동하도록 재설계된 빠른 터미널. [![][OSS]](https://www.github.com/warpdotdev/warp)
 * [Wave](https://github.com/wavetermdev/waveterm) - 파일 미리보기, 웹 브라우징, AI 도구를 갖춘 오픈 소스 터미널. [![][OSS]](https://github.com/wavetermdev/waveterm) ![][FREE]
 * [WezTerm](https://wezfurlong.org/wezterm/) - Rust로 구현된 GPU 가속 터미널. [![][OSS] ![][FREE]](https://github.com/wez/wezterm)
+* [XCOM-Mac](https://github.com/R-0xy/xcom-mac-serial) - 텍스트와 16진수 데이터를 주고받고 DTR과 RTS를 제어할 수 있는 시리얼 터미널. [![][OSS]](https://github.com/R-0xy/xcom-mac-serial) ![][FREE] ![][NAT]
 * [Xylem](https://xylem.t1nkl.dev) - 탭별로 세션을 이어 가고 컨텍스트와 비용을 추적하며 프로젝트의 스킬, MCP, git 패널을 제공하는 Claude Code용 네이티브 터미널. [![][OSS]](https://github.com/t1nkl/xylem) ![][FREE]
 
 ## 디자인 및 제품
