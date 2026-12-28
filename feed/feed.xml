@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:06:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:08:54 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>nodh</title>
+      <link>https://nodh.dev</link>
+      <guid isPermaLink="false">1eaec4f92f9505dcc633c62ec84fd439c093828b:nodh</guid>
+      <pubDate>Mon, 28 Dec 2026 13:08:54 GMT</pubDate>
+      <category>Utilities / File Organization Tools</category>
+      <description>Category: Utilities / File Organization Tools
+App: nodh
+Description: Open-source plain-file backup app and CLI in Rust with BLAKE3 verification, S3-compatible storage support, and offline search across unplugged drives.
+Website: https://nodh.dev
+Open Source: https://github.com/uttam-gelot/nodh
+Commit: Add nodh to File Organization Tools (#6253)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1eaec4f92f9505dcc633c62ec84fd439c093828b</description>
+      <content:encoded><![CDATA[Category: Utilities / File Organization Tools<br/>App: nodh<br/>Description: Open-source plain-file backup app and CLI in Rust with BLAKE3 verification, S3-compatible storage support, and offline search across unplugged drives.<br/>Website: https://nodh.dev<br/>Open Source: https://github.com/uttam-gelot/nodh<br/>Commit: Add nodh to File Organization Tools (#6253)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1eaec4f92f9505dcc633c62ec84fd439c093828b]]></content:encoded>
+    </item>
     <item>
       <title>NexQ</title>
       <link>https://getnexq.com/</link>
@@ -723,20 +738,6 @@ Open Source: https://github.com/getLiveBridge/LiveBridge
 Commit: Add LiveBridge to AI Tools (EN/ZH/JA/KO/PT) (#6120)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c96dcb54e05e418131fdb09df75b3371e93d636a</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: LiveBridge<br/>Description: Open-source menu bar app for talking to Claude Code by voice: GPT-Live holds the conversation on your ChatGPT plan, and your open Claude Code session does the work.<br/>Website: https://getlivebridge.com<br/>Open Source: https://github.com/getLiveBridge/LiveBridge<br/>Commit: Add LiveBridge to AI Tools (EN/ZH/JA/KO/PT) (#6120)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c96dcb54e05e418131fdb09df75b3371e93d636a]]></content:encoded>
-    </item>
-    <item>
-      <title>Live Wallpaper</title>
-      <link>https://github.com/jeremiah123-luma/live-wallpaper</link>
-      <guid isPermaLink="false">65527344a2b0cd9e00243b171557a7ed0c0a6b28:Live Wallpaper</guid>
-      <pubDate>Tue, 22 Dec 2026 04:04:08 GMT</pubDate>
-      <category>Utilities / General Tools</category>
-      <description>Category: Utilities / General Tools
-App: Live Wallpaper
-Description: Menu bar app that plays animated 4K pixel-art scenes by Lukyan Art behind your desktop icons and switches them on a timer.
-Open Source: https://github.com/jeremiah123-luma/live-wallpaper
-Commit: Add Live Wallpaper to General Tools (#6117)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28</description>
-      <content:encoded><![CDATA[Category: Utilities / General Tools<br/>App: Live Wallpaper<br/>Description: Menu bar app that plays animated 4K pixel-art scenes by Lukyan Art behind your desktop icons and switches them on a timer.<br/>Open Source: https://github.com/jeremiah123-luma/live-wallpaper<br/>Commit: Add Live Wallpaper to General Tools (#6117)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28]]></content:encoded>
     </item>
   </channel>
 </rss>
