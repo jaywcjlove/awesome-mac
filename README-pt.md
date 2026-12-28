@@ -273,6 +273,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Scratch](https://www.ericli.io/scratch) - App de notas em Markdown leve, que funciona offline por padrão, com edição WYSIWYG e suporte a agentes de IA locais. [![][OSS]](https://github.com/erictli/scratch) ![][FREE]
 * [Splat](https://github.com/sventmueller/splat) - Editor de Markdown nativo para macOS, escrito em Rust, em que tanto o código-fonte quanto a pré-visualização ao vivo são editáveis. [![][OSS]](https://github.com/sventmueller/splat) ![][FREE] ![][NAT]
 * [Textus](https://textus.md) - Editor de Markdown WYSIWYG com matemática, tabelas, Mermaid e um assistente opcional de escrita com IA que funciona com modelos na nuvem ou locais. [![][OSS]](https://github.com/CatVinci-Studio/Textus) ![][FREE]
+* [TextWrite](https://textwrite.app) - Editor de Markdown com blocos reordenáveis, sumário ao vivo e tabelas. ![][FREE]
 * [Typeset](https://typeset.md) - Leitor nativo de Markdown para macOS com recarregamento ao vivo quando o arquivo muda e Quick Look no Finder. [![][OSS]](https://github.com/deeflect/typeset) ![][FREE] ![][NAT]
 * [Typora](https://www.typora.io/) - Editor de Markdown realmente minimalista, com pré-visualização ao vivo sem emendas.
 * [Ulysses](https://www.ulyssesapp.com/features/) - O melhor app de escrita para Mac, iPad e iPhone.
