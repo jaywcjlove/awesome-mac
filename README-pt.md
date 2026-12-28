@@ -1123,6 +1123,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - App independente para a barra de menus do macOS que faz transferências bidirecionais com o Google Quick Share em dispositivos Android compatíveis, além de USB MTP, compartilhamento pelo Finder, ferramentas de QR e interoperabilidade experimental com Windows. ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - Um app não oficial do Google Nearby Share/Quick Share para macOS. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Rclone UI](https://rcloneui.com/) - A interface gráfica para Rclone e S3. [![][APP]](https://apps.apple.com/app/rclone-ui/id6756127598?platform=mac) [![][OSS]](https://github.com/rclone-ui/rclone-ui) ![][FREE]
+* [skiff](https://github.com/seeeeeeong/skiff) - App da barra de menus que envia arquivos e texto entre o Mac e o navegador do celular pela rede Wi-Fi local, sem instalar nada no celular. [![][OSS]](https://github.com/seeeeeeong/skiff) ![][FREE]
 * [Transmit](https://panic.com/transmit/) - Cliente FTP altamente flexível e intuitivo, com suporte a SFTP, S3 e iDisk/WebDAV.
 
 ## Ferramentas de Recuperação de Dados
