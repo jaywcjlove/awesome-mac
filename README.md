@@ -395,6 +395,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CineNotch** - Docks Safari and Chrome Picture in Picture into the MacBook notch so the video isn't over your work. Paid, open source (GPLv3).
   * Website: [cinenotch.cam](https://cinenotch.cam)
   * Releases: [Releases](https://github.com/NikOneZ1/cinenotch/releases)
+* **Circularity** - Free, open-source file converter. Tap a key while dragging a file and drop it on a wheel to convert it, shrink it to fit an email, or copy its text.
+  * Website: [circularity.pages.dev](https://circularity.pages.dev/)
+  * Releases: [Releases](https://github.com/kunal12krishna/Circularity/releases)
 * **CleanBit** - Sandboxed Mac App Store disk space cleaner with per-item impact notes, Trash recovery, and developer/AI tool cache cleanup. Free scan and 2 free cleans, with subscription or one-time lifetime options.
   * Website: [getcleanbit.app](https://getcleanbit.app/)
   * Mac App Store: [Mac App Store](https://apps.apple.com/app/apple-store/id6829159531?pt=127116872&ct=github-list&mt=8)
