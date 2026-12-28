@@ -329,6 +329,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tisty](https://www.tisty.app/) - Espaço de trabalho local-first e de código aberto para notas, documentos e tarefas em Markdown puro, com sincronização criptografada opcional e servidor MCP local. [![][OSS]](https://github.com/rgdevment/Tisty) ![][FREE]
 * [VNote](https://docs.vnote.fun) - Aplicativo de anotações em Markdown de código aberto, com editor refinado. [![][OSS]](https://github.com/vnotex/vnote/) ![][FREE]
 * [Zettel](https://github.com/AlexW00/Zettel) - Aplicativo de anotações minimalista e sem distrações, com Markdown e organização por hashtags. [![][OSS]](https://github.com/AlexW00/Zettel) [![][APP]](https://apps.apple.com/app/zettel-quick-notes/id6748525244?platform=mac)
+* [Whispur](https://whispur.app) - Ditado por voz na barra de menus do macOS com NVIDIA Parakeet e Apple STT locais, provedores em nuvem e limpeza por IA opcionais. [![Open-Source Software][oss icon]](https://github.com/sophiie-ai/whispur) ![Freeware][freeware icon]
 
 ### Diário
 

@@ -1159,6 +1159,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Yardlet](https://yardlet.app) - Open-source app for running Codex, Claude Code and other coding agent CLIs side by side in one window, using each agent's own sign-in and session history. [![][OSS]](https://github.com/zzunkie/yardlet) ![][FREE] ![][NAT]
 * [YUI](https://github.com/yw0nam/YUI) - Desktop app where a VRM character lives on your screen as the body of the AI agent you already run (OpenClaw, Hermes Agent, or any OpenAI-compatible model), talking with her own voice. ![][FREE]
 * [KuroCat](https://kurocat.org/en/) - Open-source 3D/2D transparent desktop typing cat and AI coding companion built with Rust and Tauri v2, featuring OS-level password privacy guard, OBS alpha overlay, and a built-in MCP server. [![][OSS]](https://github.com/qianyiai/KuroCat) ![][FREE]
+* [Whispur](https://whispur.app) - Menu-bar voice dictation for macOS with local-first NVIDIA Parakeet and Apple STT, optional cloud providers, and optional AI cleanup. [![Open-Source Software][oss icon]](https://github.com/sophiie-ai/whispur) ![Freeware][freeware icon]
 
 
 ## Communication
