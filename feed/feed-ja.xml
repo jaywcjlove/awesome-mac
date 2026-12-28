@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:01:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:09:13 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Qampanion</title>
+      <link>https://qampanion.com/</link>
+      <guid isPermaLink="false">c628d432a14fbefdd4a607c5e06de3af02bf54c1:Qampanion</guid>
+      <pubDate>Mon, 28 Dec 2026 14:09:13 GMT</pubDate>
+      <category>開発ツール / API開発と分析</category>
+      <description>Category: 開発ツール / API開発と分析
+App: Qampanion
+Description: ビジュアルテストエディター、スクリーンショット比較、APIリクエスト、MCP連携を備えたiOSおよびAndroid向けのE2E・回帰テストツール。
+Website: https://qampanion.com/
+Open Source: https://github.com/qampanion/qampanion
+Commit: Add Qampanion to API Development and Analysis (#6267)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c628d432a14fbefdd4a607c5e06de3af02bf54c1</description>
+      <content:encoded><![CDATA[Category: 開発ツール / API開発と分析<br/>App: Qampanion<br/>Description: ビジュアルテストエディター、スクリーンショット比較、APIリクエスト、MCP連携を備えたiOSおよびAndroid向けのE2E・回帰テストツール。<br/>Website: https://qampanion.com/<br/>Open Source: https://github.com/qampanion/qampanion<br/>Commit: Add Qampanion to API Development and Analysis (#6267)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c628d432a14fbefdd4a607c5e06de3af02bf54c1]]></content:encoded>
+    </item>
     <item>
       <title>apksim</title>
       <link>https://apksim.dev</link>
@@ -723,21 +738,6 @@ Open Source: https://github.com/d3ara1n/asterism
 Commit: Add Asterism to AI Tools (#6130)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9dd0a7734137a6d4ea253cc4273de7d26e6a5868</description>
       <content:encoded><![CDATA[Category: AIツール<br/>App: Asterism<br/>Description: キャンバス上で複数のAIエージェントを互いに連携させ、ファイルやノート、ターミナルに接続したり、過去のやり取りから会話を分岐させたりできるデスクトップアプリ。<br/>Website: https://asterism.dearain.dev<br/>Open Source: https://github.com/d3ara1n/asterism<br/>Commit: Add Asterism to AI Tools (#6130)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9dd0a7734137a6d4ea253cc4273de7d26e6a5868]]></content:encoded>
-    </item>
-    <item>
-      <title>Polymerium</title>
-      <link>https://polymerium.dearain.dev</link>
-      <guid isPermaLink="false">566b548ea72bbf1024fc000cf4a1258aab3d2372:Polymerium</guid>
-      <pubDate>Tue, 22 Dec 2026 09:23:46 GMT</pubDate>
-      <category>ゲームソフトウェア</category>
-      <description>Category: ゲームソフトウェア
-App: Polymerium
-Description: インスタンスごとに環境を分けて Mod パックを管理でき、Modrinth と CurseForge から直接 Mod を探せる Apple Silicon Mac 向けの Minecraft Java 版ランチャー。
-Website: https://polymerium.dearain.dev
-Open Source: https://github.com/d3ara1n/Polymerium
-Commit: Add Polymerium to Gaming Software (#6129)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/566b548ea72bbf1024fc000cf4a1258aab3d2372</description>
-      <content:encoded><![CDATA[Category: ゲームソフトウェア<br/>App: Polymerium<br/>Description: インスタンスごとに環境を分けて Mod パックを管理でき、Modrinth と CurseForge から直接 Mod を探せる Apple Silicon Mac 向けの Minecraft Java 版ランチャー。<br/>Website: https://polymerium.dearain.dev<br/>Open Source: https://github.com/d3ara1n/Polymerium<br/>Commit: Add Polymerium to Gaming Software (#6129)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/566b548ea72bbf1024fc000cf4a1258aab3d2372]]></content:encoded>
     </item>
   </channel>
 </rss>
