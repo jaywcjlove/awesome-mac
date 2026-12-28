@@ -1681,6 +1681,7 @@ Awesome Mac
 * [PowerLock](https://github.com/pandengyao/PowerLock) - 전원 연결 중에는 자동 잠금 없이 덮개를 닫아도 계속 동작하고, 배터리로 바뀌면 일반 절전으로 돌아가는 도구. [![][OSS]](https://github.com/pandengyao/PowerLock) ![][FREE] ![][NAT]
 * [Sensei](https://sensei.app/) - 모니터링, 정리, 하드웨어 진단을 제공하는 성능 관리 도구.
 * [SiliconScope](https://siliconscope.calidalab.ai) - 免授权的 Apple Silicon 系统监控工具（菜单栏 + 仪表盘），支持 ANE、媒体引擎、内存带宽追踪以及 E/P 核性能分解。 [![][OSS]](https://github.com/kennss/SiliconScope) ![][FREE]
+* [SleepControl](https://github.com/himanzero/macos-sleep-control) - 제한된 pmset 권한으로 덮개를 닫아도 잠자기를 막아 주며 AC 전원 자동 전환과 원클릭 권한 회수를 지원하는 네이티브 메뉴 막대 도구. [![][OSS]](https://github.com/himanzero/macos-sleep-control) ![][FREE] ![][NAT]
 * [Sleepless](https://github.com/Aboudjem/Sleepless) - 덮개를 닫아도 절전을 막고 자동 종료 타이머와 배터리 하한 보호를 제공하는 도구. [![][OSS]](https://github.com/Aboudjem/Sleepless)
 * [Stay Awake Timer](https://github.com/sailjkeee/stay-awake-timer) - 설정한 시간 동안 Mac의 자동 잠자기를 방지하고 메뉴 막대에 남은 시간을 표시합니다. [![][OSS]](https://github.com/sailjkeee/stay-awake-timer) ![][FREE] ![][NAT]
 * [SteerMouse](https://plentycom.jp/en/steermouse/) - 마우스 버튼, 휠, 커서 속도를 세밀하게 조정하는 도구.
