@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:21:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:27:02 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Kivio Desktop</title>
+      <link>https://github.com/kivio-app/kivio</link>
+      <guid isPermaLink="false">02acb3e45e2cd20924e124ffc224e36690c87abe:Kivio Desktop</guid>
+      <pubDate>Mon, 28 Dec 2026 08:27:02 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: Kivio Desktop
+Description: Tauri 2 + Rust 기반 오픈소스 로컬 멀티 CLI 워크스페이스. Claude Code, Codex CLI, Gemini CLI, OpenCode 등 10개 이상의 코딩 CLI를 한 창에서 오케스트레이션하며, 대화 분기·독립 Git worktree, 내장 Rust 에이전트, 화면 Q&amp;A를 지원합니다.
+Open Source: https://github.com/kivio-app/kivio
+Commit: Add Kivio Desktop to AI Tools in four languages (#6220)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/02acb3e45e2cd20924e124ffc224e36690c87abe</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: Kivio Desktop<br/>Description: Tauri 2 + Rust 기반 오픈소스 로컬 멀티 CLI 워크스페이스. Claude Code, Codex CLI, Gemini CLI, OpenCode 등 10개 이상의 코딩 CLI를 한 창에서 오케스트레이션하며, 대화 분기·독립 Git worktree, 내장 Rust 에이전트, 화면 Q&amp;A를 지원합니다.<br/>Open Source: https://github.com/kivio-app/kivio<br/>Commit: Add Kivio Desktop to AI Tools in four languages (#6220)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/02acb3e45e2cd20924e124ffc224e36690c87abe]]></content:encoded>
+    </item>
     <item>
       <title>Hydra Torrent</title>
       <link>https://hydratorrent.org/mac.html</link>
@@ -724,20 +738,6 @@ Open Source: https://github.com/0561joni/murmela-app
 Commit: Add Murmela to Voice-to-Text (#6098)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537</description>
       <content:encoded><![CDATA[Category: 음성 텍스트 변환 (Voice-to-Text)<br/>App: Murmela<br/>Description: 받아쓰기, 번역, 파일 전사를 모두 기기에서 처리하며 클라우드 모드도 계정도 없는 오픈 소스 도구.<br/>Website: https://murmela.com<br/>Open Source: https://github.com/0561joni/murmela-app<br/>Commit: Add Murmela to Voice-to-Text (#6098)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537]]></content:encoded>
-    </item>
-    <item>
-      <title>Cam</title>
-      <link>https://github.com/cam-browser/cam-browser</link>
-      <guid isPermaLink="false">e25fbe51d77dfbbf46bf3980d668d440244eb4aa:Cam</guid>
-      <pubDate>Mon, 21 Dec 2026 07:31:37 GMT</pubDate>
-      <category>브라우저</category>
-      <description>Category: 브라우저
-App: Cam
-Description: 진짜 Liquid Glass를 쓰는 네이티브 Swift 브라우저. 창이 페이지 색을 따라가고, 무료 온디바이스 AI 도우미가 있으며 앱 크기는 3.8MB입니다.
-Open Source: https://github.com/cam-browser/cam-browser
-Commit: Add Cam to Browsers in all four READMEs (#6028)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e25fbe51d77dfbbf46bf3980d668d440244eb4aa</description>
-      <content:encoded><![CDATA[Category: 브라우저<br/>App: Cam<br/>Description: 진짜 Liquid Glass를 쓰는 네이티브 Swift 브라우저. 창이 페이지 색을 따라가고, 무료 온디바이스 AI 도우미가 있으며 앱 크기는 3.8MB입니다.<br/>Open Source: https://github.com/cam-browser/cam-browser<br/>Commit: Add Cam to Browsers in all four READMEs (#6028)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e25fbe51d77dfbbf46bf3980d668d440244eb4aa]]></content:encoded>
     </item>
   </channel>
 </rss>

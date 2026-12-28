@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:21:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:27:02 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Kivio Desktop</title>
+      <link>https://github.com/kivio-app/kivio</link>
+      <guid isPermaLink="false">02acb3e45e2cd20924e124ffc224e36690c87abe:Kivio Desktop</guid>
+      <pubDate>Mon, 28 Dec 2026 08:27:02 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: Kivio Desktop
+Description: Tauri 2 + Rust 製のオープンソース AI コーディングワークスペース。Claude Code、Codex CLI、Gemini CLI、OpenCode など 10 以上のローカル CLI を統合管理し、会話ブランチ・独立 Git worktree、内蔵 Rust エージェント、画面 Q&amp;A に対応。
+Open Source: https://github.com/kivio-app/kivio
+Commit: Add Kivio Desktop to AI Tools in four languages (#6220)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/02acb3e45e2cd20924e124ffc224e36690c87abe</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: Kivio Desktop<br/>Description: Tauri 2 + Rust 製のオープンソース AI コーディングワークスペース。Claude Code、Codex CLI、Gemini CLI、OpenCode など 10 以上のローカル CLI を統合管理し、会話ブランチ・独立 Git worktree、内蔵 Rust エージェント、画面 Q&amp;A に対応。<br/>Open Source: https://github.com/kivio-app/kivio<br/>Commit: Add Kivio Desktop to AI Tools in four languages (#6220)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/02acb3e45e2cd20924e124ffc224e36690c87abe]]></content:encoded>
+    </item>
     <item>
       <title>Hydra Torrent</title>
       <link>https://hydratorrent.org/mac.html</link>
@@ -724,20 +738,6 @@ Open Source: https://github.com/0561joni/murmela-app
 Commit: Add Murmela to Voice-to-Text (#6098)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537</description>
       <content:encoded><![CDATA[Category: 音声テキスト変換<br/>App: Murmela<br/>Description: ディクテーション、翻訳、ファイルの文字起こしをすべてデバイス上で行い、クラウドモードもアカウントも不要なオープンソースのツール。<br/>Website: https://murmela.com<br/>Open Source: https://github.com/0561joni/murmela-app<br/>Commit: Add Murmela to Voice-to-Text (#6098)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537]]></content:encoded>
-    </item>
-    <item>
-      <title>Cam</title>
-      <link>https://github.com/cam-browser/cam-browser</link>
-      <guid isPermaLink="false">e25fbe51d77dfbbf46bf3980d668d440244eb4aa:Cam</guid>
-      <pubDate>Mon, 21 Dec 2026 07:31:37 GMT</pubDate>
-      <category>ブラウザ</category>
-      <description>Category: ブラウザ
-App: Cam
-Description: 本物の Liquid Glass を使うネイティブ Swift ブラウザ。ウィンドウはページの色に変わり、無料のオンデバイス AI アシスタントを内蔵し、アプリは 3.8 MB。
-Open Source: https://github.com/cam-browser/cam-browser
-Commit: Add Cam to Browsers in all four READMEs (#6028)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e25fbe51d77dfbbf46bf3980d668d440244eb4aa</description>
-      <content:encoded><![CDATA[Category: ブラウザ<br/>App: Cam<br/>Description: 本物の Liquid Glass を使うネイティブ Swift ブラウザ。ウィンドウはページの色に変わり、無料のオンデバイス AI アシスタントを内蔵し、アプリは 3.8 MB。<br/>Open Source: https://github.com/cam-browser/cam-browser<br/>Commit: Add Cam to Browsers in all four READMEs (#6028)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e25fbe51d77dfbbf46bf3980d668d440244eb4aa]]></content:encoded>
     </item>
   </channel>
 </rss>
