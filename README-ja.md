@@ -2001,6 +2001,7 @@ Awesome Mac
 * [Screencap](https://screencaping.com) - Macの画面で見たものを検索したり、昨日何をしていたかエージェントに聞いたりできます。 [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
 * [Sidelight](https://github.com/second-light/sidelight) - Apple デバイスに IPA をインストールし、7 日の期限が切れる前に自動で再署名し、GitHub から最新版に保つ無料のサイドローダー。 [![][OSS]](https://github.com/second-light/sidelight) ![][FREE]
 * [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - Cmd-Qショートカットにグローバルな1秒の遅延を追加するOS Xアプリ。 [![][OSS] ![][FREE]](https://github.com/dteoh/SlowQuitApps)
+* [Snap Privacy Trio](https://github.com/amaduesCS/macos-snap-privacy-trio) - ネットワーク権限なしのサンドボックスで動作する Apple Silicon 向けオフラインツール3本セットで、目標サイズ指定の PDF 圧縮（SnapPDF）、オンデバイス Vision によるスクリーンショットの自動モザイクと EXIF 削除（SnapBlur）、VideoToolbox による動画圧縮（SnapCut）を提供。 ![][FREE] ![][NAT]
 * [Speediness](https://sindresorhus.com/speediness) - インターネット速度を測定。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1596706466?platform=mac)
 * [SATF](https://github.com/tran-minh-khoi/SATF) - ドラッグ中のファイルを軽く振ると、カーソル下に出る円形メニューから形式変換、PDF結合、ZIP圧縮、解凍ができる。 [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]
 * [Swivel](https://github.com/jonathanlotan/Swivel) - ファイルをドラッグ中にキーを押してホイールにドロップするだけで、変換・切り抜き・圧縮・メタデータ削除・共有ができる完全オフラインのツール。 [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
