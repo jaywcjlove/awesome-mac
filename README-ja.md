@@ -534,6 +534,7 @@ Awesome Mac
 * [JsonStudio](https://jsonstudio.js.org/) - JSONの整形、編集、差分、変換、検証、ログからの抽出に対応したローカル優先のJSONワークスペース。 [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - テキスト、画像、フォルダーを比較するツール。
 * [Koala](http://koala-app.com) - Less、Sass、Compass、CoffeeScriptコンパイル用のGUIアプリケーション。 [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
+* [Lanternhex](https://github.com/jai-bhardwaj/lanternhex) - Secret の値を標準で伏せ字にし、表示しても30秒後に再び隠し、コピーした値をクリップボードから自動消去する Kubernetes クライアント。 [![][OSS]](https://github.com/jai-bhardwaj/lanternhex) ![][FREE] ![][NAT]
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - アプリの翻訳を分析、レビュー、編集するツール。 [![][APP]](https://apps.apple.com/app/id1465684707?platform=mac)
 * [LINQPad](https://www.linqpad.net/) - コード実行、クエリ作成、データベース探索のための.NETスクラッチパッド。 ![][FREE]
 * [Loupe](https://github.com/britchie4/Loupe) - AIエージェント対応の出力を生成するアクセシビリティインスペクター。 [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
