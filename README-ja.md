@@ -290,6 +290,7 @@ Awesome Mac
 * [Agenda](https://agenda.com/) - プロジェクトの計画と記録のための日付重視のメモアプリ。 [![][APP]](https://apps.apple.com/app/id1287445660?platform=mac)
 * [Anytype](https://anytype.io/) - ローカルファーストのノート・知識管理アプリ。 ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Notionのオープンソース代替。 [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
+* [Apple Notes Exporter Pro](https://1dot.ai/notes-exporter-macos) - Apple メモを PDF、Word、Markdown、Obsidian など 15 形式に書き出し、定期エクスポートと S3 互換ストレージへのバックアップに対応。
 * [Bear Writer](http://www.bear-writer.com/) - ノートと散文を作成するための美しく柔軟なライティングアプリ。 [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&platform=mac)
 * [Boostnote](https://boostnote.io/) - プログラマー向けのメモアプリ。 [![][OSS]](https://github.com/BoostIO/Boostnote)
 * [Craft](https://www.craft.do/) - 美しいノートテイキングとライティング。 [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
