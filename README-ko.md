@@ -408,6 +408,7 @@ Awesome Mac
 * [Android Studio](https://developer.android.com/studio/index.html) - Android의 공식 IDE로 IntelliJ IDEA를 기반으로 함. ![][FREE]
 * [AppCode](https://www.jetbrains.com/objc/) - iOS/macOS 개발을 위한 스마트 IDE.
 * [Aptana](http://www.aptana.com/) - 강력한 오픈 소스 웹 개발 IDE. [![][OSS] ![][FREE]](https://github.com/aptana/studio3)
+* [Assieme](https://assieme.dev) - Claude Code와 Codex 에이전트를 픽셀 아트 연주자 팀으로 실행하는 오픈소스 앱. 코드를 편집하는 에이전트마다 독립된 git 워크트리를 쓰고, 읽기 전용 검토 에이전트가 결과를 확인하며, 병합 전에 테스트를 실행한다. [![][OSS]](https://github.com/MoatCast/assieme) ![][FREE]
 * [Atom](https://atom.io/) - 21세기를 위한 해킹 가능한 텍스트 편집기. [![][OSS]](https://github.com/atom/atom) ![][FREE]
 * [BBEdit](http://www.barebones.com/products/bbedit/) - 인기 있고 강력한 HTML 및 텍스트 편집기.
 * [Brackets](http://brackets.io/) - 웹 디자인을 고집하는 오픈 소스 텍스트 편집기. [![][OSS]](https://github.com/adobe/brackets) ![][FREE]

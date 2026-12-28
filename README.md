@@ -434,6 +434,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Alook](https://alook.ai/) - Open-source, local-first group chat where people and coding agents such as Claude Code and Codex work together in shared rooms. [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - The official IDE for Android, based on Intellij IDEA. [![][OSS]](https://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
+* [Assieme](https://assieme.dev) - Open-source app that runs Claude Code and Codex agents as a team of pixel-art musicians, with a git worktree for each agent that edits, a read-only reviewer, and tests before a merge. [![][OSS]](https://github.com/MoatCast/assieme) ![][FREE]
 * [Cate](https://cate.cero-ai.com) - Open-source IDE on an infinite zoomable canvas, with editor, terminal, browser, and AI agent panels arranged in a spatial workspace. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
 * [CodeRunner](https://coderunnerapp.com) - Lightweight, multi-language programming text editor and IDE.
 * [Coincide](https://coincide.dev) - Open-source native workspace for coding agents (Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity), where one thread can switch agents mid-conversation. [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]

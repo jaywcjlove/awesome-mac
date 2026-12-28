@@ -419,6 +419,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### IDEs
 
 * [Android Studio](https://developer.android.com/studio/index.html) - A IDE oficial para Android, baseada no IntelliJ IDEA. [![][OSS]](https://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
+* [Assieme](https://assieme.dev) - Aplicativo de código aberto que executa agentes Claude Code e Codex como uma equipe de músicos em pixel art, com uma worktree git para cada agente que edita, um revisor somente leitura e testes antes do merge. [![][OSS]](https://github.com/MoatCast/assieme) ![][FREE]
 * [Cate](https://cate.cero-ai.com) - IDE de código aberto em uma tela infinita com zoom, com painéis de editor, terminal, navegador e agente de IA organizados em um espaço de trabalho espacial. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
 * [CodeRunner](https://coderunnerapp.com) - Editor de texto e IDE leve de programação, com suporte a várias linguagens.
 * [Coincide](https://coincide.dev) - Espaço de trabalho nativo de código aberto para agentes de programação (Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity), em que uma única conversa pode trocar de agente no meio. [![][OSS]](https://github.com/apoorvdarshan/coincide) ![][FREE] ![][NAT]
