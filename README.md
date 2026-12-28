@@ -1049,6 +1049,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Claude God](https://claudegod.app) - Monitor Claude usage, costs, and session stats. [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
 * [Claude Usage](https://github.com/Bread-bang/claude-usage) - Menu bar app for Claude Code that keeps per-pane context (in the status line) and session/weekly usage always visible — no usage or context command to run. [![][OSS]](https://github.com/Bread-bang/claude-usage) ![][FREE]
 * [Claude Usage Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) - Track Claude usage with a live counter. [![][OSS]](https://github.com/theDanButuc/Claude-Usage-Monitor) ![][FREE]
+* [Claudexor](https://claudexor.ai/) - Run coding agents side by side and compare their patches and reviews. [![][OSS]](https://github.com/razzant/claudexor) ![][FREE]
 * [Claudoscope](https://github.com/cordwainersmith/claudoscope) - Tool for browsing and analyzing Claude Code sessions. [![][OSS]](https://github.com/cordwainersmith/claudoscope) ![][FREE]
 * [ClawdHome](https://clawdhome.app/) - Manage multiple isolated OpenClaw gateway instances from one control panel. [![][OSS]](https://github.com/ThinkInAIXYZ/clawdhome) ![][NAT]
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - Menu bar block picker and session browser for Claude Code. [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
