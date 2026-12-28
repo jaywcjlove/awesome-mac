@@ -1322,6 +1322,7 @@ Awesome Mac
 * [Popcorn Time](https://popcorn-time.site/) - トレント映画を探して視聴できるストリーミングツール。 [![][OSS]](https://github.com/popcorn-official/popcorn-desktop) ![][FREE]
 * [Potplayer X](https://okaapps.com/product/1612400976)- ビデオ・オーディオプレイヤー。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/potplayer-x-%E9%9F%B3%E8%A7%86%E9%A2%91%E6%92%AD%E6%94%BE%E5%99%A8/id1612400976?platform=mac)
 * [Pulp](https://github.com/bazalp/pulp/releases) - オーディオサンプルマネージャー。 ![][FREE] [![][OSS]](https://github.com/bazalp/pulp)
+* [Pulsewave](https://madebydante.app/#pulsewave) - 作業中も画面の縁に沿って動くオープンソースの音楽ビジュアライザー。同期歌詞とメニューバー表示に対応。 [![][OSS]](https://github.com/baladante94/pulsewave) ![][FREE] ![][NAT]
 * [Radif](https://www.yuvrajangadsingh.com/radif) - 同期歌詞とビデオモードに対応した、Tauri 製の非公式オープンソース YouTube Music クライアント（YouTube Music Premium が必要）。 [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) - ステージライト、レーザー、MilkDrop プリセットで、Mac で再生中の音楽のビートに合わせて動くフェス風ライトショー。 [![][OSS]](https://github.com/jedbrnth-eng/rave-live) ![][FREE]
 * [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) - トーキングヘッド素材のフォルダからFinal Cut Proの粗編集を自動で作成。Whisperによる文字起こしはデバイス上で行い、カットはローカルまたはクラウドのAIモデルが選ぶ。 [![][OSS]](https://github.com/Bouliw/fcpxml-roughcut) ![][FREE]
