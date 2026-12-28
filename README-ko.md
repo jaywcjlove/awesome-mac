@@ -224,6 +224,7 @@ Awesome Mac
 * [OnlyOffice](https://www.onlyoffice.com/) - 문서, 스프레드시트, 프레젠테이션 편집기를 갖춘 오피스 스위트. [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages](https://apps.apple.com/app/pages/id361309726?platform=mac) - 돋보이는 문서 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/pages/id361309726?platform=mac)
 * [SoftMaker Office](https://www.softmaker.com/en/softmaker-office) - Microsoft Office 문서와 완전한 호환성을 목표로 하는 오피스 스위트.
+* [Wingman](https://get-wingman.com/) - 말하는 속도에 맞춰 대본을 스크롤하고 발표한 요점을 표시하며 음성으로 PowerPoint 슬라이드를 제어하는 텔레프롬프터. ![][FREE]
 * [WPS](https://www.wps.com/mac) - 교차 플랫폼 오피스 소프트웨어 스위트. ![][FREE]
 
 ### 마크다운 도구 [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)

@@ -250,6 +250,7 @@ Awesome Mac
 * [OnlyOffice](https://www.onlyoffice.com/) - 文書、スプレッドシート、プレゼンテーション編集を備えたオフィススイート。 [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages](https://apps.apple.com/app/pages/id361309726?platform=mac) - 際立つ文書を作成。 ![][FREE] [![][APP]](https://apps.apple.com/app/pages/id361309726?platform=mac)
 * [SoftMaker Office](https://www.softmaker.com/en/softmaker-office) - Microsoft Officeドキュメントとの完全な互換性を目指した総合オフィススイート。
+* [Wingman](https://get-wingman.com/) - 話すペースに合わせて台本をスクロールし、話し終えた要点の確認や音声による PowerPoint のスライド操作ができるプロンプター。 ![][FREE]
 * [WPS](https://www.wps.com/mac) - クロスプラットフォームのオフィスソフトウェアスイート。 ![][FREE]
 
 ### Markdownツール [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
