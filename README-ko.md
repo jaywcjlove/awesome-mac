@@ -1508,6 +1508,7 @@ Awesome Mac
 * [NetFluss](https://www.ranagmbh.de/netfluss/) - 실시간 업로드·다운로드 속도와 대역폭 사용 앱을 보여주는 네이티브 메뉴 바 앱입니다. [![][OSS]](https://github.com/rana-gmbh/netfluss) ![][FREE] ![][NAT]
 * [Netty](https://alvaldes.github.io/netty/) - 인터넷이 실제로 응답하는지 보여 주고 지연 시간, 지터, 패킷 손실, 속도 테스트도 제공하는 오픈 소스 메뉴 바 앱입니다. [![][OSS]](https://github.com/alvaldes/netty) ![][FREE] ![][NAT]
 * [Nightbar](https://nightbar.app) - 어떤 배경화면에서도 메뉴 막대를 검은 바탕에 흰색 아이콘으로 표시해 노치가 자연스럽게 섞이도록 합니다. ![][FREE] ![][NAT]
+* [NotchCall](https://dix0x1.pages.dev/notchcall/) - 코딩 에이전트의 상태를 노치에 보여 주고, Claude Code, Codex, OpenCode의 승인 요청과 질문에 클릭이나 단축키로 답하며 남은 사용 한도를 확인할 수 있는 앱. ![][NAT]
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - 시스템 지표, 미디어 제어, 빠른 메모, 화면 녹화, 작업 프로필을 갖춘 MacBook 노치 중심의 컨트롤 센터. [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
 * [Notchly](https://notchly.xyz) - AI 코딩 에이전트 알림을 지원하는 macOS용 경량 Dynamic Island입니다. [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
 * [NotificationNanny](https://chessper53.github.io/NotificationNanny/) - 알림 배너의 위치와 모양을 바꾸고 알림 센터 패널을 사용자 지정 패널로 대체할 수 있는 앱. [![][OSS]](https://github.com/chessper53/NotificationNanny) ![][FREE] ![][NAT]
