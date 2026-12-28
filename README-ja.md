@@ -531,6 +531,7 @@ Awesome Mac
 * [JET Pilot](https://jet-pilot.app/) - 複数のクラスター、ネームスペース、クラウドアカウントを横断して扱えるオープンソースのKubernetesデスクトップクライアント。 [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - JSONの整形、編集、差分、変換、検証、ログからの抽出に対応したローカル優先のJSONワークスペース。 [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - テキスト、画像、フォルダーを比較するツール。
+* [keelboard](https://github.com/innovestrum/keelboard) - すべての Claude Code セッションからの質問を 1 つのローカルページにまとめるオープンソースのボード。そのページでもチャットでも回答でき、回答するとエージェントが作業を続けます。 [![][OSS]](https://github.com/innovestrum/keelboard) ![][FREE]
 * [Koala](http://koala-app.com) - Less、Sass、Compass、CoffeeScriptコンパイル用のGUIアプリケーション。 [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - アプリの翻訳を分析、レビュー、編集するツール。 [![][APP]](https://apps.apple.com/app/id1465684707?platform=mac)
 * [LINQPad](https://www.linqpad.net/) - コード実行、クエリ作成、データベース探索のための.NETスクラッチパッド。 ![][FREE]

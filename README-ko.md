@@ -499,6 +499,7 @@ Awesome Mac
 * [JET Pilot](https://jet-pilot.app/) - 여러 클러스터, 네임스페이스, 클라우드 계정을 넘나들며 작업할 수 있는 오픈 소스 Kubernetes 데스크톱 클라이언트. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - JSON 포맷팅, 편집, 비교, 변환, 검증, 로그 추출을 지원하는 로컬 우선 JSON 워크스페이스. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - 텍스트, 이미지 및 폴더 비교.
+* [keelboard](https://github.com/innovestrum/keelboard) - 모든 Claude Code 세션의 질문을 하나의 로컬 페이지에 모아 두는 오픈소스 보드로, 페이지나 채팅에서 답하면 에이전트가 작업을 이어 갑니다. [![][OSS]](https://github.com/innovestrum/keelboard) ![][FREE]
 * [Koala](http://koala-app.com) - Less, Sass, Compass 컴파일 도구. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
 * [LINQPad](https://www.linqpad.net/) - 코드 실행, 쿼리 작성, 데이터베이스 탐색을 위한 .NET 스크래치패드. ![][FREE]
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - 앱 번역 분석 및 편집.
