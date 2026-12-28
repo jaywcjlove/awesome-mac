@@ -887,7 +887,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### Screenshot Tools
 
 * [AInnotator](https://github.com/porco-rs/ainnotator) - Screenshot annotation tool that turns numbered marks, notes, and redactions into one self-explaining image to paste into Claude Code, Codex, or ChatGPT, including over SSH. [![][OSS]](https://github.com/porco-rs/ainnotator) ![][FREE]
-* [Better Screenshot](https://better-screenshot.bugdrop.dev/) - Capture screenshots, pin comments to specific details, and export a set of annotated images as a PDF or Markdown report. [![][OSS]](https://github.com/bugdrophq/better-mac-screenshot) ![][FREE]
+* [Better Screenshot](https://better-screenshot.bugdrop.dev/) - Capture screenshots, permanently redact private details, pin comments and share annotated images as PDF or Markdown reports. [![][OSS]](https://github.com/bugdrophq/better-mac-screenshot) ![][FREE]
 * [capcap](https://capcap.skyrin.fun) - Native menu bar screenshot tool with double-tap Command capture, annotation, scrolling capture, beautify, pinning, and image-host upload. [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Discover a superior way to capture your Mac's screen.
 * [CloudApp](https://www.getcloudapp.com/) - Work at the speed of sight. ![][FREE]

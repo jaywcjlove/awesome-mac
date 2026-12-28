@@ -745,7 +745,7 @@ Awesome Mac
 ### 스크린샷 도구
 
 * [AInnotator](https://github.com/porco-rs/ainnotator) - 번호가 붙은 표시, 메모, 검은색 가림 처리를 그 자체로 설명되는 이미지 한 장으로 만들어 Claude Code, Codex, ChatGPT에 붙여 넣을 수 있게 하는, SSH 환경에서도 쓸 수 있는 스크린샷 주석 도구. [![][OSS]](https://github.com/porco-rs/ainnotator) ![][FREE]
-* [Better Screenshot](https://better-screenshot.bugdrop.dev/) - 스크린샷의 원하는 위치에 댓글을 달고 여러 장을 PDF 또는 Markdown 보고서로 내보내는 도구. [![][OSS]](https://github.com/bugdrophq/better-mac-screenshot) ![][FREE]
+* [Better Screenshot](https://better-screenshot.bugdrop.dev/) - 스크린샷에서 민감한 정보를 영구적으로 가리고 원하는 위치에 댓글을 달아 PDF 또는 Markdown 보고서로 공유하는 도구. [![][OSS]](https://github.com/bugdrophq/better-mac-screenshot) ![][FREE]
 * [capcap](https://capcap.skyrin.fun) - Command 키 더블 탭 캡처, 주석, 스크롤 캡처, 꾸미기, 핀 고정, 이미지 호스팅 업로드를 지원하는 네이티브 메뉴 막대 스크린샷 도구. [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Mac 화면 캡처를 위한 최고의 방법.
 * [CloudApp](https://www.getcloudapp.com/) - 빠른 화면 캡처 및 공유. ![][FREE]
