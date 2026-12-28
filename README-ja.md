@@ -1697,6 +1697,7 @@ Awesome Mac
 * [Pure Paste](https://sindresorhus.com/pure-paste) - デフォルトでプレーンテキストとして貼り付け。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1611378436?platform=mac)
 * [SaneClip](https://saneclip.com) - 履歴、Touch ID保護、機密データ検出を備えたクリップボードマネージャー。 [![][OSS]](https://github.com/sane-apps/SaneClip)
 * [SnippetCraft](https://getsnippetcraft.com) - macOS向けのシステム全体で使えるテキスト展開、スニペット管理、クリップボード履歴ツール。
+* [SnipBox](https://snipbox.app/) - 履歴を検索し、テキストやコード、画像、リンクをプレビューしてコレクションに整理できるクリップボード管理ツール。 [![][APP]](https://apps.apple.com/us/app/snipbox-clipboard-manager/id6752333934)
 * [Tietie](https://github.com/KLWSharpe/tietie) - 数字キーで貼り付けでき、画像内の文字も検索できる Mac・Windows 向けのオープンソースのクリップボード履歴ツール（UI は繁体字中国語）。 [![][OSS]](https://github.com/KLWSharpe/tietie) ![][FREE] ![][NAT]
 * [Flycut](https://github.com/TermiT/Flycut) - 開発者向けのクリーンでシンプルなクリップボードマネージャー。 [![][OSS]](https://github.com/TermiT/Flycut) ![][FREE]
 * [Maccy](https://maccy.app/) - macOS用の軽量クリップボードマネージャー。 [![][OSS]](https://github.com/p0deje/Maccy) ![][FREE]
