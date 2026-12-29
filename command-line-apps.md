@@ -157,6 +157,7 @@ A curated list of useful command line apps
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - Check quota and switch Claude Code, Codex, Cursor, Kimi Code, and OpenCode accounts without logging out. [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
 * [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) - Find unused code, imports, dependencies, files and assets in SwiftPM packages and Xcode projects. [![][OSS]](https://github.com/ivan-magda/swift-dead-code) ![][FREE]
+* [turbo-mac-use](https://github.com/EraAICode/turbo-mac-use) - Native Swift Apple Silicon macOS computer-use engine (MCP and CLI) combining Vision OCR, bounded accessibility trees, batch actions, and on-demand local MLX decision fallback. [![][OSS]](https://github.com/EraAICode/turbo-mac-use) ![][FREE]
 
 ## Other
 

@@ -159,6 +159,7 @@
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 查询剩余额度并一键切换 Claude Code、Codex、Cursor、Kimi Code 与 OpenCode 多账号，无需重复登录。 [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
 * [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) - 查找 SwiftPM 包和 Xcode 项目中未使用的代码、导入、依赖、文件和资源。 [![][OSS]](https://github.com/ivan-magda/swift-dead-code) ![][FREE]
+* [turbo-mac-use](https://github.com/EraAICode/turbo-mac-use) - 原生 Swift 编写的 Apple Silicon 桌面操控引擎（MCP 与 CLI），融合 Vision OCR、受限无障碍树、批量动作执行与按需本地 MLX 决策兜底。 [![][OSS]](https://github.com/EraAICode/turbo-mac-use) ![][FREE]
 
 ## Other
 
