@@ -1095,6 +1095,7 @@ Awesome Mac
 * [Digisensus Recorder](https://digisensus.com/call-recorder-mac/) - Zoom, Meet, Teams, FaceTime, WhatsApp 및 전화 통화를 녹음하고 봇 없이 AI 회의록을 작성하는 통화 녹음기. [![][OSS]](https://github.com/Digisensus/digisensus-recorder) ![][FREE]
 * [Earpiece](https://github.com/AllanLotta/earpiece) - 통화를 기기에서 전사하고 나에게 향한 질문을 감지해 통화 중 노치에 답변 제안을 보여 주는 메뉴 막대 통화 코파일럿. Claude 구독을 사용. [![][OSS]](https://github.com/AllanLotta/earpiece) ![][FREE]
 * [EQ](https://dylenq.github.io/macos-parametric-eq/) - AutoEq 프로필을 불러올 수 있고 오디오 드라이버가 필요 없는 무료 오픈 소스 시스템 전체 파라메트릭 이퀄라이저. [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
+* [EQBase](https://eqbase.app) - 10밴드 EQ, 6,033개 헤드폰 모델용 AutoEQ 보정, 원클릭 시스템 오디오 녹음, HDMI·광출력·DAC 출력에서 작동하는 볼륨 키를 영구 무료로 제공하며 선택적 Pro 기능이 있는 시스템 전체 이퀄라이저. ![][FREE]
 * [Fader](https://github.com/pantafive/fader) - 앱별 볼륨, 원클릭 출력 전환, 블루투스 헤드폰 제어를 지원하는 메뉴 막대 볼륨 믹서. [![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - 다중 장치 출력과 10밴드 EQ를 지원하는 앱별 볼륨 제어 도구. [![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
 * [Gophony](https://chengaoshen.github.io/gophony/) - 싱크 가사, 데스크톱 가사, 10밴드 이퀄라이저를 지원하는 macOS·Windows·Linux용 오픈 소스 YouTube Music 클라이언트입니다. [![][OSS]](https://github.com/ChengAoShen/gophony) ![][FREE]

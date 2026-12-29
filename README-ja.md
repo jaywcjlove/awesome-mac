@@ -1371,6 +1371,7 @@ Awesome Mac
 * [Digisensus Recorder](https://digisensus.com/call-recorder-mac/) - Zoom、Meet、Teams、FaceTime、WhatsApp、電話の通話を録音し、ボットなしで AI 会議メモを作成する通話レコーダー。 [![][OSS]](https://github.com/Digisensus/digisensus-recorder) ![][FREE]
 * [Earpiece](https://github.com/AllanLotta/earpiece) - 通話をデバイス上で文字起こしし、自分に向けられた質問を検出して、通話中にノッチへ回答案を表示するメニューバーの通話コパイロット。Claude のサブスクリプションを使用。 [![][OSS]](https://github.com/AllanLotta/earpiece) ![][FREE]
 * [EQ](https://dylenq.github.io/macos-parametric-eq/) - AutoEq プロファイルを読み込める、オーディオドライバ不要の無料オープンソースのシステム全体向けパラメトリックイコライザー。 [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
+* [EQBase](https://eqbase.app) - 10バンドEQ、6,033機種のヘッドホンに対応するAutoEQ補正、ワンクリックのシステム音声録音、HDMI・光デジタル・DAC出力の音量キー操作を永久無料で使えるシステム全体のイコライザーで、任意のPro機能も提供。 ![][FREE]
 * [GarageBand](https://www.apple.com/mac/garageband/) - 録音や音楽制作のためのデジタルオーディオワークステーション。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/garageband/id682658836?l=zh&ls=1&platform=mac)
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - EQ、AutoEQ、コンボルバー、クロスフィード、ViPER-DDC など JamesDSP のエフェクトをシステム全体の音声に適用するメニューバーアプリ。 [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
 * [Local Transcriber](https://transcriber.teconomix.net) - 通話や会議を録音して Whisper でデバイス上で文字起こしし、話者認識、通話検出、任意のアプリへの音声入力に対応したメニューバーアプリ。 [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
