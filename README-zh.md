@@ -743,6 +743,7 @@ Awesome Mac
 * [Tropy](https://tropy.org/) - 照片档案管理工具。[![][OSS]](https://github.com/tropy/tropy) ![][FREE]
 * [uPic](https://github.com/gee1k/uPic) - macOS 原生应用，功能强大且简洁的图床客户端。 [![][OSS] ![][FREE]](https://github.com/gee1k/uPic)
 * [Vaquero](https://github.com/BitWise-0x/Vaquero) - 从几张照片学习人脸，在文件夹中找出此人的所有照片和视频，完全离线运行。 [![][OSS]](https://github.com/BitWise-0x/Vaquero) ![][FREE]
+* [Vitrine](https://www.joinvitrine.com) - 设计参考看板，可让 Claude Code、Codex 等 AI 编程工具通过 MCP 查看。 ![][NAT]
 * [Zipic](https://zipic.app/) - 支持预设和自动化的批量图片压缩工具。
 * [马克鳗](http://getmarkman.com/) - 高效的设计稿标注、测量工具。
 
