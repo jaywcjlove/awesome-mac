@@ -236,6 +236,7 @@ Awesome Mac
 * [Edmund](https://github.com/I7T5/Edmund) - 실시간 미리보기를 지원하는 미니멀 마크다운 편집기. 기존 파일을 바로 편집하며 별도 보관함 불필요. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE]
 * [EME](https://github.com/egoist/eme) - Chrome과 같은 인터페이스를 가진 오픈 소스 마크다운 편집기. ![][OSS]
 * [Glim](https://github.com/glimapp/glim) - 마크다운 다이어그램과 수식, 문서 및 데이터 미리보기, 기본 텍스트 편집을 지원하는 오픈 소스 파일 뷰어. [![][OSS]](https://github.com/glimapp/glim) ![][FREE]
+* [handy.md](https://handy.md) - 모든 노트를 일반 .md 파일로 저장하는 네이티브 마크다운 노트 앱. 보드, 마인드맵, Mermaid 다이어그램을 노트 안에 그림. ![][FREE] ![][NAT]
 * [iA Writer](https://ia.net/writer/) - 단순함과 디자인에 강조를 둔 쓰기 앱.
 * [Imark](https://github.com/migsilva89/imark) - 주석을 HTML 주석 형태로 문서 안에 직접 저장하는 오픈 소스 마크다운 뷰어. [![][OSS]](https://github.com/migsilva89/imark) ![][FREE]
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - 선택한 노트로 위키를 만들고 AI 답변에서 원문을 확인할 수 있는 오픈 소스 마크다운 작업 공간(Apple Silicon용 소스 프리뷰). [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
