@@ -1877,6 +1877,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Focus Firewall](https://focusfirewall.com) - Um app minimalista de foco para bloquear redes sociais e outras distrações durante o trabalho. [![][APP]](https://apps.apple.com/app/apple-store/id6476942786?pt=124015613&ct=awesome-mac&mt=8&platform=mac)
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - Acesso rápido às teclas de função pela barra de menus. [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - Organize apps, links e arquivos por projeto em um único espaço de trabalho. [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
+* [GlanceAway](https://georgevalandis.com/apps/glanceaway/mac/) - Pausas para os olhos em tela cheia na regra 20-20-20, que esperam enquanto a câmera está ligada. [![][APP]](https://apps.apple.com/us/app/eye-break-timer-glanceaway/id6751297230?platform=mac)
 * [Hammerspoon](https://www.hammerspoon.org/) - Ferramenta para automação poderosa no OSX com o motor de scripts Lua. [![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Adicione feedback háptico ao usar a Touch Bar. [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [HazeOver](https://hazeover.com) - App que escurece as janelas dos outros apps em segundo plano para você focar mais na tarefa principal! [![][APP]](https://apps.apple.com/ph/app/hazeover-distraction-dimmer/id430798174?platform=mac)
