@@ -1488,6 +1488,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Lantern](https://getlantern.org) - Aplicativo gratuito que oferece acesso rápido, confiável e seguro à internet aberta. [![][OSS] ![][FREE]](https://github.com/getlantern/lantern)
 * [LockPlus](https://github.com/steiale/lockplus) - Cliente WireGuard e OpenVPN com kill switch imposto pelo próprio macOS. [![][OSS]](https://github.com/steiale/lockplus) ![][FREE] ![][NAT]
 * [Mullvad VPN](https://mullvad.net) - Serviço de VPN focado em privacidade, com contas anônimas e acesso por preço fixo. [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
+* [Nardeboon](https://nardeboon.io/) - Aplicativo da barra de menus para conectar dispositivos em uma rede privada e acessar máquinas remotas pelo nome via SSH. ![][FREE]
 * [Outline](https://getoutline.org/) - O Outline facilita a criação de um servidor VPN, dando a qualquer pessoa acesso à internet livre e aberta. [![][OSS]](https://github.com/Jigsaw-Code) ![][FREE]
 * [RerouteMe](https://nadenco.gumroad.com/l/rerouteme) - Um aplicativo de um clique para configurar o proxy do macOS. ![][FREE]
 * [ShadowsocksX-NG](https://github.com/qiuyuzhou/ShadowsocksX-NG) - Próxima geração do ShadowsocksX. [![][OSS] ![][FREE]](https://github.com/qiuyuzhou/ShadowsocksX-NG)

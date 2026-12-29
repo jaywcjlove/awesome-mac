@@ -1593,6 +1593,7 @@ Awesome Mac
 * [Mullvad VPN](https://mullvad.net) - 注重隐私、支持匿名账号的 VPN 服务。 [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
 * [Lantern](https://getlantern.org) - 科学上网。[![][OSS]](https://github.com/getlantern/lantern)![][FREE]
 * [Mihomo Party](https://github.com/mihomo-party-org/mihomo-party) - 一个以mihomo内核的GUI [![][OSS]](https://github.com/mihomo-party-org/mihomo-party) ![][FREE]
+* [Nardeboon](https://nardeboon.io/) - 通过专用网络连接设备，并可使用主机名通过 SSH 访问远程主机的菜单栏应用。 ![][FREE]
 * [Outline](https://getoutline.org/) - 借助 Outline，创建 VPN 服务器变得轻而易举，从而让任何人都能访问自由、开放的互联网。[![][OSS]](https://github.com/Jigsaw-Code)![][FREE]
 * [Pax Connect](https://paxproxy.org/) - 基于 Pure AppKit 与 sing-box 的原生 Mac 代理客户端，支持按进程路径 TUN 分流、固定线路断线拦截、本地 AI CLI 用量分析与 59 个本地 MCP 工具。 [![][OSS]](https://github.com/Moore-developers/pax-connect-app) ![][FREE] ![][NAT]
 * [Rayfish](https://rayfish.xyz/) - 基于 iroh 的开源点对点网状 VPN，无需账号或控制服务器即可直连多台设备。 [![][OSS]](https://github.com/rayfish/rayfish) ![][FREE] ![][NAT]
