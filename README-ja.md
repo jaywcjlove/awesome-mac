@@ -1496,6 +1496,7 @@ Awesome Mac
 
 ## ブラウザ
 
+* [Arko](https://mistbreak.github.io/arko/) - RustとGPUIで構築されたネイティブChromiumブラウザ。折りたたみ可能なサイドバー、3ペイン分割表示、uBlock Origin内蔵、Arcからのワンクリック移行、暗号化同期、Claude Code / Codex対応CLIを搭載。 [![][OSS]](https://github.com/MistBreak/arko) ![][FREE] ![][NAT]
 * [Brave](https://brave.com/) - プライバシーと速度を重視したWebブラウザ。 [![][OSS]](https://github.com/brave/brave-browser/) ![][FREE]
 * [Cam](https://github.com/cam-browser/cam-browser) - 本物の Liquid Glass を使うネイティブ Swift ブラウザ。ウィンドウはページの色に変わり、無料のオンデバイス AI アシスタントを内蔵し、アプリは 3.8 MB。 [![][OSS]](https://github.com/cam-browser/cam-browser) ![][FREE] ![][NAT]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Chromium（Electron）ベースのオープンソース Arc スタイルブラウザ。Spaces、固定タブ、フォルダ、コマンドバー、Arc からのインポートに対応。 [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]

@@ -1455,6 +1455,7 @@ Awesome Mac
 *这里放Mac的浏览器应用*
 
 * [Arc](https://arc.net) - 采用工作区式界面的浏览器。 ![][FREE]
+* [Arko](https://mistbreak.github.io/arko/zh/) - 基于 Rust 与 GPUI 构建的原生 Chromium 侧边栏浏览器，内置完整 uBlock Origin 与去 Google 后台隐私补丁，支持一键导入 Arc 空间、三栏分屏、免账号加密同步及 Claude Code / Codex 命令行自动化。 [![][OSS]](https://github.com/MistBreak/arko) ![][FREE] ![][NAT]
 * [Brave](https://brave.com/) - 用 Brave 浏览更快更安全。 ![][FREE]
 * [Brk](https://github.com/cyang2020/brk) - 用 Swift 和 AppKit 原生重做的 Arc，基于 Chromium，带 Raycast 风格的命令栏，AI 直接用你自己的 Claude Code 或 Codex 订阅和本机模型。 [![][OSS]](https://github.com/cyang2020/brk) ![][FREE]
 * [Cam](https://github.com/cam-browser/cam-browser) - 原生 Swift 浏览器，使用真正的 Liquid Glass，窗口随网页配色变化，内置免费的设备端 AI 助手，应用仅 3.8 MB。 [![][OSS]](https://github.com/cam-browser/cam-browser) ![][FREE] ![][NAT]

@@ -1509,6 +1509,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ## Browsers
 
+* [Arko](https://mistbreak.github.io/arko/) - Native Rust and GPUI Chromium browser with a collapsible sidebar, 3-pane split views, built-in uBlock Origin, one-click Arc migration, encrypted sync, and a CLI for Claude Code and Codex. [![][OSS]](https://github.com/MistBreak/arko) ![][FREE] ![][NAT]
 * [Brave](https://brave.com/) - Web browser with an emphasis on privacy and speed. [![][OSS]](https://github.com/brave/brave-browser/) ![][FREE]
 * [Brk](https://github.com/cyang2020/brk) - Native Swift and AppKit rebuild of Arc on Chromium, with a Raycast-style command bar and AI that runs on your own Claude Code or Codex plan and local models. [![][OSS]](https://github.com/cyang2020/brk) ![][FREE]
 * [Cam](https://github.com/cam-browser/cam-browser) - Native Swift browser with real Liquid Glass that takes the page's colour, a free on-device AI helper, and a 3.8 MB app size. [![][OSS]](https://github.com/cam-browser/cam-browser) ![][FREE] ![][NAT]

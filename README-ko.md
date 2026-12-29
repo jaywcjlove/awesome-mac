@@ -1252,6 +1252,7 @@ Awesome Mac
 
 ## 브라우저
 
+* [Arko](https://mistbreak.github.io/arko/) - Rust와 GPUI로 구축된 네이티브 Chromium 브라우저로, 접이식 사이드바, 3분할 화면, uBlock Origin 내장, 원클릭 Arc 마이그레이션, 종단간 암호화 동기화 및 Claude Code / Codex용 CLI를 지원합니다. [![][OSS]](https://github.com/MistBreak/arko) ![][FREE] ![][NAT]
 * [Brave](https://brave.com/) - 개인정보 보호와 속도에 중점을 둔 브라우저. [![][OSS]](https://github.com/brave/brave-browser) ![][FREE]
 * [Cam](https://github.com/cam-browser/cam-browser) - 진짜 Liquid Glass를 쓰는 네이티브 Swift 브라우저. 창이 페이지 색을 따라가고, 무료 온디바이스 AI 도우미가 있으며 앱 크기는 3.8MB입니다. [![][OSS]](https://github.com/cam-browser/cam-browser) ![][FREE] ![][NAT]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Chromium(Electron) 기반 오픈소스 Arc 스타일 브라우저. Spaces, 고정 탭, 폴더, 명령 바, Arc 가져오기 지원. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]
