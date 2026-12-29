@@ -2306,6 +2306,7 @@ Awesome Mac
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Macのバッテリー情報と統計。
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - AI対応の画面アクティビティタイムライン。 [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - マルチモニター環境でmacOSのDockを特定の画面に固定。 [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
+* [Drive Verdict](https://fitztoppicks.com/apps/drive-verdict) - USB メモリや SD カードの容量偽装、実際の速度、ケーブルやポートによる速度低下を調べるツール。 [![][APP]](https://apps.apple.com/us/app/drive-verdict-usb-checker/id6817622263?platform=mac) ![][NAT]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - Spotlightを使った高速ファイル検索。 [![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [ExtendFS](https://apps.kpchew.com/extendfs/) - macOS Sequoia以降でカーネル拡張なしにLinux ext2/3/4への読み取り専用アクセスを提供。 [![][OSS]](https://github.com/kthchew/ExtendFS) [![][APP]](https://apps.apple.com/us/app/mount-ext4-drives-extendfs/id6755664332?platform=mac)
 * [ezNTFS](https://ixiehao.github.io/ezNTFS/ja/) - macFUSE と NTFS-3G を使い、外付け NTFS ドライブを読み書き可能な状態でマウント。 [![][OSS]](https://github.com/ixiehao/ezNTFS) ![][FREE]
