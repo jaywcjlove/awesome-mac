@@ -1515,6 +1515,7 @@ Awesome Mac
 * [Translate Tab](http://translate-tab.com/) - 菜单栏翻译插件，封装了谷歌翻译，支持自动识别语言。
 * [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - 开源菜单栏翻译工具，借助 Claude、ChatGPT 或 Grok 就地替换任意应用中选中的文本，并可套用你自己的写作风格。 [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
 * [Translatium](https://translatium.app) - 支持 100 多种语言文字与图片翻译的应用。 [![][OSS]](https://github.com/webcatalog/translatium-desktop) [![][APP]](https://apps.apple.com/us/app/translatium-translator/id6541750489?platform=mac)
+* [Transpilot](https://transpilot.io) - 会议双向语音翻译工具：把对方的话实时译成你的语言播放，再把你的话译成对方的语言，通过虚拟麦克风送进会议，并提供双语字幕，无需机器人入会。
 * [辞海词典](http://cidian.dict.cn/mac.html) - 学单词、背单词、辞海词典。![][FREE]
 * [有道翻译](http://cidian.youdao.com/multi.html) - 有道词典桌面版。![][FREE]
 
