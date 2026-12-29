@@ -1408,6 +1408,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Tradução em tempo real na tela de qualquer áudio do sistema (YouTube, podcasts, reuniões) usando OpenAI ou Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - Mecanismo de busca linguístico que ajuda você a escrever melhor em inglês.
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Traduza no Safari e em qualquer app no macOS entre 103 idiomas.
+* [Mimeet](https://github.com/mondegreens/mimeet) - Traduz chamadas em voz alta nos dois sentidos, com a sua própria voz, e escreve as notas, sem nenhum bot na chamada. [![][OSS]](https://github.com/mondegreens/mimeet) ![][FREE]
 * [MoePeek](https://github.com/cosZone/MoePeek) - Ferramenta de tradução com seleção de texto, OCR, área de transferência e entrada manual. [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - Tradução rápida com IA e explicações.
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - App de tradução e extensão para navegador baseados em modelos de IA. [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
