@@ -2035,6 +2035,7 @@ Awesome Mac
 * [ClearDisk](https://github.com/bysiber/cleardisk) - 可视化清理开发缓存，快速释放磁盘空间。 [![][OSS]](https://github.com/bysiber/cleardisk) ![][FREE]
 * [Cublet](https://cublet.cc/zh/) - 开源 macOS 磁盘空间分析工具，支持矩形树图、跨扫描增长对比（Growth）与本机 stdio MCP 安全清理（可授权回收 Rust/Go 构建缓存）。 [![][OSS]](https://github.com/Undertone0809/Cublet) ![][FREE]
 * [DaisyDisk](https://daisydiskapp.com/) - 磁盘空间使用扫描工具。
+* [DiskKind](https://diskkind.com/) - 磁盘空间分析工具，以地图形式显示磁盘占用，并计入 APFS 副本和快照，标明删除每个项目后可释放多少空间。 [![][APP]](https://apps.apple.com/app/id6837050476?platform=mac)
 * [DiskPilot](https://diskpilot.live) - 免费开源的开发者存储分析工具，逐个解释每个文件夹（Docker、node_modules、Xcode DerivedData、AI 工具缓存），标明哪些可以安全删除，并且所有内容都先移到废纸篓。 [![][OSS]](https://github.com/Devanshgoel-123/diskpilot) ![][FREE]
 * [DiskWise](https://github.com/DreamOfXM/diskwise) - 开源 SwiftUI 磁盘清理工具，唯一删除路径是废纸篓，支持本次会话撤销，并逐条说明每个缓存项是什么、删掉会怎样。 [![][OSS]](https://github.com/DreamOfXM/diskwise) ![][FREE]
 * [Dormant](https://nexusstack.eu/en/dormant) - 开源菜单栏工具，让不活跃的 Git 项目进入休眠：确认所有内容都已推送后才删除本地副本，把密钥和未跟踪的文件存入保险库，一键即可在原位置恢复项目。 [![][OSS]](https://github.com/NexusSync-Systems/dormant) ![][FREE]
