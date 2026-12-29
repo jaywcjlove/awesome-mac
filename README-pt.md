@@ -639,6 +639,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Ramo](https://ramogit.app) - Cliente Git nativo em Swift para macOS com linha do tempo de Undo de 30 dias, simulação de merge/rebase e resolução visual de conflitos.
 * [RelaGit](https://rela.dev/) - A solução elegante para controle de versão gráfico. Criado por desenvolvedores, para desenvolvedores. [![][OSS]](https://github.com/relagit/relagit) ![][FREE]
 * [SmartGit](https://www.syntevo.com/smartgit/) - Cliente Git com suporte.
+* [Smooth Git](https://smooth-git.com/) - Cliente Git que desfaz merges, rebases e exclusões de branches. ![][FREE]
 * [SourceTree](https://www.sourcetreeapp.com/) - Cliente Git e Mercurial gratuito para Windows ou Mac. ![][FREE]
 * [Sublime Merge](https://www.sublimemerge.com/) - Cliente Git, dos criadores do Sublime Text.
 * [Changes](https://github.com/maoyama/Changes) - Cliente GUI para Git. Substitua a CLI do Git por uma interface clara e assistência de IA. [![][FREE] ![][OSS]](https://github.com/maoyama/Changes)
