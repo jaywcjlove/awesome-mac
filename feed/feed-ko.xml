@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:12:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:15:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenClicky</title>
+      <link>https://openclicky.org/</link>
+      <guid isPermaLink="false">d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9:OpenClicky</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:42 GMT</pubDate>
+      <category>AI 도구</category>
+      <description>Category: AI 도구
+App: OpenClicky
+Description: 화면에서 답을 포인터로 가리키고 손글씨로 그려 설명하며, 요청하면 클릭과 입력도 하고 어떤 앱에서든 받아쓰기를 하는 오픈 소스 음성 비서로, 자신의 키나 무료 계정으로 사용합니다.
+Website: https://openclicky.org/
+Open Source: https://github.com/prasanthsasikumar/openclicky
+Commit: Add OpenClicky to AI Tools (#6274)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9</description>
+      <content:encoded><![CDATA[Category: AI 도구<br/>App: OpenClicky<br/>Description: 화면에서 답을 포인터로 가리키고 손글씨로 그려 설명하며, 요청하면 클릭과 입력도 하고 어떤 앱에서든 받아쓰기를 하는 오픈 소스 음성 비서로, 자신의 키나 무료 계정으로 사용합니다.<br/>Website: https://openclicky.org/<br/>Open Source: https://github.com/prasanthsasikumar/openclicky<br/>Commit: Add OpenClicky to AI Tools (#6274)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9]]></content:encoded>
+    </item>
     <item>
       <title>OpenIntelligence</title>
       <link>https://openintelligence.me</link>
@@ -726,21 +741,6 @@ Open Source: https://github.com/ParthJadhav/SpaceO
 Commit: Add SpaceO to AI Tools (#6143)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: SpaceO<br/>Description: AI 에이전트가 별도의 가상 디스플레이에서 Mac 앱을 조작하는 동안 사용자가 작업을 계속할 수 있게 해 주는 오픈 소스 도구.<br/>Website: https://www.parthjadhav.com/products/spaceo<br/>Open Source: https://github.com/ParthJadhav/SpaceO<br/>Commit: Add SpaceO to AI Tools (#6143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664]]></content:encoded>
-    </item>
-    <item>
-      <title>Verve</title>
-      <link>https://www.parthjadhav.com/products/verve</link>
-      <guid isPermaLink="false">af1e17982bfd480659099bcb6c8c71ee2ead96ac:Verve</guid>
-      <pubDate>Wed, 23 Dec 2026 09:16:11 GMT</pubDate>
-      <category>유틸리티 / 생산성</category>
-      <description>Category: 유틸리티 / 생산성
-App: Verve
-Description: 단축키로 앱, 파일, 폴더를 검색하고 계산도 할 수 있는 런처.
-Website: https://www.parthjadhav.com/products/verve
-Open Source: https://github.com/ParthJadhav/Verve
-Commit: Add Verve to Productivity (#6141)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 생산성<br/>App: Verve<br/>Description: 단축키로 앱, 파일, 폴더를 검색하고 계산도 할 수 있는 런처.<br/>Website: https://www.parthjadhav.com/products/verve<br/>Open Source: https://github.com/ParthJadhav/Verve<br/>Commit: Add Verve to Productivity (#6141)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac]]></content:encoded>
     </item>
   </channel>
 </rss>
