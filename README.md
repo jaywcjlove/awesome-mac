@@ -2215,6 +2215,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Lasso](https://thelasso.app) - Intuitive and easy to use grid-based window manager.
 * [Magnet](https://magnet.crowdcafe.com/) - Window manager that keeps your workspace organized. [![][APP]](https://apps.apple.com/us/app/id441258766?platform=mac)
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - Pointer-driven launcher for screen-edge quick actions and app switching. ![][OSS] [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
+* [MCSC](https://github.com/ShubhamJ010/mission-control-shortcuts) - Menu bar app that adds keyboard shortcuts, trackpad gestures, and fuzzy window search to Mission Control on macOS. Hover or type over a preview to close, minimize, resize, quit, or eject mounted disk images. [![][OSS]](https://github.com/ShubhamJ010/mission-control-shortcuts) ![][FREE] ![][NAT]
 * [mFix](https://github.com/Zingzy/mFix) - Open-source window manager with keyboard and drag snapping, snap layouts, a Cmd+Tab window switcher with live previews, and Dock window previews. [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
 * [Moom](https://manytricks.com/moom/) - Window management tool for moving, resizing, and saving layouts.
 * [NimbleTab](https://github.com/zzzziqi/nimbletab) - Open-source window switcher with live previews and a command line that coding agents can use. [![][OSS]](https://github.com/zzzziqi/nimbletab) ![][FREE] ![][NAT]
