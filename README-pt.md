@@ -530,6 +530,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - Conjunto de scripts de shell (para bash e zsh) que melhora sua interação com o git. ![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
 * [SecureCRT](https://www.vandyke.com/products/securecrt/) - Emulação de terminal que oferece suporte a SSH, Telnet e outros protocolos.
 * [Site Sucker](https://ricks-apps.com/osx/sitesucker/) - Baixa sites automaticamente. [![][APP]](https://apps.apple.com/in/app/sitesucker/id442168834?platform=mac)
+* [Skylog](https://skylog.skyak.tech) - Visualizador de arquivos de log enormes, com filtros, destaques e acompanhamento em tempo real. [![][OSS]](https://github.com/skyaktech/skylog) ![][FREE]
 * [SnippetsLab](https://www.renfei.org/snippets-lab/) - Gerenciador de snippets de código fácil de usar.
 * [Solarized](https://ethanschoonover.com/solarized) - Tema de cores limpo e bonito. Funciona bem com iTerm, produtos JetBrains, Vim etc.
 * [SpawnSweep](https://github.com/samirmaikap/spawnsweep) - App da barra de menus que mostra os servidores de desenvolvimento, simuladores e dados de build que agentes de programação com IA deixam em execução, e faz a limpeza com uma prévia antes. [![][OSS]](https://github.com/samirmaikap/spawnsweep) ![][NAT]
