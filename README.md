@@ -2385,11 +2385,11 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Highball](https://gethighball.com) - Run Windows games on Apple Silicon through Wine, with the graphics layer (DXMT, DXVK or D3DMetal) chosen per game from an open compatibility database. [![][OSS] ![][FREE]](https://github.com/gauthierpiarrette/highball)
 * [InputConfig](https://inputconfig.com) - Open-source controller, MIDI, and keyboard mapper that turns game controllers and adaptive controllers into a mouse and keyboard, built for accessibility. [![][OSS] ![][FREE]](https://github.com/ryleighnewman/InputConfig) [![][APP]](https://apps.apple.com/us/app/inputconfig/id6777759147)
 * [KChess](https://ketansingrole.github.io/KChess/) - Open-source chess app to play Stockfish or rated games on Lichess, review games with Stockfish, and train with Lichess puzzles. [![][OSS] ![][FREE]](https://github.com/ketansingrole/KChess)
+* [Keypad Era](https://github.com/xianliflc/java_port_games) - Unofficial macOS ports of two Java phone RPGs, with bug fixes and new content. ![][FREE]
 * [OpenEmu](https://openemu.org/) - Retro game emulator frontend for multiple console systems. [![][OSS] ![][FREE]](https://github.com/OpenEmu/OpenEmu)
 * [Pause Anything](https://hollowbit.dev/pause-anything/) - Pause any game, including cutscenes and Windows games running through Wine, by tapping one key. The window freezes over with ice and shatters when you resume. [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/pause-anything)
 * [PlayCover](https://github.com/PlayCover/PlayCover) - Run iOS apps and games on Apple Silicon Macs with mouse, keyboard and controller support. [![][OSS] ![][FREE]](https://github.com/PlayCover/PlayCover)
 * [Polymerium](https://polymerium.dearain.dev) - Minecraft Java Edition launcher for Apple Silicon Macs with isolated instances, modpack management, and built-in support for Modrinth and CurseForge. [![][OSS]](https://github.com/d3ara1n/Polymerium) ![][FREE]
-* [Ported Java Phone Games](https://github.com/xianliflc/java_port_games) - Unofficial macOS ports of two Java phone RPGs, with bug fixes and new content. ![][FREE]
 * [Porting Kit](https://portingkit.com/) - Install Windows® Games inside your Mac. ![][FREE]
 * [PPSSPP](https://www.ppsspp.org) - A awesome PSP emulator for any OS you can dream of! [![][OSS] ![][FREE]](https://github.com/hrydgard/ppsspp)
 * [RPCS3](https://rpcs3.net) - The Open-source PlayStation 3 Emulator [![][OSS] ![][FREE]](https://github.com/RPCS3/rpcs3)
