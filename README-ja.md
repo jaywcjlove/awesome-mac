@@ -2296,6 +2296,7 @@ Awesome Mac
 * [Snap](http://indragie.com/snap) - アプリを素早く起動。非常に簡単なショートカット管理。 ![][FREE] [![][APP]](https://apps.apple.com/app/id418073146?platform=mac)
 * [Shareful](https://sindresorhus.com/shareful) - コピー、保存、開くアクションでシステム共有メニューを強化。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1522267256?platform=mac)
 * [Mouse Jiggler for Mac](https://mousejigglermac.com) - マウスムーバーでMacのスリープを防止。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6740313656?platform=mac)
+* [VibeRes](https://viberes.app/) - メニューバーからディスプレイの解像度を切り替え、構成をプロファイルとして保存し、接続時に自動で適用。 [![][OSS]](https://github.com/m-moravcik/VibeRes) ![][FREE] ![][NAT]
 
 ### システム関連ツール
 
