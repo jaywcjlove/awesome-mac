@@ -693,6 +693,7 @@ Awesome Mac
 * [ShellLeap](https://shellleap.com) - 그룹별 호스트 저장, 탭, 분할 창, 2창 파일 브라우저, 점프 호스트, 포트 포워딩, 암호화된 로컬 보관소를 갖춘 오픈소스 SSH·SFTP 클라이언트. [![][OSS]](https://github.com/shareefsakk2/shellleap) ![][FREE]
 * [SSHFire](https://github.com/aralozaltin/sshfire) - 터미널, 세션 관리자, 현재 디렉터리를 따라가는 SFTP 브라우저를 갖춘 크로스 플랫폼 SSH 클라이언트. [![][OSS]](https://github.com/aralozaltin/sshfire) ![][FREE]
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - 탭, 분할 창, SFTP/SCP 파일 관리자를 갖추고 PuTTY 세션을 클릭 한 번으로 가져오는 PuTTY 호환 SSH·Telnet·시리얼 터미널. [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
+* [SSH Tool](https://github.com/CNVioletTech/ssh-tool) - 듀얼 창 SFTP, 에이전트 없는 Linux 실시간 모니터링, 내장 포트 포워딩, 오프라인 우선 AI 어시스턴트, 선택형 셀프호스트 E2EE 클라우드 동기화를 갖춘 Rust + GPUI 네이티브 크로스 플랫폼 SSH·SFTP·Telnet·시리얼·RDP 클라이언트. [![][OSS]](https://github.com/CNVioletTech/ssh-tool) ![][FREE]
 * [Tabby](https://github.com/Eugeny/tabby) - 현대적인 터미널 도구. [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
 * [Tako](https://takocore.com) - 세션 사이드바, 타일형·플로팅 창, 모든 탭의 기록 검색을 갖춘 네이티브 macOS 터미널. Rust 엔진은 iOS SSH 앱에서도 동작합니다. [![][OSS]](https://github.com/alex09x/tako) ![][FREE]
 * [Termstead](https://khorenyan.com/termstead/) - 세션 트리, 점프 호스트, 터미널 옆 SFTP를 갖춘 네이티브 SSH 클라이언트. [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
