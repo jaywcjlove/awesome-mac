@@ -5,9 +5,25 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:08:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:12:43 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenIntelligence</title>
+      <link>https://openintelligence.me</link>
+      <guid isPermaLink="false">1d76f96752603002937a135a29173d78b582fa2e:OpenIntelligence</guid>
+      <pubDate>Tue, 29 Dec 2026 17:12:43 GMT</pubDate>
+      <category>AIツール</category>
+      <description>Category: AIツール
+App: OpenIntelligence
+Description: Apple のオンデバイス Foundation Models を使って自分のドキュメントから質問に答え、根拠となった箇所を引用するオープンソースアプリ。
+Website: https://openintelligence.me
+Open Source: https://github.com/Gunnarguy/OpenIntelligence
+App Store: https://apps.apple.com/app/id6756559175?platform=mac
+Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e</description>
+      <content:encoded><![CDATA[Category: AIツール<br/>App: OpenIntelligence<br/>Description: Apple のオンデバイス Foundation Models を使って自分のドキュメントから質問に答え、根拠となった箇所を引用するオープンソースアプリ。<br/>Website: https://openintelligence.me<br/>Open Source: https://github.com/Gunnarguy/OpenIntelligence<br/>App Store: https://apps.apple.com/app/id6756559175?platform=mac<br/>Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e]]></content:encoded>
+    </item>
     <item>
       <title>Luster</title>
       <link>https://atelier-astra.github.io/luster/</link>
@@ -725,20 +741,6 @@ Open Source: https://github.com/ParthJadhav/Verve
 Commit: Add Verve to Productivity (#6141)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 生産性ツール<br/>App: Verve<br/>Description: キーボードでアプリやファイル、フォルダを検索し、その場で計算もできるランチャー。<br/>Website: https://www.parthjadhav.com/products/verve<br/>Open Source: https://github.com/ParthJadhav/Verve<br/>Commit: Add Verve to Productivity (#6141)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac]]></content:encoded>
-    </item>
-    <item>
-      <title>AgentLens</title>
-      <link>https://github.com/amlun/agentlens</link>
-      <guid isPermaLink="false">726631844bef781a0dd75d7d3df1916dfcf72a78:AgentLens</guid>
-      <pubDate>Wed, 23 Dec 2026 06:18:47 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: AgentLens
-Description: Codex、Claude Code、Cursorのセッションをプロジェクトごとに閲覧し、メッセージ、コマンド、ファイルパスを検索し、トークン使用量と推定コストを確認できるオープンソースのローカルセッションビューア。
-Open Source: https://github.com/amlun/agentlens
-Commit: Add AgentLens to AI Tools (#6137)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: AgentLens<br/>Description: Codex、Claude Code、Cursorのセッションをプロジェクトごとに閲覧し、メッセージ、コマンド、ファイルパスを検索し、トークン使用量と推定コストを確認できるオープンソースのローカルセッションビューア。<br/>Open Source: https://github.com/amlun/agentlens<br/>Commit: Add AgentLens to AI Tools (#6137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78]]></content:encoded>
     </item>
   </channel>
 </rss>

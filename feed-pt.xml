@@ -5,9 +5,25 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:08:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:12:43 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenIntelligence</title>
+      <link>https://openintelligence.me</link>
+      <guid isPermaLink="false">1d76f96752603002937a135a29173d78b582fa2e:OpenIntelligence</guid>
+      <pubDate>Tue, 29 Dec 2026 17:12:43 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: OpenIntelligence
+Description: App de código aberto que responde a perguntas com base nos seus próprios documentos usando os Foundation Models on-device da Apple e cita o trecho utilizado.
+Website: https://openintelligence.me
+Open Source: https://github.com/Gunnarguy/OpenIntelligence
+App Store: https://apps.apple.com/app/id6756559175?platform=mac
+Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: OpenIntelligence<br/>Description: App de código aberto que responde a perguntas com base nos seus próprios documentos usando os Foundation Models on-device da Apple e cita o trecho utilizado.<br/>Website: https://openintelligence.me<br/>Open Source: https://github.com/Gunnarguy/OpenIntelligence<br/>App Store: https://apps.apple.com/app/id6756559175?platform=mac<br/>Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e]]></content:encoded>
+    </item>
     <item>
       <title>Luster</title>
       <link>https://atelier-astra.github.io/luster/</link>
@@ -723,20 +739,6 @@ Open Source: https://github.com/dorianbayart/brasseur
 Commit: Add Brasseur to Package Managers (#6007)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158</description>
       <content:encoded><![CDATA[Category: Mercados de Apps de Terceiros / Gerenciadores de Pacotes<br/>App: Brasseur<br/>Description: App de código aberto para a barra de menus que mantém apps e pacotes do Homebrew sempre atualizados e só atualiza os que estão em uso depois que você termina de usá-los.<br/>Website: https://brasseur.0xdba.dev/<br/>Open Source: https://github.com/dorianbayart/brasseur<br/>Commit: Add Brasseur to Package Managers (#6007)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158]]></content:encoded>
-    </item>
-    <item>
-      <title>MacQoL</title>
-      <link>https://github.com/ThiloICNS/MacQoL</link>
-      <guid isPermaLink="false">ec22db2ba8392b081e0862a72f4279b5d0b394a8:MacQoL</guid>
-      <pubDate>Fri, 18 Dec 2026 13:33:55 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: MacQoL
-Description: Kit de ferramentas de código aberto para a barra de menus com encaixe e layouts de janelas, histórico da área de transferência, OCR e capturas de tela fixadas que se atualizam ao vivo.
-Open Source: https://github.com/ThiloICNS/MacQoL
-Commit: Add MacQoL to Menu Bar Tools (#6006)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec22db2ba8392b081e0862a72f4279b5d0b394a8</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: MacQoL<br/>Description: Kit de ferramentas de código aberto para a barra de menus com encaixe e layouts de janelas, histórico da área de transferência, OCR e capturas de tela fixadas que se atualizam ao vivo.<br/>Open Source: https://github.com/ThiloICNS/MacQoL<br/>Commit: Add MacQoL to Menu Bar Tools (#6006)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec22db2ba8392b081e0862a72f4279b5d0b394a8]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,25 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:08:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:12:43 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenIntelligence</title>
+      <link>https://openintelligence.me</link>
+      <guid isPermaLink="false">1d76f96752603002937a135a29173d78b582fa2e:OpenIntelligence</guid>
+      <pubDate>Tue, 29 Dec 2026 17:12:43 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: OpenIntelligence
+Description: 开源应用，使用 Apple 设备端 Foundation Models 基于你自己的文档回答问题，并引用所依据的段落。
+Website: https://openintelligence.me
+Open Source: https://github.com/Gunnarguy/OpenIntelligence
+App Store: https://apps.apple.com/app/id6756559175?platform=mac
+Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: OpenIntelligence<br/>Description: 开源应用，使用 Apple 设备端 Foundation Models 基于你自己的文档回答问题，并引用所依据的段落。<br/>Website: https://openintelligence.me<br/>Open Source: https://github.com/Gunnarguy/OpenIntelligence<br/>App Store: https://apps.apple.com/app/id6756559175?platform=mac<br/>Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e]]></content:encoded>
+    </item>
     <item>
       <title>Luster</title>
       <link>https://atelier-astra.github.io/luster/</link>
@@ -725,20 +741,6 @@ Open Source: https://github.com/ParthJadhav/Verve
 Commit: Add Verve to Productivity (#6141)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Verve<br/>Description: 通过快捷键打开启动器，搜索应用、文件和文件夹，或直接计算表达式。<br/>Website: https://www.parthjadhav.com/products/verve<br/>Open Source: https://github.com/ParthJadhav/Verve<br/>Commit: Add Verve to Productivity (#6141)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac]]></content:encoded>
-    </item>
-    <item>
-      <title>AgentLens</title>
-      <link>https://github.com/amlun/agentlens</link>
-      <guid isPermaLink="false">726631844bef781a0dd75d7d3df1916dfcf72a78:AgentLens</guid>
-      <pubDate>Wed, 23 Dec 2026 06:18:47 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: AgentLens
-Description: 开源的本地会话查看器，用于查看 Codex、Claude Code 和 Cursor 的会话，可按项目浏览会话，搜索消息、命令和文件路径，并查看 Token 用量和估算费用。
-Open Source: https://github.com/amlun/agentlens
-Commit: Add AgentLens to AI Tools (#6137)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: AgentLens<br/>Description: 开源的本地会话查看器，用于查看 Codex、Claude Code 和 Cursor 的会话，可按项目浏览会话，搜索消息、命令和文件路径，并查看 Token 用量和估算费用。<br/>Open Source: https://github.com/amlun/agentlens<br/>Commit: Add AgentLens to AI Tools (#6137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78]]></content:encoded>
     </item>
   </channel>
 </rss>
