@@ -1272,6 +1272,7 @@ Awesome Mac
 * [Knovum](https://github.com/madebyzan/knovum) - 以本地数据为核心的 AI 知识工作空间，把零散资料连成知识，再转化为内容与作品。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - 使用 Rust 构建的离线优先开源工作区，用于笔记和文档，支持端到端加密的设备间同步。 [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
 * [LawPulse 法脉](https://lttxzmj.github.io/lawpulse-site/) - 给中国执业律师的本地离线法律库与法条笔记工具：500+ 部现行法律法规逐条检索，笔记挂在法条下自动成链，数据不出本机。 ![][FREE]
+* [Leafen Pages](https://leafen.org/) - 在 Mac 上保存笔记、维基和项目看板，并与团队共享。 [![][OSS]](https://github.com/leafen-org/leafen) ![][FREE]
 * [leanote](http://app.leanote.com) - 支持 Markdown 的一款开源笔记软件，支持直接成为个人博客。[![][OSS]](https://github.com/leanote/leanote) ![][FREE]
 * [Logseq](https://logseq.com/) - 一个以隐私为先的开源平台，用于知识管理和协作。 [![][OSS]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - 开源写作应用，直接编辑本地 Markdown 文件夹，提供类似 Notion 的块编辑和数据库。 [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
