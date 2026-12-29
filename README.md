@@ -775,6 +775,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) - AI-native terminal emulator with multi-provider profiles and voice input. [![][OSS]](https://github.com/AwalTerminal/Awal-terminal) ![][FREE]
 * [C2D Terminal](https://c2dterminal.com) - Native macOS workspace where Claude Code runs in real terminals beside an editor, file explorer and Git panel. [![][OSS]](https://github.com/cemozbeyy/c2d-terminal) ![][FREE] ![][NAT]
 * [Calyx](https://github.com/yuuichieguchi/Calyx) - Native macOS terminal for running and supervising coding agents in parallel. [![][OSS]](https://github.com/yuuichieguchi/Calyx) ![][FREE]
+* [Chilli Terminal](https://abishekmahi.github.io/chilli-terminal/) - Terminal for running several Claude Code sessions at once, with one list of the sessions that wait for your answer; they keep running after the window closes. [![][OSS]](https://github.com/AbishekMahi/chilli-terminal) ![][FREE]
 * [ClaudeTTY](https://github.com/aqilc/ClaudeTTY) - Native macOS terminal for running lots of Claude Code at once, where every tab keeps running after the app quits. [![][OSS]](https://github.com/aqilc/ClaudeTTY) ![][FREE]
 * [Command Book](https://commandbookapp.com) - A terminal companion for long-running terminal commands (freemium)
 * [Cue](https://cue.8starlabs.com) - IDE-style autocomplete for commands, options, Git branches, and files in zsh on Apple Terminal and VS Code’s integrated terminal. [![][OSS]](https://github.com/8starlabs/cue) ![][FREE]
