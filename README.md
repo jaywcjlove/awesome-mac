@@ -785,6 +785,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Farol](https://github.com/snowztech/farol) - Terminal built on libghostty that shows which coding agent is working, waiting or done. [![][OSS]](https://github.com/snowztech/farol) ![][FREE]
 * [Ghostty](https://github.com/ghostty-org/ghostty) - Fast GPU-accelerated terminal emulator. [![][OSS]](https://github.com/ghostty-org/ghostty) ![][FREE]
 * [ghostty-designer](https://github.com/reemus-dev/ghostty-designer) - Live-preview editor for Ghostty themes, fonts and UI settings. [![][OSS]](https://github.com/reemus-dev/ghostty-designer) ![][FREE]
+* [Hatoba](https://hatoba.fog.moe) - SSH client with an AI assistant beside each terminal and end-to-end encrypted sync through your own Cloudflare account or server. [![][OSS]](https://github.com/scarletkc/Hatoba) ![][FREE]
 * [hyper](https://hyper.is) - A terminal built on web technologies. [![][OSS]](https://github.com/zeit/hyper) ![][FREE]
 * [iTerm2](https://www.iterm2.com) - iTerm2 is an amazing terminal emulator for OS X. [![][OSS]](https://github.com/gnachman/iTerm2) ![][FREE]
 * [kitty](https://github.com/kovidgoyal/kitty) - A cross-platform, fast, feature full, GPU based terminal emulator. [![][OSS]](https://github.com/kovidgoyal/kitty) ![][FREE]
