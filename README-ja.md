@@ -1873,6 +1873,7 @@ Awesome Mac
 * [Week Number](https://sindresorhus.com/week-number) - メニューバーに現在の週番号を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6502579523?platform=mac)
 * [Whoprrr](https://whoprrr.app/?from=github) - ウィンドウのスナップ、クリップボード履歴、キーとマウスのリマップ、システムEQ、仮想マイク、ディスプレイ制御をまとめ、機器が変わるとレシピで設定を切り替えるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/ticodb/whoprrr) ![][NAT]
 * [Work Hours](https://github.com/niteoweb/work-hours-mac) - メニューバーから勤務時間を追跡するシンプルなアプリ。 [![][OSS] ![][FREE]](https://github.com/niteoweb/work-hours-mac)
+* [X Island](https://www.imagentx.top/en/products/xisland?utm_source=awesome-mac) - AIコーディングエージェントの状態確認や権限承認をmacOSノッチでまとめて行うコントロールパネル（Apple Silicon、macOS 14+、自己署名、xisland.appとは別プロジェクト）。 ![][NAT]
 * [Xbar](https://xbarapp.com/) - あらゆるスクリプトやプログラムの出力をmacOSメニューバーに表示（BitBarのリブート版）。 [![][OSS] ![][FREE]](https://github.com/matryer/xbar)
 * [YANA](https://github.com/veaceslavmafteiaevoluta/yana) - MacBook のノッチを、メディア操作、音量・明るさ HUD、通知、メッセージ、iPhone の通話、カレンダー、天気、タイマー、ファイルシェルフを備えた Dynamic Island 風の領域に変えます。 [![][OSS]](https://github.com/veaceslavmafteiaevoluta/yana) ![][FREE] ![][NAT]
 * [YummyOrange](https://yummyorange.com) - メニューバーのファイルホイール：ファイルをドラッグ中に Shift・Command・Option を押して花びらにドロップすると、形式変換、PDF のテキスト編集、圧縮、トリミング、YouTube や Instagram のリンクからの動画保存ができます。 [![][OSS]](https://github.com/furqan4545/yummyorange) ![][FREE] ![][NAT]
