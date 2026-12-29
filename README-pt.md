@@ -546,6 +546,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) - Use a Touch Bar em qualquer Mac. ![][OSS] ![][FREE]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - Gerenciador moderno de túneis SSH e encaminhamento de portas, com suporte a encaminhamentos locais, remotos e SOCKS5 dinâmicos. [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
 * [Visual Paradigm](https://www.visual-paradigm.com/) - Plataforma completa de modelagem UML, SysML e BPMN.
+* [Wilds](https://github.com/nuance-dev/wilds) - App de código aberto que roda localmente e mostra sessões do Claude Code, Codex e OpenCode como um mundo 3D, onde a que espera por você se levanta. [![][OSS]](https://github.com/nuance-dev/wilds) ![][FREE]
 * [Woodpecker](https://www.woodpeck.cn) - Visualize os arquivos Sandbox, UserDefaults e itens do Keychain de apps iOS em um Mac. [![][APP]](https://apps.apple.com/app/woodpecker/id1333548463?platform=mac)
 * [WWDC](https://github.com/insidegui/WWDC) - App não oficial da WWDC para macOS. [![][OSS] ![][FREE]](https://github.com/insidegui/WWDC)
 * [Xcodes](https://github.com/RobotsAndPencils/XcodesApp) - Instale e alterne entre várias versões do Xcode. [![][OSS] ![][FREE]](https://github.com/RobotsAndPencils/XcodesApp)
