@@ -1264,6 +1264,7 @@ Awesome Mac
 * [Meridian](https://undermove.github.io/meridian-browser/) - Chromium 기반의 오픈 소스 Arc 스타일 브라우저로, 스페이스, 고정 탭, 커맨드 바, Arc 및 Chrome 원클릭 가져오기, AI 에이전트용 내장 MCP 서버를 제공합니다. [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
 * [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - 독립된 로컬 프로필에서 여러 계정으로 동시에 로그인해 웹 앱을 테스트할 수 있는 Chromium 기반 브라우저. [![][OSS] ![][FREE]](https://github.com/yushui2022/Moltskin-Browser)
 * [Pilion](https://pilion.echovic.com/en/) - Claude Code, Codex 등 ACP 에이전트가 MCP를 통해 로그인된 탭을 조작할 수 있고 승인과 즉시 인수를 지원하는 오픈 소스 브라우저. [![][OSS]](https://github.com/echoVic/pilion-browser) ![][FREE]
+* [Quorum Browser](https://quorumproof.com/browser/) - 페이지를 나란히 비교하고 텍스트 지문 변경 확인과 워크플로 검증을 수행하는 오픈 소스 데스크톱 브라우저. [![][OSS]](https://github.com/Quorum-Proof/quorum-browser) ![][FREE]
 * [Roar](https://roarbrowser.app/) - 로컬 또는 자신의 AI 모델로 웹을 대신 열고 읽고 입력하는 에이전트 내장 오픈소스 브라우저. [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
 * [Safari](https://www.apple.com/safari/) - Mac용 네이티브 브라우저. ![][FREE]
 * [Stedding](https://stedding.dev/) - Chromium 기반 오픈소스 Arc 스타일 브라우저. Spaces, 세로 탭, 고정 폴더, 명령 바, Arc 가져오기 지원. [![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
