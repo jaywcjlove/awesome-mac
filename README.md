@@ -1616,6 +1616,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS, with credential management. [![][OSS]](https://github.com/Re13orn/IPA-Decrypt) ![][FREE]
 * [KextViewer](https://objective-see.com/products/kextviewr.html) - View all modules on that are loaded in the OS kernel. [![][OSS]](https://github.com/objective-see/KextViewr)
 * [KnockKnock](https://objective-see.com/products/knockknock.html) - See what's persistently installed on your Mac. [![][OSS]](https://github.com/objective-see/KnockKnock)
+* [lime](https://github.com/regulad/lime) - Open-source Linux daemon that unlocks FileVault over SSH after an Apple silicon Mac restarts unattended. [![][OSS]](https://github.com/regulad/lime) ![][FREE]
 * [LinkLiar](https://halo.github.io/LinkLiar) -  Link-Layer MAC spoofing GUI for macOS. [![][OSS]](https://github.com/halo/LinkLiar) ![][FREE]
 * [LockDown](https://objective-see.com/products/lockdown.html) - Open-source tool for El Capitan that audits and remediates security configuration settings. [![][OSS]](https://bitbucket.org/objective-see/lockdown) ![][FREE]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Lock any macOS app with Touch ID, Apple Watch proximity, or password. Full-screen blur overlay on all monitors. [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
