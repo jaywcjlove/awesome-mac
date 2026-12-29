@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:15:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:59:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Storbit</title>
+      <link>https://wangchujiang.com/storbit/</link>
+      <guid isPermaLink="false">371dbefc6c0be267ff53510e7bedd49c0d6d2b1f:Storbit</guid>
+      <pubDate>Tue, 29 Dec 2026 17:59:17 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: Storbit
+Description: 在菜单栏显示磁盘已用和剩余空间，并在空间不足时提醒。
+Website: https://wangchujiang.com/storbit/
+App Store: https://apps.apple.com/app/id6850116642?platform=mac
+Commit: Add Storbit
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/371dbefc6c0be267ff53510e7bedd49c0d6d2b1f</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: Storbit<br/>Description: 在菜单栏显示磁盘已用和剩余空间，并在空间不足时提醒。<br/>Website: https://wangchujiang.com/storbit/<br/>App Store: https://apps.apple.com/app/id6850116642?platform=mac<br/>Commit: Add Storbit<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/371dbefc6c0be267ff53510e7bedd49c0d6d2b1f]]></content:encoded>
+    </item>
     <item>
       <title>OpenClicky</title>
       <link>https://openclicky.org/</link>
@@ -726,21 +741,6 @@ Website: https://www.dockdart.com/zh
 Commit: Add DockDart to Window Management (#5539)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 窗口管理<br/>App: DockDart<br/>Description: 原生程序坞侧边栏，一键直达应用、已开浏览器标签页、AI 对话、Notion 笔记、窗口悬停预览及常用 Mac 系统工具。<br/>Website: https://www.dockdart.com/zh<br/>Commit: Add DockDart to Window Management (#5539)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2]]></content:encoded>
-    </item>
-    <item>
-      <title>SpaceO</title>
-      <link>https://www.parthjadhav.com/products/spaceo</link>
-      <guid isPermaLink="false">a67a77a16601d4db441be62a8391641445dbd664:SpaceO</guid>
-      <pubDate>Wed, 23 Dec 2026 12:35:16 GMT</pubDate>
-      <category>AI 工具</category>
-      <description>Category: AI 工具
-App: SpaceO
-Description: 开源工具，让 AI 智能体在独立的虚拟显示器上操作 Mac 应用，不打断你的工作。
-Website: https://www.parthjadhav.com/products/spaceo
-Open Source: https://github.com/ParthJadhav/SpaceO
-Commit: Add SpaceO to AI Tools (#6143)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664</description>
-      <content:encoded><![CDATA[Category: AI 工具<br/>App: SpaceO<br/>Description: 开源工具，让 AI 智能体在独立的虚拟显示器上操作 Mac 应用，不打断你的工作。<br/>Website: https://www.parthjadhav.com/products/spaceo<br/>Open Source: https://github.com/ParthJadhav/SpaceO<br/>Commit: Add SpaceO to AI Tools (#6143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664]]></content:encoded>
     </item>
   </channel>
 </rss>
