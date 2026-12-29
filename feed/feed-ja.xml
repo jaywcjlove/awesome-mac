@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:33:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:37:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>BoltTorrent</title>
+      <link>https://github.com/Piwqust/BoltTorrent</link>
+      <guid isPermaLink="false">8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf:BoltTorrent</guid>
+      <pubDate>Tue, 29 Dec 2026 18:37:42 GMT</pubDate>
+      <category>ダウンロード管理ツール</category>
+      <description>Category: ダウンロード管理ツール
+App: BoltTorrent
+Description: 検索、RSS の自動ダウンロードルール、qBittorrent 互換の Web API を備えた、Rust 製のオープンソース BitTorrent クライアント。
+Open Source: https://github.com/Piwqust/BoltTorrent
+Commit: Add BoltTorrent to Download Management Tools (#6276)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf</description>
+      <content:encoded><![CDATA[Category: ダウンロード管理ツール<br/>App: BoltTorrent<br/>Description: 検索、RSS の自動ダウンロードルール、qBittorrent 互換の Web API を備えた、Rust 製のオープンソース BitTorrent クライアント。<br/>Open Source: https://github.com/Piwqust/BoltTorrent<br/>Commit: Add BoltTorrent to Download Management Tools (#6276)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf]]></content:encoded>
+    </item>
     <item>
       <title>V2pn</title>
       <link>https://v2pn.angleford.co/</link>
@@ -727,21 +741,6 @@ Open Source: https://github.com/mailtrap/mailtrap-local
 Commit: Add Mailtrap Local to Developer Utilities (#6148)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e</description>
       <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: Mailtrap Local<br/>Description: アプリが SMTP で送信するすべてのメールを捕捉し、Web UI と JSON API で確認できるオープンソースのローカルメールサンドボックス。<br/>Open Source: https://github.com/mailtrap/mailtrap-local<br/>Commit: Add Mailtrap Local to Developer Utilities (#6148)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e]]></content:encoded>
-    </item>
-    <item>
-      <title>Supervisor</title>
-      <link>https://www.parthjadhav.com/products/supervisor</link>
-      <guid isPermaLink="false">1d20ba885a520d9b40cf048038501b58e55257c3:Supervisor</guid>
-      <pubDate>Thu, 24 Dec 2026 07:20:49 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: Supervisor
-Description: 複数の Claude Code セッションをキャンバス上に並べ、セッションごとにプロジェクトフォルダを指定できるアプリ。
-Website: https://www.parthjadhav.com/products/supervisor
-Open Source: https://github.com/ParthJadhav/Supervisor
-Commit: Add Supervisor to AI tools (#6146)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: Supervisor<br/>Description: 複数の Claude Code セッションをキャンバス上に並べ、セッションごとにプロジェクトフォルダを指定できるアプリ。<br/>Website: https://www.parthjadhav.com/products/supervisor<br/>Open Source: https://github.com/ParthJadhav/Supervisor<br/>Commit: Add Supervisor to AI tools (#6146)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3]]></content:encoded>
     </item>
   </channel>
 </rss>

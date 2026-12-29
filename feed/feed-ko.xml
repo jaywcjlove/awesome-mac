@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:33:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:37:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>BoltTorrent</title>
+      <link>https://github.com/Piwqust/BoltTorrent</link>
+      <guid isPermaLink="false">8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf:BoltTorrent</guid>
+      <pubDate>Tue, 29 Dec 2026 18:37:42 GMT</pubDate>
+      <category>다운로드 관리 도구</category>
+      <description>Category: 다운로드 관리 도구
+App: BoltTorrent
+Description: 검색, RSS 자동 다운로드 규칙, qBittorrent 호환 Web API를 갖춘 Rust 기반 오픈 소스 BitTorrent 클라이언트.
+Open Source: https://github.com/Piwqust/BoltTorrent
+Commit: Add BoltTorrent to Download Management Tools (#6276)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf</description>
+      <content:encoded><![CDATA[Category: 다운로드 관리 도구<br/>App: BoltTorrent<br/>Description: 검색, RSS 자동 다운로드 규칙, qBittorrent 호환 Web API를 갖춘 Rust 기반 오픈 소스 BitTorrent 클라이언트.<br/>Open Source: https://github.com/Piwqust/BoltTorrent<br/>Commit: Add BoltTorrent to Download Management Tools (#6276)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d068c5c69dd48a7d0a97e3c3c535ea0837b4daf]]></content:encoded>
+    </item>
     <item>
       <title>V2pn</title>
       <link>https://v2pn.angleford.co/</link>
@@ -727,21 +741,6 @@ Open Source: https://github.com/mailtrap/mailtrap-local
 Commit: Add Mailtrap Local to Developer Utilities (#6148)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e</description>
       <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: Mailtrap Local<br/>Description: 앱이 SMTP로 보내는 모든 이메일을 잡아 웹 UI와 JSON API로 확인할 수 있는 오픈소스 로컬 이메일 샌드박스.<br/>Open Source: https://github.com/mailtrap/mailtrap-local<br/>Commit: Add Mailtrap Local to Developer Utilities (#6148)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e]]></content:encoded>
-    </item>
-    <item>
-      <title>Supervisor</title>
-      <link>https://www.parthjadhav.com/products/supervisor</link>
-      <guid isPermaLink="false">1d20ba885a520d9b40cf048038501b58e55257c3:Supervisor</guid>
-      <pubDate>Thu, 24 Dec 2026 07:20:49 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: Supervisor
-Description: 캔버스에 여러 Claude Code 세션을 배치하고 각 세션에 프로젝트 폴더를 지정하는 앱.
-Website: https://www.parthjadhav.com/products/supervisor
-Open Source: https://github.com/ParthJadhav/Supervisor
-Commit: Add Supervisor to AI tools (#6146)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: Supervisor<br/>Description: 캔버스에 여러 Claude Code 세션을 배치하고 각 세션에 프로젝트 폴더를 지정하는 앱.<br/>Website: https://www.parthjadhav.com/products/supervisor<br/>Open Source: https://github.com/ParthJadhav/Supervisor<br/>Commit: Add Supervisor to AI tools (#6146)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d20ba885a520d9b40cf048038501b58e55257c3]]></content:encoded>
     </item>
   </channel>
 </rss>
