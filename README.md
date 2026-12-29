@@ -2429,6 +2429,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Parsec](https://parsec.app) - Low-latency remote desktop and game streaming tool.
 * [paneshare](https://nexobe.github.io/paneshare/) - Share individual macOS windows between Macs as native windows. [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
 * [RealVNC](https://www.realvnc.com) - The original and best software for remote access across desktop and mobile.
+* [Remote Control](https://github.com/Peteroooooooo/remote-control) - Account-free, P2P-first cross-platform remote desktop, terminal, and file transfer built in Rust over QUIC. [![][OSS]](https://github.com/Peteroooooooo/remote-control) ![][FREE]
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - Remote connection manager for multiple protocols. ![][FREE]
 * [RustDesk](https://rustdesk.com/) - Yet another remote desktop software. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [Steam Link](https://apps.apple.com/us/app/steam-link/id1246969117?platform=mac) - The Steam Link app allows you to play your Steam games across all your computers. ![][FREE]
