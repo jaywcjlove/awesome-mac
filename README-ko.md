@@ -55,6 +55,7 @@
 
 <p style="display: inline_block">
   <sup><a href="https://wangchujiang.com/#/app" target="_blank">내 앱</a>을 사용하는 것도 <a href="https://wangchujiang.com/#/sponsor" target="_blank">후원</a>하는 한 가지 방법입니다:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
@@ -1481,6 +1482,7 @@ Awesome Mac
 * [Laylakqor](https://github.com/Abbos29/laylakqor) - 창 위에 쌓이는 눈을 내리게 하고 실제 날씨를 따를 수도 있으며, 화면 아래 눈 더미가 집중 타이머가 되고 마우스로 울리는 새해 조명과 눈사람도 있는 앱. [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - PDF, 스크린샷, SVG를 감열 프린터 라벨로 인쇄하는 메뉴 바 앱으로, Zebra ZPL을 기본 지원합니다. [![][OSS]](https://github.com/Fermium/peel-good-inc) ![][FREE] ![][NAT]
 * [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac) - 단축키와 자동화로 블루투스 기기를 관리하는 메뉴 막대 도구. [![][FREE]](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac)
+* [Storbit](https://wangchujiang.com/storbit/) - 메뉴 막대에서 디스크 사용량과 남은 공간을 확인하고, 공간이 부족하면 알림을 받습니다. ![][FREE] [![][APP]](https://apps.apple.com/app/id6850116642?platform=mac)
 * [GoogleDriveSync](https://github.com/saihgupr/GoogleDriveSync) - 원활한 Google Drive 동기화를 위한 메뉴 바 앱. [![][OSS]](https://github.com/saihgupr/GoogleDriveSync)
 * [Itsytv](https://itsytv.app/) - 메뉴 바에서 Apple TV를 제어. [![][OSS]](https://github.com/nickustinov/itsytv-macos) ![][FREE]
 * [Ice](https://github.com/jordanbaird/Ice) - 메뉴 막대 아이콘을 숨기고 배치를 정리하는 관리자. [![][OSS]](https://github.com/jordanbaird/Ice) ![][FREE]

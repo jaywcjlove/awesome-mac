@@ -57,6 +57,7 @@
 
 <p style="display: inline_block">
   <sup>使用 <a href="https://wangchujiang.com/#/app" target="_blank">我的应用</a> 也是支持我的一种方式：<a href="https://wangchujiang.com/#/sponsor" target="_blank">支持我</a></sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: 点击 Dock 应用窗口回到当前屏幕"><img alt="DockLift: 点击 Dock 应用窗口回到当前屏幕" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z 解压工具"><img alt="Zipora: Zip/RAR/7Z 解压工具" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
@@ -1899,6 +1900,7 @@ Awesome Mac
 * [Hmunmawi](https://github.com/priyevsingh/hmunmawi) - 面向独立创作者的免费开源命令中心，可在菜单栏查看已取得的成果、需要关注的事项以及下一步行动。 [![][OSS]](https://github.com/priyevsingh/hmunmawi) ![][FREE] ![][NAT]
 * [Laylakqor](https://github.com/Abbos29/laylakqor) - 让雪落在窗口上并可跟随真实天气，屏幕底部的积雪可作为专注计时器，还有鼠标划过会叮当作响的新年彩灯和雪人。 [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac) - 用快捷键和自动化管理蓝牙设备的菜单栏工具。 [![][FREE]](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac)
+* [Storbit](https://wangchujiang.com/storbit/) - 在菜单栏显示磁盘已用和剩余空间，并在空间不足时提醒。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6850116642?platform=mac)
 * [Ice](https://github.com/jordanbaird/Ice) - 用于隐藏并整理菜单栏图标的管理工具。 [![][OSS]](https://github.com/jordanbaird/Ice) ![][FREE]
 * [iBar](https://www.better365.cn/ibar.html?statId=67&bd_vid=7646361531731097336) - 强大的菜单栏图标管理工具。![][FREE][![][APP]](https://apps.apple.com/cn/app/ibar-%E5%BC%BA%E5%A4%A7%E7%9A%84%E8%8F%9C%E5%8D%95%E6%A0%8F%E5%9B%BE%E6%A0%87%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7/id6443843900?platform=mac)
 * [iGlance](https://github.com/Moneypulation/iGlance) - 状态栏的系统监视器。 [![][OSS]](https://github.com/Moneypulation/iGlance) [![][FREE]](https://github.com/Moneypulation/iGlance)

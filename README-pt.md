@@ -54,6 +54,7 @@
 
 <p style="display: inline_block">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
@@ -1592,6 +1593,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Roomie](https://lesheess.github.io/small-living-things/) - Um par de olhos de desenho animado que mora na barra de menus, reage ao que você faz e salta do notch para lembrar você de descansar os olhos, caminhar e ir dormir. ![][FREE] ![][NAT]
 * [SaneBar](https://sanebar.com) - Gerenciador da barra de menus com foco em privacidade, zonas ocultas e regras de automação. [![][OSS]](https://github.com/sane-apps/SaneBar) ![][FREE]
 * [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac) - Ferramenta da barra de menus para gerenciar dispositivos Bluetooth com atalhos e automações. [![][FREE]](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac)
+* [Storbit](https://wangchujiang.com/storbit/) - Mostra o uso e o espaço livre dos discos na barra de menus e avisa quando o espaço está baixo. ![][FREE] [![][APP]](https://apps.apple.com/app/id6850116642?platform=mac)
 * [BeardedSpice](https://github.com/beardedspice/beardedspice) - Controle players web e apps compatíveis com as teclas de mídia do teclado. [![][OSS]](https://github.com/beardedspice/beardedspice) ![][FREE]
 * [Blink](https://github.com/megootronic/Blink) - Um pequeno robô que observa seus servidores de desenvolvimento e simuladores iOS em execução e os reinicia sem voltar ao terminal. [![][OSS]](https://github.com/megootronic/Blink) ![][FREE] ![][NAT]
 * [Boring Notch](https://theboring.name/) - Transforme o notch do seu MacBook em uma central de controle de música e arquivos. [![][OSS]](https://github.com/TheBoredTeam/boring.notch) ![][FREE]
