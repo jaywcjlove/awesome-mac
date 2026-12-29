@@ -1256,6 +1256,7 @@ Awesome Mac
 
 ## 브라우저
 
+* [AwesomeB](https://awesomeb.app/) - Firefox 컨테이너와 비슷한 기능을 갖춘 Chromium(Electron) 기반 브라우저. 하나의 창에서 서로 분리된 프로필과 작업 공간을 사용하며, 분할 보기와 명령 팔레트를 지원합니다. [![][OSS]](https://github.com/francescarpi/awesomeb) ![][FREE]
 * [Brave](https://brave.com/) - 개인정보 보호와 속도에 중점을 둔 브라우저. [![][OSS]](https://github.com/brave/brave-browser) ![][FREE]
 * [Cam](https://github.com/cam-browser/cam-browser) - 진짜 Liquid Glass를 쓰는 네이티브 Swift 브라우저. 창이 페이지 색을 따라가고, 무료 온디바이스 AI 도우미가 있으며 앱 크기는 3.8MB입니다. [![][OSS]](https://github.com/cam-browser/cam-browser) ![][FREE] ![][NAT]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Chromium(Electron) 기반 오픈소스 Arc 스타일 브라우저. Spaces, 고정 탭, 폴더, 명령 바, Arc 가져오기 지원. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]

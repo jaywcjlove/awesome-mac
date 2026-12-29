@@ -1365,6 +1365,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Navegadores
 
+* [AwesomeB](https://awesomeb.app/) - Navegador Chromium (Electron) com contêineres no estilo do Firefox: perfis isolados e espaços de trabalho em uma única janela, além de visualização dividida e paleta de comandos. [![][OSS]](https://github.com/francescarpi/awesomeb) ![][FREE]
 * [Brave](https://brave.com/) - Navegador web com foco em privacidade e velocidade. [![][OSS]](https://github.com/brave/brave-browser/) ![][FREE]
 * [Brk](https://github.com/cyang2020/brk) - Reconstrução nativa do Arc em Swift e AppKit, baseada em Chromium, com barra de comandos estilo Raycast e IA que roda no seu plano do Claude Code ou Codex e em modelos locais. [![][OSS]](https://github.com/cyang2020/brk) ![][FREE]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Navegador de código aberto no estilo Arc, baseado em Chromium (Electron), com espaços, abas fixadas, pastas, barra de comandos e importação do Arc. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]
