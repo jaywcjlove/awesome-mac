@@ -2124,6 +2124,7 @@ Awesome Mac
 * [Mounty](http://enjoygineering.com/mounty/) - NTFS 分区读写组件。![][FREE]
 * [NitroShare](https://nitroshare.net/) - 跨平台网络文件传输应用程序。 [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - 免费开源的 Mac NTFS 读写工具，无需内核扩展。 [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
+* [OneBlock](https://planhub.kr/oneblock/en) - 适用于 Mac、iPhone 和 iPad 的 Safari 广告与跟踪器拦截工具，可选择隐藏 YouTube Shorts 和评论（界面为英语、日语和韩语）。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6827072246?platform=mac)
 * [OnyX](http://www.titanium.free.fr/) - 集清理、校验和隐藏设置于一体的系统维护工具。![][FREE]
 * [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - 在 macOS 27 上关闭 Apple Intelligence 并删除已下载模型的开源命令行工具。 [![][OSS]](https://github.com/omlahore/RemoveMacAI) ![][FREE] ![][NAT]
 * [Sensei](https://sensei.app/) - 提供监控、清理和硬件诊断的性能管理工具。
