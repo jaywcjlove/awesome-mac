@@ -2296,6 +2296,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### Quality of Life Improvements
 
 * [Actions](https://sindresorhus.com/actions) - Provides many useful actions for the Shortcuts app. ![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
+* [Afterglow](https://afterglowmac.app/) - Menu bar app that adds light effects when windows close, open, move, resize, switch, or go to the Dock. ![][NAT]
 * [AI Actions](https://sindresorhus.com/ai-actions) - AI actions for the Shortcuts app. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465250302)
 * [Crisp](https://didriksg.github.io/Crisp/) - Manage external displays from the menu bar: HiDPI scaling, DDC brightness, color, and presets. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - Control external display brightness, contrast, and input source.

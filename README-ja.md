@@ -2268,6 +2268,7 @@ Awesome Mac
 ### 生活の質の向上
 
 * [Actions](https://sindresorhus.com/actions) - ショートカットアプリに多くの便利なアクションを提供。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
+* [Afterglow](https://afterglowmac.app/) - ウィンドウを閉じる、開く、動かす、サイズを変える、切り替える、Dockにしまうときに光のエフェクトを加えるメニューバーアプリ。 ![][NAT]
 * [AI Actions](https://sindresorhus.com/ai-actions) - ショートカットアプリ用のAIアクション。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/ai-actions-for-shortcuts/id6465250302)
 * [Crisp](https://didriksg.github.io/Crisp/) - メニューバーから外部ディスプレイを管理：HiDPIスケーリング、DDC輝度、色、プリセット。 [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - 外部ディスプレイの輝度、コントラスト、入力ソースを調整するツール。

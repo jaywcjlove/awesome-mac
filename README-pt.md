@@ -2052,6 +2052,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ### Melhorias de Qualidade de Vida
 
 * [Actions](https://sindresorhus.com/actions) - Oferece muitas ações úteis para o app Atalhos. ![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
+* [Afterglow](https://afterglowmac.app/) - App da barra de menus que adiciona efeitos de luz quando janelas são fechadas, abertas, movidas, redimensionadas, alternadas ou enviadas ao Dock. ![][NAT]
 * [AI Actions](https://sindresorhus.com/ai-actions) - Ações de IA para o app Atalhos. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465250302)
 * [Crisp](https://didriksg.github.io/Crisp/) - Gerencie monitores externos pela barra de menus: escala HiDPI, brilho via DDC, cor e predefinições. [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - Controle o brilho, o contraste e a fonte de entrada de monitores externos.
