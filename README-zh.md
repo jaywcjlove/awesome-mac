@@ -1794,6 +1794,7 @@ Awesome Mac
 * [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop) - 在任意设备间复制粘贴，就像在同一台设备上操作一样自然流畅。 [![][OSS]](https://github.com/CrossPaste/crosspaste-desktop) ![][FREE]
 * [Deck](https://deckclip.app/) - 剪贴板管理工具，支持搜索本地历史记录、识别图片中的文字（OCR），以及将多个项目加入队列后依次粘贴。 ![][FREE] ![][NAT]
 * [Flycut](https://github.com/TermiT/Flycut) - 面向开发者的干净简单的剪贴板管理器。 [![][OSS]](https://github.com/TermiT/Flycut) ![][FREE]
+* [Gludini](https://gludini.app) - 剪贴板管理器，历史记录、搜索和固定功能免费，付费的 Pro 版可让粘贴内容适配目标应用，表格仍是表格，代码仍是代码。 ![][NAT]
 * [iCopy](https://apps.apple.com/cn/app/icopy-%E5%89%AA%E5%88%87%E6%9D%BF-%E5%BF%AB%E6%8D%B7%E5%9B%9E%E5%A4%8D%E5%B7%A5%E5%85%B7/id1638023723?platform=mac) - 剪贴板管理，快捷回复，效率倍增神器 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/icopy-%E5%89%AA%E5%88%87%E6%9D%BF-%E5%BF%AB%E6%8D%B7%E5%9B%9E%E5%A4%8D%E5%B7%A5%E5%85%B7/id1638023723?platform=mac)
 * [iPaste](https://en.toolinbox.net/iPaste) - 轻巧高效的剪贴板工具。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1056935452?ls=1&at=1000lv4R&ct=iPaste_me&platform=mac)
 * [Clipstack](https://chiranjeebhub.github.io/clipstack-site/) - 原生剪贴板历史工具，支持搜索、按类型筛选、置顶和可选的 iCloud 同步。 [![][OSS]](https://github.com/chiranjeebhub/ClipStack) ![][FREE] ![][NAT]
