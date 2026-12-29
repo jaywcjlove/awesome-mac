@@ -1155,6 +1155,7 @@ Awesome Mac
 * [QuotaView](https://quotaview.app/ja/) - Mac の Dynamic Island で 17 種類の AI コーディングエージェントのタスクや Claude Code の承認依頼、Codex のリセットクレジットを確認でき、オープンソース版と製品版を選べます。 [![][OSS]](https://github.com/Duoasa/QuotaView)
 * [Vahren](https://vahren.rall.digital/) - ローカル優先の暗号化プライベート AI チャット、RAM 専用エフェメラルチャット、およびノート・PDF・音声メモ向けの XChaCha20-Poly1305 暗号化ボールト（Apple Silicon Metal ローカル AI・Touch ID・オプションの E2EE 同期対応）。 [![][OSS]](https://github.com/ericrall/vahren) ![][FREE]
 * [Verre](https://github.com/EveningStudy/verre) - Claude Code、Codex など 22 種のコーディングエージェント CLI をプロンプト注入なしで 1 つのウィンドウに統合し、生の JSON ログ検証・親子セッション並列表示・Tailscale モバイル承認に対応する約 14 MB の Rust 製オープンソースクライアント。 [![][OSS]](https://github.com/EveningStudy/verre) ![][FREE]
+* [Vinaa](https://www.vinaa.ai/) - クラウドおよびローカルの AI モデルに対応し、プロジェクト、フォルダ、全文検索を備えたネイティブチャットアプリ。 ![][NAT]
 * [Witsy](https://github.com/nbonamy/witsy) - デスクトップAIアシスタント / ユニバーサルMCPクライアント。 [![][OSS] ![][FREE]](https://github.com/nbonamy/witsy)
 * [remio](https://www.remio.ai/?utm_source=github_list) - 自分の知識ベースを使って応答するローカルファーストのAIチャットクライアント。 [![][FREE]](https://www.remio.ai/?utm_source=github_list)
 * [Warden](https://karatsidhu.gumroad.com/l/warden) - 独自のAPIキーを使って複数のLLMモデルを実行できるネイティブSwift macOSアプリ。 [![][OSS] ![][FREE]](https://github.com/SidhuK/WardenApp)
