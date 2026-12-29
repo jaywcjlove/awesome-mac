@@ -2121,6 +2121,7 @@ Awesome Mac
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - Raycast互換拡張、音声ワークフロー、読み上げ、メモリ、AIアクションを備えたオープンソースランチャー。 [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [RescueTime](https://www.rescuetime.com/) - 時間の使い方を記録して生産性レポートを出すツール。
 * [SuperCorners](https://supercorners.vercel.app/) - ホットコーナーをカスタム操作の起点に変えるツール。 [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
+* [Rimless](https://github.com/kasaahx/rimless) - ローカルネットワーク経由で Mac と Windows 間でキーボード、マウス、クリップボードを共有できるツール。 [![][OSS]](https://github.com/kasaahx/rimless) ![][FREE]
 * [Rize](https://rize.io/) - AIで時間を追跡し、集中習慣づくりを支援するツール。
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - Finderの右クリックメニューを拡張するツール。 [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - 外付けマウスのスクロール方向だけを反転し、トラックパッドはナチュラルスクロールのまま保つオープンソースのメニューバーツール（マウスごとにオン/オフ可能）。 [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]
