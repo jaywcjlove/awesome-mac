@@ -429,7 +429,6 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Fletch](https://fletch.sh/?utm_source=dir-awesome-mac) - IDE nativa para agentes de programação com IA, dando a cada agente um clone isolado do seu repositório, além de um índice compartilhado de símbolos e grafo de chamadas, com revisão de diferenças antes do merge. [![][OSS]](https://github.com/fwdai/fletch) ![][FREE]
 * [BeagleEditor](https://github.com/beaglesoftware/editor) - Um editor "beagleful" com recursos como realce de sintaxe, plugins e... - um pouco feio, mas funciona
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox/) - Gerencie as ferramentas JetBrains instaladas, baixe novas e abra projetos recentes. ![][FREE]
-  * [AppCode](https://www.jetbrains.com/objc/) - IDE inteligente para desenvolvimento iOS/macOS
   * [RustRover](https://www.jetbrains.com/rust/) - Uma IDE JetBrains totalmente nova para desenvolvedores Rust.
   * [CLion](https://www.jetbrains.com/clion/) - IDE poderosa para C e C++. (**Gratuita** para estudantes)
   * [DataGrip](https://www.jetbrains.com/datagrip/) - IDE multiplataforma para bancos de dados e SQL. **GRATUITA** para estudantes, veja [aqui](https://www.jetbrains.com/student/) mais informações.

@@ -446,7 +446,6 @@ Awesome Mac
 * [Friday](https://www.tryfridaywork.com) - Claude Code、Codex、Cursor などのコーディングエージェントを 1 つのチームとして動かす無料のオープンソースアプリ。共有タスクボード、エージェントごとの git worktree、行コメント付きの差分レビューを備え、利用上限に達したエージェントのタスクを別のエージェントに引き継ぎます。 [![][OSS]](https://github.com/splashxmoon/friday-code) ![][FREE]
 * [BeagleEditor](https://github.com/beaglesoftware/editor) - シンタックスハイライト、プラグインなどの機能を備えた「beagleful」なエディタ。少し見た目は粗いが動作します。
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox/) - インストール済みのJetBrainsツールの管理、新しいツールのダウンロード、最近のプロジェクトを開く。 ![][FREE]
-  * [AppCode](https://www.jetbrains.com/objc/) - iOS/macOS開発のためのスマートIDE
   * [RustRover](https://www.jetbrains.com/rust/) - Rust開発者のためのJetBrains製新IDE。
   * [CLion](https://www.jetbrains.com/clion/) - 強力なCおよびC++ IDE。（学生は**無料**）
   * [DataGrip](http://www.jetbrains.com/datagrip/) - データベースとSQL用のクロスプラットフォームIDE。学生は**無料**、詳細は[こちら](https://www.jetbrains.com/student/)をご覧ください。
