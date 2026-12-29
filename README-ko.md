@@ -957,6 +957,7 @@ Awesome Mac
 * [Orchbee](https://orchbee.com) - Claude Code, Codex, Antigravity CLI 등 33개의 코딩 에이전트를 각자의 터미널에서 나란히 실행하고, 창을 닫아도 계속 작동하게 하는 오픈 소스 앱. [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
 * [Oya Factory (Keel)](https://oyafactory.com) - 각각의 Git 브랜치에서 코딩 에이전트를 실행하고 변경 사항과 테스트 결과를 검토하는 데스크톱 소프트웨어 팩토리. [![][OSS]](https://github.com/OyadotAI/keel)
 * [Papilot](https://papilot.ai) - 컴파일된 PDF에 직접 주석을 달고, Claude Code, Codex, Cursor 같은 코딩 에이전트를 격리된 Git 워크트리에서 실행한 뒤, 조판된 전후 비교로 검토하고 병합하는 오픈 소스 데스크톱 앱. [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
+* [Phosphene](https://phosphene.video/ko/) - Apple MLX 기반 오픈소스 완전 오프라인 Mac 크리에이티브 스튜디오. 비파괴 멀티 레이어 사진 편집, 사운드 포함 영상 생성, 24개 언어 음성 합성, 오프라인 음악 제작 및 10개 도구 로컬 MCP 서버 지원. [![][OSS]](https://github.com/mrbizarro/Phosphene) ![][FREE]
 * [PinShell](https://pinshell.looplooptech.com/) - AI 에이전트가 MCP 또는 CLI를 통해 콘텐츠를 표시하고 질문하며 페이지 이벤트를 받을 수 있는 오픈 소스 상시 최상위 HTML 창. [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
 * [Pi Bot](https://pibot.space) - OS 샌드박스 안에서 Claude Code, Codex, Cursor, Ollama 및 개인 API 키를 실행하는 오픈 소스 로컬 우선 AI 에이전트 팀 앱. 변경 감지 시에만 깨우는 0토큰 루틴, MCP 및 모바일 승인을 지원. [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
 * [PodLocal](https://podlocal.madvincent.app/ko/) - Apple 공증을 받은 오픈소스 네이티브 SwiftUI 팟캐스트 클라이언트 및 로컬 AI 지식 스튜디오. Apple Silicon 75배속 MLX/CoreML 화자 분리 전사, 이중언어 노트, 라이브러리 RAG 질문, Obsidian/Notion/Anki 등 11종 내보내기 지원. [![][OSS]](https://github.com/JinghaoZhao/podlocal) ![][FREE] ![][NAT]
