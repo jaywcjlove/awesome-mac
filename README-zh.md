@@ -391,6 +391,7 @@ Awesome Mac
 * [CurlGo](https://curlgo.echovic.com/) - 开源 API 客户端，支持 HTTP、SSE 和 WebSocket，工作区保存在本机，可导入 curl、Postman 和 Bruno 集合。 [![][OSS]](https://github.com/echoVic/curlgo) ![][FREE]
 * [Echolon](https://echolon.app) - 开源 API 客户端，也是 Postman 的替代品。
 * [Katalon Studio](https://www.katalon.com) - 简单开放性测试前端开放工具， 网页， 手机应用等客户端。 可以使用在不同的浏览器![][FREE]
+* [Kurlo](https://kurlo.dev/) - 开源 API 客户端，支持 HTTP、GraphQL、gRPC、Kafka、NATS、RabbitMQ、MQTT 和 SOAP，集合以 YAML 保存在 Git 仓库中。 [![][OSS]](https://github.com/stormhop/kurlo) ![][FREE]
 * [Maestro](https://maestro.dev/) - 面向移动和 Web 应用的端到端测试框架。 [![][OSS]](https://github.com/mobile-dev-inc/maestro) ![][FREE]
 * [Optics Framework](https://optics-framework.org/) - 面向 Android、iOS、Web 和智能电视应用的开源 UI 自动化测试框架，测试用 CSV 或 YAML 编写。 [![][OSS]](https://github.com/mozarkai/optics-framework) ![][FREE]
 * [Postman](https://www.getpostman.com) - Postman 帮助我们快速测试 API。![][FREE]

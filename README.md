@@ -607,6 +607,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Hoppscotch](https://docs.hoppscotch.io/documentation/clients/desktop) - A lightweight, fast, and full-featured API debugging tool. [![][OSS] ![][FREE]](https://github.com/hoppscotch/hoppscotch)
 * [Insomnia](https://insomnia.rest/) - The most intuitive cross-platform REST API Client. [![][OSS]](https://github.com/getinsomnia/insomnia) ![][FREE]
 * [Katalon Studio](https://www.katalon.com) - Simplify API, Web, and Mobile Automation Tests. ![][FREE]
+* [Kurlo](https://kurlo.dev/) - Open-source API client for HTTP, GraphQL, gRPC, Kafka, NATS, RabbitMQ, MQTT, and SOAP that stores collections as YAML in Git. [![][OSS]](https://github.com/stormhop/kurlo) ![][FREE]
 * [Maestro](https://maestro.dev/) - End-to-end testing framework for mobile and web apps. [![][OSS]](https://github.com/mobile-dev-inc/maestro) ![][FREE]
 * [Mockoon](https://mockoon.com/) - Create mock APIs in seconds. [![][OSS]](https://github.com/mockoon/mockoon)
 * [Optics Framework](https://optics-framework.org/) - Open-source UI test automation for Android, iOS, web and smart TV apps, with tests written as CSV or YAML steps. [![][OSS]](https://github.com/mozarkai/optics-framework) ![][FREE]
