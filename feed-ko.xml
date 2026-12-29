@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:32:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:08:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Luster</title>
+      <link>https://atelier-astra.github.io/luster/</link>
+      <guid isPermaLink="false">93c5f9aa31117a70d758a79f93d4edb6ad227817:Luster</guid>
+      <pubDate>Tue, 29 Dec 2026 17:08:17 GMT</pubDate>
+      <category>유틸리티 / 정리 및 제거</category>
+      <description>Category: 유틸리티 / 정리 및 제거
+App: Luster
+Description: 무료 오픈 소스 네이티브 SwiftUI Mac 클리너. 멀티코어 APFS 트리맵 저장 공간 분석, Docker/Podman 및 로컬 LLM 정리, 앱 제거, 실시간 활성 TCP 포트 모니터링을 지원하며 휴지통 우선 실행 취소와 텔레메트리 없음을 보장합니다.
+Website: https://atelier-astra.github.io/luster/
+Open Source: https://github.com/atelier-astra/luster
+Commit: Add Luster to Cleanup &amp; Uninstall in all five READMEs (#6269)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93c5f9aa31117a70d758a79f93d4edb6ad227817</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 정리 및 제거<br/>App: Luster<br/>Description: 무료 오픈 소스 네이티브 SwiftUI Mac 클리너. 멀티코어 APFS 트리맵 저장 공간 분석, Docker/Podman 및 로컬 LLM 정리, 앱 제거, 실시간 활성 TCP 포트 모니터링을 지원하며 휴지통 우선 실행 취소와 텔레메트리 없음을 보장합니다.<br/>Website: https://atelier-astra.github.io/luster/<br/>Open Source: https://github.com/atelier-astra/luster<br/>Commit: Add Luster to Cleanup &amp; Uninstall in all five READMEs (#6269)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93c5f9aa31117a70d758a79f93d4edb6ad227817]]></content:encoded>
+    </item>
     <item>
       <title>BitMatch</title>
       <link>https://bitmatchapp.github.io/</link>
@@ -724,20 +739,6 @@ Open Source: https://github.com/amlun/agentlens
 Commit: Add AgentLens to AI Tools (#6137)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: AgentLens<br/>Description: Codex, Claude Code, Cursor 세션을 프로젝트별로 살펴보고, 메시지·명령·파일 경로를 검색하며, 토큰 사용량과 예상 비용을 보여 주는 오픈 소스 로컬 세션 뷰어입니다.<br/>Open Source: https://github.com/amlun/agentlens<br/>Commit: Add AgentLens to AI Tools (#6137)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/726631844bef781a0dd75d7d3df1916dfcf72a78]]></content:encoded>
-    </item>
-    <item>
-      <title>Sweep</title>
-      <link>https://github.com/amlun/sweep</link>
-      <guid isPermaLink="false">9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53:Sweep</guid>
-      <pubDate>Tue, 22 Dec 2026 10:27:33 GMT</pubDate>
-      <category>유틸리티 / 정리 및 제거</category>
-      <description>Category: 유틸리티 / 정리 및 제거
-App: Sweep
-Description: 캐시, 로그, 개발 도구 및 AI 도구 데이터를 검토할 수 있는 목록으로 정리하는 오픈 소스 정리 및 공간 관리 도구입니다. 스캔은 읽기 전용이고 결과는 기본적으로 선택되지 않으며, 확인하기 전에는 휴지통으로 옮기지 않습니다.
-Open Source: https://github.com/amlun/sweep
-Commit: Add Sweep to Cleanup and Uninstall (#6135)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53</description>
-      <content:encoded><![CDATA[Category: 유틸리티 / 정리 및 제거<br/>App: Sweep<br/>Description: 캐시, 로그, 개발 도구 및 AI 도구 데이터를 검토할 수 있는 목록으로 정리하는 오픈 소스 정리 및 공간 관리 도구입니다. 스캔은 읽기 전용이고 결과는 기본적으로 선택되지 않으며, 확인하기 전에는 휴지통으로 옮기지 않습니다.<br/>Open Source: https://github.com/amlun/sweep<br/>Commit: Add Sweep to Cleanup and Uninstall (#6135)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9f9d8579630e7ccaa0b48ccca8aa09366f5e9e53]]></content:encoded>
     </item>
   </channel>
 </rss>

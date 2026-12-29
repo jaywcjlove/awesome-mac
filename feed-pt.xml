@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:48:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:08:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Luster</title>
+      <link>https://atelier-astra.github.io/luster/</link>
+      <guid isPermaLink="false">93c5f9aa31117a70d758a79f93d4edb6ad227817:Luster</guid>
+      <pubDate>Tue, 29 Dec 2026 17:08:17 GMT</pubDate>
+      <category>Utilitários / Limpeza e desinstalação</category>
+      <description>Category: Utilitários / Limpeza e desinstalação
+App: Luster
+Description: Limpador nativo gratuito e de código aberto em SwiftUI para Mac, com mapa de árvore APFS multicore, limpeza de Docker/Podman e LLMs locais, desinstalador de apps e monitor ao vivo de portas TCP ativas, movendo para a Lixeira com desfazer e sem telemetria.
+Website: https://atelier-astra.github.io/luster/
+Open Source: https://github.com/atelier-astra/luster
+Commit: Add Luster to Cleanup &amp; Uninstall in all five READMEs (#6269)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93c5f9aa31117a70d758a79f93d4edb6ad227817</description>
+      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Luster<br/>Description: Limpador nativo gratuito e de código aberto em SwiftUI para Mac, com mapa de árvore APFS multicore, limpeza de Docker/Podman e LLMs locais, desinstalador de apps e monitor ao vivo de portas TCP ativas, movendo para a Lixeira com desfazer e sem telemetria.<br/>Website: https://atelier-astra.github.io/luster/<br/>Open Source: https://github.com/atelier-astra/luster<br/>Commit: Add Luster to Cleanup &amp; Uninstall in all five READMEs (#6269)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93c5f9aa31117a70d758a79f93d4edb6ad227817]]></content:encoded>
+    </item>
     <item>
       <title>Constly</title>
       <link>https://constly.com</link>
@@ -722,20 +737,6 @@ Open Source: https://github.com/ThiloICNS/MacQoL
 Commit: Add MacQoL to Menu Bar Tools (#6006)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec22db2ba8392b081e0862a72f4279b5d0b394a8</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: MacQoL<br/>Description: Kit de ferramentas de código aberto para a barra de menus com encaixe e layouts de janelas, histórico da área de transferência, OCR e capturas de tela fixadas que se atualizam ao vivo.<br/>Open Source: https://github.com/ThiloICNS/MacQoL<br/>Commit: Add MacQoL to Menu Bar Tools (#6006)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec22db2ba8392b081e0862a72f4279b5d0b394a8]]></content:encoded>
-    </item>
-    <item>
-      <title>Ramo</title>
-      <link>https://ramogit.app</link>
-      <guid isPermaLink="false">2cd242d4dfbd2e91d1f58b853320fc78a362ab4f:Ramo</guid>
-      <pubDate>Fri, 18 Dec 2026 11:59:40 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / Controle de Versão</category>
-      <description>Category: Ferramentas para Desenvolvedores / Controle de Versão
-App: Ramo
-Description: Cliente Git nativo em Swift para macOS com linha do tempo de Undo de 30 dias, simulação de merge/rebase e resolução visual de conflitos.
-Website: https://ramogit.app
-Commit: Add Ramo to Version Control (#5140)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: Ramo<br/>Description: Cliente Git nativo em Swift para macOS com linha do tempo de Undo de 30 dias, simulação de merge/rebase e resolução visual de conflitos.<br/>Website: https://ramogit.app<br/>Commit: Add Ramo to Version Control (#5140)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f]]></content:encoded>
     </item>
   </channel>
 </rss>
