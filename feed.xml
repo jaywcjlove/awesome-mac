@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:15:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:59:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Storbit</title>
+      <link>https://wangchujiang.com/storbit/</link>
+      <guid isPermaLink="false">371dbefc6c0be267ff53510e7bedd49c0d6d2b1f:Storbit</guid>
+      <pubDate>Tue, 29 Dec 2026 17:59:17 GMT</pubDate>
+      <category>Utilities / Menu Bar Tools</category>
+      <description>Category: Utilities / Menu Bar Tools
+App: Storbit
+Description: Shows disk usage and free space in the menu bar, with alerts when space runs low.
+Website: https://wangchujiang.com/storbit/
+App Store: https://apps.apple.com/app/id6850116642?platform=mac
+Commit: Add Storbit
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/371dbefc6c0be267ff53510e7bedd49c0d6d2b1f</description>
+      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Storbit<br/>Description: Shows disk usage and free space in the menu bar, with alerts when space runs low.<br/>Website: https://wangchujiang.com/storbit/<br/>App Store: https://apps.apple.com/app/id6850116642?platform=mac<br/>Commit: Add Storbit<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/371dbefc6c0be267ff53510e7bedd49c0d6d2b1f]]></content:encoded>
+    </item>
     <item>
       <title>OpenClicky</title>
       <link>https://openclicky.org/</link>
@@ -726,21 +741,6 @@ Website: https://www.dockdart.com
 Commit: Add DockDart to Window Management (#5539)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2</description>
       <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: DockDart<br/>Description: Dock sidebar for one-click access to apps, open browser tabs, AI chats, Notion notes, live window previews, and everyday Mac utilities.<br/>Website: https://www.dockdart.com<br/>Commit: Add DockDart to Window Management (#5539)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0ac8829b040804189dc4abc09c171656effd92b2]]></content:encoded>
-    </item>
-    <item>
-      <title>SpaceO</title>
-      <link>https://www.parthjadhav.com/products/spaceo</link>
-      <guid isPermaLink="false">a67a77a16601d4db441be62a8391641445dbd664:SpaceO</guid>
-      <pubDate>Wed, 23 Dec 2026 12:35:16 GMT</pubDate>
-      <category>AI Tools</category>
-      <description>Category: AI Tools
-App: SpaceO
-Description: Open-source tool that lets AI agents use Mac apps on separate virtual displays while you keep working.
-Website: https://www.parthjadhav.com/products/spaceo
-Open Source: https://github.com/ParthJadhav/SpaceO
-Commit: Add SpaceO to AI Tools (#6143)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664</description>
-      <content:encoded><![CDATA[Category: AI Tools<br/>App: SpaceO<br/>Description: Open-source tool that lets AI agents use Mac apps on separate virtual displays while you keep working.<br/>Website: https://www.parthjadhav.com/products/spaceo<br/>Open Source: https://github.com/ParthJadhav/SpaceO<br/>Commit: Add SpaceO to AI Tools (#6143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664]]></content:encoded>
     </item>
   </channel>
 </rss>
