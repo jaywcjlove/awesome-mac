@@ -2333,6 +2333,7 @@ Awesome Mac
 * [MagicQuit](https://magicquit.com/) - 非アクティブなアプリを自動終了してリソースを整理するツール。 [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
 * [Matcha](https://github.com/jakeantelis/Matcha) - 視覚的なタイマーとフローティングバッジを備え、実行中の AI コーディングエージェントを検出して Mac をスリープさせないツール。 [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
 * [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - macOSでの中クリックと中ドラッグのための3本指トラックパッドジェスチャー。 [![][OSS]](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) ![][FREE]
+* [Mimolid](https://rootofarch.github.io/Mimolid/) - ふたを閉じたままMacBookを動作させ、ネットワークからアクセスできる状態に保つツール。日単位のタイマーとバッテリー・温度の制限に対応。 [![][OSS]](https://github.com/rootofarch/Mimolid) ![][FREE] ![][NAT]
 * [Monity](http://www.monityapp.com/) - OS X用のシステム監視ウィジェット。
 * [Monny](https://monny.moduix.dev) - プロセス検索とバッテリー充電上限の設定に対応したオープンソースのメニューバー型システムモニター。 [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
 * [Mounty](http://enjoygineering.com/mounty/) - Mac OS X 10.9以降で書き込み保護されたNTFSボリュームを読み書きモードで再マウントする小さなツール。 ![][FREE]
