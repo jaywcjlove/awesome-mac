@@ -856,6 +856,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
     * [Sketch Toolbox Plugin Manager](https://sketchtoolbox.com/) - Simple plugin manager for Sketch. [![][OSS] ![][FREE]](https://github.com/buzzfeed/Sketch-Toolbox)
     * [User Flows Plugin](https://abynim.github.io/UserFlows/) -  Generating flow diagrams from Artboards. [![][OSS]](https://github.com/abynim/UserFlows) ![][FREE]
 * [SketchBook](https://www.sketchbook.com/?locale=en-US) - Drawing software for concept design, comic art, and digital sketching. ![][FREE]
+* [SnapByFace](https://snapbyface.com) - Offline face search that finds a person across your local photos and videos, with the AI models bundled in the app.
 * [Sparkle](https://sparkleapp.com/) - Pro visual web design.
 * [SparkLine Studio](https://sparkline.studio/en/) - Open-source 2D CAD for laser cutting and engraving. [![][OSS]](https://github.com/FerX/sparkline-studio) ![][FREE]
 * [System Color Picker](https://github.com/sindresorhus/System-Color-Picker) - The macOS color picker as an app with more features. [![][OSS]](https://github.com/sindresorhus/System-Color-Picker) ![][FREE] [![][APP]](https://apps.apple.com/app/id1545870783?platform=mac)
