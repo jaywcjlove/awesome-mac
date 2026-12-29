@@ -569,6 +569,7 @@ Awesome Mac
 * [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) - ローカルSSHキーとGitアイデンティティを管理するためのネイティブmacOSアプリ。 [![][OSS]](https://github.com/Stmol/ssh-keys-manager-macos-app) ![][FREE] ![][NAT]
 * [Starcat](https://starcat.ink/) - 保存したリポジトリを検索可能な AI 支援ナレッジベースに変える、ネイティブかつローカルファーストの GitHub Stars 管理ツール。 [![][OSS]](https://github.com/starcat-app/Starcat) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/starcat-for-github/id6788809803?mt=12)
 * [StarUML](http://staruml.io) - 強力なUMLアプリ。
+* [SuperCI](https://superci.dev/mac) - Mac 上で GitHub Actions と GitLab CI のジョブを実行し、ジョブごとに新しい macOS または Linux の仮想マシンを作成します。 [![][OSS]](https://github.com/supercorp-ai/superci) ![][FREE] ![][NAT]
 * [Swiftify](https://objectivec2swift.com/#/xcode-extension/) - Objective-CからSwiftへのコードコンバーター、およびXcode & Finder拡張機能。
 * [SwiftPlantUML](https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension) - XcodeからSwiftコードのクラス図を生成・表示するツール。 [![][OSS]](https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension) ![][FREE]
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - hosts管理・切り替え用の無料オープンソースアプリ。 [![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
