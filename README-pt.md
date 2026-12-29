@@ -1105,7 +1105,6 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [N1](https://www.nylas.com/) - Aplicativo de e-mail extensível e de código aberto, gratuito para desenvolvedores e US$ 7/mês para o plano Pro. ![][OSS]
 * [Nylas Mail](https://nylas.com/nylas-mail/) - Aplicativo de e-mail extensível para desktop, construído na web moderna.  [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
 * [Polymail](https://polymail.io/) - Cliente de e-mail simples, bonito e poderoso. ![][FREE]
-* [Postbox](https://www.postbox-inc.com) - Cliente de e-mail poderoso, simples e bonito, é preciso pagar por uma licença.
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - Cliente de e-mail IMAP de código aberto com busca local de texto completo instantânea e uma linha de comando para scripts e agentes de IA. [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
 * [Spark](https://sparkmailapp.com/) - Cliente de e-mail rápido. Para Mac OS e iOS.![][FREE]
 * [Spool](https://joedesigns.com/spool) - Cliente de e-mail guiado pelo teclado, escrito em Rust sobre o gpui, o framework de interface do Zed. [![][OSS]](https://github.com/wes/spool) ![][FREE]
