@@ -1159,6 +1159,7 @@ Awesome Mac
 * [Yardlet](https://yardlet.app) - 各エージェント自身のログインとセッション履歴をそのまま使い、Codex や Claude Code などのコーディングエージェント CLI を1つのウィンドウで並べて実行できるオープンソースアプリ。 [![][OSS]](https://github.com/zzunkie/yardlet) ![][FREE] ![][NAT]
 * [YUI](https://github.com/yw0nam/YUI) - VRMキャラクターがデスクトップ上に住み、あなたがすでに使っているAIエージェント（OpenClaw、Hermes Agent、任意のOpenAI互換モデル）の身体として、彼女自身の声で話すデスクトップアプリ。 ![][FREE]
 * [KuroCat](https://kurocat.org/ja/) - Rust + Tauri v2 製の無料オープンソース 3D/2D 透過デスクトップタイピング黒猫＆AI コーディング相棒。パスワード自動目閉じ、OBS 透過ソース、内蔵 MCP サーバーに対応。 [![][OSS]](https://github.com/qianyiai/KuroCat) ![][FREE]
+* [Whispur](https://whispur.app) - ローカル優先の NVIDIA Parakeet と Apple STT に対応した macOS メニューバー音声入力アプリ。[![Open-Source Software][oss icon]](https://github.com/sophiie-ai/whispur) ![Freeware][freeware icon]
 
 
 ## コミュニケーション
