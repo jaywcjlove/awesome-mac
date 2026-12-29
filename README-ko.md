@@ -1056,6 +1056,7 @@ Awesome Mac
 
 ### 파일 공유
 
+* [AndroMac](https://andromac.dev/) - Android 휴대폰과 Mac을 연결해 알림, 클립보드, 파일, 전화를 연동하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/anilmetin0/AndroMac) ![][FREE] ![][NAT]
 * [Cyberduck](https://cyberduck.io/) - FTP, SFTP, WebDAV, S3 등을 지원하는 브라우저. [![][OSS]](https://github.com/iterate-ch/cyberduck) ![][FREE]
 * [Dropshare](https://dropshare.app) - 스크린샷, 화면 녹화, 기타 파일을 공유하는 도구.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 로컬 Wi-Fi로 컴퓨터와 휴대폰 사이에서 파일을 P2P 전송하는 도구. ![][FREE]
