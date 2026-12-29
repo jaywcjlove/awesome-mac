@@ -531,7 +531,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [JsonStudio](https://jsonstudio.js.org/) - Local-first JSON workspace for formatting, editing, diffing, converting, validating, and extracting JSON from logs. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - Compare text, images, and folders.
 * [Koala](https://koala-app.com) - GUI application for Less, Sass, Compass and CoffeeScript compilation. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
-* [Kubedog](https://pezzking.github.io/kubedog/) - Kubernetes desktop client for diagnosing failing workloads and comparing logs across pods. [![][OSS]](https://github.com/pezzking/kubedog) ![][FREE]
+* [Kubedog](https://kubedog.eaglet.nl/) - Kubernetes desktop client for diagnosing failing workloads and comparing logs across pods. [![][OSS]](https://github.com/pezzking/kubedog) ![][FREE]
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - Analyze, review, and edit app translations.
 * [LINQPad](https://www.linqpad.net/) - .NET scratchpad for running code, queries, and database exploration. ![][FREE]
 * [Loupe](https://github.com/britchie4/Loupe) - Accessibility inspector that generates AI-agent-ready output. [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]

@@ -328,7 +328,7 @@ Awesome Mac
 * [JsonStudio](https://jsonstudio.js.org/) - 本地优先的 JSON 工作台，支持格式化、编辑、对比、转换、校验和从日志中提取 JSON。 [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Koala](http://koala-app.com) - 预处理器语言图形编译工具，支持 Less、Sass、CoffeeScript、Compass framework 的即时编译。[![][OSS]](https://github.com/oklai/koala/) ![][FREE]
 * [Kaleidoscope](http://www.kaleidoscopeapp.com/) - 一款很强大的文本文件和图像比较工具，同时和 git、svn 等版本控制工具能够完美的结合。
-* [Kubedog](https://pezzking.github.io/kubedog/) - Kubernetes 桌面客户端，可诊断工作负载故障并对比多个 Pod 的日志。 [![][OSS]](https://github.com/pezzking/kubedog) ![][FREE]
+* [Kubedog](https://kubedog.eaglet.nl/) - Kubernetes 桌面客户端，可诊断工作负载故障并对比多个 Pod 的日志。 [![][OSS]](https://github.com/pezzking/kubedog) ![][FREE]
 * [Localname](http://localname.io/) - 提供对本地开发服务器的访问权限。 ![][FREE]
 * [Loupe](https://github.com/britchie4/Loupe) - 生成AI代理就绪输出的可访问性检查器。[![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
 * [Mailtrap Local](https://github.com/mailtrap/mailtrap-local) - 开源本地邮件沙盒，捕获应用通过 SMTP 发送的所有邮件，并提供 Web 界面和 JSON API 用于查看。 [![][OSS]](https://github.com/mailtrap/mailtrap-local) ![][FREE]
