@@ -1607,6 +1607,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dozer](https://github.com/Mortennn/Dozer) - Oculte itens da barra de menus do macOS. [![][OSS] ![][FREE]](https://github.com/Mortennn/Dozer)
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - Altera a cor e o formato da barra de menus do macOS com cores ao vivo correspondentes à tela, gradientes, um visualizador de música e perfis por app.
 * [DynamicHorizon](https://dynamichorizon.app) - Adiciona controles de mídia, notificações e indicadores do sistema à área do notch.
+* [Echolock](https://getstudionine.com/echolock) - Bloqueia o Mac quando você se afasta, usando um som inaudível e seu eco, sem câmera nem Bluetooth. [![][OSS]](https://github.com/Dharma-09/echolock) ![][FREE]
 * [Repose](https://github.com/fikrikarim/repose) - Cronômetro de pausas na barra de menus que escurece a tela e pausa durante chamadas. [![][OSS]](https://github.com/fikrikarim/repose) ![][FREE]
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - Luzes de Natal sob a barra de menus e no Dock, com neve que se acumula sobre as janelas. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
 * [Fishing Funds](https://ff.1zilc.top) - Exibe tendências em tempo real de fundos chineses na barra de menus. [![][OSS]](https://github.com/1zilc/fishing-funds) ![][FREE]
