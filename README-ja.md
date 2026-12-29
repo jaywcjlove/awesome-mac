@@ -839,6 +839,7 @@ Awesome Mac
 * [Monodraw](http://monodraw.helftone.com) - Mac向けに設計された強力なASCIIアートエディター。 [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - DxOによるNik Collection。
 * [openSolid](https://github.com/winterlzd/openSolid) - スケッチから部品をモデリングし、図面を作成できるパラメトリック CAD の試作版。
+* [outprinted](https://outprinted.com) - 3D プリント向けのローカルファーストなオープンソース・パラメトリック CAD デスクトップアプリ兼 MCP サーバー。コーディングエージェントが編集可能な Python（build123d）部品を書き、ライブスライダー、印刷適性チェック、ローカル MuJoCo 物理シミュレーション、線形弾性 FEA、OrcaSlicer スライスに対応。 [![][OSS]](https://github.com/outprinted/outprinted) ![][FREE]
 * [Paintbrush](http://paintbrush.sourceforge.net/) - ビットマップ画像エディター。 [![][OSS]](https://sourceforge.net/projects/paintbrush/files/) ![][FREE]
 * [Pencil2D](https://www.pencil2d.org) - 2D手描きアニメーションを作成するための簡単で直感的なツール。 [![][OSS]](https://github.com/pencil2d/pencil) ![][FREE]
 * [Pixelmator](http://www.pixelmator.com/mac/) - Mac用のフル機能画像エディター。
