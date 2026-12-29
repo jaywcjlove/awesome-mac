@@ -1977,6 +1977,7 @@ Awesome Mac
 * [HTTrack](http://www.httrack.com) - Webサイト全体をダウンロードしてオフラインブラウジングするのに便利なツール。 ![][FREE]
 * [Hue Configurator](https://github.com/syky27/hue-configurator) - Philips Hueのホームを設定。部屋とゾーン、シーン、スイッチとモーションセンサーのプログラム、ファームウェア更新、ブリッジのバックアップを、ローカルネットワークだけで扱う。 [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
 * [Latest](https://github.com/mangerlahn/Latest) - あらゆるソースからインストールしたアプリが最新かどうかをチェックする小さなアプリ。 [![][OSS] ![][FREE]](https://github.com/mangerlahn/Latest)
+* [LaunchOS](https://launchosapp.com) - macOS 26 以降向けのネイティブな Launchpad 代替アプリで、グリッドの調整、一括操作、アプリの非表示、アンインストール時の関連ファイルの削除に対応。
 * [Liftoff](https://github.com/firstfu/Liftoff) - ウインドウのライブプレビュー、ウインドウタイトル検索、ワンクリックのフォルダ整理に対応したオープンソースのLaunchpad代替アプリ。 [![][OSS]](https://github.com/firstfu/Liftoff) ![][FREE]
 * [Live Wallpaper](https://github.com/jeremiah123-luma/live-wallpaper) - Lukyan Art による 4K ピクセルアートのアニメーションをデスクトップアイコンの背後で再生し、一定間隔で切り替えるメニューバーアプリ。 [![][OSS]](https://github.com/jeremiah123-luma/live-wallpaper) ![][FREE]
 * [LocalSR](https://herrei.github.io/localsr/) - ローカルのAIモデルで写真や動画をアップスケール・ノイズ除去・修復するオープンソースアプリ。 [![][OSS]](https://github.com/HerRei/local-upscale) ![][FREE]
