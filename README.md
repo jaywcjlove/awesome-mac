@@ -1451,6 +1451,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Kawa](https://github.com/utatti/kawa) - Better input source switcher for OS X. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - Russian/English keyboard layout switcher that retypes a word typed in the wrong layout and switches the layout. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
 * [Keyameleon](https://keyameleon.app/) - Open-source tool that gives each physical keyboard its own input source and switches to it automatically as you type. [![][OSS]](https://github.com/mastro993/keyameleon) ![][FREE] ![][NAT]
+* [LangFlipper](https://langflipper.pages.dev/en/) - Menu bar app that switches keyboard layouts on the first press with Caps Lock, Control, Fn or your own shortcut. ![][FREE] ![][NAT]
 * [LangSwitcher](https://github.com/reg2005/langSwitcher) - Keyboard layout converter for mistyped text. [![][OSS]](https://github.com/reg2005/langSwitcher) ![][FREE]
 * [Qingjian 青简](https://qingjian.app/) - Rust-based cross-platform Pinyin input method that displays translations in the language you are learning alongside candidate words. [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
 * [Retyper](https://geragaraza.com/apps/retyper/) - Keyboard layout fixer: ghbdtn becomes привет, in English, Russian and Ukrainian. [![][OSS]](https://github.com/geragarazagh/retyper) ![][FREE] ![][NAT]
