@@ -1850,6 +1850,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Pandan](https://sindresorhus.com/pandan) - Time awareness in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id1569600264?platform=mac)
 * [PanelBar](https://github.com/Retromadee/PanelBar) - Menu bar control panel for macOS 13 to 15 with controls you can move, resize, add and remove, plus your own Shortcuts and apps. [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
 * [Peninsula](https://github.com/Celve/Peninsula) - Dynamic Peninsula for macOS, focusing on window switching, notifications, and file storage. [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
+* [PopLeap](https://popleap.app/) - Native Swift macOS toolkit combining a menu bar organizer, smart screenshot capture & 60fps recording, clipboard history, drag-to-shake file shelf, Leader Key commands, window switcher, and smooth mouse scrolling. ![][NAT]
 * [PowerMeister](https://naden.co) - Conserve energy and improve Battery-Life on your MacBook.
 * [Profisor](https://github.com/yefga/Profisor) - Switch Xcode provisioning profiles for the current project from the menu bar. [![][OSS]](https://github.com/yefga/Profisor) ![][FREE]
 * [Pulse](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power, and battery stats. [![][OSS]](https://github.com/emgeorrk/pulse) ![][FREE] ![][NAT]
