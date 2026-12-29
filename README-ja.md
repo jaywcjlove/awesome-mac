@@ -1532,6 +1532,7 @@ Awesome Mac
 * [Tor Browser](https://www.torproject.org/projects/torbrowser.html) - 匿名ブラウジング向けのプライバシーブラウザ。 [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/tor-browser/)
 * [Mullvad Browser](https://mullvad.net/en/download/browser/) - フィンガープリント対策に重点を置いたプライバシーブラウザ。 [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/mullvad-browser/)
 * [Web](https://github.com/nuance-dev/Web) - SwiftUIで構築されたmacOS用のミニマルAIブラウザ。 [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
+* [Vane](https://vane.so/) - Safari と同じ WebKit を使った Swift 製のネイティブブラウザ。サイドバーのタブ、スペース、分割表示、Arc からの読み込み、Chrome ウェブストアの拡張機能に対応し、iPhone 版もある。 [![][OSS]](https://github.com/notnaki/vane) ![][FREE]
 * [Vivaldi](https://vivaldi.com) - あなたが主導権を握るブラウザ。 ![][FREE]
 * [Yalqen](https://yalqen.com/) - 垂直タブ、キーボード中心のコマンドバー、組み込みの開発者ツール、広告とトラッカーのブロック機能を備えた、開発者向けのオープンソースChromiumブラウザ。 [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Yandex](https://browser.yandex.com/) - Yandexによるコンピューター用の高速でセキュアなブラウザ。 ![][FREE]
