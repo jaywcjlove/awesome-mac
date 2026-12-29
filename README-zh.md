@@ -966,6 +966,7 @@ Awesome Mac
 * [MailTags](https://smallcubed.com/) - 管理和组织邮件，日程和标签进行分类邮件。
 * [Nylas Mail](https://nylas.com/nylas-mail/) - 免费邮件客户端。  [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
 * [N1](https://www.nylas.com/) - 可以扩展的开源收费邮件客户端。
+* [Wicket](https://wicket.webkubor.online/) - 免费开源的 Mac 本地邮箱，支持多账号验证码一键复制、内置 TOTP 验证器，以及带审批弹窗的 AI Agent MCP 授权门禁。 [![][OSS]](https://github.com/webkubor/wicket) ![][FREE]
 * [Newton(原Cloudmagic)](https://newtonhq.com) - 界面非常简洁的一个邮件客户端。
 * [Postbox](https://www.postbox-inc.com) - 这个貌似也非常强大哦，关键是简洁漂亮的收费邮件客户端。
 * [Polymail](https://polymail.io/) - 简单，功能强大，长得好看的新晋邮件客户端。![][FREE]
