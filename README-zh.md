@@ -1524,6 +1524,7 @@ Awesome Mac
 * [Buddy](https://github.com/projects-hacks/buddy) - 住在刘海里的学习助手，一边朗读讲解屏幕上的内容，一边在上面画图标注。 [![][OSS]](https://github.com/projects-hacks/buddy)
 * [Leafy](https://leafyapp.uk/) - 用 ⌥A 查询屏幕上的任意单词，支持 PDF 和图片，并保存到可搜索的本地词库。 ![][FREE]
 * [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - 零依赖 SwiftUI macOS 钢琴学习应用，提供矢量五线谱排版、瀑布流视图、MIDI 键盘与麦克风音高识别，以及免费 Mutopia 曲库。 [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
+* [VocaX](https://vocax.app/) - 面向成人的英语背词应用，支持 FSRS 间隔重复、听写与口语回忆、内置词表和私有 iCloud 存储。 [![][APP]](https://apps.apple.com/app/id6791950503?platform=mac) ![][NAT]
 * [Wokabulary](https://wokabulary.com/) - 收集、练习和整理个人外语词汇。 [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
 ## 金融
