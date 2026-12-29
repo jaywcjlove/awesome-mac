@@ -290,6 +290,7 @@ Awesome Mac
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - 开源工具，清理 Xcode 留下的 DerivedData、缓存、归档以及旧的模拟器和运行时，释放磁盘空间。 [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - 自动编译 Less、Sass、Stylus、CoffeeScript、Jade & Haml等文件。
 * [Cacher](https://www.cacher.io/) - 基于云的团队代码片段管理器，具有Gist同步，VSCode/Atom/Sublime软件包和Mac/Windows/Linux/Web客户端。
+* [SVC](https://github.com/mose-x/svc) - 跨平台 SDK 多版本管理工具，图形界面与命令行功能对等：一键安装/切换 Node.js、JDK、Go、Python、Rust、.NET、PHP、Ruby、Perl、Maven、Gradle、Flutter、Android、Dart 共 14 种 SDK，带 shim 机制、自动配置 PATH 与应用内自更新。[![][OSS]](https://github.com/mose-x/svc) ![][FREE]
 * [Swifka](https://github.com/Ender-Wang/Swifka) - 只读 Kafka 监控工具，可安全查看主题、消息和消费状态。 [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
 * [Configs](https://github.com/iHongRen/configEditor) - 配置文件管理器，用于快速查看、编辑和管理配置文件。 [![][OSS]](https://github.com/iHongRen/configEditor) ![][FREE]
 * [ContextRing](https://github.com/vladsboev-web/ContextRing) - 面向 Google Antigravity 2.0 的原生 macOS 悬浮上下文监控环与菜单栏工具，提供本地上下文拆解及 24 小时/7 天统计。 [![][OSS]](https://github.com/vladsboev-web/ContextRing) ![][FREE] ![][NAT]
@@ -1996,6 +1997,7 @@ Awesome Mac
 
 ### 效率工具
 
+* [ButterWheel](https://github.com/mose-x/ButterWheel) - 单文件 macOS 鼠标滚轮增强工具：把离散滚轮事件转成约 120fps 的指数缓动动画，提供五档手感，可独立反向鼠标滚轮而不影响触控板，纯菜单栏运行，零依赖。[![][OSS]](https://github.com/mose-x/ButterWheel) ![][FREE] ![][NAT]
 * [LoopIt](https://itchworks.net/en/loopit) - 录制一次键盘和鼠标操作并按需重复回放，按 F8 录制、F9 播放。 [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
 * [Table Habit](https://github.com/FriesI23/mhabit) – 带成长曲线和离线优先同步的习惯追踪器。![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Textream 的分支版本，完全在 Mac 本地跟随你的法语和英语语音，支持重拍检测和语音命令。 [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]

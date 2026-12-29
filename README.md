@@ -497,6 +497,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [CodeKit](https://codekitapp.com/) - Web development tool for compiling and auto-refreshing.
 * [CodeMenu](https://extiri.com/codemenu.html) - Advanced snippets manager with IDE integration, natural language search, and more.
 * [Conduktor](https://www.conduktor.io) - Kafka desktop client.  ![][FREE]
+* [SVC](https://github.com/mose-x/svc) - Cross-platform SDK version manager with a GUI and a matching CLI: install, switch and manage 14 SDKs (Node.js, JDK, Go, Python, Rust, .NET, PHP, Ruby, Perl, Maven, Gradle, Flutter, Android, Dart), with shims for multi-bin SDKs, automatic PATH configuration and in-app self-update. [![][OSS]](https://github.com/mose-x/svc) ![][FREE]
 * [Swifka](https://github.com/Ender-Wang/Swifka) - Read-only Kafka monitor for safely inspecting topics, messages, and consumer state. [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
 * [Configs](https://github.com/iHongRen/configEditor) - Configuration file manager for quickly viewing, editing and managing config files. [![][OSS]](https://github.com/iHongRen/configEditor) ![][FREE]
 * [ContextRing](https://github.com/vladsboev-web/ContextRing) - Native macOS floating context ring and menu bar token monitor for Google Antigravity 2.0, with local context breakdown and 24h/7d stats. [![][OSS]](https://github.com/vladsboev-web/ContextRing) ![][FREE] ![][NAT]
@@ -2076,6 +2077,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [BetterTouchTool](https://folivora.ai/) - Customize gestures, shortcuts, and input actions across trackpads, mice, and keyboards.
 * [Brink](https://brinknotch.site) - A notch on your screen edge that keeps your Notion pages and tasks one hover away. [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - Open-source link picker that asks which browser, browser profile, or Zen space should open each link. [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
+* [ButterWheel](https://github.com/mose-x/ButterWheel) - Single-file macOS scroll-wheel enhancer: turns discrete notches into an exponential ease-out animation at about 120 fps with five presets, reverses mouse-wheel direction independently of the trackpad, menu-bar only, zero dependencies. [![][OSS]](https://github.com/mose-x/ButterWheel) ![][FREE] ![][NAT]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - Stop the Magic Mouse scrolling the page every time you click. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [Cerebro](https://cerebroapp.com/) - Open-source productivity booster with a brain. [![][OSS]](https://github.com/cerebroapp/cerebro) ![][FREE]
 * [Choosy](https://www.choosyosx.com) - UI, URL API and a browser extension set for managing rules where and how to open links.
