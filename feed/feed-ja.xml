@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:37:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:45:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacCare</title>
+      <link>https://github.com/kaanuunl/MacCare</link>
+      <guid isPermaLink="false">79e79367db9c5e94737d1635ced07ea369021ea3:MacCare</guid>
+      <pubDate>Tue, 29 Dec 2026 18:45:29 GMT</pubDate>
+      <category>ユーティリティ / システム関連ツール</category>
+      <description>Category: ユーティリティ / システム関連ツール
+App: MacCare
+Description: メニューバー表示とキャッシュクリーナーを備えた、CPU・GPU・メモリ・SSD・バッテリーのセンサー温度を表示するオープンソースの温度モニター。
+Open Source: https://github.com/kaanuunl/MacCare
+Commit: Add MacCare to System Related Tools (#6277)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79e79367db9c5e94737d1635ced07ea369021ea3</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / システム関連ツール<br/>App: MacCare<br/>Description: メニューバー表示とキャッシュクリーナーを備えた、CPU・GPU・メモリ・SSD・バッテリーのセンサー温度を表示するオープンソースの温度モニター。<br/>Open Source: https://github.com/kaanuunl/MacCare<br/>Commit: Add MacCare to System Related Tools (#6277)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79e79367db9c5e94737d1635ced07ea369021ea3]]></content:encoded>
+    </item>
     <item>
       <title>BoltTorrent</title>
       <link>https://github.com/Piwqust/BoltTorrent</link>
@@ -727,20 +741,6 @@ Open Source: https://github.com/zzzziqi/nimbletab
 Commit: Add NimbleTab to Window Management (#6149)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023</description>
       <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: NimbleTab<br/>Description: ライブプレビュー付きのオープンソースウィンドウスイッチャー。コーディングエージェントから使えるコマンドラインも備えています。<br/>Open Source: https://github.com/zzzziqi/nimbletab<br/>Commit: Add NimbleTab to Window Management (#6149)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023]]></content:encoded>
-    </item>
-    <item>
-      <title>Mailtrap Local</title>
-      <link>https://github.com/mailtrap/mailtrap-local</link>
-      <guid isPermaLink="false">3e030ebc333732d0222b8871dfa96101f04b406e:Mailtrap Local</guid>
-      <pubDate>Thu, 24 Dec 2026 07:53:46 GMT</pubDate>
-      <category>開発ツール / 開発者ユーティリティ</category>
-      <description>Category: 開発ツール / 開発者ユーティリティ
-App: Mailtrap Local
-Description: アプリが SMTP で送信するすべてのメールを捕捉し、Web UI と JSON API で確認できるオープンソースのローカルメールサンドボックス。
-Open Source: https://github.com/mailtrap/mailtrap-local
-Commit: Add Mailtrap Local to Developer Utilities (#6148)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e</description>
-      <content:encoded><![CDATA[Category: 開発ツール / 開発者ユーティリティ<br/>App: Mailtrap Local<br/>Description: アプリが SMTP で送信するすべてのメールを捕捉し、Web UI と JSON API で確認できるオープンソースのローカルメールサンドボックス。<br/>Open Source: https://github.com/mailtrap/mailtrap-local<br/>Commit: Add Mailtrap Local to Developer Utilities (#6148)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e]]></content:encoded>
     </item>
   </channel>
 </rss>

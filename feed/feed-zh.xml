@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:37:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:45:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacCare</title>
+      <link>https://github.com/kaanuunl/MacCare</link>
+      <guid isPermaLink="false">79e79367db9c5e94737d1635ced07ea369021ea3:MacCare</guid>
+      <pubDate>Tue, 29 Dec 2026 18:45:29 GMT</pubDate>
+      <category>其它实用工具 / 系统相关工具</category>
+      <description>Category: 其它实用工具 / 系统相关工具
+App: MacCare
+Description: 开源温度监视器，显示 CPU、GPU、内存、SSD 和电池传感器的温度，提供菜单栏读数和缓存清理工具。
+Open Source: https://github.com/kaanuunl/MacCare
+Commit: Add MacCare to System Related Tools (#6277)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79e79367db9c5e94737d1635ced07ea369021ea3</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: MacCare<br/>Description: 开源温度监视器，显示 CPU、GPU、内存、SSD 和电池传感器的温度，提供菜单栏读数和缓存清理工具。<br/>Open Source: https://github.com/kaanuunl/MacCare<br/>Commit: Add MacCare to System Related Tools (#6277)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79e79367db9c5e94737d1635ced07ea369021ea3]]></content:encoded>
+    </item>
     <item>
       <title>BoltTorrent</title>
       <link>https://github.com/Piwqust/BoltTorrent</link>
@@ -727,20 +741,6 @@ Open Source: https://github.com/zzzziqi/nimbletab
 Commit: Add NimbleTab to Window Management (#6149)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023</description>
       <content:encoded><![CDATA[Category: 其它实用工具 / 窗口管理<br/>App: NimbleTab<br/>Description: 开源窗口切换器，带实时预览，并提供编程代理可以使用的命令行。<br/>Open Source: https://github.com/zzzziqi/nimbletab<br/>Commit: Add NimbleTab to Window Management (#6149)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023]]></content:encoded>
-    </item>
-    <item>
-      <title>Mailtrap Local</title>
-      <link>https://github.com/mailtrap/mailtrap-local</link>
-      <guid isPermaLink="false">3e030ebc333732d0222b8871dfa96101f04b406e:Mailtrap Local</guid>
-      <pubDate>Thu, 24 Dec 2026 07:53:46 GMT</pubDate>
-      <category>开发者工具 / 开发者实用工具</category>
-      <description>Category: 开发者工具 / 开发者实用工具
-App: Mailtrap Local
-Description: 开源本地邮件沙盒，捕获应用通过 SMTP 发送的所有邮件，并提供 Web 界面和 JSON API 用于查看。
-Open Source: https://github.com/mailtrap/mailtrap-local
-Commit: Add Mailtrap Local to Developer Utilities (#6148)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 开发者实用工具<br/>App: Mailtrap Local<br/>Description: 开源本地邮件沙盒，捕获应用通过 SMTP 发送的所有邮件，并提供 Web 界面和 JSON API 用于查看。<br/>Open Source: https://github.com/mailtrap/mailtrap-local<br/>Commit: Add Mailtrap Local to Developer Utilities (#6148)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e]]></content:encoded>
     </item>
   </channel>
 </rss>
