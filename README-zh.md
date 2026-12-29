@@ -976,6 +976,7 @@ Awesome Mac
 * [Spark](https://sparkmailapp.com/) - 新推出的快速邮件客户端支持 Mac 和 iPhone。![][FREE]
 * [Spool](https://joedesigns.com/spool) - 键盘驱动的邮件客户端，使用 Rust 基于 Zed 的 GPU 界面框架 gpui 编写。 [![][OSS]](https://github.com/wes/spool) ![][FREE]
 * [ThunderBird](https://www.mozilla.org/zh-CN/thunderbird/) - Mozilla 公司出品的强大的 Email 客户端程序。![][FREE]
+* [Ugot](https://ugotmai.co) - 键盘驱动的邮件客户端，使用 Rust 编写，将 Gmail、Outlook、iCloud 和任意 IMAP 账户集中在一个收件箱，并在本机加密存储。 [![][OSS]](https://github.com/WizenPainter/ugot) ![][FREE]
 
 ### 文件共享
 
