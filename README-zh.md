@@ -689,6 +689,7 @@ Awesome Mac
 * [Recordly](https://recordly.dev/) - 用于制作演示、教程和产品视频的开源录屏与编辑工具。 [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
 * [Reframed](https://reframed.dev) - 内置编辑器的录屏工具。 ![][OSS](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - 可自动生成动态效果的录屏工具。
+* [ScreenCameo](https://screencameo.com/) - 原生 macOS 26 录屏与截图标注工具，支持点击自动缩放、平滑光标、本地字幕、敏感信息模糊和多比例导出。 ![][NAT]
 * [ScreenKite](https://www.screenkite.com/) - 原生屏幕录制和编辑工具，支持自动缩放、AI 增强、设备模型和提词器。 ![][FREE]
 * [ScreenSage Pro](https://screensage.pro/) - 一款可在几分钟内制作精美录屏视频的工具。
 * [Screenize](https://syi0808.github.io/screenize/) - 支持自动缩放、光标效果和时间轴编辑的开源录屏工具。 [![][OSS]](https://github.com/syi0808/screenize) ![][FREE]
