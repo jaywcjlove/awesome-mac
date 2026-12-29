@@ -706,6 +706,7 @@ Awesome Mac
 * [Apolo](https://apolo.webcafeina.com/en/) - 开源图片优化工具，可压缩并转换为 WebP、AVIF、JPEG XL、JPEG 和 PNG，保存前显示画质损失及 SSIMULACRA 2 评分。 [![][OSS]](https://github.com/webcafeina/Apolo) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - 离线批量图片去背景工具。
 * [AppIconBuilder(图标构建)](https://apps.apple.com/cn/app/shotbuilder/id1294179975?platform=mac) - App图标多平台一键导出。[![][APP]](https://apps.apple.com/cn/app/shotbuilder/id1294179975?platform=mac)
+* [Bamboo Pictures](https://github.com/TursiThePanda/bamboo-pictures) - 照片库应用，图片保留在原文件夹中，支持相册嵌套、搜索、查找重复图片，以及不改动原图的编辑。 [![][OSS]](https://github.com/TursiThePanda/bamboo-pictures) ![][FREE] ![][NAT]
 * [Couleurs](http://couleursapp.com) - 简单的屏幕取色应用程序。 ![][FREE]
 * [Eagle App](https://cn.eagle.cool/) - 用于管理图片、视频、音频、字体和设计素材的资源库工具。
 * [Featherview](https://featherview.mynetx.net) - 开源的键盘驱动图片查看器，可快速浏览整个文件夹的图片，并支持批量转换。 [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]

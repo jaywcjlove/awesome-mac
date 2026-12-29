@@ -971,6 +971,7 @@ Awesome Mac
 * [Apolo](https://apolo.webcafeina.com/en/) - WebP、AVIF、JPEG XL、JPEG、PNG への圧縮・変換を行い、保存前に画質の劣化と SSIMULACRA 2 スコアを表示するオープンソースの画像最適化ツール。 [![][OSS]](https://github.com/webcafeina/Apolo) ![][FREE]
 * [Aspect](https://aspect.bildhuus.com) - ピアツーピア同期を備えた写真整理アプリ。 ![][FREE]
 * [Assetizr](https://assetizr.com) - Webおよびモバイルアプリケーション向けの画像リサイズと最適化。 ![][FREE]
+* [Bamboo Pictures](https://github.com/TursiThePanda/bamboo-pictures) - 写真を元のフォルダに置いたまま管理するフォトライブラリ。入れ子のアルバム、検索、重複写真の検出、元の画像を変えない編集に対応。 [![][OSS]](https://github.com/TursiThePanda/bamboo-pictures) ![][FREE] ![][NAT]
 * [Couleurs](http://couleursapp.com) - 画面に表示される色を取得・調整するシンプルなアプリ。 ![][FREE]
 * [Diffusion Bee](https://diffusionbee.com/) - Stable Diffusionでコンピューター上でAIアートを生成する最も簡単な方法。 [![][OSS]](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/) ![][FREE]
 * [Eagle App](https://en.eagle.cool/) - 画像、動画、音声、フォント、デザイン素材を管理するアセットマネージャー。

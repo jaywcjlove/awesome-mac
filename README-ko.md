@@ -994,6 +994,7 @@ Awesome Mac
 
 ### 이미지
 
+* [Bamboo Pictures](https://github.com/TursiThePanda/bamboo-pictures) - 사진을 원래 폴더에 그대로 두는 사진 라이브러리로, 중첩 앨범, 검색, 중복 사진 찾기, 원본을 유지하는 편집을 지원. [![][OSS]](https://github.com/TursiThePanda/bamboo-pictures) ![][FREE] ![][NAT]
 * [ImageOptim](https://imageoptim.com/mac) - 이미지 압축 도구. [![][OSS]](https://github.com/ImageOptim/ImageOptim) ![][FREE]
 * [Krita](https://krita.org/) - 오픈 소스 디지털 페인팅 소프트웨어. [![][OSS]](https://github.com/KDE/krita) ![][FREE]
 * [Pixelmator Pro](https://www.pixelmator.com/pro/) - 강력하고 아름다운 이미지 편집기.
