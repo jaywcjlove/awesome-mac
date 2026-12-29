@@ -499,7 +499,7 @@ Awesome Mac
 * [JsonStudio](https://jsonstudio.js.org/) - JSON 포맷팅, 편집, 비교, 변환, 검증, 로그 추출을 지원하는 로컬 우선 JSON 워크스페이스. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - 텍스트, 이미지 및 폴더 비교.
 * [Koala](http://koala-app.com) - Less, Sass, Compass 컴파일 도구. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
-* [Kubedog](https://kubedog.eaglet.nl/) - 워크로드 장애를 진단하고 여러 Pod의 로그를 비교할 수 있는 Kubernetes 데스크톱 클라이언트. [![][OSS]](https://github.com/pezzking/kubedog) ![][FREE]
+* [Kubedog](https://kubedog.eaglet.nl/) - 워크로드 장애를 진단하고 여러 Pod의 로그를 비교할 수 있는 Kubernetes 데스크톱 클라이언트. [![][OSS]](https://github.com/EagletLabs/kubedog) ![][FREE]
 * [LINQPad](https://www.linqpad.net/) - 코드 실행, 쿼리 작성, 데이터베이스 탐색을 위한 .NET 스크래치패드. ![][FREE]
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - 앱 번역 분석 및 편집.
 * [Loupe](https://github.com/britchie4/Loupe) - AI 에이전트 준비 출력을 생성하는 접근성 검사기. [![][OSS]](https://github.com/britchie4/Loupe) ![][FREE]
