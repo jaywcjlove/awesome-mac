@@ -1417,6 +1417,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Tomoru](https://tomoru.acane.dev) - Legendas bilíngues ao vivo para lives, animes, jogos e reuniões, além de tradução instantânea de texto na tela — funciona offline no Mac ou na nuvem, com glossários que mantêm os nomes certos. [![][OSS]](https://github.com/ACAne0320/Tomoru) ![][FREE]
 * [Translate Like Me](https://github.com/wiltodelta/translate-like-me) - Tradutor de código aberto na barra de menus que substitui o texto selecionado em qualquer app, no seu estilo de escrita, via Claude, ChatGPT ou Grok. [![][OSS]](https://github.com/wiltodelta/translate-like-me) ![][FREE]
 * [Translatium](https://translatium.app) - App de tradução de palavras, frases e imagens em mais de 100 idiomas. [![][OSS]](https://github.com/webcatalog/translatium-desktop) [![][APP]](https://apps.apple.com/us/app/translatium-translator/id6541750489?platform=mac)
+* [Transpilot](https://transpilot.io) - Tradutor de voz bidirecional para reuniões online: ouça os outros no seu idioma e fale no deles por um microfone virtual, com legendas bilíngues ao vivo e sem bot na chamada.
 
 ## Educação
 
