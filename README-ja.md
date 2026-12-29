@@ -2378,6 +2378,7 @@ Awesome Mac
 * [ChessCafe](https://getapps.cafe/app/chesscafe) - 3段階のAIと複数の駒デザイン、ホットシート対戦に対応した3Dアニメーションチェス。 ![][FREE]
 * [Classic Game Box](https://github.com/lazyfury/classic-game-box) - libretro コアを利用したオープンソースのレトロゲームエミュレーターフロントエンド。 [![][OSS] ![][FREE]](https://github.com/lazyfury/classic-game-box)
 * [Coinsole](https://github.com/anvibe/coinsole) - Mac をゲーム機に変えるアプリ。自分の Web ゲームや Mac アプリを追加し、Xbox や PlayStation のコントローラーで遊べます。 [![][OSS] ![][FREE]](https://github.com/anvibe/coinsole)
+* [ControllerKeys](https://kevintang.xyz/apps/controller-keys) - Xbox、PlayStation、任天堂、Steam のコントローラーをキーボードとマウスとして使えるツール。レイヤー、マクロ、ジャイロマウス、スワイプ入力に対応。
 * [DropExe](https://hollowbit.dev/dropexe/) - Wine を通じて Apple Silicon で Windows のゲームやアプリを実行します。Steam と Epic をワンクリックでインストールでき、任意の .exe をドラッグで追加でき、「Make it run」ボタンがゲームが起動するまでグラフィックス設定（DXMT、DXVK、D3DMetal）を自動で試します。 [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/dropexe)
 * [dualsense-mac-bluetooth](https://github.com/TxCsOffc/dualsense-mac-bluetooth) - Bluetooth 接続の DualSense で、ケーブルやドングルなし・SIP 有効のまま Mac 上のスピーカー、ハプティクス、マイクを使えるようにするツール。Wine/CrossOver の Windows ゲームにはワイヤレスのパッドを有線として認識させます。 [![][OSS] ![][FREE]](https://github.com/TxCsOffc/dualsense-mac-bluetooth)
 * [DualSenseMac](https://github.com/samuelsluiter-cyber/DualSenseMac) - PS5 DualSense・DualShock 4 向けのネイティブ Swift 6 macOS アプリ。カスタムアダプティブトリガー、USB-C 経由のライブ Audio-to-Haptics（BlackHole 不要）、Mac デスクトップ操作、Wine/CrossOver UDP ブリッジに対応。 [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/DualSenseMac)

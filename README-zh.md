@@ -2270,6 +2270,7 @@ Awesome Mac
 * [ChessCafe](https://getapps.cafe/app/chesscafe) - 3D 动画国际象棋，支持三档 AI 难度、多种棋子风格和同机对战。![][FREE]
 * [Classic Game Box](https://github.com/lazyfury/classic-game-box) - 基于 libretro 核心的开源复古主机模拟器前端。 [![][OSS] ![][FREE]](https://github.com/lazyfury/classic-game-box)
 * [Coinsole](https://github.com/anvibe/coinsole) - 把 Mac 变成游戏主机：添加自己的网页游戏或 Mac 应用，用 Xbox 或 PlayStation 手柄游玩。 [![][OSS] ![][FREE]](https://github.com/anvibe/coinsole)
+* [ControllerKeys](https://kevintang.xyz/apps/controller-keys) - 将 Xbox、PlayStation、任天堂或 Steam 手柄用作键盘和鼠标，支持层、宏、陀螺仪鼠标和滑动输入。
 * [CrossOver](https://www.codeweavers.com/crossover) - 在 macOS 和 Linux 上运行 Windows 应用程序，使用最成熟的游戏转译层`Wine`
 * [DropExe](https://hollowbit.dev/dropexe/) - 通过 Wine 在 Apple Silicon 上运行 Windows 游戏和应用，一键安装 Steam 和 Epic，可拖入任意 .exe，“Make it run”按钮会自动尝试图形设置（DXMT、DXVK、D3DMetal）直到游戏启动。 [![][OSS] ![][FREE]](https://github.com/hollowbit-dev/dropexe)
 * [dualsense-mac-bluetooth](https://github.com/TxCsOffc/dualsense-mac-bluetooth) - 让蓝牙连接的 DualSense 在 Mac 上也能使用扬声器、触觉反馈和麦克风，无需数据线、接收器或关闭 SIP；并让 Wine/CrossOver 中的 Windows 游戏把无线手柄识别为有线手柄。 [![][OSS] ![][FREE]](https://github.com/TxCsOffc/dualsense-mac-bluetooth)
