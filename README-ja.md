@@ -393,6 +393,7 @@ Awesome Mac
 * [Saga Reader](https://github.com/sopaco/saga-reader) - AIを活用したWeb・RSSリーダー。 [![][OSS] ![][FREE]](https://github.com/dyerc/Doughnut)
 * [Unread](https://www.goldenhillsoftware.com/unread/) - Feedbin、Feedlyなどに対応した美しいタイポグラフィのRSSリーダー。 [![][APP]](https://apps.apple.com/us/app/unread-an-rss-reader/id1363637349?platform=mac)
 * [Vienna](http://viennarss.github.io/) - Mac OS X用のRSS/Atomリーダー。 [![][OSS] ![][FREE]](https://github.com/ViennaRSS/vienna-rss)
+* [Yomi Reader](https://reader.yomilab.app) - ステーション分類、すっきりしたリーダーモード、Markdown同期、オプションのMCPに対応した、落ち着いたローカル専用のデスクトップRSSリーダー。 [![][OSS]](https://github.com/yomilab/yomi-rss-reader) ![][FREE]
 
 ### その他
 

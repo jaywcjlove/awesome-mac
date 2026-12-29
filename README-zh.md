@@ -1214,6 +1214,7 @@ Awesome Mac
 * [Reeder 5](http://reederapp.com/) - RSS 服务订阅 [![][APP]](https://apps.apple.com/cn/app/reeder-5/id1529448980?platform=mac)
 * [Saga Reader](https://github.com/sopaco/saga-reader) - AI 驱动的网页与 RSS 阅读器。 [![][OSS]](https://github.com/brentsimmons/NetNewsWire) ![][FREE]
 * [Vienna](http://viennarss.github.io/) - RSS/Atom 新闻阅读客户端。[![][OSS]](https://github.com/ViennaRSS/vienna-rss) ![][FREE]
+* [Yomi Reader](https://reader.yomilab.app) - 安静的纯本地桌面 RSS 阅读器，支持站点分组、纯净阅读模式、Markdown 同步与可选的 MCP 支持。 [![][OSS]](https://github.com/yomilab/yomi-rss-reader) ![][FREE]
 
 ### Markdown
 
