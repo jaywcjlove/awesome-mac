@@ -1363,6 +1363,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Navegadores
 
+* [Arko](https://mistbreak.github.io/arko/) - Navegador Chromium nativo construído em Rust e GPUI com barra lateral recolhível, visualização dividida em 3 painéis, uBlock Origin integrado, migração do Arc em um clique, sincronização criptografada e CLI para Claude Code e Codex. [![][OSS]](https://github.com/MistBreak/arko) ![][FREE] ![][NAT]
 * [Brave](https://brave.com/) - Navegador web com foco em privacidade e velocidade. [![][OSS]](https://github.com/brave/brave-browser/) ![][FREE]
 * [Brk](https://github.com/cyang2020/brk) - Reconstrução nativa do Arc em Swift e AppKit, baseada em Chromium, com barra de comandos estilo Raycast e IA que roda no seu plano do Claude Code ou Codex e em modelos locais. [![][OSS]](https://github.com/cyang2020/brk) ![][FREE]
 * [camber](https://www.yuvrajangadsingh.com/camber) - Navegador de código aberto no estilo Arc, baseado em Chromium (Electron), com espaços, abas fixadas, pastas, barra de comandos e importação do Arc. [![][OSS]](https://github.com/yuvrajangadsingh/camber) ![][FREE]
