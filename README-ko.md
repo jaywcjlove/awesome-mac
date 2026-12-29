@@ -1903,6 +1903,7 @@ Awesome Mac
 * [alternativeTo](http://alternativeto.net/) - 소프트웨어 대안 검색 커뮤니티.
 * [ProductHunt](https://www.producthunt.com/topics/mac) - 새로운 최고의 Mac 앱을 발견하는 곳.
 * [Slant](https://www.slant.co) - 소프트웨어를 비교하고 커뮤니티 추천을 살펴볼 수 있는 플랫폼.
+* [Smart Downloader](https://smart-downloader.com/) - 공식 배포 페이지를 실시간으로 스캔해 가짜 다운로드 광고와 애드웨어 미러 사이트를 걸러내고 정품 macOS·Windows 공식 링크만 찾아주는 도구(설치 파일 미호스팅). [![][OSS]](https://github.com/guanjianlujing20/smart-downloader-extension) ![][FREE]
 
 **[⬆ 상단으로 이동](#목차)**
 
