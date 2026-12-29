@@ -1456,6 +1456,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Type2Phone](https://www.houdah.com/type2Phone/) - Use Your Mac as Keyboard for iPhone, iPad & Apple TV.
 * [TypePilot](https://github.com/Adonis0123/typepilot) - Lightweight Rust per-app input source switcher for macOS and Windows, with separate Chrome address bar and web page rules without a browser extension. [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - Chinese input method supporting Pinyin and Zhuyin with purpose-built dictionaries. [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
+* [VieLotus (SenBoard)](https://senboard.app) - Native Vietnamese and multilingual input method built on InputMethodKit (Telex/VNI, Smart Bilingual, no Accessibility permission). [![][OSS]](https://github.com/stevedat/VieLotus-IM) ![][FREE] ![][NAT]
 * [Zyo 字游](https://github.com/owenuone/Zyo) - Chinese input method (Pinyin / Shuangpin / Wubi) that shows a live translation of the highlighted candidate and can commit it directly, using offline Apple Translation. [![][OSS]](https://github.com/owenuone/Zyo) ![][FREE]
 * [betterglobekey](https://github.com/Serpentiel/betterglobekey) - Make macOS Globe key great again! [![][OSS]](https://github.com/Serpentiel/betterglobekey) ![][FREE]
 * [InputSourcePro](https://inputsource.pro/) - Tool for automatically switching input sources by app or website. [![][OSS]](https://github.com/runjuu/InputSourcePro) ![][FREE]
