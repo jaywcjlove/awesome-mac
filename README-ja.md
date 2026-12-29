@@ -1415,6 +1415,7 @@ Awesome Mac
 * [Swads](https://swads.app/) - Synology Download Stationクライアント。モダンでネイティブ、直感的に再設計。
 * [TBD](https://tbd.yt/) - 同じWi-Fi上のスマートフォンからも操作できる、yt-dlpベースのオープンソースYouTube動画・音声ダウンローダー。 [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - 高速で簡単、無料のBitTorrentクライアント。 [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
+* [Undaload](https://github.com/SwonDev/Undaload) - Apple Silicon Mac 向けのネイティブなダウンロードマネージャー兼メディアライブラリで、ローカル AI アシスタント、オープンコンテンツ検索、メディアプレーヤーとリーダーを内蔵。 [![][OSS]](https://github.com/SwonDev/Undaload) ![][FREE] ![][NAT]
 * [VODForge](https://getvodforge.com/?ref=awesome-mac) - YouTubeの動画と音声をダウンロードし、メディアライブラリを閲覧できるオープンソースツール。 [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
 * [XGetter](https://xgetter.com/) - 主要サイトから動画や音声を保存できるメディアダウンローダー。 ![][FREE]
 * [You-Get](https://you-get.org/) - Webからメディアコンテンツ（ビデオ、オーディオ、画像）をダウンロードするための小さなコマンドラインユーティリティ。 [![][OSS]](https://github.com/soimort/you-get) ![][FREE]
