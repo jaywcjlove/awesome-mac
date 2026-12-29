@@ -2324,6 +2324,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Snap](https://apps.apple.com/us/app/snap/id418073146) - Launch an app in a snap. Ridiculously easy shortcut management. ![][FREE] [![][APP]](https://apps.apple.com/app/id418073146?platform=mac)
 * [Shareful](https://sindresorhus.com/shareful) - Supercharge the system share menu with copy, save, and open actions. ![][FREE] [![][APP]](https://apps.apple.com/app/id1522267256?platform=mac)
 * [Mouse Jiggler for Mac](https://mousejigglermac.com) - Prevent Mac from sleep with Mac Mouse Mover. ![][FREE] [![][APP]](https://apps.apple.com/app/id6740313656?platform=mac)
+* [VibeRes](https://viberes.app/) - Switch display resolution from the menu bar and save display setups as profiles that apply when you plug in. [![][OSS]](https://github.com/m-moravcik/VibeRes) ![][FREE] ![][NAT]
 
 ### System Related Tools
 
