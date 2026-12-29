@@ -589,7 +589,7 @@ Awesome Mac
 * [SketchBook](https://www.sketchbook.com/?locale=cn) - 出众的绘图软件。![][FREE]
 * [Sparkle](https://sparkleapp.com/) - 可视化网页设计工具。
 * [SparkLine Studio](https://sparkline.studio/en/) - 用于激光切割和雕刻的开源二维 CAD 软件。 [![][OSS]](https://github.com/FerX/sparkline-studio) ![][FREE]
-* [System Color Picker](https://github.com/sindresorhus/System-Color-Picker) - macOS颜色选择器是一款具有更多功能的应用程序。 [![][OSS]](https://github.com/sindresorhus/System-Color-Picker) ![][FREE] [![][APP]](https://apps.apple.com/app/id1545870783?platform=mac)
+* [System Color Picker](https://sindresorhus.com/system-color-picker) - macOS颜色选择器是一款具有更多功能的应用程序。 [![][APP]](https://apps.apple.com/app/id1545870783?platform=mac)
 * [Tayasui Sketches](http://www.tayasui.com/sketches/) - 专业的绘图软件。
 * [Vectornator: Design Software](https://www.vectornator.io/) - Galaxy中最直观、最精确的插图软件。 [![][APP]](https://apps.apple.com/us/app/vectornator-design-software/id1219074514?platform=mac)
 * [Vectr](https://vectr.com/) - 免费图形编辑器。这是一个简单而强大的 Web 和桌面跨平台工具，把你的设计变成现实。![][FREE]
@@ -1105,7 +1105,7 @@ Awesome Mac
 * [Plugin Organizer](https://github.com/Retromadee/plugin-organizer) - 按类别和制造商将 FL Studio 的插件列表整理到文件夹中，并显示你的歌曲使用了哪些插件。 [![][OSS]](https://github.com/Retromadee/plugin-organizer) ![][FREE]
 * [Petrichor](https://github.com/kushalpandya/Petrichor) - 离线音乐播放器，支持多种音频格式、歌词、播放列表与播放队列管理。 [![][OSS]](https://github.com/kushalpandya/Petrichor) ![][FREE]
 * [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) - 跟随 Mac 正在播放音乐的节拍同步的音乐节灯光秀，包含舞台灯光、激光和 MilkDrop 预设。 [![][OSS]](https://github.com/jedbrnth-eng/rave-live) ![][FREE]
-* [Recordia](https://sindresorhus.com/recordia) - 直接从菜单栏或使用全局键盘快捷键录制音频。 [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
+* [Recordia](https://sindresorhus.com/recordia) - 直接从菜单栏或使用全局键盘快捷键录制音频。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
 * [ScreenFlow](http://www.telestream.net/screenflow/) - 屏幕和视频编辑软件。
 * [Shotcut](https://www.shotcut.org) - 免费开源视频编辑器。 [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
 * [Smorza](https://smorza.app) - 菜单栏音量混合器，可为每个应用单独设置音量、静音和输出设备。 [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
