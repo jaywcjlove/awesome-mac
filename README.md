@@ -361,6 +361,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Ebooks
 
+* [ArticleFerry](https://quietmooringsoftware.com/articleferry/) - Browser extension that saves cleaned web articles as EPUB 3 books for reading on Kindle.
 * [Calibre](https://calibre-ebook.com/) - Free, open-source e-book manager and reader. [![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
 * [BookShelves](https://getbookshelves.app/) - Ebook reader and library manager with public-domain books and sync. ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - Tabbed style e-book reader for PDF, EPUB (DRM free), CHM, and MOBI. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
