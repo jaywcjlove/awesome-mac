@@ -1327,6 +1327,7 @@ Awesome Mac
 * [BTC Migration Kit](https://btcmigrationkit.com) - 공개키가 이미 체인에 드러난 비트코인 출력(BIP 362)을 찾아, 지금 쓰는 서명 장치로 옮길 수 있도록 서명되지 않은 PSBT를 만드는 오픈 소스 도구. [![][OSS]](https://github.com/btcmigrationkit/btc-migration-kit)
 * [ClearanceKit](https://craigjbass.github.io/clearancekit/) - 보호 경로용 정책 기반 파일 접근 제어 도구. [![][OSS]](https://github.com/craigjbass/clearancekit) ![][NAT]
 * [Dylib Hijack Scanner](https://objective-see.com/products/dhs.html) - dylib 하이재킹 위험이 있는 앱을 검사하는 도구. ![][FREE]
+* [Egron](https://getegron.com) - 앱별 규칙, 연결 알림, 차단 목록, 연결 대상 세계 지도를 제공하는 오픈 소스 애플리케이션 방화벽 겸 네트워크 모니터. [![][OSS]](https://github.com/Azzurriii/egron) ![][FREE] ![][NAT]
 * [fob](https://getfob.app) - SSH 키를 Secure Enclave에 저장하고 사용할 때마다 Touch ID로 인증하는 메뉴 막대 SSH 에이전트. [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
 * [Hey Mac](https://heymacapp.com/) - 기기 내 얼굴 인식으로 잠금 화면을 해제하고 선택한 앱에 프라이버시 보호막을 제공하는 도구. [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]
 * [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - App Store 및 TestFlight IPA 다운로드와 FairPlay 복호화를 위한 GUI 도구로, macOS와 iOS를 지원하며 자격 증명 관리 기능도 포함합니다. [![][OSS]](https://github.com/Re13orn/IPA-Decrypt) ![][FREE]
