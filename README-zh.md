@@ -1062,6 +1062,7 @@ Awesome Mac
 * [Fader](https://github.com/pantafive/fader) - 菜单栏音量混音器，支持应用级音量、一键切换输出设备和蓝牙耳机控制。[![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - 支持多设备输出和 10 段均衡器的应用级音量控制工具。[![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - 支持多种音视频格式的媒体播放器。
+* [EncoX](https://encox.app) - 面向 Apple Silicon Mac、iPhone 与 iPad（26.6+）的零参数视频转换工具，将 MKV、AVI、MTS、TS 等转为 QuickTime 与系统相簿原生可播的标准 MP4。[![][APP]](https://apps.apple.com/app/id6828687837?ct=encox_awesomemac_zh&pt=129146656&mt=8)
 * [ffWorks](https://www.ffworks.net/) - macOS的综合媒体工具。使每个人都可以使用高质量的视频编码。
 * [FreeTube](https://github.com/FreeTubeApp/FreeTube) - 一款注重隐私的开源 YouTube 应用。 [![][OSS]](https://github.com/FreeTubeApp/FreeTube) ![][FREE]
 * [Gifski](https://github.com/sindresorhus/gifski-app) - 将视频转换为高质量GIF。 ![][OSS] ![][FREE] [![][APP]](https://apps.apple.com/no/app/gifski/id1351639930?platform=mac)
