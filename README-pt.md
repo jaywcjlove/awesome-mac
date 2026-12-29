@@ -1427,6 +1427,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Finanças
 
+* [Drashta](https://ashishdeshmukh007.github.io/drashta/) - App offline de finanças pessoais que lê extratos bancários e mostra gastos, empréstimos, economias e patrimônio líquido, sem conta e sem acesso à internet. [![][OSS]](https://github.com/Ashishdeshmukh007/drashta) ![][FREE]
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Espaço somente leitura para ações coreanas e americanas, no estilo dos apps HTS do Windows, com livro de ofertas de 10 níveis, layouts de quatro gráficos, listas de acompanhamento e espaços de trabalho salvos; cotações ao vivo exigem sua própria chave da API REST da Kiwoom. ![][FREE]
 * [Posnic](https://www.posnic.com/) - Software de PDV e faturamento de código aberto, offline primeiro, para lojas de varejo e restaurantes. [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - Monitor nativo de mercado na barra de menus para ações dos EUA, Hong Kong e China, criptomoedas, índices, ETFs e lucro/prejuízo da carteira. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]

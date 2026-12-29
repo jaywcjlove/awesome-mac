@@ -1568,6 +1568,7 @@ Awesome Mac
 
 ## ファイナンス
 
+* [Drashta](https://ashishdeshmukh007.github.io/drashta/) - 銀行の取引明細を読み込み、支出、ローン、貯蓄、純資産をまとめて確認できる、アカウント不要・通信なしのオフライン個人資産管理アプリ。 [![][OSS]](https://github.com/Ashishdeshmukh007/drashta) ![][FREE]
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Windows の HTS のように韓国株・米国株を閲覧できる参照専用ツール。10段の板情報、4チャート配置、ウォッチリスト、ワークスペース保存に対応し、リアルタイム相場は自分の Kiwoom REST API キーで取得。 ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 6つの市場の株式・指数・暗号資産・FXに対応したチャートアプリ。92種類のインジケーター、スクリーナー、アラート、トレード日誌を備え、アカウント不要でデータは Mac 内に保存。 [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 小売店とレストラン向けのオフラインファーストなオープンソース POS・請求ソフトウェア。 [![][OSS]](https://github.com/Posnic/POS)
