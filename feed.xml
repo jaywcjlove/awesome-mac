@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:12:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:15:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>OpenClicky</title>
+      <link>https://openclicky.org/</link>
+      <guid isPermaLink="false">d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9:OpenClicky</guid>
+      <pubDate>Tue, 29 Dec 2026 17:15:42 GMT</pubDate>
+      <category>AI Tools</category>
+      <description>Category: AI Tools
+App: OpenClicky
+Description: Open-source voice assistant that points at the answer on your screen, draws to explain, clicks and types when asked, and dictates into any app, with your own key or a free account.
+Website: https://openclicky.org/
+Open Source: https://github.com/prasanthsasikumar/openclicky
+Commit: Add OpenClicky to AI Tools (#6274)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9</description>
+      <content:encoded><![CDATA[Category: AI Tools<br/>App: OpenClicky<br/>Description: Open-source voice assistant that points at the answer on your screen, draws to explain, clicks and types when asked, and dictates into any app, with your own key or a free account.<br/>Website: https://openclicky.org/<br/>Open Source: https://github.com/prasanthsasikumar/openclicky<br/>Commit: Add OpenClicky to AI Tools (#6274)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d8a9fbc02f83b5b4e69adfc078a81fb1e851b2e9]]></content:encoded>
+    </item>
     <item>
       <title>OpenIntelligence</title>
       <link>https://openintelligence.me</link>
@@ -726,21 +741,6 @@ Open Source: https://github.com/ParthJadhav/SpaceO
 Commit: Add SpaceO to AI Tools (#6143)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: SpaceO<br/>Description: Open-source tool that lets AI agents use Mac apps on separate virtual displays while you keep working.<br/>Website: https://www.parthjadhav.com/products/spaceo<br/>Open Source: https://github.com/ParthJadhav/SpaceO<br/>Commit: Add SpaceO to AI Tools (#6143)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a67a77a16601d4db441be62a8391641445dbd664]]></content:encoded>
-    </item>
-    <item>
-      <title>Verve</title>
-      <link>https://www.parthjadhav.com/products/verve</link>
-      <guid isPermaLink="false">af1e17982bfd480659099bcb6c8c71ee2ead96ac:Verve</guid>
-      <pubDate>Wed, 23 Dec 2026 09:16:11 GMT</pubDate>
-      <category>Utilities / Productivity</category>
-      <description>Category: Utilities / Productivity
-App: Verve
-Description: Keyboard launcher for apps, files, folders and quick calculations.
-Website: https://www.parthjadhav.com/products/verve
-Open Source: https://github.com/ParthJadhav/Verve
-Commit: Add Verve to Productivity (#6141)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac</description>
-      <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: Verve<br/>Description: Keyboard launcher for apps, files, folders and quick calculations.<br/>Website: https://www.parthjadhav.com/products/verve<br/>Open Source: https://github.com/ParthJadhav/Verve<br/>Commit: Add Verve to Productivity (#6141)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af1e17982bfd480659099bcb6c8c71ee2ead96ac]]></content:encoded>
     </item>
   </channel>
 </rss>
