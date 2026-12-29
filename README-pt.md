@@ -1154,6 +1154,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Cog](https://cogx.org/) - Player de áudio gratuito e de código aberto. [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - Software gratuito e multiplataforma para edição de vídeo, correção de cor, efeitos de vídeo e edição de áudio.
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - Player de mídia com amplo suporte a formatos de áudio e vídeo.
+* [Fader (studio nine)](https://getstudionine.com/fader) - Volume, mudo e equalizador por app, e troca de saída de áudio, na barra de menus. [![][OSS]](https://github.com/Dharma-09/fader) ![][FREE]
 * [Fader](https://github.com/pantafive/fader) - Mixer de volume na barra de menus com volume por aplicativo, troca de saída com um clique e controle de fones Bluetooth. [![][OSS]](https://github.com/pantafive/fader) ![][FREE]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - Caixa de ferramentas offline para comprimir vídeos até um tamanho-alvo, converter fotos HEIC e juntar, dividir ou assinar PDFs. [![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [FineTune](https://github.com/ronitsingh10/FineTune) - Controlador de volume por aplicativo com saída para múltiplos dispositivos e EQ de 10 bandas. [![][OSS]](https://github.com/ronitsingh10/FineTune) ![][FREE]
