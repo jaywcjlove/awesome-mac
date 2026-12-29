@@ -1785,6 +1785,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Cadran](https://cadranapp.com) - Exibe 22 relógios personalizáveis no papel de parede e no protetor de tela do seu Mac.
 * [Corbase](https://corbase.app) - App desktop local-first para análise de recuperação, sono e resistência no Apple Health com DuckDB integrado. [![][OSS]](https://github.com/apogex/corbase) ![][FREE]
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - Um alterador de DNS e ferramenta de teste de desempenho para dispositivos Apple (macOS e iOS). ![][FREE] [![][APP]](https://apps.apple.com/us/app/dns-optimizer/id6741016224?platform=mac)
+* [Dekko](https://dekko.aroice.in) - Transforme um celular Android, iPhone ou iPad antigo em um painel de toque para o seu Mac: apps, música com letra, tarefas e controles. [![][OSS]](https://github.com/Aryan-Techie/phonebox-dekko) ![][FREE]
 * [DevKnife](https://devknife.app) - Um app nativo para Mac com dezenas de tarefas diárias para desenvolvedores, de varreduras de rede à formatação de JSON.
 * [DevToysMac](https://github.com/ObuchiYuki/DevToysMac) - Caixa de ferramentas offline que ajuda desenvolvedores em tarefas do dia a dia. ![][OSS] ![][FREE]
 * [DevUtils.app](https://devutils.com/) - Caixa de ferramentas para desenvolvedores, para formatar, converter e depurar dados do dia a dia. ![][FREE] [![][APP]](https://apps.apple.com/us/app/devutils-app/id1533756032?platform=mac)
