@@ -1013,6 +1013,7 @@ Awesome Mac
 * [IINA](https://iina.io/) - macOS를 위한 현대적인 비디오 플레이어. [![][OSS]](https://github.com/iina/iina) ![][FREE]
 * [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) - 동영상 일괄 MP4 변환, 구간 자르기, 화면 자르기, 회전과 병합을 지원하는 네이티브 FFmpeg 프런트엔드. [![][OSS]](https://github.com/ixiehao/MP4Flow) ![][FREE]
 * [ShotMap](https://ixiehao.github.io/ShotMap/) - 동영상을 스토리보드 이미지로 정리하고, 자동 프레임 선택과 수동 조정, 로컬 PNG/JPG 내보내기를 지원하는 도구. [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
+* [Sift Clips](https://siftclips.com/) - 화면에 보이는 것, 말한 내용, 등장인물로 모든 드라이브의 영상 소재를 검색하는 도구로, 검색은 Mac에서 실행됩니다.
 * [VLC](https://www.videolan.org/vlc/) - 무료 오픈 소스 크로스 플랫폼 멀티미디어 플레이어. [![][OSS]](https://github.com/videolan/vlc) ![][FREE]
 
 ## 커뮤니케이션
