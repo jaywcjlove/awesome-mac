@@ -873,6 +873,7 @@ Awesome Mac
 * [Bob the Notchling](https://notchling.souravdey.space) - Claude Code 세션을 지켜보고, 허락을 받은 뒤 앱에서 작업을 수행하며, 말한 내용을 커서 위치에 입력하는 MacBook 노치 속 오픈 소스 AI 동반자(Claude, Gemini, 로컬 모델 지원). [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BoltAI](https://boltai.com) - Mac용 아름답고 강력한 ChatGPT 앱.
 * [BotArk](https://qybaihe.github.io/botark/) - Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, Hermes를 하나로 통합하는 오픈 소스(MIT) 데스크톱 워크스페이스. 멀티 에이전트 협업 룸, 계정별 프록시 격리, 승인 기반 로컬 MCP 지원. [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
+* [byself](https://byself.ae) - 하나의 질문을 최대 16개 AI 모델에 동시에 보내 답변을 나란히 비교하는 데스크톱 앱. Mac에서 최대 3개의 오프라인 모델을 무료로 실행하며, 대화 기록은 내 기기에 저장됩니다.
 * [ChatGPT](https://openai.com/chatgpt/mac/) - OpenAI 공식 데스크톱 앱.
 * [Claude](https://claude.ai/download) - Anthropic의 공식 데스크톱 앱.
 * [Claude God](https://claudegod.app) - Claude 사용량, 비용, 세션 통계를 모니터링하는 도구. [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
