@@ -328,6 +328,7 @@ Awesome Mac
 * [iphone-control](https://derrors.github.io/iphone-control/) - 单文件 Rust 守护进程、MCP 服务与 60 fps 网页控制台，无需 Xcode 或越狱即可通过 USB 或 Wi-Fi 控制真实 iPhone 和 iPad。 [![][OSS]](https://github.com/Derrors/iphone-control) ![][FREE]
 * [JET Pilot](https://jet-pilot.app/) - 开源的 Kubernetes 桌面客户端，可跨集群、命名空间和云账号统一管理。 [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - 本地优先的 JSON 工作台，支持格式化、编辑、对比、转换、校验和从日志中提取 JSON。 [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
+* [keelboard](https://github.com/innovestrum/keelboard) - 开源的本地看板，把所有 Claude Code 会话的问题集中在一个本地页面上，在页面或聊天中回答后，代理就会继续工作。 [![][OSS]](https://github.com/innovestrum/keelboard) ![][FREE]
 * [Koala](http://koala-app.com) - 预处理器语言图形编译工具，支持 Less、Sass、CoffeeScript、Compass framework 的即时编译。[![][OSS]](https://github.com/oklai/koala/) ![][FREE]
 * [Kaleidoscope](http://www.kaleidoscopeapp.com/) - 一款很强大的文本文件和图像比较工具，同时和 git、svn 等版本控制工具能够完美的结合。
 * [Localname](http://localname.io/) - 提供对本地开发服务器的访问权限。 ![][FREE]
