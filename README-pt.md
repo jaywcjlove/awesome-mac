@@ -1870,6 +1870,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Choosy](https://www.choosyosx.com) - Interface, API de URL e conjunto de extensão para navegador para gerenciar regras de onde e como abrir links.
 * [Clickless](https://github.com/smresponsibilities/clickless) - Controle do ponteiro pelo teclado com grades de alvos na tela e movimento no estilo Vim (suporte experimental ao macOS). [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
 * [Cockpit](https://yorben.me/cockpit/) - O seu dia inteiro em uma janela: um mostrador de 24 horas com o calendário e as tarefas do Notion, e-mails e mensagens filtrados até o que precisa de resposta, e a música que está tocando. Também para Windows. ![][FREE] ![][NAT]
+* [Contour](https://getstudionine.com/contour) - Deslize pelas bordas do trackpad para ajustar volume, brilho e luz do teclado, com bordas diferentes para cada app. [![][OSS]](https://github.com/Dharma-09/contour) ![][FREE]
 * [CurrentKey](https://currentkey.com) - Adicione nomes e ícones personalizados aos Spaces e acompanhe o tempo de uso dos apps. [![][APP]](https://apps.apple.com/us/app/currentkey/id1456226992?mt=12)
 * [CursorSense](https://www.plentycom.jp/en/cursorsense/index.html) - Driver de mouse e trackpad que permite ajustar a curva de aceleração e muito mais.
 * [Day Progress](https://sindresorhus.com/day-progress) - Tempo restante do dia na sua barra de menus. ![][FREE] [![][APP]](https://apps.apple.com/app/id6450280202?platform=mac)
