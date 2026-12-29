@@ -203,7 +203,7 @@ Awesome Mac
 * [LiteEdit](https://arietan.github.io/lite-edit/) - 1MB 미만의 경량 네이티브 코드 편집기, 구문 강조와 파일 트리 제공. [![][OSS]](https://github.com/arietan/lite-edit) ![][FREE]
 * [MacPad](https://github.com/nks-hub/nks-macpad) - 초안 복구와 고정 메모를 지원하는 탭 방식 네이티브 텍스트 편집기, 현재는 소스에서 빌드해야 함. [![][OSS]](https://github.com/nks-hub/nks-macpad) ![][FREE]
 * [Nova](https://nova.app/) - Panic에서 만든 아름답고 빠르고 유연한 네이티브 Mac 코드 편집기.
-* [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - 단순하고 집중을 방해하지 않는 메모장. ![][FREE] [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
+* [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - 단순하고 집중을 방해하지 않는 메모장. [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
 * [Sublime Text](http://www.sublimetext.com/3) - 빠른 인터페이스와 플러그인 생태계를 갖춘 텍스트 편집기. [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)
 * [SubEthaEdit](https://subethaedit.net/) - 쓰기, 코딩 및 협업을 위한 강력한 편집기. [![][OSS]](https://github.com/subethaedit/SubEthaEdit)
 * [Textida](https://github.com/nks-hub/textida) - 16진수, 마크다운, 구조화 데이터 보기를 제공하는 대용량 파일용 텍스트 편집기. [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
@@ -732,7 +732,7 @@ Awesome Mac
 * [Sketch](http://www.sketchapp.com/) - 전문적인 네이티브 디지털 디자인 도구.
 * [SketchBook](https://www.sketchbook.com/) - 드로잉 및 페인팅 소프트웨어. ![][FREE]
 * [SparkLine Studio](https://sparkline.studio/en/) - 레이저 절단 및 각인을 위한 오픈 소스 2D CAD 소프트웨어. [![][OSS]](https://github.com/FerX/sparkline-studio) ![][FREE]
-* [System Color Picker](https://github.com/sindresorhus/System-Color-Picker) - 향상된 기능을 제공하는 macOS 색상 선택기 앱. [![][OSS]](https://github.com/sindresorhus/System-Color-Picker) ![][FREE]
+* [System Color Picker](https://sindresorhus.com/system-color-picker) - 향상된 기능을 제공하는 macOS 색상 선택기 앱. [![][APP]](https://apps.apple.com/app/id1545870783?platform=mac)
 
 ### 프로토타이핑 및 마인드맵 도구
 
@@ -1209,7 +1209,7 @@ Awesome Mac
 
 ## 음성 텍스트 변환 (Voice-to-Text)
 
-* [Aiko](https://sindresorhus.com/aiko) - 고품질 온디바이스 전사 도구. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
+* [Aiko](https://sindresorhus.com/aiko) - 고품질 온디바이스 전사 도구. [![][APP]](https://apps.apple.com/app/id1672085276?platform=mac)
 * [Amical](https://amical.ai) - 어떤 앱에서나 입력하고 사용 중인 앱에 맞게 텍스트를 다듬는 오픈 소스 AI 받아쓰기·노트 앱으로, 로컬 Whisper 또는 Parakeet 모델을 지원. [![][OSS]](https://github.com/amicalhq/amical)
 * [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 무료 오픈 소스 macOS 음성 입력 도구. 단축키를 누른 채 말하면 커서 위치에 텍스트가 입력되며, 음성은 로컬 모델로 인식하므로 계정이 필요 없고 오디오를 업로드하지 않는다. [![][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 단어 단위 타이밍으로 자막을 자동 생성하는 오프라인 앱. 자막 스타일, SRT/VTT 내보내기, 영상에 자막 입히기 지원. [![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
