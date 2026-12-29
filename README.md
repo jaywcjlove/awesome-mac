@@ -2284,7 +2284,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) - Toggle a grayscale screen filter from the menu bar or a shortcut. [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 * [Hyperduck](https://sindresorhus.com/hyperduck) - Receive links from your iOS & visionOS devices. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [KeyCastr](https://github.com/keycastr/keycastr) - Open-source keystroke visualizer.  [![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
-* [Lantern by Khaos Studios](https://khaosstudio.com/lantern/) - Adjust display brightness on your Mac and paired Windows PCs from the menu bar. ![][NAT]
+* [Lantern by Khaos Studios](https://khaosstudio.com/lantern/) - Adjust display brightness on your Mac and paired Windows PCs from the menu bar. ![][FREE] ![][NAT]
 * [Luminescent](https://naden.co) - Bring back Keyboard Backlight Shortcuts for the MacBook.
 * [MaCursor](https://github.com/writronic/MaCursor) - Custom cursor themes for macOS. [![][OSS]](https://github.com/writronic/MaCursor) ![][FREE]
 * [Lunar](https://lunar.fyi/) -  Help you adujst brightness, contrast and volumn of your external display. [![][OSS]](https://github.com/alin23/Lunar) ![][FREE]
