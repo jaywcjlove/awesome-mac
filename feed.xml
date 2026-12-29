@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:37:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:45:29 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacCare</title>
+      <link>https://github.com/kaanuunl/MacCare</link>
+      <guid isPermaLink="false">79e79367db9c5e94737d1635ced07ea369021ea3:MacCare</guid>
+      <pubDate>Tue, 29 Dec 2026 18:45:29 GMT</pubDate>
+      <category>Utilities / System Related Tools</category>
+      <description>Category: Utilities / System Related Tools
+App: MacCare
+Description: Open-source temperature monitor for CPU, GPU, memory, SSD and battery sensors, with a menu bar readout and a cache cleaner.
+Open Source: https://github.com/kaanuunl/MacCare
+Commit: Add MacCare to System Related Tools (#6277)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79e79367db9c5e94737d1635ced07ea369021ea3</description>
+      <content:encoded><![CDATA[Category: Utilities / System Related Tools<br/>App: MacCare<br/>Description: Open-source temperature monitor for CPU, GPU, memory, SSD and battery sensors, with a menu bar readout and a cache cleaner.<br/>Open Source: https://github.com/kaanuunl/MacCare<br/>Commit: Add MacCare to System Related Tools (#6277)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79e79367db9c5e94737d1635ced07ea369021ea3]]></content:encoded>
+    </item>
     <item>
       <title>BoltTorrent</title>
       <link>https://github.com/Piwqust/BoltTorrent</link>
@@ -727,20 +741,6 @@ Open Source: https://github.com/zzzziqi/nimbletab
 Commit: Add NimbleTab to Window Management (#6149)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023</description>
       <content:encoded><![CDATA[Category: Utilities / Window Management<br/>App: NimbleTab<br/>Description: Open-source window switcher with live previews and a command line that coding agents can use.<br/>Open Source: https://github.com/zzzziqi/nimbletab<br/>Commit: Add NimbleTab to Window Management (#6149)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023]]></content:encoded>
-    </item>
-    <item>
-      <title>Mailtrap Local</title>
-      <link>https://github.com/mailtrap/mailtrap-local</link>
-      <guid isPermaLink="false">3e030ebc333732d0222b8871dfa96101f04b406e:Mailtrap Local</guid>
-      <pubDate>Thu, 24 Dec 2026 07:53:46 GMT</pubDate>
-      <category>Developer Tools / Developer Utilities</category>
-      <description>Category: Developer Tools / Developer Utilities
-App: Mailtrap Local
-Description: Open-source local email sandbox that catches every email your app sends over SMTP, with a web UI and JSON API to inspect them.
-Open Source: https://github.com/mailtrap/mailtrap-local
-Commit: Add Mailtrap Local to Developer Utilities (#6148)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e</description>
-      <content:encoded><![CDATA[Category: Developer Tools / Developer Utilities<br/>App: Mailtrap Local<br/>Description: Open-source local email sandbox that catches every email your app sends over SMTP, with a web UI and JSON API to inspect them.<br/>Open Source: https://github.com/mailtrap/mailtrap-local<br/>Commit: Add Mailtrap Local to Developer Utilities (#6148)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3e030ebc333732d0222b8871dfa96101f04b406e]]></content:encoded>
     </item>
   </channel>
 </rss>
