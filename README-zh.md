@@ -2136,6 +2136,7 @@ Awesome Mac
 * [Raycast](https://raycast.com) - 集启动、扩展、片段、笔记和 AI 于一体的命令工具。
 * [SuperCmd](https://github.com/SuperCmdLabs/SuperCmd) - 开源启动器，支持 Raycast 兼容扩展、语音工作流、文本转语音、记忆与 AI 动作。 [![][OSS]](https://github.com/SuperCmdLabs/SuperCmd)
 * [SleepWatcher](https://www.bernhard-baehr.de/) - 可以在MacBook合盖和开盖时执行自定义脚本，比如开关蓝牙等。可以通过`homebrew`安装。[![][OSS]](https://www.bernhard-baehr.de/) ![][FREE]
+* [SocketSweep](https://vishnusrivatsava.github.io/SocketSweep/) - 通过 USB/ADB 快速分析 Android 存储空间，提供交互式树状图、重复文件查找、安全清理和双向文件传输功能。 [![][OSS]](https://github.com/VishnuSrivatsava/SocketSweep) ![][FREE]
 * [SwiftQuit](https://swiftquit.com/) - 关闭窗口时自动退出 macOS 应用程序。![][FREE] [![][OSS]](https://github.com/onebadidea/swiftquit)
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - 用于在 Mac 与 Android 设备之间浏览和传输文件的开源 MTP 管理工具。 [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]
 * [TG Pro](https://www.tunabellysoftware.com/tgpro/) - 温度监控，风扇控制和硬件诊断，帮助您保持 Mac的 凉爽和健康。
