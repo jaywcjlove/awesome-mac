@@ -1419,6 +1419,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Shuttle](https://fiplab.com/apps/download-shuttle-for-mac) - Easy Download Manager for any links.
 * [Swads](https://swads.app/) - Synology Download Station Client, modern, native, and intuitively redesign.
 * [TBD](https://tbd.yt/) - Open-source YouTube video and audio downloader built on yt-dlp, which a phone on the same Wi-Fi can also drive. [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
+* [Titanium Download Manager](https://titanium-download-manager.pages.dev/) - Free cross-platform download manager with segmented downloads, verified resume, torrents, video downloading and a built-in VPN. ![][FREE]
 * [Torravia](https://torravia.com/) - Native, open-source BitTorrent client powered by libtorrent with integrated search, download queues, RSS rules, torrent creation, and optional browser control. [![][OSS]](https://github.com/Torravia/Torravia) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - Fast, easy, free BitTorrent Client. [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
 * [VODForge](https://getvodforge.com/?ref=awesome-mac) - Open-source YouTube video and audio downloader with a browsable media library. [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
