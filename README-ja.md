@@ -2069,6 +2069,7 @@ Awesome Mac
 * [Focus Firewall](https://focusfirewall.com) - 作業中にSNSやその他の気を散らすものをブロックするミニマルなフォーカスアプリ。 [![][APP]](https://apps.apple.com/app/apple-store/id6476942786?pt=124015613&ct=awesome-mac&mt=8&platform=mac)
 * [FnKeyboard](https://github.com/kotique123/FnKeyboard) - メニューバーからファンクションキーをすばやく使えるツール。 [![][OSS]](https://github.com/kotique123/FnKeyboard) ![][FREE]
 * [Freeter](https://freeter.io/) - アプリ、リンク、ファイルをプロジェクトごとにまとめるワークスペースツール。 [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
+* [GlanceAway](https://georgevalandis.com/apps/glanceaway/mac/) - 20-20-20ルールに沿った全画面の目の休憩リマインダーで、カメラの使用中は休憩を待機します。 [![][APP]](https://apps.apple.com/us/app/eye-break-timer-glanceaway/id6751297230?platform=mac)
 * [Glide](https://github.com/Vatsal057/Glide) - トラックパッドジェスチャ、物理エッジスライダー、TrackPoint モード、グローバルショートカットを備えた軽量で無料のツール。 [![][OSS]](https://github.com/Vatsal057/Glide) ![][FREE] ![][NAT]
 * [Hammerspoon](http://www.hammerspoon.org/) - Luaスクリプトエンジンを使った強力なOSX自動化ツール。 [![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Touch Bar操作に触覚フィードバックを追加するツール。 [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
