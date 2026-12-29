@@ -561,6 +561,7 @@ Awesome Mac
 * [HTTPie](https://httpie.io/) - API를 단순하고 직관적으로 만드는 도구. ![][FREE]
 * [Hoppscotch](https://docs.hoppscotch.io/documentation/clients/desktop) - 경량 API 디버깅 도구. [![][OSS] ![][FREE]](https://github.com/hoppscotch/hoppscotch)
 * [Insomnia](https://insomnia.rest/) - 직관적인 크로스 플랫폼 REST API 클라이언트. [![][OSS]](https://github.com/getinsomnia/insomnia) ![][FREE]
+* [Kurlo](https://kurlo.dev/) - HTTP, GraphQL, gRPC, Kafka, NATS, RabbitMQ, MQTT, SOAP을 지원하고 컬렉션을 YAML로 Git 저장소에 보관하는 오픈 소스 API 클라이언트. [![][OSS]](https://github.com/stormhop/kurlo) ![][FREE]
 * [Maestro](https://maestro.dev/) - 모바일 및 웹 앱을 위한 엔드투엔드 테스트 프레임워크. [![][OSS]](https://github.com/mobile-dev-inc/maestro) ![][FREE]
 * [Mockoon](https://mockoon.com/) - 단 몇 초 만에 모의 API 제작. [![][OSS]](https://github.com/mockoon/mockoon)
 * [Optics Framework](https://optics-framework.org/) - Android, iOS, 웹, 스마트 TV 앱을 위한 오픈소스 UI 테스트 자동화 프레임워크. 테스트는 CSV 또는 YAML로 작성. [![][OSS]](https://github.com/mozarkai/optics-framework) ![][FREE]

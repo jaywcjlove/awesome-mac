@@ -608,6 +608,7 @@ Awesome Mac
 * [Hoppscotch](https://docs.hoppscotch.io/documentation/clients/desktop) - 軽量で高速、フル機能のAPIデバッグツール。 [![][OSS] ![][FREE]](https://github.com/hoppscotch/hoppscotch)
 * [Insomnia](https://insomnia.rest/) - 最も直感的なクロスプラットフォームREST APIクライアント。 [![][OSS]](https://github.com/getinsomnia/insomnia) ![][FREE]
 * [Katalon Studio](https://www.katalon.com) - API、Web、モバイル自動テストを簡素化するツール。 ![][FREE]
+* [Kurlo](https://kurlo.dev/) - HTTP、GraphQL、gRPC、Kafka、NATS、RabbitMQ、MQTT、SOAP に対応し、コレクションを YAML として Git リポジトリに保存するオープンソースの API クライアント。 [![][OSS]](https://github.com/stormhop/kurlo) ![][FREE]
 * [Maestro](https://maestro.dev/) - モバイルおよびWebアプリ向けのエンドツーエンドテストフレームワーク。 [![][OSS]](https://github.com/mobile-dev-inc/maestro) ![][FREE]
 * [Mockoon](https://mockoon.com/) - 数秒でモックAPIを作成できるツール。 [![][OSS]](https://github.com/mockoon/mockoon)
 * [Optics Framework](https://optics-framework.org/) - Android、iOS、Web、スマートTVアプリ向けのオープンソースUIテスト自動化フレームワーク。テストはCSVまたはYAMLで記述。 [![][OSS]](https://github.com/mozarkai/optics-framework) ![][FREE]
