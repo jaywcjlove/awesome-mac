@@ -302,6 +302,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Knovum](https://github.com/madebyzan/knovum) - Espaço de conhecimento espacial 2D com IA, local-first, com busca vetorial LanceDB embutida, tela infinita e transcrição Whisper no dispositivo. [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - Workspace offline-first e de código aberto para notas e documentos, com sincronização ponta a ponta entre dispositivos, desenvolvido em Rust. [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
 * [LawPulse](https://lttxzmj.github.io/lawpulse-site/) - Ferramenta de pesquisa jurídica local-first para advogados chineses: biblioteca de estatutos offline com anotações por artigo; todos os dados permanecem no seu Mac. ![][FREE]
+* [Leafen Pages](https://leafen.org/) - Guarde notas, wikis e quadros de projetos no seu Mac e compartilhe tudo com sua equipe. [![][OSS]](https://github.com/leafen-org/leafen) ![][FREE]
 * [Logseq](https://logseq.com/) - Base de conhecimento de código aberto com foco em privacidade. [![][OSS]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - Aplicativo de escrita de código aberto para uma pasta de arquivos Markdown, com blocos e bancos de dados no estilo do Notion. [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://marginnote.com/) - Aplicativo para leitura aprofundada, aprendizado, gerenciamento e anotações de PDFs e EPUBs.
