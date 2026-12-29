@@ -852,6 +852,7 @@ Awesome Mac
 * [Loadout](https://loadout.migsilva.dev) - 查看并管理编码助手加载的内容——Claude Code 的 skills、子代理、斜杠命令、插件和 MCP 服务器，并显示真实使用次数。 [![][OSS]](https://github.com/migsilva89/loadout) ![][FREE] ![][NAT]
 * [Lumilo](https://github.com/kotuke/lumilo) - 开源菜单栏应用，运行 Splash 或 llama.cpp 服务器，显示内存与生成速度，并从 Hugging Face 下载模型。 [![][OSS]](https://github.com/kotuke/lumilo) ![][FREE]
 * [Maestro](https://runmaestro.ai) - 采用规格驱动工作流的多 AI 编码代理协作工具。 [![][OSS]](https://github.com/pedramamini/Maestro)
+* [Marea](https://github.com/alessandrobusoli98-art/marea) - 从屏幕左侧边缘滑出的面板，显示 Claude 和 Codex 的用量限制，以及 Higgsfield、Fal.ai、ElevenLabs 和 Fish Audio 的剩余额度。 [![][OSS]](https://github.com/alessandrobusoli98-art/marea) ![][FREE] ![][NAT]
 * [o8](https://o8.run) - 开源桌面应用，用于审查编码代理的工作，将未通过的改动退回修改，通过后合并。 [![][OSS]](https://github.com/o8-run/o8)
 * [Rakazo](https://rakazo.com) - 用于自托管 AI 智能体的开源应用，每个智能体都有自己的电脑、记忆和定时任务。 [![][OSS]](https://github.com/elie222/rakazo) ![][FREE]
 * [Rapid-MLX](https://rapidmlx.com/) - 面向 Apple 芯片的开源本地大模型服务器和 Mac 应用，提供兼容 OpenAI 与 Anthropic 的 API。 [![][OSS]](https://github.com/raullenchai/Rapid-MLX) ![][FREE]
