@@ -2290,6 +2290,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - Finder extension for opening selected files or folders with custom app shortcuts.
 * [TotalFinder](https://totalfinder.binaryage.com/) - Chrome-styled Finder substitute.
 * [Treewise](https://treewise.m-domain.me) - File manager that works like Windows Explorer: a folder tree, cut and paste, and two windows side by side. [![][OSS]](https://github.com/mag243/treewise) ![][FREE] ![][NAT]
+* [VimCommander](https://github.com/vim4all/VimCommander) - Two-pane file manager driven with Vim keys, with previews of code, PDFs, plots and 3D models. [![][OSS]](https://github.com/vim4all/VimCommander) ![][FREE]
 * [XtraFinder](https://www.trankynam.com/xtrafinder/) - Adds tabs and cut to Mac Finder. ![][FREE]
 * [Filewise](https://filewise.gatheon.com) - File manager that reads file contents on-device and suggests readable names and folders, with a preview table before any change and full undo. [![][OSS]](https://github.com/depthsky2016/filewise) ![][FREE]
 

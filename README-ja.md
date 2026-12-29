@@ -2262,6 +2262,7 @@ Awesome Mac
 * [Strata Files](https://stratafiles.app) - インスタント検索、リアルタイムのフォルダサイズ、ディスク使用量マップ、デュアルペインを備えたオープンソースのファイルマネージャー兼 Finder 代替。 [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - 選択したファイルやフォルダを指定アプリですばやく開く Finder 拡張。
 * [TotalFinder](http://totalfinder.binaryage.com/) - Chrome風のFinder代替。
+* [VimCommander](https://github.com/vim4all/VimCommander) - Vim のキー操作で使う 2 ペインのファイルマネージャー。コード、PDF、グラフ、3D モデルをプレビュー可能。 [![][OSS]](https://github.com/vim4all/VimCommander) ![][FREE]
 * [XtraFinder](https://www.trankynam.com/xtrafinder/) - Mac Finderにタブ機能と切り取り機能を追加。 ![][FREE]
 * [Filewise](https://filewise.gatheon.com) - ファイルの中身を端末内で読み取り、分かりやすい名前と整理先を提案するファイルマネージャー。変更前に対照表で確認でき、取り消しも可能です。 [![][OSS]](https://github.com/depthsky2016/filewise) ![][FREE]
 

@@ -2252,6 +2252,7 @@ Awesome Mac
 * [Strata Files](https://stratafiles.app) - 开源文件管理器和 Finder 替代品，支持即时搜索、实时文件夹大小、磁盘占用图和双栏视图。 [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - 用常用应用快速打开所选文件或文件夹的 Finder 扩展。
 * [TotalFinder](http://totalfinder.binaryage.com/) - 强大的 Finder 替代者，界面风格像 Chrome。
+* [VimCommander](https://github.com/vim4all/VimCommander) - 使用 Vim 按键操作的双栏文件管理器，可预览代码、PDF、图表和 3D 模型。 [![][OSS]](https://github.com/vim4all/VimCommander) ![][FREE]
 * [XtraFinder](https://www.trankynam.com/xtrafinder/) - 给 Finder 添加有用的新特性。![][FREE]
 * [Filewise](https://filewise.gatheon.com) - 在本机读文件内容并给出新文件名和归类建议的文件管理器，先出对照表确认后才改，可撤销。 [![][OSS]](https://github.com/depthsky2016/filewise) ![][FREE]
 
