@@ -546,6 +546,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [NameQuick](https://namequick.app) - AI-powered file renaming tool for macOS
 * [NKS WebDev Console](https://github.com/nks-hub/webdev-console) - Local web development environment with Apache, per-site PHP versions, databases and local HTTPS. [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
 * [NovaCast](https://app.needai.top/app/novacast) - Menu bar bridge that keeps Xcode wireless iPhone debugging working across subnets over Tailscale, Netbird, or ZeroTier. ![][NAT]
+* [Orso](https://projectorso.cc) - Open-source CMS for the website in your GitHub repo, with forms, a live preview and a coding agent, where every edit is a pull request. [![][OSS]](https://github.com/Blaise1030/orso) ![][FREE]
 * [PaintCode](https://www.paintcodeapp.com/) - Vector drawing app that generates Objective-C or Swift code in real time.
 * [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) - Inspect the system pasteboards. [![][OSS]](https://github.com/sindresorhus/Pasteboard-Viewer) ![][FREE] [![][APP]](https://apps.apple.com/app/id1499215709?platform=mac)
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - Companion app for browsing Claude Code sessions, reviewing diffs, and rerunning commands. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]

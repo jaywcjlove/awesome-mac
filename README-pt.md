@@ -515,6 +515,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [mirroir-mcp](https://mirroir.dev) - Servidor MCP e CLI de código aberto que permite que agentes de IA vejam, toquem, deslizem e digitem em um iPhone real pelo iPhone Mirroring, sem Modo Desenvolvedor ou Xcode. [![][OSS]](https://github.com/jfarcand/mirroir-mcp) ![][FREE]
 * [MJML](https://mjmlio.github.io/mjml-app/) - Crie e-mails responsivos com sintaxe semântica e componentes avançados. [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
 * [NameQuick](https://namequick.app) - Ferramenta de renomeação de arquivos com IA para macOS
+* [Orso](https://projectorso.cc) - CMS de código aberto para o site no seu repositório do GitHub, com formulários, pré-visualização ao vivo e um agente de programação, em que cada edição é um pull request. [![][OSS]](https://github.com/Blaise1030/orso) ![][FREE]
 * [PaintCode](https://www.paintcodeapp.com/) - App de desenho vetorial que gera código Objective-C ou Swift em tempo real.
 * [Pasteboard Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) - Inspecione as áreas de transferência do sistema. [![][OSS]](https://github.com/sindresorhus/Pasteboard-Viewer) ![][FREE] [![][APP]](https://apps.apple.com/app/id1499215709?platform=mac)
 * [Poirot](https://github.com/LeonardoCardoso/Poirot) - App complementar para navegar pelas sessões do Claude Code, revisar diffs e executar comandos novamente. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
