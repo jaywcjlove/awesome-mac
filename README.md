@@ -751,6 +751,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Redis Insight](https://redis.io/insight/) - Official Redis tool for browsing, debugging, and visualizing data. ![][FREE]
 * [RedisClient](https://github.com/UUGU/redis-client-app) - Redis client application on mac, windows and linux. [![][OSS] ![][FREE]](https://github.com/UUGU/redis-client-app)
 * [RedisDesktopManager](https://redisdesktop.com) - Cross-platform GUI management tool for Redis. [![][OSS]](https://github.com/uglide/RedisDesktopManager) ![][FREE]
+* [SchemaLoom](https://schemaloom.com) - Native Rust multi-database, Amazon S3, and local AI studio for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, ClickHouse, MongoDB, and Redis with ER diagrams and staged DDL. ![][NAT]
 * [Sequel Pro](https://github.com/sequelpro/sequelpro) - MySQL database management for Mac OS X. [![][OSS]](https://github.com/sequelpro/sequelpro) ![][FREE]
 * [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) - The maintained "sequel" to the longtime macOS tool Sequel Pro. [![][OSS]](https://github.com/Sequel-Ace/Sequel-Ace)
 * [Sive Desktop](https://sive.antv.vision/) - Open-source AI desktop data analysis workbench by AntV, with support for multiple data sources, natural-language queries, and chart visualization (Apple Silicon). [![][OSS]](https://github.com/antvis/Sive) ![][FREE]

@@ -473,6 +473,7 @@ Awesome Mac
 * [DBine](https://dbine.com) - 开源数据库管理工具，支持 130 多种 SQL 与 NoSQL 数据库和云服务，提供笔记本、结构与数据对比以及 MCP 服务器。 [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
 * [DB Pro](https://dbpro.app) - 用于查询和管理 SQL 数据库的客户端。
 * [ElectroCRUD](http://garrylachman.github.io/ElectroCRUD/) - MySQL 数据库 CRUD 应用程序。[![][OSS] ![][FREE]](https://github.com/garrylachman/ElectroCRUD)
+* [SchemaLoom](https://schemaloom.com/zh/) - 原生 Rust 打造的多数据库、Amazon S3 与本地 AI 桌面客户端，支持 PostgreSQL、MySQL、MariaDB、SQL Server、SQLite、ClickHouse、MongoDB、Redis 与 ER 图。 ![][NAT]
 * [Sequel Pro](https://github.com/sequelpro/sequelpro) - 一个 MySQL 数据库管理软件。[![][OSS]](https://github.com/sequelpro/sequelpro) ![][FREE]
 * [JackDB](https://www.jackdb.com/) - 直接的 SQL 访问你所有的数据，无论在哪里。[![][OSS]](https://github.com/yoichiro/chrome_mysql_admin) ![][FREE]
 * [medis](http://getmedis.com) - 漂亮的 Redis 管理软件。[![][OSS] ![][FREE]](https://github.com/luin/medis)
