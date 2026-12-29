@@ -1508,6 +1508,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Utilitários
 
+* [Circularity](https://circularity.pages.dev/) - Toque em Shift, Command ou Control ao arrastar um arquivo e solte-o em uma roda para convertê-lo, reduzi-lo ao limite de um e-mail ou chat, ou copiar seu texto. [![][OSS]](https://github.com/kunal12krishna/Circularity) ![][FREE] ![][NAT]
 * [Convertino](https://github.com/hasanzadee/convertino) - Arraste um arquivo, pressione Shift e solte-o em um menu radial para convertê-lo ou editá-lo. [![][OSS]](https://github.com/hasanzadee/convertino) ![][FREE]
 * [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) - Ferramenta de barra de menus para trocar provedores de DNS ou resolvedores personalizados. [![][OSS]](https://github.com/glinford/dns-easy-switcher) ![][FREE]
 * [Dropshelf](https://pilotmoon.com/dropshelf/) - Um aplicativo auxiliar de arrastar e soltar para macOS. ![][FREE]

@@ -1658,6 +1658,7 @@ Awesome Mac
 
 ## ユーティリティ
 
+* [Circularity](https://circularity.pages.dev/) - ファイルをドラッグ中に Shift・Command・Control を押してホイールにドロップすると、形式の変換、メールやチャットの容量制限に収まるサイズへの圧縮、文字のコピーができます。 [![][OSS]](https://github.com/kunal12krishna/Circularity) ![][FREE] ![][NAT]
 * [Convertino](https://github.com/hasanzadee/convertino) - ファイルをドラッグ中に Shift を押し、放射状メニューにドロップして変換・編集できます。 [![][OSS]](https://github.com/hasanzadee/convertino) ![][FREE]
 * [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) - DNSプロバイダやカスタムリゾルバをすばやく切り替えるメニューバーツール。 [![][OSS]](https://github.com/glinford/dns-easy-switcher) ![][FREE]
 * [Dropshelf](https://pilotmoon.com/dropshelf/) - macOS用のドラッグ＆ドロップヘルパーアプリ。 ![][FREE]
