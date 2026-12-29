@@ -1104,6 +1104,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Mailspring](https://getmailspring.com/) - Um cliente de e-mail bonito, rápido e totalmente de código aberto. [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]
 * [N1](https://www.nylas.com/) - Aplicativo de e-mail extensível e de código aberto, gratuito para desenvolvedores e US$ 7/mês para o plano Pro. ![][OSS]
 * [Nylas Mail](https://nylas.com/nylas-mail/) - Aplicativo de e-mail extensível para desktop, construído na web moderna.  [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
+* [Orbit](https://orbitformac.com) - Cliente de e-mail que reúne contas do Gmail e do Outlook em uma única janela no Mac, cada uma com seu próprio login.
 * [Polymail](https://polymail.io/) - Cliente de e-mail simples, bonito e poderoso. ![][FREE]
 * [Postbox](https://www.postbox-inc.com) - Cliente de e-mail poderoso, simples e bonito, é preciso pagar por uma licença.
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - Cliente de e-mail IMAP de código aberto com busca local de texto completo instantânea e uma linha de comando para scripts e agentes de IA. [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
