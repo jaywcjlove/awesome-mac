@@ -1118,6 +1118,7 @@ Awesome Mac
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - ネイティブの Metal カーネルと Neural Engine で動く Apple シリコン向けのオープンソース LLM 推論エンジンで、OpenAI・Anthropic 互換 API とワンコマンドで起動するローカルのコーディングエージェントを備える。 [![][OSS]](https://github.com/nace-ai/kapitsa) ![][FREE]
 * [Kivio Desktop](https://github.com/kivio-app/kivio) - Tauri 2 + Rust 製のオープンソース AI コーディングワークスペース。Claude Code、Codex CLI、Gemini CLI、OpenCode など 10 以上のローカル CLI を統合管理し、会話ブランチ・独立 Git worktree、内蔵 Rust エージェント、画面 Q&A に対応。 [![][OSS]](https://github.com/kivio-app/kivio) ![][FREE]
 * [kwant](https://kwant.si) - 1つのRustバイナリで動くセルフホストのAIボットチーム。スペース、ローカルモデル、引き継ぎ、承認に対応。 [![][OSS]](https://github.com/alexsergivan/kwant) ![][FREE]
+* [Lair](https://lair.one) - インストール済みのコーディングエージェント CLI（Claude Code、Codex、Grok、Antigravity）を 1 つのウィンドウで動かすデスクトップアプリ。画面分割、git worktree、操作の承認に対応。 [![][OSS]](https://github.com/elitekid/lair) ![][FREE]
 * [Linggen](https://linggen.dev) - 音楽、お金、健康、遊びを見守るローカルファーストの個人向けAIアシスタント。すべてにわたって1つの記憶を共有し、選んだモデルでMac上で動作します。 [![][OSS]](https://github.com/linggen/linggen)
 * [LingShu](https://royzhao1991.github.io/LingShu/) - オープンソースでモデル非依存のmacOSエージェント。検証済みのコード、文書、スライド、コンピュータ操作を提供します。 [![][OSS]](https://github.com/RoyZhao1991/LingShu) ![][FREE]
 * [LiveBridge](https://getlivebridge.com) - 音声で Claude Code と話せるオープンソースのメニューバーアプリで、会話は ChatGPT プランの GPT-Live が受け持ち、作業は開いている Claude Code セッションが行います。 [![][OSS]](https://github.com/getLiveBridge/LiveBridge) ![][FREE] ![][NAT]
