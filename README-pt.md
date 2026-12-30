@@ -384,6 +384,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Saga Reader](https://github.com/sopaco/saga-reader) - Leitor de web e RSS com IA. [![][OSS] ![][FREE]](https://github.com/dyerc/Doughnut)
 * [Unread](https://www.goldenhillsoftware.com/unread/) - Leitor RSS com tipografia bonita que oferece suporte a Feedbin, Feedly e outros. [![][APP]](https://apps.apple.com/us/app/unread-an-rss-reader/id1363637349?platform=mac)
 * [Vienna](https://viennarss.github.io/) - Leitor RSS/Atom para Mac OS X. [![][OSS] ![][FREE]](https://github.com/ViennaRSS/vienna-rss)
+* [Yomi Reader](https://reader.yomilab.app) - Leitor de RSS para desktop calmo e exclusivamente local, com estações, modo de leitura limpo, sincronização em Markdown e suporte opcional a MCP. [![][OSS]](https://github.com/yomilab/yomi-rss-reader) ![][FREE]
 
 ### Outros
 
