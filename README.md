@@ -962,6 +962,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [StepCast](https://stepcast.meloza.app) - Menu bar step recorder that auto-captures clicks into interactive HTML guides, Markdown SOPs, and redacted screenshots with a searchable local vault and free and paid plans. [![][OSS]](https://github.com/zhanghucheng/stepcast) ![][NAT]
 * [Tight Studio](https://tight.studio/) - Screen recorder with smart zoom, captions, and AI voiceovers.
 * [TinyRecorder](https://www.tinyrecorder.app/en/) - Lightweight screen recorder for screens, windows, apps, system audio and a connected iPhone or iPad; a maintained fork of QuickRecorder. [![][OSS]](https://github.com/33to9/TinyRecorder) ![][FREE]
+* [Yfli Screen Recorder](https://www.yflisoft.com/yfli-screen-recorder/) - Screen recorder with webcam overlay, live annotations, and on-device AI subtitles. [![][APP]](https://apps.apple.com/app/id6779234891?platform=mac) ![][FREE] ![][NAT]
 * [Zappy](https://zapier.com/zappy) - Zappy is a screenshot and screen recording app all in one. Has some simple editing tools built in.
 
 ### Other Tools

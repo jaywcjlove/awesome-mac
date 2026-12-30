@@ -697,6 +697,7 @@ Awesome Mac
 * [StepCast](https://stepcast.meloza.app) - 菜单栏操作步骤录制工具，可将点击自动转化为交互式 HTML 指南、Markdown 教程与敏感信息打码截图，内置本地可搜索知识库并提供免费及付费方案。 [![][OSS]](https://github.com/zhanghucheng/stepcast) ![][NAT]
 * [Tight Studio](https://tight.studio/) - 支持智能缩放、字幕和 AI 配音的录屏工具。
 * [TinyRecorder](https://www.tinyrecorder.app/zh-Hans/) - 轻量录屏工具，可录制屏幕、窗口、应用、系统声音和连接的 iPhone 或 iPad，是持续维护的 QuickRecorder 分支。 [![][OSS]](https://github.com/33to9/TinyRecorder) ![][FREE]
+* [Yfli Screen Recorder](https://www.yflisoft.com/yfli-screen-recorder/) - 支持摄像头画中画、实时标注与本地 AI 字幕的录屏与录音工具。 [![][APP]](https://apps.apple.com/cn/app/id6779234891?platform=mac) ![][FREE] ![][NAT]
 
 ### 其它工具
 

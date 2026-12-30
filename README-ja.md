@@ -960,6 +960,7 @@ Awesome Mac
 * [StepCast](https://stepcast.meloza.app) - クリック操作を自動で記録し、インタラクティブなHTMLガイド、Markdown手順書、機密情報をマスクしたスクリーンショットを生成するメニューバーアプリ。ローカル検索可能な知識庫を備え、無料・有料プランに対応。 [![][OSS]](https://github.com/zhanghucheng/stepcast) ![][NAT]
 * [Tight Studio](https://tight.studio/) - スマートズーム、字幕、AIボイスオーバーに対応した画面録画ツール。
 * [TinyRecorder](https://www.tinyrecorder.app/ja/) - 画面、ウインドウ、アプリ、システム音声、接続した iPhone や iPad を録画できる軽量な画面録画ツールで、メンテナンスが続く QuickRecorder のフォーク。 [![][OSS]](https://github.com/33to9/TinyRecorder) ![][FREE]
+* [Yfli Screen Recorder](https://www.yflisoft.com/yfli-screen-recorder/) - ウェブカメラのオーバーレイ、リアルタイム注釈、オンデバイス AI 字幕に対応した画面録画・録音ツール。 [![][APP]](https://apps.apple.com/app/id6779234891?platform=mac) ![][FREE] ![][NAT]
 * [Zappy](https://zapier.com/zappy) - スクリーンショットと画面録画を1つにまとめたアプリ。シンプルな編集ツールを内蔵。
 
 ### その他のツール
