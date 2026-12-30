@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:36:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:38:30 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacGauge</title>
+      <link>https://macgauge.stevenacz.com/</link>
+      <guid isPermaLink="false">bf9fd706beb1edd0f1820cc36890397e2cd39a3a:MacGauge</guid>
+      <pubDate>Wed, 30 Dec 2026 18:38:30 GMT</pubDate>
+      <category>Utilities / System Related Tools</category>
+      <description>Category: Utilities / System Related Tools
+App: MacGauge
+Description: Open-source fan control and temperature monitor for Apple Silicon Macs, with manual and curve modes, optional CPU, memory and network menu bar modules, and a CLI.
+Website: https://macgauge.stevenacz.com/
+Open Source: https://github.com/StevenACZ/MacGauge
+Commit: Add MacGauge to System Related Tools (#6287)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf9fd706beb1edd0f1820cc36890397e2cd39a3a</description>
+      <content:encoded><![CDATA[Category: Utilities / System Related Tools<br/>App: MacGauge<br/>Description: Open-source fan control and temperature monitor for Apple Silicon Macs, with manual and curve modes, optional CPU, memory and network menu bar modules, and a CLI.<br/>Website: https://macgauge.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/MacGauge<br/>Commit: Add MacGauge to System Related Tools (#6287)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf9fd706beb1edd0f1820cc36890397e2cd39a3a]]></content:encoded>
+    </item>
     <item>
       <title>SapoWhisper</title>
       <link>https://sapo.stevenacz.com/</link>
@@ -727,21 +742,6 @@ Open Source: https://github.com/duoduocats/codex-buddy
 Commit: Add CodexBuddy to AI Tools (#6155)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087</description>
       <content:encoded><![CDATA[Category: AI Tools<br/>App: CodexBuddy<br/>Description: Native menu bar app that tracks Codex quotas and estimates whether they will last until the next reset.<br/>Open Source: https://github.com/duoduocats/codex-buddy<br/>Commit: Add CodexBuddy to AI Tools (#6155)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087]]></content:encoded>
-    </item>
-    <item>
-      <title>OxideTerm</title>
-      <link>https://oxideterm.app</link>
-      <guid isPermaLink="false">5467b317bbb39c6b0f83f07b973417878783d094:OxideTerm</guid>
-      <pubDate>Thu, 24 Dec 2026 12:14:12 GMT</pubDate>
-      <category>Terminal Apps</category>
-      <description>Category: Terminal Apps
-App: OxideTerm
-Description: An all-in-one, high-performance native SSH client and terminal built in Rust + GPUI to manage more sessions with less memory.
-Website: https://oxideterm.app
-Open Source: https://github.com/AnalyseDeCircuit/oxideterm
-Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094</description>
-      <content:encoded><![CDATA[Category: Terminal Apps<br/>App: OxideTerm<br/>Description: An all-in-one, high-performance native SSH client and terminal built in Rust + GPUI to manage more sessions with less memory.<br/>Website: https://oxideterm.app<br/>Open Source: https://github.com/AnalyseDeCircuit/oxideterm<br/>Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094]]></content:encoded>
     </item>
   </channel>
 </rss>

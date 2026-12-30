@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:36:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:38:30 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacGauge</title>
+      <link>https://macgauge.stevenacz.com/</link>
+      <guid isPermaLink="false">bf9fd706beb1edd0f1820cc36890397e2cd39a3a:MacGauge</guid>
+      <pubDate>Wed, 30 Dec 2026 18:38:30 GMT</pubDate>
+      <category>其它实用工具 / 系统相关工具</category>
+      <description>Category: 其它实用工具 / 系统相关工具
+App: MacGauge
+Description: 适用于 Apple Silicon Mac 的开源风扇控制与温度监控工具，支持手动和温度曲线模式、可选的 CPU、内存和网络菜单栏模块，以及命令行工具。
+Website: https://macgauge.stevenacz.com/
+Open Source: https://github.com/StevenACZ/MacGauge
+Commit: Add MacGauge to System Related Tools (#6287)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf9fd706beb1edd0f1820cc36890397e2cd39a3a</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 系统相关工具<br/>App: MacGauge<br/>Description: 适用于 Apple Silicon Mac 的开源风扇控制与温度监控工具，支持手动和温度曲线模式、可选的 CPU、内存和网络菜单栏模块，以及命令行工具。<br/>Website: https://macgauge.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/MacGauge<br/>Commit: Add MacGauge to System Related Tools (#6287)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf9fd706beb1edd0f1820cc36890397e2cd39a3a]]></content:encoded>
+    </item>
     <item>
       <title>SapoWhisper</title>
       <link>https://sapo.stevenacz.com/</link>
@@ -727,21 +742,6 @@ Open Source: https://github.com/duoduocats/codex-buddy
 Commit: Add CodexBuddy to AI Tools (#6155)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087</description>
       <content:encoded><![CDATA[Category: AI 工具<br/>App: CodexBuddy<br/>Description: 原生菜单栏工具，显示 Codex 剩余额度并预测能否用到下次重置。<br/>Open Source: https://github.com/duoduocats/codex-buddy<br/>Commit: Add CodexBuddy to AI Tools (#6155)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087]]></content:encoded>
-    </item>
-    <item>
-      <title>OxideTerm</title>
-      <link>https://oxideterm.app</link>
-      <guid isPermaLink="false">5467b317bbb39c6b0f83f07b973417878783d094:OxideTerm</guid>
-      <pubDate>Thu, 24 Dec 2026 12:14:12 GMT</pubDate>
-      <category>开发者工具 / 命令行应用</category>
-      <description>Category: 开发者工具 / 命令行应用
-App: OxideTerm
-Description: 基于 Rust + GPUI 构建的一体化高性能原生 SSH 客户端与终端，以更低内存管理更多会话。
-Website: https://oxideterm.app
-Open Source: https://github.com/AnalyseDeCircuit/oxideterm
-Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094</description>
-      <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: OxideTerm<br/>Description: 基于 Rust + GPUI 构建的一体化高性能原生 SSH 客户端与终端，以更低内存管理更多会话。<br/>Website: https://oxideterm.app<br/>Open Source: https://github.com/AnalyseDeCircuit/oxideterm<br/>Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094]]></content:encoded>
     </item>
   </channel>
 </rss>
