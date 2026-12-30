@@ -963,6 +963,7 @@ Awesome Mac
 ### Email
 
 * [Airmail](http://airmailapp.com) - 快速的邮件客户端支持 Mac 和 iPhone。
+* [Farnsworth](https://farnsworthsteps.com) - 基于 Gmail API 的原生 Gmail 客户端，带统一收件箱、本地搜索，以及供脚本和 AI 助手使用的命令行。 [![][OSS]](https://github.com/greenwichsteps/farnsworth)
 * [Foxmail](http://www.foxmail.com/mac/) - 快速的邮件客户端。![][FREE]
 * [Hyperbox](https://hyperbox.email) - 使用 Rust 和 Qt 编写的开源邮件和日历客户端，支持离线搜索，HTML 邮件不经网页视图直接绘制。 [![][OSS]](https://github.com/daedlock/hyperbox) ![][FREE]
 * [网易邮箱大师](http://mail.163.com/dashi/) - 全平台的邮箱管理客户端，网易邮箱大师电脑版。 ![][FREE]
