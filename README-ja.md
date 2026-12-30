@@ -996,6 +996,7 @@ Awesome Mac
 * [Louppe](https://louppe.eu/) - JPEG、RAW、動画のフォルダをそのまま閲覧し、キーボードで残すファイルを選んでコピーできる写真・動画ビューアー兼仕分けツール。ライブラリへの読み込みは不要。 [![][OSS]](https://github.com/murlexander/louppe-media-culler) ![][FREE] [![][APP]](https://apps.apple.com/app/louppe/id6820131477)
 * [LumaView](https://ixiehao.github.io/LumaView/en/) - フォルダ内の画像閲覧、EXIF 情報の確認、複数ページの PDF 閲覧に対応するシンプルなネイティブ画像ビューアー。 [![][OSS]](https://github.com/ixiehao/LumaView) ![][FREE]
 * [Mark Man](http://getmarkman.com/) - 高速な計測と仕様書作成。
+* [MartLLM](https://martllm.com/download?ref=agent:awesome-mac) - 普段の言葉で頼むと AI が画像、動画、音楽、ファイル、ウェブサイトを作り、使った分だけ前払い残高から支払うデスクトップエージェントアプリ。
 * [Mottie](https://recouse.me/apps/mottie/) - dotLottieファイル対応のQuick Look拡張機能を備えたネイティブLottieアニメーションプレーヤー。 ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id6743446238?pt=120474400&ct=awesome-mac&mt=8)
 * [Nucleo](https://nucleoapp.com/) - アイコンマネージャー。アイコンライブラリのインポート、エクスポート、カスタマイズ、変換。
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 切り抜き、リサイズ、注釈、PNG・JPG・WebP・HEIC変換に対応した画像ビューアー兼エディター。 ![][FREE]
