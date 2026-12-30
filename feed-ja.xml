@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:39:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:41:08 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Encaje</title>
+      <link>https://encaje.stevenacz.com/</link>
+      <guid isPermaLink="false">b6f6b7d70c1dbfb6f1e7672bdef76c3aaa41640d:Encaje</guid>
+      <pubDate>Wed, 30 Dec 2026 18:41:08 GMT</pubDate>
+      <category>ユーティリティ / ウィンドウ管理</category>
+      <description>Category: ユーティリティ / ウィンドウ管理
+App: Encaje
+Description: グリッド上に独自のゾーンを描き、キーボードショートカットを割り当て、ディスプレイ間でウィンドウを移動できるオープンソースのウィンドウマネージャー。
+Website: https://encaje.stevenacz.com/
+Open Source: https://github.com/StevenACZ/Encaje
+Commit: Add Encaje to Window Management (#6289)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b6f6b7d70c1dbfb6f1e7672bdef76c3aaa41640d</description>
+      <content:encoded><![CDATA[Category: ユーティリティ / ウィンドウ管理<br/>App: Encaje<br/>Description: グリッド上に独自のゾーンを描き、キーボードショートカットを割り当て、ディスプレイ間でウィンドウを移動できるオープンソースのウィンドウマネージャー。<br/>Website: https://encaje.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/Encaje<br/>Commit: Add Encaje to Window Management (#6289)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b6f6b7d70c1dbfb6f1e7672bdef76c3aaa41640d]]></content:encoded>
+    </item>
     <item>
       <title>TokenGauge</title>
       <link>https://tokengauge.stevenacz.com/</link>
@@ -728,21 +743,6 @@ Open Source: https://github.com/NexusSync-Systems/dormant
 Commit: Add Dormant to Cleanup and Uninstall (#6161)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7e70770d27f271fae9714b6cb2776d81bf6919d</description>
       <content:encoded><![CDATA[Category: ユーティリティ / クリーンアップとアンインストール<br/>App: Dormant<br/>Description: すべてプッシュ済みの場合にだけローカルのコピーを削除し、シークレットと未追跡ファイルを保管庫に残して、ワンクリックで元の場所に復元できる、使っていない Git プロジェクトを休眠させるオープンソースのメニューバーアプリ。<br/>Website: https://nexusstack.eu/en/dormant<br/>Open Source: https://github.com/NexusSync-Systems/dormant<br/>Commit: Add Dormant to Cleanup and Uninstall (#6161)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b7e70770d27f271fae9714b6cb2776d81bf6919d]]></content:encoded>
-    </item>
-    <item>
-      <title>PodLocal</title>
-      <link>https://podlocal.madvincent.app/ja/</link>
-      <guid isPermaLink="false">5158d4f8116ce1ef81c63348e41a30ba13733acb:PodLocal</guid>
-      <pubDate>Thu, 24 Dec 2026 14:26:22 GMT</pubDate>
-      <category>AIツール</category>
-      <description>Category: AIツール
-App: PodLocal
-Description: Apple公証済みのオープンソースSwiftUIポッドキャストクライアント＆ローカルAIノートスタジオ。Apple Siliconで75倍速のMLX/CoreML話者分離文字起こし、バイリンガル要約、ライブラリ横断Q&amp;A、Obsidian/Notion/Ankiなど11形式の出力に対応。
-Website: https://podlocal.madvincent.app/ja/
-Open Source: https://github.com/JinghaoZhao/podlocal
-Commit: Add PodLocal to AI Tools (#5574)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5158d4f8116ce1ef81c63348e41a30ba13733acb</description>
-      <content:encoded><![CDATA[Category: AIツール<br/>App: PodLocal<br/>Description: Apple公証済みのオープンソースSwiftUIポッドキャストクライアント＆ローカルAIノートスタジオ。Apple Siliconで75倍速のMLX/CoreML話者分離文字起こし、バイリンガル要約、ライブラリ横断Q&amp;A、Obsidian/Notion/Ankiなど11形式の出力に対応。<br/>Website: https://podlocal.madvincent.app/ja/<br/>Open Source: https://github.com/JinghaoZhao/podlocal<br/>Commit: Add PodLocal to AI Tools (#5574)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5158d4f8116ce1ef81c63348e41a30ba13733acb]]></content:encoded>
     </item>
   </channel>
 </rss>
