@@ -1192,6 +1192,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Matrix](https://matrix.org/) - An open network for secure, decentralised communication! ![][FREE] ![][OSS]
 * [Mattermost](https://mattermost.com/download/) - Open-source team collaboration platform. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
 * [Meet Float](https://github.com/chdominguez/meet-float) - Open-source always-on-top floating window with call controls for Google Meet in Safari. [![][OSS]](https://github.com/chdominguez/meet-float) ![][FREE]
+* [Meetzy](https://www.meetzy.ai/apps) - Sales CRM that keeps a team's email and WhatsApp conversations next to each contact and deal.
 * [Misskey](https://misskey-hub.net/) - 🌎 A completely free and open interplanetary microblogging platform 🚀 [![][OSS]](https://github.com/misskey-dev/misskey)
 * [Muzzle](https://muzzleapp.com/) - A simple mac app to silence embarrassing notifications while screensharing.
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk client for chat and calls, with accounts on several servers. [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]
