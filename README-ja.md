@@ -1372,6 +1372,7 @@ Awesome Mac
 * [Earpiece](https://github.com/AllanLotta/earpiece) - 通話をデバイス上で文字起こしし、自分に向けられた質問を検出して、通話中にノッチへ回答案を表示するメニューバーの通話コパイロット。Claude のサブスクリプションを使用。 [![][OSS]](https://github.com/AllanLotta/earpiece) ![][FREE]
 * [EQ](https://dylenq.github.io/macos-parametric-eq/) - AutoEq プロファイルを読み込める、オーディオドライバ不要の無料オープンソースのシステム全体向けパラメトリックイコライザー。 [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
 * [GarageBand](https://www.apple.com/mac/garageband/) - 録音や音楽制作のためのデジタルオーディオワークステーション。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/garageband/id682658836?l=zh&ls=1&platform=mac)
+* [IdunWave](https://idunblue.com/en/idun-apps/idunwave/) - インタビューやポッドキャスト向けのマルチトラック音声エディター。音声をデバイス上で文字起こしし、単語を検索してその位置へ移動できる。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6823556331?platform=mac)
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - EQ、AutoEQ、コンボルバー、クロスフィード、ViPER-DDC など JamesDSP のエフェクトをシステム全体の音声に適用するメニューバーアプリ。 [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
 * [Local Transcriber](https://transcriber.teconomix.net) - 通話や会議を録音して Whisper でデバイス上で文字起こしし、話者認識、通話検出、任意のアプリへの音声入力に対応したメニューバーアプリ。 [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
 * [Logic Pro X](https://www.apple.com/logic-pro/) - 音楽制作とオーディオ制作向けのプロ向けデジタルオーディオワークステーション。 [![][APP]](https://apps.apple.com/cn/app/logic-pro-x/id634148309?l=zh&platform=mac)
