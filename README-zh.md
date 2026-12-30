@@ -1746,6 +1746,7 @@ Awesome Mac
 * [scrcpy](https://github.com/Genymobile/scrcpy) - 可镜像通过 USB 或 TCP/IP 连接的 Android 设备（视频和音频），并允许使用电脑的键盘和鼠标控制设备。无需 root 权限，适用于 Linux、Windows 和 macOS 系统。[![][OSS]](https://github.com/Genymobile/scrcpy) ![][FREE]
 * [Sideloadly](https://sideloadly.io/) - 将你喜欢的游戏和应用程序侧载到 iOS 设备、Apple Silicon Mac 或 Apple TV 的全新最佳方式！ ![][FREE]
 * [Snap](http://indragie.com/snap) - 一款可以给 Dock 上的程序添加快捷键的小工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/id418073146?platform=mac)
+* [SpaceEye](https://spaceeye.app) - 将气象卫星拍摄的最新地球图像设为桌面壁纸，每 15 到 20 分钟更新一次。 [![][OSS]](https://github.com/KYDronePilot/SpaceEye) ![][FREE] [![][APP]](https://apps.apple.com/app/id1539851747?platform=mac)
 * [Streaker](https://github.com/jamieweavis/streaker) - GitHub贡献和统计跟踪菜单栏应用程序。 [![][OSS] ![][FREE]](https://github.com/jamieweavis/streaker)
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - 带可定制工具栏和 AI 扩展的文本效率工具。 [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
 * [SATF](https://github.com/tran-minh-khoi/SATF) - 拖动文件时轻轻一晃，即可在光标下弹出的环形菜单中转换格式、合并为 PDF、压缩或解压。 [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]
