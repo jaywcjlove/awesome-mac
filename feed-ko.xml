@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:36:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:38:30 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MacGauge</title>
+      <link>https://macgauge.stevenacz.com/</link>
+      <guid isPermaLink="false">bf9fd706beb1edd0f1820cc36890397e2cd39a3a:MacGauge</guid>
+      <pubDate>Wed, 30 Dec 2026 18:38:30 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: MacGauge
+Description: 수동 및 온도 곡선 모드, 선택형 CPU, 메모리, 네트워크 메뉴 막대 모듈과 CLI를 갖춘 Apple Silicon Mac용 오픈 소스 팬 제어 및 온도 모니터.
+Website: https://macgauge.stevenacz.com/
+Open Source: https://github.com/StevenACZ/MacGauge
+Commit: Add MacGauge to System Related Tools (#6287)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf9fd706beb1edd0f1820cc36890397e2cd39a3a</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: MacGauge<br/>Description: 수동 및 온도 곡선 모드, 선택형 CPU, 메모리, 네트워크 메뉴 막대 모듈과 CLI를 갖춘 Apple Silicon Mac용 오픈 소스 팬 제어 및 온도 모니터.<br/>Website: https://macgauge.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/MacGauge<br/>Commit: Add MacGauge to System Related Tools (#6287)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf9fd706beb1edd0f1820cc36890397e2cd39a3a]]></content:encoded>
+    </item>
     <item>
       <title>SapoWhisper</title>
       <link>https://sapo.stevenacz.com/</link>
@@ -727,21 +742,6 @@ Open Source: https://github.com/duoduocats/codex-buddy
 Commit: Add CodexBuddy to AI Tools (#6155)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087</description>
       <content:encoded><![CDATA[Category: AI 도구<br/>App: CodexBuddy<br/>Description: Codex의 남은 사용 한도를 표시하고 다음 초기화까지 버틸 수 있는지 예측하는 네이티브 메뉴 막대 앱.<br/>Open Source: https://github.com/duoduocats/codex-buddy<br/>Commit: Add CodexBuddy to AI Tools (#6155)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1235b9296985a7c3e3d2bec9f67f32ea3d324087]]></content:encoded>
-    </item>
-    <item>
-      <title>OxideTerm</title>
-      <link>https://oxideterm.app</link>
-      <guid isPermaLink="false">5467b317bbb39c6b0f83f07b973417878783d094:OxideTerm</guid>
-      <pubDate>Thu, 24 Dec 2026 12:14:12 GMT</pubDate>
-      <category>개발 도구 / 터미널 앱</category>
-      <description>Category: 개발 도구 / 터미널 앱
-App: OxideTerm
-Description: 더 적은 메모리로 더 많은 세션을 관리할 수 있는 Rust + GPUI 기반 올인원 고성능 네이티브 SSH 클라이언트 겸 터미널.
-Website: https://oxideterm.app
-Open Source: https://github.com/AnalyseDeCircuit/oxideterm
-Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094</description>
-      <content:encoded><![CDATA[Category: 개발 도구 / 터미널 앱<br/>App: OxideTerm<br/>Description: 더 적은 메모리로 더 많은 세션을 관리할 수 있는 Rust + GPUI 기반 올인원 고성능 네이티브 SSH 클라이언트 겸 터미널.<br/>Website: https://oxideterm.app<br/>Open Source: https://github.com/AnalyseDeCircuit/oxideterm<br/>Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094]]></content:encoded>
     </item>
   </channel>
 </rss>
