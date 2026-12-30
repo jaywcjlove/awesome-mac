@@ -2474,6 +2474,7 @@ If you come across websites offering pirated software or cracks, please post [HE
 
 * [Applite](https://aerolite.dev/applite) - User-friendly GUI app for Homebrew Casks. Install, update, and uninstall apps with a single click. ![][FREE] [![][OSS]](https://github.com/milanvarady/Applite)
 * [Brasseur](https://brasseur.0xdba.dev/) - Open-source menu bar app that keeps Homebrew apps and packages up to date automatically, and leaves the ones in use until you're done with them. ![][FREE] [![][OSS]](https://github.com/dorianbayart/brasseur) ![][NAT]
+* [BulkBrew](https://bulkbrew-amber.vercel.app) - Visual bulk app installer and uninstaller for macOS powered by 11,000+ Homebrew packages, with Brewfile export, Bash scripts, `--zap` cleanup, `.dotfiles` snapshots, and shareable setup URLs. ![][FREE] [![][OSS]](https://github.com/dvigo/bulkbrew)
 * [Cork](https://corkmac.app) - An intuitive and complete Homebrew GUI written in SwiftUI that supports all Homebrew features. [![][OSS]](https://github.com/buresdv/cork)
 * [Homebrew](https://brew.sh/) - The missing package manager for macOS. ![][FREE] [![][OSS]](https://github.com/Homebrew/brew/)
 * [MacPorts](https://www.macports.org/) - Package manager for installing and maintaining open-source software. ![][FREE] [![][OSS]](https://github.com/macports/)
