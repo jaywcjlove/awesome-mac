@@ -343,6 +343,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ### Journaling
 
 * [Day One](https://dayoneapp.com/) - Excellent journaling app using text, photos, video, audio, location data, and more. [![][APP]](https://apps.apple.com/us/app/day-one/id1055511498?platform=mac)
+* [Hexis](https://hexis.you/) - Guided journal with four questions in the morning and five in the evening. [![][APP]](https://apps.apple.com/app/id6776019075?platform=mac)
 * [Journey](https://journey.cloud/) - Journaling app with many features and with apps for every platform available. [![][APP]](https://apps.apple.com/us/app/journey-diary-journal/id1300202543?platform=mac)
 * [Life Note](https://mylifenote.ai) - Journal with the greatest minds in human history. ![][FREE]
 * [linked](https://github.com/lostdesign/linked) - Link your thoughts to days, distraction free. ![][OSS]

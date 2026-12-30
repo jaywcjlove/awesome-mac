@@ -1195,6 +1195,7 @@ Awesome Mac
 * [Agenda](https://agenda.com/) - 以日期为重点的笔记记录应用程序，用于规划和记录您的项目。 [![][APP]](https://apps.apple.com/cn/app/agenda-notes-meets-calendar/?platform=mac)
 * [Bear Writer](http://www.bear-writer.com/) - 漂亮，灵活的写作应用程序，用于制作笔记和散文。 [![][APP]](https://apps.apple.com/cn/app/bear-beautiful-writing-app/id1091189122?platform=mac)
 * [Boostnote](https://boostnote.io/) - 为程序员量身定做的笔记应用。 [![][OSS]](https://github.com/BoostIO/Boostnote)
+* [Hexis](https://hexis.you/) - 引导式日记应用，早上问四个问题，晚上问五个。 [![][APP]](https://apps.apple.com/app/id6776019075?platform=mac)
 
 ### Office
 
