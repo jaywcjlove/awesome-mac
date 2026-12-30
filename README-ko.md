@@ -1051,6 +1051,7 @@ Awesome Mac
 
 * [Airmail](https://airmailapp.com/) - Mac용 빠른 메일 클라이언트.
 * [Canary Mail](https://canarymail.io/) - PGP 및 AI를 지원하는 안전한 이메일 앱. ![][FREE]
+* [Clementine](https://clementine.email/) - Gmail과 Google Workspace 계정의 메일을 하나의 받은편지함에서 관리하는 네이티브 메일 앱.
 * [Foxmail](http://www.foxmail.com/) - 빠른 이메일 클라이언트. ![][FREE]
 * [Hyperbox](https://hyperbox.email) - 오프라인 검색을 지원하고 HTML 메일을 웹 뷰 없이 그리는, Rust와 Qt로 작성된 오픈 소스 이메일 및 캘린더 클라이언트. [![][OSS]](https://github.com/daedlock/hyperbox) ![][FREE]
 * [Mailspring](https://getmailspring.com/) - 아름답고 빠른 오픈 소스 메일 클라이언트. [![][OSS]](https://github.com/Foundry376/Mailspring) ![][FREE]

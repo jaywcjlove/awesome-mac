@@ -1212,6 +1212,7 @@ Awesome Mac
 
 * [Airmail](http://airmailapp.com) - 高速メールクライアント。Mac OSとiOSの両方に対応。
 * [CanaryMail](https://canarymail.io/) - PGPサポートとAIアシスタンスが内蔵されたMacおよびiPhone用のセキュアなメールアプリ。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/canary-mail-email-meet-ai/id1236045954?platform=mac)
+* [Clementine](https://clementine.email/) - Gmail と Google Workspace のメールを一つの受信トレイで管理できるネイティブメールアプリ。
 * [ElectronMail](https://github.com/vladimiry/ElectronMail) - Electronベースの非公式ProtonMailデスクトップクライアント。 [![][OSS]](https://github.com/vladimiry/ElectronMail) ![][FREE]
 * [Foxmail](http://www.foxmail.com/mac/en) - 高速メールクライアント。 ![][FREE]
 * [Hyperbox](https://hyperbox.email) - オフライン検索を備え、HTML メールを Web ビューなしで描画する、Rust と Qt で書かれたオープンソースのメール・カレンダークライアント。 [![][OSS]](https://github.com/daedlock/hyperbox) ![][FREE]
