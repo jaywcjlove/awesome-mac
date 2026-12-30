@@ -1062,6 +1062,7 @@ Awesome Mac
 * [Cyberduck](https://cyberduck.io/) - FTP, SFTP, WebDAV, S3 등을 지원하는 브라우저. [![][OSS]](https://github.com/iterate-ch/cyberduck) ![][FREE]
 * [Dropshare](https://dropshare.app) - 스크린샷, 화면 녹화, 기타 파일을 공유하는 도구.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 로컬 Wi-Fi로 컴퓨터와 휴대폰 사이에서 파일을 P2P 전송하는 도구. ![][FREE]
+* [FolderSync](https://streaming-cdn.ewin888.com/products/foldersync) - Mac, PC, 휴대폰 사이에서 폴더를 P2P로 동기화하고 휴대폰 사진을 백업하는 앱. 계정과 클라우드 저장소가 필요 없습니다. [![][OSS]](https://github.com/maxwelllin-kingkey/foldersync) ![][FREE]
 * [LocalSend](https://localsend.org/) - AirDrop의 오픈 소스 크로스 플랫폼 대안. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - 호환되는 Android 기기와 양방향 Google Quick Share 전송을 지원하는 독립 macOS 메뉴 막대 앱으로, USB MTP, Finder 공유, QR 도구와 실험적인 Windows 연동도 제공합니다. ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - macOS용 비공식 Google Quick Share 앱. [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
