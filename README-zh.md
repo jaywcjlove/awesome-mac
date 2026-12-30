@@ -1150,6 +1150,7 @@ Awesome Mac
 * [Spotify](https://www.spotify.com) - 全球流行的音乐流媒体服务，提供海量音乐和个性化推荐。
 * [Spotube](https://spotube.org) - 跨平台开源音乐流媒体应用，由插件驱动，支持同步歌词和歌曲下载。 [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
 * [YesPlayMusic](https://github.com/qier222/YesPlayMusic) - 高颜值的第三方网易云音乐客户端[![][OSS]](https://github.com/qier222/YesPlayMusic) ![][FREE]
+* [Yfli DVD Burner](https://www.yflisoft.com/yfli-dvd-burner/) - DVD 制作工具，可设计菜单，并将视频刻录到光盘、ISO 镜像或 DVD 文件夹。 ![][NAT]
 * [波点音乐](https://bodian.kuwo.cn/) ![][FREE]
 * [酷狗音乐](http://download.kugou.com/mac.html) ![][FREE]
 * [酷我音乐](http://kuwo.cn/down/index) ![][FREE]
