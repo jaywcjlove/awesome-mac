@@ -2034,7 +2034,7 @@ Awesome Mac
 * [Focused Work: Focus Timer](https://focusedwork.app) - シンプルで柔軟なフォーカスタイマー。 [![][APP]](https://apps.apple.com/us/app/focused-work-focus-timer/id1523968394?uo=4&platform=mac)
 * [Lunatask](https://lunatask.app) - 暗号化されたオールインワンのToDoリスト、習慣・気分トラッカー、ジャーナリング＆メモアプリ。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/lunatask-a-better-to-do-list/id1583719331?platform=mac)
 * [Lotti](https://matthiasn.github.io/lotti/) - タスク、時間記録、ジャーナル、習慣を記録できる、エンドツーエンド暗号化同期とオプションのAIエージェントを備えたプライベートなログブック。 [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
-* [Mihaly](https://mihaly.app/) - macOS向けの無料デイプランナー。 ![][FREE]
+* [Mihaly](https://mihaly.app/) - Apple カレンダーや Google カレンダーの会議に合わせてタスクを計画し、後で完了した内容を振り返れます。 ![][FREE]
 * [Microsoft To-Do](https://todo.microsoft.com/) - Wunderlistの後継となるMicrosoft製アプリ。 ![][FREE] [![][APP]](https://apps.apple.com/de/app/microsoft-to-do/id1274495053?platform=mac)
 * [Nozbe](https://nozbe.com) - 個人とチーム向けの GTD タスクマネージャー。 [![][APP]](https://apps.apple.com/pl/app/nozbe-tasks-projects-team/id508957583?platform=mac)
 * [OmniFocus](https://www.omnigroup.com/omnifocus/) - OmniGroups製の優れたGTDアプリ。
