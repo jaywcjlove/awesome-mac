@@ -1585,6 +1585,7 @@ Awesome Mac
 
 * [1.1.1.1](https://1.1.1.1/) - 让你的互联网更安全的免费应用。![][FREE]
 * [Algo](https://github.com/trailofbits/algo) - 在云中设置个人 IPSEC VPN。[![][OSS]](https://github.com/trailofbits/algo)
+* [Appidge](https://appidge.com) - 分应用代理工具，让每个应用单独走你自己的 SOCKS5 或 HTTP 代理、直连或禁止联网。 ![][NAT]
 * [ClashBar](https://clashbar.sitoi.workers.dev) - 由 mihomo 驱动的菜单栏代理客户端。 [![][OSS]](https://github.com/Sitoi/ClashBar) ![][FREE] ![][NAT]
 * [Clash Nyanpasu](https://github.com/LibNyanpasu/clash-nyanpasu) - 基于 Tauri 的 Clash GUI 自由软件。[![][OSS]](https://github.com/LibNyanpasu/clash-nyanpasu)![][FREE]
 * [Clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - Clash Verge 的延续，基于 Tauri 的 Clash Meta GUI。[![][OSS]](https://github.com/clash-verge-rev/clash-verge-rev)![][FREE]

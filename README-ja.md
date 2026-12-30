@@ -1627,6 +1627,7 @@ Awesome Mac
 ## プロキシ・VPNツール
 
 * [Algo](https://github.com/trailofbits/algo) - クラウド上の個人用IPSEC VPN。 [![][OSS]](https://github.com/trailofbits/algo)
+* [Appidge](https://appidge.com) - アプリごとに、手持ちの SOCKS5 / HTTP プロキシ経由、直接接続、ブロックを選べるプロキシルーティングツール。 ![][NAT]
 * [ClashBar](https://clashbar.vercel.app/) - mihomo搭載のメニューバープロキシクライアント。 [![][OSS]](https://github.com/Sitoi/ClashBar) ![][FREE] ![][NAT]
 * [ClashX Guide](https://clashx.tech) - ClashX向けのガイドとトラブルシューティングツール。 ![][FREE]
 * [Cloudflare WARP](https://1.1.1.1/) - Cloudflare経由で通信をルーティングするセキュアなネットワークサービス。 ![][FREE]
