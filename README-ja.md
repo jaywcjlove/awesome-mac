@@ -1245,6 +1245,7 @@ Awesome Mac
 * [DiskWarrior](http://www.alsoft.com/DiskWarrior/) - Mac用の世界で最も高度な修復・復旧ツール。
 * [MicaRec](https://micalius.com/micarec/) - SDカードや外付けドライブの隠しファイルを検索し、削除された録音などのファイルを復元できるツールで、スキャンとプレビューは無料、復元は有料。
 * [R-Studio for Mac](http://www.r-studio.com/data_recovery_macintosh/) - 破損・削除・フォーマットされたディスクのデータ復旧ツール。
+* [Refindo](https://refindo.app/mac-data-recovery) - SDカードや外付けドライブから削除したファイルをローカルで復元でき、デバイスごとに最大500 MBまで無料で復元できます。
 * [SuperDuper!](https://shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - 手間のかからない完全ブート可能なディスクバックアップ。
 * [Disk Drill](https://www.cleverfiles.com/) - 無料のデータ復旧ツール。PRO版もあり。
 

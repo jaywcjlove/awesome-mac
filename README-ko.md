@@ -1075,6 +1075,7 @@ Awesome Mac
 * [Disk Drill](https://www.cleverfiles.com/) - 무료 데이터 복구 도구. ![][FREE]
 * [MicaRec](https://micalius.com/micarec/) - SD 카드와 외장 드라이브에서 숨김 파일을 찾고 삭제된 녹음 등 파일을 복구하는 도구로, 스캔과 미리 보기는 무료이며 복구는 유료입니다.
 * [R-Studio for Mac](http://www.r-studio.com/data_recovery_macintosh/) - 손상되었거나 삭제되었거나 포맷된 디스크 데이터를 복구하는 도구.
+* [Refindo](https://refindo.app/mac-data-recovery) - SD 카드와 외장 드라이브에서 삭제된 파일을 로컬에서 복구하며 기기당 최대 500MB까지 무료로 복구할 수 있습니다.
 * [SuperDuper!](https://shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - 부팅 가능한 디스크 백업 도구.
 
 ## 오디오 및 비디오 도구
