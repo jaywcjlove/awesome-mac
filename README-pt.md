@@ -1405,6 +1405,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DeepL](https://www.deepl.com/en/app/) - Traduções de melhor qualidade ![][FREE]
 * [Easy Write](https://www.onekapisch.com/products/easy-write/) - Traduza ou reescreva o texto selecionado no lugar com o Apple Intelligence no dispositivo, em tom formal ou informal. [![][OSS]](https://github.com/onekapisch/easy-write) ![][FREE]
 * [Easydict](https://github.com/tisfeng/Easydict) - Um dicionário e tradutor conciso para consultar palavras e traduzir textos. [![][OSS]](https://github.com/tisfeng/Easydict)
+* [Gramfix](https://gramfix.app/) - Corrige a gramática e a ortografia do texto selecionado com um atalho de teclado, usando o serviço integrado ou, se você preferir, sua própria chave de API da OpenAI. ![][FREE]
 * [Grammarly](https://app.grammarly.com/) - Aprimore seu inglês
 * [iTranslate](https://www.itranslate.com/) - Aplicativo de tradução de textos e páginas web em vários idiomas. ![][FREE]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Tradução em tempo real na tela de qualquer áudio do sistema (YouTube, podcasts, reuniões) usando OpenAI ou Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
