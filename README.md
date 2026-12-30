@@ -942,6 +942,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Capso](https://github.com/lzhgus/Capso) - Open-source screenshot and screen recording tool with annotations, OCR, and webcam overlays. [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
 * [Gifox](https://gifox.app) - Gif Recording and Sharing.
 * [Grip](https://bestboy.dev/grip) - Open-source screen recorder and editor that zooms where you click, smooths the cursor, and captions your voice on device. [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
+* [Kadraj](https://kadraj.space/en/mac) - Open-source screen and game recorder with a built-in editor that zooms where you click and cuts the video when you delete a sentence from the transcript. [![][OSS]](https://github.com/tugrawork-creator/kadraj) ![][FREE] ![][NAT]
 * [Kap](https://getkap.co/) - Open-source screen-recorder built with web technology. [![][OSS]](https://github.com/wulkano/kap) ![][FREE]
 * [KeyCastr](https://github.com/keycastr/keycastr) - KeyCastr, an open-source keystroke visualizer. [![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
 * [Kyapchar](https://github.com/vishaltelangre/Kyapchar) - Simple screen and microphone audio recorder for Mac. [![][OSS]](https://github.com/vishaltelangre/Kyapchar) ![][FREE]
