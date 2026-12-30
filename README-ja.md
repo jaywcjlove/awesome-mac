@@ -1390,6 +1390,7 @@ Awesome Mac
 * [Utter](https://github.com/h3x-levi/Utter) - whisper.cpp と Metal を活用した完全ローカルな音声入力・会議書き起こしツール。 [![][OSS]](https://github.com/h3x-levi/Utter) ![][FREE]
 * [Vauta](https://vauta.vercel.app/) - あらゆる通話をデバイス上で文字起こしして話者を区別し、Apple Intelligence または自前のローカルモデルサーバーで出典付きの議事録を作るオープンソースの会議メモアプリ。 [![][OSS]](https://github.com/MaquinaTech/Vauta) ![][FREE]
 * [VoiceStudio](https://saadmsft.github.io/VoiceStudio/) - Swift と CoreAudio で構築されたリアルタイム放送品質ボイスプロセッサ。自然な低音の深み、6 バンド EQ、ディエッサー、コンプレッサーを備え、Discord、Zoom、Teams、OBS に対応。 [![][OSS]](https://github.com/saadmsft/VoiceStudio) ![][FREE]
+* [Yfli DVD Burner](https://www.yflisoft.com/yfli-dvd-burner/) - メニューをデザインし、動画をディスクや ISO イメージ、DVD フォルダに書き込める DVD オーサリングツール。 ![][NAT]
 * [yovoice](https://yovoice.leemysw.com) - 音声合成、ボイスクローン、感情コントロール、楽曲生成、MIDI 編曲をすべてローカルで行える音声制作ツール。 [![][OSS]](https://github.com/leemysw/yovoice) ![][FREE]
 
 ## ダウンロード管理ツール

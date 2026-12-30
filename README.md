@@ -1365,6 +1365,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Recordia](https://sindresorhus.com/recordia) - Record audio directly from the menu bar or with a global keyboard shortcut. [![][APP]](https://apps.apple.com/app/id1529006487?platform=mac)
 * [Omniplayer](https://okaapps.com/product/1470926410#) - Best media player on Mac, support almost all format. [![][APP]](https://apps.apple.com/app/id1470926410?platform=mac)
 * [Kaset](https://github.com/sozercan/kaset) - Open-source YouTube Music client with library, lyrics, podcasts, and playback controls. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
+* [Yfli DVD Burner](https://www.yflisoft.com/yfli-dvd-burner/) - DVD authoring tool for designing menus and burning videos to discs, ISO images, or DVD folders. ![][NAT]
 * [YouTube Music](https://github.com/th-ch/youtube-music) - Desktop player for YouTube Music with plugin support. [![][OSS]](https://github.com/th-ch/youtube-music/) ![][FREE]
 * [YouTube Music Desktop](https://ytmdesktop.app/) -  Free cross platform Desktop Player for YouTube Music. [![][OSS]](https://github.com/ytmdesktop/ytmdesktop) ![][FREE]
 * [YPlayer](https://www.engineerdraft.com/en/yplayer/) - A multifunctional app for live captions, audio/video transcription, and subtitle translation.
