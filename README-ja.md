@@ -847,6 +847,7 @@ Awesome Mac
 * [Pika](https://superhighfives.com/pika) - オープンソースのカラーピッカーアプリ。 [![][OSS]](https://github.com/superhighfives/pika) [![][APP]](https://apps.apple.com/app/pika/id6739170421?platform=mac)
 * [RawTherapee](https://rawtherapee.com/) - 強力なクロスプラットフォームのRAW写真処理プログラム! ![][FREE] [![][OSS]](https://github.com/Beep6581/RawTherapee)
 * [Redlamp](https://redlamp.app) - Lightroom Classicの現像ワークフローをそのまま使える、ネイティブでオープンソースのRAW現像ソフト。 [![][OSS]](https://github.com/pdcgomes/redlamp) ![][FREE]
+* [RevelRaw](https://revelraw.com/) - 写真の選別、50種類以上のルックの端末上での自動並べ替え、マスクを使った部分補正ができるMac用RAW現像アプリ。 [![][APP]](https://apps.apple.com/app/revelraw/id6773942240?platform=mac)
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - 画面の任意の部分を別ウィンドウでピクセル単位で正確に拡大表示するオープンソースのライブ拡大鏡。 [![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [ScreenToLayers](https://github.com/duyquoc/ScreenToLayers) - 画面をレイヤー付きPSDファイルに簡単にエクスポート。 [![][OSS]](https://github.com/duyquoc/ScreenToLayers) ![][FREE] [![][APP]](https://apps.apple.com/app/screentolayers/id1077317077?platform=mac)
 * [Sketch](http://www.sketchapp.com/) - Mac用のプロフェッショナルなデジタルデザインツール。

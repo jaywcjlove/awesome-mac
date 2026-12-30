@@ -579,6 +579,7 @@ Awesome Mac
 * [Principle](http://principleformac.com/) - 使用它很容易设计动画和交互式用户界面。
 * [Pika](https://superhighfives.com/pika) - 一个开源的取色器应用。[![][OSS]](https://github.com/superhighfives/pika) [![][APP]](https://apps.apple.com/app/pika/id6739170421?platform=mac)
 * [Redlamp](https://redlamp.app) - 原生开源的 RAW 照片编辑器，保留 Lightroom Classic 的修片工作流程。[![][OSS]](https://github.com/pdcgomes/redlamp) ![][FREE]
+* [RevelRaw](https://revelraw.com/) - 原生 Mac RAW 照片编辑器，支持筛选照片、在本机为每张照片推荐 50 多种风格中的合适选项，以及使用蒙版进行局部调整。 [![][APP]](https://apps.apple.com/app/revelraw/id6773942240?platform=mac)
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - 开源实时放大镜，在独立窗口中按像素精确地放大显示屏幕的任意区域。[![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [ScreenToLayers](https://github.com/duyquoc/ScreenToLayers) - 轻松导出桌面分层文件 PSD 文件。[![][OSS]](https://github.com/duyquoc/ScreenToLayers) ![][FREE] [![][APP]](https://apps.apple.com/cn/app/screentolayers/id1077317077?platform=mac)
 * [Sculptris](http://pixologic.com/sculptris/#) - 所见所得的 3D 建模。![][FREE]

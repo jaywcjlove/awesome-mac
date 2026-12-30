@@ -730,6 +730,7 @@ Awesome Mac
 * [Pixelmator Pro](http://www.pixelmator.com/pro/) - Mac을 위한 모든 기능을 갖춘 이미지 편집기.
 * [Pika](https://superhighfives.com/pika) - 오픈 소스 색상 선택 앱. [![][OSS]](https://github.com/superhighfives/pika)
 * [Redlamp](https://redlamp.app) - Lightroom Classic의 현상 워크플로를 그대로 유지하는 네이티브 오픈 소스 RAW 사진 편집기. [![][OSS]](https://github.com/pdcgomes/redlamp) ![][FREE]
+* [RevelRaw](https://revelraw.com/) - 사진 선별, 50가지 이상의 룩을 기기에서 사진별로 추천하는 기능, 마스크를 활용한 부분 보정을 지원하는 Mac용 RAW 편집기. [![][APP]](https://apps.apple.com/app/revelraw/id6773942240?platform=mac)
 * [Screen Loupe](https://ayenora.github.io/screen-loupe/) - 화면의 원하는 영역을 별도 창에서 픽셀 단위로 정확하게 실시간 확대해 보여주는 오픈 소스 돋보기. [![][OSS]](https://github.com/ayenora/screen-loupe) ![][FREE]
 * [Sketch](http://www.sketchapp.com/) - 전문적인 네이티브 디지털 디자인 도구.
 * [SketchBook](https://www.sketchbook.com/) - 드로잉 및 페인팅 소프트웨어. ![][FREE]
