@@ -886,6 +886,7 @@ Awesome Mac
 * [PodLocal](https://podlocal.madvincent.app/zh/) - 开源且经苹果公证的原生 SwiftUI 播客客户端与本地 AI 知识工作室，支持 Apple Silicon 75 倍实时 MLX/CoreML 说话人分离转写、双语精读、跨集问答，以及 Obsidian、Notion、Readwise、Anki 等 11 种格式导出。 [![][OSS]](https://github.com/JinghaoZhao/podlocal) ![][FREE] ![][NAT]
 * [Prevail](https://prevail.sh) - 本地优先的 AI「人生操作系统」：按生活领域运行任意模型，数据保存在本机的纯 Markdown 库中。已签名并公证。 [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - 原生应用，以停靠在屏幕边缘的圆环显示 Claude Code、Codex、Cursor、Copilot 等 70 多个 AI 编程服务的剩余额度。 [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
+* [Pushary](https://pushary.com/mac-notch-app?utm_source=awesome-mac) - 刘海应用，显示哪个编程智能体（Claude Code、Codex）正在等你，可在刘海或手机上批准请求、回答问题。 ![][NAT]
 * [Quail](https://quail-ai.app) - 在 Apple 芯片上运行 GGUF 与 MLX 模型的本地模型服务器，提供 OpenAI 和 Anthropic 兼容 API，可连接 Claude Code、Codex 等工具。 [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
 * [Quarters](https://quarters.amithgc.com) - 开源的终端编程代理工作区，可在多个项目中同时运行 Claude Code、Codex、Gemini CLI、Aider 等代理，支持一键切换项目、启动开发服务器，并可从手机远程接入。 [![][OSS]](https://github.com/amithgc/quarters) ![][FREE]
 * [QuotaView](https://quotaview.app/zh-hans/) - 在 Mac 灵动岛查看 17 个 AI 编程 Agent 的任务、处理 Claude Code 审批和跟踪 Codex 重置卡，提供独立的开源版和正式版。 [![][OSS]](https://github.com/Duoasa/QuotaView)

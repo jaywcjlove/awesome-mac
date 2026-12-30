@@ -966,6 +966,7 @@ Awesome Mac
 * [PodLocal](https://podlocal.madvincent.app/ko/) - Apple 공증을 받은 오픈소스 네이티브 SwiftUI 팟캐스트 클라이언트 및 로컬 AI 지식 스튜디오. Apple Silicon 75배속 MLX/CoreML 화자 분리 전사, 이중언어 노트, 라이브러리 RAG 질문, Obsidian/Notion/Anki 등 11종 내보내기 지원. [![][OSS]](https://github.com/JinghaoZhao/podlocal) ![][FREE] ![][NAT]
 * [Prevail](https://prevail.sh) - 로컬 우선 AI 라이프 OS. 생활 영역별로 원하는 모델을 실행하며 데이터는 Mac의 일반 Markdown 볼트에 저장. 서명 및 공증 완료. [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 * [Pulse](https://github.com/qunqin24/Pulse) - Claude Code, Codex, Cursor, Copilot 등 70개 이상의 AI 코딩 서비스의 남은 사용량을 화면 가장자리에 고정된 링으로 표시하는 네이티브 앱. [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
+* [Pushary](https://pushary.com/mac-notch-app?utm_source=awesome-mac) - 어떤 코딩 에이전트(Claude Code, Codex)가 응답을 기다리는지 노치에 보여 주고, 노치나 휴대폰에서 요청을 승인하거나 질문에 답할 수 있는 앱. ![][NAT]
 * [Quail](https://quail-ai.app) - Apple 실리콘에서 GGUF 및 MLX 모델을 실행하는 로컬 모델 서버. OpenAI 및 Anthropic 호환 API로 Claude Code, Codex 등 도구와 연결. [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
 * [Quarters](https://quarters.amithgc.com) - Claude Code, Codex, Gemini CLI, Aider 등 터미널 코딩 에이전트를 여러 프로젝트에서 동시에 실행하는 오픈 소스 워크스페이스로, 클릭 한 번으로 프로젝트 전환과 개발 서버 실행을 지원하고 휴대폰에서 원격으로 접속할 수 있습니다. [![][OSS]](https://github.com/amithgc/quarters) ![][FREE]
 * [QuotaView](https://quotaview.app/ko/) - Mac의 다이내믹 아일랜드에서 AI 코딩 에이전트 17개의 작업, Claude Code 승인 요청, Codex 초기화 크레딧을 확인할 수 있으며 오픈 소스 버전과 정식 버전을 제공합니다. [![][OSS]](https://github.com/Duoasa/QuotaView)
