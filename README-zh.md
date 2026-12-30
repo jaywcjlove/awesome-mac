@@ -1984,6 +1984,7 @@ Awesome Mac
 
 ### 待办事项工具
 
+* [100xF](https://100xf.app) - 日程规划应用，在刘海区显示专注计时器，并将计划时间与实际用时并排对比。
 * [2Do](http://www.2doapp.com/) - 比较好的 TODO 应用程序。
 * [Day-O 2](http://www.shauninman.com/archive/2016/10/20/day_o_2_mac_menu_bar_clock) - 菜单日历更换内置日历。![][FREE]
 * [Fantastical](https://flexibits.com/fantastical) - 日历应用程序，你将管理好生活。

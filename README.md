@@ -2053,6 +2053,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### To-Do Lists
 
+* [100xF](https://100xf.app) - Day planner with a session timer in the notch and planned time next to actual time.
 * [2Do](https://www.2doapp.com/) - Nice todo app.
 * [Fantastical](https://flexibits.com/fantastical) - The calendar app you won't be able to live without.
 * [Focus](https://meaningful-things.com/focus) - Beautiful pomodoro-based time manager. [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)

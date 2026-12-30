@@ -1836,6 +1836,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Listas de Tarefas
 
+* [100xF](https://100xf.app) - Planejador diário com cronômetro de sessão no notch e o tempo planejado ao lado do tempo real.
 * [2Do](https://www.2doapp.com/) - Aplicativo de tarefas legal.
 * [Fantastical](https://flexibits.com/fantastical) - O aplicativo de calendário sem o qual você não vai conseguir viver.
 * [Focus](https://meaningful-things.com/focus) - Gerenciador de tempo bonito baseado na técnica Pomodoro. [![][APP]](https://apps.apple.com/us/app/focus-productivity-timer/id777233759?platform=mac)
