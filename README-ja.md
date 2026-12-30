@@ -1175,6 +1175,7 @@ Awesome Mac
 * [DingTalk](https://www.dingtalk.com/en) - チーム向けのコミュニケーションとコラボレーションのプラットフォーム。 ![][FREE]
 * [Discord](https://discordapp.com/) - 音声、テキスト、コミュニティ向けのチャットプラットフォーム。
 * [Element](https://element.io/) - 作成、共有、コミュニケーション。安全なチャットと通話。 [![][OSS] ![][FREE]](https://github.com/vector-im)
+* [Fenhao](https://fenhao.app/) - 独立したサンドボックス、カスタムアイコン、グローバルショートカット、外付けSSDへのチャット保存に対応した無料・オフラインのネイティブ macOS 向け WeChat 4.x マルチアカウント管理ツール。![][FREE] ![][NAT]
 * [Ferdium](https://ferdium.org/) - 複数のWebアプリを1つにまとめて使えるメッセージングワークスペース。 [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
 * [FinchGram](https://www.finchgram.com/) - スクリーンショットツール、WebDAVダウンロード、AIアシスタント向けのオプトインMCP接続を備えた、TDLibベースの非公式オープンソースTelegramクライアント。 [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
 * [Franz](http://meetfranz.com/) - 複数のチャットサービスを1つにまとめるメッセージングアプリ。 ![][FREE]
