@@ -2365,6 +2365,7 @@ Awesome Mac
 * [Buy software, once](https://buyoncesoftware.com/) - 收集买断制软件的网站。
 * [Slant](https://www.slant.co) - 用于比较软件并查看社区推荐的平台。
 * [Open Alternative](https://openalternative.co/) - 发现流行软件的开源替代品。一个精心策划的最佳开源替代品集合 ，替代日常的SaaS产品。使用为您精心挑选的可靠工具节省金钱。
+* [Smart Downloader](https://smart-downloader.com/) - 实时检索并核验 macOS 与 Windows 软件真实官网下载直链，自动过滤第三方捆绑镜像站与假下载广告（不托管任何安装包）。 [![][OSS]](https://github.com/guanjianlujing20/smart-downloader-extension) ![][FREE]
 
 
 ### 盗版软件下载网站黑名单

@@ -2225,6 +2225,7 @@ Se você encontrar sites que oferecem software pirateado ou cracks, por favor, p
 * App Shopper：[https://appshopper.com/](https://appshopper.com/)
 * [Buy software, once](https://buyoncesoftware.com/) - O lugar para encontrar todos os softwares que você pode comprar uma vez e possuir para sempre.
 * [Open Alternative](https://openalternative.co/) - Descubra alternativas de código aberto para software popular. Uma coleção selecionada das melhores alternativas de código aberto para produtos SaaS do dia a dia. Economize dinheiro com ferramentas confiáveis escolhidas a dedo para você.
+* [Smart Downloader](https://smart-downloader.com/) - Buscador em tempo real de links oficiais de download para macOS e Windows que filtra anúncios falsos e sites espelho com adware (sem hospedar instaladores). [![][OSS]](https://github.com/guanjianlujing20/smart-downloader-extension) ![][FREE]
 * MacUpdate：[https://www.macupdate.com/](https://www.macupdate.com/)
 * Outros sites como [MacStories](https://www.macstories.net/), [LifeHacker](https://lifehacker.com/), [ProductHunt](https://www.producthunt.com/topics/mac) são ótimos recursos.
 
