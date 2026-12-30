@@ -58,6 +58,7 @@
 
 <p style="display: inline_block">
   <sup><a href="https://wangchujiang.com/#/app" target="_blank">내 앱</a>을 사용하는 것도 <a href="https://wangchujiang.com/#/sponsor" target="_blank">후원</a>하는 한 가지 방법입니다:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
@@ -133,6 +134,7 @@
 
 * [mycli](https://github.com/dbcli/mycli) - 자동 완성 및 구문 강조 기능이 있는 MySQL용 CLI. [![][OSS]](https://github.com/dbcli/mycli) ![][FREE]
 * [pgcli](https://www.pgcli.com) - 자동 완성 및 구문 강조 기능이 있는 Postgres용 명령줄 인터페이스.
+* [RowSafe](https://rowsafe.sh) - 데이터베이스에 직접 연결하여 PostgreSQL 상태 점검, 쿼리 진단 및 튜닝을 수행하는 Apache-2.0 라이선스 CLI입니다. [![][OSS]](https://github.com/rowsafe/rowsafe) ![][FREE]
 
 ## 미디어
 
@@ -157,10 +159,12 @@
 * [say-it](https://pronounce.renlab.ai) - 개발자 용어의 올바른 발음을 소리 내어 읽어 주는 커뮤니티 발음 사전. 출처가 있는 1650개 이상의 항목(kubectl, nginx, GIF, JSON)을 수록하고 macOS say 명령을 활용. [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - 강력한 앱 브라우징 및 파일 보기 기능을 갖춘 iOS 시뮬레이터 관리용 터미널 UI. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 남은 사용량을 확인하고 재로그인 없이 Claude Code, Codex, Cursor, Kimi Code, OpenCode 계정을 전환. [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
+* [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) - SwiftPM 패키지와 Xcode 프로젝트에서 사용하지 않는 코드, import, 의존성, 파일, 에셋을 찾음. [![][OSS]](https://github.com/ivan-magda/swift-dead-code) ![][FREE]
 
 ## 기타
 
 * [autojump](https://github.com/wting/autojump/wiki) - 길고 복잡한 경로 대신 한 번의 점프로 이동하는 도구. [![][OSS]](https://github.com/wting/autojump) ![][FREE]
+* [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Homebrew로 설치할 수 있는 Autotouch AI B2B 세일즈 인게이지먼트 플랫폼용 CLI 도구로, 리드·기업 검색 및 아웃리치 워크플로를 터미널에서 관리합니다. [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - 커뮤니티 기반의 bash 프레임워크.![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - 구문 강조 및 Git 통합 기능이 있는 `cat(1)` 클론. [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - 배터리 최대 충전량을 제한하는 macOS 명령줄 도구. [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
@@ -172,11 +176,13 @@
 * [hbkit](https://github.com/YordiLorenzo/hbkit) - NAS 없이 Synology Hyper Backup(.hbk) 아카이브를 읽고 복원하는 명령줄 도구(TUI 포함). [![][OSS]](https://github.com/YordiLorenzo/hbkit) ![][FREE]
 * [lysosome](https://github.com/lysosome-dev/cli) - 코딩 에이전트와 개발 도구가 남긴 디스크 공간(병합된 Git worktree, 빌드 산출물, 캐시 등)을 찾아 파일을 휴지통으로 옮겨 확보하는 도구. [![][OSS]](https://github.com/lysosome-dev/cli) ![][FREE]
 * [m-cli](https://github.com/rgcr/m-cli) - macOS를 위한 스위스 아미 나이프 같은 도구. [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
+* [mac-keepawake](https://github.com/fainir/mac-keepawake) - MacBook 덮개를 닫아도 깨어 있게 하고(전원 연결 시 자동, 배터리 사용 시 필요할 때만), 닫혀 있는 동안 백라이트를 끕니다. [![][OSS]](https://github.com/fainir/mac-keepawake) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - 간단한 Mac App Store 명령줄 인터페이스. [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [Mole](https://github.com/tw93/Mole) - 터미널에서 Mac을 정리·제거·분석·최적화·모니터링하는 도구. [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [nfd2nfc](https://github.com/elgar328/nfd2nfc) - 지정한 폴더를 감시해 NFD 파일명(분리된 한글 자모 등)을 백그라운드에서 NFC로 변환하는 도구(TUI·CLI 지원). [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - 재생성 가능한 빌드 산출물, 캐시, Xcode DerivedData를 찾아 대화형 체크리스트에서 선택한 항목만 삭제하는 터미널 디스크 정리 도구. [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - 프로세스 식별 및 심층 패킷 검사를 지원하는 크로스 플랫폼 네트워크 모니터링 TUI. [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
+* [sashko-bash](https://github.com/strtp-org/sashko-bash) - 짧은 별칭, 검색 가능한 명령 메뉴, 15가지 테마, 로컬 또는 CLI AI 모델로 명령 출력을 설명하는 ask 명령을 제공하는 오픈 소스 zsh 및 bash 설정. [![][OSS]](https://github.com/strtp-org/sashko-bash) ![][FREE]
 * [Summon](https://github.com/juan294/summon) - Ghostty 또는 Rex에서 설정 가능한 멀티 페인 프로젝트 작업 공간을 명령 하나로 실행하는 CLI (tmux 불필요). [![][OSS]](https://github.com/juan294/summon) ![][FREE]
 * [thefuck](https://github.com/nvbn/thefuck) - 이전 명령의 오타를 수정해주는 유용한 도구. [![][OSS]](https://github.com/nvbn/thefuck)
 * [tmux](https://github.com/tmux/tmux) - 강력한 터미널 멀티플렉서. [![][OSS]](https://github.com/tmux/tmux)
