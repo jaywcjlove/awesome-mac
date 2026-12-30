@@ -569,6 +569,7 @@ Awesome Mac
 * [macSVG](https://macsvg.org/) - 设计HTML5 SVG艺术和动画。 [![][OSS]](https://github.com/dsward2/macSVG) ![][FREE]
 * [MagicaVoxel](https://ephtracy.github.io/) - 轻量级的8位像素编辑和交互路径追踪渲染器。![][FREE]
 * [MakeHuman](http://www.makehumancommunity.org) - 功能强大且免费的3D人体建模器。 ![][FREE]
+* [Mogup](https://icons8.com/mogup) - 开源 3D 样机编辑器，适用于包装、服装和设备，可由你自己的 AI 助手或手动操作。 [![][OSS]](https://github.com/icons8/mogup) ![][FREE]
 * [Monodraw](https://helftone.com/) - macOS 平台上强大的 ASCII 设计流程编辑器。 [![][APP]](https://apps.apple.com/cn/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - 专业照片后期制作工具，Google 收购后免费![][FREE]
 * [openSolid](https://github.com/winterlzd/openSolid) - 参数化 CAD 原型，可从草图创建零件并生成工程图。
