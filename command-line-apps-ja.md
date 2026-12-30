@@ -58,6 +58,7 @@
 
 <p style="display: inline_block">
   <sup><a href="https://wangchujiang.com/#/app" target="_blank">私のアプリ</a>を使うことも、<a href="https://wangchujiang.com/#/sponsor" target="_blank">支援</a>する方法のひとつです:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
@@ -133,6 +134,7 @@ Awesome Command Line Apps
 
 * [mycli](https://github.com/dbcli/mycli) - 自動補完とシンタックスハイライト機能を備えたMySQL用CLI。 [![][OSS]](https://github.com/dbcli/mycli) ![][FREE]
 * [pgcli](https://www.pgcli.com) - 自動補完とシンタックスハイライト機能を備えたPostgres用コマンドラインインターフェース。 [![][OSS]](https://github.com/dbcli/pgcli) ![][FREE]
+* [RowSafe](https://rowsafe.sh) - データベースへの直接接続でPostgreSQLの状態確認、クエリ診断、チューニングを行うApache-2.0ライセンスのCLI。 [![][OSS]](https://github.com/rowsafe/rowsafe) ![][FREE]
 
 ## メディア
 
@@ -157,6 +159,7 @@ Awesome Command Line Apps
 * [say-it](https://pronounce.renlab.ai) - 開発者用語の正しい発音を読み上げるコミュニティ発音辞典。出典付きの1650以上のエントリ（kubectl、nginx、GIF、JSON）を収録し、macOSのsayコマンドを利用。 [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - 強力なアプリブラウジングとファイル表示機能を備えたiOSシミュレーター管理用ターミナルUI。 [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 残り利用枠を確認し、再ログインなしで Claude Code、Codex、Cursor、Kimi Code、OpenCode のアカウントを切り替え。 [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
+* [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) - SwiftPM パッケージと Xcode プロジェクトから未使用のコード、import、依存関係、ファイル、アセットを検出。 [![][OSS]](https://github.com/ivan-magda/swift-dead-code) ![][FREE]
 
 ## その他
 
