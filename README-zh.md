@@ -257,6 +257,7 @@ Awesome Mac
 * [Textida](https://github.com/nks-hub/textida) - 面向大文件的文本编辑器，提供十六进制、Markdown 和结构化数据视图。 [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
 * [TextMate](https://macromates.com) - 文本编辑器软件，与 BBedit 一起并称苹果机上的 emacs 和 vim。[![][OSS]](https://github.com/textmate/textmate) ![][FREE]
 * [Tincta](https://codingfriends.github.io/Tincta/) - 一个免费的文本编辑器。![][FREE] [![][OSS]](https://github.com/CodingFriends/Tincta) [![][APP]](https://apps.apple.com/cn/app/tincta/id448340648?platform=mac)
+* [Ultracook](https://ultracook.dev/) - 用 Rust 编写的原生代码编辑器，内置可使用你自己本地模型的编程智能体。 ![][NAT]
 * [Umbra](https://umbraeditor.com/) - 内置编程智能体和调试功能的原生 macOS 代码编辑器。 [![][OSS]](https://github.com/alex-cova/Penumbra) ![][FREE]
 * [Visual Studio Code](https://code.visualstudio.com/) - 微软推出的免费/开源编辑器，TypeScript 支持杠杠的，[VSCode常用插件](editor-plugin-zh.md#vscode-plugin)。[![][OSS]](https://github.com/Microsoft/vscode) ![][FREE] [![][AL]](https://github.com/viatsko/awesome-vscode#readme)
 * [VSCodium](https://vscodium.com/) - 社区驱动的 VS Code 自由开源发行版。 [![][OSS]](https://github.com/vscodium/vscodium) ![][FREE]

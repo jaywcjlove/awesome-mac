@@ -235,6 +235,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Textida](https://github.com/nks-hub/textida) - Text editor for large files with hex, Markdown and structured data views. [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
 * [TextMate](https://macromates.com) - Editor that brings Apple's approach to operating systems into the world of text editors. [![][OSS]](https://github.com/textmate/textmate) ![][FREE]
 * [Tot](https://tot.rocks/) - Tot is an elegant, simple way to collect & edit text. It’s your tiny text companion! ![][FREE] [![][APP]](https://apps.apple.com/us/app/tot/id1491071483?platform=mac)
+* [Ultracook](https://ultracook.dev/) - Native code editor written in Rust, with a coding agent that runs on your own local model. ![][NAT]
 * [Umbra](https://umbraeditor.com/) - Native macOS code editor with a built-in coding agent and integrated debugging. [![][OSS]](https://github.com/alex-cova/Penumbra) ![][FREE]
 * [Vim](https://www.vim.org/) - An old terminal-based editor. For common plugins, check [Vim Common Plugins](editor-plugin-zh.md#vim-plugin). [![][OSS]](https://github.com/vim/vim) ![][FREE] [![][AL]](https://github.com/mhinz/vim-galore#readme)
 * [Vimr](https://vimr.org/) - Refined Vim Experience for OS X. [![][OSS]](https://github.com/qvacua/vimr/) ![][FREE]
