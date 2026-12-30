@@ -2281,6 +2281,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [FileMinutes](https://www.fileminutes.com/) - Find files and take actions, all in one.
 * [FinderFix](https://synappser.github.io/apps/finderfix/) - Finally, a lasting solution for Finder windows size and position. ![][FREE].
 * [FinderRight](https://github.com/funny-dog/FinderRight) - Open-source Finder extension that adds new file, open in terminal, copy path, and cut & paste to the right-click menu. [![][OSS]](https://github.com/funny-dog/FinderRight) ![][FREE]
+* [Finder X](https://finderx.fireline.fun/) - Native Swift + AppKit multi-pane file manager with built-in clipboard history, file shelf, disk cleaner, and system monitor. [![][OSS]](https://github.com/yhy0/FinderX) ![][FREE] ![][NAT]
 * [Findly](https://findly.rocavence.com) - Finder-style file drawer that slides in from any screen edge with a hotkey and slides away when you switch apps. [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]
 * [SaneClick](https://saneclick.com) - Finder extension that adds right-click actions for file tasks, conversion, and developer tools. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 * [FlowVision](https://github.com/netdcy/FlowVision) - RWaterfall-style Image Viewer for macOS. [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
