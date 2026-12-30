@@ -2404,6 +2404,7 @@ Awesome Mac
 * [HopToDesk](https://www.hoptodesk.com/) - エンドツーエンド暗号化に対応したオープンソースのリモートデスクトップ/リモートサポートツール。 [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRPのGUIクライアント。ワンクリックでローカルサービスをインターネットに公開。 [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - PC（Windows、Mac、Linux、Steam Link）向けGameStreamクライアント。 [![][OSS]](https://github.com/moonlight-stream/moonlight-qt) ![][FREE]
+* [NoSleep](https://nosleepapp.com) - MacBook のふたを閉じても動作を続け、スマートフォンや任意のブラウザに画面をリアルタイム表示し、マウスとキーボードで操作できます。
 * [Parsec](https://parsec.app) - 低遅延のリモートデスクトップ兼ゲームストリーミングツール。
 * [paneshare](https://nexobe.github.io/paneshare/) - 個々の macOS ウィンドウを、別の Mac 上のネイティブウィンドウとして共有します。 [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
 * [RealVNC](https://www.realvnc.com) - デスクトップとモバイルのリモートアクセスのためのオリジナルかつ最高のソフトウェア。

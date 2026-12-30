@@ -2299,6 +2299,7 @@ Awesome Mac
 * [HopToDesk](https://www.hoptodesk.com/) - 开源的远程桌面与远程协助工具，会话端到端加密。[![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRP 的 GUI 客户端，一键将本地服务发布到互联网。 [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - 高画质且低延时的游戏串流 [![][OSS] ![][FREE]](https://github.com/moonlight-stream/moonlight-qt)
+* [NoSleep](https://nosleepapp.com) - 让 MacBook 合盖后继续运行，并在手机或任意浏览器中显示其实时屏幕，支持鼠标和键盘控制。
 * [Parsec](https://parsec.app/) - 低延迟远程桌面与游戏串流工具。
 * [paneshare](https://nexobe.github.io/paneshare/) - 在多台 Mac 之间以原生窗口共享单个 macOS 窗口。[![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
 * [RealVNC](https://www.realvnc.com) 是一款免费的远程控制跨多平台的程序。 ![][FREE]
