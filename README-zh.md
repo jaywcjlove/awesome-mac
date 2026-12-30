@@ -1049,6 +1049,7 @@ Awesome Mac
 * [WhisperDrop 2](https://github.com/Zer0codestuff/whisperdrop-2) - 开源本地转写工具，支持音频、视频、YouTube 和会议，并可在任意应用中听写输入。 [![][OSS]](https://github.com/Zer0codestuff/whisperdrop-2) ![][FREE]
 * [Ardour](http://ardour.org/) - 录制，编辑和混合多轨音频。[![][OSS]](https://github.com/Ardour/ardour)
 * [Audacity](http://www.audacityteam.org/) - 免费开源的编辑音频的软件。[![][OSS]](https://github.com/audacity/audacity)
+* [Audiliberate](https://crueber.github.io/audiliberate/) - 桌面应用和命令行工具，将 Audible 书库转换为每本书一个带标签和章节的无损 M4B 文件。 [![][OSS]](https://github.com/crueber/audiliberate) ![][FREE]
 * [Audio Hijack](http://www.rogueamoeba.com/audiohijack/) - 一个记录任何应用程序的音频，包括网络电话 Skype，网络流从 Safari，以及更多。
 * [AudioAnchor](https://github.com/wata/AudioAnchor) - 将声音输出固定在你选择的设备（如 AirPods）上，macOS 切换后自动切回的菜单栏工具。 [![][OSS]](https://github.com/wata/AudioAnchor) ![][FREE] ![][NAT]
 * [AudioSync](https://github.com/yassersutojoyo/audiosync) - 将 Mac 的音频同时在 AirPlay、Google Cast 和本地扬声器上同步播放。 [![][OSS]](https://github.com/yassersutojoyo/audiosync) ![][FREE]
