@@ -233,6 +233,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SubEthaEdit](https://subethaedit.net/) - Editor poderoso para escrever, programar e colaborar a qualquer hora e em qualquer lugar! [![][OSS]](https://github.com/subethaedit/SubEthaEdit)
 * [TextMate](https://macromates.com) - Editor que leva a abordagem da Apple para sistemas operacionais ao mundo dos editores de texto. [![][OSS]](https://github.com/textmate/textmate) ![][FREE]
 * [Tot](https://tot.rocks/) - Tot é uma forma elegante e simples de coletar e editar textos. É o seu pequeno companheiro de texto! ![][FREE] [![][APP]](https://apps.apple.com/us/app/tot/id1491071483?platform=mac)
+* [Ultracook](https://ultracook.dev/) - Editor de código nativo escrito em Rust, com um agente de programação que usa o seu próprio modelo local. ![][NAT]
 * [Vim](https://www.vim.org/) - Um editor antigo baseado em terminal. Para plugins comuns, veja [Vim Common Plugins](editor-plugin-zh.md#vim-plugin). [![][OSS]](https://github.com/vim/vim) ![][FREE] [![][AL]](https://github.com/mhinz/vim-galore#readme)
 * [Vimr](https://vimr.org/) - Experiência Vim refinada para OS X. [![][OSS]](https://github.com/qvacua/vimr/) ![][FREE]
 * [Windsurf](https://windsurf.com/) - Editor de código com IA, com codificação agêntica, autocompletar e suporte a MCP. ![][FREE]

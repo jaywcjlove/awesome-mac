@@ -210,6 +210,7 @@ Awesome Mac
 * [Textida](https://github.com/nks-hub/textida) - 16진수, 마크다운, 구조화 데이터 보기를 제공하는 대용량 파일용 텍스트 편집기. [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
 * [TextMate](https://macromates.com) - 텍스트 편집기 세계에 Apple의 운영 체제 접근 방식을 도입한 편집기. [![][OSS]](https://github.com/textmate/textmate) ![][FREE]
 * [Tot](https://tot.rocks/) - 텍스트를 수집하고 편집하는 우아하고 간단한 방법. ![][FREE] [![][APP]](https://apps.apple.com/us/app/tot/id1491071483?platform=mac)
+* [Ultracook](https://ultracook.dev/) - Rust로 작성된 네이티브 코드 편집기로, 내 로컬 모델로 실행되는 코딩 에이전트를 내장. ![][NAT]
 * [Umbra](https://umbraeditor.com/) - 코딩 에이전트와 디버깅 기능을 내장한 macOS 네이티브 코드 편집기. [![][OSS]](https://github.com/alex-cova/Penumbra) ![][FREE]
 * [Vim](http://www.vim.org/) - 오래된 터미널 기반 편집기. [![][OSS]](https://github.com/vim/vim) ![][FREE] [![][AL]](https://github.com/mhinz/vim-galore#readme)
 * [Vimr](http://vimr.org/) - OS X를 위해 정제된 Vim 경험. [![][OSS]](https://github.com/qvacua/vimr/) ![][FREE]

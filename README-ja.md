@@ -235,6 +235,7 @@ Awesome Mac
 * [Textida](https://github.com/nks-hub/textida) - 16進数、Markdown、構造化データの表示に対応した大容量ファイル向けテキストエディタ。 [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]
 * [TextMate](https://macromates.com) - Appleのオペレーティングシステムに対するアプローチをテキストエディタの世界に持ち込んだエディタ。 [![][OSS]](https://github.com/textmate/textmate) ![][FREE]
 * [Tot](https://tot.rocks/) - Totはテキストを収集・編集するためのエレガントでシンプルな方法です。小さなテキストコンパニオン！ ![][FREE] [![][APP]](https://apps.apple.com/us/app/tot/id1491071483?platform=mac)
+* [Ultracook](https://ultracook.dev/) - Rust製のネイティブコードエディタ。自分のローカルモデルで動くコーディングエージェントを内蔵。 ![][NAT]
 * [Umbra](https://umbraeditor.com/) - コーディングエージェントとデバッグ機能を内蔵したmacOSネイティブのコードエディタ。 [![][OSS]](https://github.com/alex-cova/Penumbra) ![][FREE]
 * [Vim](http://www.vim.org/) - 古くからあるターミナルベースのエディタ。一般的なプラグインについては[Vim Common Plugins](editor-plugin-ja.md#vim-plugin)をご覧ください。 [![][OSS]](https://github.com/vim/vim) ![][FREE] [![][AL]](https://github.com/mhinz/vim-galore#readme)
 * [Vimr](http://vimr.org/) - OS X向けの洗練されたVim体験。 [![][OSS]](https://github.com/qvacua/vimr/) ![][FREE]
