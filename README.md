@@ -838,6 +838,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [macSVG](https://macsvg.org/) - Designing HTML5 SVG art and animation. [![][OSS]](https://github.com/dsward2/macSVG) ![][FREE]
 * [MagicaVoxel](https://ephtracy.github.io/) - Free, lightweight 8-bit voxel editor and interactive path tracing renderer.
 * [MakeHuman](https://www.makehumancommunity.org) - Powerful and free 3D human modeler. ![][FREE]
+* [Mogup](https://icons8.com/mogup) - Open-source 3D mockup editor for packaging, apparel and devices, driven by your own AI agent or by hand. [![][OSS]](https://github.com/icons8/mogup) ![][FREE]
 * [Monodraw](https://monodraw.helftone.com) - Powerful ASCII art editor designed for the Mac. [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - Nik Collection by DxO.
 * [openSolid](https://github.com/winterlzd/openSolid) - Parametric CAD prototype for modeling parts from sketches and generating engineering drawings.

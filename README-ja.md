@@ -836,6 +836,7 @@ Awesome Mac
 * [macSVG](https://macsvg.org/) - HTML5 SVGアートとアニメーションのデザインツール。 [![][OSS]](https://github.com/dsward2/macSVG) ![][FREE]
 * [MagicaVoxel](https://ephtracy.github.io/) - 無料で軽量な8ビットボクセルエディターおよびインタラクティブなパストレーシングレンダラー。
 * [MakeHuman](http://www.makehumancommunity.org) - 強力で無料の3D人体モデラー。 ![][FREE]
+* [Mogup](https://icons8.com/mogup) - パッケージ、アパレル、デバイス向けのオープンソース3Dモックアップエディター。自分のAIエージェントでも手動でも操作可能。 [![][OSS]](https://github.com/icons8/mogup) ![][FREE]
 * [Monodraw](http://monodraw.helftone.com) - Mac向けに設計された強力なASCIIアートエディター。 [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - DxOによるNik Collection。
 * [openSolid](https://github.com/winterlzd/openSolid) - スケッチから部品をモデリングし、図面を作成できるパラメトリック CAD の試作版。
