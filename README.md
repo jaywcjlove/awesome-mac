@@ -699,6 +699,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Hangar](https://hangar.bot) - Runs AI coding agents in macOS, Linux or Windows virtual machines, with allow-listed network access and snapshots. [![][OSS]](https://github.com/baseguard/hangar) ![][FREE] ![][NAT]
 * [Inquiline](https://github.com/inquiline-app/inquiline) - Runs real Android 15 on Apple Silicon and turns each Android app into its own Mac app, with Gemini over any app, Android widgets on the desktop and per-app ad blocking. [![][OSS]](https://github.com/inquiline-app/inquiline) ![][FREE] ![][NAT]
 * [Mac Android Subsystem](https://harkhowalia-1.github.io/MacSubsystemForAndroid/) - Run Android apps on Apple Silicon, each in its own Mac window with its own Dock icon. [![][OSS]](https://github.com/harkhowalia-1/MacSubsystemForAndroid) ![][FREE]
+* [MacServe](https://macserve.io) - Runs an Ubuntu server on an Apple silicon Mac and gives each app on it a public web address with SSL.
 * [MacVirtue](https://naden.co) - Run free and unlimited Virtual Machines on your Mac.
 * [Mocker](https://github.com/us/mocker) - Container manager built on Apple's Containerization framework. [![][OSS]](https://github.com/us/mocker) ![][FREE]
 * [Multipass](https://multipass.run/) - Ubuntu VMs on demand for any workstation. [![][OSS]](https://github.com/canonical/multipass)

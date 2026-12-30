@@ -630,6 +630,7 @@ Awesome Mac
 * [Hangar](https://hangar.bot) - AI 코딩 에이전트를 macOS, Linux, Windows 가상 머신에서 실행하며, 허용 목록 기반 네트워크 접근과 스냅샷을 지원합니다. [![][OSS]](https://github.com/baseguard/hangar) ![][FREE] ![][NAT]
 * [Inquiline](https://github.com/inquiline-app/inquiline) - Apple Silicon에서 실제 Android 15를 실행해 각 Android 앱을 독립된 Mac 앱으로 만들고, 모든 앱 위의 Gemini, 데스크톱 Android 위젯, 앱별 광고 차단을 지원합니다. [![][OSS]](https://github.com/inquiline-app/inquiline) ![][FREE] ![][NAT]
 * [Mac Android Subsystem](https://harkhowalia-1.github.io/MacSubsystemForAndroid/) - Apple Silicon에서 Android 앱을 실행하며, 각 앱이 별도의 Mac 창과 Dock 아이콘을 가집니다. [![][OSS]](https://github.com/harkhowalia-1/MacSubsystemForAndroid) ![][FREE]
+* [MacServe](https://macserve.io) - Apple Silicon Mac에서 Ubuntu 서버를 실행하고 각 앱에 SSL이 적용된 공개 주소를 제공합니다.
 * [Mocker](https://github.com/us/mocker) - Apple Containerization framework 기반 컨테이너 관리 도구. [![][OSS]](https://github.com/us/mocker) ![][FREE]
 * [OrbStack](https://orbstack.dev/) - 빠르고 가벼운 Docker 및 Linux 머신 관리. ![][FREE]
 * [OSMates](https://osmates.com/) - Apple Silicon Mac에서 Windows 11, Linux, macOS 가상 머신을 실행하며, 명령줄 도구와 AI 에이전트용 MCP 서버를 제공합니다. [![][OSS]](https://github.com/osmates/osmates) ![][FREE] ![][NAT]

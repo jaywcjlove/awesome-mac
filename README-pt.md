@@ -657,6 +657,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Workspace SwiftUI nativo para o runtime de contêineres da Apple, com monitoramento de recursos em tempo real e terminal integrado. [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]
 * [GhostVM](https://github.com/groundwater/GhostVM) - Ferramenta de virtualização para criar e gerenciar workspaces isolados de máquinas virtuais macOS. ![][FREE]
 * [Mac Android Subsystem](https://harkhowalia-1.github.io/MacSubsystemForAndroid/) - Execute apps Android em Apple Silicon, cada um em sua própria janela do Mac, com seu próprio ícone no Dock. [![][OSS]](https://github.com/harkhowalia-1/MacSubsystemForAndroid) ![][FREE]
+* [MacServe](https://macserve.io) - Executa um servidor Ubuntu em um Mac com Apple Silicon e dá a cada aplicativo um endereço público com SSL.
 * [MacVirtue](https://naden.co) - Execute máquinas virtuais gratuitas e ilimitadas no seu Mac.
 * [Mocker](https://github.com/us/mocker) - Gerenciador de contêineres criado sobre o framework Containerization da Apple. [![][OSS]](https://github.com/us/mocker) ![][FREE]
 * [Multipass](https://multipass.run/) - VMs Ubuntu sob demanda para qualquer estação de trabalho. [![][OSS]](https://github.com/canonical/multipass)
