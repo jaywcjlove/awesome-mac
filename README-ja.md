@@ -753,6 +753,7 @@ Awesome Mac
 * [Redis Insight](https://redis.io/insight/) - Redisデータの閲覧、デバッグ、可視化ができる公式ツール。 ![][FREE]
 * [RedisClient](https://github.com/UUGU/redis-client-app) - Mac、Windows、Linux対応のRedisクライアントアプリケーション。 [![][OSS] ![][FREE]](https://github.com/UUGU/redis-client-app)
 * [RedisDesktopManager](http://redisdesktop.com) - Redis用のクロスプラットフォームGUI管理ツール。 [![][OSS]](https://github.com/uglide/RedisDesktopManager) ![][FREE]
+* [SchemaLoom](https://schemaloom.com/ja/) - PostgreSQL、MySQL、MariaDB、SQL Server、SQLite、ClickHouse、MongoDB、Redis、Amazon S3 に対応したネイティブ Rust 製マルチデータベース・スタジオ（ER 図・ステージング DDL 対応）。 ![][NAT]
 * [Sequel Pro](http://www.sequelpro.com/) - Mac OS X用のMySQLデータベース管理ツール。 [![][OSS]](https://github.com/sequelpro/sequelpro) ![][FREE]
 * [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) - 長年親しまれたmacOSツールSequel Proの後継として維持されているツール。 [![][OSS]](https://github.com/Sequel-Ace/Sequel-Ace)
 * [Sive Desktop](https://sive.antv.vision/) - AntVが開発するオープンソースのAIデスクトップデータ分析ワークベンチで、複数のデータソースへの接続、自然言語クエリ、グラフによる可視化に対応（Apple Silicon対応）。 [![][OSS]](https://github.com/antvis/Sive) ![][FREE]
