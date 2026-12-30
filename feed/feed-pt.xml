@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:59:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:36:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SapoWhisper</title>
+      <link>https://sapo.stevenacz.com/</link>
+      <guid isPermaLink="false">18411fc12a906d8ba4fc7f122518ac6ad9862aa7:SapoWhisper</guid>
+      <pubDate>Wed, 30 Dec 2026 18:36:22 GMT</pubDate>
+      <category>Voz para Texto</category>
+      <description>Category: Voz para Texto
+App: SapoWhisper
+Description: Ditado de código aberto que grava a partir de um atalho global, transcreve no dispositivo com Whisper MLX ou com motores na nuvem opcionais e cola o texto no app que você estava usando.
+Website: https://sapo.stevenacz.com/
+Open Source: https://github.com/StevenACZ/SapoWhisper
+Commit: Add SapoWhisper to Voice-to-Text (#6286)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18411fc12a906d8ba4fc7f122518ac6ad9862aa7</description>
+      <content:encoded><![CDATA[Category: Voz para Texto<br/>App: SapoWhisper<br/>Description: Ditado de código aberto que grava a partir de um atalho global, transcreve no dispositivo com Whisper MLX ou com motores na nuvem opcionais e cola o texto no app que você estava usando.<br/>Website: https://sapo.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/SapoWhisper<br/>Commit: Add SapoWhisper to Voice-to-Text (#6286)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18411fc12a906d8ba4fc7f122518ac6ad9862aa7]]></content:encoded>
+    </item>
     <item>
       <title>Storbit</title>
       <link>https://wangchujiang.com/storbit/</link>
@@ -725,20 +740,6 @@ Open Source: https://github.com/oozoofrog/cydeck
 Commit: Add Cydeck to Menu Bar Tools in five languages (#5995)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6a8f9924faf7136cfaba01bc162f2ad5122a010</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Cydeck<br/>Description: Monitor nativo de hardware para a barra de menus do macOS em Swift e Metal, com esquemas internos do Mac, painel externo de E/S sem prompts de permissão e servidor MCP local de até 4 KiB para agentes de código.<br/>Open Source: https://github.com/oozoofrog/cydeck<br/>Commit: Add Cydeck to Menu Bar Tools in five languages (#5995)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6a8f9924faf7136cfaba01bc162f2ad5122a010]]></content:encoded>
-    </item>
-    <item>
-      <title>HyperFrames Studio</title>
-      <link>https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac</link>
-      <guid isPermaLink="false">65318e63c34208f6e06e0a61e600f5f3e166df94:HyperFrames Studio</guid>
-      <pubDate>Fri, 18 Dec 2026 15:58:30 GMT</pubDate>
-      <category>Ferramentas de Áudio e Vídeo</category>
-      <description>Category: Ferramentas de Áudio e Vídeo
-App: HyperFrames Studio
-Description: Editor de vídeo com IA que cria, edita e refaz vídeos a partir de um prompt, das suas próprias gravações ou de qualquer vídeo que você queira refazer, com legendas animadas e o seu próprio Claude Code ou Codex, baseado no framework open source HyperFrames.
-Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac
-Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: HyperFrames Studio<br/>Description: Editor de vídeo com IA que cria, edita e refaz vídeos a partir de um prompt, das suas próprias gravações ou de qualquer vídeo que você queira refazer, com legendas animadas e o seu próprio Claude Code ou Codex, baseado no framework open source HyperFrames.<br/>Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac<br/>Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94]]></content:encoded>
     </item>
   </channel>
 </rss>
