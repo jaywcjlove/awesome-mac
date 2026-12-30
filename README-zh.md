@@ -2010,6 +2010,7 @@ Awesome Mac
 * [CurrentKey](https://currentkey.com) - 为空间添加自定义名称和图标，并统计各应用使用时长。 [![][APP]](https://apps.apple.com/cn/app/currentkey/id1456226992?mt=12)
 * [Desktop Control](https://desktopctl.com/) - 面向 AI 代理的本地桌面控制 CLI，可通过屏幕、鼠标和键盘操作任意应用。 [![][OSS]](https://github.com/yaroshevych/desktopctl) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - 开源的链接选择器，打开链接时可选择使用哪个浏览器、浏览器配置文件或 Zen 空间。 [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
+* [BrowseWhere](https://github.com/AndrewBoryk/BrowseWhere) - 开源的浏览器选择器，打开链接时可选择使用哪个浏览器，支持隐私窗口和按网站记住选择。 [![][OSS]](https://github.com/AndrewBoryk/BrowseWhere) ![][FREE] ![][NAT]
 * [TaBear](https://www.tabear.app/) - 开源的浏览器选择器，打开链接时可选择使用哪个浏览器或浏览器配置文件，并可按网站或来源应用设置规则。 [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Link Director](https://itsmrakhil.github.io/link-director/) - 开源的浏览器选择器，点击链接时按一个键即可选择浏览器、Chrome 配置文件或对应的应用，并可按网站或来源应用设置规则。 [![][OSS]](https://github.com/ItsMrAkhil/link-director) ![][FREE] ![][NAT]
 * [Timing](https://timingapp.com/) - 自动记录时间并提供效率分析与工时统计。

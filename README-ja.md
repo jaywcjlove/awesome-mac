@@ -2060,6 +2060,7 @@ Awesome Mac
 * [BetterTouchTool](https://folivora.ai/) - トラックパッド、マウス、キーボードのジェスチャーや操作を細かくカスタマイズできるツール。
 * [Brink](https://brinknotch.site) - 画面の端にノッチを表示し、ホバーするだけでNotionのページやタスクにアクセスできるツール。 [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - リンクごとに、どのブラウザ、ブラウザプロファイル、Zenのスペースで開くかを選べるオープンソースのリンクピッカー。 [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
+* [BrowseWhere](https://github.com/AndrewBoryk/BrowseWhere) - リンクごとにどのブラウザで開くかを選べるオープンソースのブラウザピッカー。プライベートウィンドウとサイトごとの設定に対応。 [![][OSS]](https://github.com/AndrewBoryk/BrowseWhere) ![][FREE] ![][NAT]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - クリックのたびにページがスクロールしてしまうMagic Mouseの挙動を止めるツール。 [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [Cerebro](https://cerebroapp.com/) - 頭脳を持つオープンソースの生産性向上ツール。 [![][OSS]](https://github.com/cerebroapp/cerebro) ![][FREE]
 * [Choosy](https://www.choosyosx.com) - リンクをどこでどのように開くかのルールを管理するUI、URL API、ブラウザ拡張機能のセット。
