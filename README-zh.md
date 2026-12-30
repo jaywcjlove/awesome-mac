@@ -2219,6 +2219,7 @@ Awesome Mac
 * [Enpass](https://www.enpass.io/) - 具有云集成的跨平台密码管理工具。 [![][APP]](https://apps.apple.com/cn/app/enpass-password-manager/id732710998?platform=mac)
 * [Keyzer](https://apps.apple.com/app/Keyzer/6500434773?platform=mac) - 简单密码管理器，支持保存可携带的密码文件。
 * [Keeweb](https://keeweb.info/) - 与 KeePass 兼容的免费跨平台密码管理器。 [![][OSS]](https://github.com/keeweb/keeweb) ![][FREE]
+* [KyVault](https://ky.webkubor.online/) - 开源本地加密密码库、剪贴板历史与 AI Agent 凭据安全注入工具，支持别名调用密钥而不暴露明文。 [![][OSS]](https://github.com/webkubor/kyvault) ![][FREE]
 * [LastPass](https://www.lastpass.com/) - 密码管理器和安全的数字笔记。
 * [MacPass](https://macpass.github.io/) - 密码管理器。[![][OSS]](https://github.com/mstarke/MacPass) ![][FREE]
 * [Mactokio](https://github.com/dalirnet/mactokio) - 原生 TOTP/HOTP 验证器，通过摄像头扫描二维码导入账户，密钥以 AES-256 加密保存在本地。 [![][OSS]](https://github.com/dalirnet/mactokio) ![][FREE] ![][NAT]
