@@ -1618,6 +1618,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [KnockKnock](https://objective-see.com/products/knockknock.html) - See what's persistently installed on your Mac. [![][OSS]](https://github.com/objective-see/KnockKnock)
 * [LinkLiar](https://halo.github.io/LinkLiar) -  Link-Layer MAC spoofing GUI for macOS. [![][OSS]](https://github.com/halo/LinkLiar) ![][FREE]
 * [LockDown](https://objective-see.com/products/lockdown.html) - Open-source tool for El Capitan that audits and remediates security configuration settings. [![][OSS]](https://bitbucket.org/objective-see/lockdown) ![][FREE]
+* [LockVault Sentinel](https://www.yflisoft.com/lockvault/) - Parental control app that blocks apps and websites on a schedule and locks files behind one password. [![][APP]](https://apps.apple.com/app/id6806576953?platform=mac) ![][FREE] ![][NAT]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Lock any macOS app with Touch ID, Apple Watch proximity, or password. Full-screen blur overlay on all monitors. [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - LuLu is the free macOS firewall that aims to block unauthorized (outgoing) network traffic. [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - Malware scanner and removal tool. ![][FREE]
