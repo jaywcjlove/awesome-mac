@@ -266,6 +266,7 @@ Awesome Mac
 * [Windsurf](https://windsurf.com/) - 支持智能体编程、自动补全和 MCP 的 AI 代码编辑器。
 * [Trae](https://www.trae.ai/) - 面向软件开发的 AI IDE。
 * [Xamarin Studio](https://www.visualstudio.com/vs/visual-studio-mac/) - 免费的跨平台的 C# IDE。支持 IOS、Android 和 .net 开发。[![][OSS]](https://github.com/mono/monodevelop) ![][FREE] [![][AL]](https://github.com/benoitjadinon/awesome-xamarin#readme)
+* [xMatrix](https://xmatrix.page) - 通过实时文档协作的多智能体开发平台，支持在本地独立 Git worktree 并行调度 35+ 款编码 Agent（Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等）。 ![][FREE]
 * [Xcode](https://developer.apple.com/xcode/) - 开发 iOS 和 MacOS 基本 IDE。 [![][APP]](https://apps.apple.com/cn/app/xcode/id497799835?platform=mac)
 * [Nimbalyst](https://nimbalyst.com/) - 一款用于管理 AI 编码会话、任务和项目文件的可视化工作区。
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 开源、本地优先的多编程代理工作区（Claude Code、Codex、Gemini），沿用本机已有 CLI 订阅，支持跨模型互审、git 追踪的共享 Markdown 记忆与按代理增量读取。 [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
