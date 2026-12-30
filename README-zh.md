@@ -350,6 +350,7 @@ Awesome Mac
 * [Runner](https://github.com/yicheng47/runner) - 开源工作台，让 Claude Code、Codex、Copilot CLI 和 pi 等命令行编码代理组队协作同一任务，每个代理都在各自的真实终端中运行。 [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - 一个管理、切换多个 hosts 方案的工具。[![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - 用于增强与git交互的shell脚本集(用于bash和zsh)。![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
+* [Seamerge](https://www.seamerge.app/) - 适用于 Git 的原生差异比较与三方合并工具，也可比较文件夹、图像和二进制文件。 [![][OSS]](https://github.com/cykedev/seamerge) ![][FREE] ![][NAT]
 * [SecureCRT](https://www.vandyke.com/products/securecrt/) - 一款支持 SSH、Telnet 等多种协议的终端仿真程序。
 * [SnippetsLab](https://www.renfei.org/snippets-lab/) - 管理和组织你的代码片段。
 * [ServerHat](https://github.com/getguruhat/serverhat-macos) - 免费的菜单栏应用，用来运行本地开发服务器。Claude Code 和 Codex 可通过它的 MCP 服务器和本地 API 启动、停止并读取日志，每次都需要你批准。 [![][OSS]](https://github.com/getguruhat/serverhat-macos) ![][FREE] ![][NAT]
