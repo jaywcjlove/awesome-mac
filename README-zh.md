@@ -837,6 +837,7 @@ Awesome Mac
 * [Grux](https://gruxai.com) - 可读取当前活动窗口，并访问本地邮件、日历、备忘录和文件的菜单栏助手，支持自带 API 密钥或本地模型。 [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
 * [Holler](https://fermium.ltd.uk/apps/holler/) - 为 AI agent 提供醒目响亮的通知：提示音、语音播报和屏幕大字，通过本地 MCP 服务器或 HTTP API 调用。 [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [Hone](https://github.com/dvd90/hone) - 在任意应用中选中文本后按快捷键，即可改进提示词或执行 AI 文本操作（改写、校对、翻译及自定义操作），使用你已有的 Claude、ChatGPT 或 Gemini 订阅，或 API 密钥。 [![][OSS]](https://github.com/dvd90/hone) ![][FREE] ![][NAT]
+* [hsocial](https://hsocial.app) - 开源、本地优先的多设备 AI 智能体协同工作台，通过 Noise IK 端到端加密在 macOS、Windows、Linux、iOS 与 Android 间协同调度 29 款引擎，内置独立 MCP 控制中心、后台静默应用操控、本地语音输入与 4K/60fps 硬件远程桌面。 [![][OSS]](https://github.com/honestTai/hsocial) ![][FREE]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - 开源的 CLI 和 MCP 服务器，让 AI Agent 在后台操作任意 Mac 应用，每个动作约 178 毫秒，不抢焦点，也不移动你的鼠标指针。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
 * [Installory](https://installory.app/) - 只读检查 AI 编程工具安装和更改了什么，并审计 MCP 与智能体权限，给出安全的清理判定。 [![][OSS]](https://github.com/william-ricchiuti/Installory) ![][FREE] [![][APP]](https://apps.apple.com/us/app/installory/id6772879429?mt=12) ![][NAT]
 * [Jan](https://jan.ai/) - 开源的 ChatGPT 替代方案，可完全离线在你的电脑上运行。 [![][OSS] ![][FREE]](https://github.com/menloresearch/jan)
