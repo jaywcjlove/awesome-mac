@@ -160,6 +160,7 @@
 * [SimTool](https://github.com/azizuysal/simtool) - 강력한 앱 브라우징 및 파일 보기 기능을 갖춘 iOS 시뮬레이터 관리용 터미널 UI. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 남은 사용량을 확인하고 재로그인 없이 Claude Code, Codex, Cursor, Kimi Code, OpenCode 계정을 전환. [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
 * [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) - SwiftPM 패키지와 Xcode 프로젝트에서 사용하지 않는 코드, import, 의존성, 파일, 에셋을 찾음. [![][OSS]](https://github.com/ivan-magda/swift-dead-code) ![][FREE]
+* [whostarted](https://github.com/romiluz13/whostarted) - Mac의 프로세스를 어떤 코딩 에이전트, 세션 또는 터미널 패널이 시작했는지 보여 줍니다. [![][OSS]](https://github.com/romiluz13/whostarted) ![][FREE]
 
 ## 기타
 
