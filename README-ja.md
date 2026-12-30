@@ -1174,6 +1174,7 @@ Awesome Mac
 * [Bellcote](https://github.com/ahmetmemiguven/Bellcote) - SwiftUIで作られた、Liquid GlassポップオーバーのWhatsApp Web向け非公式ネイティブメニューバークライアント。 [![][OSS]](https://github.com/ahmetmemiguven/Bellcote) ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 録画や画面共有中の機密情報を即座にぼかせるツール。
 * [Caprine](https://github.com/sindresorhus/caprine) - プライバシー重視のサードパーティFacebook Messengerアプリ。 ![][OSS] ![][FREE]
+* [Cuimhne](https://crueber.github.io/cuimhne/) - Signal のチャット履歴をオフラインで閲覧、検索、アーカイブする、ローカルファーストの暗号化デスクトップアプリ。 [![][OSS]](https://github.com/crueber/cuimhne) ![][FREE]
 * [DingTalk](https://www.dingtalk.com/en) - チーム向けのコミュニケーションとコラボレーションのプラットフォーム。 ![][FREE]
 * [Discord](https://discordapp.com/) - 音声、テキスト、コミュニティ向けのチャットプラットフォーム。
 * [Element](https://element.io/) - 作成、共有、コミュニケーション。安全なチャットと通話。 [![][OSS] ![][FREE]](https://github.com/vector-im)

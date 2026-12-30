@@ -1064,6 +1064,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Adium](https://adium.im/) - App de mensagens instantâneas gratuito para Mac OS X. Conecte-se ao AIM, MSN, SMPP, Yahoo e outros. ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - Desfoque instantaneamente conteúdos sensíveis na tela para gravação ou compartilhamento de tela.
 * [Caprine](https://github.com/sindresorhus/caprine) - App do Facebook Messenger de terceiros, focado em privacidade. ![][OSS] ![][FREE]
+* [Cuimhne](https://crueber.github.io/cuimhne/) - App de desktop criptografado e local-first para explorar, pesquisar e arquivar o histórico de conversas do Signal offline. [![][OSS]](https://github.com/crueber/cuimhne) ![][FREE]
 * [DingTalk](https://www.dingtalk.com/en) - Plataforma de comunicação e colaboração em equipe. ![][FREE]
 * [Discord](https://discordapp.com/) - Plataforma de chat por voz, texto e comunidades.
 * [Element](https://element.io/) - Crie, compartilhe, comunique. Converse e ligue com segurança. [![][OSS] ![][FREE]](https://github.com/vector-im)
