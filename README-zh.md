@@ -942,6 +942,7 @@ Awesome Mac
 * [Misskey](https://misskey-hub.net/) - Misskey是一个去中心化开源社交平台。[![][OSS]](https://github.com/misskey-dev/misskey)
 * [Mattermost](https://mattermost.com/download/) - 开源团队协作平台。 [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk 客户端，支持聊天和通话，可同时使用多个服务器上的账号。 [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]
+* [PointerBeam](https://mac.thequokkacompany.com/pointerbeam) - 在屏幕共享、演示和录屏中用激光高亮光标并在屏幕上进行标注的 Mac 应用。 [![][APP]](https://apps.apple.com/app/id6754533948)
 * [QQ](http://im.qq.com/macqq/index.shtml) - QQ for Mac App。![][FREE]
 * [Rambox](http://rambox.pro/) - 消息和电子邮件应用程序，将常见的Web应用程序组合成一个程序。 [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 * [Signal](https://signal.org/) - 畅所欲言来尝试一种别样的通讯体验吧。Signal 不仅提供各种常见的功能，还尤为注重隐私安全。![][FREE]

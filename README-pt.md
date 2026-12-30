@@ -1079,6 +1079,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Misskey](https://misskey-hub.net/) - A plataforma de microblogging interplanetária, de código aberto e totalmente gratuita, para todos os públicos! [![][OSS]](https://github.com/misskey-dev/misskey)
 * [Muzzle](https://muzzleapp.com/) - Um aplicativo simples para Mac que silencia notificações constrangedoras durante o compartilhamento de tela.
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Cliente do Nextcloud Talk para chat e chamadas, com contas em vários servidores. [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]
+* [PointerBeam](https://mac.thequokkacompany.com/pointerbeam) - Destaque o cursor como um laser e desenhe sobre a tela durante compartilhamentos de tela, apresentações e tutoriais. [![][APP]](https://apps.apple.com/app/id6754533948)
 * [Presentify](https://presentify.compzets.com/) - Um aplicativo para Mac que permite desenhar na tela durante chamadas, destacar o cursor e muito mais. ![][APP]
 * [Rambox](https://rambox.pro/) - Aplicativo de mensagens e e-mails que reúne aplicações web comuns em um só lugar. [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 * [Signal Desktop](https://signal.org/download/) - Rápido, simples, seguro. Privacidade que cabe no seu bolso. [![][OSS]](https://github.com/signalapp/Signal-Desktop)

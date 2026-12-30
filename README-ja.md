@@ -1190,6 +1190,7 @@ Awesome Mac
 * [Misskey](https://misskey-hub.net/) - 🌎 完全に無料でオープンな惑星間マイクロブログプラットフォーム 🚀 [![][OSS]](https://github.com/misskey-dev/misskey)
 * [Muzzle](https://muzzleapp.com/) - 画面共有中に恥ずかしい通知を非表示にするシンプルなMacアプリ。
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk のクライアント。チャットと通話に対応し、複数のサーバーのアカウントを同時に使えます。 [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]
+* [PointerBeam](https://mac.thequokkacompany.com/pointerbeam) - 画面共有やプレゼン、録画でカーソルをレーザー強調し、画面上に直接描けるMacアプリ。 [![][APP]](https://apps.apple.com/app/id6754533948)
 * [Presentify](https://presentify.compzets.com/) - 通話中に画面上に描画したり、カーソルをハイライトしたりできるMacアプリ。 ![][APP]
 * [Rambox](http://rambox.pro/) - 一般的なWebアプリケーションを1つにまとめたメッセージングおよびメールアプリ。 [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 * [Signal Desktop](https://signal.org/download/) - 高速、シンプル、セキュア。ポケットに収まるプライバシー。 [![][OSS]](https://github.com/signalapp/Signal-Desktop)
