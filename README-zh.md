@@ -1561,6 +1561,7 @@ Awesome Mac
 * [KextViewer](https://objective-see.com/products/kextviewr.html) - 查看所有在 OS 内核中加载的模块。
 * [KnockKnock](https://objective-see.com/products/knockknock.html) - “谁在那？” 查看Mac上持久安装的内容。
 * [LinkLiar](https://github.com/halo/LinkLiar) - 可以帮助你哄骗 Wi-Fi 和以太网接口的 MAC 地址。 [![][OSS]](https://github.com/halo/LinkLiar) ![][FREE]
+* [LockVault Sentinel](https://www.yflisoft.com/lockvault/) - 家长控制工具，可按日程拦截应用和网站，并用一个密码锁定文件。 [![][APP]](https://apps.apple.com/cn/app/id6806576953?platform=mac) ![][FREE] ![][NAT]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - 使用 Touch ID、Apple Watch 或密码锁定任意 macOS 应用，支持全屏模糊覆盖。 [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - 免费的macOS防火墙，旨在阻止未经授权（传出）的网络流量。 [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
 * [Murus](https://www.murusfirewall.com/) - 强大、灵活且易于理解使用的防火墙，官方提供多种不同的APP以提供不同功能的组合。最基础的免费版本`Murus Lite`是纯粹基于传入端口的防火墙，跟基于应用程序的macOS原生防火墙形成有效互补。![][FREE]

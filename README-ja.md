@@ -1603,6 +1603,7 @@ Awesome Mac
 * [KnockKnock](https://objective-see.com/products/knockknock.html) - Mac上に永続的にインストールされているものを確認。 [![][OSS]](https://github.com/objective-see/KnockKnock)
 * [LinkLiar](http://halo.github.io/LinkLiar) - macOS用のリンク層MACスプーフィングGUI。 [![][OSS]](https://github.com/halo/LinkLiar) ![][FREE]
 * [LockDown](https://objective-see.com/products/lockdown.html) - El Capitan用のセキュリティ構成設定を監査および修正するオープンソースツール。 [![][OSS]](https://bitbucket.org/objective-see/lockdown) ![][FREE]
+* [LockVault Sentinel](https://www.yflisoft.com/lockvault/) - スケジュールに従ってアプリやウェブサイトをブロックし、1つのパスワードでファイルをロックできるペアレンタルコントロールツール。 [![][APP]](https://apps.apple.com/app/id6806576953?platform=mac) ![][FREE] ![][NAT]
 * [LuLu](https://objective-see.com/products/lulu.html) - 不正な（送信）ネットワークトラフィックをブロックすることを目的とした無料のmacOSファイアウォール。 [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Touch ID、Apple Watch、またはパスワードで任意のmacOSアプリをロックし、全モニターにぼかしオーバーレイを表示するツール。 [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - マルウェアを検出・除去するセキュリティツール。 ![][FREE]
