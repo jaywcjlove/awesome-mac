@@ -367,6 +367,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - Tabbed style e-book reader for PDF, EPUB (DRM free), CHM, and MOBI. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - Comic library browser and reader for CBZ, CBR, CB7, CBT, and PDF files. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [Drop2Read](https://escapism-commits.github.io/Drop2Read/en/?utm_source=github&utm_medium=referral&utm_campaign=awesome_mac&utm_content=en) - Send books and documents from Finder to your Kindle using Apple Mail. [![][OSS]](https://github.com/escapism-commits/Drop2Read) ![][FREE]
+* [EchoShelf](https://ahzhangjing-maker.github.io/echoshelf/home/) - Local-first, zero-telemetry AI audiobook, bilingual ebook reader, and self-hosted music workspace supporting EPUB, M4B, PDF, Audiobookshelf, OPDS, OPML 2.0, and Obsidian/Anki export. [![][OSS]](https://github.com/ahzhangjing-maker/echoshelf) ![][FREE]
 * [iChm](https://github.com/NSGod/ichm) - Ebook reader for CHM (Microsoft Compiled HTML help) files. [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
 * [Kindle App](https://www.amazon.com/l/16571048011) - Amazon official reading app of kindle.
 * [Klib](https://klib.me/) - New way to manage highlights for Kindle and iBooks. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?platform=mac)

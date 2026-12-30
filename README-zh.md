@@ -1318,6 +1318,7 @@ Awesome Mac
 * [Comic Commander](https://krocon.de/products/comiccommander/) - 漫画库浏览器和阅读器，支持 CBZ、CBR、CB7、CBT 和 PDF 文件。 [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [Comic2Books](https://github.com/manueldidonna/comic2books) - 将漫画转换为电子书的工具。[![][OSS]](https://github.com/manueldidonna/comic2books) ![][FREE]
 * [Drop2Read](https://escapism-commits.github.io/Drop2Read/en/?utm_source=github&utm_medium=referral&utm_campaign=awesome_mac&utm_content=zh) - 通过 Apple 邮件直接从访达将电子书和文档发送到 Kindle。[![][OSS]](https://github.com/escapism-commits/Drop2Read) ![][FREE]
+* [EchoShelf](https://ahzhangjing-maker.github.io/echoshelf/home/) - 本地优先、零遥测的开源 AI 有声书与双语电子书阅读工作台，支持 EPUB、M4B、PDF、Audiobookshelf、OPDS、播客 OPML 2.0 与 Obsidian/Anki 笔记导出。[![][OSS]](https://github.com/ahzhangjing-maker/echoshelf) ![][FREE]
 * [Jane Reader](https://janereader.com/) - 阅读你的epub文件。无干扰阅读。 ![][FREE]
 * [Kindle App](https://apps.apple.com/cn/app/kindle-%E7%94%B5%E5%AD%90%E9%98%85%E8%AF%BB%E5%99%A8/id302584613?platform=mac) - 亚马逊 Kindle App 电子书阅读器。
 * [Klib](http://klib.me/cn/) - 全新的 Kindle、Apple Books 标注管理工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/klib-%E6%A0%87%E6%B3%A8-%E7%AC%94%E8%AE%B0%E7%AE%A1%E7%90%86/id1196268448?platform=mac)
