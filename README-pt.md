@@ -1377,6 +1377,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Helium](https://helium.computer/) - Navegador baseado em Chromium com foco em privacidade e bloqueio de anúncios integrado. [![][OSS]](https://github.com/imputnet/helium) ![][FREE]
 * [Hop Browser](https://hop.800liangshan.com/) - Navegador nativo com WebKit e servidor MCP local integrado, para agentes de IA trabalharem em um espaço separado enquanto você acompanha. [![][OSS]](https://github.com/ldd502966120-ux/hop-browser-open) ![][FREE]
 * [Lilo](https://getlilo.app/) - Navegador nativo com WebKit, espaços no estilo Arc, extensões do Chrome, abas de terminal na barra lateral e um servidor MCP integrado para agentes de IA. [![][OSS]](https://github.com/Alexays/Lilo) ![][FREE]
+* [Loon](https://loonbrowser.github.io/) - Navegador WebKit de código aberto com espaços no estilo Arc, abas fixadas e pastas, Peek, Split View, bloqueio integrado de anúncios e rastreadores e importação do Arc. [![][OSS]](https://github.com/picturesuo/loon) ![][FREE]
 * [Lun](https://lunbrowser.com/) - Navegador WebKit pequeno e silencioso, com abas na barra lateral, espaços, Split View, extensões do Chrome e importação do Arc. [![][OSS]](https://github.com/petterblaasmo/lun) ![][FREE]
 * [Microsoft Edge](https://www.microsoft.com/edge) - Microsoft Edge, baseado em Chromium, mas desenvolvido pela MS ![][FREE]
 * [Min](https://minbrowser.org/) - Navegador rápido e minimalista que protege sua privacidade. [![][OSS]](https://github.com/minbrowser/min) ![][FREE]
