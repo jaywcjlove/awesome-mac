@@ -1816,6 +1816,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Nifro](https://github.com/PathGao/Nifro) - Transforme sites em papéis de parede configuráveis para a área de trabalho, com visualizações separadas para cada tela. [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
 * [Numi](https://numi.io/) - Aplicativo de calculadora bonito para Mac. ![][FREE]
 * [NextDNS](https://nextdns.io/) - O novo firewall para a Internet moderna. ![][FREE]
+* [Omarchy Themes for Mac](https://crueber.github.io/apple-omarchy-themes/) - App da barra de menus para navegar, pré-visualizar e aplicar mais de 900 temas Omarchy e papéis de parede animados em vídeo. [![][OSS]](https://github.com/crueber/apple-omarchy-themes) ![][FREE]
 * [OpenDisplay](https://opendisplay.app) - Use um iPhone ou iPad sobrando como segunda tela para o seu Mac, por cabo (USB) ou via WiFi, com entrada por toque. [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
 * [Pake](https://pake.run/) - Transforme qualquer site em um app leve para a área de trabalho, com ícone, janela e entrada no Dock próprios.
 * [Panoply](https://github.com/anzal1/panoply) - Ferramentas gratuitas de arquivos que rodam no seu computador: PDF, imagens, vídeo e áudio, OCR, fotos de documento, busca instantânea de arquivos e mapa de disco. [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]
