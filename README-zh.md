@@ -1636,6 +1636,7 @@ Awesome Mac
 * [AirServer](http://www.airserver.com/Download) - 将手机投影到电脑上。
 * [Alfred](https://www.alfredapp.com/) - 效率神器。 [![][AL]](https://github.com/learn-anything/alfred-workflows#readme)
 * [AltStore](https://altstore.io/) - 非越狱 iOS 设备的替代应用商店。[![][OSS]](https://altstore.io/#Downloads) ![][FREE]
+* [AndroLaunch](https://aman-senpai.github.io/AndroLaunch/) - 从 Mac 菜单栏镜像 Android 屏幕、启动应用和传输文件。 [![][OSS]](https://github.com/aman-senpai/AndroLaunch) ![][FREE]
 * [Archivator](https://github.com/davidpraznik/Archivator) - 菜单栏压缩和解压工具，拖动文件到转盘上即可操作。 [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [Beamstream](https://getbeamstream.github.io) - 开源键盘启动器，支持剪贴板历史、文本片段、窗口布局和脚本扩展。 [![][OSS]](https://github.com/getbeamstream/beamstream) ![][FREE]
 * [BetterTouchTool](https://folivora.ai/) - 自定义触控板、鼠标和键盘的手势与快捷操作。
