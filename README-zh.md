@@ -817,6 +817,7 @@ Awesome Mac
 * [CoWork OS](https://coworkosapp.com) - 开源桌面 AI 智能体，可处理文件、浏览器和聊天应用中的任务，支持自带 API 密钥或本地模型。 [![][OSS]](https://github.com/CoWork-OS/CoWork-OS) ![][FREE]
 * [Cursor Voice](https://cursorvoice.app) - 常驻光标旁的语音助手，可看屏幕并通过 OpenAI Realtime API 控制应用。 [![][OSS]](https://github.com/cursorvoice/cursor-voice) ![][FREE]
 * [DataNexa](https://mingozacwu.github.io/datanexa-site/) - 开源的桌面端数据库 MCP 网关，把多种数据库聚合为一个具备只读防护且可审计的入口，供 AI Agent 访问。 [![][OSS]](https://github.com/MingoZacwu/DataNexa) ![][FREE]
+* [Daywake 日迹](https://daywake.website/?ref=github) - 纯本地 macOS 菜单栏与桌面工具，实时监控 Claude Code、Codex、Cursor、Antigravity、Gemini CLI 等 10 款 AI 工具 5h/7d 额度与转用提示，支持透明缓存省钱核算与 30 秒生成 2026 年度 AI 报告。 ![][FREE] ![][NAT]
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - 基于 DeepSeek Harness 的桌面 AI 工作区，可为网站任务创建并复用 WebMCP 工具。 [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
 * [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - 开源 AI 工作区，可在免费、本地或自有模型上运行 Claude Code、Codex、OpenCode 等编程代理。 [![][OSS]](https://github.com/JayDev-27/claude-desktop-ditto) ![][FREE]
 * [Doan](https://doan.design) - 开源应用和 CLI，让 Claude Code、Codex 等编程代理在你的代码仓库中以 HTML 画布绘制设计稿，你可以指向画框和元素与代理讨论。 [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
