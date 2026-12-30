@@ -1036,6 +1036,7 @@ Awesome Mac
 * [Mattermost](https://mattermost.com/) - 오픈 소스 팀 협업 플랫폼. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
 * [Meet Float](https://github.com/chdominguez/meet-float) - 통화 컨트롤을 갖춘 Safari용 Google Meet 오픈 소스 항상 위 플로팅 창. [![][OSS]](https://github.com/chdominguez/meet-float) ![][FREE]
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - 채팅과 통화를 지원하고 여러 서버의 계정을 함께 쓸 수 있는 Nextcloud Talk 클라이언트. [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]
+* [PointerBeam](https://mac.thequokkacompany.com/pointerbeam) - 화면 공유, 발표, 튜토리얼에서 커서를 레이저처럼 강조하고 화면 위에 그리는 Mac 앱. [![][APP]](https://apps.apple.com/app/id6754533948)
 * [Signal](https://signal.org/download/) - 빠르고 단순하며 안전한 메시징 앱. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/) - 팀 커뮤니케이션 및 협업 도구. ![][FREE]
 * [Supermessage](https://github.com/tairabun/supermessage) - 빠른 로컬 검색과 선택형 자체 모델 AI 어시스턴트를 갖춘 키보드 중심의 Apple 메시지 클라이언트. [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]
