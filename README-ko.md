@@ -1035,6 +1035,7 @@ Awesome Mac
 * [Lark](https://www.larksuite.com/en_us/) - 올인원 협업 스위트. ![][FREE]
 * [Mattermost](https://mattermost.com/) - 오픈 소스 팀 협업 플랫폼. [![][OSS]](https://github.com/mattermost/mattermost) ![][FREE]
 * [Meet Float](https://github.com/chdominguez/meet-float) - 통화 컨트롤을 갖춘 Safari용 Google Meet 오픈 소스 항상 위 플로팅 창. [![][OSS]](https://github.com/chdominguez/meet-float) ![][FREE]
+* [Navo Messenger](https://www.navo.im/) - Apple Silicon Mac용 비공식 Telegram 클라이언트로, 여러 계정을 전환하고 원하는 채팅에만 자동 번역을 켤 수 있습니다.
 * [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk) - 채팅과 통화를 지원하고 여러 서버의 계정을 함께 쓸 수 있는 Nextcloud Talk 클라이언트. [![][OSS]](https://github.com/nks-hub/nks-nextcloud-talk) ![][FREE]
 * [Signal](https://signal.org/download/) - 빠르고 단순하며 안전한 메시징 앱. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 * [Slack](https://slack.com/) - 팀 커뮤니케이션 및 협업 도구. ![][FREE]
