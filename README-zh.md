@@ -835,6 +835,7 @@ Awesome Mac
 * [Godmode Bot](https://usegodmode.com) - 把 Claude 订阅变成一组常驻智能体的 AI 同事，可在专属浏览器中用你的登录信息完成电脑上的工作。
 * [GroAsk](https://groask.com) - 可将选中文本发送给 AI 助手和命令行 Agent 的菜单栏启动器。
 * [Grux](https://gruxai.com) - 可读取当前活动窗口，并访问本地邮件、日历、备忘录和文件的菜单栏助手，支持自带 API 密钥或本地模型。 [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
+* [Hey Atu](https://heyatu.com/zh/) - 免费本地 Mac（macOS 13+，Apple Silicon 与 Intel）与 Linux AI Agent 工作台及远程 MCP 服务，支持 30+ 模型（自带 Claude、ChatGPT、Codex 订阅或 API Key）、端到端加密 iPhone 同步与实时远程桌面接管。 ![][FREE]
 * [Holler](https://fermium.ltd.uk/apps/holler/) - 为 AI agent 提供醒目响亮的通知：提示音、语音播报和屏幕大字，通过本地 MCP 服务器或 HTTP API 调用。 [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [Hone](https://github.com/dvd90/hone) - 在任意应用中选中文本后按快捷键，即可改进提示词或执行 AI 文本操作（改写、校对、翻译及自定义操作），使用你已有的 Claude、ChatGPT 或 Gemini 订阅，或 API 密钥。 [![][OSS]](https://github.com/dvd90/hone) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - 开源的 CLI 和 MCP 服务器，让 AI Agent 在后台操作任意 Mac 应用，每个动作约 178 毫秒，不抢焦点，也不移动你的鼠标指针。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]

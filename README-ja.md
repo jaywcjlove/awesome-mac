@@ -1079,6 +1079,7 @@ Awesome Mac
 * [Godmode Bot](https://usegodmode.com) - Claudeのサブスクリプションを、専用ブラウザであなたのログイン情報を使ってパソコン作業をこなす常駐エージェントのチームに変えるAI同僚。
 * [GroAsk](https://groask.com) - 選択したテキストをAIアシスタントやCLIエージェントに送れるメニューバーランチャー。
 * [Grux](https://gruxai.com) - アクティブなウィンドウを読み取り、ローカルのメール・カレンダー・メモ・ファイルにアクセスできるメニューバーアシスタント。自分のAPIキーまたはローカルモデルで動作。 [![][OSS]](https://github.com/dotcomjack/grux) ![][FREE] ![][NAT]
+* [Hey Atu](https://heyatu.com/ja/) - macOS 13+（Apple Silicon・Intel）と Linux 向けの無料ローカル AI エージェントワークスペース兼リモート MCP サーバー。Claude・ChatGPT・Codex など 30+ モデルに対応し、E2EE iPhone 同期とリアルタイムのリモートデスクトップ引き継ぎを備えます。 ![][FREE]
 * [Holler](https://fermium.ltd.uk/apps/holler/) - チャイム、読み上げ、画面いっぱいの大きな文字で知らせる AI エージェント向けの通知アプリで、ローカルの MCP サーバーまたは HTTP API から使える。 [![][OSS]](https://github.com/Fermium/holler) ![][FREE] ![][NAT]
 * [Hone](https://github.com/dvd90/hone) - 任意のアプリで選択したテキストに対し、ホットキーでプロンプトの改善や AI テキスト操作（書き換え、校正、翻訳、カスタム操作）を実行できる。Claude、ChatGPT、Gemini のサブスクリプションまたは API キーで動作する。 [![][OSS]](https://github.com/dvd90/hone) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - AIエージェントがあらゆるMacアプリをバックグラウンドで操作できるオープンソースのCLI兼MCPサーバー。1アクション約178ミリ秒で、フォーカスを奪わず、ポインタも動かさない。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
