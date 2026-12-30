@@ -809,6 +809,7 @@ Awesome Mac
 * [StepCast](https://stepcast.meloza.app) - 클릭 동작을 자동으로 기록해 인터랙티브 HTML 가이드, Markdown 매뉴얼, 민감 정보가 마스킹된 스크린샷으로 변환하는 메뉴 막대 앱으로, 로컬 검색 가능한 보관함과 무료 및 유료 요금제를 제공합니다. [![][OSS]](https://github.com/zhanghucheng/stepcast) ![][NAT]
 * [Tight Studio](https://tight.studio/) - 스마트 줌, 자막, AI 보이스오버를 지원하는 화면 녹화 도구입니다.
 * [TinyRecorder](https://www.tinyrecorder.app/en/) - 화면, 창, 앱, 시스템 오디오, 연결된 iPhone 또는 iPad를 녹화하는 가벼운 화면 녹화기로, 계속 유지 관리되는 QuickRecorder 포크입니다. [![][OSS]](https://github.com/33to9/TinyRecorder) ![][FREE]
+* [Yfli Screen Recorder](https://www.yflisoft.com/yfli-screen-recorder/) - 웹캠 오버레이, 실시간 주석, 온디바이스 AI 자막을 지원하는 화면 녹화 및 오디오 녹음 도구입니다. [![][APP]](https://apps.apple.com/app/id6779234891?platform=mac) ![][FREE] ![][NAT]
 
 ### 기타 도구
 
