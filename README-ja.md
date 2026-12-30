@@ -994,6 +994,7 @@ Awesome Mac
 * [Linger](https://withlinger.com/) - 画像、出典リンク、メモを保存し、キーワード検索とコレクションで整理できるローカルファーストのビジュアル資料ライブラリ。
 * [Louppe](https://louppe.eu/) - JPEG、RAW、動画のフォルダをそのまま閲覧し、キーボードで残すファイルを選んでコピーできる写真・動画ビューアー兼仕分けツール。ライブラリへの読み込みは不要。 [![][OSS]](https://github.com/murlexander/louppe-media-culler) ![][FREE] [![][APP]](https://apps.apple.com/app/louppe/id6820131477)
 * [LumaView](https://ixiehao.github.io/LumaView/en/) - フォルダ内の画像閲覧、EXIF 情報の確認、複数ページの PDF 閲覧に対応するシンプルなネイティブ画像ビューアー。 [![][OSS]](https://github.com/ixiehao/LumaView) ![][FREE]
+* [MachoRoll](https://machoroll.escapinggravity.ltd/) - Mac 上で似た写真をまとめ、グループごとに 1 枚を選び、色を変えずに投稿サイズに合わせて自動でトリミングします。 [![][APP]](https://apps.apple.com/jp/app/machoroll-photo-culling/id6821314693?l=en&platform=mac&pt=127615569&ct=mr1231-awmac&mt=12) ![][NAT]
 * [Mark Man](http://getmarkman.com/) - 高速な計測と仕様書作成。
 * [Mottie](https://recouse.me/apps/mottie/) - dotLottieファイル対応のQuick Look拡張機能を備えたネイティブLottieアニメーションプレーヤー。 ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id6743446238?pt=120474400&ct=awesome-mac&mt=8)
 * [Nucleo](https://nucleoapp.com/) - アイコンマネージャー。アイコンライブラリのインポート、エクスポート、カスタマイズ、変換。
