@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:45:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:36:22 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SapoWhisper</title>
+      <link>https://sapo.stevenacz.com/</link>
+      <guid isPermaLink="false">18411fc12a906d8ba4fc7f122518ac6ad9862aa7:SapoWhisper</guid>
+      <pubDate>Wed, 30 Dec 2026 18:36:22 GMT</pubDate>
+      <category>音频和视频</category>
+      <description>Category: 音频和视频
+App: SapoWhisper
+Description: 开源语音听写工具，通过全局快捷键录音，可在本机用 Whisper MLX 或可选的云端引擎转写，并把文字粘贴到当前应用。
+Website: https://sapo.stevenacz.com/
+Open Source: https://github.com/StevenACZ/SapoWhisper
+Commit: Add SapoWhisper to Voice-to-Text (#6286)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18411fc12a906d8ba4fc7f122518ac6ad9862aa7</description>
+      <content:encoded><![CDATA[Category: 音频和视频<br/>App: SapoWhisper<br/>Description: 开源语音听写工具，通过全局快捷键录音，可在本机用 Whisper MLX 或可选的云端引擎转写，并把文字粘贴到当前应用。<br/>Website: https://sapo.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/SapoWhisper<br/>Commit: Add SapoWhisper to Voice-to-Text (#6286)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18411fc12a906d8ba4fc7f122518ac6ad9862aa7]]></content:encoded>
+    </item>
     <item>
       <title>MacCare</title>
       <link>https://github.com/kaanuunl/MacCare</link>
@@ -727,20 +742,6 @@ Open Source: https://github.com/AnalyseDeCircuit/oxideterm
 Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094</description>
       <content:encoded><![CDATA[Category: 开发者工具 / 命令行应用<br/>App: OxideTerm<br/>Description: 基于 Rust + GPUI 构建的一体化高性能原生 SSH 客户端与终端，以更低内存管理更多会话。<br/>Website: https://oxideterm.app<br/>Open Source: https://github.com/AnalyseDeCircuit/oxideterm<br/>Commit: Add OxideTerm to Terminal Apps (EN/ZH/JA/KO/PT) (#6150)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/5467b317bbb39c6b0f83f07b973417878783d094]]></content:encoded>
-    </item>
-    <item>
-      <title>NimbleTab</title>
-      <link>https://github.com/zzzziqi/nimbletab</link>
-      <guid isPermaLink="false">1639eae6c5e8f9330f3eae7a6f229d6a66abe023:NimbleTab</guid>
-      <pubDate>Thu, 24 Dec 2026 12:04:57 GMT</pubDate>
-      <category>其它实用工具 / 窗口管理</category>
-      <description>Category: 其它实用工具 / 窗口管理
-App: NimbleTab
-Description: 开源窗口切换器，带实时预览，并提供编程代理可以使用的命令行。
-Open Source: https://github.com/zzzziqi/nimbletab
-Commit: Add NimbleTab to Window Management (#6149)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 窗口管理<br/>App: NimbleTab<br/>Description: 开源窗口切换器，带实时预览，并提供编程代理可以使用的命令行。<br/>Open Source: https://github.com/zzzziqi/nimbletab<br/>Commit: Add NimbleTab to Window Management (#6149)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1639eae6c5e8f9330f3eae7a6f229d6a66abe023]]></content:encoded>
     </item>
   </channel>
 </rss>
