@@ -2128,6 +2128,7 @@ Awesome Mac
 * [MaCursor](https://github.com/writronic/MaCursor) - macOS自定义光标主题工具。 [![][OSS]](https://github.com/writronic/MaCursor) ![][FREE]
 * [MagicQuit](https://magicquit.com/) - 自动退出不活跃应用以减少占用和桌面杂乱。 [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
 * [Matcha](https://github.com/jakeantelis/Matcha) - 保持 Mac 唤醒，提供可视化计时器和悬浮徽标，并可检测正在运行的 AI 编程智能体。 [![][OSS]](https://github.com/jakeantelis/Matcha) ![][FREE]
+* [Modiv](https://github.com/ezBuilder/modiv) - 基于 Swift + Rust 的原生 macOS 平台，将 MX Master HID++、显示器 DDC 唤醒自动恢复、窗口分屏、剪贴板 OCR、ProcessTap 音频混音、磁盘旭日图等 26 款实用工具整合为约 47 MB 单一应用，卸载零残留。 [![][OSS]](https://github.com/ezBuilder/modiv) ![][FREE]
 * [Monity](http://www.monityapp.com/) - 帮助用户实时监控系统的一款非常漂亮的软件。
 * [Mounty](http://enjoygineering.com/mounty/) - NTFS 分区读写组件。![][FREE]
 * [NitroShare](https://nitroshare.net/) - 跨平台网络文件传输应用程序。 [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]

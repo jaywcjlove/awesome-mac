@@ -1657,6 +1657,7 @@ Awesome Mac
 * [Lucid](https://lucid-wallpaper.vercel.app) - 우주, 자연, 바다 루프 영상과 Apple Aerials를 모든 디스플레이에 보여 주는 4K 라이브 배경화면 앱. [![][OSS]](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ![][FREE]
 * [MirrorAct](https://mirroract.com) - iPhone, iPad, Android 휴대폰을 케이블 또는 무선으로 미러링하고 기기 프레임을 씌워 녹화할 수 있는 오픈 소스 앱입니다. [![][OSS]](https://github.com/sopitz/MirrorAct) ![][FREE] ![][NAT]
 * [Mirrorcord](https://az-13.github.io/mirrorcord/) - iPhone 미러링을 쓸 수 없는 Mac에서 USB로 연결한 iPhone을 창에 띄워 보고 조작하는 오픈 소스 앱입니다. [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
+* [Modiv](https://github.com/ezBuilder/modiv) - MX Master HID++, 디스플레이 DDC 자동 복원, 창 스냅, 클립보드 OCR, ProcessTap 오디오 믹서, 디스크 맵 등 26종 Mac 유틸리티를 약 47 MB 단일 Swift + Rust 네이티브 앱(삭제 잔여 0 Byte)으로 통합한 플랫폼. [![][OSS]](https://github.com/ezBuilder/modiv) ![][FREE]
 * [Nifro](https://github.com/PathGao/Nifro) - 웹사이트를 설정 가능한 데스크톱 배경화면으로 바꾸고, 디스플레이마다 별도 화면을 설정할 수 있습니다. [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
 * [DisplayBuddy](https://displaybuddy.app) - 외부 디스플레이의 밝기, 대비, 입력 소스를 제어하는 도구.
 * [OpenDisplay](https://opendisplay.app) - 여분의 iPhone이나 iPad를 USB 또는 WiFi로 Mac의 보조 디스플레이로 사용하는 도구 (터치 입력 지원). [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
