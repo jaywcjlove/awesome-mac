@@ -144,6 +144,7 @@ A curated list of useful command line apps
 ## Developer
 
 * [agentsync](https://github.com/x0c/agentsync) - Sync Claude Code, Cursor, and Codex rules, skills, and MCP configs from one local source of truth. [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
+* [aheno](https://github.com/farilyaz/ahenobarbus) - Load balancer for AI agents: heavy builds and tests from Claude Code, Codex and others take turns, and jobs slow or pause when a Mac gets hot or runs out of memory. [![][OSS]](https://github.com/farilyaz/ahenobarbus) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Switch Claude Code and Codex CLI accounts by hand or automatically near a limit, and see each account's 5-hour and weekly usage. [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - Switch Claude Code, Codex, Gemini and Antigravity CLI accounts with named profiles and per-repository account guards. [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - Terminal session manager to run Claude Code, Codex, OpenCode, and Cursor side by side in tmux and continue from iPhone or Mac. [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]

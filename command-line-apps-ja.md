@@ -146,6 +146,7 @@ Awesome Command Line Apps
 ## 開発者向け
 
 * [agentsync](https://github.com/x0c/agentsync) - 単一のローカル設定ソースから Claude Code、Cursor、Codex などのルール・Skills・MCP 設定を同期。 [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
+* [aheno](https://github.com/farilyaz/ahenobarbus) - AI エージェント向けロードバランサー。Claude Code や Codex などの重いビルドとテストを順番に実行し、Mac が熱くなったりメモリが不足したりするとジョブを遅くしたり一時停止したりする。 [![][OSS]](https://github.com/farilyaz/ahenobarbus) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Claude CodeとCodex CLIのアカウントを手動で、または上限が近づいたときに自動で切り替え、各アカウントの5時間と週ごとの使用量を表示。 [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - 名前付きプロファイルでClaude Code、Codex、Gemini、Antigravity CLIのアカウントを切り替え、リポジトリごとに使うアカウントを固定。 [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - ターミナルで Claude Code、Codex、OpenCode、Cursor を並べて実行し、iPhone や Mac から続けられるセッションマネージャー。 [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
