@@ -2406,6 +2406,7 @@ Awesome Mac
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - PC（Windows、Mac、Linux、Steam Link）向けGameStreamクライアント。 [![][OSS]](https://github.com/moonlight-stream/moonlight-qt) ![][FREE]
 * [Parsec](https://parsec.app) - 低遅延のリモートデスクトップ兼ゲームストリーミングツール。
 * [paneshare](https://nexobe.github.io/paneshare/) - 個々の macOS ウィンドウを、別の Mac 上のネイティブウィンドウとして共有します。 [![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
+* [Proteus](https://argonixy.com/proteus/) - ローカルネットワーク経由で、Apple シリコン搭載 Mac や Ubuntu デスクトップを別の Mac に表示して操作できるアプリ。古い iMac をワイヤレスモニターとしても使える（有料）。
 * [RealVNC](https://www.realvnc.com) - デスクトップとモバイルのリモートアクセスのためのオリジナルかつ最高のソフトウェア。
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 複数プロトコルの接続をまとめて管理できるリモート接続クライアント。 ![][FREE]
 * [RustDesk](https://rustdesk.com/) - もう一つのリモートデスクトップソフトウェア。 [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
