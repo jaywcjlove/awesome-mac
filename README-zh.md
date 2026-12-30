@@ -2301,6 +2301,7 @@ Awesome Mac
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - 高画质且低延时的游戏串流 [![][OSS] ![][FREE]](https://github.com/moonlight-stream/moonlight-qt)
 * [Parsec](https://parsec.app/) - 低延迟远程桌面与游戏串流工具。
 * [paneshare](https://nexobe.github.io/paneshare/) - 在多台 Mac 之间以原生窗口共享单个 macOS 窗口。[![][OSS]](https://github.com/nexobe/paneshare) ![][FREE]
+* [PicoFrame](https://github.com/viktor-silakov/picoframe) - 适用于 Apple Silicon Mac 的远程桌面，主机端与原生查看器合为一个 610 KiB 的下载包。 [![][OSS]](https://github.com/viktor-silakov/picoframe) ![][FREE]
 * [RealVNC](https://www.realvnc.com) 是一款免费的远程控制跨多平台的程序。 ![][FREE]
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - 管理多种协议远程连接的客户端。 ![][FREE]
 * [RustDesk](https://rustdesk.com/) - 一个开源的远程桌面应用程序，为自托管而设计。[![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
