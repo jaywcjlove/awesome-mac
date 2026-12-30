@@ -1665,6 +1665,7 @@ Awesome Mac
 * [Phosphene](https://kagerou.glass/phosphene/) - 어떤 동영상이든 macOS 배경화면으로 사용하세요. 데스크톱과 잠금 화면을 지원하며 시스템 설정에서 직접 선택합니다. [![][OSS]](https://github.com/kageroumado/phosphene) ![][FREE]
 * [MagicWall](https://github.com/davidullo/magicwall) - 로컬 동영상을 데스크톱 배경화면으로 설정합니다. [![][OSS]](https://github.com/davidullo/magicwall)
 * [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - macOS 27에서 Apple Intelligence를 끄고 다운로드된 모델을 삭제하는 오픈소스 명령줄 도구. [![][OSS]](https://github.com/omlahore/RemoveMacAI) ![][FREE] ![][NAT]
+* [Renderd](https://renderd.adith.xyz) - 로컬 네트워크를 통해 Windows, Linux, Mac 노트북을 보조 디스플레이로 사용할 수 있는 오픈 소스 앱. [![][OSS]](https://github.com/Ad1th/Renderd) ![][FREE]
 * [Sidelight](https://github.com/second-light/sidelight) - Apple 기기에 IPA를 설치하고, 7일이 지나기 전에 자동으로 갱신하며, GitHub에서 최신 버전으로 유지해 주는 무료 사이드로더입니다. [![][OSS]](https://github.com/second-light/sidelight) ![][FREE]
 * [Uptick](https://chengffei.github.io/uptick/) - App Store, Sparkle, Electron 업데이트 피드, Homebrew에서 업데이트를 찾고 설치 전에 다운로드를 검증하는 오픈소스 앱 업데이터. [![][OSS] ![][FREE]](https://github.com/chengffei/uptick)
 * [Velvane](https://github.com/aonetimeusername/velvane) - 라이브 배경화면, 음악과 파일을 위한 노치 아일랜드, 그리고 데스크탑에 놓는 시계·텍스트·사진. [![][OSS]](https://github.com/aonetimeusername/velvane) ![][FREE] ![][NAT]

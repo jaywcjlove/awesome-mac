@@ -2006,6 +2006,7 @@ Awesome Mac
 * [MagicWall](https://github.com/davidullo/magicwall) - ローカル動画をデスクトップの壁紙に設定。 [![][OSS]](https://github.com/davidullo/magicwall)
 * [Plash](https://sindresorhus.com/plash) - 任意のWebサイトをデスクトップの壁紙に設定。 [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
 * [rem](https://github.com/jasonjmcghee/rem) - Macで表示したすべてをローカルに記録し、検索可能にするオープンソースのアプローチ。 [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]
+* [Renderd](https://renderd.adith.xyz) - Windows、Linux、Mac のノートPCを、ローカルネットワーク経由でセカンドディスプレイとして使えるオープンソースアプリ。 [![][OSS]](https://github.com/Ad1th/Renderd) ![][FREE]
 * [Rewind](https://www.rewind.ai/) - 画面と音声の履歴を記録して検索できるツール。
 * [Screencap](https://screencaping.com) - Macの画面で見たものを検索したり、昨日何をしていたかエージェントに聞いたりできます。 [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
 * [Sidelight](https://github.com/second-light/sidelight) - Apple デバイスに IPA をインストールし、7 日の期限が切れる前に自動で再署名し、GitHub から最新版に保つ無料のサイドローダー。 [![][OSS]](https://github.com/second-light/sidelight) ![][FREE]

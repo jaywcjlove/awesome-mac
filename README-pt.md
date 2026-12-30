@@ -1820,6 +1820,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MagicWall](https://github.com/davidullo/magicwall) - Defina vídeos locais como papéis de parede da área de trabalho. [![][OSS]](https://github.com/davidullo/magicwall)
 * [Plash](https://sindresorhus.com/plash) - Transforme qualquer site no seu papel de parede da área de trabalho. [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
 * [rem](https://github.com/jasonjmcghee/rem) - Uma abordagem de código aberto para gravar localmente e permitir a busca em tudo o que você vê no seu Mac. [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]
+* [Renderd](https://renderd.adith.xyz) - App de código aberto que usa um notebook com Windows, Linux ou macOS como segunda tela pela sua própria rede. [![][OSS]](https://github.com/Ad1th/Renderd) ![][FREE]
 * [Rewind](https://www.rewind.ai/) - Histórico pesquisável da sua atividade de tela e áudio.
 * [SlowQuitApps](https://github.com/dteoh/SlowQuitApps) - Um app para OS X que adiciona um atraso global de 1 segundo ao atalho Cmd-Q. [![][OSS] ![][FREE]](https://github.com/dteoh/SlowQuitApps)
 * [Speediness](https://sindresorhus.com/speediness) - Verifique sua velocidade de internet. ![][FREE] [![][APP]](https://apps.apple.com/app/id1596706466?platform=mac)

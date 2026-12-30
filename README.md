@@ -2032,6 +2032,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MagicWall](https://github.com/davidullo/magicwall) - Set local videos as desktop wallpapers. [![][OSS]](https://github.com/davidullo/magicwall)
 * [Plash](https://sindresorhus.com/plash) - Make any website your desktop wallpaper. [![][OSS]](https://github.com/sindresorhus/Plash) ![][FREE] [![][APP]](https://apps.apple.com/us/app/plash/id1494023538?platform=mac)
 * [rem](https://github.com/jasonjmcghee/rem) - An open source approach to locally record and enable searching everything you view on your Mac. [![][OSS]](https://github.com/jasonjmcghee/rem) ![][FREE]
+* [Renderd](https://renderd.adith.xyz) - Open-source app that uses a Windows, Linux or Mac laptop as a second display over your own network. [![][OSS]](https://github.com/Ad1th/Renderd) ![][FREE]
 * [Rewind](https://www.rewind.ai/) - Searchable history of your screen and audio activity.
 * [Screencap](https://screencaping.com) - Find anything you saw on your Mac, or ask your agent what you did yesterday. [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
 * [Sidelight](https://github.com/second-light/sidelight) - Free sideloader that installs IPAs on your Apple devices, renews them before the 7 days run out and keeps them updated from GitHub. [![][OSS]](https://github.com/second-light/sidelight) ![][FREE]
