@@ -1028,6 +1028,7 @@ Awesome Mac
 * [DingTalk](https://www.dingtalk.com/en) - 팀 커뮤니케이션과 협업을 위한 플랫폼. ![][FREE]
 * [Discord](https://discord.com/) - 음성, 텍스트, 커뮤니티 중심의 채팅 플랫폼. ![][FREE]
 * [Element](https://element.io/) - 안전한 메시징 및 협업 도구. [![][OSS]](https://github.com/vector-im) ![][FREE]
+* [Fenhao](https://fenhao.app/) - 독립 샌드박스, 커스텀 아이콘, 전역 단축키 및 외장 SSD 채팅 기록 저장을 지원하는 무료 오프라인 네이티브 macOS WeChat 4.x 다중 계정 관리자입니다. ![][FREE] ![][NAT]
 * [Ferdium](https://ferdium.org/) - 여러 웹 앱을 한곳에 모아 쓰는 메시징 워크스페이스. [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
 * [FinchGram](https://www.finchgram.com/) - 스크린샷 도구, WebDAV 다운로드, AI 어시스턴트용 선택형 MCP 연결을 갖춘 TDLib 기반 비공식 오픈 소스 Telegram 클라이언트. [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
 * [Franz](http://meetfranz.com/) - 여러 채팅 서비스를 한곳에 모아 쓰는 메시징 앱. ![][FREE]
