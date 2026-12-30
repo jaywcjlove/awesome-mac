@@ -1642,6 +1642,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 ## Proxy and VPN Tools
 
 * [Algo](https://github.com/trailofbits/algo) - Personal IPSEC VPN in the cloud. [![][OSS]](https://github.com/trailofbits/algo)
+* [Appidge](https://appidge.com) - Per-app proxy routing that sends each app through your own SOCKS5 or HTTP proxy, connects it directly, or blocks it. ![][NAT]
 * [ClashBar](https://clashbar.sitoi.workers.dev) - mihomo-powered menu bar proxy client. [![][OSS]](https://github.com/Sitoi/ClashBar) ![][FREE] ![][NAT]
 * [ClashX Guide](https://clashx.tech) - Guides and troubleshooting tools for ClashX. ![][FREE]
 * [Cloudflare WARP](https://1.1.1.1/) - Secure network service that routes traffic through Cloudflare. ![][FREE]

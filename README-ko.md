@@ -1351,6 +1351,7 @@ Awesome Mac
 
 ## 프록시 및 VPN 도구
 
+* [Appidge](https://appidge.com) - 앱별로 보유한 SOCKS5 또는 HTTP 프록시 사용, 직접 연결, 차단을 선택하는 프록시 라우팅 도구. ![][NAT]
 * [Clash](https://github.com/Dreamacro/clash) - 규칙 기반 터널. [![][OSS]](https://github.com/Dreamacro/clash) ![][FREE]
 * [ClashBar](https://clashbar.vercel.app/) - mihomo 기반 메뉴 막대 프록시 클라이언트. [![][OSS]](https://github.com/Sitoi/ClashBar) ![][FREE] ![][NAT]
 * [ClashX Guide](https://clashx.tech) - ClashX용 가이드와 문제 해결 도구. ![][FREE]

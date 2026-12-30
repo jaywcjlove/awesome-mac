@@ -1480,6 +1480,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 ## Ferramentas de Proxy e VPN
 
 * [Algo](https://github.com/trailofbits/algo) - VPN IPSEC pessoal na nuvem. [![][OSS]](https://github.com/trailofbits/algo)
+* [Appidge](https://appidge.com) - Roteamento de proxy por aplicativo: envia cada app pelo seu próprio proxy SOCKS5 ou HTTP, conecta diretamente ou bloqueia. ![][NAT]
 * [ClashBar](https://clashbar.sitoi.workers.dev) - Cliente de proxy na barra de menus com tecnologia mihomo. [![][OSS]](https://github.com/Sitoi/ClashBar) ![][FREE] ![][NAT]
 * [ClashX Guide](https://clashx.tech) - Guias e ferramentas de solução de problemas para o ClashX. ![][FREE]
 * [Cloudflare WARP](https://1.1.1.1/) - Serviço de rede seguro que roteia o tráfego pela Cloudflare. ![][FREE]
