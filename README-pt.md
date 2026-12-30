@@ -2174,6 +2174,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [HopToDesk](https://www.hoptodesk.com/) - Ferramenta de área de trabalho remota e suporte remoto de código aberto, com sessões criptografadas de ponta a ponta. [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - Cliente GUI para FRP que disponibiliza serviços locais na internet com um clique. [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - Cliente GameStream para PCs (Windows, Mac, Linux e Steam Link). [![][OSS]](https://github.com/moonlight-stream/moonlight-qt) ![][FREE]
+* [NoSleep](https://nosleepapp.com) - Mantém o MacBook funcionando com a tampa fechada e mostra a tela ao vivo no celular ou em qualquer navegador, com controle de mouse e teclado.
 * [Parsec](https://parsec.app) - Ferramenta de área de trabalho remota e streaming de jogos de baixa latência.
 * [RealVNC](https://www.realvnc.com) - O software original e melhor para acesso remoto em desktop e dispositivos móveis.
 * [RoyalTSX](https://www.royalapps.com/ts/mac/features) - Gerenciador de conexões remotas para vários protocolos. ![][FREE]
