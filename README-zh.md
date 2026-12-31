@@ -572,6 +572,7 @@ Awesome Mac
 * [Monodraw](https://helftone.com/) - macOS 平台上强大的 ASCII 设计流程编辑器。 [![][APP]](https://apps.apple.com/cn/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - 专业照片后期制作工具，Google 收购后免费![][FREE]
 * [openSolid](https://github.com/winterlzd/openSolid) - 参数化 CAD 原型，可从草图创建零件并生成工程图。
+* [outprinted](https://outprinted.com) - 本地优先的开源参数化 CAD 桌面应用与 MCP 服务器，面向 3D 打印：编程智能体编写可编辑的 Python（build123d）零件，支持实时参数滑块、可打印性检查、本地 MuJoCo 物理仿真、线性弹性 FEA 与 OrcaSlicer 切片。 [![][OSS]](https://github.com/outprinted/outprinted) ![][FREE]
 * [RawTherapee](https://rawtherapee.com/) - 免费的跨平台原始图像处理程序。![][FREE] [![][OSS]](https://github.com/Beep6581/RawTherapee)
 * [Paintbrush](http://paintbrush.sourceforge.net/) - 位图图像编辑器。[![][OSS]](https://sourceforge.net/projects/paintbrush/files/) ![][FREE]
 * [Pencil2D](https://www.pencil2d.org) - 制作2D手绘动画的简单直观的工具。 [![][OSS]](https://github.com/pencil2d/pencil) ![][FREE]

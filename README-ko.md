@@ -727,6 +727,7 @@ Awesome Mac
 * [MakeHuman](http://www.makehumancommunity.org) - 강력하고 무료인 3D 인간 모델러. ![][FREE]
 * [Monodraw](http://monodraw.helftone.com) - Mac용 강력한 ASCII 아트 편집기. [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [openSolid](https://github.com/winterlzd/openSolid) - 스케치로 부품을 모델링하고 도면을 생성할 수 있는 파라메트릭 CAD 프로토타입.
+* [outprinted](https://outprinted.com) - 3D 프린팅을 위한 로컬 우선 오픈 소스 파라메트릭 CAD 데스크톱 앱 겸 MCP 서버. 코딩 에이전트가 편집 가능한 Python(build123d) 부품을 작성하며 실시간 슬라이더, 출력 가능성 검사, 로컬 MuJoCo 물리 시뮬레이션, 선형 탄성 FEA, OrcaSlicer 슬라이싱을 지원합니다. [![][OSS]](https://github.com/outprinted/outprinted) ![][FREE]
 * [Paintbrush](http://paintbrush.sourceforge.net/) - 비트맵 이미지 편집기. [![][OSS]](https://sourceforge.net/projects/paintbrush/files/) ![][FREE]
 * [Pixelmator Pro](http://www.pixelmator.com/pro/) - Mac을 위한 모든 기능을 갖춘 이미지 편집기.
 * [Pika](https://superhighfives.com/pika) - 오픈 소스 색상 선택 앱. [![][OSS]](https://github.com/superhighfives/pika)

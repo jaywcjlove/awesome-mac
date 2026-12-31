@@ -842,6 +842,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Monodraw](https://monodraw.helftone.com) - Powerful ASCII art editor designed for the Mac. [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - Nik Collection by DxO.
 * [openSolid](https://github.com/winterlzd/openSolid) - Parametric CAD prototype for modeling parts from sketches and generating engineering drawings.
+* [outprinted](https://outprinted.com) - Local-first parametric CAD desktop app and MCP server for 3D printing: coding agents write editable Python (build123d) parts with live sliders, printability checks, local MuJoCo physics, linear-elastic FEA, and OrcaSlicer slicing. [![][OSS]](https://github.com/outprinted/outprinted) ![][FREE]
 * [Paintbrush](https://paintbrush.sourceforge.net/) - Bitmap image editor. [![][OSS]](https://sourceforge.net/projects/paintbrush/files/) ![][FREE]
 * [Pencil2D](https://www.pencil2d.org) - A easy, intuitive tool to make 2D hand-drawn animations. [![][OSS]](https://github.com/pencil2d/pencil) ![][FREE]
 * [Pixelmator](https://www.pixelmator.com/mac/) - Full-featured image editor for Mac.
