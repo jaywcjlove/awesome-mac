@@ -1941,6 +1941,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - Ferramenta de produtividade para texto com barra de ações personalizável e extensões de IA. [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
 * [Table Habit](https://github.com/FriesI23/mhabit) – Rastreador de hábitos com gráficos de progresso e sincronização offline. ![][OSS] [![][APP]](https://apps.apple.com/us/app/table-habit/id6744886469?platform=mac)
 * [Takeline](https://github.com/Bouliw/takeline) - Fork do Textream que acompanha a sua voz em francês e inglês inteiramente no Mac, com detecção de regravações e comandos de voz. [![][OSS]](https://github.com/Bouliw/takeline) ![][FREE]
+* [Tassel](https://tassel.designmastersolutions.com/pt/) - Mantém os favoritos iguais no Safari, Chrome, Edge, Brave e Firefox do mesmo Mac, sem conta. ![][FREE] [![][APP]](https://apps.apple.com/us/app/tassel-bookmark-sync/id6831959693?mt=12)
 * [Time Out](https://www.dejal.com/timeout/) - Lembretes fáceis de pausas, com micropausas e personalização flexível, se você quiser. ![][FREE] [![][APP]](https://apps.apple.com/us/app/time-out-break-reminders/id402592703?platform=mac)
 * [TimeScribe](https://timescribe.app/) - Registro de tempo de trabalho simples e gratuito. [![][OSS] ![][FREE]](https://github.com/WINBIGFOX/TimeScribe)
 * [Timing](https://timingapp.com/) - Rastreamento automático de tempo com insights de produtividade e registros prontos para faturamento.
