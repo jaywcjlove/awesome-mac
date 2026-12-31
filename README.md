@@ -1883,6 +1883,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Spaced](https://sindresorhus.com/spaced) - Organize your menu bar items into groups. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - Shows used and free space of every disk in the menu bar (ring, bar or numbers) and in desktop widgets, with warning colors. [![][OSS]](https://github.com/DenisVisualStudio/SpaceGlance) ![][FREE] ![][NAT]
 * [StableBar](https://stablebar.app) - Customizable menu bar replacement with themes, widgets, popups and AeroSpace, yabai or OmniWM workspaces. [![][OSS]](https://github.com/Seb-GRAF/StableBar) ![][FREE] ![][NAT]
+* [SteadyBar](https://clane.app/steadybar/) - Shows which app or AI coding session is filling your Mac's memory, and lets you pause or end it before the Mac freezes. ![][FREE]
 * [Streaker](https://github.com/jamieweavis/streaker) - GitHub contribution streak tracking menubar app. [![][OSS] ![][FREE]](https://github.com/jamieweavis/streaker)
 * [Swamp Converter](https://github.com/aansonsa/swamp-converter) - Menu bar file converter: drag a file, tap a key and drop it on a wheel to convert video, audio, images and PDFs. [![][OSS]](https://github.com/aansonsa/swamp-converter) ![][FREE] ![][NAT]
 * [SwiftBar](https://github.com/swiftbar/SwiftBar/) - Powerful macOS menu bar customization tool. [![][OSS] ![][FREE]](https://github.com/swiftbar/SwiftBar/)
