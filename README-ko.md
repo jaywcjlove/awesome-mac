@@ -1916,7 +1916,7 @@ Awesome Mac
 ### 정식 사이트
 
 * [alternativeTo](http://alternativeto.net/) - 소프트웨어 대안 검색 커뮤니티.
-* [Damn Fine Apps](https://damnfineapps.com/mac) - 용도별로 Mac 앱을 비교하고 추가 비용이 드는 기능을 확인하세요.
+* [Damn Fine Apps](https://damnfineapps.com/mac) - 인기 Mac 앱을 대체할 인디 앱을 찾고 기능과 가격을 비교할 수 있습니다.
 * [ProductHunt](https://www.producthunt.com/topics/mac) - 새로운 최고의 Mac 앱을 발견하는 곳.
 * [Slant](https://www.slant.co) - 소프트웨어를 비교하고 커뮤니티 추천을 살펴볼 수 있는 플랫폼.
 
