@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:45:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:53:56 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>BasicTimer</title>
+      <link>https://mustafasahin0.github.io/BasicTimer/</link>
+      <guid isPermaLink="false">d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3:BasicTimer</guid>
+      <pubDate>Thu, 31 Dec 2026 13:53:56 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: BasicTimer
+Description: Temporizador regressivo e Pomodoro nativo ultraminimalista em Objective-C puro para a barra de menus (~13 MB de RAM, 0,0% de CPU ociosa, binário universal de 220 KB) com predefinições personalizáveis, barra de progresso fina e automação via URL scheme.
+Website: https://mustafasahin0.github.io/BasicTimer/
+Open Source: https://github.com/mustafasahin0/BasicTimer
+Commit: Add BasicTimer to Menu Bar Tools (#6292)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: BasicTimer<br/>Description: Temporizador regressivo e Pomodoro nativo ultraminimalista em Objective-C puro para a barra de menus (~13 MB de RAM, 0,0% de CPU ociosa, binário universal de 220 KB) com predefinições personalizáveis, barra de progresso fina e automação via URL scheme.<br/>Website: https://mustafasahin0.github.io/BasicTimer/<br/>Open Source: https://github.com/mustafasahin0/BasicTimer<br/>Commit: Add BasicTimer to Menu Bar Tools (#6292)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3]]></content:encoded>
+    </item>
     <item>
       <title>anclav</title>
       <link>https://anclav.sh</link>
@@ -727,20 +742,6 @@ Open Source: https://github.com/omesser/fidget
 Commit: Add Fidget to General Tools (#6043)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Fidget<br/>Description: Um pet de desktop que você pode cutucar, arremessar ou possuir e controlar como um jogo de plataforma na sua área de trabalho, e que conversa com você no tom do personagem pelo agente de IA que você já usa.<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
-    </item>
-    <item>
-      <title>Stay Awake Timer</title>
-      <link>https://github.com/sailjkeee/stay-awake-timer</link>
-      <guid isPermaLink="false">32657159288af4f5af586fca400246bd7e47fe97:Stay Awake Timer</guid>
-      <pubDate>Mon, 21 Dec 2026 02:53:30 GMT</pubDate>
-      <category>Utilitários / Ferramentas Relacionadas ao Sistema</category>
-      <description>Category: Utilitários / Ferramentas Relacionadas ao Sistema
-App: Stay Awake Timer
-Description: Evite que o Mac entre em repouso por um período definido e acompanhe a contagem regressiva na barra de menus.
-Open Source: https://github.com/sailjkeee/stay-awake-timer
-Commit: Add Stay Awake Timer to System Related Tools (#6022)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: Stay Awake Timer<br/>Description: Evite que o Mac entre em repouso por um período definido e acompanhe a contagem regressiva na barra de menus.<br/>Open Source: https://github.com/sailjkeee/stay-awake-timer<br/>Commit: Add Stay Awake Timer to System Related Tools (#6022)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97]]></content:encoded>
     </item>
   </channel>
 </rss>

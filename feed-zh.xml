@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:45:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:53:56 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>BasicTimer</title>
+      <link>https://mustafasahin0.github.io/BasicTimer/</link>
+      <guid isPermaLink="false">d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3:BasicTimer</guid>
+      <pubDate>Thu, 31 Dec 2026 13:53:56 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: BasicTimer
+Description: 极简纯 Objective-C 原生菜单栏倒计时与番茄钟工具（约 13 MB 内存、空闲 0.0% CPU、220 KB 通用二进制），支持自定义预设、进度细线和 URL Scheme 自动化。
+Website: https://mustafasahin0.github.io/BasicTimer/
+Open Source: https://github.com/mustafasahin0/BasicTimer
+Commit: Add BasicTimer to Menu Bar Tools (#6292)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: BasicTimer<br/>Description: 极简纯 Objective-C 原生菜单栏倒计时与番茄钟工具（约 13 MB 内存、空闲 0.0% CPU、220 KB 通用二进制），支持自定义预设、进度细线和 URL Scheme 自动化。<br/>Website: https://mustafasahin0.github.io/BasicTimer/<br/>Open Source: https://github.com/mustafasahin0/BasicTimer<br/>Commit: Add BasicTimer to Menu Bar Tools (#6292)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3]]></content:encoded>
+    </item>
     <item>
       <title>anclav</title>
       <link>https://anclav.sh/zh/</link>
@@ -729,20 +744,6 @@ Open Source: https://github.com/nks-hub/ownnotes
 Commit: Add OwnNotes to Note-taking (#6171)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/931c30cc718bc712d43a68b6cf9160794a791dce</description>
       <content:encoded><![CDATA[Category: 阅读与写作工具 / 笔记<br/>App: OwnNotes<br/>Description: Nextcloud Notes 客户端，笔记可离线使用，并以 Markdown 文件同步。<br/>Open Source: https://github.com/nks-hub/ownnotes<br/>Commit: Add OwnNotes to Note-taking (#6171)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/931c30cc718bc712d43a68b6cf9160794a791dce]]></content:encoded>
-    </item>
-    <item>
-      <title>OwnTalk</title>
-      <link>https://github.com/nks-hub/nks-nextcloud-talk</link>
-      <guid isPermaLink="false">c0f6272acafa83c89972e6cafb313965734797f4:OwnTalk</guid>
-      <pubDate>Fri, 25 Dec 2026 06:31:05 GMT</pubDate>
-      <category>通信</category>
-      <description>Category: 通信
-App: OwnTalk
-Description: Nextcloud Talk 客户端，支持聊天和通话，可同时使用多个服务器上的账号。
-Open Source: https://github.com/nks-hub/nks-nextcloud-talk
-Commit: Add OwnTalk to Collaboration and Team Tools (#6170)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4</description>
-      <content:encoded><![CDATA[Category: 通信<br/>App: OwnTalk<br/>Description: Nextcloud Talk 客户端，支持聊天和通话，可同时使用多个服务器上的账号。<br/>Open Source: https://github.com/nks-hub/nks-nextcloud-talk<br/>Commit: Add OwnTalk to Collaboration and Team Tools (#6170)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4]]></content:encoded>
     </item>
   </channel>
 </rss>
