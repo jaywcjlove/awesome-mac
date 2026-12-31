@@ -735,6 +735,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DBeaver](https://dbeaver.io/) - Universal SQL Client.
 * [DBine](https://dbine.com) - Open-source database manager for 130+ SQL and NoSQL databases and cloud services, with notebooks, schema and data compare, and an MCP server. [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
 * [DB Pro](https://dbpro.app) - Database client for querying and managing SQL databases.
+* [DB Studio](https://github.com/ritikpal1122/db-studio) - Database client for MySQL, PostgreSQL and SQL Server that shows what an UPDATE will change before it runs. [![][OSS]](https://github.com/ritikpal1122/db-studio) ![][FREE]
 * [ElectroCRUD](https://garrylachman.github.io/ElectroCRUD/) - Modern MySQL CRUD application. [![][OSS] ![][FREE]](https://github.com/garrylachman/ElectroCRUD)
 * [FastoNoSQL](https://fastonosql.com/) - Cross-platform GUI client for various key-value databases. [![][OSS]](https://github.com/fastogt/fastonosql) ![][FREE]
 * [FastoRedis](https://github.com/fastogt/fastoredis) - Cross-platform professional GUI management tool for Redis. [![][OSS]](https://github.com/fastogt/fastoredis) ![][FREE]
