@@ -1776,6 +1776,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support. [![][OSS]](https://github.com/Fermium/peel-good-inc) ![][FREE] ![][NAT]
 * [Perch](https://perchapp.dev) - Keyboard-first MacBook notch app for Claude Code, Codex, OpenCode and pi sessions: see what each did, answer from the notch, and jump back to the exact window or terminal pane. [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
 * [Polka](https://romabmstu.github.io/polka/) - Turns the MacBook notch into a control center for VPN connections, tab groups from any browser, now playing, calendar, an on-device translator and clipboard history. [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
+* [ReachBar](https://manreilab.vercel.app/reachbar) - Touch the top edge above any split-screen window on an ultrawide display to open its native horizontal menu bar right above your cursor. ![][NAT]
 * [Relaycat](https://github.com/krutikJain/relaycat) - Runs several Claude desktop accounts, switches between them in one click, brings chats along and shows each account's session and weekly limits. [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
 * [Roomie](https://lesheess.github.io/small-living-things/) - A pair of cartoon eyes that lives in the menu bar, reacts to what you do, and pops out of the notch to remind you to rest your eyes, take a walk and go to bed. ![][FREE] ![][NAT]
 * [SaneBar](https://sanebar.com) - Privacy-first menu bar manager with hidden zones and automation rules. [![][OSS]](https://github.com/sane-apps/SaneBar) ![][FREE]
@@ -2253,6 +2254,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Topit](https://github.com/lihaoyun6/Topit) - Pin any window to the top of your screen [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](https://totalspaces.binaryage.com/) - Workspace manager with hotkeys and spatial overview.
 * [Tungsten Edge](https://tungstenedge.app) - Per-window taskbar and Dock replacement: every open window gets its own labeled card, while single-window apps stay compact icons. [![][OSS]](https://github.com/moonbai-studio/tungsten-edge) ![][FREE]
+* [Under](https://manreilab.vercel.app/under) - Hold Option and scroll over any window or split-screen pane to flip overlapping windows front to back in place without disturbing the opposite pane. ![][NAT]
+* [Waku](https://manreilab.vercel.app/waku) - Save named multi-monitor layouts with browser URLs and project folders, pin line-art shortcut icons to the Dock, and restore your workspace in one click. ![][NAT]
 * [WindowShade](https://windowshade.aaronlau.me/en/) - Double-click a title bar and the window rolls up into a thin bar where it was; also pinned previews and Picture in Picture. [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windows-style taskbar with window previews, Alt-Tab between windows, snipping tool and Ctrl shortcuts in one app for people switching from Windows.
 * [yabai](https://github.com/koekeishiya/yabai) - Keyboard-driven tiling window manager. [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
