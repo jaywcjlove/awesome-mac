@@ -1507,6 +1507,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [VoiceInk](https://tryvoiceink.com/) - Real-time speech-to-text app. [![][OSS]](https://github.com/Beingpax/VoiceInk)
 * [Voltip](https://voltip.firlab.app/) - Open-source push-to-talk dictation with on-device or cloud recognition, AI polish, and a paired Android phone as an optional microphone. [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
 * [VoxFlow](https://github.com/xingbofeng/VoxFlow) - Open-source voice input workspace with local and cloud ASR, OCR, history, and coding-agent workflows. [![][OSS]](https://github.com/xingbofeng/VoxFlow) ![][FREE]
+* [VoxHat](https://voxhat.com) - Menu bar dictation app with local and cloud speech models, live captions, file transcription and translation.
 * [VoxtMini](https://actnow.dev/voxtmini) - Voice input on local models: transcribe, translate and rewrite by voice in any app, in English, Chinese and Japanese. [![][OSS]](https://github.com/hehehai/VoxtMini) ![][FREE]
 * [Wavo](https://github.com/vladkens/wavo-app) - Dictation that doesn't slow your Mac down: it runs on the Neural Engine, keeps your voice off the cloud, and types what you say wherever you're typing. [![][OSS]](https://github.com/vladkens/wavo-app) ![][FREE] ![][NAT]
 * [WhisPaste](https://whispaste.de/en/) - Push-to-talk dictation for macOS, Windows and Linux that transcribes on-device with Whisper or Parakeet and pastes the text at the cursor in any app. [![][OSS]](https://github.com/whispaste/whispaste) ![][FREE]
