@@ -1169,6 +1169,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [HyperFrames Studio](https://hyperframes.studio/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - Editor de vídeo com IA que cria, edita e refaz vídeos a partir de um prompt, das suas próprias gravações ou de qualquer vídeo que você queira refazer, com legendas animadas e o seu próprio Claude Code ou Codex, baseado no framework open source HyperFrames. ![][FREE]
 * [ffWorks](https://www.ffworks.net/) - Ferramenta de mídia completa para macOS. Tornando a codificação de vídeo de alta qualidade acessível a todos.
 * [IINA](https://iina.io/) - O player de vídeo moderno para macOS. Baseado no mpv, o poderoso projeto de player de mídia. [![][OSS]](https://github.com/iina/iina) ![][FREE]
+* [Innersleeve](https://myrj107-afk.github.io/innersleeve/) - Toca-discos atrás dos ícones da mesa que acompanha o Spotify e o Apple Music, mostrando a capa do álbum e letras sincronizadas. [![][OSS]](https://github.com/myrj107-afk/innersleeve) ![][FREE]
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - Player IPTV nativo para Xtream Codes e M3U, com busca instantânea, reprodução via mpv, Picture in Picture e downloads. [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - O Sistema de Mídia de Software Livre. [![][OSS]](https://jellyfin.org) ![][FREE]
 * [Kaset](https://github.com/sozercan/kaset) - Cliente nativo do YouTube Music para macOS. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
