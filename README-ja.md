@@ -492,6 +492,7 @@ Awesome Mac
 * [BetterRename](http://www.publicspace.net/BetterRename/) - 市場で最も強力で完成度の高いMacファイルリネームアプリケーション。 [![][APP]](https://apps.apple.com/us/app/better-rename-11/id1501308038?platform=mac)
 * [Beyond Compare](http://www.scootersoftware.com/) - 強力なコマンドでファイルやフォルダを比較。 ![][FREE]
 * [Bidbar](https://www.getbidbar.com) - メニューバーからbashコマンドを管理し、キーボードショートカットで実行。
+* [BRAMPP](https://macitkaraca.github.io/brampp/) - Homebrew 経由で Apache、Nginx、PHP、MariaDB、PostgreSQL、Redis を動かし、プロジェクトごとに HTTPS 対応の `.test` ドメインを割り当てるオープンソースのローカル Web 開発環境。 [![][OSS]](https://github.com/macitkaraca/brampp) ![][FREE] ![][NAT]
 * [Breaker](https://github.com/wata/Breaker) - 自分で作ったlaunchdジョブ、cronジョブ、フォルダアクション、SwiftBarプラグインを監視し、壊れたら通知。 [![][OSS]](https://github.com/wata/Breaker) ![][FREE] ![][NAT]
 * [Cacher](https://www.cacher.io/) - Gist同期とマルチプラットフォーム対応のクラウドベースコードスニペット管理ツール。
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Claude Code、Codex、OpenCodeなどのAIコーディングエージェントの設定とモデル切り替えを管理するクロスプラットフォームのデスクトップツール。 [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]

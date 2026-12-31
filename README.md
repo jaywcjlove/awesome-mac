@@ -493,6 +493,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [BetterRename](https://www.publicspace.net/BetterRename/) - The most powerful and complete Mac file renaming application on the market. [![][APP]](https://apps.apple.com/us/app/better-rename-11/id1501308038?platform=mac)
 * [Beyond Compare](https://www.scootersoftware.com/) - Compare files and folders with powerful commands. ![][FREE]
 * [Bidbar](https://www.getbidbar.com) - Manage bash commands from the menu bar and run them with keyboard shortcuts.
+* [BRAMPP](https://macitkaraca.github.io/brampp/) - Open-source local web development environment that runs Apache, Nginx, PHP, MariaDB, PostgreSQL, and Redis through Homebrew and gives each project a `.test` domain with HTTPS. [![][OSS]](https://github.com/macitkaraca/brampp) ![][FREE] ![][NAT]
 * [Breaker](https://github.com/wata/Breaker) - Watches the launchd jobs, cron jobs, Folder Actions, and SwiftBar plugins you set up yourself and notifies you when one breaks. [![][OSS]](https://github.com/wata/Breaker) ![][FREE] ![][NAT]
 * [Cacher](https://www.cacher.io/) - Cloud-based code snippet manager with Gist sync and multi-platform support.
 * [CC-Switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, and AI coding agents. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]

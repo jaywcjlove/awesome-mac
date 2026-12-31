@@ -287,6 +287,7 @@ Awesome Mac
 * [baton](https://baton.kurnaz.dev) - 菜单栏应用和命令行工具，当前账号达到用量上限时，把 Claude Code 和 Claude Desktop 切换到你的另一个 Claude 订阅。 [![][OSS]](https://github.com/DogukanK/baton) ![][FREE]
 * [BetterRename](http://www.publicspace.net/BetterRename/) - 一款强大的批量重命名工具，可以通过搜索功能改名。[![][APP]](https://apps.apple.com/cn/app/better-rename-11/id1501308038?platform=mac)
 * [Beyond Compare](http://www.scootersoftware.com/download.php) - 对比两个文件夹或者文件，并将差异以颜色标示。
+* [BRAMPP](https://macitkaraca.github.io/brampp/) - 开源本地 Web 开发环境，通过 Homebrew 运行 Apache、Nginx、PHP、MariaDB、PostgreSQL 和 Redis，并为每个项目分配支持 HTTPS 的 `.test` 域名。 [![][OSS]](https://github.com/macitkaraca/brampp) ![][FREE] ![][NAT]
 * [Breaker](https://github.com/wata/Breaker) - 监控你自己设置的 launchd 任务、cron 任务、文件夹操作和 SwiftBar 插件，出问题时立即通知。 [![][OSS]](https://github.com/wata/Breaker) ![][FREE] ![][NAT]
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - 开源工具，清理 Xcode 留下的 DerivedData、缓存、归档以及旧的模拟器和运行时，释放磁盘空间。 [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - 自动编译 Less、Sass、Stylus、CoffeeScript、Jade & Haml等文件。
