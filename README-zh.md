@@ -2242,6 +2242,7 @@ Awesome Mac
 
 ### Finder
 
+* [Cubby](https://trycubby.app/) - Finder 替代工具，支持使用 Apple Intelligence 整理文件、重命名截图和搜索文件内容。
 * [AppPorts](https://github.com/wzh4869/AppPorts) - 一键将 `/Applications` 中的应用迁移到外部存储，并在原位置保留可启动入口的链接工具。 [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
 * [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) - 双栏文件管理器，支持 SFTP、FTP 和 S3，网络共享在睡眠后自动重新连接，支持 7z 和 RAR 压缩包，无需 macFUSE 即可通过 USB 访问 Android 手机。 [![][OSS]](https://github.com/TursiThePanda/bamboo-files) ![][FREE] ![][NAT]
 * [Blankly](https://github.com/Guf-Hub/blankly) - 通过快捷键或右键菜单在当前 Finder 文件夹中新建文件或文件夹，支持自定义模板。 [![][OSS]](https://github.com/Guf-Hub/blankly) ![][FREE] ![][NAT]
