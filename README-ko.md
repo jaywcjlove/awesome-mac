@@ -1085,6 +1085,7 @@ Awesome Mac
 * [akou](https://geiserx.github.io/akou/) - 통화와 회의를 녹음해 화자 라벨과 함께 기기에서 전사하고, Claude Code나 Codex가 MCP로 통화 내용을 질의할 수 있는 오픈 소스 녹음기. [![][OSS]](https://github.com/GeiserX/akou) ![][FREE]
 * [Audacity](https://www.audacityteam.org/) - 오픈 소스 멀티트랙 오디오 편집기. [![][OSS]](https://github.com/audacity/audacity) ![][FREE]
 * [Audio Hijack](https://www.rogueamoeba.com/audiohijack/) - 모든 앱의 오디오를 녹음.
+* [Audio Toolbox](https://www.ipctools.com/en/audio-tools.html) - 오디오 파일을 일괄 변환하고 동영상에서 소리를 추출하는 로컬 도구. [![][APP]](https://apps.apple.com/app/id6777194924?mt=12)
 * [AudioAnchor](https://github.com/wata/AudioAnchor) - 선택한 기기(예: AirPods)에 사운드 출력을 고정하고, macOS가 바꾸면 다시 되돌리는 메뉴 바 앱. [![][OSS]](https://github.com/wata/AudioAnchor) ![][FREE] ![][NAT]
 * [AudioSync](https://github.com/yassersutojoyo/audiosync) - Mac의 오디오를 AirPlay, Google Cast 및 로컬 스피커에서 동시에 동기화하여 재생. [![][OSS]](https://github.com/yassersutojoyo/audiosync) ![][FREE]
 * [BitMatch](https://bitmatchapp.github.io/) - 카메라 메모리 카드의 파일을 여러 드라이브에 복사하고 기본 설정에서 각 사본을 SHA-256으로 검증하는 도구. [![][OSS]](https://github.com/BitmatchApp/Bitmatch) ![][FREE]
