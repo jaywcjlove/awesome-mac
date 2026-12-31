@@ -1565,6 +1565,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas da Barra de Menus
 
+* [AgentMeter](https://a-nkt.github.io/agentmeter/en/) - Mostra na barra de menus o uso e o horário de reinício do Claude Code, Codex, Gemini CLI, Copilot CLI e OpenCode, lidos dos logs locais sem login, com medidor gratuito e relatórios e alertas no celular pagos. ![][NAT]
 * [AI Footprint](https://stanczykwyatt.github.io/ai-footprint/) - App somente leitura da barra de menus que mostra o espaço em disco, processos em segundo plano, servidores MCP e itens de início de sessão que as ferramentas de codificação com IA deixam no seu Mac, com um registro para cada atualização. [![][OSS]](https://github.com/stanczykwyatt/ai-footprint) ![][FREE] ![][NAT]
 * [AI Meter](https://github.com/getguruhat/ai-meter) - Mostra o uso restante do Claude Code ou Codex e o horário de reinício na barra de menus. [![][OSS]](https://github.com/getguruhat/ai-meter) ![][FREE]
 * [AI Token Bar](https://serefkaynak.github.io/AITokenBar/) - Mostra os limites dos planos do Claude e do ChatGPT como dois anéis na barra de menus, com tokens, custo, orçamentos e histórico do Claude Code, Codex, Copilot, Gemini CLI e outras ferramentas de IA. [![][OSS]](https://github.com/serefkaynak/AITokenBar) ![][FREE] ![][NAT]
