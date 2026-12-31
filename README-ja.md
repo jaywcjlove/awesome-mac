@@ -810,6 +810,7 @@ Awesome Mac
 * [Warp](https://www.warp.dev) - Rustベースで超高速、モダンアプリのようにゼロから再設計されたターミナル。 [![][OSS]](https://www.github.com/warpdotdev/warp)
 * [Wave](https://github.com/wavetermdev/waveterm) - ファイルプレビュー、Webブラウジング、AIツールを備えたオープンソースターミナル。 [![][OSS]](https://github.com/wavetermdev/waveterm) ![][FREE]
 * [WezTerm](https://wezfurlong.org/wezterm/) - Rustで実装されたGPUアクセラレーション対応のクロスプラットフォームターミナルエミュレーターおよびマルチプレクサー。 [![][OSS] ![][FREE]](https://github.com/wez/wezterm)
+* [Witty](https://witty-terminal.github.io/) - ヘッドレス、agent、ローカルMCPモードを備えた、V言語製のネイティブGPUアクセラレーション対応クロスプラットフォームターミナルエミュレーター。 [![][OSS]](https://github.com/witty-terminal/witty) ![][FREE] ![][NAT]
 * [Xylem](https://xylem.t1nkl.dev) - Claude Code向けのネイティブターミナル。タブごとにセッションを再開し、コンテキストとコストを追跡し、プロジェクトのスキル、MCP、gitをパネルで表示。 [![][OSS]](https://github.com/t1nkl/xylem) ![][FREE]
 
 ## デザインとプロダクト
