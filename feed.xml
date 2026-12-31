@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Recently added macOS apps tracked from awesome-mac.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:05:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:24:10 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TapMap</title>
+      <link>https://github.com/olalie/tapmap</link>
+      <guid isPermaLink="false">e4a3c2453d39442ccfb809ec478e2222c3c61d71:TapMap</guid>
+      <pubDate>Thu, 31 Dec 2026 14:24:10 GMT</pubDate>
+      <category>Developer Tools / Network Analysis</category>
+      <description>Category: Developer Tools / Network Analysis
+App: TapMap
+Description: Local-first network monitor that visualizes your computer&apos;s internet connections on an interactive world map.
+Open Source: https://github.com/olalie/tapmap
+Commit: Add TapMap to Network Analysis (#4450)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e4a3c2453d39442ccfb809ec478e2222c3c61d71</description>
+      <content:encoded><![CDATA[Category: Developer Tools / Network Analysis<br/>App: TapMap<br/>Description: Local-first network monitor that visualizes your computer&apos;s internet connections on an interactive world map.<br/>Open Source: https://github.com/olalie/tapmap<br/>Commit: Add TapMap to Network Analysis (#4450)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e4a3c2453d39442ccfb809ec478e2222c3c61d71]]></content:encoded>
+    </item>
     <item>
       <title>Knot</title>
       <link>https://github.com/jackPanyj/knot</link>
@@ -730,21 +744,6 @@ Open Source: https://github.com/celve/uvim
 Commit: Add uvim to Productivity (#6181)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2eb8bb014dcc705be2af4fd35d322b595e43b875</description>
       <content:encoded><![CDATA[Category: Utilities / Productivity<br/>App: uvim<br/>Description: Open-source menu bar app that brings Vim motions and editing commands to the text fields of macOS apps.<br/>Website: https://www.uvim.app/<br/>Open Source: https://github.com/celve/uvim<br/>Commit: Add uvim to Productivity (#6181)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2eb8bb014dcc705be2af4fd35d322b595e43b875]]></content:encoded>
-    </item>
-    <item>
-      <title>Top Frame</title>
-      <link>https://top-frame.github.io/top-frame/</link>
-      <guid isPermaLink="false">4dd64caa79ff8eac5d6720fc7d567706de6daaf7:Top Frame</guid>
-      <pubDate>Fri, 25 Dec 2026 07:21:21 GMT</pubDate>
-      <category>Utilities / Menu Bar Tools</category>
-      <description>Category: Utilities / Menu Bar Tools
-App: Top Frame
-Description: Open-source menu bar app for hiding icons and monitoring system stats, network, and battery.
-Website: https://top-frame.github.io/top-frame/
-Open Source: https://github.com/top-frame/top-frame
-Commit: Add Top Frame to Menu Bar Tools (#5856)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4dd64caa79ff8eac5d6720fc7d567706de6daaf7</description>
-      <content:encoded><![CDATA[Category: Utilities / Menu Bar Tools<br/>App: Top Frame<br/>Description: Open-source menu bar app for hiding icons and monitoring system stats, network, and battery.<br/>Website: https://top-frame.github.io/top-frame/<br/>Open Source: https://github.com/top-frame/top-frame<br/>Commit: Add Top Frame to Menu Bar Tools (#5856)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4dd64caa79ff8eac5d6720fc7d567706de6daaf7]]></content:encoded>
     </item>
   </channel>
 </rss>
