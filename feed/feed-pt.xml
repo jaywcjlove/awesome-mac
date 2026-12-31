@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:34:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:04:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LeanDoc</title>
+      <link>https://abooodbah.github.io/leandoc/</link>
+      <guid isPermaLink="false">66b2723cb23cc88492a5fa154355c146d49f6aa0:LeanDoc</guid>
+      <pubDate>Thu, 31 Dec 2026 15:04:17 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Escritório</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Escritório
+App: LeanDoc
+Description: Visualizador de código aberto e somente leitura que mostra documentos do Word (.docx) em páginas, sem executar macros nem carregar nada que o documento referencie (a versão para macOS é uma prévia).
+Website: https://abooodbah.github.io/leandoc/
+Open Source: https://github.com/abooodbah/leandoc
+Commit: Add LeanDoc to Office (#6311)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/66b2723cb23cc88492a5fa154355c146d49f6aa0</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Escritório<br/>App: LeanDoc<br/>Description: Visualizador de código aberto e somente leitura que mostra documentos do Word (.docx) em páginas, sem executar macros nem carregar nada que o documento referencie (a versão para macOS é uma prévia).<br/>Website: https://abooodbah.github.io/leandoc/<br/>Open Source: https://github.com/abooodbah/leandoc<br/>Commit: Add LeanDoc to Office (#6311)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/66b2723cb23cc88492a5fa154355c146d49f6aa0]]></content:encoded>
+    </item>
     <item>
       <title>LeanMark</title>
       <link>https://abooodbah.github.io/leanmark/</link>
@@ -727,20 +742,6 @@ Open Source: https://github.com/madarco/agentbox
 Commit: Add AgentBox to AI Tools (#6074)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: AgentBox<br/>Description: App de barra de menus e CLI de código aberto que executa Claude Code, Codex ou qualquer agente em paralelo, cada um em uma caixa isolada no seu Mac ou na nuvem, com suas skills, memórias e assinatura.<br/>Website: https://agent-box.sh<br/>Open Source: https://github.com/madarco/agentbox<br/>Commit: Add AgentBox to AI Tools (#6074)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd]]></content:encoded>
-    </item>
-    <item>
-      <title>KChess</title>
-      <link>https://ketansingrole.github.io/KChess/</link>
-      <guid isPermaLink="false">e6635da3589bcf9e5da92168051fbcfbc7835392:KChess</guid>
-      <pubDate>Mon, 21 Dec 2026 03:54:26 GMT</pubDate>
-      <category>Software para Jogos</category>
-      <description>Category: Software para Jogos
-App: KChess
-Description: App de xadrez de código aberto para jogar contra o Stockfish ou partidas ranqueadas no Lichess, revisar partidas com o Stockfish e treinar com puzzles do Lichess.
-Website: https://ketansingrole.github.io/KChess/
-Commit: Add KChess to Gaming Software (#6073)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392</description>
-      <content:encoded><![CDATA[Category: Software para Jogos<br/>App: KChess<br/>Description: App de xadrez de código aberto para jogar contra o Stockfish ou partidas ranqueadas no Lichess, revisar partidas com o Stockfish e treinar com puzzles do Lichess.<br/>Website: https://ketansingrole.github.io/KChess/<br/>Commit: Add KChess to Gaming Software (#6073)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392]]></content:encoded>
     </item>
   </channel>
 </rss>

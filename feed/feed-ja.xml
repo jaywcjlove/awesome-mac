@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:34:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:04:17 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LeanDoc</title>
+      <link>https://abooodbah.github.io/leandoc/</link>
+      <guid isPermaLink="false">66b2723cb23cc88492a5fa154355c146d49f6aa0:LeanDoc</guid>
+      <pubDate>Thu, 31 Dec 2026 15:04:17 GMT</pubDate>
+      <category>読み書きツール / オフィス</category>
+      <description>Category: 読み書きツール / オフィス
+App: LeanDoc
+Description: Word（.docx）文書をページ単位で表示する、オープンソースの読み取り専用ビューア。マクロを実行せず、文書が参照する外部の内容も取得しません（macOS版はプレビュー版）。
+Website: https://abooodbah.github.io/leandoc/
+Open Source: https://github.com/abooodbah/leandoc
+Commit: Add LeanDoc to Office (#6311)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/66b2723cb23cc88492a5fa154355c146d49f6aa0</description>
+      <content:encoded><![CDATA[Category: 読み書きツール / オフィス<br/>App: LeanDoc<br/>Description: Word（.docx）文書をページ単位で表示する、オープンソースの読み取り専用ビューア。マクロを実行せず、文書が参照する外部の内容も取得しません（macOS版はプレビュー版）。<br/>Website: https://abooodbah.github.io/leandoc/<br/>Open Source: https://github.com/abooodbah/leandoc<br/>Commit: Add LeanDoc to Office (#6311)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/66b2723cb23cc88492a5fa154355c146d49f6aa0]]></content:encoded>
+    </item>
     <item>
       <title>LeanMark</title>
       <link>https://abooodbah.github.io/leanmark/</link>
@@ -729,21 +744,6 @@ Open Source: https://github.com/TxCsOffc/dualsense-mac-bluetooth
 Commit: Add dualsense-mac-bluetooth to Gaming Software (#6185)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b150a56e4f7fee2267a2f16586ce63cf91cea91</description>
       <content:encoded><![CDATA[Category: ゲームソフトウェア<br/>App: dualsense-mac-bluetooth<br/>Description: Bluetooth 接続の DualSense で、ケーブルやドングルなし・SIP 有効のまま Mac 上のスピーカー、ハプティクス、マイクを使えるようにするツール。Wine/CrossOver の Windows ゲームにはワイヤレスのパッドを有線として認識させます。<br/>Open Source: https://github.com/TxCsOffc/dualsense-mac-bluetooth<br/>Commit: Add dualsense-mac-bluetooth to Gaming Software (#6185)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3b150a56e4f7fee2267a2f16586ce63cf91cea91]]></content:encoded>
-    </item>
-    <item>
-      <title>AtoBar</title>
-      <link>https://loc-dp.github.io/atobar/</link>
-      <guid isPermaLink="false">7ccc3ac2da1373f55471039492ad58a1d7e42d08:AtoBar</guid>
-      <pubDate>Fri, 25 Dec 2026 07:37:08 GMT</pubDate>
-      <category>ユーティリティ / メニューバーツール</category>
-      <description>Category: ユーティリティ / メニューバーツール
-App: AtoBar
-Description: どのプロジェクトやコンテナがポートを使っているかを表示し、システム情報、バッテリー充電の上限設定、ファン制御も使えるメニューバーアプリ。
-Website: https://loc-dp.github.io/atobar/
-Open Source: https://github.com/loc-dp/atobar
-Commit: Add AtoBar to Menu Bar Tools (#6184)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ccc3ac2da1373f55471039492ad58a1d7e42d08</description>
-      <content:encoded><![CDATA[Category: ユーティリティ / メニューバーツール<br/>App: AtoBar<br/>Description: どのプロジェクトやコンテナがポートを使っているかを表示し、システム情報、バッテリー充電の上限設定、ファン制御も使えるメニューバーアプリ。<br/>Website: https://loc-dp.github.io/atobar/<br/>Open Source: https://github.com/loc-dp/atobar<br/>Commit: Add AtoBar to Menu Bar Tools (#6184)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ccc3ac2da1373f55471039492ad58a1d7e42d08]]></content:encoded>
     </item>
   </channel>
 </rss>
