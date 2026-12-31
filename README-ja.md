@@ -1273,6 +1273,7 @@ Awesome Mac
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - 長い動画を字幕付きの縦型ショート動画に変換する、透かしなしの無料オフラインアプリ。 [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](http://cogx.org/) - 無料のオープンソースオーディオプレイヤー。 [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
 * [CutVoke](https://github.com/frankShan001/CutVoke) - MCP サーバーを内蔵したオープンソースのローカルファースト動画編集ソフト。AI エージェントと同じマルチトラックタイムラインを編集できます。 [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
+* [CutWord](https://github.com/wang-builds/cutword) - 文字起こしから不要な言葉を削除して動画をカットし、編集後の字幕を SRT 形式で書き出せます。 [![][OSS]](https://github.com/wang-builds/cutword) ![][FREE]
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - 無料のクロスプラットフォームビデオ編集、カラーグレーディング、ビデオエフェクト、オーディオ編集ソフトウェア。
 * [Elmedia Player](https://mac.eltima.com/media-player.html) - 幅広い音声・動画形式に対応するメディアプレーヤー。
 * [Fader](https://github.com/pantafive/fader) - アプリ別音量、ワンクリックの出力切り替え、Bluetoothヘッドホン操作に対応するメニューバー音量ミキサー。 [![][OSS]](https://github.com/pantafive/fader) ![][FREE]
