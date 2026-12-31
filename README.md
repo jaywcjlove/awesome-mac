@@ -1617,6 +1617,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [fob](https://getfob.app) - Menu bar SSH agent that keeps keys in the Secure Enclave and gates every use behind Touch ID. [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
 * [Hey Mac](https://heymacapp.com/) - On-device face unlock for the lock screen and privacy shields for selected apps. [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]
 * [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS, with credential management. [![][OSS]](https://github.com/Re13orn/IPA-Decrypt) ![][FREE]
+* [Kage](https://gitlab.com/YKupriyanov/Kage) - Native macOS menu-bar network stealth and telemetry shield featuring TLS SNI fragmentation, autonomous CDN VIP failover, DNS-over-TLS sinkholing across 9 threat feeds, and live C2 process freezing. [![][OSS]](https://gitlab.com/YKupriyanov/Kage) ![][FREE] ![][NAT]
 * [KextViewer](https://objective-see.com/products/kextviewr.html) - View all modules on that are loaded in the OS kernel. [![][OSS]](https://github.com/objective-see/KextViewr)
 * [KnockKnock](https://objective-see.com/products/knockknock.html) - See what's persistently installed on your Mac. [![][OSS]](https://github.com/objective-see/KnockKnock)
 * [LinkLiar](https://halo.github.io/LinkLiar) -  Link-Layer MAC spoofing GUI for macOS. [![][OSS]](https://github.com/halo/LinkLiar) ![][FREE]
