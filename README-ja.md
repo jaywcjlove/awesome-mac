@@ -2164,6 +2164,7 @@ Awesome Mac
 * [Wox](https://wox-launcher.github.io/Wox/) - 高速なローカル検索とプラグイン拡張を備えたオープンソースのクロスプラットフォームランチャー。 [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 画面上のレイアウトやグラフィックを計測・検査するツールセット。
 * [Z](https://github.com/rupa/z) - 部分一致でよく使うディレクトリへ移動できるツール。
+* [Zap](https://github.com/zwsn/Zap) - ピンインの頭文字による検索、クリップボード履歴、カスタム Web 検索に対応したネイティブアプリランチャー。 [![][OSS]](https://github.com/zwsn/Zap) ![][FREE] ![][NAT]
 
 
 ### ウィンドウ管理

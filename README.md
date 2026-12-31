@@ -2190,6 +2190,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Wox](https://wox-launcher.github.io/Wox/) - Open-source cross-platform launcher with fast local search and plugin extensibility. [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](https://xscopeapp.com/) - Toolset for measuring, inspecting, and testing on-screen layouts and graphics.
 * [Z](https://github.com/rupa/z) - Jump to frequently used directories by typing part of the path.
+* [Zap](https://github.com/zwsn/Zap) - Native app launcher with search by Pinyin initials, clipboard history, and custom web searches. [![][OSS]](https://github.com/zwsn/Zap) ![][FREE] ![][NAT]
 
 
 ### Window Management
