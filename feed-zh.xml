@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:24:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:30:02 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>MyAgents</title>
+      <link>https://myagents.io/</link>
+      <guid isPermaLink="false">269e37564f35dab272a62039b46b0b0c95efcf62:MyAgents</guid>
+      <pubDate>Thu, 31 Dec 2026 14:30:02 GMT</pubDate>
+      <category>AI 工具</category>
+      <description>Category: AI 工具
+App: MyAgents
+Description: 基于 Tauri 2 的开源（Apache-2.0）本地优先个人 AI 助理工作台，支持多引擎一键接续、零 Token 条件触发定时任务、IM 私聊同步与端到端加密 AgentNet。
+Website: https://myagents.io/
+Open Source: https://github.com/hAcKlyc/MyAgents
+Commit: Add MyAgents to AI Tools (#4893)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/269e37564f35dab272a62039b46b0b0c95efcf62</description>
+      <content:encoded><![CDATA[Category: AI 工具<br/>App: MyAgents<br/>Description: 基于 Tauri 2 的开源（Apache-2.0）本地优先个人 AI 助理工作台，支持多引擎一键接续、零 Token 条件触发定时任务、IM 私聊同步与端到端加密 AgentNet。<br/>Website: https://myagents.io/<br/>Open Source: https://github.com/hAcKlyc/MyAgents<br/>Commit: Add MyAgents to AI Tools (#4893)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/269e37564f35dab272a62039b46b0b0c95efcf62]]></content:encoded>
+    </item>
     <item>
       <title>TapMap</title>
       <link>https://github.com/olalie/tapmap</link>
@@ -729,21 +744,6 @@ Open Source: https://github.com/bloodkilory/ScrCtl
 Commit: Add ScrCtl to Screenshot Tools (#6183)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79b590d2f8d1d7761dac018683bac3e25712253f</description>
       <content:encoded><![CDATA[Category: 设计和产品 / 截图工具<br/>App: ScrCtl<br/>Description: 开源的原生 Swift 菜单栏截图与录屏工具，支持多屏冻结截图、外置自动隐身标注栏与平滑画笔、滚动长图、桌面贴图、MP4/GIF 录屏及本地图片编辑。<br/>Website: https://bloodkilory.github.io/ScrCtl/<br/>Open Source: https://github.com/bloodkilory/ScrCtl<br/>Commit: Add ScrCtl to Screenshot Tools (#6183)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/79b590d2f8d1d7761dac018683bac3e25712253f]]></content:encoded>
-    </item>
-    <item>
-      <title>uvim</title>
-      <link>https://www.uvim.app/</link>
-      <guid isPermaLink="false">2eb8bb014dcc705be2af4fd35d322b595e43b875:uvim</guid>
-      <pubDate>Fri, 25 Dec 2026 07:27:30 GMT</pubDate>
-      <category>其它实用工具 / 效率工具</category>
-      <description>Category: 其它实用工具 / 效率工具
-App: uvim
-Description: 开源菜单栏应用，让 macOS 应用的文本框支持 Vim 的移动与编辑命令。
-Website: https://www.uvim.app/
-Open Source: https://github.com/celve/uvim
-Commit: Add uvim to Productivity (#6181)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2eb8bb014dcc705be2af4fd35d322b595e43b875</description>
-      <content:encoded><![CDATA[Category: 其它实用工具 / 效率工具<br/>App: uvim<br/>Description: 开源菜单栏应用，让 macOS 应用的文本框支持 Vim 的移动与编辑命令。<br/>Website: https://www.uvim.app/<br/>Open Source: https://github.com/celve/uvim<br/>Commit: Add uvim to Productivity (#6181)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2eb8bb014dcc705be2af4fd35d322b595e43b875]]></content:encoded>
     </item>
   </channel>
 </rss>
