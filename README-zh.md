@@ -2266,6 +2266,7 @@ Awesome Mac
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - 用常用应用快速打开所选文件或文件夹的 Finder 扩展。
 * [TotalFinder](http://totalfinder.binaryage.com/) - 强大的 Finder 替代者，界面风格像 Chrome。
 * [XtraFinder](https://www.trankynam.com/xtrafinder/) - 给 Finder 添加有用的新特性。![][FREE]
+* [ZipMaster](https://muziapps.com/zh/zipmaster/) - 原生沙盒归档工具，支持 ZIP、7Z、RAR/RAR5 等 60+ 格式的免解压预览、原地编辑、Quick Look 及 AES-256 加密校验。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6809172181)
 * [Filewise](https://filewise.gatheon.com) - 在本机读文件内容并给出新文件名和归类建议的文件管理器，先出对照表确认后才改，可撤销。 [![][OSS]](https://github.com/depthsky2016/filewise) ![][FREE]
 
 ## 游戏软件
