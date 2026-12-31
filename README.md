@@ -305,6 +305,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Gooba](https://goobapp.com/) - Writing app and task manager with a simple and interactive design.
 * [Inkdrop](https://www.inkdrop.info/) - Notebook app for Markdown lovers built on top of Electron.
 * [Joplin](https://joplinapp.org/) - Cross-platform open-source notepad with markdown support and to-do list management. [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
+* [King Note](https://kingnote.ai/en/) - Native PDF and handwriting notebook for Mac, iPad, and iPhone with side-by-side notes, study tape, pinned lecture audio, 9 themes, and iCloud sync. [![][APP]](https://apps.apple.com/app/king-note-pdf-notebook/id6838776579) ![][FREE] ![][NAT]
 * [Knopo](https://github.com/alkalim/Knopo) - Native macOS outliner for local-first notes stored as plain Markdown files. [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace — connect what you know, create what's next. [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - Offline-first, open-source workspace for notes and docs with end-to-end encrypted device-to-device sync, built in Rust. [![][OSS]](https://github.com/koruworks/mono) ![][FREE]

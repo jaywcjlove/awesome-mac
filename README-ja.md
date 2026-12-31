@@ -305,6 +305,7 @@ Awesome Mac
 * [Gooba](https://goobapp.com/) - シンプルでインタラクティブなデザインのライティングアプリ兼タスクマネージャー。
 * [Inkdrop](https://www.inkdrop.info/) - Electron上に構築されたMarkdown愛好者のためのノートブックアプリ。
 * [Joplin](https://joplinapp.org/) - Markdownサポートとタスク管理機能を備えたクロスプラットフォームオープンソースメモアプリ。 [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
+* [King Note](https://kingnote.ai/en/) - サイドノート、暗記テープ、ページ固定の講義録音、9種類のテーマ、iCloud同期を備えたMac・iPad・iPhone向けのネイティブPDF・手書きノートアプリ。 [![][APP]](https://apps.apple.com/app/king-note-pdf-notebook/id6838776579) ![][FREE] ![][NAT]
 * [Knopo](https://github.com/alkalim/Knopo) - ノートをプレーンMarkdownファイルとして保存するmacOSネイティブのローカルファーストアウトライナー。 [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - 知っていることを結びつけ、次の創作につなげる、ローカルファーストの AI ナレッジワークスペース。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - デバイス間のエンドツーエンド暗号化同期に対応した、Rust製のオフラインファーストなオープンソースのノート・ドキュメント用ワークスペース。 [![][OSS]](https://github.com/koruworks/mono) ![][FREE]

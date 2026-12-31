@@ -1271,6 +1271,7 @@ Awesome Mac
 * [Evernote](https://evernote.com/) - 笔记本应用程序。 ![][FREE]
 * [Flow Notes](https://inchigor.com/flow-notes/) - 本地优先的笔记应用，像和自己聊天一样随手记录，可选在 macOS 与 Android 之间加密同步。 [![][OSS]](https://github.com/inchigor/flow-notes) ![][FREE]
 * [Inkdrop](https://www.inkdrop.info/) - Markdown 爱好者的笔记本应用程序。
+* [King Note](https://kingnote.ai/en/) - 适用于 Mac、iPad 和 iPhone 的原生 PDF 与手写笔记应用，支持并排笔记、背诵胶带、页面录音图钉、9 款界面主题和 iCloud 同步。 [![][APP]](https://apps.apple.com/app/king-note-pdf-notebook/id6838776579) ![][FREE] ![][NAT]
 * [Knopo](https://github.com/alkalim/Knopo) - 原生 macOS 本地优先大纲笔记应用，以纯 Markdown 文件存储笔记。 [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - 以本地数据为核心的 AI 知识工作空间，把零散资料连成知识，再转化为内容与作品。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - 使用 Rust 构建的离线优先开源工作区，用于笔记和文档，支持端到端加密的设备间同步。 [![][OSS]](https://github.com/koruworks/mono) ![][FREE]

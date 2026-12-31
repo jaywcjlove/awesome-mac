@@ -298,6 +298,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Gooba](https://goobapp.com/) - App de escrita e gerenciador de tarefas com design simples e interativo.
 * [Inkdrop](https://www.inkdrop.info/) - App de cadernos para amantes de Markdown, construído sobre o Electron.
 * [Joplin](https://joplinapp.org/) - Bloco de notas multiplataforma e de código aberto com suporte a markdown e gerenciamento de lista de tarefas. [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
+* [King Note](https://kingnote.ai/en/) - App nativo de PDF e anotações manuscritas para Mac, iPad e iPhone com notas lado a lado, fita de estudo, áudio fixado na página, 9 temas e sincronização via iCloud. [![][APP]](https://apps.apple.com/app/king-note-pdf-notebook/id6838776579) ![][FREE] ![][NAT]
 * [Knopo](https://github.com/alkalim/Knopo) - Editor de tópicos nativo para macOS para notas locais armazenadas como arquivos Markdown simples. [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - Espaço de conhecimento espacial 2D com IA, local-first, com busca vetorial LanceDB embutida, tela infinita e transcrição Whisper no dispositivo. [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - Workspace offline-first e de código aberto para notas e documentos, com sincronização ponta a ponta entre dispositivos, desenvolvido em Rust. [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
