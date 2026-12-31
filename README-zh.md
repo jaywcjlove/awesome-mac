@@ -1442,6 +1442,7 @@ Awesome Mac
 * [青简 Qingjian](https://qingjian.app/) - 使用 Rust 编写的跨平台拼音输入法，在候选词旁显示正在学习语言的译词。 [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
 * [Rocket](http://matthewpalmer.net/rocket/) - 使用冒号快捷键可以更快捷地输入表情符号。![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - 把 iPhone 变成 Mac / Windows 电脑的无线键盘、触控板和语音输入，通过局域网 Wi-Fi 连接。 [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
+* [TrackMote](https://trackmote.shing19.cc/en) - 把 iPhone、iPad 和 Apple Watch 变成 Mac 的无线触控板、远程键盘与暗黑影院遥控器，支持局域网 Wi-Fi 与纯蓝牙直连且无需录屏权限。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6848722735)
 * [Type2Phone](https://www.houdah.com/support/) - 把 Macbook 键盘变为 iPhone 的蓝牙键盘。 [![][APP]](https://apps.apple.com/cn/app/type2phone-bluetooth-keyboard/id472717129?platform=mac)
 * [TypePilot](https://github.com/Adonis0123/typepilot) - 使用 Rust 编写的轻量级跨平台输入法自动切换工具，支持按应用切换并免扩展区分 Chrome 地址栏与网页。 [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - 支持拼音与注音，配备简体中文和繁体中文专用词库的中文输入法。 [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
