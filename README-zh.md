@@ -1648,6 +1648,7 @@ Awesome Mac
 * [CalmMouse](https://calmmouse.malikzhang.com/) - 让妙控鼠标在你点击时不再滚动页面。 [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [CheatSheet](https://www.mediaatelier.com/CheatSheet/) - CheatSheet 是一款 Mac 上的非常实用的快捷键快速提醒工具。 ![][FREE]
 * [Cadran](https://cadranapp.com) - 在Mac桌面壁纸和屏幕保护程序上显示22种可自定义的时钟表盘。
+* [Color Keeper](https://apps.ludex.dev/colorkeeper/) - 当 macOS 更改外接显示器的颜色描述文件时（例如睡眠或重新连接显示器之后）自动恢复。 ![][NAT]
 * [Corbase](https://corbase.app) - 本地优先的 Apple Health 恢复、睡眠与耐力训练桌面分析应用，内置 DuckDB 数据库。 [![][OSS]](https://github.com/apogex/corbase) ![][FREE]
 * [Clickless](https://github.com/smresponsibilities/clickless) - 通过屏幕目标网格和 Vim 风格移动，用键盘控制鼠标指针（macOS 支持尚处于实验阶段）。 [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
 * [Deskflow](https://github.com/deskflow/deskflow) - Deskflow 让你在 Windows、macOS 和 Linux 上共享一套鼠标和键盘控制多台电脑。[![][OSS]](https://github.com/deskflow/deskflow) ![][FREE]

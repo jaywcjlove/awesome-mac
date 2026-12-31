@@ -2288,6 +2288,7 @@ Awesome Mac
 
 * [Actions](https://sindresorhus.com/actions) - ショートカットアプリに多くの便利なアクションを提供。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1586435171?platform=mac)
 * [AI Actions](https://sindresorhus.com/ai-actions) - ショートカットアプリ用のAIアクション。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/ai-actions-for-shortcuts/id6465250302)
+* [Color Keeper](https://apps.ludex.dev/colorkeeper/) - スリープ後やモニタの再接続後などに macOS が外部ディスプレイのカラープロファイルを変更したとき、元に戻すツール。 ![][NAT]
 * [Crisp](https://didriksg.github.io/Crisp/) - メニューバーから外部ディスプレイを管理：HiDPIスケーリング、DDC輝度、色、プリセット。 [![][OSS]](https://github.com/didriksg/Crisp) ![][FREE] ![][NAT]
 * [DisplayBuddy](https://displaybuddy.app) - 外部ディスプレイの輝度、コントラスト、入力ソースを調整するツール。
 * [Dimly](https://feuerbacher.me/projects/dimly) - 1つのメニューバーアプリから複数モニターの明るさをまとめて調整するツール。 [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
