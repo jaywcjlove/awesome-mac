@@ -1755,6 +1755,7 @@ Awesome Mac
 * [Snap](http://indragie.com/snap) - 一款可以给 Dock 上的程序添加快捷键的小工具。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/id418073146?platform=mac)
 * [Streaker](https://github.com/jamieweavis/streaker) - GitHub贡献和统计跟踪菜单栏应用程序。 [![][OSS] ![][FREE]](https://github.com/jamieweavis/streaker)
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - 带可定制工具栏和 AI 扩展的文本效率工具。 [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
+* [Swipewheel](https://github.com/Saba-Burduli/swipewheel) - 开源菜单栏工具，让普通鼠标的滚轮在 iPhone 镜像中像触控板一样轻扫。 [![][OSS]](https://github.com/Saba-Burduli/swipewheel) ![][FREE] ![][NAT]
 * [SATF](https://github.com/tran-minh-khoi/SATF) - 拖动文件时轻轻一晃，即可在光标下弹出的环形菜单中转换格式、合并为 PDF、压缩或解压。 [![][OSS]](https://github.com/tran-minh-khoi/SATF) ![][FREE] ![][NAT]
 * [Swivel](https://github.com/jonathanlotan/Swivel) - 拖动文件时按一下按键，把它们放到转盘上即可转换、裁剪、压缩、去除元数据或分享，完全离线。 [![][OSS]](https://github.com/jonathanlotan/Swivel) ![][FREE] ![][NAT]
 * [Terento](https://terento.app) - 为 Garmin 手表和 Edge 自行车码表安装免费地图。 [![][OSS]](https://github.com/VooZ2/terento) ![][FREE] [![][APP]](https://apps.apple.com/app/id6828556832) ![][NAT]
