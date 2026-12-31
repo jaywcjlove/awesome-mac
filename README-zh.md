@@ -841,6 +841,7 @@ Awesome Mac
 * [Hone](https://github.com/dvd90/hone) - 在任意应用中选中文本后按快捷键，即可改进提示词或执行 AI 文本操作（改写、校对、翻译及自定义操作），使用你已有的 Claude、ChatGPT 或 Gemini 订阅，或 API 密钥。 [![][OSS]](https://github.com/dvd90/hone) ![][FREE] ![][NAT]
 * [Hush](https://github.com/OgnjenAdzic28/hush) - 开源的 CLI 和 MCP 服务器，让 AI Agent 在后台操作任意 Mac 应用，每个动作约 178 毫秒，不抢焦点，也不移动你的鼠标指针。 [![][OSS]](https://github.com/OgnjenAdzic28/hush) ![][FREE]
 * [Installory](https://installory.app/) - 只读检查 AI 编程工具安装和更改了什么，并审计 MCP 与智能体权限，给出安全的清理判定。 [![][OSS]](https://github.com/william-ricchiuti/Installory) ![][FREE] [![][APP]](https://apps.apple.com/us/app/installory/id6772879429?mt=12) ![][NAT]
+* [Instrument](https://instrument.work/?utm_source=awesome-mac&utm_content=ai-tools) - 开源桌面 AI 工作区，可使用你自己的 ChatGPT、Claude 或 Grok 订阅在数百款应用中完成工作。 [![][OSS]](https://github.com/instrument-org/instrument) ![][FREE]
 * [Jan](https://jan.ai/) - 开源的 ChatGPT 替代方案，可完全离线在你的电脑上运行。 [![][OSS] ![][FREE]](https://github.com/menloresearch/jan)
 * [JoeBro](https://joebro.pages.dev) - 面向编码智能体（Claude Code、Codex、OpenCode）的原生 SwiftUI 工作区，文件在旁边打开，支持通过 MCP 共享记忆、夜间任务，以及本地或 API 模型。 [![][OSS]](https://github.com/joexk1/JoeBro) ![][FREE] ![][NAT]
 * [JTWingman](https://github.com/JingtianWu/jtwingman) - 通过语音操作 Mac 应用、实时绘图讲解并在后台执行任务的 AI 助手。 [![][OSS]](https://github.com/JingtianWu/jtwingman) ![][FREE]
