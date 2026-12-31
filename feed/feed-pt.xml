@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:24:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:34:16 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>LeanMark</title>
+      <link>https://abooodbah.github.io/leanmark/</link>
+      <guid isPermaLink="false">c896466007633ce0c17a21d5eef00f99996c9766:LeanMark</guid>
+      <pubDate>Thu, 31 Dec 2026 14:34:16 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: LeanMark
+Description: Visualizador de Markdown somente leitura e de código aberto que renderiza fórmulas matemáticas e diagramas Mermaid offline e recarrega quando o arquivo muda (a versão para macOS é uma prévia).
+Website: https://abooodbah.github.io/leanmark/
+Open Source: https://github.com/abooodbah/leanmark
+Commit: Add LeanMark to Markdown Tools (#6310)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c896466007633ce0c17a21d5eef00f99996c9766</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: LeanMark<br/>Description: Visualizador de Markdown somente leitura e de código aberto que renderiza fórmulas matemáticas e diagramas Mermaid offline e recarrega quando o arquivo muda (a versão para macOS é uma prévia).<br/>Website: https://abooodbah.github.io/leanmark/<br/>Open Source: https://github.com/abooodbah/leanmark<br/>Commit: Add LeanMark to Markdown Tools (#6310)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c896466007633ce0c17a21d5eef00f99996c9766]]></content:encoded>
+    </item>
     <item>
       <title>TapMap</title>
       <link>https://github.com/olalie/tapmap</link>
@@ -726,21 +741,6 @@ Website: https://ketansingrole.github.io/KChess/
 Commit: Add KChess to Gaming Software (#6073)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392</description>
       <content:encoded><![CDATA[Category: Software para Jogos<br/>App: KChess<br/>Description: App de xadrez de código aberto para jogar contra o Stockfish ou partidas ranqueadas no Lichess, revisar partidas com o Stockfish e treinar com puzzles do Lichess.<br/>Website: https://ketansingrole.github.io/KChess/<br/>Commit: Add KChess to Gaming Software (#6073)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392]]></content:encoded>
-    </item>
-    <item>
-      <title>Deckle</title>
-      <link>https://kelvanic.com/products/deckle/</link>
-      <guid isPermaLink="false">af221336d88aad68feeaf9255838c5aeb0844928:Deckle</guid>
-      <pubDate>Mon, 21 Dec 2026 03:37:57 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Deckle
-Description: App da barra de menus que aplica uma textura de papel às telas do Mac sem interferir nos cliques.
-Website: https://kelvanic.com/products/deckle/
-Open Source: https://github.com/Kelvanic/deckle
-Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Deckle<br/>Description: App da barra de menus que aplica uma textura de papel às telas do Mac sem interferir nos cliques.<br/>Website: https://kelvanic.com/products/deckle/<br/>Open Source: https://github.com/Kelvanic/deckle<br/>Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928]]></content:encoded>
     </item>
   </channel>
 </rss>
