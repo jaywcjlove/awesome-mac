@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:45:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:53:56 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>BasicTimer</title>
+      <link>https://mustafasahin0.github.io/BasicTimer/</link>
+      <guid isPermaLink="false">d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3:BasicTimer</guid>
+      <pubDate>Thu, 31 Dec 2026 13:53:56 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: BasicTimer
+Description: 순수 Objective-C로 만든 초경량 네이티브 메뉴 바 카운트다운 및 뽀모도로 타이머(약 13 MB 메모리, 유휴 0.0% CPU, 220 KB 유니버설 바이너리). 사용자 지정 프리셋, 진행 헤어라인, URL 스킴 자동화를 지원합니다.
+Website: https://mustafasahin0.github.io/BasicTimer/
+Open Source: https://github.com/mustafasahin0/BasicTimer
+Commit: Add BasicTimer to Menu Bar Tools (#6292)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: BasicTimer<br/>Description: 순수 Objective-C로 만든 초경량 네이티브 메뉴 바 카운트다운 및 뽀모도로 타이머(약 13 MB 메모리, 유휴 0.0% CPU, 220 KB 유니버설 바이너리). 사용자 지정 프리셋, 진행 헤어라인, URL 스킴 자동화를 지원합니다.<br/>Website: https://mustafasahin0.github.io/BasicTimer/<br/>Open Source: https://github.com/mustafasahin0/BasicTimer<br/>Commit: Add BasicTimer to Menu Bar Tools (#6292)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3]]></content:encoded>
+    </item>
     <item>
       <title>anclav</title>
       <link>https://anclav.sh/ko/</link>
@@ -729,20 +744,6 @@ Open Source: https://github.com/nks-hub/ownnotes
 Commit: Add OwnNotes to Note-taking (#6171)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/931c30cc718bc712d43a68b6cf9160794a791dce</description>
       <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 노트 작성<br/>App: OwnNotes<br/>Description: 메모를 오프라인에서도 쓸 수 있고 Markdown 파일로 동기화하는 Nextcloud Notes 클라이언트.<br/>Open Source: https://github.com/nks-hub/ownnotes<br/>Commit: Add OwnNotes to Note-taking (#6171)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/931c30cc718bc712d43a68b6cf9160794a791dce]]></content:encoded>
-    </item>
-    <item>
-      <title>OwnTalk</title>
-      <link>https://github.com/nks-hub/nks-nextcloud-talk</link>
-      <guid isPermaLink="false">c0f6272acafa83c89972e6cafb313965734797f4:OwnTalk</guid>
-      <pubDate>Fri, 25 Dec 2026 06:31:05 GMT</pubDate>
-      <category>커뮤니케이션 / 협업 및 팀 도구</category>
-      <description>Category: 커뮤니케이션 / 협업 및 팀 도구
-App: OwnTalk
-Description: 채팅과 통화를 지원하고 여러 서버의 계정을 함께 쓸 수 있는 Nextcloud Talk 클라이언트.
-Open Source: https://github.com/nks-hub/nks-nextcloud-talk
-Commit: Add OwnTalk to Collaboration and Team Tools (#6170)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4</description>
-      <content:encoded><![CDATA[Category: 커뮤니케이션 / 협업 및 팀 도구<br/>App: OwnTalk<br/>Description: 채팅과 통화를 지원하고 여러 서버의 계정을 함께 쓸 수 있는 Nextcloud Talk 클라이언트.<br/>Open Source: https://github.com/nks-hub/nks-nextcloud-talk<br/>Commit: Add OwnTalk to Collaboration and Team Tools (#6170)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c0f6272acafa83c89972e6cafb313965734797f4]]></content:encoded>
     </item>
   </channel>
 </rss>
