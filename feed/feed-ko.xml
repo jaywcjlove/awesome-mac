@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:53:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:01:50 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Zone</title>
+      <link>https://zoneatwork.com/ko/</link>
+      <guid isPermaLink="false">dd38e1db9d476939dd6bbd9c834b75dda8fe16dc:Zone</guid>
+      <pubDate>Thu, 31 Dec 2026 14:01:50 GMT</pubDate>
+      <category>유틸리티 / 메뉴 바 도구</category>
+      <description>Category: 유틸리티 / 메뉴 바 도구
+App: Zone
+Description: 카메라 영상을 Mac에서만 처리하고 앉은 자세가 낮아지면 살짝 알려 주는 오픈 소스 자세 알림 앱입니다.
+Website: https://zoneatwork.com/ko/
+Open Source: https://github.com/poltergeist25/zone
+Commit: Add Zone to Menu Bar Tools (#3958)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dd38e1db9d476939dd6bbd9c834b75dda8fe16dc</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 메뉴 바 도구<br/>App: Zone<br/>Description: 카메라 영상을 Mac에서만 처리하고 앉은 자세가 낮아지면 살짝 알려 주는 오픈 소스 자세 알림 앱입니다.<br/>Website: https://zoneatwork.com/ko/<br/>Open Source: https://github.com/poltergeist25/zone<br/>Commit: Add Zone to Menu Bar Tools (#3958)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dd38e1db9d476939dd6bbd9c834b75dda8fe16dc]]></content:encoded>
+    </item>
     <item>
       <title>BasicTimer</title>
       <link>https://mustafasahin0.github.io/BasicTimer/</link>
@@ -730,20 +745,6 @@ Open Source: https://github.com/p1e2r/tether
 Commit: Add tether to Remote Login Software (#6178)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9de20fcedbb6f56dc4a9b0553f373910ebe46283</description>
       <content:encoded><![CDATA[Category: 원격 로그인 소프트웨어<br/>App: tether<br/>Description: 웹 콘솔, 사용자 계정, 싱글 사인온을 갖춘 셀프 호스팅 원격 데스크톱, RustDesk 대안.<br/>Open Source: https://github.com/p1e2r/tether<br/>Commit: Add tether to Remote Login Software (#6178)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9de20fcedbb6f56dc4a9b0553f373910ebe46283]]></content:encoded>
-    </item>
-    <item>
-      <title>OwnNotes</title>
-      <link>https://github.com/nks-hub/ownnotes</link>
-      <guid isPermaLink="false">931c30cc718bc712d43a68b6cf9160794a791dce:OwnNotes</guid>
-      <pubDate>Fri, 25 Dec 2026 06:35:24 GMT</pubDate>
-      <category>읽기 및 쓰기 도구 / 노트 작성</category>
-      <description>Category: 읽기 및 쓰기 도구 / 노트 작성
-App: OwnNotes
-Description: 메모를 오프라인에서도 쓸 수 있고 Markdown 파일로 동기화하는 Nextcloud Notes 클라이언트.
-Open Source: https://github.com/nks-hub/ownnotes
-Commit: Add OwnNotes to Note-taking (#6171)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/931c30cc718bc712d43a68b6cf9160794a791dce</description>
-      <content:encoded><![CDATA[Category: 읽기 및 쓰기 도구 / 노트 작성<br/>App: OwnNotes<br/>Description: 메모를 오프라인에서도 쓸 수 있고 Markdown 파일로 동기화하는 Nextcloud Notes 클라이언트.<br/>Open Source: https://github.com/nks-hub/ownnotes<br/>Commit: Add OwnNotes to Note-taking (#6171)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/931c30cc718bc712d43a68b6cf9160794a791dce]]></content:encoded>
     </item>
   </channel>
 </rss>
