@@ -786,6 +786,7 @@ Awesome Mac
 * [AI Hub Bar](https://olehdemishev.github.io/AIHubBar/) - 开源菜单栏应用，显示 Claude、Codex、Copilot、Gemini CLI 和 Cursor 的用量限额，列出所有正在运行的代理会话，并可直接在通知中回应它们的权限请求。 [![][OSS]](https://github.com/OlehDemishev/AIHubBar) ![][FREE] ![][NAT]
 * [AI Intercom](https://github.com/Bill-Fei/ai-intercom) - 在本机识别普通话的语音助手，可自行接入兼容 OpenAI 接口的模型。 [![][OSS]](https://github.com/Bill-Fei/ai-intercom) ![][FREE] ![][NAT]
 * [Airbag](https://github.com/a1murt/airbag) - 在 AI 编程代理执行可能修改文件的 shell 命令前为项目创建快照的开源菜单栏应用，误删的文件和被清空的 .env 可一键恢复。 [![][OSS]](https://github.com/a1murt/airbag) ![][FREE] ![][NAT]
+* [Amble](https://www.amblecode.com) - 本地优先的工作区，在 Mac 上运行 Claude Code、Codex、OpenCode、GitHub Copilot、Pi 等编程代理，并可在手机、平板或浏览器中实时预览应用。源代码可用（PolyForm Shield 1.0.0），本地免费。 ![][FREE]
 * [AppleAi](https://github.com/bunnysayzz/AppleAI) - 一键快捷访问菜单栏中的多款 AI 助手。 [![][OSS]](https://github.com/bunnysayzz/AppleAI)
 * [Apple On-Device OpenAI](https://github.com/gety-ai/apple-on-device-openai) - 将 Apple 端侧模型封装为 OpenAI 兼容 API 的工具。 [![][OSS]](https://github.com/gety-ai/apple-on-device-openai) ![][FREE]
 * [AppuBot](https://appubot.com) - 开源（Apache 2.0）的 AI 机器人团队，每个机器人各有分工，会互相交接任务，并在你真实的应用和文件中完成工作，使用你已有的 Claude、ChatGPT、Cursor、Grok 或 Copilot 订阅。 [![][OSS]](https://github.com/sarthakguptadev/AppuBot) ![][FREE]
