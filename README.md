@@ -263,6 +263,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Edmund](https://github.com/I7T5/Edmund) - Minimal, native macOS Markdown editor with live preview; works with your existing files, no vault. [![][OSS]](https://github.com/I7T5/Edmund) ![][FREE] ![][NAT]
 * [EME](https://github.com/egoist/eme) - Open-source Markdown editor with an interface like Chrome. ![][OSS]
 * [Glim](https://github.com/glimapp/glim) - Open-source file viewer for Markdown diagrams and formulas, documents, data and code, with basic text editing. [![][OSS]](https://github.com/glimapp/glim) ![][FREE]
+* [Hortus](https://groundgrounder.github.io/Hortus/) - Native Markdown reader and editor for local folders and standalone files, with multi-column Mermaid diagrams, LaTeX math, and snapshot-backed Agent sessions. [![][OSS]](https://github.com/groundgrounder/Hortus) ![][FREE] ![][NAT]
 * [iA Writer](https://ia.net/writer/) - Writing app with an emphasis on simplicity and design.
 * [Imark](https://github.com/migsilva89/imark) - Open-source Markdown reader that stores your comments inside the document itself as HTML comments. [![][OSS]](https://github.com/migsilva89/imark) ![][FREE] ![][NAT]
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - Open-source Markdown workspace with a wiki built from selected notes and AI answers that cite original passages (source preview for Apple Silicon). [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
