@@ -1970,7 +1970,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Convoker](https://github.com/varie-ai/convoker) - Digite o nome de um app, pressione Enter e todas as suas janelas aparecem para você. [![][OSS]](https://github.com/varie-ai/convoker) ![][FREE]
 * [contexts](https://contexts.co/) - Alternador de apps para trocar de janela e de app com mais rapidez em vários monitores.
 * [Dimsum](https://github.com/nshi/dimsum) - App minimalista na barra de menus que escurece as janelas inativas para destacar a janela em foco. [![][OSS]](https://github.com/nshi/dimsum) ![][FREE]
-* [DockDoor](https://dockdoor.net) - Visualização de janelas e alt-tab gratuitos e de código aberto para macOS. [![][OSS] ![][FREE]](https://github.com/ejbills/DockDoor)
+* [DockDoor](https://dockdoor.net) - Mostra prévias das janelas ao passar o mouse sobre um app no Dock e adiciona um alternador de janelas Alt-Tab. [![][OSS] ![][FREE]](https://github.com/ejbills/DockDoor)
 * [DockFixer](https://reppden.github.io/dockfixer/) - Mantém suas janelas bem na borda do Dock, nunca embaixo dele, mesmo quando o Dock cresce, encolhe ou muda para outro monitor. [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - Listas de janelas no Dock com abas do navegador, um alternador de janelas Flip 3D com ⌘Tab e encaixe de janelas no estilo Windows, tudo em um só app. [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
 * [Dockit](https://dockit-docs.pages.dev) - Um aplicativo que pode fixar qualquer janela na borda da tela. [![][OSS] ![][FREE]](https://github.com/XiCheng148/Dockit)
