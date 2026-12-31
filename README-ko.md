@@ -1344,6 +1344,7 @@ Awesome Mac
 * [OverSight](https://objective-see.com/products/oversight.html) - 마이크와 웹캠 접근을 감시하는 도구. ![][FREE]
 * [PureSnitch](https://github.com/momenbasel/puresnitch) - Little Snitch 스타일의 월드맵, 규칙 관리자, DNS over HTTPS, pf 기반 차단을 제공하는 오픈 소스 애플리케이션 방화벽(텔레메트리 없음). [![][OSS]](https://github.com/momenbasel/puresnitch) ![][FREE]
 * [Safe Lock](https://github.com/Vjex/SafeLock) - 다른 사람이 내 Slack을 열거나 자리를 비우면 Mac을 잠급니다. 얼굴 확인은 모두 기기 안에서 처리됩니다. [![][OSS]](https://github.com/Vjex/SafeLock) ![][FREE]
+* [SafePaste](https://apps.aurevouch.com/safepaste) - 암호화된 로컬 보관함을 갖춘 오프라인 계약 비식별화 및 가역 AI 프롬프트 개인정보 보호 워크벤치. ![][FREE] ![][NAT]
 * [Santa](https://northpole.security/) - 바이너리와 파일 접근을 제어하는 권한 부여 시스템. [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - Mac 보안 설정을 쉬운 말로 점검하고 Wi-Fi에 연결된 기기 목록을 보여 주는 도구. ![][FREE]
 * [Vulert](https://vulert.com) - 오픈 소스 의존성 취약점을 모니터링하는 서비스.
