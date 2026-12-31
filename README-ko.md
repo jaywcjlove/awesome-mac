@@ -1090,6 +1090,7 @@ Awesome Mac
 * [BitMatch](https://bitmatchapp.github.io/) - 카메라 메모리 카드의 파일을 여러 드라이브에 복사하고 기본 설정에서 각 사본을 SHA-256으로 검증하는 도구. [![][OSS]](https://github.com/BitmatchApp/Bitmatch) ![][FREE]
 * [BitSpring](https://bitspring.app/) - 네이티브 DSD, 트랙별 샘플레이트 전환(최대 768 kHz), AutoEQ 헤드폰 EQ를 지원하는 오픈 소스 비트 퍼펙트 음악 플레이어. [![][OSS]](https://github.com/crash2bash/bitspring) ![][FREE]
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - 가상 오디오 드라이버. [![][OSS]](https://github.com/ExistentialAudio/BlackHole) ![][FREE]
+* [CamHold](https://camhold.app/) - Zoom, Google Meet, Teams에서 웹캠 화면을 정지, 반복, 화질 저하 또는 숨길 수 있는 메뉴 막대 가상 카메라. 기본 무료, 일부 기능 유료. ![][FREE] [![][APP]](https://apps.apple.com/app/id6788598895?platform=mac)
 * [CamiTune](https://github.com/Shuail135/CamiTune) - macOS 13 이상을 지원하는 시스템 전체 오디오 이퀄라이저로, 파라메트릭 EQ, 앱별 오디오 제어, AutoEQ, AU/VST3 플러그인 및 고급 DSP 처리를 지원합니다. [![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
 * [Carbon](https://carbon.alexandrejoly.me) - 봇이나 클라우드 없이 회의를 기기에서 전사하고 각 회의를 Markdown 파일로 저장하는 메뉴 막대 앱. [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
 * [CutVoke](https://github.com/frankShan001/CutVoke) - MCP 서버가 내장된 오픈소스 로컬 우선 동영상 편집기로, AI 에이전트와 같은 멀티트랙 타임라인을 함께 편집합니다. [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
