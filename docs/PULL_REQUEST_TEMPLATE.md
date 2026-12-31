@@ -1,29 +1,27 @@
 NOTE: A similar PR may already be submitted! Please search among the Pull request before creating one.
 
-### Types of Changes
+### Change Type
 
-**What types of changes does your PR introduce?** Put an x in all boxes that apply
+- [ ] Add a new app
+- [ ] Update an existing app
+- [ ] Remove an app
+- [ ] Other
 
-- [ ] New addition to list
-- [ ] Fixing bug in existing item in list
-- [ ] Removing item from list
-- [ ] Changing structure (organization) of list
+### App Information
 
-### Proposed Changes
+**Name:**
 
-**Describe each of your changes here to communicate to the maintainers why we should accept this pull request.**
+**Description:** A brief description of the app and its main features.
 
-1. If you're adding something to the list, be sure to explain why it should be added.
-1. If you're fixing a bug or resolving a feature request, be sure to link to that issue.
+**URL:** https://
 
-### PR Checklist
+**Pricing:**
+- [ ] Free
+- [ ] Paid
+- [ ] In-App Purchases
 
-Put an x in the boxes once you've completed each step. You can also fill these out after creating the PR. If you're unsure about any of them, don't hesitate to ask. We're here to help! This is simply a reminder of what we are going to look for before merging your code.
+### Checklist
 
-- [ ] I have read the CONTRIBUTING guide
-- [ ] I have explained why this PR is important
-- [ ] I have added necessary documentation (if appropriate)
-
-### Further Comments
-
-If this is a relatively large or complex change, kick off the discussion by explaining why you chose the solution you did and what alternatives you considered, etc...
+- [ ] I have checked existing Pull Requests (including closed ones) to avoid duplicates.
+- [ ] The app is relevant to macOS and meets the project's contribution guidelines.
+- [ ] The app name, description, and URL are accurate.
