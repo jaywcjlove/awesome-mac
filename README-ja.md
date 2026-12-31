@@ -1756,6 +1756,7 @@ Awesome Mac
 * [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - PDF、スクリーンショット、SVG をサーマルプリンターのラベルとして印刷するメニューバーアプリで、Zebra ZPL にネイティブ対応。 [![][OSS]](https://github.com/Fermium/peel-good-inc) ![][FREE] ![][NAT]
 * [Perch](https://perchapp.dev) - Claude Code・Codex・OpenCode・piのセッションをまとめて扱うキーボード操作中心のMacBookノッチアプリで、各セッションの状況確認、ノッチからの返答、該当するウィンドウやターミナルペインへの移動ができる。 [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
 * [Polka](https://romabmstu.github.io/polka/) - MacBookのノッチを、VPN接続、各ブラウザのタブグループ、再生中のメディア、カレンダー、オンデバイス翻訳、クリップボード履歴をまとめたコントロールセンターに変える。 [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
+* [ReachBar](https://manreilab.vercel.app/reachbar) - ウルトラワイド画面の分割ウィンドウ上端に触れるだけで、そのアプリの水平メニューバーをカーソル直上に開くユーティリティ。 ![][NAT]
 * [Relaycat](https://github.com/krutikJain/relaycat) - 複数の Claude デスクトップアカウントを使い分け、ワンクリックで切り替えてチャットを引き継ぎ、各アカウントのセッションと週間の使用上限を表示します。 [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
 * [Roomie](https://lesheess.github.io/small-living-things/) - メニューバーに住み、操作に反応しながらノッチから飛び出して、目の休憩や散歩、就寝を促してくれる一対のカートゥーンの目。 ![][FREE] ![][NAT]
 * [SaneBar](https://sanebar.com) - 非表示ゾーンと自動化を備えたプライバシー重視のメニューバー管理ツール。 [![][OSS]](https://github.com/sane-apps/SaneBar) ![][FREE]
@@ -2225,6 +2226,8 @@ Awesome Mac
 * [Tiles](https://freemacsoft.net/tiles/) - 画面端、ショートカット、メニューバーでウィンドウを整列できるツール。 ![][FREE]
 * [Topit](https://github.com/lihaoyun6/Topit) - 任意のウィンドウを画面の最前面に固定。 [![][OSS]](https://github.com/lihaoyun6/Topit) ![][FREE]
 * [Total Spaces](http://totalspaces.binaryage.com/) - ワークスペースの切り替えや把握をしやすくする管理ツール。
+* [Under](https://manreilab.vercel.app/under) - Option + スクロールでカーソル直下に重なったウィンドウだけを前後めくりし、反対側の分割画面をそのまま維持するツール。 ![][NAT]
+* [Waku](https://manreilab.vercel.app/waku) - 複数モニターのアプリ配置・URL・フォルダを名前付きで保存し、線画ショートカットアイコンを Dock に固定して 1 クリック復元できるツール。 ![][NAT]
 * [WindowShade](https://windowshade.aaronlau.me/en/) - タイトルバーをダブルクリックすると、ウィンドウがその場で細いバーに巻き上がります。ピン留めプレビューとピクチャ・イン・ピクチャにも対応。 [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - Windowsから乗り換えた人向けに、ウィンドウプレビュー付きのWindows風タスクバー、ウィンドウ単位のAlt-Tab、スクリーンショットツール、Ctrlショートカットをひとつにまとめたアプリ。
 * [yabai](https://github.com/koekeishiya/yabai) - キーボード操作中心のタイル型ウィンドウマネージャー。 [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
