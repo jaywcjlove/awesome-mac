@@ -1417,6 +1417,7 @@ Awesome Mac
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - 定时、只读、支持版本保留的 Google Drive 备份工具，可备份至外接硬盘或 SMB NAS，支持恢复校验与可切换的 Mac OS X 10.4 Tiger 外观。 [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
 * [NextCloud](https://nextcloud.com/) - 基于 ownCloud 完全开源免费开源，企业文件同步和共享。 ![][OSS]
 * [Mega](https://mega.nz) - 免费的云服务，提供 50GB 的免费存储空间。![][FREE]
+* [micloud-finder](https://github.com/JokesLin/micloud-finder) - 小米云盘 macOS 原生 Finder File Provider 挂载扩展，支持按需下载、分段流式播放、空间管理与自动续期。 [![][OSS]](https://github.com/JokesLin/micloud-finder) ![][FREE] ![][NAT]
 * [Resilio Sync](https://www.resilio.com/individuals/) - P2P私有云盘，BitTorrent血统，支持`安卓`/`iOS`/`Windows`/`macOS`/`Linux`/`FreeBSD`/`NAS`等系统平台。注意：截止2021.7.20，macOS平台客户端存在休眠崩溃现象，除此之外可以正常使用。![][FREE]
 * [Seafile](https://www.seafile.com/) - 是由国内团队开发的国际化的开源云存储软件项目。![][FREE]
 * [Syncthing](https://syncthing.net/) - [Resilio Sync](https://www.resilio.com/individuals/)的开源竞争者，开源的实时文件同步。[![][OSS]](https://github.com/syncthing/) ![][FREE]
