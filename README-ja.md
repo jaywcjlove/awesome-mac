@@ -1231,6 +1231,7 @@ Awesome Mac
 
 ### ファイル共有
 
+* [Bridge](https://mohi1038.github.io/bridge/) - macOS と Android 向けのローカルファーストなファイル転送、オフライン OCR 受信箱、画像クリップボード、2FA コード自動コピー、ゼロ知識リレーツール。 [![][OSS]](https://github.com/Mohi1038/bridge) ![][FREE]
 * [Cyberduck](https://cyberduck.io) - 無料のFTP、SFTP、WebDAV、S3、Backblaze B2、AzureおよびOpenStack Swiftブラウザ。 ![][FREE]
 * [Dropshare](https://dropshare.app) - スクリーンショット、画面録画、その他のファイルを共有するツール。
 * [FileShipper](https://getapps.cafe/app/fileshipper) - ローカルWi-Fi経由でパソコンとスマートフォンの間でファイルをピアツーピア転送。 ![][FREE]
