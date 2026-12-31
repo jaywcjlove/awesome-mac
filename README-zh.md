@@ -1719,6 +1719,7 @@ Awesome Mac
 * [Noi](https://github.com/lencx/Noi) - AI 赋能你的世界——探索、扩展、赋权。 [![][OSS]](https://github.com/lencx/Noi) ![][FREE]
 * [NoSleep](https://www.macupdate.com/app/mac/37991/nosleep) - 合上盖子不休眠，可根据是否连接电源单独设置。
 * [Nifro](https://github.com/PathGao/Nifro) - 将网站变为可配置的桌面壁纸，每块显示器可使用独立视图。 [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
+* [Nudge](https://nudgefocus.app/) - 屏蔽干扰应用和网站的专注工具，同时提供离线语音听写、剪贴板历史和截图遮盖功能。 ![][NAT]
 * [Numi](http://numi.io/) - 漂亮的计算器应用。![][FREE]
 * [OmniPlan](https://www.omnigroup.com/omniplan/) - 项目管理软件。
 * [OpenClip](https://getopenclip.app) - 适用于 macOS 的轻量级浮动操作栏，选中文字即可即时执行操作。 [![][OSS]](https://github.com/ganeshmshetty/openclip) ![][FREE]
