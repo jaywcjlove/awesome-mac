@@ -810,6 +810,7 @@ Awesome Mac
 * [clawpypaste](https://github.com/krisbradley/clawpypaste) - 适用于 Claude Code 的菜单栏代码块选择器和会话浏览器。 [![][OSS]](https://github.com/krisbradley/clawpypaste) ![][FREE]
 * [Cherry Studio](https://www.cherry-ai.com/) - 支持多个大语言模型（LLM）提供商的桌面客户端。 [![][OSS] ![][FREE]](https://github.com/CherryHQ/cherry-studio)
 * [Chatbox](https://chatboxai.app) - 用户友好的 AI 模型/大语言模型（GPT、Claude、Gemini、Ollama 等）桌面客户端应用。 [![][OSS] ![][FREE]](https://github.com/chatboxai/chatbox)
+* [CodeBuddy](https://yasaricli.github.io/codebuddy/) - 开源桌面应用，把每个 Claude Code 会话变成屏幕上的像素小伙伴，显示它在工作、等待还是已完成，点击即可打开对话。 [![][OSS]](https://github.com/yasaricli/codebuddy) ![][FREE]
 * [CodePad](https://github.com/Himanshu8881212/codepad) - 开源菜单栏应用，用 Xbox 或 PlayStation 手柄操控 Claude Code、Codex、OpenCode 和 Pi，语音转文字在本地完成。 [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - 显示 OpenAI Codex 和 Claude Code 的使用统计，无需登录。 [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [CodexBuddy](https://github.com/duoduocats/codex-buddy) - 原生菜单栏工具，显示 Codex 剩余额度并预测能否用到下次重置。 [![][OSS]](https://github.com/duoduocats/codex-buddy) ![][FREE] ![][NAT]
