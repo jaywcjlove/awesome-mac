@@ -1092,6 +1092,7 @@ Awesome Mac
 * [Mac TV](https://arunprakaash.github.io/mac-tv/) - 开源的 Apple TV 风格主屏，用于流媒体应用，支持手机遥控器和本地影片播放。 [![][OSS]](https://github.com/Arunprakaash/mac-tv) ![][FREE]
 * [MacMusicPlayer](https://github.com/samzong/macmusicplayer) - 一个干净、轻量级的常驻菜单栏的音乐播放器。 ![][OSS] ![][FREE]
 * [Metadatics](http://markvapps.com/metadatics) - 音频元数据编辑器，支持大多数常见的音频文件。[![][APP]](https://apps.apple.com/cn/app/metadatics/id554883654?platform=mac)
+* [MicDrop](https://github.com/maskarauder/MicDrop) - 实验性主机，可通过 Wi-Fi 将 Mac 的音频传输到 Android 手机和 iPhone，并接收手机麦克风的声音。 [![][OSS]](https://github.com/maskarauder/MicDrop) ![][FREE]
 * [Mp3tag](https://mp3tag.app/) - 一个功能强大且易于使用的工具，用于编辑音频文件的元数据。[![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](http://mixxx.org/) - 免费的DJ软件，给你一切你需要的表演组合，名副其实的替代 Traktor。[![][OSS]](https://github.com/mixxxdj/mixxx) ![][FREE]
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - 用于搜索、在线播放和离线下载影视内容的工具。 [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
