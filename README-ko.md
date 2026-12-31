@@ -1131,6 +1131,7 @@ Awesome Mac
 * [Needle](https://yorben.me/needle/) - Dock 옆 빈 구석에 지금 재생 중인 곡을 보여 줍니다: 커버와 커버 색으로 된 제목. 음악, Spotify 등 지금 재생 중에 나타나는 모든 앱을 지원합니다. [![][OSS]](https://github.com/Yvsleyen00941/Needle) ![][FREE] ![][NAT]
 * [NexQ](https://getnexq.com/) - 통화 양쪽의 음성을 실시간으로 전사하는 오픈 소스 회의 어시스턴트로, 봇이 참여하지 않으며 로컬 모델이나 직접 선택한 AI 제공업체를 사용할 수 있습니다. [![][OSS]](https://github.com/naxhq/NexQ) ![][FREE]
 * [NotchMuse](https://notchmuse.com/) - Spotify, Apple Music, NetEase Cloud Music, QQ Music, Soda Music의 동기화 가사를 메뉴 막대, 노치 옆 또는 Dock 위에 표시하는 오픈 소스 가사 도구. [![][OSS]](https://github.com/Xiye88/NotchMuse) ![][FREE]
+* [nyanbyte](https://nyanbyte.app/en/) - 기기에서 동영상을 압축하고, 교체하기 전에 원본과 압축본을 나란히 재생해 비교하는 앱. [![][APP]](https://apps.apple.com/app/id6824153285?platform=mac)
 * [OpenCaptions](https://opencaptions.app) - 동영상에 단어 단위 애니메이션 자막을 넣는 오픈 소스 앱. 음성 인식은 기기에서 처리되며 아무것도 업로드하지 않음. iPhone과 iPad도 지원. [![][OSS]](https://github.com/leogaudin/opencaptions) ![][FREE] [![][APP]](https://apps.apple.com/app/id6820548922?platform=mac)
 * [OpenSpatial](https://github.com/dortanes/openspatial) - 모든 앱의 소리를 헤드 트래킹이 적용된 7.1 서라운드로 재생하는 헤드폰용 오픈 소스 공간 음향 도구. [![][OSS]](https://github.com/dortanes/openspatial) ![][FREE]
 * [Petrichor](https://github.com/kushalpandya/Petrichor) - 다양한 포맷, 가사, 재생목록, 큐 관리를 지원하는 오프라인 음악 플레이어. [![][OSS]](https://github.com/kushalpandya/Petrichor) ![][FREE]
