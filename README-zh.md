@@ -814,6 +814,7 @@ Awesome Mac
 * [CodePad](https://github.com/Himanshu8881212/codepad) - 开源菜单栏应用，用 Xbox 或 PlayStation 手柄操控 Claude Code、Codex、OpenCode 和 Pi，语音转文字在本地完成。 [![][OSS]](https://github.com/Himanshu8881212/codepad) ![][FREE] ![][NAT]
 * [CodexBar](https://codexbar.app) - 显示 OpenAI Codex 和 Claude Code 的使用统计，无需登录。 [![][OSS]](https://github.com/steipete/CodexBar) ![][FREE]
 * [CodexBuddy](https://github.com/duoduocats/codex-buddy) - 原生菜单栏工具，显示 Codex 剩余额度并预测能否用到下次重置。 [![][OSS]](https://github.com/duoduocats/codex-buddy) ![][FREE] ![][NAT]
+* [Continuous (研序)](https://li-zijun.github.io/continuous-xuyan/) - 开源纯本机桌面工作台，统一驱动官方 Codex、Claude Code 和 Antigravity CLI，支持原生历史续聊、多栏实时共享上下文、Git Worktree 隔离与 7 阶段自动科研闭环。 [![][OSS]](https://github.com/li-zijun/continuous-xuyan) ![][FREE]
 * [Corral](https://github.com/corral-dev/corral-apple) - 面向 Claude Code、Codex、OpenCode 与 Cursor 的原生 macOS 及 iPhone 客户端，支持分屏视图与远程会话接力。 [![][OSS]](https://github.com/corral-dev/corral-apple) ![][FREE] ![][NAT]
 * [Cove](https://huyanxius.github.io/Cove/) - 面向 Claude Code 和 Codex 的开源原生输入、会话侧栏与差异查看工具，目前为 Apple Silicon 预览版。 [![][OSS]](https://github.com/huyanxius/Cove) ![][FREE]
 * [CoWork OS](https://coworkosapp.com) - 开源桌面 AI 智能体，可处理文件、浏览器和聊天应用中的任务，支持自带 API 密钥或本地模型。 [![][OSS]](https://github.com/CoWork-OS/CoWork-OS) ![][FREE]
