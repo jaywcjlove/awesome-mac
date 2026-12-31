@@ -839,6 +839,7 @@ Awesome Mac
 * [PicGo](https://github.com/Molunerfinn/PicGo) - 이미지 호스팅 업로드 도구. [![][OSS]](https://github.com/Molunerfinn/PicGo)
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - 자르기, 크기 조정, 주석, PNG·JPG·WebP·HEIC 변환을 지원하는 이미지 뷰어 겸 편집기. ![][FREE]
 * [Pixtamer](https://pixtamer.pages.dev) - 이미지를 일괄 변환·압축·크기 조정·이름 변경하여 웹용 JPEG, PNG, WebP, AVIF로 내보내는 도구. 반응형 너비와 프리셋을 지원하며 아무것도 업로드하지 않습니다. [![][OSS]](https://github.com/heysidhant/pixtamer) ![][FREE] [![][APP]](https://apps.apple.com/app/pixtamer/id6831520622?platform=mac) ![][NAT]
+* [Pressling](https://convexa.com.br/en/pressling/) - PNG, JPEG, GIF, SVG 파일과 폴더 전체를 지원하며 기본적으로 무손실인 이미지 압축 도구. ![][FREE]
 * [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - 선택적 블러 해제, 일괄 내보내기, EXIF/GPS 자동 제거를 지원하는 오픈 소스 오프라인 얼굴·번호판 블러 앱. [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 * [Refbin](https://github.com/unreadcode/refbin) - 이미지, 동영상, 글꼴 등 참고 자료를 원래 위치에서 정리하고 OCR과 색상으로 검색하는 오픈 소스 라이브러리. [![][OSS]](https://github.com/unreadcode/refbin) ![][FREE] ![][NAT]
 * [Riffle](https://github.com/khlq29/riffle) - 사진 한 장을 열면 스와이프, 스크롤, 화살표 키로 폴더 전체를 넘겨 볼 수 있는 오픈 소스 전체 화면 사진 뷰어. [![][OSS]](https://github.com/khlq29/riffle) ![][FREE] ![][NAT]
