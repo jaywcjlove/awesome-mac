@@ -750,6 +750,7 @@ Awesome Mac
 ## 虚拟机
 
 * [Docker](https://www.docker.com/) - 开源的应用容器引擎。 [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
+* [Anachronano](https://github.com/surfine/Anachronano) - 在 Mac 上运行第六代和第七代 iPod nano 的原厂固件。 [![][OSS]](https://github.com/surfine/Anachronano) ![][FREE]
 * [anclav](https://anclav.sh/zh/) - 在独立轻量级 Linux microVM 中隔离运行 Claude Code、Codex、Antigravity 等 AI 编程代理，支持默认拒绝（fail-closed）网络与内置隔离浏览器。 [![][OSS]](https://github.com/anclav-dev/anclav) ![][FREE]
 * [Berthly](https://berthly.net) - Apple container 工具的原生 GUI，支持菜单栏实时监控与拖拽构建镜像。 [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
 * [Gantry](https://github.com/getgantry/gantry) - 支持本地与 SSH 远程主机的一站式 Docker 图形化管理工具，内置 MCP 服务端能力。 [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
