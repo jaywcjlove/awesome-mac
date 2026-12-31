@@ -2098,6 +2098,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Informações e estatísticas da bateria do Mac.
 * [Dayflow](https://github.com/JerryZLiu/Dayflow) - Linha do tempo de atividades na tela com suporte a IA. [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 * [DockAnchor](https://github.com/bwya77/DockAnchor) - Trave o Dock do macOS em uma única tela em uma configuração com vários monitores. [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
+* [Ember](https://yorben.me/ember/) - Mostra qual app está esquentando o Mac ou enchendo a memória, com uma breve luz na janela do próprio app. [![][OSS]](https://github.com/Yvsleyen00941/Ember) ![][FREE] ![][NAT]
 * [everythingByMdfind](https://github.com/appledragon/everythingByMdfind) - Busca rápida de arquivos usando o Spotlight. [![][OSS]](https://github.com/appledragon/everythingByMdfind) ![][FREE]
 * [ExtendFS](https://apps.kpchew.com/extendfs/) - Acesso somente leitura a sistemas de arquivos Linux ext2/3/4 no macOS Sequoia e versões posteriores, sem extensão de kernel. [![][OSS]](https://github.com/kthchew/ExtendFS) [![][APP]](https://apps.apple.com/us/app/mount-ext4-drives-extendfs/id6755664332?platform=mac)
 * [Fan Curve](https://github.com/8thlyr/fan-curve) - Controlador de curva de ventoinha de código aberto para Macs com Apple Silicon, que define a velocidade do ventilador pela temperatura da CPU. [![][OSS]](https://github.com/8thlyr/fan-curve) ![][FREE] ![][NAT]
