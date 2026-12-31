@@ -271,6 +271,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [LeanMark](https://abooodbah.github.io/leanmark/) - Open-source, read-only Markdown viewer that renders math and Mermaid diagrams offline and reloads when the file changes (the macOS build is a preview). [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - Open source Markdown editor for macOS with live preview and HTML/PDF export. [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](https://marked2app.com/) - This is the Markdown preview with an elegant and powerful set of tools for all writers.
+* [MarkRead](https://markread.cn/en/) - Free Markdown reader that lays documents out as pages in 1–4 columns, with Stack and Scroll modes, vertical typography, and export to PDF, Word, ePub and more; optional Pro for paper themes and resuming across Mac and iPhone. [![][APP]](https://apps.apple.com/us/app/markread-markdown-reader/id6803164224?platform=mac) ![][NAT]
 * [MarkText](https://github.com/marktext/marktext) - Next generation markdown editor, running on platforms of MacOS Windows and Linux. [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - Markdown viewer and editor for macOS with AI-assisted editing. ![][FREE]
 * [Marp](https://marp.app) - Markdown presentation writer with cross-platform support. [![][OSS]](https://github.com/marp-team/marp) ![][FREE]
