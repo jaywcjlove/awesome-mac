@@ -1070,6 +1070,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DingTalk](https://www.dingtalk.com/en) - Plataforma de comunicação e colaboração em equipe. ![][FREE]
 * [Discord](https://discordapp.com/) - Plataforma de chat por voz, texto e comunidades.
 * [Element](https://element.io/) - Crie, compartilhe, comunique. Converse e ligue com segurança. [![][OSS] ![][FREE]](https://github.com/vector-im)
+* [Fenhao](https://fenhao.app/) - Gerenciador nativo, gratuito e offline de múltiplas contas do WeChat 4.x para macOS com sandboxes isolados, ícones personalizados, atalhos globais e armazenamento em SSD externo. ![][FREE] ![][NAT]
 * [Ferdium](https://ferdium.org/) - Espaço de mensagens que combina vários apps web em um só lugar. [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
 * [FinchGram](https://www.finchgram.com/) - Cliente Telegram não oficial de código aberto baseado em TDLib, com ferramenta de captura de tela, downloads via WebDAV e acesso MCP opcional para assistentes de IA. [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
 * [Franz](https://meetfranz.com/) - Aplicativo de mensagens que reúne vários serviços de chat em um só lugar. ![][FREE]

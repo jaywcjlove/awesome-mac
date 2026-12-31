@@ -933,6 +933,7 @@ Awesome Mac
 * [Bellcote](https://github.com/ahmetmemiguven/Bellcote) - 非官方的 WhatsApp Web 原生菜单栏客户端，使用 SwiftUI 构建，采用 Liquid Glass 弹出窗口。 [![][OSS]](https://github.com/ahmetmemiguven/Bellcote) ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 可在录屏或共享时即时模糊屏幕敏感内容的工具。
 * [Discord](https://discordapp.com/) - 集语音、文字和社区于一体的聊天平台。
+* [Fenhao](https://fenhao.app/) - 免费纯离线的原生 macOS 微信 4.x 独立沙盒多开管理器，支持自定义配色图标、全局快捷键及外接固态盘存聊天记录。![][FREE] ![][NAT]
 * [Franz](http://meetfranz.com/) - 将多个聊天服务整合到一起的通讯工具。![][FREE]
 * [Ferdium](https://ferdium.org/) - 将多个 Web 应用整合到一起的消息工作区。 [![][OSS] ![][FREE]](https://github.com/ferdium/ferdium-app)
 * [FinchGram](https://www.finchgram.com/) - 基于 TDLib 的非官方开源 Telegram 客户端，内置截图工具、WebDAV 下载，并可选择开启供 AI 助手使用的 MCP 接入。 [![][OSS]](https://github.com/FinchGram/FinchGram) ![][FREE]
