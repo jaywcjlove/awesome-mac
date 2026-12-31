@@ -775,6 +775,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Art Text 3](https://www.belightsoft.com/art-text/) - Software de design gráfico para lettering, tipografia e efeitos de texto.
 * [Blender](https://www.blender.org/) - Software gratuito e aberto para criação em 3D. [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - Colorpicker é uma ferramenta completa e de código aberto para manipulação de cores, com seletor de cores! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
+* [Congregation](https://iisacc.com/AllProducts/Congregation) - Editor de imagens gratuito com camadas e linha do tempo, instalado pelo app Society em Macs com Apple silicon. ![][FREE]
 * [darktable](https://www.darktable.org) - darktable é um aplicativo de código aberto para fluxo de trabalho em fotografia e revelação de arquivos RAW. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - Removedor de fundo em lote offline para imagens.
 * [Draw.io](https://github.com/jgraph/drawio-desktop) Drawio é um aplicativo de desktop para criar diagramas e quadros brancos [![][OSS]](https://github.com/jgraph/drawio-desktop)
@@ -912,6 +913,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Couleurs](https://couleursapp.com) - App simples para capturar e ajustar as cores que você vê na tela. ![][FREE]
 * [CompressO](https://github.com/codeforreal1/compressO) - Ferramenta de código aberto para comprimir vídeos e imagens em tamanhos menores. [![][OSS]](https://github.com/codeforreal1/compressO) ![][FREE]
 * [Diffusion Bee](https://diffusionbee.com/) - A maneira mais fácil de gerar arte com IA no seu computador usando Stable Diffusion. [![][OSS]](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/) ![][FREE]
+* [Dreamscapes](https://iisacc.com/AllProducts/Dreamscapes) - Aplicativo de desktop que gera imagens localmente com um modelo adicionado por você, depois as edita em camadas e exporta PNG, gratuito durante o beta. ![][FREE]
 * [Eagle App](https://en.eagle.cool/) - Gerenciador de recursos para imagens, vídeos, áudios, fontes e arquivos de design.
 * [ExifCleaner](https://exifcleaner.com) - Remova metadados EXIF de imagens e vídeos arrastando e soltando. [![][OSS] ![][FREE]](https://github.com/szTheory/exifcleaner)
 * [Featherview](https://featherview.mynetx.net) - Visualizador de imagens de código aberto, controlado pelo teclado, para percorrer pastas, com conversão em lote. [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]

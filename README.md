@@ -826,6 +826,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Art Text 3](https://www.belightsoft.com/art-text/) - Graphic design software for lettering, typography, and text effects.
 * [Blender](https://www.blender.org/) - Free and open 3D creation software. [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - Colorpicker is a complete open-source colors manipulation tool with picking! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
+* [Congregation](https://iisacc.com/AllProducts/Congregation) - Free image editor with layers and a timeline, installed through the Society app on Apple silicon Macs. ![][FREE]
 * [darktable](https://www.darktable.org) - darktable is an open source photography workflow application and raw developer. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - Offline batch background remover for images.
 * [Draw.io](https://github.com/jgraph/drawio-desktop) Drawio is a diagramming and whiteboarding desktop app [![][OSS]](https://github.com/jgraph/drawio-desktop)
@@ -977,6 +978,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Couleurs](https://couleursapp.com) - Simple app for grabbing and tweaking the colors you see on your screen. ![][FREE]
 * [CompressO](https://github.com/codeforreal1/compressO) - Open-source tool for compressing videos and images to smaller sizes. [![][OSS]](https://github.com/codeforreal1/compressO) ![][FREE]
 * [Diffusion Bee](https://diffusionbee.com/) - The easiest way to generate AI art on your computer with Stable Diffusion. [![][OSS]](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/) ![][FREE]
+* [Dreamscapes](https://iisacc.com/AllProducts/Dreamscapes) - Desktop app that generates images locally with a model you add yourself, then edits them in layers and exports PNG, free during beta. ![][FREE]
 * [Eagle App](https://en.eagle.cool/) - Asset manager for images, videos, audio, fonts, and design files.
 * [ExifCleaner](https://exifcleaner.com) - Remove exif metadata from images and videos with drag and drop. [![][OSS] ![][FREE]](https://github.com/szTheory/exifcleaner)
 * [Featherview](https://featherview.mynetx.net) - Open-source, keyboard-driven image viewer for flipping through folders, with batch conversion. [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
