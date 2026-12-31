@@ -1617,6 +1617,7 @@ Awesome Mac
 * [tinc](https://www.tinc-vpn.org) - VPN 软件。[![][OSS]](https://github.com/gsliepen/tinc)![][FREE]
 * [Tailscale](https://tailscale.com) - 用于安全连接设备、服务和用户的网状 VPN。 ![][FREE]
 * [TrustTunnel](https://trusttunnel.org/) - 现代开源 VPN 协议，最初由 AdGuard VPN 开发。 [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
+* [TuneVPN](https://apps.ludex.dev/tunevpn/) - 菜单栏应用，只让你选择的应用走你自己的 WireGuard VPN，其他应用保持普通连接。 ![][NAT]
 * [Tunnelbear](https://www.tunnelbear.com) - 用于安全上网和切换地区的简洁 VPN 服务。 ![][FREE]
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - OpenVPN 的免费软件。![][FREE]
 * [unbraid](https://unbraid.app) - 按应用分流的 VPN 客户端。每个应用可以走自己的出口或绕过 VPN，同时 Tailscale 保持连接。 [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]

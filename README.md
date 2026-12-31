@@ -1672,6 +1672,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [tailmux](https://github.com/GrowlyX/tailmux) - Stay on several Tailscale tailnets at once, with a menu bar app; each connection goes to the tailnet that owns it. [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
 * [tinc](https://www.tinc-vpn.org) - Secure mesh VPN software. [![][OSS]](https://github.com/gsliepen/tinc) ![][FREE]
 * [TrustTunnel](https://trusttunnel.org/) - A modern, open-source VPN protocol originally developed by AdGuard VPN. [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
+* [TuneVPN](https://apps.ludex.dev/tunevpn/) - Menu bar app that sends only the apps you choose through your own WireGuard VPN, while the other apps keep the normal connection. ![][NAT]
 * [Tunnelbear](https://www.tunnelbear.com) - Simple VPN service for secure browsing and location switching. ![][FREE]
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - Free, open-source graphic user interface for OpenVPN on OS X. ![][FREE]
 * [unbraid](https://unbraid.app) - Per-app VPN client. Each app can use its own exit or skip the VPN, while Tailscale stays on. [![][OSS]](https://github.com/quiet-crafts/unbraid-mac) ![][FREE] ![][NAT]
