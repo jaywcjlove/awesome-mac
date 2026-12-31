@@ -351,6 +351,7 @@ Awesome Mac
 * [SwitchHosts](https://oldj.github.io/SwitchHosts/) - 一个管理、切换多个 hosts 方案的工具。[![][OSS]](https://github.com/oldj/SwitchHosts) ![][FREE]
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - 用于增强与git交互的shell脚本集(用于bash和zsh)。![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
 * [SecureCRT](https://www.vandyke.com/products/securecrt/) - 一款支持 SSH、Telnet 等多种协议的终端仿真程序。
+* [Skylog](https://skylog.skyak.tech) - 面向超大日志文件的查看器，支持筛选、高亮和实时跟踪。 [![][OSS]](https://github.com/skyaktech/skylog) ![][FREE]
 * [SnippetsLab](https://www.renfei.org/snippets-lab/) - 管理和组织你的代码片段。
 * [ServerHat](https://github.com/getguruhat/serverhat-macos) - 免费的菜单栏应用，用来运行本地开发服务器。Claude Code 和 Codex 可通过它的 MCP 服务器和本地 API 启动、停止并读取日志，每次都需要你批准。 [![][OSS]](https://github.com/getguruhat/serverhat-macos) ![][FREE] ![][NAT]
 * [SpawnSweep](https://github.com/samirmaikap/spawnsweep) - 菜单栏应用，显示 Claude Code、Codex、Cursor 等 AI 编程代理遗留运行的开发服务器、模拟器和构建数据，并在清理前先预览。 [![][OSS]](https://github.com/samirmaikap/spawnsweep) ![][NAT]
