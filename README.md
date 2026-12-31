@@ -1612,6 +1612,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ## Security Tools
 
+* [Agent Sign](https://github.com/evanmroche/agent-sign) - Approve SSH logins and Git signatures of coding agents with Touch ID or a YubiKey. [![][OSS]](https://github.com/evanmroche/agent-sign) ![][FREE]
 * [AI Access Auditor](https://dirmedmr-alt.github.io/ai-access-auditor/) - See and revoke what AI coding agents like Claude Code, Codex and Cursor can access on your Mac. [![][OSS]](https://github.com/dirmedmr-alt/ai-access-auditor) ![][FREE]
 * [Antivirus One](https://cleanerone.trendmicro.com/antivirus-one-for-mac/?utm_source=github&utm_medium=referral&utm_campaign=githubproject) - Security scanner for malware, adware, and web threats. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id1068435535?pt=444218&ct=GitHub&mt=8&platform=mac)
 * [BlockBlock](https://objective-see.com/products/blockblock.html) - Me: "Please alert me whenever anything is persistently installed." BlockBlock: "You got it" [![][OSS]](https://github.com/objective-see/BlockBlock)
