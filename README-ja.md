@@ -1650,6 +1650,7 @@ Awesome Mac
 * [SpechtLite](https://github.com/zhuhaow/SpechtLite) - macOS用のルールベースプロキシアプリ。 [![][OSS]](https://github.com/shadowsocks) ![][FREE]
 * [Surge](https://nssurge.com/) - iOS 9用のWeb開発者ツールおよびプロキシユーティリティ。
 * [tailmux](https://github.com/GrowlyX/tailmux) - 複数のTailscale tailnetに同時に接続し、各接続をそのtailnetへ振り分けるメニューバーアプリ付きツール。 [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
+* [Tetherless](https://github.com/seeeeeeong/tetherless) - MacがAndroidスマートフォンのテザリングに接続しているとき、スマートフォンのアプリとsing-boxトンネルを経由し、テザリング枠ではなく端末本体のデータ通信を使うツール。 [![][OSS]](https://github.com/seeeeeeong/tetherless) ![][FREE]
 * [tinc](https://www.tinc-vpn.org) - セキュアなメッシュVPNソフトウェア。 [![][OSS]](https://www.tinc-vpn.org/git/browse?p=tinc) ![][FREE]
 * [TrustTunnel](https://trusttunnel.org/) - 近代的なオープンソースVPNプロトコルで、元々はAdGuard VPNによって開発されました。 [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
 * [Tunnelbear](https://www.tunnelbear.com) - 安全なブラウジングと地域切り替えができるシンプルなVPNサービス。 ![][FREE]

@@ -1666,6 +1666,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [SpechtLite](https://github.com/zhuhaow/SpechtLite) - Rule-based proxy app for macOS.  [![][OSS]](https://github.com/shadowsocks) ![][FREE]
 * [Surge](https://nssurge.com/) - Web developer tool and proxy utility for iOS 9.
 * [tailmux](https://github.com/GrowlyX/tailmux) - Stay on several Tailscale tailnets at once, with a menu bar app; each connection goes to the tailnet that owns it. [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
+* [Tetherless](https://github.com/seeeeeeong/tetherless) - Uses an Android phone's own data instead of the hotspot allowance while the Mac is on the phone's hotspot, through an app on the phone and a sing-box tunnel. [![][OSS]](https://github.com/seeeeeeong/tetherless) ![][FREE]
 * [tinc](https://www.tinc-vpn.org) - Secure mesh VPN software. [![][OSS]](https://github.com/gsliepen/tinc) ![][FREE]
 * [TrustTunnel](https://trusttunnel.org/) - A modern, open-source VPN protocol originally developed by AdGuard VPN. [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
 * [Tunnelbear](https://www.tunnelbear.com) - Simple VPN service for secure browsing and location switching. ![][FREE]

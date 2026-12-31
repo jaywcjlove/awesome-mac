@@ -1610,6 +1610,7 @@ Awesome Mac
 * [Shimo](https://www.shimovpn.com/) - 连接大量 VPN 的应用。
 * [Surge](https://nssurge.com/) - 科学上网。
 * [tailmux](https://github.com/GrowlyX/tailmux) - 同时连接多个 Tailscale tailnet，并把每个连接发往对应的 tailnet，带菜单栏应用。 [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
+* [Tetherless](https://github.com/seeeeeeong/tetherless) - 当 Mac 连接 Android 手机热点时，通过手机上的应用和 sing-box 隧道上网，使用手机自身流量而不占用热点额度。 [![][OSS]](https://github.com/seeeeeeong/tetherless) ![][FREE]
 * [tinc](https://www.tinc-vpn.org) - VPN 软件。[![][OSS]](https://github.com/gsliepen/tinc)![][FREE]
 * [Tailscale](https://tailscale.com) - 用于安全连接设备、服务和用户的网状 VPN。 ![][FREE]
 * [TrustTunnel](https://trusttunnel.org/) - 现代开源 VPN 协议，最初由 AdGuard VPN 开发。 [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
