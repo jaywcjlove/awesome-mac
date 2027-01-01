@@ -1554,6 +1554,7 @@ Awesome Mac
 * [Easydict](https://github.com/tisfeng/Easydict) - 単語検索とテキスト翻訳のための簡潔な辞書・翻訳ツール。 [![][OSS]](https://github.com/tisfeng/Easydict)
 * [Grammarly](https://app.grammarly.com/) - 英語を洗練させる
 * [iTranslate](http://www.itranslate.com/) - テキストやWebページを多言語に翻訳できるアプリ。 ![][FREE]
+* [Lingveil](https://tinkerfold.com/lingveil) - どのアプリでも画面上の文字をその場で翻訳。字幕やチャット向けのライブ領域があり、Google、Apple の翻訳、ローカルモデルを使えます。 ![][FREE] ![][NAT]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - OpenAI または Gemini を使って、任意のシステム音声を画面上でリアルタイム翻訳。 [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - より良い英語を書くための言語検索エンジン。
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Safariおよびすべてのmacosアプリで103言語間の翻訳。

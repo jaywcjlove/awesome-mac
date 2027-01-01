@@ -1413,6 +1413,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Easydict](https://github.com/tisfeng/Easydict) - Um dicionário e tradutor conciso para consultar palavras e traduzir textos. [![][OSS]](https://github.com/tisfeng/Easydict)
 * [Grammarly](https://app.grammarly.com/) - Aprimore seu inglês
 * [iTranslate](https://www.itranslate.com/) - Aplicativo de tradução de textos e páginas web em vários idiomas. ![][FREE]
+* [Lingveil](https://tinkerfold.com/lingveil) - Traduz o texto da tela no próprio lugar em qualquer app, com áreas ao vivo para legendas e chats, usando Google, Tradução da Apple ou um modelo local. ![][FREE] ![][NAT]
 * [Live Translator](https://github.com/umutcetinkaya/live-translator) - Tradução em tempo real na tela de qualquer áudio do sistema (YouTube, podcasts, reuniões) usando OpenAI ou Gemini. [![][OSS]](https://github.com/umutcetinkaya/live-translator) ![][FREE]
 * [Ludwig](https://ludwig.guru) - Mecanismo de busca linguístico que ajuda você a escrever melhor em inglês.
 * [Mate Translate](https://gikken.co/mate-translate/mac) - Traduza no Safari e em qualquer app no macOS entre 103 idiomas.
