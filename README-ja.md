@@ -694,6 +694,7 @@ Awesome Mac
 ### 仮想化
 
 * [Docker](https://www.docker.com/) - 強力なOSレベルの仮想化を実行するツール。 [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
+* [Anachronano](https://github.com/surfine/Anachronano) - Mac で第6世代と第7世代の iPod nano の純正ファームウェアを実行できます。 [![][OSS]](https://github.com/surfine/Anachronano) ![][FREE]
 * [anclav](https://anclav.sh/ja/) - Claude Code、Codex、Antigravity などの AI コーディングエージェントを軽量な Linux microVM 内で隔離実行し、フェイルクローズ通信と内蔵ブラウザを備えるツール。 [![][OSS]](https://github.com/anclav-dev/anclav) ![][FREE]
 * [Berthly](https://berthly.net) - Appleのcontainerツール向けネイティブGUI。メニューバーでのライブ監視とドラッグ&ドロップでのイメージビルドに対応。 [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
 * [Gantry](https://github.com/getgantry/gantry) - ローカルと SSH リモートホストを一元管理できる Docker GUI クライアントで、MCP サーバーを内蔵。 [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
