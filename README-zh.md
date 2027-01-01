@@ -1170,6 +1170,7 @@ Awesome Mac
 * [Earpiece](https://github.com/AllanLotta/earpiece) - 菜单栏通话助手，在设备上转写通话，识别向你提出的问题，并在通话进行中于刘海区域显示建议回答，使用你的 Claude 订阅。 [![][OSS]](https://github.com/AllanLotta/earpiece) ![][FREE]
 * [EQ](https://dylenq.github.io/macos-parametric-eq/) - 免费开源的系统级参数均衡器，可导入 AutoEq 配置，无需安装音频驱动。 [![][OSS]](https://github.com/dylenq/macos-parametric-eq) ![][FREE]
 * [GarageBand](https://www.apple.com.cn/mac/garageband/) - 用于录音和音乐制作的数字音频工作站。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/garageband/id682658836?l=zh&ls=1&platform=mac)
+* [IdunWave](https://idunblue.com/en/idun-apps/idunwave/) - 面向访谈和播客的多轨音频编辑器，在设备上转写语音，可搜索词语并跳转到对应位置。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6823556331?platform=mac)
 * [jdsp4mac](https://github.com/Tekkiech/jdsp4mac) - 在菜单栏中为全部系统音频应用 JamesDSP 音效，包括均衡器、AutoEQ、卷积器、交叉馈送和 ViPER-DDC。 [![][OSS]](https://github.com/Tekkiech/jdsp4mac) ![][FREE]
 * [Local Transcriber](https://transcriber.teconomix.net) - 在菜单栏中录制通话和会议，并使用 Whisper 在设备上完成转写，支持说话人识别、通话检测以及在任意应用中听写。 [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
 * [Logic Pro X](https://www.apple.com.cn/logic-pro/) - 用于音乐创作和音频制作的专业数字音频工作站。 [![][APP]](https://apps.apple.com/cn/app/logic-pro-x/id634148309?l=zh&platform=mac)
