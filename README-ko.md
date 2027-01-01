@@ -375,6 +375,7 @@ Awesome Mac
 * [ReadKit](http://readkitapp.com/) - 북마크 및 RSS 관리 클라이언트.
 * [Reeder 5](http://reederapp.com) - Feedbin, Feedly 등을 지원하는 뉴스 리더. [![][APP]](https://apps.apple.com/pl/app/reeder-5/id1529448980?platform=mac)
 * [Saga Reader](https://github.com/sopaco/saga-reader) - AI 기반 웹 및 RSS 리더. [![][OSS] ![][FREE]](https://github.com/dyerc/Doughnut)
+* [Study Desk](https://orbilla.com/study-desk/) - RSS 피드, 저장한 글, PDF, EPUB을 위한 개인정보 보호 중심의 리더. 하이라이트, 복습 카드, 소리 내어 읽기 지원. [![][APP]](https://apps.apple.com/us/app/study-desk-read-with-orbilla/id6838641824?pt=129415932&ct=awesomemac-sd&mt=8&platform=mac)
 * [Unread](https://www.goldenhillsoftware.com/unread/) - 아름다운 타이포그래피를 제공하는 RSS 리더. [![][APP]](https://apps.apple.com/us/app/unread-an-rss-reader/id1363637349?platform=mac)
 * [Vienna](http://viennarss.github.io/) - macOS용 RSS/Atom 리더. [![][OSS] ![][FREE]](https://github.com/ViennaRSS/vienna-rss)
 

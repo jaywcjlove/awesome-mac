@@ -402,6 +402,7 @@ Awesome Mac
 * [ReadKit](http://readkitapp.com/) - ブックマークとRSS管理クライアント。
 * [Reeder 5](http://reederapp.com) - Feedbin、Feedly、Feed Wranglerなどに対応したニュースリーダー。 [![][APP]](https://apps.apple.com/pl/app/reeder-5/id1529448980?platform=mac)
 * [Saga Reader](https://github.com/sopaco/saga-reader) - AIを活用したWeb・RSSリーダー。 [![][OSS] ![][FREE]](https://github.com/dyerc/Doughnut)
+* [Study Desk](https://orbilla.com/study-desk/) - RSSフィード、保存した記事、PDF、EPUBに対応したプライベートなリーダー。ハイライト、復習カード、読み上げ機能付き。 [![][APP]](https://apps.apple.com/us/app/study-desk-read-with-orbilla/id6838641824?pt=129415932&ct=awesomemac-sd&mt=8&platform=mac)
 * [Unread](https://www.goldenhillsoftware.com/unread/) - Feedbin、Feedlyなどに対応した美しいタイポグラフィのRSSリーダー。 [![][APP]](https://apps.apple.com/us/app/unread-an-rss-reader/id1363637349?platform=mac)
 * [Vienna](http://viennarss.github.io/) - Mac OS X用のRSS/Atomリーダー。 [![][OSS] ![][FREE]](https://github.com/ViennaRSS/vienna-rss)
 

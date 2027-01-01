@@ -403,6 +403,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [ReadKit](https://readkitapp.com/) - Bookmark and RSS management client.
 * [Reeder 5](https://reederapp.com) - News reader for Feedbin, Feedly, Feed Wrangler and so on. [![][APP]](https://apps.apple.com/pl/app/reeder-5/id1529448980?platform=mac)
 * [Saga Reader](https://github.com/sopaco/saga-reader) - AI-powered web and RSS reader. [![][OSS] ![][FREE]](https://github.com/dyerc/Doughnut)
+* [Study Desk](https://orbilla.com/study-desk/) - Private reader for RSS feeds, saved articles, PDFs and EPUBs, with highlights, recall cards and read aloud. [![][APP]](https://apps.apple.com/us/app/study-desk-read-with-orbilla/id6838641824?pt=129415932&ct=awesomemac-sd&mt=8&platform=mac)
 * [Unread](https://www.goldenhillsoftware.com/unread/) - RSS reader with beautiful typography that supports Feedbin, Feedly and so on. [![][APP]](https://apps.apple.com/us/app/unread-an-rss-reader/id1363637349?platform=mac)
 * [Vienna](https://viennarss.github.io/) - RSS/Atom reader for Mac OS X. [![][OSS] ![][FREE]](https://github.com/ViennaRSS/vienna-rss)
 
