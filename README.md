@@ -1321,6 +1321,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MacYTDL](https://github.com/section83/MacYTDL) -  A macOS GUI front-end for the youtube-dl video downloader. [![][OSS]](https://github.com/section83/MacYTDL) ![][FREE]
 * [Marker Data](https://github.com/TheAcharya/MarkerData) - The avant-garde Marker extraction application crafted for Final Cut Pro. [![][OSS] ![][FREE]](https://github.com/TheAcharya/MarkerData)
 * [Metadatics](https://markvapps.com/metadatics) - Advanced Audio Metadata Editor. [![][APP]](https://apps.apple.com/us/app/metadatics/id554883654?platform=mac)
+* [MicDrop](https://github.com/maskarauder/MicDrop) - Experimental host that streams Mac audio to Android phones and iPhones over Wi-Fi and accepts their microphone input. [![][OSS]](https://github.com/maskarauder/MicDrop) ![][FREE]
 * [Mp3tag](https://mp3tag.app/) - A powerful and easy-to-use tool to edit metadata of audio files. [![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](https://mixxx.org/) - The most advanced free DJ software. [![][OSS] ![][FREE]](https://github.com/mixxxdj/mixxx)
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - Tool for finding, streaming, and offline downloading movies. [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
