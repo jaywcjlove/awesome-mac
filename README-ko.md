@@ -689,6 +689,7 @@ Awesome Mac
 
 ### 파일 공유
 
+* [AirSend](https://airsend.onecat.work/ko/) - 상호 TLS 1.3 기반으로 Mac, Windows, Linux, iOS, Android 간 원본 파일, 라이브포토 / 모션포토, 클립보드를 로컬 전송하는 오픈 소스 메뉴 막대 앱으로 스크립트와 AI 에이전트용 CLI를 포함합니다. [![][OSS]](https://github.com/EvilIrving/nsgo-airsend) ![][FREE]
 * [Cyberduck](https://cyberduck.io/) - FTP, SFTP, WebDAV, S3 등을 지원하는 브라우저. [![Open-Source Software][OSS Icon]](https://github.com/iterate-ch/cyberduck) ![Freeware][Freeware Icon]
 * [Dropshare](https://dropshare.app) - 스크린샷, 화면 녹화, 기타 파일을 공유하는 도구.
 * [LocalSend](https://localsend.org/) - AirDrop의 오픈 소스 크로스 플랫폼 대안. [![Open-Source Software][OSS Icon]](https://github.com/localsend/localsend) ![Freeware][Freeware Icon]
