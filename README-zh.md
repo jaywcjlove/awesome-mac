@@ -1737,6 +1737,7 @@ Awesome Mac
 * [OpenClip](https://getopenclip.app) - 适用于 macOS 的轻量级浮动操作栏，选中文字即可即时执行操作。 [![][OSS]](https://github.com/ganeshmshetty/openclip) ![][FREE]
 * [OpenGestures](https://github.com/01wil/OpenGestures) - 开源触控板手势工具，可将手势映射为窗口、应用、快捷键和脚本操作。 [![][OSS]](https://github.com/01wil/OpenGestures) ![][FREE]
 * [OpenDisplay](https://opendisplay.app) - 把闲置的 iPhone 或 iPad 变成 Mac 的第二块屏幕，支持 USB 有线与 WiFi 无线连接，以及触控输入。 [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
+* [OpenExtract](https://www.openextract.app) - 开源应用，可读取 iPhone 备份，并导出其中的短信、照片、语音留言等数据。 [![][OSS]](https://github.com/charleswest775/openextract) ![][FREE]
 * [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) - 面向 Razer Naga V2 HyperSpeed 的开源 Razer Synapse 替代工具，可重新映射侧键并设置 DPI 和回报率。 [![][OSS]](https://github.com/Zer0codestuff/OpenNaga) ![][FREE]
 * [Pake](https://pake.run/) - 把任意网站变成轻量的桌面 App，有自己的图标、窗口和 Dock 入口。
 * [Panoply](https://github.com/anzal1/panoply) - 免费的本地文件工具集：PDF、图片、音视频、OCR、证件照、即时文件搜索和磁盘地图，所有处理都在你的电脑上完成。 [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]

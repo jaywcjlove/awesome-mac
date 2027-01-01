@@ -2047,6 +2047,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Numi](https://numi.io/) - Beautiful calculator app for Mac. ![][FREE]
 * [NextDNS](https://nextdns.io/) - The new firewall for the modern Internet. ![][FREE]
 * [OpenDisplay](https://opendisplay.app) - Use a spare iPhone or iPad as a second display for your Mac, wired (USB) or over WiFi, with touch input. [![][OSS]](https://github.com/peetzweg/opendisplay) ![][FREE]
+* [OpenExtract](https://www.openextract.app) - Open-source app for reading iPhone backups and saving the messages, photos, voicemails and other data in them. [![][OSS]](https://github.com/charleswest775/openextract) ![][FREE]
 * [Pake](https://pake.run/) - Turn any website into a lightweight desktop app with its own icon, window and Dock entry.
 * [Panoply](https://github.com/anzal1/panoply) - Free file tools that run on your computer: PDF, images, video and audio, OCR, ID photos, instant file search and a disk map. [![][OSS]](https://github.com/anzal1/panoply) ![][FREE]
 * [Phosphene](https://kagerou.glass/phosphene/) - Use any video as your macOS wallpaper on the desktop and the lock screen, picked directly from System Settings. [![][OSS]](https://github.com/kageroumado/phosphene) ![][FREE]
