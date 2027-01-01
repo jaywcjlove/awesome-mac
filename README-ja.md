@@ -911,6 +911,7 @@ Awesome Mac
 * [capcap](https://capcap.skyrin.fun) - Commandキーのダブルタップでキャプチャ、注釈、スクロールキャプチャ、美化、ピン留め、画像ホスティングへのアップロードに対応するネイティブなメニューバースクリーンショットツール。 [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Macの画面をキャプチャする優れた方法を発見。
 * [CloudApp](https://www.getcloudapp.com/) - 視覚のスピードで仕事を。 ![][FREE]
+* [CopyVista](https://github.com/getguruhat/copyvista-macos) - 内容に基づいてファイル名を付けるネイティブのメニューバー型スクリーンショットツール。注釈、モザイク、背景の切り抜き、Claude Code と Codex 向けの MCP サーバーを備えています。 [![][OSS]](https://github.com/getguruhat/copyvista-macos) ![][FREE] ![][NAT]
 * [DingCode](https://dingkit.dev) - 885 KB のネイティブ Swift/AppKit 画面ピン留め＆ゼロ依存 stdio MCP ツール。`⌥⌘A` で UI 要素をクリックするだけで座標・オンデバイス Vision OCR・DOM セレクタを Claude Code や Cursor に渡せます。 [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
 * [Dropbox](https://www.dropbox.com/) - Dropboxアプリは簡単なスクリーンショットのキャプチャと共有を提供。 ![][FREE]
 * [Flameshot](https://github.com/flameshot-org/flameshot) - 強力でありながらシンプルなスクリーンショットソフトウェア。 ![][OSS] ![][FREE]

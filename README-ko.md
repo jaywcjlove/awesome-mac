@@ -771,6 +771,7 @@ Awesome Mac
 * [capcap](https://capcap.skyrin.fun) - Command 키 더블 탭 캡처, 주석, 스크롤 캡처, 꾸미기, 핀 고정, 이미지 호스팅 업로드를 지원하는 네이티브 메뉴 막대 스크린샷 도구. [![][OSS]](https://github.com/realskyrin/capcap) ![][FREE]
 * [CleanShot X](https://cleanshot.com/) - Mac 화면 캡처를 위한 최고의 방법.
 * [CloudApp](https://www.getcloudapp.com/) - 빠른 화면 캡처 및 공유. ![][FREE]
+* [CopyVista](https://github.com/getguruhat/copyvista-macos) - 내용에 따라 파일 이름을 지정하는 네이티브 메뉴 막대 스크린샷 도구로, 주석, 모자이크, 배경 제거 기능과 Claude Code 및 Codex용 MCP 서버를 제공합니다. [![][OSS]](https://github.com/getguruhat/copyvista-macos) ![][FREE] ![][NAT]
 * [DingCode](https://dingkit.dev) - 885 KB 네이티브 Swift/AppKit 화면 핀 오버레이 및 제로 의존성 stdio MCP 도구. `⌥⌘A`로 UI 요소를 클릭해 픽셀 좌표, 온디바이스 Vision OCR, DOM 셀렉터를 Claude Code·Cursor에 바로 전달합니다. [![][OSS]](https://github.com/hoverwr-bit/DingCode) ![][FREE]
 * [Glint](https://github.com/brentc22/glint) - 공유하기 전에 이메일, IBAN, 카드 번호, API 키를 기기에서 찾아 모자이크 처리하는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
 * [Lumela](https://github.com/mert-turkoglu/lumela) - 기기 내 OCR로 이메일, 카드 번호, IP 주소, API 키를 찾아 흐리게 처리하고 스크린샷을 보기 좋게 꾸며 주는 크로스 플랫폼 도구. [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
