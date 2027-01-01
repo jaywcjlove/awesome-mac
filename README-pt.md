@@ -1913,6 +1913,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Memo Widget](https://sindresorhus.com/memo-widget) - Notas adesivas na sua área de trabalho. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465682248?platform=mac)
 * [Metrune](https://treafree.github.io/Metrune/en/) - Espaço de foco local-first que reúne tarefas, codificação com IA, atividade do GitHub, eventos de dispositivos, badges e relatórios no notch do MacBook. ![][FREE]
 * [MindMac](https://mindmac.app/) - Cliente de chat com IA para vários provedores em um só lugar.
+* [minulo](https://github.com/ayumu-kitabayashi/feedminus-support/releases/latest) - Troca as páginas de Reels do Instagram, Shorts do YouTube e Para você do TikTok abertas no Safari, Chrome, Edge, Brave e Arc por uma página que você escolhe, como suas DMs ou inscrições. ![][FREE]
 * [Mos](https://mos.caldis.me/) - Ferramenta simples que oferece rolagem suave e inverte a direção da rolagem do mouse no seu Mac. [![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MacPacker](https://macpacker.app) - Gerenciador de arquivos compactados que permite visualizar e extrair arquivos. [![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
 * [Magic Switch](https://magic-switch.com/) - Alterne o Magic Keyboard, o Mouse e o Trackpad da Apple entre vários Macs.

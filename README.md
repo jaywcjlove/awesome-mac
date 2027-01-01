@@ -2142,6 +2142,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Memo Widget](https://sindresorhus.com/memo-widget) - Sticky notes on your desktop. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465682248?platform=mac)
 * [Metrune](https://treafree.github.io/Metrune/en/) - Local-first focus workspace that brings tasks, AI coding, GitHub activity, device events, badges, and reports into the MacBook notch. ![][FREE]
 * [MindMac](https://mindmac.app/) - AI chat client for multiple providers in one place.
+* [minulo](https://github.com/ayumu-kitabayashi/feedminus-support/releases/latest) - Sends Instagram Reels, YouTube Shorts and TikTok For You pages in Safari, Chrome, Edge, Brave and Arc to a page you choose, such as your DMs or subscriptions. ![][FREE]
 * [Mos](https://mos.caldis.me/) - Simple tool can offer the smooth scrolling and reverse the mouse scrolling direction on your Mac. [![][OSS]](https://github.com/Caldis/Mos) ![][FREE]
 * [MyDay](https://trymyday.com) - Time log that sorts all 24 hours of your day into work, play, people, sleep and moving, stored only on your Mac. [![][OSS]](https://github.com/Ghaith-Ayadi/myday-app) ![][FREE]
 * [MacPacker](https://macpacker.app) - Archive manager that supports previewing and extracting archive files [![][OSS]](https://github.com/sarensw/macpacker) ![][FREE]
