@@ -1515,6 +1515,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [tailmux](https://github.com/GrowlyX/tailmux) - Fique em várias tailnets do Tailscale ao mesmo tempo, com app na barra de menus; cada conexão vai para a tailnet a que pertence. [![][OSS]](https://github.com/GrowlyX/tailmux) ![][FREE] ![][NAT]
 * [tinc](https://www.tinc-vpn.org) - Software de VPN em malha segura. [![][OSS]](https://github.com/gsliepen/tinc) ![][FREE]
 * [TrustTunnel](https://trusttunnel.org/) - Um protocolo VPN moderno e de código aberto, desenvolvido originalmente pela AdGuard VPN. [![][OSS]](https://github.com/TrustTunnel/TrustTunnel) ![][FREE]
+* [TuneVPN](https://apps.ludex.dev/tunevpn/) - App da barra de menus que envia apenas os apps escolhidos pelo seu próprio VPN WireGuard, enquanto os outros mantêm a conexão normal. ![][NAT]
 * [Tunnelbear](https://www.tunnelbear.com) - Serviço de VPN simples para navegação segura e troca de localização. ![][FREE]
 * [Tunnelblick](https://tunnelblick.net/downloads.html) - Interface gráfica gratuita e de código aberto para OpenVPN no OS X. ![][FREE]
 * [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) - App na barra de menus para direcionar domínios e serviços específicos para fora da sua VPN. [![][OSS]](https://github.com/GeiserX/VPN-Bypass) ![][FREE]
