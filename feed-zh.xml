@@ -5,9 +5,24 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:33:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:17:53 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>TouchSnap</title>
+      <link>https://usmannoor90.github.io/touchsnap/</link>
+      <guid isPermaLink="false">ea925a2aa16b1b3eaf1cd0394bd569ab6bef55b7:TouchSnap</guid>
+      <pubDate>Fri, 01 Jan 2027 17:17:53 GMT</pubDate>
+      <category>其它实用工具 / 菜单栏工具</category>
+      <description>Category: 其它实用工具 / 菜单栏工具
+App: TouchSnap
+Description: 轻点即时点按，轻点拖移时手指一抬起就立即放下，还支持在访达中剪切和粘贴文件。
+Website: https://usmannoor90.github.io/touchsnap/
+Open Source: https://github.com/usmannoor90/touchsnap
+Commit: Add TouchSnap to Menu Bar Tools (#6329)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea925a2aa16b1b3eaf1cd0394bd569ab6bef55b7</description>
+      <content:encoded><![CDATA[Category: 其它实用工具 / 菜单栏工具<br/>App: TouchSnap<br/>Description: 轻点即时点按，轻点拖移时手指一抬起就立即放下，还支持在访达中剪切和粘贴文件。<br/>Website: https://usmannoor90.github.io/touchsnap/<br/>Open Source: https://github.com/usmannoor90/touchsnap<br/>Commit: Add TouchSnap to Menu Bar Tools (#6329)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ea925a2aa16b1b3eaf1cd0394bd569ab6bef55b7]]></content:encoded>
+    </item>
     <item>
       <title>Crimson Download Manager</title>
       <link>https://github.com/arsch4n/Softwares/tree/main/Crimson%20Download%20Manager</link>
@@ -730,20 +745,6 @@ Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases
 Commit: Add Skyrocket (#6201)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de</description>
       <content:encoded><![CDATA[Category: 金融<br/>App: Skyrocket<br/>Description: Mac 桌面股价小窗，查看价格和分时，到价提醒。<br/>Website: https://skyrocket-downloads.pages.dev/<br/>Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases<br/>Commit: Add Skyrocket (#6201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de]]></content:encoded>
-    </item>
-    <item>
-      <title>Riffle</title>
-      <link>https://github.com/khlq29/riffle</link>
-      <guid isPermaLink="false">82a5926f834527dd79f266a7164e185d2f5e14fe:Riffle</guid>
-      <pubDate>Sat, 26 Dec 2026 21:05:35 GMT</pubDate>
-      <category>设计和产品 / 其它工具</category>
-      <description>Category: 设计和产品 / 其它工具
-App: Riffle
-Description: 开源全屏照片查看器：打开一张照片后，轻扫、滚动或按方向键即可浏览整个文件夹。
-Open Source: https://github.com/khlq29/riffle
-Commit: Add Riffle to Other Tools (#6200)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 其它工具<br/>App: Riffle<br/>Description: 开源全屏照片查看器：打开一张照片后，轻扫、滚动或按方向键即可浏览整个文件夹。<br/>Open Source: https://github.com/khlq29/riffle<br/>Commit: Add Riffle to Other Tools (#6200)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe]]></content:encoded>
     </item>
   </channel>
 </rss>
