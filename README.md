@@ -1447,6 +1447,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Dropbox](https://www.dropbox.com/) - Cloud storage and file synchronization service. ![][FREE]
 * [GDrive Backup Tiger](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) - Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look. [![][OSS]](https://github.com/AlexanderSmyslowski/gdrive-tiger-backup) ![][FREE] ![][NAT]
 * [Mega](https://mega.nz) - Free cloud service, offers 50GB free storage. ![][FREE]
+* [micloud-finder](https://github.com/JokesLin/micloud-finder) - Native macOS Finder File Provider for Xiaomi Cloud Drive with on-demand download, HTTP range streaming, and space management. [![][OSS]](https://github.com/JokesLin/micloud-finder) ![][FREE] ![][NAT]
 * [NextCloud](https://nextcloud.com/) - Actively maintained fork of ownCloud, faster and completely open-source [![][OSS]](https://github.com/nextcloud)
 * [ownCloud](https://owncloud.org) - Cloud storage.
 * [Seafile](https://www.seafile.com/) - Reliable and High Speed File Sync and Share.![][FREE]
