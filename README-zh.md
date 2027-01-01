@@ -1958,6 +1958,7 @@ Awesome Mac
 * [NetFluss](https://www.ranagmbh.de/netfluss/) - 在菜单栏实时显示上下行网速和带宽占用应用的原生工具。 [![][OSS]](https://github.com/rana-gmbh/netfluss) ![][FREE] ![][NAT]
 * [Netty](https://alvaldes.github.io/netty/) - 显示互联网是否真正连通，并提供延迟、抖动、丢包和网速测试的开源菜单栏应用。 [![][OSS]](https://github.com/alvaldes/netty) ![][FREE] ![][NAT]
 * [Nightbar](https://nightbar.app) - 让菜单栏在任何壁纸上都显示为黑底白色图标，使刘海与之融为一体。 ![][FREE] ![][NAT]
+* [NimbTray](https://github.com/RemDee13/NimbTray) - 位于刘海处的面板，提供搜索、离线翻译、按应用调节音量、剪贴板历史、日历、计时器，并显示 Claude、ChatGPT 和 Gemini 套餐的剩余额度。 [![][OSS]](https://github.com/RemDee13/NimbTray) ![][FREE]
 * [NotificationNanny](https://chessper53.github.io/NotificationNanny/) - 调整通知横幅的位置和外观，并可用可自定义的面板替换通知中心。 [![][OSS]](https://github.com/chessper53/NotificationNanny) ![][FREE] ![][NAT]
 * [OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - 一款方便的控制中心工具，集成了隐藏MacBook Pro刘海、暗模式、AirPods、快捷指令等功能的多合一菜单栏应用。 [![][OSS]](https://github.com/jacklandrin/OnlySwitch) ![][FREE]
 * [PanelBar](https://github.com/Retromadee/PanelBar) - 适用于 macOS 13 至 15 的菜单栏控制面板，可移动、缩放、添加和移除控件，并可加入自己的快捷指令和应用。 [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
