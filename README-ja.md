@@ -1395,6 +1395,7 @@ Awesome Mac
 * [NexQ](https://getnexq.com/) - 通話の双方の音声をリアルタイムで文字起こしするオープンソースの会議アシスタント。ボットは参加せず、ローカルモデルまたは自分の AI プロバイダーを使えます。 [![][OSS]](https://github.com/naxhq/NexQ) ![][FREE]
 * [PitchTap](https://github.com/gkudva96/pitchtap) - テンポを変えずに、任意のアプリの音声のキーをリアルタイムで変更できるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
 * [Segue](https://segue.npearce.me/) - クロスフェード、トリム、ランプタイマー、ポーズベッドに対応したライブラジオ・ポッドキャスト向け放送用オーディオ送出ツール。 [![][OSS]](https://github.com/pearcenuk/Segue) ![][FREE]
+* [Separatit](https://openstring.fyi/) - 再生中のシステム音声をローカルでリアルタイムに4つのパートに分離し、練習したいパートをミュートして演奏できるツール。 [![][OSS]](https://github.com/open-string/Separatit) ![][FREE]
 * [Shiyin](https://shiyin.weibuilds.com) - 会議を録音してデバイス上で文字起こしし、話者を識別して、手持ちの Claude や ChatGPT のサブスクリプションでタイムスタンプ付きの議事録を作るオープンソースのレコーダー。 [![][OSS]](https://github.com/juinwei7/Shiyin) ![][FREE]
 * [Stargate DAW](https://github.com/stargatedaw/stargate) - オールインワンのデジタルオーディオワークステーション（DAW）およびプラグインスイート。 [![][OSS]](https://github.com/aria2) ![][FREE]
 * [Stelix](https://getstelix.com) - Mac向けのリアルタイムステム分離：あらゆるアプリで再生中の音声をボーカル、ドラム、ベース、その他に分け、各パートの音量調整や単独再生ができ、すべてデバイス上で動作する。 [![][OSS]](https://github.com/stelix-app/stelix) ![][FREE]
