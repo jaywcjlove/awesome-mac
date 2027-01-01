@@ -1589,6 +1589,7 @@ Awesome Mac
 * [Santa](https://northpole.security/) - 二进制与文件访问授权系统。 [![][OSS]](https://github.com/northpolesec/santa) ![][NAT]
 * [Sentinel](https://sentinel-james-murphy.pages.dev/) - 用通俗易懂的语言检查 Mac 安全设置，并列出 Wi-Fi 上的设备。 ![][FREE]
 * [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - 使用 TaskExplorer 探索在 Mac 上运行的所有任务（进程）。
+* [ten-second-burglar](https://github.com/vanthienha199/ten-second-burglar) - 命令行检查工具，统计恶意 npm 或 pip 包能读到的 SSH 密钥、令牌和云端登录凭据，为每一项给出一个修复办法，并在没有网络和写入权限的沙盒中运行。 [![][OSS]](https://github.com/vanthienha199/ten-second-burglar) ![][FREE]
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - 使用手机指纹完成身份验证的开源工具。 [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - 开源蓝队工具，对 macOS 统一日志、Windows 事件日志和 Linux auth.log（实时或已收集的文件）运行 Sigma 检测规则，并生成映射到 MITRE ATT&CK 的报告。 [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
 * [Vulert](https://vulert.com) - 用于监控开源依赖漏洞的服务。

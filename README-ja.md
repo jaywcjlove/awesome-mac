@@ -1636,6 +1636,7 @@ Awesome Mac
 * [Suspicious Package](https://www.mothersruin.com/software/SuspiciousPackage/) - macOSインストーラーパッケージを検査するためのアプリケーション。 ![][FREE]
 * [swiftGuard](https://github.com/Lennolium/swiftGuard) - USBポートを不正アクセスから保護するツール。 [![][OSS]](https://github.com/Lennolium/swiftGuard) ![][FREE]
 * [TaskExplorer](https://objective-see.com/products/taskexplorer.html) - Mac上で実行中のすべてのプロセスを探索。 [![][OSS]](https://github.com/objective-see/TaskExplorer)
+* [ten-second-burglar](https://github.com/vanthienha199/ten-second-burglar) - 悪意のある npm や pip のパッケージが読み取れる SSH 鍵、トークン、クラウドのログイン情報を数えて項目ごとに対処法を一つ示し、ネットワークも書き込みも使えないサンドボックス内で動くコマンドラインツール。 [![][OSS]](https://github.com/vanthienha199/ten-second-burglar) ![][FREE]
 * [TouchBridge](https://github.com/HMAKT99/UnTouchID) - スマホの指紋で認証できるオープンソースツール。 [![][OSS]](https://github.com/HMAKT99/UnTouchID) ![][FREE]
 * [Vigie](https://github.com/Bouliw/vigie) - macOSの統合ログ、Windowsイベントログ、Linuxのauth.log（リアルタイムまたは収集済みファイル）にSigma検知ルールを適用し、MITRE ATT&CKに対応付けたレポートを作成するオープンソースのブルーチーム向けツール。 [![][OSS]](https://github.com/Bouliw/vigie) ![][FREE]
 * [What's Your Sign?](https://objective-see.com/products/whatsyoursign.html) - ファイルのコード署名情報を表示するFinder拡張。 [![][OSS]](https://github.com/objective-see/WhatsYourSign) ![][FREE]
