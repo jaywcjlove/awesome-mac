@@ -1250,6 +1250,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### File Sharing
 
+* [AndroMac](https://andromac.dev/) - Open-source menu bar app that links an Android phone with a Mac for notifications, clipboard, files and calls. [![][OSS]](https://github.com/anilmetin0/AndroMac) ![][FREE] ![][NAT]
 * [Cyberduck](https://cyberduck.io) - Free FTP, SFTP, WebDAV, S3, Backblaze B2, Azure and OpenStack Swift browser. ![][FREE]
 * [Dropshare](https://dropshare.app) - File sharing tool for screenshots, screen recordings, and other files.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - Peer-to-peer file transfer between computers and phones over local Wi-Fi. ![][FREE]
