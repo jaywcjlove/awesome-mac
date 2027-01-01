@@ -213,6 +213,7 @@ Awesome Mac
 * [MacPad](https://github.com/nks-hub/nks-macpad) - 초안 복구와 고정 메모를 지원하는 탭 방식 네이티브 텍스트 편집기, 현재는 소스에서 빌드해야 함. [![][OSS]](https://github.com/nks-hub/nks-macpad) ![][FREE]
 * [Nova](https://nova.app/) - Panic에서 만든 아름답고 빠르고 유연한 네이티브 Mac 코드 편집기.
 * [Plain Text Editor](https://sindresorhus.com/plain-text-editor) - 단순하고 집중을 방해하지 않는 메모장. ![][FREE] [![][APP]](https://apps.apple.com/app/id1572202501?platform=mac)
+* [Skyed](https://skyed.skyak.tech) - 구문 강조를 지원하는 작고 빠른 일반 텍스트 편집기. [![][OSS]](https://github.com/skyaktech/skyed) ![][FREE]
 * [Sublime Text](http://www.sublimetext.com/3) - 빠른 인터페이스와 플러그인 생태계를 갖춘 텍스트 편집기. [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)
 * [SubEthaEdit](https://subethaedit.net/) - 쓰기, 코딩 및 협업을 위한 강력한 편집기. [![][OSS]](https://github.com/subethaedit/SubEthaEdit)
 * [Textida](https://github.com/nks-hub/textida) - 16진수, 마크다운, 구조화 데이터 보기를 제공하는 대용량 파일용 텍스트 편집기. [![][OSS]](https://github.com/nks-hub/textida) ![][FREE]

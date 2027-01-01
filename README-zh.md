@@ -238,6 +238,7 @@ Awesome Mac
 * [Eclipse](https://www.eclipse.org) - 流行的开源 IDE，主要用于 Java，也为多种语言提供插件支持。![][OSS] ![][FREE]
 * [Haystack Editor](https://github.com/haystackeditor/haystack-editor) - 结合简洁的代码编辑和画布 UI，提升代码理解。支持编辑、导航、调试和扩展。![][OSS] ![][FREE]
 * [Itsypad](https://itsypad.app) - 小巧快速的 macOS 草稿本和剪贴板管理器。 [![][OSS]](https://github.com/nickustinov/itsypad-macos) ![][FREE]
+* [Skyed](https://skyed.skyak.tech) - 小巧快速的纯文本编辑器，支持语法高亮。 [![][OSS]](https://github.com/skyaktech/skyed) ![][FREE]
 * [Sublime Text](http://www.sublimetext.com/3) - 拥有快速界面和丰富插件生态的文本编辑器。更多插件参考 [Sublime 常用插件](editor-plugin-zh.md#sublime-text-plugin)。 [![][AL]](https://github.com/dreikanter/sublime-bookmarks#readme)
 * [SubEthaEdit](https://subethaedit.net/) - 强大编辑器，支持写作、编程、协作，随时随地高效创作！ [![][OSS]](https://github.com/subethaedit/SubEthaEdit)
 * [Haskell for Mac](http://haskellformac.com) - Haskell 的现代开发环境。 [![][APP]](https://apps.apple.com/app/haskell-development-platform/id841285201?platform=mac)
