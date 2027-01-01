@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:17:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:21:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Honeyguide</title>
+      <link>https://github.com/anton15656/Honeyguide</link>
+      <guid isPermaLink="false">e201dcaa5dc5124e8205feea0720fd14ff1daa03:Honeyguide</guid>
+      <pubDate>Fri, 01 Jan 2027 17:21:15 GMT</pubDate>
+      <category>教育</category>
+      <description>Category: 教育
+App: Honeyguide
+Description: あらゆるアプリの学習を助けるオープンソースのアシスタント。質問すると画面上で答えを指し示したり手順を一つずつ案内したりし、手持ちの Claude や ChatGPT のプラン、またはローカルモデルで動作する。
+Open Source: https://github.com/anton15656/Honeyguide
+Commit: Add Honeyguide to Education in all four READMEs (#6331)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e201dcaa5dc5124e8205feea0720fd14ff1daa03</description>
+      <content:encoded><![CDATA[Category: 教育<br/>App: Honeyguide<br/>Description: あらゆるアプリの学習を助けるオープンソースのアシスタント。質問すると画面上で答えを指し示したり手順を一つずつ案内したりし、手持ちの Claude や ChatGPT のプラン、またはローカルモデルで動作する。<br/>Open Source: https://github.com/anton15656/Honeyguide<br/>Commit: Add Honeyguide to Education in all four READMEs (#6331)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e201dcaa5dc5124e8205feea0720fd14ff1daa03]]></content:encoded>
+    </item>
     <item>
       <title>TouchSnap</title>
       <link>https://usmannoor90.github.io/touchsnap/</link>
@@ -730,21 +744,6 @@ Open Source: https://github.com/apogex/corbase
 Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03</description>
       <content:encoded><![CDATA[Category: ユーティリティ / 一般ツール<br/>App: Corbase<br/>Description: 組み込み DuckDB を活用し、Apple Health の回復・睡眠・持久力トレーニングをローカルで分析するデスクトップアプリ。<br/>Website: https://corbase.app<br/>Open Source: https://github.com/apogex/corbase<br/>Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03]]></content:encoded>
-    </item>
-    <item>
-      <title>Skyrocket</title>
-      <link>https://skyrocket-downloads.pages.dev/</link>
-      <guid isPermaLink="false">0f5edf5422d5a4938bdc86e4f5f9109726b491de:Skyrocket</guid>
-      <pubDate>Sat, 26 Dec 2026 21:11:31 GMT</pubDate>
-      <category>ファイナンス</category>
-      <description>Category: ファイナンス
-App: Skyrocket
-Description: 株価、日中チャート、目標価格の通知を表示する Mac 用の小さなウィンドウ。
-Website: https://skyrocket-downloads.pages.dev/
-Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases
-Commit: Add Skyrocket (#6201)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de</description>
-      <content:encoded><![CDATA[Category: ファイナンス<br/>App: Skyrocket<br/>Description: 株価、日中チャート、目標価格の通知を表示する Mac 用の小さなウィンドウ。<br/>Website: https://skyrocket-downloads.pages.dev/<br/>Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases<br/>Commit: Add Skyrocket (#6201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de]]></content:encoded>
     </item>
   </channel>
 </rss>

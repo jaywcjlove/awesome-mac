@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:17:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:21:15 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Honeyguide</title>
+      <link>https://github.com/anton15656/Honeyguide</link>
+      <guid isPermaLink="false">e201dcaa5dc5124e8205feea0720fd14ff1daa03:Honeyguide</guid>
+      <pubDate>Fri, 01 Jan 2027 17:21:15 GMT</pubDate>
+      <category>教育</category>
+      <description>Category: 教育
+App: Honeyguide
+Description: 帮助你学会任何应用的开源助手：提出问题，它会直接在屏幕上指出答案或一步步引导你，使用你已有的 Claude 或 ChatGPT 订阅，或本地模型。
+Open Source: https://github.com/anton15656/Honeyguide
+Commit: Add Honeyguide to Education in all four READMEs (#6331)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e201dcaa5dc5124e8205feea0720fd14ff1daa03</description>
+      <content:encoded><![CDATA[Category: 教育<br/>App: Honeyguide<br/>Description: 帮助你学会任何应用的开源助手：提出问题，它会直接在屏幕上指出答案或一步步引导你，使用你已有的 Claude 或 ChatGPT 订阅，或本地模型。<br/>Open Source: https://github.com/anton15656/Honeyguide<br/>Commit: Add Honeyguide to Education in all four READMEs (#6331)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e201dcaa5dc5124e8205feea0720fd14ff1daa03]]></content:encoded>
+    </item>
     <item>
       <title>TouchSnap</title>
       <link>https://usmannoor90.github.io/touchsnap/</link>
@@ -730,21 +744,6 @@ Open Source: https://github.com/apogex/corbase
 Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03</description>
       <content:encoded><![CDATA[Category: 其它实用工具<br/>App: Corbase<br/>Description: 本地优先的 Apple Health 恢复、睡眠与耐力训练桌面分析应用，内置 DuckDB 数据库。<br/>Website: https://corbase.app<br/>Open Source: https://github.com/apogex/corbase<br/>Commit: Add Corbase to General Tools (EN/ZH/JA/KO/PT) (#6151)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/26444bdb63e092534973ca65bca633d514dc4b03]]></content:encoded>
-    </item>
-    <item>
-      <title>Skyrocket</title>
-      <link>https://skyrocket-downloads.pages.dev/</link>
-      <guid isPermaLink="false">0f5edf5422d5a4938bdc86e4f5f9109726b491de:Skyrocket</guid>
-      <pubDate>Sat, 26 Dec 2026 21:11:31 GMT</pubDate>
-      <category>金融</category>
-      <description>Category: 金融
-App: Skyrocket
-Description: Mac 桌面股价小窗，查看价格和分时，到价提醒。
-Website: https://skyrocket-downloads.pages.dev/
-Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases
-Commit: Add Skyrocket (#6201)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de</description>
-      <content:encoded><![CDATA[Category: 金融<br/>App: Skyrocket<br/>Description: Mac 桌面股价小窗，查看价格和分时，到价提醒。<br/>Website: https://skyrocket-downloads.pages.dev/<br/>Open Source: https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases<br/>Commit: Add Skyrocket (#6201)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/0f5edf5422d5a4938bdc86e4f5f9109726b491de]]></content:encoded>
     </item>
   </channel>
 </rss>
