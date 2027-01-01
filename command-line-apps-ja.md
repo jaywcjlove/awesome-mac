@@ -160,6 +160,7 @@ Awesome Command Line Apps
 * [SimTool](https://github.com/azizuysal/simtool) - 強力なアプリブラウジングとファイル表示機能を備えたiOSシミュレーター管理用ターミナルUI。 [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - 残り利用枠を確認し、再ログインなしで Claude Code、Codex、Cursor、Kimi Code、OpenCode のアカウントを切り替え。 [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
 * [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) - SwiftPM パッケージと Xcode プロジェクトから未使用のコード、import、依存関係、ファイル、アセットを検出。 [![][OSS]](https://github.com/ivan-magda/swift-dead-code) ![][FREE]
+* [whostarted](https://github.com/romiluz13/whostarted) - Mac上のプロセスを、どのコーディングエージェント、セッション、ターミナルペインが起動したかを表示。 [![][OSS]](https://github.com/romiluz13/whostarted) ![][FREE]
 
 ## その他
 
