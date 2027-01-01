@@ -1457,6 +1457,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Cryptomator](https://cryptomator.org/) - Criptografia transparente multiplataforma do lado do cliente para seus arquivos na nuvem. [![][OSS] ![][FREE]](https://github.com/cryptomator/cryptomator/)
 * [Deadbolt](https://github.com/alichtman/deadbolt) - Ferramenta de código aberto para criptografar arquivos. [![][OSS]](https://github.com/alichtman/deadbolt) ![][FREE]
+* [Permivault](https://permivault.mundalix.com) - Ferramenta de criptografia para bloquear arquivos, pastas e apps com senha ou Touch ID e decidir quais arquivos criptografados as ferramentas de IA podem ler. ![][FREE]
 
 ## Ferramentas de Segurança
 

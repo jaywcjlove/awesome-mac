@@ -1337,6 +1337,7 @@ Awesome Mac
 ## 암호화
 
 * [Cryptomator](https://cryptomator.org/) - 클라우드 파일의 투명한 클라이언트 측 암호화. [![][OSS]](https://github.com/cryptomator/cryptomator) ![][FREE]
+* [Permivault](https://permivault.mundalix.com) - 파일, 폴더, 앱을 비밀번호나 Touch ID로 잠그고 AI 도구가 읽을 수 있는 암호화된 파일을 직접 정하는 암호화 도구. ![][FREE]
 
 ## 보안 도구
 
