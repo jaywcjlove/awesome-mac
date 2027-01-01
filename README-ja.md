@@ -1452,6 +1452,7 @@ Awesome Mac
 * [Qingjian 青简](https://qingjian.app/) - Rust製のクロスプラットフォーム拼音入力メソッド。候補語の横に学習中の言語の訳語を表示します。 [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
 * [Retyper](https://geragaraza.com/apps/retyper/) - ghbdtn を привет に直すキーボードレイアウト修正ツール。英語、ロシア語、ウクライナ語に対応。 [![][OSS]](https://github.com/geragarazagh/retyper) ![][FREE] ![][NAT]
 * [Rocket](http://matthewpalmer.net/rocket/) - Slackスタイルのショートカットを使用して絵文字入力をより速く簡単にする。 ![][FREE]
+* [Rustype](https://github.com/poopsterbate/Rustype) - 簡体字と繁体字に対応し、端末内での候補の学習とスペルミスの修正ができるオフラインの中国語ピンイン入力ソフト。 [![][OSS]](https://github.com/poopsterbate/Rustype) ![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - iPhoneをMacやWindows PCのワイヤレスキーボード、トラックパッド、音声入力として使えるツール。ローカルWi-Fi経由で接続。 [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - 拼音と注音に対応し、簡体字・繁体字向け辞書を備えた中国語入力メソッド。 [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
 * [Touch Emoji](https://github.com/lessmess-dev/touch-emoji) - MacBook Pro Touch Bar用の絵文字ピッカー。 [![][OSS]](https://github.com/lessmess-dev/touch-emoji)

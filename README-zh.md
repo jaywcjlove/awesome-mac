@@ -1448,6 +1448,7 @@ Awesome Mac
 * [RIME](http://rime.im/) - 中州韻輸入法引擎。[![][OSS]](https://github.com/rime) ![][FREE]
 * [青简 Qingjian](https://qingjian.app/) - 使用 Rust 编写的跨平台拼音输入法，在候选词旁显示正在学习语言的译词。 [![][OSS]](https://github.com/qingjian-team/qingjian) ![][FREE]
 * [Rocket](http://matthewpalmer.net/rocket/) - 使用冒号快捷键可以更快捷地输入表情符号。![][FREE]
+* [Rustype](https://github.com/poopsterbate/Rustype) - 支持简繁切换的离线拼音输入法，可在本地学习选词习惯并纠正拼写错误。 [![][OSS]](https://github.com/poopsterbate/Rustype) ![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - 把 iPhone 变成 Mac / Windows 电脑的无线键盘、触控板和语音输入，通过局域网 Wi-Fi 连接。 [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [Type2Phone](https://www.houdah.com/support/) - 把 Macbook 键盘变为 iPhone 的蓝牙键盘。 [![][APP]](https://apps.apple.com/cn/app/type2phone-bluetooth-keyboard/id472717129?platform=mac)
 * [TypePilot](https://github.com/Adonis0123/typepilot) - 使用 Rust 编写的轻量级跨平台输入法自动切换工具，支持按应用切换并免扩展区分 Chrome 地址栏与网页。 [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
