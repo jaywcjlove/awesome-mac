@@ -1067,6 +1067,7 @@ Awesome Mac
 * [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - Claude Code、Codex、OpenCode などのコーディングエージェントを無料・ローカル・独自のモデルで動かせるオープンソースの AI ワークスペース。 [![][OSS]](https://github.com/JayDev-27/claude-desktop-ditto) ![][FREE]
 * [Doan](https://doan.design) - Claude Code や Codex などのコーディングエージェントがリポジトリ内に HTML キャンバスでデザイン案を描き、フレームや要素を指し示しながらエージェントと対話できるオープンソースのアプリと CLI。 [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
 * [EdgeDock](https://github.com/z5396120-maker/edgedock) - 画面端にレールを表示し、Claude Code・Codex・Antigravity の各セッションの進捗確認、権限リクエストの承認、各社の使用量確認ができる Mac アプリ。 [![][FREE]](https://github.com/z5396120-maker/edgedock)
+* [Embershard](https://github.com/lucky-straight/embershard) - Llama、Mistral、Qwen 2.5 の GGUF モデルを Apple シリコン上でローカル実行するチャットアプリ。独自の Metal 推論エンジンを搭載。 [![][OSS]](https://github.com/lucky-straight/embershard) ![][FREE] ![][NAT]
 * [Enconvo](https://www.enconvo.com/ja) - 画面を理解し、さまざまなアプリで作業をこなすAIエージェント。
 * [Even](https://even.dev) - Claude Code、Codex、opencode、Grokを実際のターミナルペインで実行し、エージェントごとに独立したGit worktreeを使い、エージェントがMCP経由で操作できるブラウザを内蔵したデスクトップワークスペース。 ![][FREE]
 * [Fazm](https://fazm.ai) - アプリ、ファイル、ワークフローを音声で操作できるオープンソースのAIエージェント。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)

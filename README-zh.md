@@ -820,6 +820,7 @@ Awesome Mac
 * [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - 开源 AI 工作区，可在免费、本地或自有模型上运行 Claude Code、Codex、OpenCode 等编程代理。 [![][OSS]](https://github.com/JayDev-27/claude-desktop-ditto) ![][FREE]
 * [Doan](https://doan.design) - 开源应用和 CLI，让 Claude Code、Codex 等编程代理在你的代码仓库中以 HTML 画布绘制设计稿，你可以指向画框和元素与代理讨论。 [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
 * [EdgeDock](https://github.com/z5396120-maker/edgedock) - 停靠在屏幕边缘的侧栏，显示 Claude Code、Codex、Antigravity 每个会话的进度，可直接批准它们的权限请求，并显示各家额度。 [![][FREE]](https://github.com/z5396120-maker/edgedock)
+* [Embershard](https://github.com/lucky-straight/embershard) - 在 Apple 芯片上本地运行 Llama、Mistral 和 Qwen 2.5 GGUF 模型的聊天应用，自带 Metal 推理引擎。 [![][OSS]](https://github.com/lucky-straight/embershard) ![][FREE] ![][NAT]
 * [Enconvo](https://www.enconvo.com/zh-CN) - 能看懂屏幕并在各类应用中执行任务的 AI 智能体。
 * [Even](https://even.dev) - 在真实终端窗格中运行 Claude Code、Codex、opencode 和 Grok 的桌面工作区，每个代理使用独立的 Git worktree，并内置可由代理通过 MCP 操控的浏览器。 ![][FREE]
 * [Fazm](https://fazm.ai) - 一款可用语音控制应用、文件和工作流的开源 AI 代理。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
