@@ -2151,6 +2151,7 @@ Awesome Mac
 * [Selectric](https://selectric.io/) - メール、書類、チャットを横断検索できるプライベート検索ツール。
 * [SensibleSideButtons](http://sensible-side-buttons.archagon.net) - マウスのサイドボタンでより多くのアプリの戻る/進むを操作できるツール。 [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [skhd](https://github.com/koekeishiya/skhd) - macOS用のシンプルなホットキーデーモン。 [![][OSS] ![][FREE]](https://github.com/koekeishiya/skhd)
+* [Still for Mac](https://stillfocustimer.app/) - Dock を選んだアプリ最大 3 つのバーに置き換え、他のアプリを終了せずに隠す無料の集中タイマー。 ![][FREE] ![][NAT]
 * [Strategr](https://khrykin.github.io/strategr/) - 1日をタイムボックスで整理する時間管理ツール。 [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - トリガーボタンを押しながら軌跡を描き、ショートカット・アプリ起動・ウィンドウ操作・Shell / AppleScript を実行できるマウスジェスチャーツール。 [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
 * [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - カスタマイズ可能な操作バーとAI拡張を備えたテキスト効率化ツール。 [![][APP]](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
