@@ -1470,6 +1470,7 @@ Awesome Mac
 * [MacCare](https://github.com/kaanuunl/MacCare) - 메뉴 막대 표시와 캐시 정리 기능을 갖춘, CPU·GPU·메모리·SSD·배터리 센서 온도를 보여 주는 오픈 소스 온도 모니터. [![][OSS]](https://github.com/kaanuunl/MacCare) ![][FREE] ![][NAT]
 * [MacFanPro](https://github.com/macfanpro/macfanpro) - Apple Silicon Mac용 팬 제어 도구. 메뉴 막대 앱, 온도 기반 프로필, CLI를 제공. [![][OSS]](https://github.com/macfanpro/macfanpro) ![][FREE] ![][NAT]
 * [MacGauge](https://macgauge.stevenacz.com/) - 수동 및 온도 곡선 모드, 선택형 CPU, 메모리, 네트워크 메뉴 막대 모듈과 CLI를 갖춘 Apple Silicon Mac용 오픈 소스 팬 제어 및 온도 모니터. [![][OSS]](https://github.com/StevenACZ/MacGauge) ![][FREE] ![][NAT]
+* [Net Lights](https://apps.ludex.dev/netlights/) - Wi-Fi가 2.4 GHz 대역이거나 Tailscale 연결이 릴레이를 거칠 때 주황색으로 바뀌는 메뉴 바의 두 표시등. ![][NAT]
 * [Nook](https://github.com/siliconile/Nook) - 브라우저를 포함한 모든 플레이어의 재생 컨트롤, 볼륨·밝기 HUD, 집중 타이머, 미리 알림, 할 일, Markdown 메모, 파일 선반을 노치에 담은 오픈 소스 앱. [![][OSS]](https://github.com/siliconile/Nook) ![][FREE] ![][NAT]
 * [Notch Studio](https://dark-shaun.github.io/NotchStudio/) - 집중 타이머, 지금 재생 중, 다음 회의, 글자 수 목표 같은 위젯을 끌어다 놓아 나만의 노치 아일랜드를 디자인하고 실제 노치에 띄우는 오픈 소스 편집기. [![][OSS]](https://github.com/Dark-Shaun/NotchStudio) ![][FREE] ![][NAT]
 * [Openbar](https://openbar.run) - Claude Code, Codex 등 31가지 코딩 에이전트 세션을 노치에 모아 보여 주고, 전체 명령이나 diff를 보며 도구 실행을 허용하고 질문에 답하고 답장을 보낼 수 있는 앱. 메뉴 막대 도구 모음 포함. [![][OSS]](https://github.com/wrr-studio/OpenBar) ![][FREE] ![][NAT]
