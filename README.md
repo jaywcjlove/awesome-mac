@@ -1741,6 +1741,8 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Menu Bar Tools
 
+* [agy-usage-stats](https://sameerbajaj.com/tools/agy-usage-stats/) - Real-time native menu bar monitor for Antigravity AI quotas, session usage, and project costs. [![][OSS]](https://github.com/sameerbajaj/agy-usage-stats) ![][FREE] ![][NAT]
+* [CodexAccounts](https://sameerbajaj.com/tools/codex-accounts/) - Multi-account OpenAI Codex CLI rate limit monitor and quota tracker for the macOS menu bar. [![][OSS]](https://github.com/sameerbajaj/CodexAccounts) ![][FREE] ![][NAT]
 * [Metrix.Bar](https://metrix.bar/?ref=awesome-mac) - A cross-platform app for creating and running desktop mini apps with AI.
 * [Iris](https://harshwardhangalande.github.io/Iris/) - Native 20-20-20 rule eye-care & break reminder with liquid glass UI, planned routines and Force Touch trackpad haptics. [![][OSS]](https://github.com/harshwardhangalande/Iris) ![][FREE] ![][NAT]
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory and temperature, a tab to close unused apps, and manual fan control. [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
