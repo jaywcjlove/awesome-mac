@@ -330,6 +330,7 @@ Awesome Mac
 * [NotePlan 3](https://noteplan.co/) - タスク、メモ、カレンダーをプレーンテキストMarkdownファイルで管理。 [![][APP]](https://apps.apple.com/en/app/noteplan-3/id1505432629?platform=mac)
 * [NotePlus](https://noteplus.com/) - 真のネイティブノートおよびLLMクライアント
 * [Noteriv](https://www.noteriv.com/) - ウィキリンク、グラフビュー、プラグイン、Git/WebDAV 同期、AI アシスタント向けの MCP サーバーを備えたオープンソースの Markdown ノートアプリ。 [![][OSS]](https://github.com/thejacedev/Noteriv) ![][FREE]
+* [NotesBar](https://aman-senpai.github.io/NotesBar/) - Mac のメニューバーから Apple のメモと Obsidian を検索し、プレビューをフローティングウィンドウに固定できます。 [![][OSS]](https://github.com/aman-senpai/NotesBar) ![][FREE]
 * [Noteship](https://noteship.com) - メモを構造化された知識に整理できるローカルファーストのノートアプリ。 [![][APP]](https://apps.apple.com/us/app/noteship/id1571711347?platform=mac)
 * [Notion](https://www.notion.so/) - メモ、タスク、Wiki、データベースのためのオールインワンワークスペース。
 * [OATS](https://github.com/ariso-ai/oats) - ライブ文字起こし、話者ラベル、AI要約、完全オフラインのオンデバイスモードに対応したオープンソースのローカルファースト会議ノートアプリ。 [![][OSS]](https://github.com/ariso-ai/oats) ![][FREE]

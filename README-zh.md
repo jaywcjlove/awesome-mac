@@ -1296,6 +1296,7 @@ Awesome Mac
 * [NoteGen](https://notegen.top/) - 开源、本地优先的 Markdown 笔记应用，借助 AI 将零散记录整理成结构化笔记。 [![][OSS]](https://github.com/codexu/note-gen) ![][FREE]
 * [NotePlan 3](https://noteplan.co/) - 您的任务、笔记和日历、纯文本 Markdown 文件。 [![][APP]](https://apps.apple.com/cn/app/noteplan-3/id1505432629?platform=mac)
 * [Noteriv](https://www.noteriv.com/) - 开源 Markdown 笔记应用，支持双向链接、关系图谱、插件、Git/WebDAV 同步，并内置面向 AI 助手的 MCP 服务器。 [![][OSS]](https://github.com/thejacedev/Noteriv) ![][FREE]
+* [NotesBar](https://aman-senpai.github.io/NotesBar/) - 从 Mac 菜单栏搜索 Apple 备忘录和 Obsidian，并在浮动窗口中置顶笔记预览。 [![][OSS]](https://github.com/aman-senpai/NotesBar) ![][FREE]
 * [Noteship](https://noteship.com) - 本地优先的笔记应用，可将笔记整理为结构化知识。 [![][APP]](https://apps.apple.com/us/app/noteship/id1571711347?platform=mac)
 * [Notebook](https://www.zoho.com/notebook/notebook-for-mac.html) 漂亮的笔记本应用程序。 ![][FREE]
 * [Notes](http://www.get-notes.com/) - 简洁的笔记应用。 [![][OSS]](https://github.com/nuttyartist/notes) ![][FREE]

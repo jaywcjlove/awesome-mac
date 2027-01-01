@@ -331,6 +331,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [NotePlan 3](https://noteplan.co/) - Your tasks, notes, and calendar, plain-text markdown files.  [![][APP]](https://apps.apple.com/en/app/noteplan-3/id1505432629?platform=mac)
 * [NotePlus](https://noteplus.com/) - True Native Note and LLM Client
 * [Noteriv](https://www.noteriv.com/) - Open-source Markdown note-taking app with wiki-links, graph view, plugins, Git/WebDAV sync and a built-in MCP server for AI assistants. [![][OSS]](https://github.com/thejacedev/Noteriv) ![][FREE]
+* [NotesBar](https://aman-senpai.github.io/NotesBar/) - Search Apple Notes and Obsidian from the Mac menu bar and pin note previews in floating windows. [![][OSS]](https://github.com/aman-senpai/NotesBar) ![][FREE]
 * [Noteship](https://noteship.com) - Local-first note-taking app for turning notes into structured knowledge. [![][APP]](https://apps.apple.com/us/app/noteship/id1571711347?platform=mac)
 * [Notion](https://www.notion.so/) - All-in-one workspace for notes, tasks, wikis, and databases.
 * [OATS](https://github.com/ariso-ai/oats) - Open-source local-first meeting-notes app for macOS with live transcription, speaker labels, AI summaries, and a fully offline on-device mode. [![][OSS]](https://github.com/ariso-ai/oats) ![][FREE]
