@@ -802,6 +802,7 @@ Awesome Mac
 * [BitFun](https://openbitfun.com/) - 为每个任务生成专属交互界面的开源 AI 智能体，并将聊天与实时状态联动。 [![][OSS]](https://github.com/GCWing/BitFun) ![][FREE]
 * [Bob the Notchling](https://notchling.souravdey.space) - 驻留在 MacBook 刘海中的开源 AI 伙伴，可查看 Claude Code 会话状态、经你允许后在各个应用中执行任务，并把你的口述输入到光标处，支持 Claude、Gemini 或本地模型。 [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BotArk](https://qybaihe.github.io/botark/) - 开源（MIT）跨平台原生桌面工作台，聚合 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue 与 Hermes，支持跨平台多 Agent 协作室、单账号独立代理隔离与受控本地 MCP。 [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
+* [Caprock](https://caprock.dev/?ref=mac-list) - 免费的 Claude Code、Codex 和 OpenCode 桌面应用：在标签页和分屏中运行智能体，按仓库统计成本，显示套餐限额和可搜索的历史记录。 [![][OSS]](https://github.com/dspv/caprock) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - OpenAI官方出品的Apple Silicon 支持客户端
 * [Claude](https://claude.ai/download) - 你的桌面 AI 伙伴。快速、专注，专为深度工作设计。
 * [Claude God](https://claudegod.app) - 用于监控 Claude 用量、成本和会话统计的工具。 [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
