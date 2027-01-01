@@ -1575,6 +1575,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [MoePeek](https://github.com/cosZone/MoePeek) - Translation tool with text selection, OCR, clipboard, and manual input support. [![][OSS]](https://github.com/cosZone/MoePeek) ![][FREE]
 * [Nani](https://nani.now) - Fast AI translation with explanations.
 * [OpenAI Translator](https://github.com/yetone/openai-translator) - Translation app and browser extension powered by AI models. [![][OSS]](https://github.com/yetone/openai-translator) ![][FREE]
+* [QuickBar](https://github.com/JokesLin/quickbar) - Lightweight native Swift/AppKit floating selection toolbar for instant translation, summarization, and explanation without stealing focus or overwriting the clipboard. [![][OSS]](https://github.com/JokesLin/quickbar) ![][FREE] ![][NAT]
 * [ScreenTranslate](https://screentranslate.filient.ai/) - Capture any area or select text to translate instantly, fully on-device. [![][OSS]](https://github.com/hcmhcs/screenTranslate) ![][FREE]
 * [Seven](https://github.com/crismakes/Seven) - Menu bar tool that translates text directly on screenshots, with annotation and on-device OCR. [![][OSS]](https://github.com/crismakes/Seven) ![][FREE]
 * [SwaprTrans](https://linrol.github.io/swapr-trans/) - Lightweight (<2MB) native menu bar tool for select-and-space translation and in-place Enter rewrite, powered by Apple's on-device model. [![][OSS]](https://github.com/linrol/swapr-trans) ![][FREE]
