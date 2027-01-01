@@ -312,6 +312,7 @@ Awesome Mac
 * [Knovum](https://github.com/madebyzan/knovum) - 知っていることを結びつけ、次の創作につなげる、ローカルファーストの AI ナレッジワークスペース。 [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - デバイス間のエンドツーエンド暗号化同期に対応した、Rust製のオフラインファーストなオープンソースのノート・ドキュメント用ワークスペース。 [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
 * [Leafspan](https://moretea-lab.tech/en/leafspan/) - ノートをプレーン Markdown ファイルとして保存するネイティブ macOS/iOS 向けローカルファースト知識ベース。ライブプレビュー、PDF 注釈、双方向リンク、マインドマップに対応。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6831932674) ![][NAT]
+* [Leafspan](https://moretea-lab.tech/leafspan/) - データベースロックインなしでプレーンな `.md` ファイルを保存する、ネイティブ macOS・iOS ローカルファースト Markdown ノート＆PDF注釈ワークスペース。 [![][APP]](https://apps.apple.com/app/id6831932674) ![][NAT]
 * [Logseq](https://logseq.com/) - プライバシー重視のオープンソースナレッジベース。 [![][OSS]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - Markdownファイルのフォルダをそのまま編集できる、Notion風のブロックとデータベースを備えたオープンソースの執筆アプリ。 [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://marginnote.com/) - PDFとEPUBの深い読書、学習、管理、メモ取りアプリ。
