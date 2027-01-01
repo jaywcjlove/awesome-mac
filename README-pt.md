@@ -411,6 +411,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [PDF Pals](https://pdfpals.com) - App de Chat com PDF para Mac. Sem limite de tamanho de arquivo!
 * [PDFgear](https://www.pdfgear.com/) - Editor de PDF com integração de IA. ![][FREE] [![][APP]](https://apps.apple.com/app/pdfgear-pdf-editor-reader/id6469021132?platform=mac)
 * [PDF Reader Pro](https://www.pdfreaderpro.com) - Você pode visualizar, criar, assinar, converter e comprimir qualquer documento PDF. [![][APP]](https://apps.apple.com/us/app/pdf-reader-pro-your-pdf-office/id825459243?platform=mac)
+* [Ream](https://reampdf.app) - Leitor e editor de PDF com um assistente de IA que usa seu próprio plano de IA, chave de API ou um modelo local (leitura gratuita, pagamento único para editar). ![][NAT]
 * [Saywing](https://www.christopherboebel.com/en/saywing) - Ferramenta de código aberto que lê em voz alta as regiões selecionadas da tela usando OCR local e fala neural, com ditado offline em inglês e alemão. [![][OSS]](https://github.com/ChrBoebel/saywing) ![][FREE]
 * [Skim](https://skim-app.sourceforge.net) - Leitor de PDF e bloco de notas para OS X. [![][OSS]](https://sourceforge.net/projects/skim-app/) ![][FREE]
 * [SkyFonts](https://skyfonts.com/) - A forma mais simples de testar, instalar e gerenciar fontes.
