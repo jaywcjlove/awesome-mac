@@ -1360,6 +1360,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - Native music player with synchronized lyrics and menu bar and notch playback controls. [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - Native YouTube Music app with an equalizer, visualizer and synced lyrics. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - Unofficial lightweight SoundCloud app for macOS. [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
+* [SoundMaxxing](https://github.com/therealjosemaria/SoundMaxxing) - Play your Mac's sound on every speaker at once, in sync: Bluetooth speakers, displays, the Mac's own speakers, and iPhones and iPads through Safari. [![][OSS]](https://github.com/therealjosemaria/SoundMaxxing) ![][FREE]
 * [SpatialAudio](https://github.com/vladsboev-web/SpatialAudio) - System-wide Apple HRTFHQ spatial soundstage and speaker virtualization for any headphones in the menu bar. [![][OSS]](https://github.com/vladsboev-web/SpatialAudio) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - Lightweight Spotify player focused on fast playback control. [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify and iTunes in your menu bar. [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]

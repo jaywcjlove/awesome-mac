@@ -1160,6 +1160,7 @@ Awesome Mac
 * [Radif](https://www.yuvrajangadsingh.com/radif) - 基于 Tauri 的非官方开源 YouTube Music 客户端，支持同步歌词和视频模式，需要 YouTube Music Premium。 [![][OSS]](https://github.com/yuvrajangadsingh/radif) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - 原生 YouTube Music 应用，带均衡器、可视化效果和同步歌词。 [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - 非官方的轻量级 SoundCloud macOS 应用。 [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
+* [SoundMaxxing](https://github.com/therealjosemaria/SoundMaxxing) - 将 Mac 的声音同时同步播放到所有扬声器：蓝牙扬声器、显示器、Mac 自带扬声器，以及通过 Safari 连接的 iPhone 和 iPad。 [![][OSS]](https://github.com/therealjosemaria/SoundMaxxing) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - 轻量级 Spotify 播放器，专注于快速播放控制。 [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [Spotify](https://www.spotify.com) - 全球流行的音乐流媒体服务，提供海量音乐和个性化推荐。
 * [Spotube](https://spotube.org) - 跨平台开源音乐流媒体应用，由插件驱动，支持同步歌词和歌曲下载。 [![][OSS]](https://github.com/KRTirtho/spotube) ![][FREE]
