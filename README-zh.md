@@ -1732,6 +1732,7 @@ Awesome Mac
 * [Noi](https://github.com/lencx/Noi) - AI 赋能你的世界——探索、扩展、赋权。 [![][OSS]](https://github.com/lencx/Noi) ![][FREE]
 * [NoSleep](https://www.macupdate.com/app/mac/37991/nosleep) - 合上盖子不休眠，可根据是否连接电源单独设置。
 * [Nifro](https://github.com/PathGao/Nifro) - 将网站变为可配置的桌面壁纸，每块显示器可使用独立视图。 [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
+* [nowPlayingDesktops](https://github.com/hippi345/nowPlayingDesktops) - 将 Spotify 正在播放的磨砂玻璃专辑封面卡片绘制到真正的桌面壁纸上，而不是浮动窗口。 [![][OSS]](https://github.com/hippi345/nowPlayingDesktops) ![][FREE]
 * [Numi](http://numi.io/) - 漂亮的计算器应用。![][FREE]
 * [OmniPlan](https://www.omnigroup.com/omniplan/) - 项目管理软件。
 * [OpenClip](https://getopenclip.app) - 适用于 macOS 的轻量级浮动操作栏，选中文字即可即时执行操作。 [![][OSS]](https://github.com/ganeshmshetty/openclip) ![][FREE]
