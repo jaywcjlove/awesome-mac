@@ -5,9 +5,25 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>根据中文列表整理的最近新增 macOS 应用。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:13:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:24:36 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-zh.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SoloMD</title>
+      <link>https://solomd.app/zh</link>
+      <guid isPermaLink="false">d501ffb7ebf7d6ad882c851d9bf265517b3ed8d5:SoloMD</guid>
+      <pubDate>Fri, 01 Jan 2027 16:24:36 GMT</pubDate>
+      <category>阅读与写作工具 / Markdown</category>
+      <description>Category: 阅读与写作工具 / Markdown
+App: SoloMD
+Description: 基于 Tauri 2 + Rust 构建的免费开源本地优先 Markdown 编辑器与知识库，支持整篇笔记无损思维导图、Excalidraw/tldraw 白板、五端端到端加密同步、免 Pandoc 多格式导出及 16 工具 MCP 服务。
+Website: https://solomd.app/zh
+Open Source: https://github.com/zhitongblog/solomd
+App Store: https://apps.apple.com/cn/app/id6762498874
+Commit: Add SoloMD to Markdown Tools (#6326)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d501ffb7ebf7d6ad882c851d9bf265517b3ed8d5</description>
+      <content:encoded><![CDATA[Category: 阅读与写作工具 / Markdown<br/>App: SoloMD<br/>Description: 基于 Tauri 2 + Rust 构建的免费开源本地优先 Markdown 编辑器与知识库，支持整篇笔记无损思维导图、Excalidraw/tldraw 白板、五端端到端加密同步、免 Pandoc 多格式导出及 16 工具 MCP 服务。<br/>Website: https://solomd.app/zh<br/>Open Source: https://github.com/zhitongblog/solomd<br/>App Store: https://apps.apple.com/cn/app/id6762498874<br/>Commit: Add SoloMD to Markdown Tools (#6326)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d501ffb7ebf7d6ad882c851d9bf265517b3ed8d5]]></content:encoded>
+    </item>
     <item>
       <title>ThermalBar</title>
       <link>https://github.com/evilork/thermalbar</link>
@@ -729,21 +745,6 @@ Open Source: https://github.com/sanyyxx/Shotty
 Commit: Add Shotty to Screenshot Tools (#6199)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7</description>
       <content:encoded><![CDATA[Category: 设计和产品 / 截图工具<br/>App: Shotty<br/>Description: 开源截图工具，截图直接进入剪贴板，带可拖出的悬浮历史面板，支持滚动截屏、模糊、OCR 以及 GIF 或 MP4 录屏。<br/>Website: https://sanyyxx.github.io/Shotty/<br/>Open Source: https://github.com/sanyyxx/Shotty<br/>Commit: Add Shotty to Screenshot Tools (#6199)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7]]></content:encoded>
-    </item>
-    <item>
-      <title>SparkLine Studio</title>
-      <link>https://sparkline.studio/en/</link>
-      <guid isPermaLink="false">fff694f5fdfa7fb98d4b15f000a0a4812d9a5299:SparkLine Studio</guid>
-      <pubDate>Sat, 26 Dec 2026 14:11:23 GMT</pubDate>
-      <category>设计和产品 / 设计工具</category>
-      <description>Category: 设计和产品 / 设计工具
-App: SparkLine Studio
-Description: 用于激光切割和雕刻的开源二维 CAD 软件。
-Website: https://sparkline.studio/en/
-Open Source: https://github.com/FerX/sparkline-studio
-Commit: Add SparkLine Studio to Design Tools (#6190)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299</description>
-      <content:encoded><![CDATA[Category: 设计和产品 / 设计工具<br/>App: SparkLine Studio<br/>Description: 用于激光切割和雕刻的开源二维 CAD 软件。<br/>Website: https://sparkline.studio/en/<br/>Open Source: https://github.com/FerX/sparkline-studio<br/>Commit: Add SparkLine Studio to Design Tools (#6190)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299]]></content:encoded>
     </item>
   </channel>
 </rss>
