@@ -1548,6 +1548,7 @@ Awesome Mac
 
 ## 金融
 
+* [Faktum](https://cleverfern.com/zh-cn/apps/faktum) - 离线优先的原生发票、工时追踪、端侧收据 OCR 与欧洲电子发票工作台（支持 DIN 5008、XRechnung 3.0.2、ZUGFeRD 2.3 与 Factur-X），内置永久免费离线 XML/PDF 查看器并支持一次买断。 [![][APP]](https://apps.apple.com/app/id6840800938?platform=mac) ![][NAT]
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - 仿 Windows HTS 的韩股、美股只读看盘工具，支持十档盘口、四图表布局、自选股和工作区保存，实时行情需使用自己的 Kiwoom REST API 密钥。 ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 覆盖六大市场的股票、指数、加密货币和外汇看盘软件，内置 92 个指标、选股器、价格提醒和交易日志；无需账户，数据只保存在你的 Mac 上。 [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - 面向零售商店和餐厅的离线优先开源 POS 与计费软件。 [![][OSS]](https://github.com/Posnic/POS)
