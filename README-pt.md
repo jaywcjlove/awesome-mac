@@ -1993,6 +1993,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Divvy](https://mizage.com/divvy/) - Gerenciamento de janelas com excelência, graças ao seu incrível sistema de grade Divvy.
 * [Encaje](https://encaje.stevenacz.com/) - Gerenciador de janelas de código aberto em que você desenha suas próprias zonas em uma grade, atribui atalhos de teclado a elas e move janelas entre monitores. [![][OSS]](https://github.com/StevenACZ/Encaje) ![][FREE] ![][NAT]
 * [Flickbar](https://flickbar.github.io/) - Gerenciador de janelas de código aberto controlado por gestos do trackpad nas barras de título. [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
+* [Fully](https://geragaraza.com/apps/fully/) - Maximizador de janelas: um clique duplo na barra de título preenche a tela, e a janela mantém esse tamanho ao ser arrastada. [![][OSS]](https://github.com/geragarazagh/fully) ![][FREE] ![][NAT]
 * [Hummingbird](https://finestructure.co/hummingbird) - Mova e redimensione janelas facilmente, sem cliques do mouse, a partir de qualquer ponto da janela.  [![][OSS] ![][FREE]](https://github.com/finestructure/Hummingbird)
 * [IntelliDock](https://mightymac.app/intellidock/) - Oculta o Dock automaticamente.
 * [JankyBorders](https://github.com/FelixKratz/JankyBorders) - Um sistema leve de bordas para janelas no macOS. [![][OSS]](https://github.com/FelixKratz/JankyBorders) ![][FREE]
