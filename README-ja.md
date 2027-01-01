@@ -1381,6 +1381,7 @@ Awesome Mac
 ### オーディオ録音・処理
 
 * [akou](https://geiserx.github.io/akou/) - 通話や会議を録音して話者ラベル付きでデバイス上で文字起こしし、Claude Code や Codex から MCP 経由で通話内容に質問できるオープンソースのレコーダー。 [![][OSS]](https://github.com/GeiserX/akou) ![][FREE]
+* [AudioRefine](https://getaudiorefine.com/) - 音声録音や動画の背景ノイズをデバイス上で除去するアプリ。処理前後の聴き比べと一括書き出しに対応。 [![][APP]](https://apps.apple.com/app/audiorefine-ai-noise-remover/id6831219211?platform=mac) ![][NAT]
 * [CapSoftware](https://github.com/CapSoftware/) - Loomに代わるオープンソースのスクリーン録画ツール。美しく、共有可能。 [![][OSS]](https://github.com/CapSoftware/) ![][FREE]
 * [Carbon](https://carbon.alexandrejoly.me) - ボットやクラウドを使わずに会議をデバイス上で文字起こしし、各会議を Markdown ファイルとして保存するメニューバーアプリ。 [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
 * [Digisensus Recorder](https://digisensus.com/call-recorder-mac/) - Zoom、Meet、Teams、FaceTime、WhatsApp、電話の通話を録音し、ボットなしで AI 会議メモを作成する通話レコーダー。 [![][OSS]](https://github.com/Digisensus/digisensus-recorder) ![][FREE]
