@@ -1312,6 +1312,7 @@ Awesome Mac
 * [MacMusicPlayer](https://github.com/samzong/macmusicplayer) - macOSユーザー向けのクリーンで軽量な音楽プレイヤー。 ![][OSS] ![][FREE]
 * [MacYTDL](https://github.com/section83/MacYTDL) - youtube-dlビデオダウンローダーのmacOS GUIフロントエンド。 [![][OSS]](https://github.com/section83/MacYTDL) ![][FREE]
 * [Marker Data](https://github.com/TheAcharya/MarkerData) - Final Cut Pro向けに作られた先進的なマーカー抽出アプリケーション。 [![][OSS] ![][FREE]](https://github.com/TheAcharya/MarkerData)
+* [Mediary Scout](https://mediaryscout.app/) - クラウドストレージ上の映画やドラマを整理し、そのまま再生できるメディアライブラリ兼プレーヤー。 [![][OSS]](https://github.com/fancydirty/mediary-scout) ![][FREE]
 * [Metadatics](http://markvapps.com/metadatics) - 高度なオーディオメタデータエディター。 [![][APP]](https://apps.apple.com/us/app/metadatics/id554883654?platform=mac)
 * [Mp3tag](https://mp3tag.app/) - オーディオファイルのメタデータを編集するための強力で使いやすいツール。 [![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](http://mixxx.org/) - 最も高度な無料DJソフトウェア。 [![][OSS] ![][FREE]](https://github.com/mixxxdj/mixxx)
