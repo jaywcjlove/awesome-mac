@@ -923,6 +923,7 @@ Awesome Mac
 * [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) - 开源 Touch Bar 应用，显示 Claude 与 Codex 的用量限额和重置时间，并可通过 Fn 切换到状态和应用坞图层。 [![][OSS]](https://github.com/Genesius001/touchbar-layers) ![][FREE] ![][NAT]
 * [Tura](https://turaai.net/) - Tura 是一个本地、开源的编程智能体，面向厌倦模糊能力宣称、毫无证据的节省 token 扩展，以及在理解仓库之前就改动仓库的开发者。 [![][OSS]](https://github.com/Tura-AI/tura) ![][FREE]
 * [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - 原生 ChatGPT 风格的 Mac 应用，可在本机运行 Google 的 Gemma AI（26B-A4B MoE）并保护对话隐私，即使是低配的 8 GB M 系列 Mac 也能使用。 [![][OSS]](https://github.com/drumih/turbo-fieldfare) ![][FREE] ![][NAT]
+* [Uncrooked](https://uncrooked.app/?from=awesome-mac) - 在自己的浏览器里指着界面问题直接口述修改意见，本地完成语音识别，将文字、带编号标记的截图与源码行号直接发给 Claude Code 或 Codex。 ![][NAT]
 * [Usage4Claude](https://github.com/f-is-h/Usage4Claude) - 实时监控 Claude 各类用量配额的工具。 [![][OSS]](https://github.com/f-is-h/Usage4Claude) ![][FREE]
 * [Usagebar](https://bullfighterstudio.com/usagebar) - 在菜单栏中显示 Claude Code、Codex、Cursor、Kimi Code、z.ai、Qwen 和 DeepSeek 的用量限制及重置时间。 [![][OSS]](https://github.com/betoxf/Usagebar) ![][FREE] ![][NAT]
 * [UsageSwitch](https://github.com/deximple/usageswitch) - 菜单栏应用，显示哪个 Claude 或 Codex 账号的额度可能在重置前耗尽，并建议接下来使用哪个账号。 [![][OSS]](https://github.com/deximple/usageswitch) ![][FREE] ![][NAT]
