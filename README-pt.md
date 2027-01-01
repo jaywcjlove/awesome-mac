@@ -556,6 +556,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [tapflow](https://tapflow.dev) - Ferramenta self-hosted para testar simuladores iOS e emuladores Android pelo navegador, em Macs que sua equipe já possui. [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - Ferramenta para converter suítes de testes XCTest para Swift Testing.
 * [TeXstudio](https://www.texstudio.org) - Ambiente de escrita integrado para criar documentos LaTeX. [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]
+* [tio-gui](https://keithxc.github.io/tio-gui/) - Ambiente leve e multiplataforma de terminal serial baseado em `tio` para desenvolvedores embarcados, com reconexão automática, HEX+ASCII, Expect, Modbus RTU e plotador de telemetria. [![][OSS]](https://github.com/keithxc/tio-gui) ![][FREE]
 * [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) - Use a Touch Bar em qualquer Mac. ![][OSS] ![][FREE]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - Gerenciador moderno de túneis SSH e encaminhamento de portas, com suporte a encaminhamentos locais, remotos e SOCKS5 dinâmicos. [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
 * [Visual Paradigm](https://www.visual-paradigm.com/) - Plataforma completa de modelagem UML, SysML e BPMN.
