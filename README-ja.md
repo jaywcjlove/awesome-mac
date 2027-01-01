@@ -705,6 +705,7 @@ Awesome Mac
 * [Docker](https://www.docker.com/) - 強力なOSレベルの仮想化を実行するツール。 [![][OSS]](https://github.com/docker) ![][FREE] [![][AL]](https://github.com/veggiemonk/awesome-docker#readme)
 * [anclav](https://anclav.sh/ja/) - Claude Code、Codex、Antigravity などの AI コーディングエージェントを軽量な Linux microVM 内で隔離実行し、フェイルクローズ通信と内蔵ブラウザを備えるツール。 [![][OSS]](https://github.com/anclav-dev/anclav) ![][FREE]
 * [Berthly](https://berthly.net) - Appleのcontainerツール向けネイティブGUI。メニューバーでのライブ監視とドラッグ&ドロップでのイメージビルドに対応。 [![][OSS]](https://github.com/henrywang/Berthly) ![][FREE]
+* [Ferrovisor](https://louis-06.github.io/ferrovisor/) - Apple Silicon上でWindows 11 ARMとLinuxを実行できるオープンソースの仮想マシンアプリ。 [![][OSS] ![][FREE]](https://github.com/Louis-06/ferrovisor)
 * [Gantry](https://github.com/getgantry/gantry) - ローカルと SSH リモートホストを一元管理できる Docker GUI クライアントで、MCP サーバーを内蔵。 [![][OSS]](https://github.com/getgantry/gantry) ![][FREE]
 * [Cocoa-Way](https://github.com/J-x-Z/cocoa-way) - 仮想マシンなしでLinux GUIアプリを動かせるWaylandコンポジター。 [![][OSS]](https://github.com/J-x-Z/cocoa-way) ![][FREE]
 * [ContainerDesk](https://github.com/MacHatter1/ContainerDesk) - Appleのcontainerランタイム向けネイティブSwiftUIワークスペースで、リアルタイムのリソース監視と統合ターミナルに対応。 [![][OSS]](https://github.com/MacHatter1/ContainerDesk) ![][FREE]
