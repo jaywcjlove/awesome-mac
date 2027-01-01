@@ -2115,6 +2115,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Freeter](https://freeter.io/) - Organize apps, links, and files by project in one workspace. [![][OSS]](https://github.com/FreeterApp/Freeter) ![][FREE]
 * [Glide](https://github.com/Vatsal057/Glide) - Free, lightweight trackpad gestures, physical edge sliders, TrackPoint mode, and global shortcuts for macOS. [![][OSS]](https://github.com/Vatsal057/Glide) ![][FREE] ![][NAT]
 * [Hammerspoon](https://www.hammerspoon.org/) - Tool for powerful OSX automation with the Lua scripting engine. [![][OSS]](https://github.com/Hammerspoon/hammerspoon) ![][FREE]
+* [Handspan](https://tinkerfold.com/handspan) - Turns a Mac into the Bluetooth keyboard and mouse of another computer, tablet or phone, with nothing to install on the other device. ![][FREE] ![][NAT]
 * [HapticKey](https://github.com/niw/HapticKey/releases) - Add haptic feedback when using the Touch Bar. [![][OSS]](https://github.com/niw/HapticKey) ![][FREE]
 * [HazeOver](https://hazeover.com) - App that dims your background app windows so you can focus more on your main task! [![][APP]](https://apps.apple.com/ph/app/hazeover-distraction-dimmer/id430798174?platform=mac)
 * [Hook for Mac](https://hookproductivity.com/) - Link related files, emails, and notes for quick navigation.
