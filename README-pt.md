@@ -1524,6 +1524,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas de Área de Transferência
 
+* [Abbracadabra](https://abbracadabra.app) - Expansor de texto que digita os trechos salvos em qualquer app, com um teclado para iPhone e iPad. ![][FREE] ![][NAT]
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - Gerenciador de área de transferência nativo e leve, com marcadores e OCR para imagens. [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - O gerenciador de área de transferência mais limpo do macOS, de todos os tempos! ![][FREE]
 * [Clipbara](https://github.com/mobrava/Clipbara) - Gerenciador de área de transferência gratuito semelhante ao Paste, com painéis fixos, visualizações Quick Look e cópia com um clique. [![][OSS]](https://github.com/mobrava/Clipbara) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/clipbara/id6803537696?platform=mac)
