@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:30:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:33:42 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>SeeU</title>
+      <link>https://github.com/Mr-Bingoo/seeu-computeruse</link>
+      <guid isPermaLink="false">41160c10dd933797d5d5d18c7bec0826a05f963c:SeeU</guid>
+      <pubDate>Fri, 01 Jan 2027 17:33:42 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: SeeU
+Description: Servidor MCP e biblioteca Python de código aberto que permite a agentes de IA ler, clicar e digitar em apps do Mac, abas do Safari e do Chrome e no Espelhamento do iPhone em segundo plano, verificando cada etapa.
+Open Source: https://github.com/Mr-Bingoo/seeu-computeruse
+Commit: Add SeeU to AI Tools (EN/ZH/JA/KO/PT) (#6333)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41160c10dd933797d5d5d18c7bec0826a05f963c</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: SeeU<br/>Description: Servidor MCP e biblioteca Python de código aberto que permite a agentes de IA ler, clicar e digitar em apps do Mac, abas do Safari e do Chrome e no Espelhamento do iPhone em segundo plano, verificando cada etapa.<br/>Open Source: https://github.com/Mr-Bingoo/seeu-computeruse<br/>Commit: Add SeeU to AI Tools (EN/ZH/JA/KO/PT) (#6333)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/41160c10dd933797d5d5d18c7bec0826a05f963c]]></content:encoded>
+    </item>
     <item>
       <title>MacTouch</title>
       <link>https://github.com/kashmeister/mactouch</link>
@@ -725,20 +739,6 @@ Open Source: https://github.com/getLiveBridge/LiveBridge
 Commit: Add LiveBridge to AI Tools (EN/ZH/JA/KO/PT) (#6120)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c96dcb54e05e418131fdb09df75b3371e93d636a</description>
       <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: LiveBridge<br/>Description: App de código aberto na barra de menus para conversar com o Claude Code por voz: o GPT-Live conduz a conversa no seu plano do ChatGPT e a sua sessão aberta do Claude Code faz o trabalho.<br/>Website: https://getlivebridge.com<br/>Open Source: https://github.com/getLiveBridge/LiveBridge<br/>Commit: Add LiveBridge to AI Tools (EN/ZH/JA/KO/PT) (#6120)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c96dcb54e05e418131fdb09df75b3371e93d636a]]></content:encoded>
-    </item>
-    <item>
-      <title>Live Wallpaper</title>
-      <link>https://github.com/jeremiah123-luma/live-wallpaper</link>
-      <guid isPermaLink="false">65527344a2b0cd9e00243b171557a7ed0c0a6b28:Live Wallpaper</guid>
-      <pubDate>Tue, 22 Dec 2026 04:04:08 GMT</pubDate>
-      <category>Utilitários / Ferramentas gerais</category>
-      <description>Category: Utilitários / Ferramentas gerais
-App: Live Wallpaper
-Description: App de barra de menus que reproduz cenas animadas de pixel art em 4K de Lukyan Art atrás dos ícones da área de trabalho e as troca em intervalos definidos.
-Open Source: https://github.com/jeremiah123-luma/live-wallpaper
-Commit: Add Live Wallpaper to General Tools (#6117)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Live Wallpaper<br/>Description: App de barra de menus que reproduz cenas animadas de pixel art em 4K de Lukyan Art atrás dos ícones da área de trabalho e as troca em intervalos definidos.<br/>Open Source: https://github.com/jeremiah123-luma/live-wallpaper<br/>Commit: Add Live Wallpaper to General Tools (#6117)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65527344a2b0cd9e00243b171557a7ed0c0a6b28]]></content:encoded>
     </item>
   </channel>
 </rss>
