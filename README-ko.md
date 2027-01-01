@@ -529,6 +529,7 @@ Awesome Mac
 * [Runjs](https://runjs.app/) - JavaScript 플레이그라운드. ![][FREE]
 * [Runner](https://github.com/yicheng47/runner) - Claude Code, Codex, Copilot CLI, pi 같은 CLI 코딩 에이전트가 하나의 작업을 크루로 함께 수행하고, 각 에이전트가 자신의 실제 터미널에서 실행되는 오픈 소스 워크스페이스. [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - Git 인터랙션 강화 쉘 스크립트. ![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
+* [Seamerge](https://www.seamerge.app/) - Git용 네이티브 diff 및 3방향 병합 도구로, 폴더, 이미지, 바이너리 파일도 비교. [![][OSS]](https://github.com/cykedev/seamerge) ![][FREE] ![][NAT]
 * [SaneHosts](https://sanehosts.com) - hosts 기반 광고 및 추적기 차단 도구. [![][OSS]](https://github.com/sane-apps/SaneHosts)
 * [SnippetsLab](https://www.renfei.org/snippets-lab/) - 코드 스니펫 관리자.
 * [ServerHat](https://github.com/getguruhat/serverhat-macos) - 로컬 개발 서버를 실행하는 무료 메뉴 막대 앱. Claude Code와 Codex가 MCP 서버와 로컬 API로 시작, 중지, 로그 확인을 할 수 있으며 매번 사용자 승인이 필요. [![][OSS]](https://github.com/getguruhat/serverhat-macos) ![][FREE] ![][NAT]
