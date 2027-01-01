@@ -508,6 +508,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Clew](https://github.com/RutaTang/Clew) - Open-source Integrated Understanding Environment (IUE) for reading, exploring, and understanding AI-generated and human-written code. [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - Web development tool for compiling and auto-refreshing.
 * [CodeMenu](https://extiri.com/codemenu.html) - Advanced snippets manager with IDE integration, natural language search, and more.
+* [Codemon](https://codemon.io/) - Open-source menu bar monitor for Codex, Claude Code, and Antigravity sessions, with unread reply reminders and usage alerts. [![][OSS]](https://github.com/Lingfei-Li/Codemon) ![][FREE] ![][NAT]
 * [Conduktor](https://www.conduktor.io) - Kafka desktop client.  ![][FREE]
 * [Swifka](https://github.com/Ender-Wang/Swifka) - Read-only Kafka monitor for safely inspecting topics, messages, and consumer state. [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
 * [Configs](https://github.com/iHongRen/configEditor) - Configuration file manager for quickly viewing, editing and managing config files. [![][OSS]](https://github.com/iHongRen/configEditor) ![][FREE]
