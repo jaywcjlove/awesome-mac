@@ -1860,6 +1860,7 @@ Awesome Mac
 * [BasicTimer](https://mustafasahin0.github.io/BasicTimer/) - 极简纯 Objective-C 原生菜单栏倒计时与番茄钟工具（约 13 MB 内存、空闲 0.0% CPU、220 KB 通用二进制），支持自定义预设、进度细线和 URL Scheme 自动化。 [![][OSS]](https://github.com/mustafasahin0/BasicTimer) ![][FREE] ![][NAT]
 * [Belay](https://perfectoweb.github.io/Belay/) - 仅在本地 AI 编程智能体工作时让 Mac 保持唤醒，工作一停，Mac 即可照常进入睡眠。 ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
 * [Candela](https://candela.fyi) - 照看外接显示器的菜单栏应用：OLED 防烧屏、面板健康记录，以及亮度、音量和对比度的日常控制。 [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
+* [CapMeter](https://capmeter.app/) - 在菜单栏显示 Claude 和 Codex 的用量限制，并预测何时会达到上限。 [![][APP]](https://apps.apple.com/app/capmeter-quota-for-claude/id6792936410)
 * [CapyBar](https://github.com/stepn1k/CapyBar) - 适用于 macOS 27 的菜单栏管理工具，把图标（包括被刘海挡住的图标）收进点击水豚图标打开的面板。 [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
 * [cctop](https://cctop.app) - 在菜单栏实时显示 AI 编程会话(Claude Code、Codex、opencode、pi)状态的开源工具,可一键跳回对应的终端窗格或编辑器窗口。 [![][OSS]](https://github.com/st0012/cctop) ![][FREE]
 * [Cydeck](https://github.com/oozoofrog/cydeck) - 基于 Swift 与 Metal 的原生 macOS 菜单栏硬件监视器，提供机型内部结构图、免权限弹窗的外接 I/O 面板，以及面向 AI 编程代理的 4 KiB 上限本地 MCP 服务器。 [![][OSS]](https://github.com/oozoofrog/cydeck) ![][FREE] ![][NAT]
