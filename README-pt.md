@@ -1196,6 +1196,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MacMusicPlayer](https://github.com/samzong/macmusicplayer) - Um player de música limpo e leve para usuários de macOS. ![][OSS] ![][FREE]
 * [MacYTDL](https://github.com/section83/MacYTDL) - Interface gráfica para macOS do downloader de vídeos youtube-dl. [![][OSS]](https://github.com/section83/MacYTDL) ![][FREE]
 * [Marker Data](https://github.com/TheAcharya/MarkerData) - Aplicativo de extração de marcadores de vanguarda, criado para o Final Cut Pro. [![][OSS] ![][FREE]](https://github.com/TheAcharya/MarkerData)
+* [Mediary Scout](https://mediaryscout.app/) - Biblioteca de mídia e reprodutor para organizar e assistir a filmes e séries diretamente do armazenamento em nuvem. [![][OSS]](https://github.com/fancydirty/mediary-scout) ![][FREE]
 * [Metadatics](https://markvapps.com/metadatics) - Editor avançado de metadados de áudio. [![][APP]](https://apps.apple.com/us/app/metadatics/id554883654?platform=mac)
 * [Mp3tag](https://mp3tag.app/) - Uma ferramenta poderosa e fácil de usar para editar metadados de arquivos de áudio. [![][APP]](https://apps.apple.com/app/id1532597159/?platform=mac)
 * [Mixxx](https://mixxx.org/) - O software de DJ gratuito mais avançado. [![][OSS] ![][FREE]](https://github.com/mixxxdj/mixxx)
