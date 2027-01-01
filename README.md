@@ -314,6 +314,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Knovum](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace — connect what you know, create what's next. [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - Offline-first, open-source workspace for notes and docs with end-to-end encrypted device-to-device sync, built in Rust. [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
 * [LawPulse](https://lttxzmj.github.io/lawpulse-site/) - Local-first legal research tool for Chinese lawyers: offline statute library with per-article notes; all data stays on your Mac. ![][FREE]
+* [Leafspan](https://moretea-lab.tech/leafspan/) - Local-first native macOS/iOS knowledge base storing notes as plain Markdown files with live preview, PDF annotation, bi-directional links, and mind maps — zero SQLite lock-in. ![][FREE] [![][APP]](https://apps.apple.com/app/id6831932674) ![][NAT]
 * [Logseq](https://logseq.com/) - Privacy-first, open-source knowledge base. [![][OSS]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - Open-source writing app for a folder of Markdown files, with Notion-style blocks and databases. [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://marginnote.com/) - In-depth PDF and EPUB reading, learning, managing and note taking app.
