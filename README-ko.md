@@ -1441,6 +1441,7 @@ Awesome Mac
 * [AtoBar](https://loc-dp.github.io/atobar/) - 어떤 프로젝트나 컨테이너가 포트를 점유하고 있는지 보여주고, 시스템 상태, 배터리 충전 제한, 팬 제어까지 제공하는 메뉴 막대 앱. [![][OSS]](https://github.com/loc-dp/atobar) ![][FREE] ![][NAT]
 * [Atoll](https://github.com/Ebullioscopic/Atoll) - 노치를 미디어 제어, 라이브 활동, 빠른 유틸리티를 담은 다이내믹 아일랜드형 허브로 바꿔준다. [![][OSS]](https://github.com/Ebullioscopic/Atoll)
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - 앱별로 메뉴 바 아이콘을 숨기고 클릭, 마우스 오버, 단축키로 다시 표시하는 macOS 27용 메뉴 바 관리 도구. [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
+* [BarClock](https://barclock.app/) - 메뉴 막대에서 여러 도시의 시각을 확인하고 선택한 도시의 현지 시간으로 일정을 볼 수 있습니다. ![][NAT]
 * [Bartender](https://www.macbartender.com/) - 메뉴 바 아이콘 정리 및 관리.
 * [Bartu](https://github.com/bvrtu/bartu) - macOS·iPhone 알림, 지금 재생 중, 라이브 활동, 파일 선반, 클립보드 기록, 코딩 에이전트 상태 카드을 노치에 모은 오픈 소스 다이내믹 아일랜드. [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
 * [BasicTimer](https://mustafasahin0.github.io/BasicTimer/) - 순수 Objective-C로 만든 초경량 네이티브 메뉴 바 카운트다운 및 뽀모도로 타이머(약 13 MB 메모리, 유휴 0.0% CPU, 220 KB 유니버설 바이너리). 사용자 지정 프리셋, 진행 헤어라인, URL 스킴 자동화를 지원합니다. [![][OSS]](https://github.com/mustafasahin0/BasicTimer) ![][FREE] ![][NAT]

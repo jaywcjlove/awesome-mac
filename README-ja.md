@@ -1742,6 +1742,7 @@ Awesome Mac
 * [AtoBar](https://loc-dp.github.io/atobar/) - どのプロジェクトやコンテナがポートを使っているかを表示し、システム情報、バッテリー充電の上限設定、ファン制御も使えるメニューバーアプリ。 [![][OSS]](https://github.com/loc-dp/atobar) ![][FREE] ![][NAT]
 * [Atoll](https://github.com/Ebullioscopic/Atoll) - ノッチを、メディア操作・ライブアクティビティ・クイックユーティリティをまとめたDynamic Island風ハブに変える。 [![][OSS]](https://github.com/Ebullioscopic/Atoll)
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - macOS 27向けのメニューバー管理ツール。アプリごとにアイコンを非表示にし、クリック、ホバー、ショートカットで再表示できる。 [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
+* [BarClock](https://barclock.app/) - メニューバーで各地の時刻を確認し、選んだ都市の現地時間で予定を表示できます。 ![][NAT]
 * [Bartender](https://www.macbartender.com) - Macのメニューバーアイコンを整理または非表示。
 * [Bartu](https://github.com/bvrtu/bartu) - macOSとiPhoneの通知、再生中の音楽、ライブアクティビティ、ファイルシェルフ、クリップボード履歴、コーディングエージェントのステータスカードをノッチにまとめるオープンソースのDynamic Island。 [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
 * [BasicTimer](https://mustafasahin0.github.io/BasicTimer/) - 純 Objective-C 製の超軽量ネイティブメニューバー用カウントダウン＆ポモドーロタイマー（約 13 MB メモリ、アイドル時 0.0% CPU、220 KB ユニバーサルバイナリ）。カスタムプリセット、プログレスヘアライン、URL スキーム自動化に対応。 [![][OSS]](https://github.com/mustafasahin0/BasicTimer) ![][FREE] ![][NAT]
