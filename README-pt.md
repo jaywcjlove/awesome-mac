@@ -1156,6 +1156,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - Driver de áudio virtual de saída/entrada, freemium e de código aberto, para gravar e rotear o áudio interno. [![][OSS]](https://github.com/ExistentialAudio/BlackHole) [![][FREE]](https://github.com/ExistentialAudio/BlackHole)
 * [Camera Preview](https://sindresorhus.com/camera-preview) - Visualize sua webcam, tire fotos e use-a como espelho. ![][FREE] [![][APP]](https://apps.apple.com/app/id1632827132?platform=mac)
 * [Carol](https://github.com/AnaghSharma/Carol) - Um aplicativo de letras minimalista e bonito para macOS. [![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
+* [ClipArray](https://ixiehao.github.io/ClipArray/) - Transforme vídeos em imagens de storyboard com seleção inteligente de quadros, refinamento manual e exportação local em PNG/JPG. [![][OSS]](https://github.com/ixiehao/ClipArray) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - Criador de clipes gratuito e offline que transforma vídeos longos em clipes verticais curtos com legendas e sem marca-d’água. [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](https://cogx.org/) - Player de áudio gratuito e de código aberto. [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
 * [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/)  - Software gratuito e multiplataforma para edição de vídeo, correção de cor, efeitos de vídeo e edição de áudio.
@@ -1220,7 +1221,6 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Sangeet](https://github.com/YashvardhanATRgithub/Sangeet) - Um belo player de música para audiófilos, com equalizador de 10 bandas, modo karaokê e letras sincronizadas no tempo. ![][OSS] ![][FREE]
 * [ScreenFlow](https://www.telestream.net/screenflow/) - Software de gravação de tela e edição de vídeo.
 * [Shotcut](https://www.shotcut.org) - Editor de vídeo gratuito e de código aberto. [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
-* [ShotMap](https://ixiehao.github.io/ShotMap/) - Transforme vídeos em imagens de storyboard com seleção inteligente de quadros, refinamento manual e exportação local em PNG/JPG. [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - Player de música nativo com letras sincronizadas e controles de reprodução na barra de menus e no notch. [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - App nativo do YouTube Music com equalizador, visualizador e letras sincronizadas. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - App não oficial e leve do SoundCloud para macOS. [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]

@@ -1012,11 +1012,11 @@ Awesome Mac
 * [AnimacX](https://github.com/AnimacX/AnimacX) - 一款可以追番时拥有在线弹幕的本地视频播放器 [![][OSS]](https://github.com/AnimacX/AnimacX) ![][FREE]
 * [Cadenza](https://dragonkingio.github.io/cadenza-site/) - 免费开源的 macOS 语音输入工具：按住快捷键说话，松开即在光标处输入文字，语音在本地模型上识别，无需账号，也不会上传音频。 [![][OSS]](https://github.com/DragonKingIO/Cadenza-voice) ![][FREE]
 * [Captionshaper](https://hollowbit.dev/captionshaper/) - 离线自动生成字幕，逐词对齐时间，支持字幕样式，可导出 SRT/VTT 或直接烧录到视频。[![][OSS]](https://github.com/hollowbit-dev/captionshaper) ![][FREE]
+* [ClipArray](https://ixiehao.github.io/ClipArray/) - 将视频拼成分镜图，支持智能选帧、手动微调和本地 PNG/JPG 导出。 [![][OSS]](https://github.com/ixiehao/ClipArray) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - 免费离线短视频工具，把长视频变成带字幕的竖屏短片，没有水印。 [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 离线文件工具箱：将视频压缩到指定大小、转换 HEIC 照片，以及合并、拆分或签署 PDF。[![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) - 原生 FFmpeg 图形工具，支持批量转 MP4、裁剪时长与画面、旋转和合并。 [![][OSS]](https://github.com/ixiehao/MP4Flow) ![][FREE]
 * [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) - 将一整个文件夹的口播素材自动粗剪成 Final Cut Pro 项目，在本机用 Whisper 转写，并由本地或云端 AI 模型选择剪辑点。 [![][OSS]](https://github.com/Bouliw/fcpxml-roughcut) ![][FREE]
-* [ShotMap](https://ixiehao.github.io/ShotMap/) - 将视频拼成分镜图，支持智能选帧、手动微调和本地 PNG/JPG 导出。 [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
 * [Subele](https://github.com/carlostapiacl/subele) - 菜单栏应用，无需安装驱动即可将系统音量提升到 100% 以上，基于 macOS 14.2 的 process tap API，并用限幅器避免削波。 [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
 * [VoiceBridge](https://github.com/diegoyleowu/VoiceBridge) - 用手机输入法的语音输入，通过局域网把文字打进 Mac 上当前的输入框，手机不用装 App，无需账号、不上云。 [![][OSS]](https://github.com/diegoyleowu/VoiceBridge) ![][FREE]
 * [VoiceInk](https://github.com/Beingpax/VoiceInk) - 实时语音转文字工具。 [![][OSS]](https://github.com/Beingpax/VoiceInk)

@@ -1017,12 +1017,12 @@ Awesome Mac
 
 ### 비디오
 
+* [ClipArray](https://ixiehao.github.io/ClipArray/) - 동영상을 스토리보드 이미지로 정리하고, 자동 프레임 선택과 수동 조정, 로컬 PNG/JPG 내보내기를 지원하는 도구. [![][OSS]](https://github.com/ixiehao/ClipArray) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - 긴 영상을 자막이 있는 세로형 짧은 클립으로 만들어 주는 워터마크 없는 무료 오프라인 앱. [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Fileshaper](https://hollowbit.dev/fileshaper/) - 동영상을 원하는 용량으로 압축하고 HEIC 사진을 변환하며 PDF를 병합·분할·서명하는 오프라인 파일 도구. [![][OSS]](https://github.com/hollowbit-dev/fileshaper) ![][FREE]
 * [HandBrake](https://handbrake.fr/) - 거의 모든 형식에서 비디오를 변환하는 오픈 소스 비디오 트랜스코더. [![][OSS]](https://github.com/HandBrake/HandBrake) ![][FREE]
 * [IINA](https://iina.io/) - macOS를 위한 현대적인 비디오 플레이어. [![][OSS]](https://github.com/iina/iina) ![][FREE]
 * [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) - 동영상 일괄 MP4 변환, 구간 자르기, 화면 자르기, 회전과 병합을 지원하는 네이티브 FFmpeg 프런트엔드. [![][OSS]](https://github.com/ixiehao/MP4Flow) ![][FREE]
-* [ShotMap](https://ixiehao.github.io/ShotMap/) - 동영상을 스토리보드 이미지로 정리하고, 자동 프레임 선택과 수동 조정, 로컬 PNG/JPG 내보내기를 지원하는 도구. [![][OSS]](https://github.com/ixiehao/ShotMap) ![][FREE]
 * [VLC](https://www.videolan.org/vlc/) - 무료 오픈 소스 크로스 플랫폼 멀티미디어 플레이어. [![][OSS]](https://github.com/videolan/vlc) ![][FREE]
 
 ## 커뮤니케이션
