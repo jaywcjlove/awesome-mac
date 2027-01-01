@@ -2032,6 +2032,7 @@ Awesome Mac
 * [Browserdoor](https://github.com/schowave/browserdoor) - 开源的链接选择器，打开链接时可选择使用哪个浏览器、浏览器配置文件或 Zen 空间。 [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
 * [TaBear](https://www.tabear.app/) - 开源的浏览器选择器，打开链接时可选择使用哪个浏览器或浏览器配置文件，并可按网站或来源应用设置规则。 [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Link Director](https://itsmrakhil.github.io/link-director/) - 开源的浏览器选择器，点击链接时按一个键即可选择浏览器、Chrome 配置文件或对应的应用，并可按网站或来源应用设置规则。 [![][OSS]](https://github.com/ItsMrAkhil/link-director) ![][FREE] ![][NAT]
+* [PickVia](https://kiteretsu903.github.io/pick-via/) - 开源的浏览器选择器与链接路由工具，支持为网页链接、浏览器配置文件、mailto 链接和文件选择打开应用，或按本地规则自动分流。 [![][OSS]](https://github.com/kiteretsu903/pick-via) ![][FREE] ![][NAT]
 * [Timing](https://timingapp.com/) - 自动记录时间并提供效率分析与工时统计。
 * [Textream](https://textream.fka.dev) - 免费提词器，具有实时单词跟踪和语音激活滚动功能。[![][OSS]](https://github.com/f/textream) ![][FREE]
 * [Trace](https://trace.techulus.xyz) - 开源的 Spotlight 替代品和快捷工具套件。 [![][OSS] ![][FREE]](https://github.com/arjunkomath/trace)

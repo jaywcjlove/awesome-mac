@@ -2141,6 +2141,7 @@ Awesome Mac
 * [PaletteBrain](https://palettebrain.com) - ショートカットキーひとつですべてのMacアプリケーションからChatGPTのパワーにアクセス。
 * [Pie Menu](https://www.pie-menu.com) – アクティブなアプリに合わせてカスタマイズされたラジアルメニューでツールを操作。
 * [Perplexity](https://www.perplexity.ai/) - AIによる検索と発見。
+* [PickVia](https://kiteretsu903.github.io/pick-via/) - Webリンク、ブラウザプロファイル、mailtoリンク、ファイルを開くアプリを選んだり、ローカルルールで自動振り分けしたりできるオープンソースのブラウザ選択ツール。 [![][OSS]](https://github.com/kiteretsu903/pick-via) ![][FREE] ![][NAT]
 * [Pomodoro Cycle](https://github.com/jet8a/pomodoro-cycle-app) - ポモドーロトラッカー。
 * [Qbserve](https://qotoqot.com/qbserve/) - プロジェクト管理や工数集計に対応した自動時間追跡ツール。
 * [QDuo](https://xueshi.dev/qduo/) - 任意のアプリでテキストを選択するとカーソル付近にポップアップを表示し、AIプロンプト、検索、テキスト変換、ショートカットアプリ、シェルスクリプトなど、自分で設定したアクションを実行。 [![][OSS]](https://github.com/XueshiQiao/qduo) ![][FREE] ![][NAT]

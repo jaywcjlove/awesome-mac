@@ -2165,6 +2165,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [PaletteBrain](https://palettebrain.com) - Access the power of ChatGPT across all your Mac applications with the press of a shortcut.
 * [Pie Menu](https://www.pie-menu.com) – Control your tools with a radial menu customized for your active app.
 * [Perplexity](https://www.perplexity.ai/) - Search and discovery with AI.
+* [PickVia](https://kiteretsu903.github.io/pick-via/) - Open-source browser chooser and link router for opening web links, browser profiles, mailto links, and files in the app you pick or match with local rules. [![][OSS]](https://github.com/kiteretsu903/pick-via) ![][FREE] ![][NAT]
 * [Pomodoro Cycle](https://github.com/jet8a/pomodoro-cycle-app) - Pomodoro tracker
 * [ProBoard](https://apps.apple.com/app/id6748314346?platform=mac) - Use one board to manage all your project information efficiently.[![][APP]](https://apps.apple.com/app/id6748314346?platform=mac)
 * [Qbserve](https://qotoqot.com/qbserve/) - Automatic time tracking with projects, timesheets, and productivity insights.
