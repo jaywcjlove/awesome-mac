@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Попросите Codex или Claude Code вывести число звёзд вашего репозитория в строку меню.</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">Запускайте до трёх инструментов одновременно бесплатно. Скидка <b>20 %</b> по коду</a > <code>AWESOME-MAC</code>.
+  <br/><br/>
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>
@@ -29,12 +37,6 @@
   <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank">Он видит ваш экран, работает в ваших приложениях и выполняет задачи за вас.</a>
   <br><br>
 
-  <a href="https://getapps.cafe/">
-    <img alt="getapps.cafe" width="400" src="https://jaywcjlove.github.io/sponsor/getapps.cafe.png">
-  </a>
-  <br>
-  <a href="https://getapps.cafe/">getapps.cafe — более 60 нативных приложений для Mac в категориях утилит, офиса, творчества и продуктивности; все работают локально, поэтому ваши данные не покидают компьютер.</a>
-  <br><br>
 
   <a href="https://screensage.pro/">
     <img alt="ScreenSage Pro" width="400" src="https://jaywcjlove.github.io/sponsor/screensage.png">
@@ -245,6 +247,7 @@ Awesome Mac
 
 * [Kantor](https://kantor.paparanai.id) - Нативный офисный пакет (таблицы, документы, презентации), который открывает и сохраняет файлы Excel, Word и PowerPoint. [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - Создавайте потрясающие презентации. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
+* [LeanDoc](https://abooodbah.github.io/leandoc/) - Просмотрщик документов Word (.docx) с открытым кодом и постраничным отображением без редактирования, запуска макросов и загрузки данных по ссылкам из файла (версия для macOS предварительная). [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]
 * [LibreOffice](https://www.libreoffice.org) - Бесплатный офисный пакет с открытым исходным кодом, которым ежедневно пользуется и который тестирует большое сообщество. [![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/en-us/mac/microsoft-office-for-mac) - Безошибочно узнаваемый Office, созданный для Mac. [![][APP]](https://www.apple.com/search/office?page=1&sel=accessories&f=software#!&f=software&fh=4649)
 * [Numbers](https://apps.apple.com/app/numbers/id361304891?platform=mac) - Создавайте впечатляющие электронные таблицы. ![][FREE] [![][APP]](https://apps.apple.com/app/numbers/id361304891?platform=mac)
@@ -267,6 +270,7 @@ Awesome Mac
 * [Imark](https://github.com/migsilva89/imark) - Программа для чтения Markdown с открытым исходным кодом, которая хранит ваши комментарии внутри самого документа в виде HTML-комментариев. [![][OSS]](https://github.com/migsilva89/imark) ![][FREE] ![][NAT]
 * [Inkstone (砚台)](https://github.com/raistlinsha-plus/inkstone) - Markdown-пространство с открытым исходным кодом: вики строится из выбранных заметок и ответов ИИ со ссылками на исходные фрагменты (предварительная версия исходного кода для Apple Silicon). [![][OSS]](https://github.com/raistlinsha-plus/inkstone) ![][FREE]
 * [JustMD](https://justmd.nuta.life/) - Markdown-редактор с открытым исходным кодом для локальных файлов, скрывающий синтаксис вне редактируемой строки. [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
+* [LeanMark](https://abooodbah.github.io/leanmark/) - Просмотрщик Markdown с открытым кодом, который работает в режиме чтения, отображает формулы и диаграммы Mermaid без интернета и обновляет страницу при изменении файла (версия для macOS предварительная). [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - Markdown-редактор для macOS с открытым исходным кодом, живым предпросмотром и экспортом в HTML/PDF. [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](https://marked2app.com/) - Предпросмотр Markdown с элегантным и мощным набором инструментов для всех, кто пишет.
 * [MarkText](https://github.com/marktext/marktext) - Markdown-редактор нового поколения для macOS, Windows и Linux. [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
@@ -279,6 +283,7 @@ Awesome Mac
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - Программа для чтения Markdown-спецификаций, документации и списков изменений, созданных ИИ-инструментами. [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/app/id6758722045?platform=mac)
 * [Quill](https://quill.hridya.tech) - Markdown-редактор, в котором Claude Code, Codex или Cursor правят ваш черновик прямо на месте, а вы принимаете или отменяете каждое изменение. [![][OSS]](https://github.com/hridaya423/quill) ![][FREE] ![][NAT]
 * [Scratch](https://www.ericli.io/scratch) - Лёгкое приложение для Markdown-заметок, работающее в первую очередь офлайн, с WYSIWYG-редактированием и поддержкой локального ИИ-агента. [![][OSS]](https://github.com/erictli/scratch) ![][FREE]
+* [SoloMD](https://solomd.app) - Редактор Markdown и база знаний на Tauri 2 и Rust с локальным хранением данных, отображением всей заметки в виде интеллект-карты без потерь, досками Excalidraw и tldraw, сквозным шифрованием при синхронизации, экспортом без Pandoc и MCP-сервером с 16 инструментами. [![][OSS]](https://github.com/zhitongblog/solomd) ![][FREE] [![][APP]](https://apps.apple.com/app/id6762498874)
 * [Splat](https://github.com/sventmueller/splat) - Нативный Markdown-редактор для macOS на Rust, в котором можно редактировать и исходный текст, и живой предпросмотр. [![][OSS]](https://github.com/sventmueller/splat) ![][FREE] ![][NAT]
 * [Textus](https://textus.md) - WYSIWYG Markdown-редактор с формулами, таблицами, Mermaid и дополнительным ИИ-помощником для письма, работающим с облачными или локальными моделями. [![][OSS]](https://github.com/CatVinci-Studio/Textus) ![][FREE]
 * [Typeset](https://typeset.md) - Нативная программа для чтения Markdown для macOS с живой перезагрузкой при изменении файлов и Quick Look в Finder. [![][OSS]](https://github.com/deeflect/typeset) ![][FREE] ![][NAT]
@@ -448,7 +453,6 @@ Awesome Mac
 * [Friday](https://www.tryfridaywork.com) - Бесплатное open-source приложение, которое запускает Claude Code, Codex, Cursor и других агентов для программирования как единую команду: с общей доской задач, отдельным git worktree для каждого агента, ревью диффов с построчными заметками и передачей задачи, когда у одного из агентов заканчивается лимит использования. [![][OSS]](https://github.com/splashxmoon/friday-code) ![][FREE]
 * [BeagleEditor](https://github.com/beaglesoftware/editor) - «Бигль-красивый» редактор с подсветкой синтаксиса, плагинами и другими функциями... Немного неказистый, но работает
 * [JetBrains Toolbox App](https://www.jetbrains.com/toolbox/) - Управляйте установленными инструментами JetBrains, загружайте новые и открывайте недавние проекты. ![][FREE]
-  * [AppCode](https://www.jetbrains.com/objc/) - Умная IDE для разработки под iOS/macOS
   * [RustRover](https://www.jetbrains.com/rust/) - Совершенно новая IDE от JetBrains для Rust-разработчиков.
   * [CLion](https://www.jetbrains.com/clion/) - Мощная IDE для C и C++. (**Бесплатно** для студентов)
   * [DataGrip](https://www.jetbrains.com/datagrip/) - Кроссплатформенная IDE для баз данных и SQL. **БЕСПЛАТНО** для студентов, подробнее [здесь](https://www.jetbrains.com/student/).
@@ -495,6 +499,7 @@ Awesome Mac
 * [Cacher](https://www.cacher.io/) - Облачный менеджер фрагментов кода с синхронизацией с Gist и поддержкой нескольких платформ.
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Кроссплатформенный десктопный универсальный помощник для Claude Code, Codex, OpenCode и ИИ-агентов для программирования. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - Инструмент с открытым исходным кодом, который освобождает место на диске, занятое Xcode: DerivedData, кэши, архивы, старые симуляторы и среды выполнения. [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
+* [Clew](https://github.com/RutaTang/Clew) - Интегрированная среда с открытым кодом для чтения и анализа программ, написанных людьми или созданных с помощью ИИ. [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - Инструмент веб-разработки для компиляции и автоматического обновления страниц.
 * [CodeMenu](https://extiri.com/codemenu.html) - Расширенный менеджер сниппетов с интеграцией в IDE, поиском на естественном языке и другими возможностями.
 * [Conduktor](https://www.conduktor.io) - Десктопный клиент для Kafka.  ![][FREE]
@@ -578,7 +583,6 @@ Awesome Mac
 * [tapflow](https://tapflow.dev) - Self-hosted инструмент для тестирования симуляторов iOS и эмуляторов Android из браузера на Mac, которые уже есть у вашей команды. [![][OSS]](https://github.com/jo-duchan/tapflow) ![][FREE]
 * [Testpiler](https://furnacecreek.org/testpiler/) - Инструмент для конвертации наборов тестов XCTest в Swift Testing.
 * [TeXstudio](https://www.texstudio.org) - Интегрированная среда для создания документов LaTeX. [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]
-* [Tokenfield](https://github.com/Lysandrazyq/tokenfield) - Нативный монитор для строки меню с открытым исходным кодом для Claude Code, Codex, Gemini CLI, Cursor и Antigravity: отображает ход выполнения в реальном времени, отслеживает квоты 5ч/7д и создаёт локальные SVG-карточки использования для GitHub. [![][OSS]](https://github.com/Lysandrazyq/tokenfield) ![][FREE] ![][NAT]
 * [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) - Используйте Touch Bar на любом Mac. ![][OSS] ![][FREE]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - Современный менеджер SSH-туннелей и проброса портов с поддержкой локальных, удалённых и динамических SOCKS5-пробросов. [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
 * [Visual Paradigm](https://www.visual-paradigm.com/) - Универсальная платформа для моделирования UML, SysML и BPMN.
@@ -628,9 +632,8 @@ Awesome Mac
 * [mitmproxy](https://mitmproxy.org/) - Интерактивный перехватывающий HTTP-прокси для пентестеров и разработчиков ПО. [![][OSS]](https://github.com/mitmproxy/mitmproxy) ![][FREE]
 * [Proxie](https://proxie.app) - HTTP-прокси для отладки.
 * [Proxyman](https://proxyman.app) - Современный и интуитивно понятный HTTP-прокси для отладки на macOS. ![][FREE]
-* [Rockxy](https://rockxy.io) - HTTP(S)-прокси для отладки с открытым исходным кодом: перехват, просмотр, изменение и повторная отправка запросов. [![][OSS]](https://github.com/LocNguyenHuu/Rockxy) ![][FREE]
 * [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Приложение для удобного мониторинга сетевого трафика. [![][OSS]](https://github.com/GyulyVGC/sniffnet) ![][FREE]
-* [Tracexy](https://rockxy.io/tracexy) - Сетевая аналитика с открытым исходным кодом на основе сессий: захват трафика в реальном времени и локальный анализ файлов PCAP/PCAPNG. [![][OSS]](https://github.com/RockxyApp/Tracexy) ![][FREE]
+* [TapMap](https://github.com/olalie/tapmap) - Локальный сетевой монитор, который показывает интернет-соединения компьютера на интерактивной карте мира. [![][OSS]](https://github.com/olalie/tapmap) ![][FREE]
 * [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) - Нативное Wi-Fi-приложение с открытым исходным кодом для анализа и диагностики сети: сканирование спектра в реальном времени, визуализация загруженности каналов и отслеживание BLE-устройств. [![][OSS]](https://github.com/SHIINASAMA/wifi-lens) ![][FREE]
 * [Wireshark](https://www.wireshark.org) - Самый известный и широко используемый в мире анализатор сетевых протоколов. [![][OSS]](https://github.com/wireshark/wireshark) ![][FREE]
 * [Apidog](https://www.apidog.com/) - Универсальное рабочее пространство для проектирования, документирования, отладки, мокирования и тестирования API.
@@ -1095,6 +1098,7 @@ Awesome Mac
 * [Relay](https://github.com/ahmetcankacar54/relay) - Переключайте приложение Claude между аккаунтами, сохраняйте историю Claude Code во всех них и следите за 5-часовыми и недельными лимитами каждого аккаунта. [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
 * [Rota](https://github.com/psardana/rota) - Open-source «привратник» с приложением в строке меню, который сообщает кодинг-агентам, таким как Claude Code и Codex, когда им разрешено использовать CPU, память и GPU вашего Mac, и переносит их работу на время, когда ресурсы не заняты. [![][OSS]](https://github.com/psardana/rota) ![][FREE] ![][NAT]
 * [Runtime](https://github.com/runtime-org/runtime) - ИИ-напарник, который берёт на себя управление вебом и вашими офисными инструментами
+* [SeeU](https://github.com/Mr-Bingoo/seeu-computeruse) - MCP-сервер и библиотека Python с открытым кодом, позволяющие ИИ-агентам в фоновом режиме читать содержимое окон, нажимать кнопки и вводить текст в приложениях Mac, вкладках Safari и Chrome и окне «Видеоповтор iPhone», проверяя каждый шаг. [![][OSS]](https://github.com/Mr-Bingoo/seeu-computeruse) ![][FREE]
 * [Sesame](https://github.com/qiwei66/sesame) - Open-source приложение, которое индексирует дашборды, отчёты, сайты, PR и файлы, созданные Claude Code и Codex, и открывает их снова, когда вы вводите или произносите несколько слов. [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 * [Seshka](https://seshka.dev) - Open-source приложение в строке меню, которое находит dev-серверы, watcher-процессы и браузеры, оставленные закрытыми сессиями Claude Code, и завершает их. [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
 * [SnipToss](https://github.com/Moy339339/SnipToss) - Open-source приложение для закрепления заметок на изображениях, видео и чём угодно на экране и передачи их ИИ в виде одной картинки или файлов, которые могут читать Claude Code и Codex. [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
@@ -1138,6 +1142,7 @@ Awesome Mac
 * [mu](https://github.com/qybaihe/mu) - Агент для программирования с открытым исходным кодом, с CLI и десктопным приложением, в котором небольшая модель-судья принимает рутинные решения: что попадает в контекст и запрашивалась ли помеченная команда. [![][OSS]](https://github.com/qybaihe/mu) ![][FREE]
 * [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Приложение и CLI с открытым исходным кодом, которое запускает агентов для программирования, таких как Claude Code и Codex, в микро-ВМ Linux на клоне вашего проекта с копированием при записи, а затем позволяет просматривать и применять их изменения как pull request. [![][OSS]](https://github.com/Kernel-Hunter/mudroom) ![][FREE] ![][NAT]
 * [Murmury](https://github.com/GianlucaBave/murmury) - Плавающее окно, которое отвечает на вопросы по вашим собственным документам во время видеозвонков, скрыто при показе экрана и использует распознавание речи на устройстве. [![][OSS]](https://github.com/GianlucaBave/murmury) ![][FREE]
+* [MyAgents](https://myagents.io/) - Локальная среда для персональных ИИ-помощников на Tauri 2 под лицензией Apache 2.0 с передачей задач между средами выполнения, проверкой условий без расхода токенов, синхронизацией с мессенджерами и сквозным шифрованием в AgentNet. [![][OSS]](https://github.com/hAcKlyc/MyAgents) ![][FREE]
 * [Notchi](https://notch.website/?utm_source=awesome-mac&utm_medium=listing&utm_campaign=evergreen) - Ваш персональный ИИ в вырезе и строке меню Mac — локальные данные, без аккаунта, используйте собственный ключ. [![][OSS]](https://github.com/cyrus-cai/notchi) ![][FREE] ![][NAT]
 * [Octuo](https://www.tutuo.ai/en/octuo/) - Персональный помощник для работы с ИИ, инструментами и специализированными сервисами: координирует подключённые и авторизованные инструменты и аккаунты, отслеживает прогресс и собирает результаты вокруг вашей цели.
 * [Off Grid AI Desktop](https://getoffgridai.co/desktop) - Приватный локальный ИИ для вашего Mac: чат с локальной LLM, генерация изображений, голосовая диктовка и поиск по памяти — всё на устройстве. [![][OSS]](https://github.com/off-grid-ai/off-grid-ai-desktop) ![][FREE]
@@ -1150,7 +1155,7 @@ Awesome Mac
 * [Openpals](https://github.com/borjasolerme/Openpals) - Чат-приложение с открытым исходным кодом для самостоятельного размещения, где каждый контакт — ИИ-бот со своей памятью, навыками, автоматизациями и подключёнными приложениями, работающий на уже имеющемся у вас плане Claude Code или Codex. [![][OSS]](https://github.com/borjasolerme/Openpals) ![][FREE]
 * [Orchard](https://orchard.5km.tech/) - MCP-сервер, который подключает ИИ-помощников к приложениям Apple.
 * [Orchbee](https://orchbee.com) - Приложение с открытым исходным кодом, которое запускает Claude Code, Codex, Antigravity CLI и ещё 30 агентов для программирования бок о бок, каждый в своём терминале, и продолжает их работу после закрытия окна. [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
-* [Oya Factory (Keel)](https://oyafactory.com) - Десктопная «фабрика разработки» для запуска агентов для программирования в отдельных ветках Git и просмотра их изменений и результатов тестов. [![][OSS]](https://github.com/OyadotAI/keel)
+* [Oya Factory (Keel)](https://oyafactory.com) - Настольное приложение для запуска ИИ-помощников по программированию в отдельных ветках Git, просмотра изменений и результатов тестов. [![][OSS]](https://github.com/oya-browser/keel)
 * [Papilot](https://papilot.ai) - Десктопное приложение с открытым исходным кодом, в котором вы аннотируете скомпилированный PDF, запускаете агентов для программирования, таких как Claude Code, Codex и Cursor, в изолированных Git worktrees и просматриваете отрисованные диффы PDF «до и после» перед слиянием. [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
 * [PinShell](https://pinshell.looplooptech.com/) - HTML-окно поверх всех окон с открытым исходным кодом, позволяющее ИИ-агентам показывать контент, задавать вопросы и получать события страницы через MCP или CLI. [![][OSS]](https://github.com/niyongsheng/PinShell) ![][FREE] ![][NAT]
 * [Pi Bot](https://pibot.space) - Локальная команда ИИ-агентов с открытым исходным кодом, которая запускает Claude Code, Codex, Cursor, Ollama и ваши собственные ключи внутри песочницы ОС, с рутинами «сначала проверка» без расхода токенов, поддержкой MCP и подтверждением с телефона. [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
@@ -1226,7 +1231,6 @@ Awesome Mac
 * [N1](https://www.nylas.com/) - Расширяемое почтовое приложение с открытым исходным кодом, бесплатное для разработчиков и $7/месяц для Pro. ![][OSS]
 * [Nylas Mail](https://nylas.com/nylas-mail/) - Расширяемое настольное почтовое приложение, построенное на современных веб-технологиях.  [![][OSS]](https://github.com/nylas/nylas-mail) ![][FREE]
 * [Polymail](https://polymail.io/) - Простой, красивый и мощный почтовый клиент. ![][FREE]
-* [Postbox](https://www.postbox-inc.com) - Мощный, простой и красивый почтовый клиент, необходимо приобрести лицензию.
 * [Ragdoll Mail](https://erict16.github.io/ragdoll-mail/) - IMAP-клиент с открытым исходным кодом, мгновенным локальным полнотекстовым поиском и командной строкой для скриптов и ИИ-агентов. [![][OSS]](https://github.com/erict16/ragdoll-mail) ![][FREE]
 * [Spark](https://sparkmailapp.com/) - Быстрый почтовый клиент. Для Mac OS и iOS.![][FREE]
 * [Spool](https://joedesigns.com/spool) - Почтовый клиент с управлением с клавиатуры, написанный на Rust с использованием gpui — фреймворка, на котором построен Zed. [![][OSS]](https://github.com/wes/spool) ![][FREE]
@@ -1292,7 +1296,6 @@ Awesome Mac
 * [IINA](https://iina.io/) - Современный видеоплеер для macOS. Основан на mpv, мощном проекте медиаплеера. [![][OSS]](https://github.com/iina/iina) ![][FREE]
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - Нативный IPTV-плеер для Xtream Codes и M3U с мгновенным поиском, воспроизведением через mpv, режимом «картинка в картинке» и загрузками. [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - Медиасистема на основе свободного ПО. [![][OSS]](https://jellyfin.org) ![][FREE]
-* [Kaset](https://github.com/sozercan/kaset) - Нативный клиент YouTube Music для macOS. [![][OSS]](https://github.com/sozercan/kaset) ![][FREE]
 * [Kodi](https://kodi.tv/) - Медиацентр с открытым исходным кодом для видео, музыки, изображений и многого другого. [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
 * [LazyTune](https://github.com/Vic3z/LazyTune) - Лёгкий микшер звука для каждого приложения в строке меню и универсальный контроллер медиаклавиш для браузеров и настольных плееров. [![][OSS]](https://github.com/Vic3z/LazyTune) ![][FREE]
 * [Listenjar](https://listenjar.com/) - Приложение для подкастов, которое также воспроизводит видео с YouTube, с главами, транскрипциями и таймером сна. [![][OSS]](https://github.com/listenjar/app) ![][FREE]
@@ -1410,6 +1413,7 @@ Awesome Mac
 * [Arroxy](https://arroxy.com/) - Графический интерфейс с открытым исходным кодом для yt-dlp: загрузка видео, аудио, плейлистов и субтитров с YouTube и других поддерживаемых сайтов. [![][OSS]](https://github.com/antonio-orionus/Arroxy) ![][FREE]
 * [BoltTorrent](https://github.com/Piwqust/BoltTorrent) - BitTorrent-клиент с открытым исходным кодом на Rust с поиском, правилами загрузки по RSS и Web API, совместимым с qBittorrent. [![][OSS]](https://github.com/Piwqust/BoltTorrent) ![][FREE]
 * [Convoy](https://thedynamicpunk.github.io) - Менеджер загрузок с открытым исходным кодом: сегментированная загрузка, интеграция с браузером, поддержка потоков HLS и DASH. [![][OSS]](https://github.com/TheDynamicPunk/Convoy) ![][FREE] ![][NAT]
+* [Crimson Download Manager](https://github.com/arsch4n/Softwares/tree/main/Crimson%20Download%20Manager) - Менеджер загрузок с открытым кодом, который поддерживает несколько соединений по HTTP и HTTPS, приостановку и возобновление загрузок, очереди по расписанию и интеграцию с расширениями браузеров. [![][OSS]](https://github.com/arsch4n/Softwares) ![][FREE] ![][NAT]
 * [Downie](https://software.charliemonroe.net/downie.php) - Загрузчик видео для macOS с поддержкой YouTube и ещё 1200 сайтов.
 * [Deluge](https://deluge-torrent.org/) - Deluge — легковесный кроссплатформенный BitTorrent-клиент со свободной лицензией. [![][OSS]](https://dev.deluge-torrent.org/wiki/Development) ![][FREE]
 * [FOLX](https://mac.eltima.com/download-manager.html) - Бесплатный менеджер загрузок для Mac OS X с интерфейсом в истинном стиле Mac. ![][FREE]
@@ -1584,6 +1588,7 @@ Awesome Mac
 
 * [Bento](https://takeitapart.app/) - Узнайте, как устроено программное обеспечение: задайте любой вопрос и получите урок с работающим кодом или вставьте репозиторий GitHub, чтобы увидеть всё приложение одной картинкой простыми словами. [![][OSS]](https://github.com/lhz56/bento) ![][FREE]
 * [Buddy](https://github.com/projects-hacks/buddy) - Помощник в учёбе в области выреза экрана, который вслух объясняет, что происходит на экране, и рисует поверх него. [![][OSS]](https://github.com/projects-hacks/buddy)
+* [Honeyguide](https://github.com/anton15656/Honeyguide) - Помощник с открытым кодом для освоения приложений, который по вашему вопросу указывает на нужный элемент экрана или даёт пошаговые инструкции, используя подписку Claude или ChatGPT либо локальную модель. [![][OSS]](https://github.com/anton15656/Honeyguide) ![][FREE] ![][NAT]
 * [Leafy](https://leafyapp.uk/) - Ищите любое слово на экране по ⌥A, в том числе в PDF и изображениях, и сохраняйте его в локальной библиотеке с поиском. ![][FREE]
 * [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - Приложение для обучения игре на фортепиано для macOS на SwiftUI без зависимостей: векторная нотная гравировка, режим «водопад», MIDI-клавиатура и определение высоты звука с акустического микрофона, а также бесплатный каталог композиций Mutopia. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
 * [Wokabulary](https://wokabulary.com/) - Собирайте, тренируйте и упорядочивайте свой личный словарь иностранного языка. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
@@ -1656,7 +1661,7 @@ Awesome Mac
 * [LockPlus](https://github.com/steiale/lockplus) - Клиент WireGuard и OpenVPN с аварийным отключением сети (kill switch), которое обеспечивает сама macOS. [![][OSS]](https://github.com/steiale/lockplus) ![][FREE] ![][NAT]
 * [Mullvad VPN](https://mullvad.net) - VPN-сервис, ориентированный на приватность, с анонимными аккаунтами и фиксированной стоимостью доступа. [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
 * [Outline](https://getoutline.org/) - Outline упрощает создание VPN-сервера и даёт любому человеку доступ к свободному и открытому интернету. [![][OSS]](https://github.com/Jigsaw-Code) ![][FREE]
-* [Pax Connect](https://paxproxy.org/) - Нативный прокси-клиент sing-box на чистом AppKit с маршрутизацией TUN для отдельных исполняемых файлов, закреплёнными маршрутами с блокировкой при сбое, локальным анализом использования AI CLI и 59 локальными инструментами MCP. [![][OSS]](https://github.com/Moore-developers/pax-connect-app) ![][FREE] ![][NAT]
+* [Pax Connect](https://paxproxy.org/) - Прокси-клиент sing-box на чистом AppKit (22,8 МБ) с отдельной TUN-маршрутизацией для приложений и утилит CLI, цепочками из двух прокси, блокировкой трафика при сбое закреплённого маршрута, проверкой утечек DNS и WebRTC, опциональным локальным учётом использования ИИ и 10 инструментами MCP. [![][OSS]](https://github.com/Moore-developers/pax-connect-app) ![][FREE] ![][NAT]
 * [Rayfish](https://rayfish.xyz/) - Открытая одноранговая (peer-to-peer) mesh-VPN на базе iroh, которая соединяет устройства без аккаунта и управляющего сервера. [![][OSS]](https://github.com/rayfish/rayfish) ![][FREE] ![][NAT]
 * [RerouteMe](https://nadenco.gumroad.com/l/rerouteme) - Простое приложение для настройки прокси в macOS в один клик. ![][FREE]
 * [Sail](https://github.com/unreadcode/sail) - Нативный прокси-клиент sing-box с режимами системного прокси и TUN, подписками, маршрутизацией по правилам и мониторингом трафика в реальном времени. [![][OSS]](https://github.com/unreadcode/sail) ![][FREE] ![][NAT]
@@ -1736,6 +1741,7 @@ Awesome Mac
 
 ### Инструменты для строки меню
 
+* [Metrix.Bar](https://metrix.bar/?ref=awesome-mac) - Кроссплатформенное приложение для создания и запуска настольных мини-приложений с помощью ИИ.
 * [Iris](https://harshwardhangalande.github.io/Iris/) - Нативное приложение-напоминание о перерывах по правилу 20-20-20 для заботы о зрении: интерфейс в стиле «жидкого стекла», плановые распорядки и тактильный отклик трекпада Force Touch. [![][OSS]](https://github.com/harshwardhangalande/Iris) ![][FREE] ![][NAT]
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - Легковесный монитор системы в строке меню для Apple Silicon: CPU, память и температура, вкладка для закрытия неиспользуемых приложений и ручное управление вентиляторами. [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
 * [adb-ble](https://github.com/ShubhamJ010/adb-ble) - Приложение для строки меню macOS, которое по Bluetooth LE синхронизирует буфер обмена и изображения, пересылает уведомления, управляет звонками и медиа, по запросу открывает беспроводной ADB и монтирует память телефона в Finder. Также зеркалирует экран телефона на Mac с возможностью управления и устанавливает APK из Finder. [![][OSS]](https://github.com/ShubhamJ010/adb-ble) ![][FREE] ![][NAT]
@@ -1750,6 +1756,7 @@ Awesome Mac
 * [Bar27](https://github.com/ATTILA-KRB/bar27) - Менеджер строки меню для macOS 27: скрывает значки отдельных приложений и показывает их по клику, наведению или сочетанию клавиш. [![][OSS]](https://github.com/ATTILA-KRB/bar27) ![][FREE]
 * [Bartender](https://www.macbartender.com) - Упорядочивайте или скрывайте значки в строке меню на вашем Mac.
 * [Bartu](https://github.com/bvrtu/bartu) - Open-source Dynamic Island для выреза: уведомления macOS и iPhone, «Сейчас играет», живые активности, полка для файлов, история буфера обмена и карточки статуса для ИИ-агентов программирования. [![][OSS]](https://github.com/bvrtu/bartu) ![][FREE] ![][NAT]
+* [BasicTimer](https://mustafasahin0.github.io/BasicTimer/) - Компактный таймер обратного отсчёта и Pomodoro в строке меню, написанный на Objective-C, с настраиваемыми интервалами, тонкой полосой прогресса и автоматизацией через URL-схему (около 13 МБ ОЗУ, 0,0 % CPU в простое, универсальный исполняемый файл на 220 КБ). [![][OSS]](https://github.com/mustafasahin0/BasicTimer) ![][FREE] ![][NAT]
 * [Belay](https://perfectoweb.github.io/Belay/) - Не даёт Mac засыпать только пока работает локальный ИИ-агент для программирования, и позволяет ему уснуть сразу после окончания работы. ![][FREE] [![][APP]](https://apps.apple.com/app/belay-awake-for-ai-agents/id6801207644)
 * [Candela](https://candela.fyi) - Забота о внешних мониторах: защита OLED от выгорания, история состояния панели и повседневное управление яркостью, громкостью и контрастом. [![][OSS]](https://github.com/Rydersel/Candela) ![][FREE] ![][NAT]
 * [CapyBar](https://github.com/stepn1k/CapyBar) - Менеджер строки меню для macOS 27: скрывает значки, в том числе находящиеся за вырезом, на панели, которая открывается по значку капибары. [![][OSS]](https://github.com/stepn1k/CapyBar) ![][FREE] ![][NAT]
@@ -1764,7 +1771,6 @@ Awesome Mac
 * [CodexIsland](https://github.com/ericjypark/codex-island) - Превращает вырез MacBook в живую активность в стиле Dynamic Island для лимитов и расходов Claude Code и Codex CLI, которые считаются локально, без телеметрии. [![][OSS]](https://github.com/ericjypark/codex-island) ![][FREE]
 * [Convrt](https://github.com/atuuuuuuu/Convrt) - Офлайн-конвертер файлов в строке меню: удерживайте Shift, перетаскивая файлы, и бросайте их на колесо, где показаны только подходящие форматы и инструменты; есть версия для командной строки. [![][OSS]](https://github.com/atuuuuuuu/Convrt) ![][FREE] ![][NAT]
 * [CoreWidgets](https://ckesid.gr/corewidgets/) - Управление музыкой, громкостью и яркостью в вырезе, лаунчер по ⌥ Space с историей буфера обмена, виджеты рабочего стола и пиксельный питомец в Dock. [![][OSS]](https://github.com/xSaliva/corewidgets) ![][FREE] ![][NAT]
-* [HandySwitch](https://github.com/x0c/HandySwitch) - Легковесные переключатели в строке меню для тёмной темы, запрета сна и направления прокрутки. [![][OSS]](https://github.com/x0c/HandySwitch) ![][FREE] ![][NAT]
 * [Konverter](https://github.com/davidpraznik/Konverter) - Конвертер файлов и компрессор изображений в строке меню, которым управляют перетаскиванием файлов на радиальное колесо. [![][OSS]](https://github.com/davidpraznik/Konverter) ![][FREE] ![][NAT]
 * [Kumquat](https://github.com/TheAlexRay/kumquat) - Конвертер файлов в строке меню: перетащите файлы, нажмите Shift и бросьте их на колесо, чтобы конвертировать изображения, аудио, видео и документы, сжимать, распознавать текст (OCR), обрезать и аннотировать. [![][OSS]](https://github.com/TheAlexRay/kumquat) ![][FREE]
 * [Lafz Prompter](https://lafz.waqasrana.space/) - Телесуфлёр под вырезом MacBook: может скрываться при демонстрации экрана, прокручивается по мере вашей речи и показывает урду шрифтом насталик. [![][OSS]](https://github.com/ranawaqas-ai/lafz-prompter) ![][FREE] ![][NAT]
@@ -1822,6 +1828,7 @@ Awesome Mac
 * [Itsytv](https://itsytv.app/) - Управляйте Apple TV из строки меню. [![][OSS] ![][FREE]](https://github.com/nickustinov/itsytv-macos)
 * [Keelhaven](https://keelhaven.app) - Приложение в строке меню, которое выполняет резервное копирование restic по расписанию с шифрованием на локальный диск, S3, SFTP или REST-сервер. [![][OSS]](https://github.com/shenxianpeng/keelhaven) ![][FREE]
 * [KeyStats](https://keystats.vercel.app) - Трекер в строке меню для ежедневной статистики нажатий клавиш, кликов, перемещений и прокрутки. [![][OSS]](https://github.com/debugtheworldbot/keyStats) ![][FREE]
+* [Knot](https://github.com/jackPanyj/knot) - Набор инструментов с открытым кодом для запуска виджетов, создания снимков и записи экрана, перевода, показа двуязычных субтитров в реальном времени, преобразования файлов, просмотра истории буфера обмена и получения кодов двухфакторной аутентификации из строки меню. [![][OSS]](https://github.com/jackPanyj/knot) ![][FREE] ![][NAT]
 * [Later](https://getlater.app/) - Сохраняйте все приложения Mac на потом одним кликом. [![][OSS]](https://github.com/alyssaxuu/later/) ![][FREE]
 * [Laylakqor](https://github.com/Abbos29/laylakqor) - Снег, который ложится на окна и может следовать реальной погоде, с сугробом в роли таймера фокусировки, новогодней гирляндой, звенящей под курсором, и снеговиком. [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Ledge](https://ledgeapp.dev) - Превращает вырез MacBook в область статуса в стиле Dynamic Island: воспроизводимое сейчас, таймеры, ближайшая встреча, погода, заметки и Keep Awake (macOS 26+). [![][OSS]](https://github.com/egemertbalcik/Ledge) ![][FREE] ![][NAT]
@@ -1891,6 +1898,7 @@ Awesome Mac
 * [Top Frame](https://top-frame.github.io/top-frame/) - Open-source приложение для строки меню для скрытия значков и мониторинга системы, сети и батареи. [![][OSS]](https://github.com/top-frame/top-frame) ![][FREE]
 * [Topnotchers](https://github.com/joey-david/topnotchers) - Превращает вырез MacBook в место для сессий Claude Code и Codex в виде анимированных маскотов, с ответами на вопросы и запросы разрешений прямо из выреза. [![][OSS]](https://github.com/joey-david/topnotchers) ![][FREE] ![][NAT]
 * [TomatoBar](https://github.com/ivoronin/TomatoBar) - Самый аккуратный в мире таймер Pomodoro для строки меню macOS. [![][OSS]](https://github.com/ivoronin/TomatoBar) ![][FREE]
+* [TouchSnap](https://usmannoor90.github.io/touchsnap/) - Позволяет щёлкать касанием и перетаскивать объекты с мгновенным отпусканием при отрыве пальца от трекпада, а также вырезать и вставлять файлы в Finder. [![][OSS]](https://github.com/usmannoor90/touchsnap) ![][FREE] ![][NAT]
 * [twistel](https://github.com/jonasnlt/twistel) - Конвертер файлов в строке меню: перетащите файлы, удерживайте клавишу и бросьте их на кольцевое меню, чтобы конвертировать изображения, аудио, видео и документы, сжимать, распознавать текст (OCR), скрывать данные или подписывать PDF — полностью офлайн. [![][OSS]](https://github.com/jonasnlt/twistel) ![][FREE] ![][NAT]
 * [TypeCue](https://typecue.app) - Вводит подготовленный сценарий в любое приложение, по одной строке на нажатие горячей клавиши, настоящими нажатиями клавиш в человеческом темпе, для записи демо и живых презентаций. [![][OSS]](https://github.com/alexpolonsky/TypeCue) ![][FREE]
 * [UTC Time](https://sindresorhus.com/utc-time) - Показывайте время в UTC в строке меню или виджете. ![][FREE] [![][APP]](https://apps.apple.com/app/id1538245904?platform=mac)
@@ -1906,6 +1914,8 @@ Awesome Mac
 * [YANA](https://github.com/veaceslavmafteiaevoluta/yana) - превращает вырез MacBook в Dynamic Island: индикаторы мультимедиа, громкости и яркости, уведомления, Сообщения, звонки с iPhone, календарь, погода, таймеры и полка для файлов. [![][OSS]](https://github.com/veaceslavmafteiaevoluta/yana) ![][FREE] ![][NAT]
 * [YummyOrange](https://yummyorange.com) - файловое колесо в строке меню: перетащите файлы, нажмите Shift, Command или Option и бросьте их на лепесток, чтобы конвертировать, редактировать текст в PDF, сжимать, обрезать или сохранять видео по ссылкам с YouTube и Instagram. [![][OSS]](https://github.com/furqan4545/yummyorange) ![][FREE] ![][NAT]
 * [FunKey](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac) - приложение, добавляющее звук механической клавиатуры при наборе текста. [![][APP]](https://apps.apple.com/us/app/funkey-mechanical-keyboard-app/id6469420677?platform=mac)
+
+* [Zone](https://zoneatwork.com/) - Приложение с открытым кодом, которое обрабатывает изображение с веб-камеры на вашем Mac и ненавязчиво напоминает выпрямиться, когда вы сутулитесь. [![][OSS]](https://github.com/poltergeist25/zone) ![][FREE] ![][NAT]
 
 ### Очистка и удаление
 
@@ -2178,6 +2188,7 @@ Awesome Mac
 * [Trace](https://github.com/lxyeternal/Trace) - Автоматический трекер времени, который записывает приложения, окна, файлы и веб-страницы; все данные хранятся на вашем Mac. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 * [Trello](https://trello.com) - Инструмент для совместной работы, который организует проекты в виде канбан-досок.![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1&platform=mac)
 * [TripleClick](https://github.com/wilu222/tripleclick) - Инструмент строки меню с открытым исходным кодом, который превращает клик тремя пальцами на трекпаде в клик средней кнопкой, с необязательным перетаскиванием средней кнопкой. [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
+* [Tymbloc](https://shahriarpshuvo.github.io/tymbloc/) - Планировщик временных блоков в строке меню с канбан-доской, рабочим таймером, ИИ-помощником и MCP-сервером для Claude и других ИИ-инструментов. [![][OSS]](https://github.com/shahriarpshuvo/tymbloc) ![][FREE]
 * [Ukelele](https://software.sil.org/ukelele/) - Редактор раскладок клавиатуры Unicode.
 * [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Виджет календаря для рабочего стола, объединяющий Google, iCloud, Outlook, Apple Reminders, дедлайны Canvas и других LMS, Todoist, Asana и Trello, с быстрым добавлением из строки меню. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 * [uvim](https://www.uvim.app/) - Приложение строки меню с открытым исходным кодом, которое добавляет движения и команды редактирования Vim в текстовые поля приложений macOS. [![][OSS]](https://github.com/celve/uvim) ![][FREE] ![][NAT]
@@ -2370,6 +2381,7 @@ Awesome Mac
 * [Mac Monitor](https://github.com/Ahmadjondev/MacMonitor) - Лёгкий монитор в строке меню для RAM, CPU, сети и диска с упором на нагрузку на память. [![][OSS]](https://github.com/Ahmadjondev/MacMonitor) ![][FREE] ![][NAT]
 * [MacCare](https://github.com/kaanuunl/MacCare) - Монитор температуры с открытым исходным кодом для датчиков CPU, GPU, памяти, SSD и аккумулятора, с показаниями в строке меню и очисткой кэша. [![][OSS]](https://github.com/kaanuunl/MacCare) ![][FREE] ![][NAT]
 * [MacFanPro](https://github.com/macfanpro/macfanpro) - Управление вентиляторами для Mac на Apple Silicon: приложение в строке меню, профили по температуре и CLI. [![][OSS]](https://github.com/macfanpro/macfanpro) ![][FREE] ![][NAT]
+* [MacTouch](https://github.com/kashmeister/mactouch) - Драйвер сенсорных USB-мониторов для Mac с поддержкой жестов несколькими пальцами, калибровкой и отдельными настройками для каждого экрана. [![][OSS]](https://github.com/kashmeister/mactouch) ![][FREE] ![][NAT]
 * [MacGauge](https://macgauge.stevenacz.com/) - Управление вентиляторами и монитор температуры с открытым исходным кодом для Mac на Apple Silicon: ручной режим и режим кривой, опциональные модули CPU, памяти и сети в строке меню и CLI. [![][OSS]](https://github.com/StevenACZ/MacGauge) ![][FREE] ![][NAT]
 * [macUSB](https://github.com/Kruszoneq/macUSB) - Создание загрузочного установщика macOS / OS X для Mac на Apple Silicon. [![][OSS]](https://github.com/Kruszoneq/macUSB) ![][FREE]
 * [MagicQuit](https://magicquit.com/) - Автоматически закрывает неактивные приложения, чтобы уменьшить беспорядок и освободить ресурсы. [![][OSS]](https://github.com/BigBerny/magicquit) ![][FREE]
@@ -2396,6 +2408,7 @@ Awesome Mac
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - Менеджер MTP-устройств с открытым исходным кодом для просмотра и передачи файлов между Mac и Android-устройствами. [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]
 * [Core Tunnel](https://codinn.com/tunnel/) - Приложение для управления SSH-подключениями. [![][APP]](https://apps.apple.com/us/app/core-tunnel/id1354318707?platform=mac)
 * [TG Pro](https://www.tunabellysoftware.com/tgpro/) - Мониторинг температуры, управление вентиляторами и диагностика оборудования, которые помогают держать ваш Mac в прохладе и исправности.
+* [ThermalBar](https://github.com/evilork/thermalbar) - Монитор температуры в строке меню для компьютеров с Apple Silicon, который также показывает энергопотребление, нагрузку на память и снижение частоты из-за перегрева и позволяет экспортировать историю измерений. ![][FREE] ![][NAT]
 * [Time Machine Inspector](https://github.com/probablykasper/time-machine-inspector) - Узнайте, что занимает место в резервных копиях Time Machine. [![][OSS]](https://github.com/probablykasper/time-machine-inspector) ![][FREE]
 * [TurboControl](https://github.com/vladsboev-web/TurboControl) - Лёгкая утилита в строке меню для Mac на Intel: включение и отключение Intel Turbo Boost одним щелчком, управление скоростью вентиляторов и мониторинг температуры CPU/GPU в реальном времени. [![][OSS]](https://github.com/vladsboev-web/TurboControl) ![][FREE] ![][NAT]
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Приложение в строке меню, которое извлекает диск резервных копий Time Machine после завершения резервного копирования и снова монтирует его, когда наступает время запланированного копирования. [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
