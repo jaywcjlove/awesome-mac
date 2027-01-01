@@ -2049,6 +2049,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [Command X](https://sindresorhus.com/command-x) - Recorte e cole arquivos no Finder. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)
 * [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/index.html) - Acesso rápido aos seus arquivos e pastas em qualquer app.
+* [Detours File Manager](https://detours-app.github.io/detours/) - Gerenciador de arquivos projetado para uso com o teclado, com dois painéis, abas, prévias de arquivos e acesso a servidores SSH. [![][OSS]](https://github.com/detours-app/detours) ![][FREE]
 * [FileMinutes](https://www.fileminutes.com/) - Encontre arquivos e execute ações, tudo em um só lugar.
 * [FinderFix](https://synappser.github.io/apps/finderfix/) - Enfim, uma solução definitiva para o tamanho e a posição das janelas do Finder. ![][FREE].
 * [FinderRight](https://github.com/funny-dog/FinderRight) - Extensão de código aberto para o Finder que adiciona no menu do botão direito: novo arquivo, abrir no terminal, copiar caminho e recortar e colar. [![][OSS]](https://github.com/funny-dog/FinderRight) ![][FREE]
