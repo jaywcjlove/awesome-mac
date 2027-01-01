@@ -474,6 +474,7 @@ Awesome Mac
 ### 数据库
 
 * [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - 一款稳定全新的Redis管理工具。![][OSS]![][FREE]
+* [Bakrac](https://github.com/okan/bakrac) - 面向 Elasticsearch 的桌面控制台，支持 Query DSL 自动补全、内联映射诊断和 macOS 钥匙串凭据存储。 [![][OSS]](https://github.com/okan/bakrac) ![][FREE]
 * [Bdash](https://github.com/bdash-app/bdash) - SQL 客户端应用程序，支持 MySQL、 PostgreSQL (Redshift)、 BigQuery。[![][OSS] ](https://github.com/bdash-app/bdash) ![][FREE]
 * [Base 2](http://menial.co.uk/base/) - 一个用于管理 SQLite 数据库的软件。
 * [Core Data Editor](https://github.com/ChristianKienle/Core-Data-Editor) - 核心数据编辑器可让您轻松查看，编辑和分析应用程序的数据。 [![][OSS]](https://github.com/luin/medis) ![][FREE]

@@ -734,6 +734,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Apache Directory Studio](https://directory.apache.org/studio/) - LDAP browser and Active Directory client. [![][OSS]](https://directory.apache.org/sources.html) ![][FREE]
 * [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - A faster, better and more stable redis desktop manager.[![][OSS]](https://directory.apache.org/sources.html)![][FREE]
+* [Bakrac](https://github.com/okan/bakrac) - Desktop console for Elasticsearch with Query DSL autocomplete, inline mapping diagnostics, and macOS Keychain support. [![][OSS]](https://github.com/okan/bakrac) ![][FREE]
 * [Base 2](https://menial.co.uk/base/) - Application for creating, designing, editing and browsing SQLite 3 database files.
 * [Beekeeper Studio](https://www.beekeeperstudio.io) - Smooth SQL editor and database manager [![][OSS]](https://github.com/beekeeper-studio/beekeeper-studio) ![][FREE]
 * [Bdash](https://github.com/bdash-app/bdash) - Modern SQL client application, supports MySQL, PostgreSQL (Redshift) and  BigQuery.[![][OSS] ](https://github.com/bdash-app/bdash) ![][FREE]

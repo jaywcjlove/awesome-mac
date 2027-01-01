@@ -658,6 +658,7 @@ Awesome Mac
 ### 데이터베이스
 
 * [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - 빠르고 안정적인 Redis 데스크톱 관리자. [![][OSS]](https://github.com/qishibo/AnotherRedisDesktopManager) ![][FREE]
+* [Bakrac](https://github.com/okan/bakrac) - Query DSL 자동 완성, 인라인 매핑 진단, macOS 키체인 연동을 지원하는 Elasticsearch 데스크톱 콘솔. [![][OSS]](https://github.com/okan/bakrac) ![][FREE]
 * [Beekeeper Studio](https://www.beekeeperstudio.io) - 매끄러운 SQL 편집기 및 데이터베이스 관리자. [![][OSS]](https://github.com/beekeeper-studio/beekeeper-studio) ![][FREE]
 * [DataGrip](https://www.jetbrains.com/datagrip/) - 많은 데이터베이스를 지원하는 지능형 도구.
 * [DB Browser for SQLite](http://sqlitebrowser.org/) - SQLite를 위한 공식 DB 브라우저. [![][OSS]](https://github.com/sqlitebrowser/sqlitebrowser) ![][FREE]
