@@ -1562,6 +1562,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tor Browser](https://www.torproject.org/projects/torbrowser.html) - Privacy browser designed for anonymous web browsing. [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/tor-browser/)
 * [Mullvad Browser](https://mullvad.net/en/download/browser/) - Privacy browser focused on anti-fingerprinting protection. [![][OSS] ![][FREE]](https://gitlab.torproject.org/tpo/applications/mullvad-browser/)
 * [Web](https://github.com/nuance-dev/Web) - Minimal AI browser for macOS, built with SwiftUI. [![][FREE] ![][OSS]](https://github.com/nuance-dev/Web)
+* [Vane](https://vane.so/) - Native Swift browser on Safari's WebKit with sidebar tabs, Spaces, Split View, Arc import, Chrome Web Store extensions and an iPhone app. [![][OSS]](https://github.com/notnaki/vane) ![][FREE]
 * [Vivaldi](https://vivaldi.com) - The browser that puts you in control. ![][FREE]
 * [Yalqen](https://yalqen.com/) - Open-source Chromium browser for developers with vertical tabs, a keyboard-first command bar, built-in developer tools, and ad and tracker blocking. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Yandex](https://browser.yandex.com/) - The quick and secure browser from Yandex for computers. ![][FREE]
