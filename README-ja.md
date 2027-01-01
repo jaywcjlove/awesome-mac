@@ -1288,6 +1288,7 @@ Awesome Mac
 * [HyperFrames Studio](https://hyperframes.studio/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - オープンソースの HyperFrames フレームワークをベースにした、プロンプトや手持ちの素材、リメイクしたい動画から動画を作成・編集・リメイクでき、アニメーション字幕や手持ちの Claude Code・Codex にも対応する AI 動画エディター。 ![][FREE]
 * [ffWorks](https://www.ffworks.net/) - macOS用の包括的なメディアツール。高品質なビデオエンコーディングをすべての人に。
 * [IINA](https://iina.io/) - macOS用のモダンなビデオプレイヤー。強力なメディアプレイヤープロジェクトであるmpvをベースに構築。 [![][OSS]](https://github.com/iina/iina) ![][FREE]
+* [Innersleeve](https://myrj107-afk.github.io/innersleeve/) - Spotify や Apple Music の再生に合わせて回るレコードプレーヤーをデスクトップアイコンの後ろに表示し、ジャケットと同期歌詞も映し出すアプリ。 [![][OSS]](https://github.com/myrj107-afk/innersleeve) ![][FREE]
 * [IPTVMac](https://goelir.github.io/IPTVMac/) - Xtream CodesとM3Uに対応したネイティブIPTVプレイヤー。高速検索、mpv再生、ピクチャインピクチャ、ダウンロードに対応。 [![][OSS]](https://github.com/Goelir/IPTVMac) ![][FREE]
 * [Jellyfin](https://github.com/jellyfin/jellyfin) - フリーソフトウェアメディアシステム。 [![][OSS]](https://jellyfin.org) ![][FREE]
 * [Kodi](https://kodi.tv/) - 動画、音楽、画像などを扱えるオープンソースのメディアセンター。 [![][OSS]](https://github.com/xbmc/xbmc) ![][FREE]
