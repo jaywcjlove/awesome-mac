@@ -1472,6 +1472,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rocket](https://matthewpalmer.net/rocket/) - Makes typing emoji faster and easier using Slack-style shortcuts. ![][FREE]
 * [Sidekey](https://wongsiufool.github.io/sidekey/) - Use your iPhone as a wireless keyboard, trackpad and voice input for your Mac or Windows PC over local Wi-Fi. [![][OSS]](https://github.com/wongsiufool/sidekey) ![][FREE]
 * [Touch Emoji](https://github.com/lessmess-dev/touch-emoji) - Emoji picker for MacBook Pro Touch Bar. [![][OSS]](https://github.com/lessmess-dev/touch-emoji)
+* [TrackMote](https://trackmote.shing19.cc/en) - Turn iPhone, iPad, and Apple Watch into a wireless trackpad, keyboard, and Dark Cinema Mode remote for Mac over local Wi-Fi or pure Bluetooth without screen recording permission. ![][FREE] [![][APP]](https://apps.apple.com/app/id6848722735)
 * [Type2Phone](https://www.houdah.com/type2Phone/) - Use Your Mac as Keyboard for iPhone, iPad & Apple TV.
 * [TypePilot](https://github.com/Adonis0123/typepilot) - Lightweight Rust per-app input source switcher for macOS and Windows, with separate Chrome address bar and web page rules without a browser extension. [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - Chinese input method supporting Pinyin and Zhuyin with purpose-built dictionaries. [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
