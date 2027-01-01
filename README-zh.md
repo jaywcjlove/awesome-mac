@@ -1279,7 +1279,6 @@ Awesome Mac
 * [LawPulse 法脉](https://lttxzmj.github.io/lawpulse-site/) - 给中国执业律师的本地离线法律库与法条笔记工具：500+ 部现行法律法规逐条检索，笔记挂在法条下自动成链，数据不出本机。 ![][FREE]
 * [Leafspan](https://moretea-lab.tech/leafspan/) - 原生 macOS/iOS 本地优先知识库，笔记以纯 Markdown 文件存储，支持实时预览、PDF 批注、双向链接与思维导图，无数据库锁定。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6831932674) ![][NAT]
 * [leanote](http://app.leanote.com) - 支持 Markdown 的一款开源笔记软件，支持直接成为个人博客。[![][OSS]](https://github.com/leanote/leanote) ![][FREE]
-* [Leafspan](https://moretea-lab.tech/leafspan/) - 原生 macOS 与 iOS 本地优先 Markdown 笔记和 PDF 批注工作区，以纯 `.md` 文件存储，无数据库锁定。 [![][APP]](https://apps.apple.com/cn/app/id6831932674) ![][NAT]
 * [Logseq](https://logseq.com/) - 一个以隐私为先的开源平台，用于知识管理和协作。 [![][OSS]](https://github.com/logseq/logseq) ![][FREE]
 * [Lydie](https://lydie.co/) - 开源写作应用，直接编辑本地 Markdown 文件夹，提供类似 Notion 的块编辑和数据库。 [![][OSS]](https://github.com/lydiehq/lydie) ![][FREE]
 * [MarginNote 4](https://apps.apple.com/cn/app/marginnote-4/id1531657269?platform=mac) - 笔记界的瑞士军刀，功能强大的笔记软件工具[![][APP]](https://apps.apple.com/cn/app/marginnote-4/id1531657269?platform=mac)
