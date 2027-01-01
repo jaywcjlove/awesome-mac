@@ -1202,6 +1202,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Keybase](https://keybase.io/) - Secure groups, files, and chat for everyone! [![][OSS]](https://github.com/keybase) ![][FREE]
 * [Krisp](https://krisp.ai/) - An AI-powered noise cancelling app that mutes background noise during calls.
 * [Lark](https://www.larksuite.com/en_us/) - The Next-Gen Collaboration Suite. All your chats, meetings, calendars, docs, and emails in one place. ![][FREE]
+* [Laze](https://laze.so/) - Team chat workspace where people and AI agents such as Claude Code and Codex work together in the same channels. ![][FREE]
 * [LimeChat](https://limechat.net/mac/) - Open-source IRC client for Mac OS X. [![][OSS] ![][FREE]](https://github.com/psychs/limechat)
 * [Mastodon](https://mastodon.social/) - Your self-hosted, globally interconnected microblogging community [![][FREE]](https://joinmastodon.org/apps) [![][OSS]](https://github.com/mastodon/mastodon)
 * [Matrix](https://matrix.org/) - An open network for secure, decentralised communication! ![][FREE] ![][OSS]
