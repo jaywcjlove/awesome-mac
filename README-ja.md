@@ -2155,6 +2155,7 @@ Awesome Mac
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - 外付けマウスのスクロール方向だけを反転し、トラックパッドはナチュラルスクロールのまま保つオープンソースのメニューバーツール（マウスごとにオン/オフ可能）。 [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - 設定した時刻まで注意をそらすサイトやアプリをロックし、途中で解除するには待機が必要なメニューバーアプリ。 [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Selectric](https://selectric.io/) - メール、書類、チャットを横断検索できるプライベート検索ツール。
+* [Selkie](https://yorben.me/selkie/) - キーを押している間、トラックパッドの端が音量と明るさのスライダーになり、上端には4つのボタンが並ぶ。 [![][OSS]](https://github.com/Yvsleyen00941/Selkie) ![][FREE] ![][NAT]
 * [SensibleSideButtons](http://sensible-side-buttons.archagon.net) - マウスのサイドボタンでより多くのアプリの戻る/進むを操作できるツール。 [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [skhd](https://github.com/koekeishiya/skhd) - macOS用のシンプルなホットキーデーモン。 [![][OSS] ![][FREE]](https://github.com/koekeishiya/skhd)
 * [Strategr](https://khrykin.github.io/strategr/) - 1日をタイムボックスで整理する時間管理ツール。 [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)

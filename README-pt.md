@@ -1949,6 +1949,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - Adicione mais ações úteis ao menu de clique com o botão direito do Finder. [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - App na barra de menus que bloqueia sites e apps que distraem até um horário definido, com uma espera se você sair mais cedo. [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Selectric](https://selectric.io/) - Busca privada em e-mails, documentos e aplicativos de chat.
+* [Selkie](https://yorben.me/selkie/) - Segure uma tecla e as bordas do trackpad viram controles deslizantes de volume e brilho, com quatro botões no topo. [![][OSS]](https://github.com/Yvsleyen00941/Selkie) ![][FREE] ![][NAT]
 * [SensibleSideButtons](https://sensible-side-buttons.archagon.net) - Faça os botões laterais do mouse funcionarem como voltar e avançar em mais aplicativos. [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [skhd](https://github.com/koekeishiya/skhd) - Daemon simples de atalhos de teclado para macOS. [![][OSS] ![][FREE]](https://github.com/koekeishiya/skhd)
 * [Strategr](https://khrykin.github.io/strategr/) - Planejador com blocos de tempo para estruturar o seu dia. [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)

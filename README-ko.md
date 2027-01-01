@@ -1795,6 +1795,7 @@ Awesome Mac
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - 설정한 시간까지 방해되는 사이트와 앱을 잠그고, 일찍 해제하려면 대기가 필요한 메뉴 막대 앱. [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Seodisias](https://seodisias.com) - 사이트의 기술 SEO 문제를 찾아주는 분석 도구. [![][FREE]](https://seodisias.com)
 * [Selectric](https://selectric.io/) - 메일, 문서, 채팅을 로컬에서 검색하는 도구.
+* [Selkie](https://yorben.me/selkie/) - 키를 누르고 있으면 트랙패드 가장자리가 음량과 밝기 슬라이더가 되고, 위쪽에는 버튼 네 개가 생기는 앱. [![][OSS]](https://github.com/Yvsleyen00941/Selkie) ![][FREE] ![][NAT]
 * [SensibleSideButtons](http://sensible-side-buttons.archagon.net) - 더 많은 앱에서 마우스 옆 버튼으로 뒤로/앞으로 가기를 쓰게 해주는 도구. [![][OSS]](https://github.com/archagon/sensible-side-buttons)
 * [Strategr](https://khrykin.github.io/strategr/) - 하루를 타임박싱으로 정리하는 시간 관리 도구. [![][OSS] ![][FREE]](https://github.com/khrykin/StrategrDesktop)
 * [StrokeMouse](https://strokemouse.com) - 트리거 버튼을 누른 채 궤적을 그려 단축키, 앱 실행, 창 작업, Shell/AppleScript 등을 실행하는 마우스 제스처 도구. [![][OSS]](https://github.com/Licoy/StrokeMouse) ![][FREE]
