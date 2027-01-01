@@ -1643,6 +1643,7 @@ Awesome Mac
 * [Archivator](https://github.com/davidpraznik/Archivator) - 菜单栏压缩和解压工具，拖动文件到转盘上即可操作。 [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [Beamstream](https://getbeamstream.github.io) - 开源键盘启动器，支持剪贴板历史、文本片段、窗口布局和脚本扩展。 [![][OSS]](https://github.com/getbeamstream/beamstream) ![][FREE]
 * [BetterTouchTool](https://folivora.ai/) - 自定义触控板、鼠标和键盘的手势与快捷操作。
+* [BloodmarQ](https://swondev.github.io/BloodmarQ/) - 原生 Mac 书签管理工具，支持语义搜索、网页离线存档、本地 AI 助手及 Mac 间同步。 [![][OSS]](https://github.com/SwonDev/BloodmarQ) ![][FREE] ![][NAT]
 * [Brink](https://brinknotch.site) - 在屏幕边缘显示刘海，悬停即可快速访问 Notion 页面和任务。 [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [BetterZip](https://macitbetter.com/) - 压缩解压缩工具支持格式 ZIP、TAR、TGZ、TBZ、TXZ (new)、7-ZIP、RAR
 * [CalmMouse](https://calmmouse.malikzhang.com/) - 让妙控鼠标在你点击时不再滚动页面。 [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
