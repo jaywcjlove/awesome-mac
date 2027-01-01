@@ -1656,6 +1656,7 @@ Awesome Mac
 * [Outline](https://getoutline.org/) - VPNサーバーの作成を簡単にし、誰でも自由でオープンなインターネットにアクセスできるようにする。 [![][OSS]](https://github.com/Jigsaw-Code) ![][FREE]
 * [Rayfish](https://rayfish.xyz/) - アカウントや制御サーバー不要で端末同士を接続できる、irohベースのオープンソースP2PメッシュVPN。 [![][OSS]](https://github.com/rayfish/rayfish) ![][FREE] ![][NAT]
 * [RerouteMe](https://nadenco.gumroad.com/l/rerouteme) - 簡単ワンクリックのmacOSプロキシ設定アプリ。 ![][FREE]
+* [RouteGuard](https://github.com/Anthony-Pan/routeguard-macos) - 指定したドメインへの HTTPS 通信を WireGuard 経由で転送し、グループごとに接続を切断できるメニューバーアプリ。 [![][OSS]](https://github.com/Anthony-Pan/routeguard-macos) ![][FREE] ![][NAT]
 * [Sail](https://github.com/unreadcode/sail) - システムプロキシと TUN モード、サブスクリプション、ルールベースのルーティング、リアルタイムのトラフィック表示に対応した sing-box ネイティブプロキシクライアント。 [![][OSS]](https://github.com/unreadcode/sail) ![][FREE] ![][NAT]
 * [ShadowsocksX-NG](https://github.com/qiuyuzhou/ShadowsocksX-NG) - 次世代のShadowsocksX。 [![][OSS] ![][FREE]](https://github.com/qiuyuzhou/ShadowsocksX-NG)
 * [ShadowsocksX](http://shadowsocks.org/) - インターネットトラフィックを保護するために設計されたセキュアなsocks5プロキシ。 [![][OSS] ![][FREE]](https://github.com/shadowsocks/shadowsocks)
