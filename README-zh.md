@@ -2143,6 +2143,7 @@ Awesome Mac
 * [Kombucha](https://github.com/askuksov/kombucha) - 菜单栏电池充电限制工具，在设定的电量停止充电，延长电池寿命。 [![][OSS]](https://github.com/askuksov/kombucha) ![][FREE] ![][NAT]
 * [Latest](https://github.com/mangerlahn/Latest) - 一个小型实用程序应用程序，可确保您了解所使用应用程序的所有最新更新。 [![][OSS]](https://github.com/mangerlahn/Latest) ![][FREE]
 * [LD Manager](https://codonic.dev/apps/ldmanager) - 开源 launchd 管理工具，列出所有 LaunchAgent 和 LaunchDaemon，说明任务为何没有运行，并以差异对比和备份无损编辑 plist。 [![][OSS]](https://github.com/roeehrl/ldmanager) ![][FREE] ![][NAT]
+* [Lidnight](https://lidnight.app/en/?from=sad-c-awmac) - 在 Claude Code 或 Codex 工作时让 MacBook 合盖继续运行，完成后自动恢复睡眠，并在菜单栏显示会话限额。 ![][NAT]
 * [Lockpaw](https://getlockpaw.com) - 在 AI 编程智能体运行时遮住屏幕并保持 Mac 唤醒，智能体需要你时屏幕会发光提醒。 [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]
 * [Mac Monitor](https://github.com/Ahmadjondev/MacMonitor) - 轻量级菜单栏系统监视器，显示内存、CPU、网络和磁盘，专注于内存压力。 [![][OSS]](https://github.com/Ahmadjondev/MacMonitor) ![][FREE] ![][NAT]
 * [MacCare](https://github.com/kaanuunl/MacCare) - 开源温度监视器，显示 CPU、GPU、内存、SSD 和电池传感器的温度，提供菜单栏读数和缓存清理工具。 [![][OSS]](https://github.com/kaanuunl/MacCare) ![][FREE] ![][NAT]
