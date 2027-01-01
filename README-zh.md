@@ -1406,6 +1406,7 @@ Awesome Mac
 * [TBD](https://tbd.yt/) - 基于 yt-dlp 的开源 YouTube 视频和音频下载工具，也可在同一 Wi-Fi 下用手机操控。 [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
 * [Torravia](https://torravia.com/) - 基于 libtorrent 的原生开源 macOS BitTorrent 客户端，支持集成搜索、下载队列、RSS 规则、种子制作与可选浏览器控制。 [![][OSS]](https://github.com/Torravia/Torravia) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - 免费的 BitTorrent 客户端 [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
+* [Vertex](https://cicciocanestro.github.io/vertex/) - 适用于 Apple 芯片的原生开源 BitTorrent 客户端，支持失效即断（fail-closed）的 VPN 网卡绑定和 SOCKS5。 [![][OSS]](https://github.com/cicciocanestro/vertex) ![][FREE] ![][NAT]
 * [VODForge](https://getvodforge.com/?ref=awesome-mac) - 开源 YouTube 视频和音频下载工具，提供可浏览的媒体库。 [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
 * [XGetter](https://xgetter.com/) - 用于从主流网站下载音视频的媒体下载器。 ![][FREE]
 * [You-Get](https://you-get.org/) - 网络富媒体命令行下载工具。[![][OSS]](https://github.com/soimort/you-get) ![][FREE]

@@ -1433,6 +1433,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TBD](https://tbd.yt/) - Open-source YouTube video and audio downloader built on yt-dlp, which a phone on the same Wi-Fi can also drive. [![][OSS]](https://github.com/eliorpom-cmd/to-be-downloaded) ![][FREE] ![][NAT]
 * [Torravia](https://torravia.com/) - Native, open-source BitTorrent client powered by libtorrent with integrated search, download queues, RSS rules, torrent creation, and optional browser control. [![][OSS]](https://github.com/Torravia/Torravia) ![][FREE] ![][NAT]
 * [Transmission](https://www.transmissionbt.com/) - Fast, easy, free BitTorrent Client. [![][OSS]](https://github.com/transmission/transmission) ![][FREE]
+* [Vertex](https://cicciocanestro.github.io/vertex/) - Native, open-source BitTorrent client for Apple Silicon with fail-closed VPN interface binding and SOCKS5 support. [![][OSS]](https://github.com/cicciocanestro/vertex) ![][FREE] ![][NAT]
 * [VODForge](https://getvodforge.com/?ref=awesome-mac) - Open-source YouTube video and audio downloader with a browsable media library. [![][OSS]](https://github.com/SnowfallHD/vodforge) ![][FREE]
 * [XGetter](https://xgetter.com/) - Media downloader for video and audio from major websites. ![][FREE]
 * [You-Get](https://you-get.org/) - Tiny command-line utility to download media contents (videos, audios, images) from the web. [![][OSS]](https://github.com/soimort/you-get) ![][FREE]
