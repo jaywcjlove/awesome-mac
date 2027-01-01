@@ -1603,6 +1603,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ## Finance
 
+* [Faktum](https://cleverfern.com/apps/faktum) - Offline-first native invoicing, time tracking, receipt OCR, and European e-invoicing (XRechnung 3.0.2, ZUGFeRD 2.3, Factur-X) with a permanently free offline XML/PDF viewer and optional one-time purchase. [![][APP]](https://apps.apple.com/app/id6840800938?platform=mac) ![][NAT]
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - Read-only Korean and US stock workspace in the style of Windows HTS apps, with a 10-level order book, four-chart layouts, watchlists and saved workspaces; live quotes need your own Kiwoom REST API key. ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - Charting app for stocks, indices, crypto and forex in six markets, with 92 indicators, a screener, alerts and a trade journal; no account, and your data stays on your Mac. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 * [Posnic](https://www.posnic.com/) - Offline-first open-source POS and billing software for retail shops and restaurants. [![][OSS]](https://github.com/Posnic/POS)
