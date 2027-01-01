@@ -1748,6 +1748,7 @@ Awesome Mac
 * [Rewind](https://www.rewind.ai/) - 记录并检索屏幕与音频活动历史的工具。
 * [RescueTime](https://www.rescuetime.com/) - 记录时间使用情况并生成效率报告。
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - 为 Finder 右键菜单增加更多常用操作。 [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
+* [Rimless](https://github.com/kasaahx/rimless) - 通过局域网在 Mac 和 Windows 电脑之间共享键鼠和剪贴板。 [![][OSS]](https://github.com/kasaahx/rimless) ![][FREE]
 * [Rize](https://rize.io/) - 用 AI 自动追踪时间并帮助改善专注习惯。
 * [Screencap](https://screencaping.com) - 查找在 Mac 屏幕上看过的内容，也可以问问你的智能体昨天做了什么。 [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - 开源菜单栏工具，只反转外接鼠标的滚动方向，触控板保持自然滚动，并可为每个鼠标单独开关。 [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]

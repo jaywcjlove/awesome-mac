@@ -2176,6 +2176,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rustcast](https://rustcast.app) - Workflow launcher for modes, quick app access, file search, clipboard history, and more. [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
 * [RescueTime](https://www.rescuetime.com/) - Track time usage and get productivity reports.
 * [SuperCorners](https://supercorners.vercel.app/) - Turn Hot Corners into custom workflow triggers. [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
+* [Rimless](https://github.com/kasaahx/rimless) - Share a keyboard, mouse, and clipboard across Mac and Windows computers over a local network. [![][OSS]](https://github.com/kasaahx/rimless) ![][FREE]
 * [Rize](https://rize.io/) - AI time tracker that helps you focus and build better work habits.
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - Add more useful actions to the Finder right-click menu. [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - Open-source menu bar tool that reverses scroll direction for external mice only, so the trackpad keeps natural scrolling, with an on/off switch per mouse. [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]

@@ -1789,6 +1789,7 @@ Awesome Mac
 * [Rewind](https://www.rewind.ai/) - 화면과 오디오 기록을 검색 가능한 히스토리로 남기는 도구.
 * [RescueTime](https://www.rescuetime.com/) - 시간 사용 기록과 생산성 리포트를 제공하는 도구.
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - Finder 우클릭 메뉴에 더 많은 작업을 추가하는 도구. [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
+* [Rimless](https://github.com/kasaahx/rimless) - 로컬 네트워크에서 Mac과 Windows PC 간에 키보드, 마우스, 클립보드를 공유하는 도구. [![][OSS]](https://github.com/kasaahx/rimless) ![][FREE]
 * [Rize](https://rize.io/) - AI로 시간을 추적하고 집중 습관 개선을 돕는 도구.
 * [Rustcast](https://rustcast.app) - 모드 전환, 빠른 앱 실행, 파일 검색, 클립보드 기록 등을 한곳에서 다루는 워크플로 도구. [![][OSS]](https://github.com/unsecretised/rustcast) ![][FREE]
 * [Screencap](https://screencaping.com) - Mac 화면에서 본 내용을 검색하거나 어제 무슨 일을 했는지 에이전트에게 물어볼 수 있습니다. [![][OSS]](https://github.com/yahorbarkouski/screencap) ![][FREE] ![][NAT]
