@@ -270,6 +270,7 @@ Awesome Mac
 * [JustMD](https://justmd.nuta.life/) - ローカルファイルを直接編集し、編集中の行以外の構文記号を隠すオープンソースのMarkdownエディタ。 [![][OSS]](https://github.com/yuraist/just-md) ![][FREE] [![][APP]](https://apps.apple.com/app/id6779422717)
 * [LeanMark](https://abooodbah.github.io/leanmark/) - 数式とMermaid図をオフラインで表示し、ファイルの変更時に再読み込みする、オープンソースの読み取り専用Markdownビューア（macOS版はプレビュー版）。 [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - ライブプレビューおよびHTML/PDF出力に対応した、macOS向けのオープンソースMarkdownエディタ。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
+* [Margin](https://marginformac.com/) - ノート内でSQL、計算、ライブHTMLを実行できる、メニューバー常駐のオープンソースMarkdownノートブック。macOS 26以降が必要。 [![][OSS]](https://github.com/tayler-id/margin-app) ![][FREE]
 * [Marked 2](http://marked2app.com/) - すべてのライターのための洗練された強力なツールセットを備えたMarkdownプレビュー。
 * [MarkText](https://github.com/marktext/marktext) - macOS、Windows、Linuxで動作する次世代Markdownエディタ。 [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - macOS向けのMarkdownビューア兼エディタ、AI支援編集機能付き。 ![][FREE]
