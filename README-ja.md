@@ -1618,6 +1618,7 @@ Awesome Mac
 * [KextViewer](https://objective-see.com/products/kextviewr.html) - OSカーネルにロードされているすべてのモジュールを表示。 [![][OSS]](https://github.com/objective-see/KextViewr)
 * [KnockKnock](https://objective-see.com/products/knockknock.html) - Mac上に永続的にインストールされているものを確認。 [![][OSS]](https://github.com/objective-see/KnockKnock)
 * [LinkLiar](http://halo.github.io/LinkLiar) - macOS用のリンク層MACスプーフィングGUI。 [![][OSS]](https://github.com/halo/LinkLiar) ![][FREE]
+* [little-snitch-mcp-server](https://github.com/Orhan-Said/little-snitch-mcp-server) - AIアシスタントがLittle Snitchファイアウォールのルールと通信履歴を読み取り、ユーザーの承認を得てルールを変更できる非公式のオープンソースMCPサーバー。 [![][OSS]](https://github.com/Orhan-Said/little-snitch-mcp-server) ![][FREE]
 * [LockDown](https://objective-see.com/products/lockdown.html) - El Capitan用のセキュリティ構成設定を監査および修正するオープンソースツール。 [![][OSS]](https://bitbucket.org/objective-see/lockdown) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - 不正な（送信）ネットワークトラフィックをブロックすることを目的とした無料のmacOSファイアウォール。 [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Touch ID、Apple Watch、またはパスワードで任意のmacOSアプリをロックし、全モニターにぼかしオーバーレイを表示するツール。 [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]

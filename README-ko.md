@@ -1350,6 +1350,7 @@ Awesome Mac
 * [fob](https://getfob.app) - SSH 키를 Secure Enclave에 저장하고 사용할 때마다 Touch ID로 인증하는 메뉴 막대 SSH 에이전트. [![][OSS]](https://github.com/olivierzol/fob) ![][FREE]
 * [Hey Mac](https://heymacapp.com/) - 기기 내 얼굴 인식으로 잠금 화면을 해제하고 선택한 앱에 프라이버시 보호막을 제공하는 도구. [![][OSS]](https://github.com/iharshitmaurya/HeyMac) ![][FREE]
 * [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - App Store 및 TestFlight IPA 다운로드와 FairPlay 복호화를 위한 GUI 도구로, macOS와 iOS를 지원하며 자격 증명 관리 기능도 포함합니다. [![][OSS]](https://github.com/Re13orn/IPA-Decrypt) ![][FREE]
+* [little-snitch-mcp-server](https://github.com/Orhan-Said/little-snitch-mcp-server) - AI 어시스턴트가 Little Snitch 방화벽의 규칙과 트래픽 기록을 읽고, 사용자의 승인을 받아 규칙을 변경할 수 있게 하는 비공식 오픈 소스 MCP 서버. [![][OSS]](https://github.com/Orhan-Said/little-snitch-mcp-server) ![][FREE]
 * [LuLu](https://objective-see.com/products/lulu.html) - 무단 네트워크 트래픽을 차단하는 무료 방화벽. [![][OSS]](https://github.com/objective-see/LuLu) ![][FREE]
 * [MakLock](https://github.com/dutkiewiczmaciej/MakLock) - Touch ID, Apple Watch 또는 비밀번호로 원하는 macOS 앱을 잠그고 모든 모니터에 블러 오버레이를 표시하는 도구. [![][OSS]](https://github.com/dutkiewiczmaciej/MakLock) ![][FREE]
 * [MalwareBytes](https://www.malwarebytes.com/mac-download/) - 악성코드를 검사하고 제거하는 보안 도구. ![][FREE]
