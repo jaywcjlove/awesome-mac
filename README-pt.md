@@ -1232,6 +1232,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - Player de música nativo com letras sincronizadas e controles de reprodução na barra de menus e no notch. [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - App nativo do YouTube Music com equalizador, visualizador e letras sincronizadas. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - App não oficial e leve do SoundCloud para macOS. [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
+* [SoundMaxxing](https://github.com/therealjosemaria/SoundMaxxing) - Reproduza o som do seu Mac em todos os alto-falantes ao mesmo tempo, sincronizado: alto-falantes Bluetooth, monitores, os alto-falantes do Mac e iPhones e iPads pelo Safari. [![][OSS]](https://github.com/therealjosemaria/SoundMaxxing) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - Player leve do Spotify focado em controle rápido da reprodução. [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify e iTunes na sua barra de menus. [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
 * [Stremio](https://www.stremio.com/) - Central de mídia para filmes, séries, canais ao vivo e fontes de streaming. ![][FREE]
