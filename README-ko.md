@@ -805,6 +805,7 @@ Awesome Mac
 * [Capso](https://github.com/lzhgus/Capso) - 주석, OCR, 웹캠 오버레이를 지원하는 오픈 소스 스크린샷 및 화면 녹화 도구입니다. [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
 * [Gifox](https://gifox.app) - GIF 녹화 및 공유.
 * [Grip](https://bestboy.dev/grip) - 클릭한 곳을 확대하고 커서를 부드럽게 다듬으며 음성 자막을 기기에서 만드는 오픈 소스 화면 녹화 및 편집 도구입니다. [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
+* [iFly](https://ifly.carrot.lat/) - 백그라운드에서 마이크, 시스템 오디오, 화면을 녹화하고 최근 순간을 기기에 저장하는 메뉴 막대 녹화 도구입니다.
 * [Kap](https://getkap.co/) - 웹 기술로 만든 오픈 소스 화면 녹화기. [![][OSS]](https://github.com/wulkano/kap) ![][FREE]
 * [KeyCastr](https://github.com/keycastr/keycastr) - 오픈 소스 키입력 시각화 도구. [![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
 * [Licecap](http://www.cockos.com/licecap/) - GIF로 바로 내보내는 화면 녹화 도구. [![][OSS]](https://github.com/justinfrankel/licecap) ![][FREE]

@@ -953,6 +953,7 @@ Awesome Mac
 * [Capso](https://github.com/lzhgus/Capso) - 注釈、OCR、Webcamオーバーレイに対応したオープンソースのスクリーンショット・画面録画ツール。 [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
 * [Gifox](https://gifox.app) - GIF録画と共有。
 * [Grip](https://bestboy.dev/grip) - クリック位置への自動ズーム、カーソルの平滑化、オンデバイスでの音声字幕に対応したオープンソースの画面録画・編集ツール。 [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
+* [iFly](https://ifly.carrot.lat/) - マイク、システムオーディオ、画面をバックグラウンドで記録し、直近の内容をローカルに保存できるメニューバーレコーダー。
 * [Kap](https://getkap.co/) - Web技術で構築されたオープンソースのスクリーンレコーダー。 [![][OSS]](https://github.com/wulkano/kap) ![][FREE]
 * [KeyCastr](https://github.com/keycastr/keycastr) - オープンソースのキーストロークビジュアライザー。 [![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
 * [Kyapchar](https://github.com/vishaltelangre/Kyapchar) - Mac用のシンプルな画面およびマイク音声レコーダー。 [![][OSS]](https://github.com/vishaltelangre/Kyapchar) ![][FREE]

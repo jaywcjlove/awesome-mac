@@ -689,6 +689,7 @@ Awesome Mac
 * [GIF Brewery](https://gfycat.com/gifbrewery) - GIF Brewery gives everyone the power to create stunning GIFs from video files. [![][APP]](https://apps.apple.com/cn/app/gif-brewery-by-gfycat/id1081413713?platform=mac) ![][FREE]
 * [GIPHY Capture](https://giphy.com/apps/giphycapture) - 免费软件的捕捉和分享图片在桌面上。![][FREE] [![][APP]](https://apps.apple.com/cn/app/giphy-capture-the-gif-maker/id668208984?platform=mac)
 * [Grip](https://bestboy.dev/grip) - 可在点击处自动缩放、平滑光标，并在本地为语音生成字幕的开源录屏与编辑工具。 [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
+* [iFly](https://ifly.carrot.lat/) - 在后台录制麦克风、系统音频和屏幕，并将最近的内容保存在本地的菜单栏录制工具。
 * [Kap](https://getkap.co/) - 轻量 GIF 录屏小工具。[![][OSS]](https://github.com/wulkano/kap) ![][FREE]
 * [KeyCastr](https://github.com/keycastr/keycastr) - 录屏好帮手，实时显示按键操作的小工具。[![][OSS]](https://github.com/keycastr/keycastr) ![][FREE]
 * [Licecap](http://www.cockos.com/licecap/) - 可直接导出 GIF 的录屏工具。[![][OSS]](https://github.com/justinfrankel/licecap) ![][FREE]
