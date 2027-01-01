@@ -3,6 +3,16 @@
   <br>
   <br>
 
+
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Codex 또는 Claude Code에게 “내 저장소의 스타 수를 메뉴 막대에 표시해 줘”라고 말해 보세요.</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">3개의 도구를 무료로 동시에 실행하세요. 코드</a > <code>AWESOME-MAC</code> 입력 시 <b>20%</b> 할인됩니다.
+  <br/><br/>
+
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>
@@ -30,14 +40,12 @@
   <br><br>
 
 
-
   <a href="https://getapps.cafe/">
     <img alt="getapps.cafe" width="400" src="https://jaywcjlove.github.io/sponsor/getapps.cafe.png">
   </a>
   <br>
   <a href="https://getapps.cafe/">getapps.cafe, 60개 이상의 네이티브 Mac 앱을 만나보세요. 유틸리티, 업무, 창작, 생산성 향상 등 다양한 분야의 앱을 제공하며, 모든 기능은 기기 내에서 로컬로 실행되어 사용자의 데이터는 항상 안전하게 보호됩니다.</a>
   <br><br>
-
 
   <a href="https://screensage.pro/">
     <img alt="ScreenSage Pro" width="400" src="https://jaywcjlove.github.io/sponsor/screensage.png">

@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/zh?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/zh.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac"><b>Metrix.Bar</b> — 对 Codex 或 Claude Code 说「在菜单栏显示我仓库的 Star 数」。</a ><br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac">免费版可同时启用 3 款工具。结账时输入</a > <code>AWESOME-MAC</code> 享 <b>8 折</b>。
+  <br/><br/>
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>
@@ -10,7 +18,6 @@
   <a href="https://geetree.app"><b>Geetree</b> - 完全由 GPU 渲染的专业 Git 客户端。</a><br/>
   <a href="https://geetree.app">专为超大型代码仓库打造：数百万条提交记录一秒打开，搜索即时响应，并提供 JetBrains 级别的差异对比与合并功能。免费使用。</a>
   <br/><br/>
-
 
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
@@ -28,7 +35,6 @@
   <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank"><b>Enconvo</b> - 遍布整个 Mac 的 AI 智能体</a><br/>
   <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank">它能看到您的屏幕，在您的应用中工作，并真正把事情做完。</a>
   <br><br>
-
 
 
   <a href="https://getapps.cafe/">
@@ -52,6 +58,7 @@
   <br>
   <a href="https://lizhi.shop/?cid=nboxz71a">LIZHI.SHOP - Selected Software. 100% Genuine. Best Deals.</a>
   <br><br>
+
 
 </div>
 <hr>

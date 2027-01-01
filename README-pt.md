@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Peça ao Codex ou ao Claude Code: “Mostre a contagem de estrelas do meu repositório na barra de menus.”</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">Execute 3 ferramentas ao mesmo tempo gratuitamente. Economize <b>20%</b> com o código</a > <code>AWESOME-MAC</code>.
+  <br/><br/>
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>

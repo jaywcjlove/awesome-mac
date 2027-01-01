@@ -3,6 +3,14 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Codex または Claude Code に「リポジトリのスター数をメニューバーに表示して」と頼みましょう。</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">3 つのツールを同時に無料で実行できます。コード</a > <code>AWESOME-MAC</code> で <b>20%</b> オフ。
+  <br/><br/>
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>
