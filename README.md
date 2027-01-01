@@ -732,6 +732,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Core Data Editor](https://github.com/ChristianKienle/Core-Data-Editor) - Core Data Editor lets you easily view, edit and analyze applications‘ data. [![][OSS]](https://github.com/luin/medis) ![][FREE]
 * [Dataflare](https://dataflare.app) - Simple database client supporting Postgres, MySQL, DuckDB, libSQL, Cloudflare D1, and more.
 * [DB Browser for SQLite](https://sqlitebrowser.org/) - Official home of the DB Browser for SQLite. [![][OSS]](https://github.com/sqlitebrowser/sqlitebrowser) ![][FREE]
+* [DBConvert Streams](https://streams.dbconvert.com) - Database IDE with built-in migration and real-time CDC. Supports MySQL, PostgreSQL, and files (CSV, Parquet, S3).
 * [DBeaver](https://dbeaver.io/) - Universal SQL Client.
 * [DBine](https://dbine.com) - Open-source database manager for 130+ SQL and NoSQL databases and cloud services, with notebooks, schema and data compare, and an MCP server. [![][OSS]](https://github.com/addlayer-io/dbine) ![][FREE]
 * [DB Pro](https://dbpro.app) - Database client for querying and managing SQL databases.
