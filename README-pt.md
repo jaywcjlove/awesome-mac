@@ -1225,6 +1225,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SoundCloud for macOS](https://github.com/jettsba/SoundCloud-for-macOS) - App não oficial e leve do SoundCloud para macOS. [![][OSS]](https://github.com/jettsba/SoundCloud-for-macOS) ![][FREE]
 * [Spotifly](https://github.com/ralph/Spotifly) - Player leve do Spotify focado em controle rápido da reprodução. [![][OSS]](https://github.com/ralph/Spotifly) ![][FREE]
 * [SpotMenu](https://github.com/kmikiy/SpotMenu) - Spotify e iTunes na sua barra de menus. [![][OSS]](https://github.com/kmikiy/SpotMenu) ![][FREE]
+* [Streamlink to IINA](https://github.com/Fogucoco/streamlink-to-iina-gui) - Interface nativa para o streamlink que reproduz no IINA a transmissão da Twitch ou do Kick aberta na aba do navegador. [![][OSS]](https://github.com/Fogucoco/streamlink-to-iina-gui) ![][FREE]
 * [Stremio](https://www.stremio.com/) - Central de mídia para filmes, séries, canais ao vivo e fontes de streaming. ![][FREE]
 * [Stringed 2](https://apps.apple.com/us/app/stringed-2/id698710517) - Software para prática musical criado para ajudar a aprender a tocar suas músicas favoritas.
 * [Subele](https://github.com/carlostapiacl/subele) - App na barra de menus que aumenta o volume do sistema acima de 100% sem driver, usando a API de process tap do macOS 14.2 e um limitador que evita clipping. [![][OSS]](https://github.com/carlostapiacl/subele) ![][FREE]
