@@ -839,6 +839,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Blender](https://www.blender.org/) - Free and open 3D creation software. [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - Colorpicker is a complete open-source colors manipulation tool with picking! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - darktable is an open source photography workflow application and raw developer. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
+* [Dezzi](https://phil8-li.github.io/dezzi-landing-page/) - Open-source visual editor for running React, Next.js, Vite, Angular and HTML apps that sends on-page edits to your local coding agent. [![][OSS]](https://github.com/phil8-li/dezzi) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - Offline batch background remover for images.
 * [Draw.io](https://github.com/jgraph/drawio-desktop) Drawio is a diagramming and whiteboarding desktop app [![][OSS]](https://github.com/jgraph/drawio-desktop)
 * [Figma](https://www.figma.com/) - The collaborative interface design tool, for vector graphics and UI prototyping. ![][FREE]
