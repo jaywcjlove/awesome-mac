@@ -1335,6 +1335,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Type2Phone](https://www.houdah.com/type2Phone/) - Use seu Mac como teclado para iPhone, iPad e Apple TV.
 * [TypePilot](https://github.com/Adonis0123/typepilot) - Alternador leve de método de entrada por aplicativo em Rust para macOS e Windows, com regras separadas para barra de endereço e páginas do Chrome sem extensão. [![][OSS]](https://github.com/Adonis0123/typepilot) ![][FREE] ![][NAT]
 * [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) - Método de entrada chinês com suporte a Pinyin e Zhuyin, com dicionários criados especificamente para isso. [![][OSS]](https://github.com/vChewing/vChewing-macOS) ![][FREE]
+* [WE KeySwitcher](https://github.com/JaffarSk24/WE-KeySwitcher) - Ferramenta da barra de menus que redigita o texto digitado no layout de teclado errado e troca o layout, para russo, inglês e eslovaco. [![Open-Source Software][OSS Icon]](https://github.com/JaffarSk24/WE-KeySwitcher) ![Freeware][Freeware Icon]
 * [betterglobekey](https://github.com/Serpentiel/betterglobekey) - Faça a tecla Globe do macOS voltar a ser incrível! [![][OSS]](https://github.com/Serpentiel/betterglobekey) ![][FREE]
 * [InputSourcePro](https://inputsource.pro/) - Ferramenta para trocar automaticamente a fonte de entrada por app ou site. [![][OSS]](https://github.com/runjuu/InputSourcePro) ![][FREE]
 
