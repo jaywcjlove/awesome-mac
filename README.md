@@ -590,6 +590,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Testpiler](https://furnacecreek.org/testpiler/) - Tool for converting XCTest test suites to Swift Testing.
 * [TeXstudio](https://www.texstudio.org) - Integrated writing environment for creating LaTeX documents. [![][OSS]](https://sourceforge.net/projects/texstudio/) ![][FREE]
 * [Tokenfield](https://github.com/Lysandrazyq/tokenfield) - Open-source native menu bar monitor for Claude Code, Codex, Gemini CLI, Cursor, and Antigravity with live progress, 5h/7d quota tracking, and local GitHub SVG usage cards. [![][OSS]](https://github.com/Lysandrazyq/tokenfield) ![][FREE] ![][NAT]
+* [Toprail](https://cuo-kokomi.github.io/toprail/en.html) - Open-source desktop overlay showing Codex and Claude Code activity, remaining quotas, and completed tasks awaiting review. [![][OSS]](https://github.com/CuO-kokomi/toprail) ![][FREE]
 * [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) - Use the Touch Bar on any Mac. ![][OSS] ![][FREE]
 * [TunnelFlow](https://github.com/XRSec/TunnelFlow) - Modern SSH tunnel and port forwarding manager supporting local, remote, and dynamic SOCKS5 forwards. [![][OSS]](https://github.com/XRSec/TunnelFlow) ![][FREE]
 * [Visual Paradigm](https://www.visual-paradigm.com/) - All-in-one UML, SysML, BPMN modeling platform.
