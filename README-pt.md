@@ -1915,6 +1915,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Keytty](https://keytty.com) - App para manter as mãos no teclado. Mova, clique, role, arraste e muito mais com poucos toques.
 * [Launchy](https://apple.co/3PLI2AH) - Um lançador e alternador de apps que usa um menu radial.
 * [Lazy](https://www.lazy-app.com/) - Comandos pelo teclado para gerenciar o seu ambiente diretamente do seu Mac.
+* [Lemongraph](https://www.lemongraph.dev) - Gerenciador pessoal de tarefas e ponto de encontro para prioridades diárias e agentes. Transforma e-mails e notas de reuniões em itens de ação com contexto. ![][FREE]
 * [Linear Mouse](https://linearmouse.app/) - Controle total do mouse. Altere a velocidade, a direção da rolagem, o tipo de ponteiro e muito mais. [![][OSS]](https://github.com/linearmouse/linearmouse)
 * [Link Director](https://itsmrakhil.github.io/link-director/) - Seletor de navegador de código aberto que abre cada link no navegador, perfil do Chrome ou app que você escolhe com uma tecla, com regras por site ou pelo app de origem do link. [![][OSS]](https://github.com/ItsMrAkhil/link-director) ![][FREE] ![][NAT]
 * [TaBear](https://www.tabear.app/) - Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
