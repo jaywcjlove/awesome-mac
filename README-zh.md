@@ -1535,6 +1535,7 @@ Awesome Mac
 * [Honeyguide](https://github.com/anton15656/Honeyguide) - 帮助你学会任何应用的开源助手：提出问题，它会直接在屏幕上指出答案或一步步引导你，使用你已有的 Claude 或 ChatGPT 订阅，或本地模型。 [![][OSS]](https://github.com/anton15656/Honeyguide) ![][FREE] ![][NAT]
 * [Leafy](https://leafyapp.uk/) - 用 ⌥A 查询屏幕上的任意单词，支持 PDF 和图片，并保存到可搜索的本地词库。 ![][FREE]
 * [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - 零依赖 SwiftUI macOS 钢琴学习应用，提供矢量五线谱排版、瀑布流视图、MIDI 键盘与麦克风音高识别，以及免费 Mutopia 曲库。 [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
+* [School of Voice](https://eugene-tea.github.io/school-of-voice/) - 本地 AI 发音教练，夜间为日常说话打分，早晨显示需要练习的内容。 [![][OSS]](https://github.com/eugene-tea/school-of-voice) ![][FREE]
 * [Wokabulary](https://wokabulary.com/) - 收集、练习和整理个人外语词汇。 [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
 ## 金融
