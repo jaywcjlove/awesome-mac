@@ -1920,6 +1920,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TaBear](https://www.tabear.app/) - Seletor de navegador de código aberto que pergunta qual navegador ou perfil deve abrir cada link, com regras por site ou pelo app de origem do link. [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Macaify](https://macaify.com) - Uso rápido do ChatGPT, leve, limpo e com foco no teclado. ![][FREE]
 * [Mac Mouse Fix](https://macmousefix.com) - Uma forma simples de melhorar o seu mouse. [![][OSS]](https://github.com/noah-nuebling/mac-mouse-fix) ![][FREE]
+* [Mashi](https://notxnarayan.github.io/mashi/) - Desenhe e escreva por cima de qualquer app com mouse, trackpad ou mesa digitalizadora. [![][OSS]](https://github.com/notxnarayan/mashi) ![][FREE] ![][NAT]
 * [Memo Widget](https://sindresorhus.com/memo-widget) - Notas adesivas na sua área de trabalho. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465682248?platform=mac)
 * [Metrune](https://treafree.github.io/Metrune/en/) - Espaço de foco local-first que reúne tarefas, codificação com IA, atividade do GitHub, eventos de dispositivos, badges e relatórios no notch do MacBook. ![][FREE]
 * [MindMac](https://mindmac.app/) - Cliente de chat com IA para vários provedores em um só lugar.
