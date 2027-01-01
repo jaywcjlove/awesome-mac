@@ -3,6 +3,22 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Codex または Claude Code に「リポジトリのスター数をメニューバーに表示して」と頼みましょう。</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">3 つのツールを同時に無料で実行できます。コード</a > <code>AWESOME-MAC</code> で <b>20%</b> オフ。
+  <br/><br/>
+
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - GPUで描画するプロフェッショナル向けGitクライアント。</a><br/>
+  <a href="https://geetree.app">巨大なリポジトリにも対応。数百万件のコミットを一瞬で開き、瞬時に検索。JetBrains級の差分表示とマージ機能を搭載。無料。</a>
+  <br/><br/>
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -19,7 +35,6 @@
   <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank"><b>Enconvo</b> - Macのあらゆる場所で使えるAIエージェント</a><br/>
   <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank">画面を認識し、アプリ上で作業し、タスクを最後まで実行します。</a>
   <br><br>
-
 
 
   <a href="https://getapps.cafe/">
@@ -49,6 +64,8 @@
 
 <p style="display: inline_block">
   <sup><a href="https://wangchujiang.com/#/app" target="_blank">私のアプリ</a>を使うことも、<a href="https://wangchujiang.com/#/sponsor" target="_blank">支援</a>する方法のひとつです:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -172,7 +189,7 @@
 ## Vim プラグイン
 
 * [WebVim](https://github.com/krampstudio/webvim) - JavaScriptとWeb開発をターゲットにしたVimベースのディストリビューション
-* [Neovim](https://neovim.io/) - 拡張性とアジリティに重点を置いたVimフォーク。 [![Open-Source Software][OSS Icon]](https://github.com/neovim/neovim) ![Freeware][Freeware Icon]
+* [Neovim](https://neovim.io/) - 拡張性とアジリティに重点を置いたVimフォーク。 [![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [ivim](https://github.com/kepbod/ivim) - 簡単かつ高度にカスタマイズ可能なvim設定。
 * [7th-vim](https://github.com/dofy/7th-vim) - 軽量かつカスタマイズ可能なVim設定オプション。
 
@@ -180,9 +197,9 @@
 
 * [TabNine](https://tabnine.com) - すべての主要IDE/テキストエディタに対応した、さまざまなプログラミング言語とシンタックス拡張（JSXなど）をサポートするディープラーニングベースのコード自動補完
 
-[OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg
-[Freeware Icon]: https://jaywcjlove.github.io/sb/ico/min-free.svg
-[app-store Icon]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg
+[OSS]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "オープンソースソフトウェア"
+[FREE]: https://jaywcjlove.github.io/sb/ico/min-free.svg "フリーソフトウェア"
+[APP]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store アプリ"
 
 <!--idoc:config:
 title: エディタプラグインのおすすめ -

@@ -3,6 +3,22 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/zh?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/zh.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac"><b>Metrix.Bar</b> — 对 Codex 或 Claude Code 说「在菜单栏显示我仓库的 Star 数」。</a ><br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac">免费版可同时启用 3 款工具。结账时输入</a > <code>AWESOME-MAC</code> 享 <b>8 折</b>。
+  <br/><br/>
+
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - 完全由 GPU 渲染的专业 Git 客户端。</a><br/>
+  <a href="https://geetree.app">专为超大型代码仓库打造：数百万条提交记录一秒打开，搜索即时响应，并提供 JetBrains 级别的差异对比与合并功能。免费使用。</a>
+  <br/><br/>
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -19,7 +35,6 @@
   <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank"><b>Enconvo</b> - 遍布整个 Mac 的 AI 智能体</a><br/>
   <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank">它能看到您的屏幕，在您的应用中工作，并真正把事情做完。</a>
   <br><br>
-
 
 
   <a href="https://getapps.cafe/">
@@ -50,6 +65,8 @@
 
 <p style="display: inline_block">
   <sup>使用 <a href="https://wangchujiang.com/#/app" target="_blank">我的应用</a> 也是支持我的一种方式：<a href="https://wangchujiang.com/#/sponsor" target="_blank">支持我</a></sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -125,7 +142,7 @@
   * [regex-railroad-diagram](https://atom.io/packages/regex-railroad-diagram) - 可以图形化显示正则表达式。
   * [tree-view-search-bar](https://atom.io/packages/tree-view-search-bar/) - 文件列表快速查找工具。
 * 前端
-  * [Nuclide](http://nuclide.io) - 用于编写 React Native，代码提示各种很厉害的样子。[![Open-Source Software][OSS Icon]](https://github.com/facebook/nuclide)
+  * [Nuclide](http://nuclide.io) - 用于编写 React Native，代码提示各种很厉害的样子。[![][OSS]](https://github.com/facebook/nuclide)
   * [TypeScript](https://github.com/TypeStrong/atom-typescript) - 支持 TypeScript 编译。
   * [Emmet](https://atom.io/packages/emmet) - 快速编写 HTML。
   * [tag](https://atom.io/packages/tag) - Sublime 风格的 HTML 标签自动闭合。
@@ -215,20 +232,20 @@
 
 ## Vim Plugin
 
-* [Vundle.vim](https://github.com/VundleVim/Vundle.vim) - Vim 插件管理工具。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/VundleVim/Vundle.vim)
-* [vim-plug](https://github.com/junegunn/vim-plug) - 一个简约的 Vim 插件管理器。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/junegunn/vim-plug)
+* [Vundle.vim](https://github.com/VundleVim/Vundle.vim) - Vim 插件管理工具。[![][OSS] ![][FREE]](https://github.com/VundleVim/Vundle.vim)
+* [vim-plug](https://github.com/junegunn/vim-plug) - 一个简约的 Vim 插件管理器。[![][OSS] ![][FREE]](https://github.com/junegunn/vim-plug)
 * [WebVim](https://github.com/krampstudio/webvim) - 倾向于开发 JavaScript 和 Web 的 Vim。
-* [vim-web](https://github.com/jaywcjlove/vim-web) - 一个前端开发工程师的 Vim。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/jaywcjlove/vim-web)
-* [Neovim](https://neovim.io/) -  提高 Vim 可扩张灵活性。[![Open-Source Software][OSS Icon]](https://github.com/neovim/neovim) ![Freeware][Freeware Icon]
+* [vim-web](https://github.com/jaywcjlove/vim-web) - 一个前端开发工程师的 Vim。[![][OSS] ![][FREE]](https://github.com/jaywcjlove/vim-web)
+* [Neovim](https://neovim.io/) -  提高 Vim 可扩张灵活性。[![][OSS]](https://github.com/neovim/neovim) ![][FREE]
 * [Spacevim](https://github.com/ctjhoa/spacevim) -  模仿 Spacemacs 的使用方式。
 * [Spf13](http://vim.spf13.com/) - 一套全方位的配置项目。
-* [vimplus](https://github.com/chxuan/vimplus) - 一套完全自动化打造 Vim 开发环境的项目。[![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]](https://github.com/chxuan/vimplus)
+* [vimplus](https://github.com/chxuan/vimplus) - 一套完全自动化打造 Vim 开发环境的项目。[![][OSS] ![][FREE]](https://github.com/chxuan/vimplus)
 * [ivim](https://github.com/kepbod/ivim) - 一套简单易用，高可定制化 Vim 配置方案。
 * [7th-vim](https://github.com/dofy/7th-vim) - 轻量级，可定制化的 Vim 配置方案。
 
-[OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg
-[Freeware Icon]: https://jaywcjlove.github.io/sb/ico/min-free.svg
-[app-store Icon]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg
+[OSS]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "开源软件"
+[FREE]: https://jaywcjlove.github.io/sb/ico/min-free.svg "免费软件"
+[APP]: https://jaywcjlove.github.io/sb/ico/min-app-store.svg "苹果应用商店软件"
 
 
 <!--idoc:config:
