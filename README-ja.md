@@ -1391,6 +1391,7 @@ Awesome Mac
 * [Local Transcriber](https://transcriber.teconomix.net) - 通話や会議を録音して Whisper でデバイス上で文字起こしし、話者認識、通話検出、任意のアプリへの音声入力に対応したメニューバーアプリ。 [![][OSS]](https://github.com/teconomix/local-transcriber) ![][FREE]
 * [Logic Pro X](https://www.apple.com/logic-pro/) - 音楽制作とオーディオ制作向けのプロ向けデジタルオーディオワークステーション。 [![][APP]](https://apps.apple.com/cn/app/logic-pro-x/id634148309?l=zh&platform=mac)
 * [Memozia](https://github.com/oceanix-pr/Memozia) - ローカル文字起こし、話者ラベル、要約、編集可能なタスクに対応するオープンソースの会議録音ツール。 [![][OSS]](https://github.com/oceanix-pr/Memozia) ![][FREE]
+* [MicaBroadcast](https://micalius.com/micabroadcast/) - 自動ゲイン制御、5バンドのダイナミクス処理、ピークリミッターを備え、単体でもAU/VST3プラグインとしても使えるラジオ放送・配信用のリアルタイム音声プロセッサー。
 * [mm2t](https://mm2t.yuzen.dev/en/) - データをローカルに保存し、デバイス上で話者を識別して、選択したサービスで文字起こしと要約を作成する会議録音ツール。 [![][OSS]](https://github.com/yuzen9622/mm2t) ![][FREE]
 * [NexQ](https://getnexq.com/) - 通話の双方の音声をリアルタイムで文字起こしするオープンソースの会議アシスタント。ボットは参加せず、ローカルモデルまたは自分の AI プロバイダーを使えます。 [![][OSS]](https://github.com/naxhq/NexQ) ![][FREE]
 * [PitchTap](https://github.com/gkudva96/pitchtap) - テンポを変えずに、任意のアプリの音声のキーをリアルタイムで変更できるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
