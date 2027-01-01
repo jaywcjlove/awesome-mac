@@ -371,6 +371,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Kindle App](https://www.amazon.com/l/16571048011) - Aplicativo oficial de leitura da Amazon para Kindle.
 * [Klib](https://klib.me/) - Nova forma de gerenciar destaques do Kindle e do iBooks. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?platform=mac)
 * [Koodo Reader](https://www.koodoreader.com/en) - Leitor de e-books completo com suporte a mais de 15 formatos. ![][FREE] [![][OSS]](https://github.com/koodo-reader/koodo-reader)
+* [Luthier](https://joyslog.top/luthier/en/) - Leitor de livros para aprender idiomas, com consulta de palavras offline e acompanhamento do vocabulário entre livros. [![][OSS]](https://github.com/Xiao-La/Luthier) ![][FREE] ![][NAT]
 * [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) - Leitor RSVP de código aberto para EPUB, PDF e artigos da web, com visualização de texto completo. [![][OSS]](https://github.com/Zer0codestuff/Rapid-Reader) ![][FREE]
 * [Readest](https://github.com/readest/readest) - Leitor de e-books de código aberto com interface limpa e recursos de leitura poderosos. [![][OSS]](https://github.com/readest/readest) ![][FREE]
 * [ReadAny](https://codedogqby.github.io/ReadAny/) - Leitor de e-books com IA, busca semântica, chat e gerenciamento de anotações. [![][OSS]](https://github.com/codedogQBY/ReadAny) ![][FREE]
