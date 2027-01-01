@@ -1886,6 +1886,7 @@ Awesome Mac
 * [Top Frame](https://top-frame.github.io/top-frame/) - メニューバーアイコンの非表示とシステム・ネットワーク・バッテリーの監視ができるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/top-frame/top-frame) ![][FREE]
 * [Topnotchers](https://github.com/joey-david/topnotchers) - MacBook のノッチに Claude Code と Codex のセッションをアニメーションするマスコットとして表示し、質問や権限リクエストにノッチから直接答えられる。 [![][OSS]](https://github.com/joey-david/topnotchers) ![][FREE] ![][NAT]
 * [TomatoBar](https://github.com/ivoronin/TomatoBar) - macOSメニューバー用の世界一洗練されたポモドーロタイマー。 [![][OSS]](https://github.com/ivoronin/TomatoBar) ![][FREE]
+* [Tumblesky](https://tumblesky.app/) - デスクトップに9種類の天気を加えるアプリ。ウインドウに積もり、マウスの動きに反応する。 ![][NAT]
 * [twistel](https://github.com/jonasnlt/twistel) - メニューバーのファイル変換ツール。ファイルをドラッグ中にキーを押したままリングメニューにドロップするだけで、画像・音声・動画・文書の変換、圧縮、OCR、PDFの墨消しや署名ができ、完全にオフラインで動作します。 [![][OSS]](https://github.com/jonasnlt/twistel) ![][FREE] ![][NAT]
 * [TypeCue](https://typecue.app) - 用意したスクリプトをホットキー1回につき1行ずつ、実際のキーストロークとして自然なペースで任意のアプリに入力。デモ録画やライブプレゼンに。 [![][OSS]](https://github.com/alexpolonsky/TypeCue) ![][FREE]
 * [UTC Time](https://sindresorhus.com/utc-time) - メニューバーまたはウィジェットにUTC時刻を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1538245904?platform=mac)
