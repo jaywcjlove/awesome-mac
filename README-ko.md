@@ -898,6 +898,7 @@ Awesome Mac
 * [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - Claude Code, Codex, OpenCode 등 코딩 에이전트를 무료, 로컬 또는 자체 모델로 실행하는 오픈 소스 AI 워크스페이스. [![][OSS]](https://github.com/JayDev-27/claude-desktop-ditto) ![][FREE]
 * [Doan](https://doan.design) - Claude Code, Codex 같은 코딩 에이전트가 저장소 안에 디자인 시안을 HTML 캔버스로 그리고, 프레임과 요소를 가리키며 에이전트와 대화할 수 있는 오픈 소스 앱 및 CLI. [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
 * [EdgeDock](https://github.com/z5396120-maker/edgedock) - 화면 가장자리에 레일을 두고 Claude Code, Codex, Antigravity 각 세션의 진행 상황을 보여 주며, 권한 요청 승인과 업체별 사용량 확인을 지원하는 Mac 앱. [![][FREE]](https://github.com/z5396120-maker/edgedock)
+* [Embershard](https://github.com/lucky-straight/embershard) - Apple Silicon에서 Llama, Mistral, Qwen 2.5 GGUF 모델을 로컬로 실행하는 채팅 앱. 자체 Metal 추론 엔진을 사용합니다. [![][OSS]](https://github.com/lucky-straight/embershard) ![][FREE] ![][NAT]
 * [Enconvo](https://www.enconvo.com/ko) - 화면을 이해하고 다양한 앱에서 작업을 수행하는 AI 에이전트.
 * [Even](https://even.dev) - Claude Code, Codex, opencode, Grok를 실제 터미널 창에서 실행하고 에이전트마다 별도의 Git worktree를 사용하며, 에이전트가 MCP로 조작하는 내장 브라우저를 갖춘 데스크톱 작업 공간. ![][FREE]
 * [Fazm](https://fazm.ai) - 앱, 파일, 워크플로를 음성으로 제어할 수 있는 오픈 소스 AI 에이전트. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
