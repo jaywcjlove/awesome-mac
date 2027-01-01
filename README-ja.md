@@ -2152,6 +2152,7 @@ Awesome Mac
 * [SuperCorners](https://supercorners.vercel.app/) - ホットコーナーをカスタム操作の起点に変えるツール。 [![][OSS]](https://github.com/daniyalmaster693/SuperCorners) ![][FREE]
 * [Rize](https://rize.io/) - AIで時間を追跡し、集中習慣づくりを支援するツール。
 * [RightMenu Master](https://wangchujiang.com/rightmenu-master/) - Finderの右クリックメニューを拡張するツール。 [![][APP]](https://apps.apple.com/app/rightmenu-master/6737160756?platform=mac)
+* [Rulr](https://www.rulr.app/) - トリガー・条件・アクションを組み合わせた視覚的なルールで、アプリ、ウィンドウ、ファイル、システム設定を自動化。
 * [Scrollr](https://github.com/atuuuuuuu/Scrollr) - 外付けマウスのスクロール方向だけを反転し、トラックパッドはナチュラルスクロールのまま保つオープンソースのメニューバーツール（マウスごとにオン/オフ可能）。 [![][OSS]](https://github.com/atuuuuuuu/Scrollr) ![][FREE] ![][NAT]
 * [Seawall](https://seawall.work/?utm_source=awesome-mac&utm_medium=listing) - 設定した時刻まで注意をそらすサイトやアプリをロックし、途中で解除するには待機が必要なメニューバーアプリ。 [![][OSS]](https://github.com/NikOneZ1/seawall) ![][NAT]
 * [Selectric](https://selectric.io/) - メール、書類、チャットを横断検索できるプライベート検索ツール。
