@@ -728,6 +728,7 @@ Awesome Mac
 * [Blender](https://www.blender.org/) - 무료 오픈 소스 3D 제작 소프트웨어. [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - 오픈 소스 색상 조작 및 선택 도구. [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - 오픈 소스 사진 워크플로우 및 RAW 현상 프로그램. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
+* [Dezzi](https://phil8-li.github.io/dezzi-landing-page/) - 실행 중인 React, Next.js, Vite, Angular, HTML 앱을 직접 수정하고 변경 사항을 로컬 코딩 에이전트에 전달해 소스 코드에 반영하는 오픈 소스 비주얼 에디터. [![][OSS]](https://github.com/phil8-li/dezzi) ![][FREE]
 * [Figma](https://www.figma.com/) - 벡터 그래픽과 UI 프로토타이핑을 위한 협업 디자인 도구. ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 무료 오픈 소스 글꼴 편집기. [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - GNU 이미지 조작 프로그램. [![][OSS]](https://www.gimp.org/source/#gimp-source-code)

@@ -569,6 +569,7 @@ Awesome Mac
 * [Blender](https://www.blender.org/) - 全功能可扩展的跨平台 3D 内容套件。[![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - 一个完整的开源颜色处理工具！ [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - 开源摄影工作流程应用程序和 RAW 开发工具。[![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
+* [Dezzi](https://phil8-li.github.io/dezzi-landing-page/) - 开源可视化编辑器，直接修改正在运行的 React、Next.js、Vite、Angular 和 HTML 应用，并把改动交给本地编程智能体写回源码。 [![][OSS]](https://github.com/phil8-li/dezzi) ![][FREE]
 * [Figma](https://www.figma.com/) - 一款基于 Web 的实时协作的云设计软件。 ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 字体编辑工具。 [![][OSS]](https://github.com/fontforge) ![][FREE]
 * [GIMP](https://www.gimp.org) - 图像编辑软件，号称 Linux 下的 PhotoShop，同时有 Mac 版本。[![][OSS]](https://www.gimp.org/source/#gimp-source-code)

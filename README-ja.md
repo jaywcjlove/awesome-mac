@@ -837,6 +837,7 @@ Awesome Mac
 * [Blender](https://www.blender.org/) - 無料でオープンな3D制作ソフトウェア。 [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - ピッキング機能付きの完全なオープンソースカラー操作ツール! [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
 * [darktable](https://www.darktable.org) - オープンソースの写真ワークフローアプリケーションおよびRAW現像ソフト。 [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
+* [Dezzi](https://phil8-li.github.io/dezzi-landing-page/) - 実行中の React、Next.js、Vite、Angular、HTML アプリを直接編集し、変更内容をローカルのコーディングエージェントに渡してソースコードに反映するオープンソースのビジュアルエディター。 [![][OSS]](https://github.com/phil8-li/dezzi) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - 画像の背景をオフラインで一括削除できるツール。
 * [Draw.io](https://github.com/jgraph/drawio-desktop) ダイアグラムとホワイトボード用のデスクトップアプリ [![][OSS]](https://github.com/jgraph/drawio-desktop)
 * [Figma](https://www.figma.com/) - ベクターグラフィックスとUIプロトタイピングのための協調的インターフェースデザインツール。 ![][FREE]
