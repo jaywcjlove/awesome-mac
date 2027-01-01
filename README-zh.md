@@ -636,6 +636,7 @@ Awesome Mac
 * [Glint](https://github.com/brentc22/glint) - 开源截图工具，在分享前于本地识别并像素化邮箱、IBAN、银行卡号和 API 密钥。 [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
 * [iShot](https://www.better365.cn/) - 完全免费、功能全面的截图工具，支持贴图、滚动截图、延时截图等。 [![][APP]](https://apps.apple.com/cn/app/ishot-%E6%88%AA%E5%9B%BE-%E9%95%BF%E6%88%AA%E5%9B%BE-%E6%A0%87%E6%B3%A8%E5%B7%A5%E5%85%B7/id1485844094?platform=mac) ![][FREE]
 * [Lumela](https://github.com/mert-turkoglu/lumela) - 跨平台截图工具，通过本地 OCR 识别并模糊邮箱、银行卡号、IP 地址和 API 密钥，并美化截图。 [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
+* [MacScreenCapture](https://macscreencapture.com/) - 原生菜单栏截图与录屏应用，支持标注和最高 60 FPS 录屏，可一次性买断升级 Pro 版。 ![][NAT]
 * [macshot](https://github.com/sw33tlie/macshot) - 支持录屏、滚动截图和 OCR 的截图标注工具。 [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
 * [MSnip（麦截）](https://msnip.online/) - 约 3 MB 的原生 Swift 菜单栏工具，集成截图标注、桌面贴图、双向滚动长截图、MP4/GIF 录屏裁剪、离线 OCR 与原位及划词翻译。 ![][FREE] ![][NAT]
 * [OhMyShot](https://www.ohmyshot.org/) - 原生菜单栏截图与录屏工具，支持滚动截屏、标注、贴图、Studio 自动缩放剪辑和端侧 OCR。 [![][OSS]](https://github.com/MMFoundation/OhMyShot) ![][FREE] ![][NAT]
