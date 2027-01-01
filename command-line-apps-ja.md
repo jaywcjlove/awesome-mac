@@ -170,6 +170,7 @@ Awesome Command Line Apps
 ## その他
 
 * [ack](https://beyondgrep.com) - プログラマー向けに最適化されたgrep風ツール。 ![][FREE]
+* [aidu](https://github.com/Suman085/aidu) - Claude、ChatGPT、Cursor、Ollama などの AI アプリが使うディスク容量を項目ごとに表示する、読み取り専用のオープンソースツール。 [![][OSS]](https://github.com/Suman085/aidu) ![][FREE]
 * [Airlift](https://github.com/TheAcharya/Airlift) - 添付ファイル付きデータをAirtableにアップロード＆マージ。 [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
 * [archey-osx](http://obihann.github.io/archey-osx/) - OS X向けのarcheyスクリプト。 [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - ターミナルセッションを簡単に録画し、ターミナルやWebブラウザで再生。 [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]

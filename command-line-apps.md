@@ -169,6 +169,7 @@ A curated list of useful command line apps
 ## Other
 
 * [ack](https://beyondgrep.com) - A tool like grep, optimized for programmers. ![][FREE]
+* [aidu](https://github.com/Suman085/aidu) - Open-source, read-only tool that shows how much disk space Claude, ChatGPT, Cursor, Ollama and other AI apps take, part by part. [![][OSS]](https://github.com/Suman085/aidu) ![][FREE]
 * [Airlift](https://github.com/TheAcharya/Airlift) - Upload & Merge Data with Attachments to Airtable. [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
 * [archey-osx](http://obihann.github.io/archey-osx/) - An archey script for OS X. [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - Easily record terminal sessions and replay them in a terminal as well as in a web browser. [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
