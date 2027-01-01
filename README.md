@@ -938,6 +938,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Snip](https://snip.qq.com/) - Application for sharing captured images on QQ Mail. ![][FREE]
 * [Snipaste](https://www.snipaste.com) -  Simple but powerful snipping tool. ![][FREE]
 * [SnipTick](https://sniptick.soaring-labs.com/) - Open-source screenshot tool with annotation, pinned captures, scrolling capture, and on-device OCR. [![][OSS]](https://github.com/SoaringLabs/SnipTick) ![][FREE] ![][NAT]
+* [Tallpane](https://tallpane.ship1k.com/) - Native Safari extension for full-page scrolling webpage screenshots and macOS-style window mockups on Mac, iPhone, and iPad, with local PNG, JPEG, and PDF export. [![][APP]](https://apps.apple.com/app/id6819758749?platform=mac) ![][FREE] ![][NAT]
 * [Teampaper Snap](https://teampaper.me/) - Let your screenshots speak up. ![][FREE] [![][APP]](https://apps.apple.com/app/monosnap/id1199502670?platform=mac)
 * [Tuji](https://tuji.app/) - Take a screenshot, annotate it, and beautify it. [![][APP]](https://apps.apple.com/us/app/tuji/id6479216439?platform=mac) ![][FREE]
 * [Velinshot](https://github.com/Jacknelson6/Velinshot) - Free native screenshot editor with annotations, custom frames and local OCR (unnotarized preview). [![][OSS]](https://github.com/Jacknelson6/Velinshot) ![][FREE] ![][NAT]
