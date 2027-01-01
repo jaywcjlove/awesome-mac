@@ -823,6 +823,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Warp](https://www.warp.dev) - Warp is a blazingly fast, rust-based terminal reimagined from the ground up to work like a modern app. [![][OSS]](https://www.github.com/warpdotdev/warp)
 * [Wave](https://github.com/wavetermdev/waveterm) - Open-source terminal with built-in file previews, web browsing, and AI tools. [![][OSS]](https://github.com/wavetermdev/waveterm) ![][FREE]
 * [WezTerm](https://wezfurlong.org/wezterm/) - A GPU-accelerated cross-platform terminal emulator and multiplexer implemented in Rust. [![][OSS] ![][FREE]](https://github.com/wez/wezterm)
+* [Witty](https://witty-terminal.github.io/) - Native GPU-accelerated cross-platform terminal emulator written in V with headless, agent, and local MCP modes. [![][OSS]](https://github.com/witty-terminal/witty) ![][FREE] ![][NAT]
 * [Xylem](https://xylem.t1nkl.dev) - Native terminal for Claude Code with tabs that resume their sessions, context and cost tracking, and a panel for project skills, MCP and git. [![][OSS]](https://github.com/t1nkl/xylem) ![][FREE]
 * [zest](https://github.com/rostik32/zest) - Autocomplete popup for zsh with descriptions for 1,500 commands, in Terminal.app, iTerm2, Ghostty, VS Code and Cursor. [![][OSS]](https://github.com/rostik32/zest) ![][FREE]
 

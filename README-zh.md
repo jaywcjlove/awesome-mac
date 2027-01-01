@@ -553,6 +553,7 @@ Awesome Mac
 * [Warp](https://www.warp.dev) - Warp is a blazingly fast, rust-based terminal reimagined from the ground up to work like a modern app. [![][OSS]](https://www.github.com/warpdotdev/warp)
 * [Wave](https://github.com/wavetermdev/waveterm) - 集成文件预览、网页浏览和 AI 工具的开源终端。 [![][OSS]](https://github.com/wavetermdev/waveterm) ![][FREE]
 * [WezTerm](https://wezfurlong.org/wezterm/) - A GPU-accelerated cross-platform terminal emulator and multiplexer implemented in Rust. [![][OSS] ![][FREE]](https://github.com/wez/wezterm)
+* [Witty](https://witty-terminal.github.io/) - 使用 V 编写的原生 GPU 加速跨平台终端模拟器，支持无头模式、agent 模式和本地 MCP 服务。 [![][OSS]](https://github.com/witty-terminal/witty) ![][FREE] ![][NAT]
 * [Xylem](https://xylem.t1nkl.dev) - 为 Claude Code 打造的原生终端，标签页可恢复各自的会话，跟踪上下文和费用，并提供项目 skills、MCP 与 git 面板。 [![][OSS]](https://github.com/t1nkl/xylem) ![][FREE]
 * [zest](https://github.com/rostik32/zest) - 在 Terminal.app、iTerm2、Ghostty、VS Code 和 Cursor 中为 Zsh 提供带说明的自动补全弹窗，支持约 1500 条命令。 [![][OSS]](https://github.com/rostik32/zest) ![][FREE]
 
