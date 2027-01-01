@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:09:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:13:49 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ThermalBar</title>
+      <link>https://github.com/evilork/thermalbar</link>
+      <guid isPermaLink="false">8fef4931f7e980ce6a89d998a2a84757c349bb3c:ThermalBar</guid>
+      <pubDate>Fri, 01 Jan 2027 16:13:49 GMT</pubDate>
+      <category>Utilitários / Ferramentas Relacionadas ao Sistema</category>
+      <description>Category: Utilitários / Ferramentas Relacionadas ao Sistema
+App: ThermalBar
+Description: Monitor de temperatura na barra de menus para Macs com Apple Silicon, que também mostra consumo de energia, pressão de memória e throttling térmico, com histórico exportável.
+Open Source: https://github.com/evilork/thermalbar
+Commit: Add ThermalBar to System Related Tools (#4186)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fef4931f7e980ce6a89d998a2a84757c349bb3c</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: ThermalBar<br/>Description: Monitor de temperatura na barra de menus para Macs com Apple Silicon, que também mostra consumo de energia, pressão de memória e throttling térmico, com histórico exportável.<br/>Open Source: https://github.com/evilork/thermalbar<br/>Commit: Add ThermalBar to System Related Tools (#4186)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fef4931f7e980ce6a89d998a2a84757c349bb3c]]></content:encoded>
+    </item>
     <item>
       <title>Metrix.Bar</title>
       <link>https://metrix.bar/?ref=awesome-mac</link>
@@ -725,21 +739,6 @@ Open Source: https://github.com/serefkaynak/AITokenBar
 Commit: Add AI Token Bar to Menu Bar Tools (#6102)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff762c331707e20c2e24a1a512348ff8556e2b1</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: AI Token Bar<br/>Description: Mostra os limites dos planos do Claude e do ChatGPT como dois anéis na barra de menus, com tokens, custo, orçamentos e histórico do Claude Code, Codex, Copilot, Gemini CLI e outras ferramentas de IA.<br/>Website: https://serefkaynak.github.io/AITokenBar/<br/>Open Source: https://github.com/serefkaynak/AITokenBar<br/>Commit: Add AI Token Bar to Menu Bar Tools (#6102)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff762c331707e20c2e24a1a512348ff8556e2b1]]></content:encoded>
-    </item>
-    <item>
-      <title>InputConfig</title>
-      <link>https://inputconfig.com</link>
-      <guid isPermaLink="false">e931215286c660ccb5aaba2c36a02adb23ed2efe:InputConfig</guid>
-      <pubDate>Mon, 21 Dec 2026 18:16:01 GMT</pubDate>
-      <category>Software para Jogos</category>
-      <description>Category: Software para Jogos
-App: InputConfig
-Description: Mapeador de controles, MIDI e teclado de código aberto que transforma controles de jogo e controles adaptativos em mouse e teclado, criado para acessibilidade.
-Website: https://inputconfig.com
-App Store: https://apps.apple.com/us/app/inputconfig/id6777759147
-Commit: Add InputConfig to Gaming Software (#6103)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e931215286c660ccb5aaba2c36a02adb23ed2efe</description>
-      <content:encoded><![CDATA[Category: Software para Jogos<br/>App: InputConfig<br/>Description: Mapeador de controles, MIDI e teclado de código aberto que transforma controles de jogo e controles adaptativos em mouse e teclado, criado para acessibilidade.<br/>Website: https://inputconfig.com<br/>App Store: https://apps.apple.com/us/app/inputconfig/id6777759147<br/>Commit: Add InputConfig to Gaming Software (#6103)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e931215286c660ccb5aaba2c36a02adb23ed2efe]]></content:encoded>
     </item>
   </channel>
 </rss>

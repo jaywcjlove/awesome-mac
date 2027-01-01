@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:09:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:13:49 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ThermalBar</title>
+      <link>https://github.com/evilork/thermalbar</link>
+      <guid isPermaLink="false">8fef4931f7e980ce6a89d998a2a84757c349bb3c:ThermalBar</guid>
+      <pubDate>Fri, 01 Jan 2027 16:13:49 GMT</pubDate>
+      <category>유틸리티 / 시스템 도구</category>
+      <description>Category: 유틸리티 / 시스템 도구
+App: ThermalBar
+Description: 전력 소비, 메모리 압력, 서멀 스로틀링도 보여 주고 기록을 내보낼 수 있는 Apple Silicon용 메뉴 바 온도 모니터.
+Open Source: https://github.com/evilork/thermalbar
+Commit: Add ThermalBar to System Related Tools (#4186)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fef4931f7e980ce6a89d998a2a84757c349bb3c</description>
+      <content:encoded><![CDATA[Category: 유틸리티 / 시스템 도구<br/>App: ThermalBar<br/>Description: 전력 소비, 메모리 압력, 서멀 스로틀링도 보여 주고 기록을 내보낼 수 있는 Apple Silicon용 메뉴 바 온도 모니터.<br/>Open Source: https://github.com/evilork/thermalbar<br/>Commit: Add ThermalBar to System Related Tools (#4186)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fef4931f7e980ce6a89d998a2a84757c349bb3c]]></content:encoded>
+    </item>
     <item>
       <title>Metrix.Bar</title>
       <link>https://metrix.bar/?ref=awesome-mac</link>
@@ -730,20 +744,6 @@ Open Source: https://github.com/FerX/sparkline-studio
 Commit: Add SparkLine Studio to Design Tools (#6190)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299</description>
       <content:encoded><![CDATA[Category: 디자인 및 제품 / 디자인 도구<br/>App: SparkLine Studio<br/>Description: 레이저 절단 및 각인을 위한 오픈 소스 2D CAD 소프트웨어.<br/>Website: https://sparkline.studio/en/<br/>Open Source: https://github.com/FerX/sparkline-studio<br/>Commit: Add SparkLine Studio to Design Tools (#6190)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff694f5fdfa7fb98d4b15f000a0a4812d9a5299]]></content:encoded>
-    </item>
-    <item>
-      <title>Meet Float</title>
-      <link>https://github.com/chdominguez/meet-float</link>
-      <guid isPermaLink="false">9c729106259dbaafecc4dfd94475c291f4204b10:Meet Float</guid>
-      <pubDate>Sat, 26 Dec 2026 12:17:04 GMT</pubDate>
-      <category>커뮤니케이션 / 협업 및 팀 도구</category>
-      <description>Category: 커뮤니케이션 / 협업 및 팀 도구
-App: Meet Float
-Description: 통화 컨트롤을 갖춘 Safari용 Google Meet 오픈 소스 항상 위 플로팅 창.
-Open Source: https://github.com/chdominguez/meet-float
-Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10</description>
-      <content:encoded><![CDATA[Category: 커뮤니케이션 / 협업 및 팀 도구<br/>App: Meet Float<br/>Description: 통화 컨트롤을 갖춘 Safari용 Google Meet 오픈 소스 항상 위 플로팅 창.<br/>Open Source: https://github.com/chdominguez/meet-float<br/>Commit: Add Meet Float to Communication (EN/ZH/JA/KO) (#6189)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/9c729106259dbaafecc4dfd94475c291f4204b10]]></content:encoded>
     </item>
   </channel>
 </rss>
