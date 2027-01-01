@@ -1185,6 +1185,7 @@ Awesome Mac
 * [Harbor](https://github.com/thsnkhn/harbor) - HTTP(S), 마그넷 링크, `.torrent` 파일을 지원하는 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
 * [Hydra Torrent](https://hydratorrent.org/mac.html) - VPN 킬 스위치, Plex 및 Jellyfin 자동 정리, qBittorrent 가져오기를 지원하는 오픈 소스 BitTorrent 클라이언트. 서명 및 공증을 받았으며 메뉴 막대에 상주합니다. [![][OSS]](https://github.com/DelCtrlAlt33/hydra-torrent) ![][FREE]
 * [JDownloader](http://jdownloader.org/) - 링크, 파일, 호스팅 콘텐츠를 위한 오픈 소스 다운로드 관리자. ![][FREE] ![][OSS]
+* [MacYT](https://sameerbajaj.com/tools/macyt) - 포맷 선택 및 SponsorBlock을 지원하여 모든 URL에서 동영상과 오디오를 다운로드할 수 있는 yt-dlp 기반 네이티브 macOS SwiftUI 앱. [![Open-Source Software][OSS Icon]](https://github.com/sameerbajaj/MacYT) ![Freeware][Freeware Icon]
 * [MacGet](https://macget.suryansh.work/) - 호스트별 연결 한도를 학습하고, 끊긴 다운로드를 이어받고, 브라우저 다운로드를 가져오며, 동영상과 BitTorrent도 지원하는 네이티브 오픈 소스 다운로드 관리자. [![][OSS]](https://github.com/Suryansh-Codes2209/Macget) ![][FREE] ![][NAT]
 * [Motrix](https://motrix.app/) - HTTP, FTP, BitTorrent, Magnet 등을 지원하는 모든 기능을 갖춘 다운로드 관리자. [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Neat Download Manager](https://www.neatdownloadmanager.com/) - 최적화된 전송 엔진을 갖춘 경량 다운로드 관리자. ![][FREE]

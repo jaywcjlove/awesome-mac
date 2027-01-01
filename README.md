@@ -1421,6 +1421,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Harbor](https://github.com/thsnkhn/harbor) - Open-source download manager for HTTP(S), magnet links, and `.torrent` files. [![][OSS]](https://github.com/thsnkhn/harbor) ![][FREE]
 * [Hydra Torrent](https://hydratorrent.org/mac.html) - Open-source BitTorrent client with a VPN kill switch, Plex and Jellyfin filing, and qBittorrent import. Signed and notarized, and lives in the menu bar. [![][OSS]](https://github.com/DelCtrlAlt33/hydra-torrent) ![][FREE]
 * [JDownloader](https://jdownloader.org/) - Open-source download manager for links, files, and hosted content. ![][FREE] ![][OSS]
+* [MacYT](https://sameerbajaj.com/tools/macyt) - Native macOS SwiftUI frontend for yt-dlp to download video and audio from any URL with format selection and SponsorBlock. [![Open-Source Software][OSS Icon]](https://github.com/sameerbajaj/MacYT) ![Freeware][Freeware Icon]
 * [MacGet](https://macget.suryansh.work/) - Native open-source download manager that learns each host's connection limit, resumes dropped downloads, catches browser downloads, and handles video and BitTorrent. [![][OSS]](https://github.com/Suryansh-Codes2209/Macget) ![][FREE] ![][NAT]
 * [Motrix](https://motrix.app/) - Download manager for HTTP, FTP, BitTorrent, magnet links, and more. [![][OSS]](https://github.com/agalwood/Motrix) ![][FREE]
 * [Multron Download Manager](https://github.com/Multron-Community/Multron-Download-Manager) - Multi-connection download manager with yt-dlp and BitTorrent support. ![][FREE]
