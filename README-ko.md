@@ -475,6 +475,7 @@ Awesome Mac
 * [BetterRename](http://www.publicspace.net/BetterRename/) - 강력한 파일 이름 변경 앱.
 * [Beyond Compare](http://www.scootersoftware.com/) - 파일 및 폴더 비교 도구.
 * [Bidbar](https://www.getbidbar.com) - 메뉴 바에서 bash 명령 관리.
+* [BRAMPP](https://macitkaraca.github.io/brampp/) - Homebrew로 Apache, Nginx, PHP, MariaDB, PostgreSQL, Redis를 실행하고 프로젝트마다 HTTPS가 적용된 `.test` 도메인을 제공하는 오픈 소스 로컬 웹 개발 환경. [![][OSS]](https://github.com/macitkaraca/brampp) ![][FREE] ![][NAT]
 * [Breaker](https://github.com/wata/Breaker) - 직접 만든 launchd 작업, cron 작업, 폴더 액션, SwiftBar 플러그인을 감시하고 문제가 생기면 알림. [![][OSS]](https://github.com/wata/Breaker) ![][FREE] ![][NAT]
 * [Cacher](https://www.cacher.io/) - 클라우드 기반 코드 스니펫 관리자.
 * [CC-Switch](https://github.com/farion1231/cc-switch) - Claude Code, Codex, OpenCode 등 AI 코딩 에이전트의 설정과 모델 전환을 관리하는 크로스 플랫폼 데스크톱 도구입니다. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
