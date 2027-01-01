@@ -1834,6 +1834,8 @@ Awesome Mac
 
 ### 菜单栏工具
 
+* [agy-usage-stats](https://sameerbajaj.com/tools/agy-usage-stats/) - 菜单栏实时监控 Antigravity AI 配额、会话用量和项目开销的开源原生应用。 [![][OSS]](https://github.com/sameerbajaj/agy-usage-stats) ![][FREE] ![][NAT]
+* [CodexAccounts](https://sameerbajaj.com/tools/codex-accounts/) - 菜单栏多账户 OpenAI Codex CLI 速率限制监控与配额追踪工具。 [![][OSS]](https://github.com/sameerbajaj/CodexAccounts) ![][FREE] ![][NAT]
 * [Metrix.Bar](https://metrix.bar/zh?ref=awesome-mac) - 利用 AI 创建和运行桌面小工具的跨平台应用。
 * [Iris](https://harshwardhangalande.github.io/Iris/) - 原生 macOS 20-20-20 护眼与休息提醒工具，支持液态毛玻璃界面、计划休息日程与触控板触觉反馈。 [![][OSS]](https://github.com/harshwardhangalande/Iris) ![][FREE] ![][NAT]
 * [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) - 适用于 Apple 芯片的轻量菜单栏系统监视器，显示 CPU、内存和温度，可关闭不用的应用，并支持手动调节风扇转速。 [![][OSS]](https://github.com/hugocomunica/activity-switchboard) ![][FREE] ![][NAT]
