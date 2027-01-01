@@ -179,6 +179,7 @@ A curated list of useful command line apps
 * [dark-mode](https://github.com/sindresorhus/dark-mode) - Control dark mode from the command-line. ![][OSS] ![][FREE]
 * [eureka](https://github.com/simeg/eureka) - CLI tool to input and store your ideas without leaving the terminal. ![][OSS] ![][FREE]
 * [Fish](https://fishshell.com/) - Smart and user-friendly shell, which is similar with zsh. [![][AL]](https://github.com/fisherman/awesome-fish-shell#readme)
+* [For you](https://ferdousbhai.com/for-you) - Local AI inbox triage CLI and daemon across Apple Mail, iMessage, Calendar, Gmail, and GitHub using a 774 MiB CPU model with 1-click undo and event triggers for Claude Code, Codex, and agy. [![][OSS]](https://github.com/ferdousbhai/for-you) ![][FREE]
 * [fselect](https://github.com/jhspetersson/fselect) - Find files with SQL-like queries. [![][OSS]](https://github.com/jhspetersson/fselect)
 * [GitHub CLI](https://github.com/cli/cli) - gh is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. ![][OSS] ![][FREE]
 * [Glances](https://github.com/nicolargo/glances) - Glances is a cross-platform curses-based system monitoring tool. [![][OSS] ![][FREE]](https://github.com/nicolargo/glances)
