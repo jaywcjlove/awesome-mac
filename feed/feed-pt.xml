@@ -5,9 +5,407 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>Aplicativos macOS adicionados recentemente à lista em português.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:32:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:13:49 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-pt.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>ThermalBar</title>
+      <link>https://github.com/evilork/thermalbar</link>
+      <guid isPermaLink="false">8fef4931f7e980ce6a89d998a2a84757c349bb3c:ThermalBar</guid>
+      <pubDate>Fri, 01 Jan 2027 16:13:49 GMT</pubDate>
+      <category>Utilitários / Ferramentas Relacionadas ao Sistema</category>
+      <description>Category: Utilitários / Ferramentas Relacionadas ao Sistema
+App: ThermalBar
+Description: Monitor de temperatura na barra de menus para Macs com Apple Silicon, que também mostra consumo de energia, pressão de memória e throttling térmico, com histórico exportável.
+Open Source: https://github.com/evilork/thermalbar
+Commit: Add ThermalBar to System Related Tools (#4186)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fef4931f7e980ce6a89d998a2a84757c349bb3c</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: ThermalBar<br/>Description: Monitor de temperatura na barra de menus para Macs com Apple Silicon, que também mostra consumo de energia, pressão de memória e throttling térmico, com histórico exportável.<br/>Open Source: https://github.com/evilork/thermalbar<br/>Commit: Add ThermalBar to System Related Tools (#4186)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8fef4931f7e980ce6a89d998a2a84757c349bb3c]]></content:encoded>
+    </item>
+    <item>
+      <title>Metrix.Bar</title>
+      <link>https://metrix.bar/?ref=awesome-mac</link>
+      <guid isPermaLink="false">16c8e18d6a5489e7b0cbb87761f5c676f7f618b0:Metrix.Bar</guid>
+      <pubDate>Fri, 01 Jan 2027 07:09:54 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: Metrix.Bar
+Description: App multiplataforma para criar e executar miniapps de desktop com IA.
+Website: https://metrix.bar/?ref=awesome-mac
+Commit: Add Metrix.Bar
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/16c8e18d6a5489e7b0cbb87761f5c676f7f618b0</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Metrix.Bar<br/>Description: App multiplataforma para criar e executar miniapps de desktop com IA.<br/>Website: https://metrix.bar/?ref=awesome-mac<br/>Commit: Add Metrix.Bar<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/16c8e18d6a5489e7b0cbb87761f5c676f7f618b0]]></content:encoded>
+    </item>
+    <item>
+      <title>Clew</title>
+      <link>https://github.com/RutaTang/Clew</link>
+      <guid isPermaLink="false">c5fd300e68f36333230da66d48e61b3b10de0ca9:Clew</guid>
+      <pubDate>Fri, 01 Jan 2027 02:46:01 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores</category>
+      <description>Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores
+App: Clew
+Description: Ambiente Integrado de Compreensão (IUE) de código aberto para ler, explorar e entender código gerado por IA e escrito por pessoas.
+Open Source: https://github.com/RutaTang/Clew
+Commit: Add Clew to Developer Utilities (#6317)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5fd300e68f36333230da66d48e61b3b10de0ca9</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Utilitários para Desenvolvedores<br/>App: Clew<br/>Description: Ambiente Integrado de Compreensão (IUE) de código aberto para ler, explorar e entender código gerado por IA e escrito por pessoas.<br/>Open Source: https://github.com/RutaTang/Clew<br/>Commit: Add Clew to Developer Utilities (#6317)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5fd300e68f36333230da66d48e61b3b10de0ca9]]></content:encoded>
+    </item>
+    <item>
+      <title>LeanDoc</title>
+      <link>https://abooodbah.github.io/leandoc/</link>
+      <guid isPermaLink="false">66b2723cb23cc88492a5fa154355c146d49f6aa0:LeanDoc</guid>
+      <pubDate>Thu, 31 Dec 2026 15:04:17 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Escritório</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Escritório
+App: LeanDoc
+Description: Visualizador de código aberto e somente leitura que mostra documentos do Word (.docx) em páginas, sem executar macros nem carregar nada que o documento referencie (a versão para macOS é uma prévia).
+Website: https://abooodbah.github.io/leandoc/
+Open Source: https://github.com/abooodbah/leandoc
+Commit: Add LeanDoc to Office (#6311)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/66b2723cb23cc88492a5fa154355c146d49f6aa0</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Escritório<br/>App: LeanDoc<br/>Description: Visualizador de código aberto e somente leitura que mostra documentos do Word (.docx) em páginas, sem executar macros nem carregar nada que o documento referencie (a versão para macOS é uma prévia).<br/>Website: https://abooodbah.github.io/leandoc/<br/>Open Source: https://github.com/abooodbah/leandoc<br/>Commit: Add LeanDoc to Office (#6311)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/66b2723cb23cc88492a5fa154355c146d49f6aa0]]></content:encoded>
+    </item>
+    <item>
+      <title>LeanMark</title>
+      <link>https://abooodbah.github.io/leanmark/</link>
+      <guid isPermaLink="false">c896466007633ce0c17a21d5eef00f99996c9766:LeanMark</guid>
+      <pubDate>Thu, 31 Dec 2026 14:34:16 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: LeanMark
+Description: Visualizador de Markdown somente leitura e de código aberto que renderiza fórmulas matemáticas e diagramas Mermaid offline e recarrega quando o arquivo muda (a versão para macOS é uma prévia).
+Website: https://abooodbah.github.io/leanmark/
+Open Source: https://github.com/abooodbah/leanmark
+Commit: Add LeanMark to Markdown Tools (#6310)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c896466007633ce0c17a21d5eef00f99996c9766</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: LeanMark<br/>Description: Visualizador de Markdown somente leitura e de código aberto que renderiza fórmulas matemáticas e diagramas Mermaid offline e recarrega quando o arquivo muda (a versão para macOS é uma prévia).<br/>Website: https://abooodbah.github.io/leanmark/<br/>Open Source: https://github.com/abooodbah/leanmark<br/>Commit: Add LeanMark to Markdown Tools (#6310)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c896466007633ce0c17a21d5eef00f99996c9766]]></content:encoded>
+    </item>
+    <item>
+      <title>TapMap</title>
+      <link>https://github.com/olalie/tapmap</link>
+      <guid isPermaLink="false">e4a3c2453d39442ccfb809ec478e2222c3c61d71:TapMap</guid>
+      <pubDate>Thu, 31 Dec 2026 14:24:10 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Análise de Rede</category>
+      <description>Category: Ferramentas para Desenvolvedores / Análise de Rede
+App: TapMap
+Description: Monitor de rede local-first que visualiza as conexões de internet do seu computador em um mapa-múndi interativo.
+Open Source: https://github.com/olalie/tapmap
+Commit: Add TapMap to Network Analysis (#4450)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e4a3c2453d39442ccfb809ec478e2222c3c61d71</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Análise de Rede<br/>App: TapMap<br/>Description: Monitor de rede local-first que visualiza as conexões de internet do seu computador em um mapa-múndi interativo.<br/>Open Source: https://github.com/olalie/tapmap<br/>Commit: Add TapMap to Network Analysis (#4450)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e4a3c2453d39442ccfb809ec478e2222c3c61d71]]></content:encoded>
+    </item>
+    <item>
+      <title>Knot</title>
+      <link>https://github.com/jackPanyj/knot</link>
+      <guid isPermaLink="false">bbb0ea9e8f6875a198cf3bfb3d30eda07f08cd48:Knot</guid>
+      <pubDate>Thu, 31 Dec 2026 14:05:34 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: Knot
+Description: Kit de ferramentas de código aberto para a barra de menus com lançador com widgets, capturas de tela, gravação de tela, tradução, legendas bilíngues ao vivo, conversão de arquivos, histórico da área de transferência e códigos de autenticação em dois fatores.
+Open Source: https://github.com/jackPanyj/knot
+Commit: Add Knot to Menu Bar Tools (#6295)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bbb0ea9e8f6875a198cf3bfb3d30eda07f08cd48</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Knot<br/>Description: Kit de ferramentas de código aberto para a barra de menus com lançador com widgets, capturas de tela, gravação de tela, tradução, legendas bilíngues ao vivo, conversão de arquivos, histórico da área de transferência e códigos de autenticação em dois fatores.<br/>Open Source: https://github.com/jackPanyj/knot<br/>Commit: Add Knot to Menu Bar Tools (#6295)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bbb0ea9e8f6875a198cf3bfb3d30eda07f08cd48]]></content:encoded>
+    </item>
+    <item>
+      <title>BasicTimer</title>
+      <link>https://mustafasahin0.github.io/BasicTimer/</link>
+      <guid isPermaLink="false">d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3:BasicTimer</guid>
+      <pubDate>Thu, 31 Dec 2026 13:53:56 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: BasicTimer
+Description: Temporizador regressivo e Pomodoro nativo ultraminimalista em Objective-C puro para a barra de menus (~13 MB de RAM, 0,0% de CPU ociosa, binário universal de 220 KB) com predefinições personalizáveis, barra de progresso fina e automação via URL scheme.
+Website: https://mustafasahin0.github.io/BasicTimer/
+Open Source: https://github.com/mustafasahin0/BasicTimer
+Commit: Add BasicTimer to Menu Bar Tools (#6292)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: BasicTimer<br/>Description: Temporizador regressivo e Pomodoro nativo ultraminimalista em Objective-C puro para a barra de menus (~13 MB de RAM, 0,0% de CPU ociosa, binário universal de 220 KB) com predefinições personalizáveis, barra de progresso fina e automação via URL scheme.<br/>Website: https://mustafasahin0.github.io/BasicTimer/<br/>Open Source: https://github.com/mustafasahin0/BasicTimer<br/>Commit: Add BasicTimer to Menu Bar Tools (#6292)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d2d09a09cdcec12787b30b5f4d9f2cf70e83a4a3]]></content:encoded>
+    </item>
+    <item>
+      <title>anclav</title>
+      <link>https://anclav.sh</link>
+      <guid isPermaLink="false">aae88197e588a946cdf075c7ce1ad91639d1340d:anclav</guid>
+      <pubDate>Wed, 30 Dec 2026 18:45:18 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / Virtualização</category>
+      <description>Category: Ferramentas para Desenvolvedores / Virtualização
+App: anclav
+Description: Execute agentes de código de IA (Claude Code, Codex, Antigravity) em microVMs Linux isoladas com rede fail-closed e navegador integrado.
+Website: https://anclav.sh
+Open Source: https://github.com/anclav-dev/anclav
+Commit: Add anclav to Virtualization (#6291)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/aae88197e588a946cdf075c7ce1ad91639d1340d</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Virtualização<br/>App: anclav<br/>Description: Execute agentes de código de IA (Claude Code, Codex, Antigravity) em microVMs Linux isoladas com rede fail-closed e navegador integrado.<br/>Website: https://anclav.sh<br/>Open Source: https://github.com/anclav-dev/anclav<br/>Commit: Add anclav to Virtualization (#6291)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/aae88197e588a946cdf075c7ce1ad91639d1340d]]></content:encoded>
+    </item>
+    <item>
+      <title>Encaje</title>
+      <link>https://encaje.stevenacz.com/</link>
+      <guid isPermaLink="false">b6f6b7d70c1dbfb6f1e7672bdef76c3aaa41640d:Encaje</guid>
+      <pubDate>Wed, 30 Dec 2026 18:41:08 GMT</pubDate>
+      <category>Utilitários / Gerenciamento de Janelas</category>
+      <description>Category: Utilitários / Gerenciamento de Janelas
+App: Encaje
+Description: Gerenciador de janelas de código aberto em que você desenha suas próprias zonas em uma grade, atribui atalhos de teclado a elas e move janelas entre monitores.
+Website: https://encaje.stevenacz.com/
+Open Source: https://github.com/StevenACZ/Encaje
+Commit: Add Encaje to Window Management (#6289)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b6f6b7d70c1dbfb6f1e7672bdef76c3aaa41640d</description>
+      <content:encoded><![CDATA[Category: Utilitários / Gerenciamento de Janelas<br/>App: Encaje<br/>Description: Gerenciador de janelas de código aberto em que você desenha suas próprias zonas em uma grade, atribui atalhos de teclado a elas e move janelas entre monitores.<br/>Website: https://encaje.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/Encaje<br/>Commit: Add Encaje to Window Management (#6289)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/b6f6b7d70c1dbfb6f1e7672bdef76c3aaa41640d]]></content:encoded>
+    </item>
+    <item>
+      <title>TokenGauge</title>
+      <link>https://tokengauge.stevenacz.com/</link>
+      <guid isPermaLink="false">2a2b07cd1c4ad6a71e1b8dd87358164f597171a4:TokenGauge</guid>
+      <pubDate>Wed, 30 Dec 2026 18:39:59 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: TokenGauge
+Description: App de código aberto na barra de menus que mostra a cota restante do Claude Code e do Codex, os horários de reinício e previsões de uso, com histórico local privado.
+Website: https://tokengauge.stevenacz.com/
+Open Source: https://github.com/StevenACZ/TokenGauge
+Commit: Add TokenGauge to AI Tools (#6288)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a2b07cd1c4ad6a71e1b8dd87358164f597171a4</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: TokenGauge<br/>Description: App de código aberto na barra de menus que mostra a cota restante do Claude Code e do Codex, os horários de reinício e previsões de uso, com histórico local privado.<br/>Website: https://tokengauge.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/TokenGauge<br/>Commit: Add TokenGauge to AI Tools (#6288)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2a2b07cd1c4ad6a71e1b8dd87358164f597171a4]]></content:encoded>
+    </item>
+    <item>
+      <title>MacGauge</title>
+      <link>https://macgauge.stevenacz.com/</link>
+      <guid isPermaLink="false">bf9fd706beb1edd0f1820cc36890397e2cd39a3a:MacGauge</guid>
+      <pubDate>Wed, 30 Dec 2026 18:38:30 GMT</pubDate>
+      <category>Utilitários / Ferramentas Relacionadas ao Sistema</category>
+      <description>Category: Utilitários / Ferramentas Relacionadas ao Sistema
+App: MacGauge
+Description: Controle de ventoinhas e monitor de temperatura de código aberto para Macs com Apple Silicon, com modos manual e por curva, módulos opcionais de CPU, memória e rede na barra de menus e uma CLI.
+Website: https://macgauge.stevenacz.com/
+Open Source: https://github.com/StevenACZ/MacGauge
+Commit: Add MacGauge to System Related Tools (#6287)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf9fd706beb1edd0f1820cc36890397e2cd39a3a</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: MacGauge<br/>Description: Controle de ventoinhas e monitor de temperatura de código aberto para Macs com Apple Silicon, com modos manual e por curva, módulos opcionais de CPU, memória e rede na barra de menus e uma CLI.<br/>Website: https://macgauge.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/MacGauge<br/>Commit: Add MacGauge to System Related Tools (#6287)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bf9fd706beb1edd0f1820cc36890397e2cd39a3a]]></content:encoded>
+    </item>
+    <item>
+      <title>SapoWhisper</title>
+      <link>https://sapo.stevenacz.com/</link>
+      <guid isPermaLink="false">18411fc12a906d8ba4fc7f122518ac6ad9862aa7:SapoWhisper</guid>
+      <pubDate>Wed, 30 Dec 2026 18:36:22 GMT</pubDate>
+      <category>Voz para Texto</category>
+      <description>Category: Voz para Texto
+App: SapoWhisper
+Description: Ditado de código aberto que grava a partir de um atalho global, transcreve no dispositivo com Whisper MLX ou com motores na nuvem opcionais e cola o texto no app que você estava usando.
+Website: https://sapo.stevenacz.com/
+Open Source: https://github.com/StevenACZ/SapoWhisper
+Commit: Add SapoWhisper to Voice-to-Text (#6286)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18411fc12a906d8ba4fc7f122518ac6ad9862aa7</description>
+      <content:encoded><![CDATA[Category: Voz para Texto<br/>App: SapoWhisper<br/>Description: Ditado de código aberto que grava a partir de um atalho global, transcreve no dispositivo com Whisper MLX ou com motores na nuvem opcionais e cola o texto no app que você estava usando.<br/>Website: https://sapo.stevenacz.com/<br/>Open Source: https://github.com/StevenACZ/SapoWhisper<br/>Commit: Add SapoWhisper to Voice-to-Text (#6286)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/18411fc12a906d8ba4fc7f122518ac6ad9862aa7]]></content:encoded>
+    </item>
+    <item>
+      <title>Storbit</title>
+      <link>https://wangchujiang.com/storbit/</link>
+      <guid isPermaLink="false">371dbefc6c0be267ff53510e7bedd49c0d6d2b1f:Storbit</guid>
+      <pubDate>Tue, 29 Dec 2026 17:59:17 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: Storbit
+Description: Mostra o uso e o espaço livre dos discos na barra de menus e avisa quando o espaço está baixo.
+Website: https://wangchujiang.com/storbit/
+App Store: https://apps.apple.com/app/id6850116642?platform=mac
+Commit: Add Storbit
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/371dbefc6c0be267ff53510e7bedd49c0d6d2b1f</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Storbit<br/>Description: Mostra o uso e o espaço livre dos discos na barra de menus e avisa quando o espaço está baixo.<br/>Website: https://wangchujiang.com/storbit/<br/>App Store: https://apps.apple.com/app/id6850116642?platform=mac<br/>Commit: Add Storbit<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/371dbefc6c0be267ff53510e7bedd49c0d6d2b1f]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenIntelligence</title>
+      <link>https://openintelligence.me</link>
+      <guid isPermaLink="false">1d76f96752603002937a135a29173d78b582fa2e:OpenIntelligence</guid>
+      <pubDate>Tue, 29 Dec 2026 17:12:43 GMT</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Category: Ferramentas de IA
+App: OpenIntelligence
+Description: App de código aberto que responde a perguntas com base nos seus próprios documentos usando os Foundation Models on-device da Apple e cita o trecho utilizado.
+Website: https://openintelligence.me
+Open Source: https://github.com/Gunnarguy/OpenIntelligence
+App Store: https://apps.apple.com/app/id6756559175?platform=mac
+Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e</description>
+      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: OpenIntelligence<br/>Description: App de código aberto que responde a perguntas com base nos seus próprios documentos usando os Foundation Models on-device da Apple e cita o trecho utilizado.<br/>Website: https://openintelligence.me<br/>Open Source: https://github.com/Gunnarguy/OpenIntelligence<br/>App Store: https://apps.apple.com/app/id6756559175?platform=mac<br/>Commit: Add OpenIntelligence to AI Tools (EN/ZH/JA/KO/PT) (#5676)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1d76f96752603002937a135a29173d78b582fa2e]]></content:encoded>
+    </item>
+    <item>
+      <title>Luster</title>
+      <link>https://atelier-astra.github.io/luster/</link>
+      <guid isPermaLink="false">93c5f9aa31117a70d758a79f93d4edb6ad227817:Luster</guid>
+      <pubDate>Tue, 29 Dec 2026 17:08:17 GMT</pubDate>
+      <category>Utilitários / Limpeza e desinstalação</category>
+      <description>Category: Utilitários / Limpeza e desinstalação
+App: Luster
+Description: Limpador nativo gratuito e de código aberto em SwiftUI para Mac, com mapa de árvore APFS multicore, limpeza de Docker/Podman e LLMs locais, desinstalador de apps e monitor ao vivo de portas TCP ativas, movendo para a Lixeira com desfazer e sem telemetria.
+Website: https://atelier-astra.github.io/luster/
+Open Source: https://github.com/atelier-astra/luster
+Commit: Add Luster to Cleanup &amp; Uninstall in all five READMEs (#6269)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93c5f9aa31117a70d758a79f93d4edb6ad227817</description>
+      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: Luster<br/>Description: Limpador nativo gratuito e de código aberto em SwiftUI para Mac, com mapa de árvore APFS multicore, limpeza de Docker/Podman e LLMs locais, desinstalador de apps e monitor ao vivo de portas TCP ativas, movendo para a Lixeira com desfazer e sem telemetria.<br/>Website: https://atelier-astra.github.io/luster/<br/>Open Source: https://github.com/atelier-astra/luster<br/>Commit: Add Luster to Cleanup &amp; Uninstall in all five READMEs (#6269)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/93c5f9aa31117a70d758a79f93d4edb6ad227817]]></content:encoded>
+    </item>
+    <item>
+      <title>Constly</title>
+      <link>https://constly.com</link>
+      <guid isPermaLink="false">7ea83b56ea6c336268a4ee3fca22f5543f307b3f:Constly</guid>
+      <pubDate>Tue, 29 Dec 2026 05:48:40 GMT</pubDate>
+      <category>Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)</category>
+      <description>Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)
+App: Constly
+Description: Editor de Markdown WYSIWYG que renderiza enquanto você digita e nunca reescreve o Markdown que você não alterou.
+Website: https://constly.com
+Commit: Add Constly to Markdown Tools (#2839)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ea83b56ea6c336268a4ee3fca22f5543f307b3f</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Ferramentas de Markdown [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)<br/>App: Constly<br/>Description: Editor de Markdown WYSIWYG que renderiza enquanto você digita e nunca reescreve o Markdown que você não alterou.<br/>Website: https://constly.com<br/>Commit: Add Constly to Markdown Tools (#2839)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7ea83b56ea6c336268a4ee3fca22f5543f307b3f]]></content:encoded>
+    </item>
+    <item>
+      <title>nodh</title>
+      <link>https://nodh.dev</link>
+      <guid isPermaLink="false">1eaec4f92f9505dcc633c62ec84fd439c093828b:nodh</guid>
+      <pubDate>Mon, 28 Dec 2026 13:08:54 GMT</pubDate>
+      <category>Utilitários / Ferramentas de Organização de Arquivos</category>
+      <description>Category: Utilitários / Ferramentas de Organização de Arquivos
+App: nodh
+Description: Aplicativo e CLI de backup incremental em Rust que mantém arquivos normais, verifica cópias com BLAKE3, suporta armazenamento compatível com S3 e oferece busca offline com os discos desconectados.
+Website: https://nodh.dev
+Open Source: https://github.com/uttam-gelot/nodh
+Commit: Add nodh to File Organization Tools (#6253)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1eaec4f92f9505dcc633c62ec84fd439c093828b</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Organização de Arquivos<br/>App: nodh<br/>Description: Aplicativo e CLI de backup incremental em Rust que mantém arquivos normais, verifica cópias com BLAKE3, suporta armazenamento compatível com S3 e oferece busca offline com os discos desconectados.<br/>Website: https://nodh.dev<br/>Open Source: https://github.com/uttam-gelot/nodh<br/>Commit: Add nodh to File Organization Tools (#6253)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/1eaec4f92f9505dcc633c62ec84fd439c093828b]]></content:encoded>
+    </item>
+    <item>
+      <title>NexQ</title>
+      <link>https://getnexq.com/</link>
+      <guid isPermaLink="false">fec58f8618c97cfcf4f6f4e010bedd7109838f30:NexQ</guid>
+      <pubDate>Mon, 28 Dec 2026 13:06:49 GMT</pubDate>
+      <category>Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio</category>
+      <description>Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio
+App: NexQ
+Description: Assistente de reuniões de código aberto que transcreve os dois lados de uma chamada em tempo real, sem bot entrando na chamada, com modelos locais ou o seu próprio provedor de IA.
+Website: https://getnexq.com/
+Open Source: https://github.com/naxhq/NexQ
+Commit: Add NexQ to Audio Record and Process (#6252)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fec58f8618c97cfcf4f6f4e010bedd7109838f30</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo / Gravação e Processamento de Áudio<br/>App: NexQ<br/>Description: Assistente de reuniões de código aberto que transcreve os dois lados de uma chamada em tempo real, sem bot entrando na chamada, com modelos locais ou o seu próprio provedor de IA.<br/>Website: https://getnexq.com/<br/>Open Source: https://github.com/naxhq/NexQ<br/>Commit: Add NexQ to Audio Record and Process (#6252)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fec58f8618c97cfcf4f6f4e010bedd7109838f30]]></content:encoded>
+    </item>
+    <item>
+      <title>Link Director</title>
+      <link>https://itsmrakhil.github.io/link-director/</link>
+      <guid isPermaLink="false">dbc484a86d78595e9c8bb7060dc39d0f0094436f:Link Director</guid>
+      <pubDate>Mon, 28 Dec 2026 13:02:59 GMT</pubDate>
+      <category>Utilitários / Produtividade</category>
+      <description>Category: Utilitários / Produtividade
+App: Link Director
+Description: Seletor de navegador de código aberto que abre cada link no navegador, perfil do Chrome ou app que você escolhe com uma tecla, com regras por site ou pelo app de origem do link.
+Website: https://itsmrakhil.github.io/link-director/
+Open Source: https://github.com/ItsMrAkhil/link-director
+Commit: Add Link Director (#6247)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dbc484a86d78595e9c8bb7060dc39d0f0094436f</description>
+      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: Link Director<br/>Description: Seletor de navegador de código aberto que abre cada link no navegador, perfil do Chrome ou app que você escolhe com uma tecla, com regras por site ou pelo app de origem do link.<br/>Website: https://itsmrakhil.github.io/link-director/<br/>Open Source: https://github.com/ItsMrAkhil/link-director<br/>Commit: Add Link Director (#6247)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/dbc484a86d78595e9c8bb7060dc39d0f0094436f]]></content:encoded>
+    </item>
+    <item>
+      <title>TypePilot</title>
+      <link>https://github.com/Adonis0123/typepilot</link>
+      <guid isPermaLink="false">84ecc549c4105d9690ba64848cd89de7bd52f050:TypePilot</guid>
+      <pubDate>Mon, 28 Dec 2026 12:58:46 GMT</pubDate>
+      <category>Métodos de Entrada</category>
+      <description>Category: Métodos de Entrada
+App: TypePilot
+Description: Alternador leve de método de entrada por aplicativo em Rust para macOS e Windows, com regras separadas para barra de endereço e páginas do Chrome sem extensão.
+Open Source: https://github.com/Adonis0123/typepilot
+Commit: Add TypePilot to Input Methods (#6243)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/84ecc549c4105d9690ba64848cd89de7bd52f050</description>
+      <content:encoded><![CDATA[Category: Métodos de Entrada<br/>App: TypePilot<br/>Description: Alternador leve de método de entrada por aplicativo em Rust para macOS e Windows, com regras separadas para barra de endereço e páginas do Chrome sem extensão.<br/>Open Source: https://github.com/Adonis0123/typepilot<br/>Commit: Add TypePilot to Input Methods (#6243)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/84ecc549c4105d9690ba64848cd89de7bd52f050]]></content:encoded>
+    </item>
+    <item>
+      <title>Superagent</title>
+      <link>https://superagent.computer/</link>
+      <guid isPermaLink="false">731134a2d4c0dcacaadbe9fcd8b8ce4f13530fba:Superagent</guid>
+      <pubDate>Mon, 28 Dec 2026 12:56:27 GMT</pubDate>
+      <category>Ferramentas para Desenvolvedores / IDEs</category>
+      <description>Category: Ferramentas para Desenvolvedores / IDEs
+App: Superagent
+Description: Aplicativo de desktop de código aberto para agentes de programação (Claude Code, Codex, Antigravity), em que um único chat Conductor coordena uma equipe de agentes, cada um em seu próprio branch git, com um navegador real, um Simulador iOS e um app para iPhone.
+Website: https://superagent.computer/
+Open Source: https://github.com/pungme/superagent-desktop
+Commit: Add Superagent to IDEs in all five READMEs (#2759)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/731134a2d4c0dcacaadbe9fcd8b8ce4f13530fba</description>
+      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / IDEs<br/>App: Superagent<br/>Description: Aplicativo de desktop de código aberto para agentes de programação (Claude Code, Codex, Antigravity), em que um único chat Conductor coordena uma equipe de agentes, cada um em seu próprio branch git, com um navegador real, um Simulador iOS e um app para iPhone.<br/>Website: https://superagent.computer/<br/>Open Source: https://github.com/pungme/superagent-desktop<br/>Commit: Add Superagent to IDEs in all five READMEs (#2759)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/731134a2d4c0dcacaadbe9fcd8b8ce4f13530fba]]></content:encoded>
+    </item>
+    <item>
+      <title>Rustyard</title>
+      <link>https://rustyard.store</link>
+      <guid isPermaLink="false">e0ddc559e2e6efddd23e26093adfdd3cf3b53e25:Rustyard</guid>
+      <pubDate>Mon, 28 Dec 2026 09:07:48 GMT</pubDate>
+      <category>Mercados de Apps de Terceiros / Gerenciadores de Pacotes</category>
+      <description>Category: Mercados de Apps de Terceiros / Gerenciadores de Pacotes
+App: Rustyard
+Description: Loja de apps e gerenciador de pacotes de código aberto para apps escritos em Rust, que mostra quais programas conhecidos cada app substitui.
+Website: https://rustyard.store
+Open Source: https://github.com/rustyardorg/rustyard
+Commit: Add Rustyard to Package Managers (#6226)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e0ddc559e2e6efddd23e26093adfdd3cf3b53e25</description>
+      <content:encoded><![CDATA[Category: Mercados de Apps de Terceiros / Gerenciadores de Pacotes<br/>App: Rustyard<br/>Description: Loja de apps e gerenciador de pacotes de código aberto para apps escritos em Rust, que mostra quais programas conhecidos cada app substitui.<br/>Website: https://rustyard.store<br/>Open Source: https://github.com/rustyardorg/rustyard<br/>Commit: Add Rustyard to Package Managers (#6226)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e0ddc559e2e6efddd23e26093adfdd3cf3b53e25]]></content:encoded>
+    </item>
+    <item>
+      <title>Hop Browser</title>
+      <link>https://hop.800liangshan.com/</link>
+      <guid isPermaLink="false">e87f11decc6d46434eb9774de1c365045056d665:Hop Browser</guid>
+      <pubDate>Mon, 28 Dec 2026 08:54:55 GMT</pubDate>
+      <category>Navegadores</category>
+      <description>Category: Navegadores
+App: Hop Browser
+Description: Navegador nativo com WebKit e servidor MCP local integrado, para agentes de IA trabalharem em um espaço separado enquanto você acompanha.
+Website: https://hop.800liangshan.com/
+Open Source: https://github.com/ldd502966120-ux/hop-browser-open
+Commit: Add Hop Browser to Browsers (#6222)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e87f11decc6d46434eb9774de1c365045056d665</description>
+      <content:encoded><![CDATA[Category: Navegadores<br/>App: Hop Browser<br/>Description: Navegador nativo com WebKit e servidor MCP local integrado, para agentes de IA trabalharem em um espaço separado enquanto você acompanha.<br/>Website: https://hop.800liangshan.com/<br/>Open Source: https://github.com/ldd502966120-ux/hop-browser-open<br/>Commit: Add Hop Browser to Browsers (#6222)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e87f11decc6d46434eb9774de1c365045056d665]]></content:encoded>
+    </item>
+    <item>
+      <title>Hydra Torrent</title>
+      <link>https://hydratorrent.org/mac.html</link>
+      <guid isPermaLink="false">708bd5e6ecf3694ed14061706adac09753ef4275:Hydra Torrent</guid>
+      <pubDate>Mon, 28 Dec 2026 08:21:46 GMT</pubDate>
+      <category>Ferramentas de Gerenciamento de Downloads</category>
+      <description>Category: Ferramentas de Gerenciamento de Downloads
+App: Hydra Torrent
+Description: Cliente BitTorrent de código aberto com kill switch de VPN, organização automática para Plex e Jellyfin e importação do qBittorrent. Assinado e notarizado, fica na barra de menus.
+Website: https://hydratorrent.org/mac.html
+Open Source: https://github.com/DelCtrlAlt33/hydra-torrent
+Commit: Add Hydra Torrent to Download Management Tools (#6218)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/708bd5e6ecf3694ed14061706adac09753ef4275</description>
+      <content:encoded><![CDATA[Category: Ferramentas de Gerenciamento de Downloads<br/>App: Hydra Torrent<br/>Description: Cliente BitTorrent de código aberto com kill switch de VPN, organização automática para Plex e Jellyfin e importação do qBittorrent. Assinado e notarizado, fica na barra de menus.<br/>Website: https://hydratorrent.org/mac.html<br/>Open Source: https://github.com/DelCtrlAlt33/hydra-torrent<br/>Commit: Add Hydra Torrent to Download Management Tools (#6218)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/708bd5e6ecf3694ed14061706adac09753ef4275]]></content:encoded>
+    </item>
+    <item>
+      <title>Detour</title>
+      <link>https://detourssh.com/</link>
+      <guid isPermaLink="false">7971fd5e65a6e4d098ccc23e37ad86d4348e5c12:Detour</guid>
+      <pubDate>Mon, 28 Dec 2026 08:13:03 GMT</pubDate>
+      <category>Aplicativos de Terminal</category>
+      <description>Category: Aplicativos de Terminal
+App: Detour
+Description: Cliente SSH e SFTP com sincronização criptografada via Git ou pasta compartilhada e permissões de acesso por servidor.
+Website: https://detourssh.com/
+Open Source: https://github.com/INotSleep/Detour
+Commit: Add Detour to Terminal Apps (#6217)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7971fd5e65a6e4d098ccc23e37ad86d4348e5c12</description>
+      <content:encoded><![CDATA[Category: Aplicativos de Terminal<br/>App: Detour<br/>Description: Cliente SSH e SFTP com sincronização criptografada via Git ou pasta compartilhada e permissões de acesso por servidor.<br/>Website: https://detourssh.com/<br/>Open Source: https://github.com/INotSleep/Detour<br/>Commit: Add Detour to Terminal Apps (#6217)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/7971fd5e65a6e4d098ccc23e37ad86d4348e5c12]]></content:encoded>
+    </item>
+    <item>
+      <title>Isola</title>
+      <link>https://github.com/petanikajj/Isola</link>
+      <guid isPermaLink="false">2e8e34a5e1ce03078d3467fc011fe3f1944b63b3:Isola</guid>
+      <pubDate>Mon, 28 Dec 2026 07:12:16 GMT</pubDate>
+      <category>Utilitários / Ferramentas da Barra de Menus</category>
+      <description>Category: Utilitários / Ferramentas da Barra de Menus
+App: Isola
+Description: App de código-fonte disponível que transforma o notch do MacBook em uma Dynamic Island para o que está tocando, indicadores de volume e brilho, uma prateleira de arquivos e widgets.
+Open Source: https://github.com/petanikajj/Isola
+Commit: Add Isola to Menu Bar Tools (#5543)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2e8e34a5e1ce03078d3467fc011fe3f1944b63b3</description>
+      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Isola<br/>Description: App de código-fonte disponível que transforma o notch do MacBook em uma Dynamic Island para o que está tocando, indicadores de volume e brilho, uma prateleira de arquivos e widgets.<br/>Open Source: https://github.com/petanikajj/Isola<br/>Commit: Add Isola to Menu Bar Tools (#5543)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2e8e34a5e1ce03078d3467fc011fe3f1944b63b3]]></content:encoded>
+    </item>
     <item>
       <title>Tabletist</title>
       <link>https://igor.works/tabletist/</link>
@@ -341,397 +739,6 @@ Open Source: https://github.com/serefkaynak/AITokenBar
 Commit: Add AI Token Bar to Menu Bar Tools (#6102)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff762c331707e20c2e24a1a512348ff8556e2b1</description>
       <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: AI Token Bar<br/>Description: Mostra os limites dos planos do Claude e do ChatGPT como dois anéis na barra de menus, com tokens, custo, orçamentos e histórico do Claude Code, Codex, Copilot, Gemini CLI e outras ferramentas de IA.<br/>Website: https://serefkaynak.github.io/AITokenBar/<br/>Open Source: https://github.com/serefkaynak/AITokenBar<br/>Commit: Add AI Token Bar to Menu Bar Tools (#6102)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/fff762c331707e20c2e24a1a512348ff8556e2b1]]></content:encoded>
-    </item>
-    <item>
-      <title>InputConfig</title>
-      <link>https://inputconfig.com</link>
-      <guid isPermaLink="false">e931215286c660ccb5aaba2c36a02adb23ed2efe:InputConfig</guid>
-      <pubDate>Mon, 21 Dec 2026 18:16:01 GMT</pubDate>
-      <category>Software para Jogos</category>
-      <description>Category: Software para Jogos
-App: InputConfig
-Description: Mapeador de controles, MIDI e teclado de código aberto que transforma controles de jogo e controles adaptativos em mouse e teclado, criado para acessibilidade.
-Website: https://inputconfig.com
-App Store: https://apps.apple.com/us/app/inputconfig/id6777759147
-Commit: Add InputConfig to Gaming Software (#6103)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e931215286c660ccb5aaba2c36a02adb23ed2efe</description>
-      <content:encoded><![CDATA[Category: Software para Jogos<br/>App: InputConfig<br/>Description: Mapeador de controles, MIDI e teclado de código aberto que transforma controles de jogo e controles adaptativos em mouse e teclado, criado para acessibilidade.<br/>Website: https://inputconfig.com<br/>App Store: https://apps.apple.com/us/app/inputconfig/id6777759147<br/>Commit: Add InputConfig to Gaming Software (#6103)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e931215286c660ccb5aaba2c36a02adb23ed2efe]]></content:encoded>
-    </item>
-    <item>
-      <title>Murmela</title>
-      <link>https://murmela.com</link>
-      <guid isPermaLink="false">2d5f63e5c51bf2769169b74d845c8c758840d537:Murmela</guid>
-      <pubDate>Mon, 21 Dec 2026 11:06:27 GMT</pubDate>
-      <category>Voz para Texto</category>
-      <description>Category: Voz para Texto
-App: Murmela
-Description: Ditado, tradução e transcrição de arquivos de código aberto que funcionam inteiramente no dispositivo, sem modo na nuvem e sem conta.
-Website: https://murmela.com
-Open Source: https://github.com/0561joni/murmela-app
-Commit: Add Murmela to Voice-to-Text (#6098)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537</description>
-      <content:encoded><![CDATA[Category: Voz para Texto<br/>App: Murmela<br/>Description: Ditado, tradução e transcrição de arquivos de código aberto que funcionam inteiramente no dispositivo, sem modo na nuvem e sem conta.<br/>Website: https://murmela.com<br/>Open Source: https://github.com/0561joni/murmela-app<br/>Commit: Add Murmela to Voice-to-Text (#6098)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d5f63e5c51bf2769169b74d845c8c758840d537]]></content:encoded>
-    </item>
-    <item>
-      <title>AgentBox</title>
-      <link>https://agent-box.sh</link>
-      <guid isPermaLink="false">592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd:AgentBox</guid>
-      <pubDate>Mon, 21 Dec 2026 04:01:06 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: AgentBox
-Description: App de barra de menus e CLI de código aberto que executa Claude Code, Codex ou qualquer agente em paralelo, cada um em uma caixa isolada no seu Mac ou na nuvem, com suas skills, memórias e assinatura.
-Website: https://agent-box.sh
-Open Source: https://github.com/madarco/agentbox
-Commit: Add AgentBox to AI Tools (#6074)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: AgentBox<br/>Description: App de barra de menus e CLI de código aberto que executa Claude Code, Codex ou qualquer agente em paralelo, cada um em uma caixa isolada no seu Mac ou na nuvem, com suas skills, memórias e assinatura.<br/>Website: https://agent-box.sh<br/>Open Source: https://github.com/madarco/agentbox<br/>Commit: Add AgentBox to AI Tools (#6074)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/592246abffe5fb1c5b4f6f3cff9dc4ecc930a7dd]]></content:encoded>
-    </item>
-    <item>
-      <title>KChess</title>
-      <link>https://ketansingrole.github.io/KChess/</link>
-      <guid isPermaLink="false">e6635da3589bcf9e5da92168051fbcfbc7835392:KChess</guid>
-      <pubDate>Mon, 21 Dec 2026 03:54:26 GMT</pubDate>
-      <category>Software para Jogos</category>
-      <description>Category: Software para Jogos
-App: KChess
-Description: App de xadrez de código aberto para jogar contra o Stockfish ou partidas ranqueadas no Lichess, revisar partidas com o Stockfish e treinar com puzzles do Lichess.
-Website: https://ketansingrole.github.io/KChess/
-Commit: Add KChess to Gaming Software (#6073)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392</description>
-      <content:encoded><![CDATA[Category: Software para Jogos<br/>App: KChess<br/>Description: App de xadrez de código aberto para jogar contra o Stockfish ou partidas ranqueadas no Lichess, revisar partidas com o Stockfish e treinar com puzzles do Lichess.<br/>Website: https://ketansingrole.github.io/KChess/<br/>Commit: Add KChess to Gaming Software (#6073)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6635da3589bcf9e5da92168051fbcfbc7835392]]></content:encoded>
-    </item>
-    <item>
-      <title>Deckle</title>
-      <link>https://kelvanic.com/products/deckle/</link>
-      <guid isPermaLink="false">af221336d88aad68feeaf9255838c5aeb0844928:Deckle</guid>
-      <pubDate>Mon, 21 Dec 2026 03:37:57 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Deckle
-Description: App da barra de menus que aplica uma textura de papel às telas do Mac sem interferir nos cliques.
-Website: https://kelvanic.com/products/deckle/
-Open Source: https://github.com/Kelvanic/deckle
-Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Deckle<br/>Description: App da barra de menus que aplica uma textura de papel às telas do Mac sem interferir nos cliques.<br/>Website: https://kelvanic.com/products/deckle/<br/>Open Source: https://github.com/Kelvanic/deckle<br/>Commit: Add Deckle to Menu Bar Tools in all five READMEs (#2332)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/af221336d88aad68feeaf9255838c5aeb0844928]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Intercom</title>
-      <link>https://github.com/Bill-Fei/ai-intercom</link>
-      <guid isPermaLink="false">2d2b505e3154de3eb35b6ce6f9983666956f254a:AI Intercom</guid>
-      <pubDate>Mon, 21 Dec 2026 03:29:27 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: AI Intercom
-Description: Assistente de voz em mandarim com reconhecimento de fala no dispositivo e opção de escolher um modelo compatível com a API da OpenAI.
-Open Source: https://github.com/Bill-Fei/ai-intercom
-Commit: Add AI Intercom to AI Tools (#6068)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: AI Intercom<br/>Description: Assistente de voz em mandarim com reconhecimento de fala no dispositivo e opção de escolher um modelo compatível com a API da OpenAI.<br/>Open Source: https://github.com/Bill-Fei/ai-intercom<br/>Commit: Add AI Intercom to AI Tools (#6068)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2d2b505e3154de3eb35b6ce6f9983666956f254a]]></content:encoded>
-    </item>
-    <item>
-      <title>Fidget</title>
-      <link>https://omesser.github.io/fidget/</link>
-      <guid isPermaLink="false">949d9078b6ab2a4e09aa0743d778374949901c38:Fidget</guid>
-      <pubDate>Mon, 21 Dec 2026 02:56:01 GMT</pubDate>
-      <category>Utilitários / Ferramentas gerais</category>
-      <description>Category: Utilitários / Ferramentas gerais
-App: Fidget
-Description: Um pet de desktop que você pode cutucar, arremessar ou possuir e controlar como um jogo de plataforma na sua área de trabalho, e que conversa com você no tom do personagem pelo agente de IA que você já usa.
-Website: https://omesser.github.io/fidget/
-Open Source: https://github.com/omesser/fidget
-Commit: Add Fidget to General Tools (#6043)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas gerais<br/>App: Fidget<br/>Description: Um pet de desktop que você pode cutucar, arremessar ou possuir e controlar como um jogo de plataforma na sua área de trabalho, e que conversa com você no tom do personagem pelo agente de IA que você já usa.<br/>Website: https://omesser.github.io/fidget/<br/>Open Source: https://github.com/omesser/fidget<br/>Commit: Add Fidget to General Tools (#6043)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/949d9078b6ab2a4e09aa0743d778374949901c38]]></content:encoded>
-    </item>
-    <item>
-      <title>Stay Awake Timer</title>
-      <link>https://github.com/sailjkeee/stay-awake-timer</link>
-      <guid isPermaLink="false">32657159288af4f5af586fca400246bd7e47fe97:Stay Awake Timer</guid>
-      <pubDate>Mon, 21 Dec 2026 02:53:30 GMT</pubDate>
-      <category>Utilitários / Ferramentas Relacionadas ao Sistema</category>
-      <description>Category: Utilitários / Ferramentas Relacionadas ao Sistema
-App: Stay Awake Timer
-Description: Evite que o Mac entre em repouso por um período definido e acompanhe a contagem regressiva na barra de menus.
-Open Source: https://github.com/sailjkeee/stay-awake-timer
-Commit: Add Stay Awake Timer to System Related Tools (#6022)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas Relacionadas ao Sistema<br/>App: Stay Awake Timer<br/>Description: Evite que o Mac entre em repouso por um período definido e acompanhe a contagem regressiva na barra de menus.<br/>Open Source: https://github.com/sailjkeee/stay-awake-timer<br/>Commit: Add Stay Awake Timer to System Related Tools (#6022)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/32657159288af4f5af586fca400246bd7e47fe97]]></content:encoded>
-    </item>
-    <item>
-      <title>LeanRows</title>
-      <link>https://abooodbah.github.io/leanrows/</link>
-      <guid isPermaLink="false">a52376d837a21ede6e0a84a51f580daea3d9e4b0:LeanRows</guid>
-      <pubDate>Sun, 20 Dec 2026 08:42:42 GMT</pubDate>
-      <category>Ferramentas de Leitura e Escrita / Outros</category>
-      <description>Category: Ferramentas de Leitura e Escrita / Outros
-App: LeanRows
-Description: Visualizador de código aberto para arquivos CSV, TSV, JSONL e de log grandes demais para o Excel, que mantém na memória apenas as linhas visíveis (a versão para macOS é uma prévia).
-Website: https://abooodbah.github.io/leanrows/
-Open Source: https://github.com/abooodbah/leanrows
-Commit: Add LeanRows to Others (#6034)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Leitura e Escrita / Outros<br/>App: LeanRows<br/>Description: Visualizador de código aberto para arquivos CSV, TSV, JSONL e de log grandes demais para o Excel, que mantém na memória apenas as linhas visíveis (a versão para macOS é uma prévia).<br/>Website: https://abooodbah.github.io/leanrows/<br/>Open Source: https://github.com/abooodbah/leanrows<br/>Commit: Add LeanRows to Others (#6034)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/a52376d837a21ede6e0a84a51f580daea3d9e4b0]]></content:encoded>
-    </item>
-    <item>
-      <title>UsageOS</title>
-      <link>https://usageos.app/</link>
-      <guid isPermaLink="false">15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b:UsageOS</guid>
-      <pubDate>Sun, 20 Dec 2026 08:00:38 GMT</pubDate>
-      <category>Utilitários / Produtividade</category>
-      <description>Category: Utilitários / Produtividade
-App: UsageOS
-Description: Rastreador de tempo de código aberto que mostra para onde vai seu tempo por app, site e projeto, com todos os dados guardados no seu Mac.
-Website: https://usageos.app/
-Open Source: https://github.com/f-gozie/usage-os
-Commit: Add UsageOS to Productivity (#6042)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b</description>
-      <content:encoded><![CDATA[Category: Utilitários / Produtividade<br/>App: UsageOS<br/>Description: Rastreador de tempo de código aberto que mostra para onde vai seu tempo por app, site e projeto, com todos os dados guardados no seu Mac.<br/>Website: https://usageos.app/<br/>Open Source: https://github.com/f-gozie/usage-os<br/>Commit: Add UsageOS to Productivity (#6042)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/15d1ed35f8a00ee8537bd45085cf40fc1b4bf12b]]></content:encoded>
-    </item>
-    <item>
-      <title>Pilot</title>
-      <link>https://www.pilotformac.com</link>
-      <guid isPermaLink="false">00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318:Pilot</guid>
-      <pubDate>Sat, 19 Dec 2026 06:09:57 GMT</pubDate>
-      <category>Utilitários / Gerenciamento de Janelas</category>
-      <description>Category: Utilitários / Gerenciamento de Janelas
-App: Pilot
-Description: Gerenciador de janelas em mosaico e lançador com IA, de código aberto, em que você define atalhos da tecla Hyper clicando em uma tecla na imagem do teclado e muda o tema da barra superior, do Dock, do cursor e dos apps de uma só vez.
-Website: https://www.pilotformac.com
-Open Source: https://github.com/banozz0/pilot
-Commit: Add Pilot to Window Management (#6027)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318</description>
-      <content:encoded><![CDATA[Category: Utilitários / Gerenciamento de Janelas<br/>App: Pilot<br/>Description: Gerenciador de janelas em mosaico e lançador com IA, de código aberto, em que você define atalhos da tecla Hyper clicando em uma tecla na imagem do teclado e muda o tema da barra superior, do Dock, do cursor e dos apps de uma só vez.<br/>Website: https://www.pilotformac.com<br/>Open Source: https://github.com/banozz0/pilot<br/>Commit: Add Pilot to Window Management (#6027)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/00c9fbd56c99f9fbdccd797e0aa3164fdf1e8318]]></content:encoded>
-    </item>
-    <item>
-      <title>Cydeck</title>
-      <link>https://github.com/oozoofrog/cydeck</link>
-      <guid isPermaLink="false">e6a8f9924faf7136cfaba01bc162f2ad5122a010:Cydeck</guid>
-      <pubDate>Fri, 18 Dec 2026 15:59:38 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Cydeck
-Description: Monitor nativo de hardware para a barra de menus do macOS em Swift e Metal, com esquemas internos do Mac, painel externo de E/S sem prompts de permissão e servidor MCP local de até 4 KiB para agentes de código.
-Open Source: https://github.com/oozoofrog/cydeck
-Commit: Add Cydeck to Menu Bar Tools in five languages (#5995)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6a8f9924faf7136cfaba01bc162f2ad5122a010</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Cydeck<br/>Description: Monitor nativo de hardware para a barra de menus do macOS em Swift e Metal, com esquemas internos do Mac, painel externo de E/S sem prompts de permissão e servidor MCP local de até 4 KiB para agentes de código.<br/>Open Source: https://github.com/oozoofrog/cydeck<br/>Commit: Add Cydeck to Menu Bar Tools in five languages (#5995)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/e6a8f9924faf7136cfaba01bc162f2ad5122a010]]></content:encoded>
-    </item>
-    <item>
-      <title>HyperFrames Studio</title>
-      <link>https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac</link>
-      <guid isPermaLink="false">65318e63c34208f6e06e0a61e600f5f3e166df94:HyperFrames Studio</guid>
-      <pubDate>Fri, 18 Dec 2026 15:58:30 GMT</pubDate>
-      <category>Ferramentas de Áudio e Vídeo</category>
-      <description>Category: Ferramentas de Áudio e Vídeo
-App: HyperFrames Studio
-Description: Editor de vídeo com IA que cria, edita e refaz vídeos a partir de um prompt, das suas próprias gravações ou de qualquer vídeo que você queira refazer, com legendas animadas e o seu próprio Claude Code ou Codex, baseado no framework open source HyperFrames.
-Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac
-Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94</description>
-      <content:encoded><![CDATA[Category: Ferramentas de Áudio e Vídeo<br/>App: HyperFrames Studio<br/>Description: Editor de vídeo com IA que cria, edita e refaz vídeos a partir de um prompt, das suas próprias gravações ou de qualquer vídeo que você queira refazer, com legendas animadas e o seu próprio Claude Code ou Codex, baseado no framework open source HyperFrames.<br/>Website: https://hyperframes.studio/?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-mac<br/>Commit: Add HyperFrames Studio to Audio and Video Tools (#4972)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/65318e63c34208f6e06e0a61e600f5f3e166df94]]></content:encoded>
-    </item>
-    <item>
-      <title>Brasseur</title>
-      <link>https://brasseur.0xdba.dev/</link>
-      <guid isPermaLink="false">4343fa498caff5b29926c38dd14f6b6d4db77158:Brasseur</guid>
-      <pubDate>Fri, 18 Dec 2026 15:27:22 GMT</pubDate>
-      <category>Mercados de Apps de Terceiros / Gerenciadores de Pacotes</category>
-      <description>Category: Mercados de Apps de Terceiros / Gerenciadores de Pacotes
-App: Brasseur
-Description: App de código aberto para a barra de menus que mantém apps e pacotes do Homebrew sempre atualizados e só atualiza os que estão em uso depois que você termina de usá-los.
-Website: https://brasseur.0xdba.dev/
-Open Source: https://github.com/dorianbayart/brasseur
-Commit: Add Brasseur to Package Managers (#6007)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158</description>
-      <content:encoded><![CDATA[Category: Mercados de Apps de Terceiros / Gerenciadores de Pacotes<br/>App: Brasseur<br/>Description: App de código aberto para a barra de menus que mantém apps e pacotes do Homebrew sempre atualizados e só atualiza os que estão em uso depois que você termina de usá-los.<br/>Website: https://brasseur.0xdba.dev/<br/>Open Source: https://github.com/dorianbayart/brasseur<br/>Commit: Add Brasseur to Package Managers (#6007)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/4343fa498caff5b29926c38dd14f6b6d4db77158]]></content:encoded>
-    </item>
-    <item>
-      <title>MacQoL</title>
-      <link>https://github.com/ThiloICNS/MacQoL</link>
-      <guid isPermaLink="false">ec22db2ba8392b081e0862a72f4279b5d0b394a8:MacQoL</guid>
-      <pubDate>Fri, 18 Dec 2026 13:33:55 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: MacQoL
-Description: Kit de ferramentas de código aberto para a barra de menus com encaixe e layouts de janelas, histórico da área de transferência, OCR e capturas de tela fixadas que se atualizam ao vivo.
-Open Source: https://github.com/ThiloICNS/MacQoL
-Commit: Add MacQoL to Menu Bar Tools (#6006)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec22db2ba8392b081e0862a72f4279b5d0b394a8</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: MacQoL<br/>Description: Kit de ferramentas de código aberto para a barra de menus com encaixe e layouts de janelas, histórico da área de transferência, OCR e capturas de tela fixadas que se atualizam ao vivo.<br/>Open Source: https://github.com/ThiloICNS/MacQoL<br/>Commit: Add MacQoL to Menu Bar Tools (#6006)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ec22db2ba8392b081e0862a72f4279b5d0b394a8]]></content:encoded>
-    </item>
-    <item>
-      <title>Ramo</title>
-      <link>https://ramogit.app</link>
-      <guid isPermaLink="false">2cd242d4dfbd2e91d1f58b853320fc78a362ab4f:Ramo</guid>
-      <pubDate>Fri, 18 Dec 2026 11:59:40 GMT</pubDate>
-      <category>Ferramentas para Desenvolvedores / Controle de Versão</category>
-      <description>Category: Ferramentas para Desenvolvedores / Controle de Versão
-App: Ramo
-Description: Cliente Git nativo em Swift para macOS com linha do tempo de Undo de 30 dias, simulação de merge/rebase e resolução visual de conflitos.
-Website: https://ramogit.app
-Commit: Add Ramo to Version Control (#5140)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f</description>
-      <content:encoded><![CDATA[Category: Ferramentas para Desenvolvedores / Controle de Versão<br/>App: Ramo<br/>Description: Cliente Git nativo em Swift para macOS com linha do tempo de Undo de 30 dias, simulação de merge/rebase e resolução visual de conflitos.<br/>Website: https://ramogit.app<br/>Commit: Add Ramo to Version Control (#5140)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/2cd242d4dfbd2e91d1f58b853320fc78a362ab4f]]></content:encoded>
-    </item>
-    <item>
-      <title>TidyLeft</title>
-      <link>https://github.com/seanay-sys/tidyleft</link>
-      <guid isPermaLink="false">67f4c9ab0de60d695ebc3059e56e61069c1ec7fe:TidyLeft</guid>
-      <pubDate>Fri, 18 Dec 2026 09:08:00 GMT</pubDate>
-      <category>Utilitários / Limpeza e desinstalação</category>
-      <description>Category: Utilitários / Limpeza e desinstalação
-App: TidyLeft
-Description: Limpador de código aberto que desinstala apps com seus arquivos, encontra restos de apps já apagados, limpa caches de desenvolvimento, mostra o uso de disco e redefine ajustes corrompidos, movendo tudo para a Lixeira.
-Open Source: https://github.com/seanay-sys/tidyleft
-Commit: Add TidyLeft to Cleanup and Uninstall (#4820)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/67f4c9ab0de60d695ebc3059e56e61069c1ec7fe</description>
-      <content:encoded><![CDATA[Category: Utilitários / Limpeza e desinstalação<br/>App: TidyLeft<br/>Description: Limpador de código aberto que desinstala apps com seus arquivos, encontra restos de apps já apagados, limpa caches de desenvolvimento, mostra o uso de disco e redefine ajustes corrompidos, movendo tudo para a Lixeira.<br/>Open Source: https://github.com/seanay-sys/tidyleft<br/>Commit: Add TidyLeft to Cleanup and Uninstall (#4820)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/67f4c9ab0de60d695ebc3059e56e61069c1ec7fe]]></content:encoded>
-    </item>
-    <item>
-      <title>7-Zip for Mac</title>
-      <link>https://github.com/marekkijo/7zip-mac</link>
-      <guid isPermaLink="false">bb234c8aad40d44da38346d96c80683959eabbbe:7-Zip for Mac</guid>
-      <pubDate>Thu, 17 Dec 2026 14:26:14 GMT</pubDate>
-      <category>Utilitários / Ferramentas de Organização de Arquivos</category>
-      <description>Category: Utilitários / Ferramentas de Organização de Arquivos
-App: 7-Zip for Mac
-Description: Port nativo do gerenciador de arquivos do 7-Zip que permite navegar em arquivos compactados antes de extrair, com menu no Finder e checksums.
-Open Source: https://github.com/marekkijo/7zip-mac
-Commit: Add 7-Zip for Mac (#5976)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas de Organização de Arquivos<br/>App: 7-Zip for Mac<br/>Description: Port nativo do gerenciador de arquivos do 7-Zip que permite navegar em arquivos compactados antes de extrair, com menu no Finder e checksums.<br/>Open Source: https://github.com/marekkijo/7zip-mac<br/>Commit: Add 7-Zip for Mac (#5976)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/bb234c8aad40d44da38346d96c80683959eabbbe]]></content:encoded>
-    </item>
-    <item>
-      <title>PianoFlow</title>
-      <link>https://github.com/samuelsluiter-cyber/PianoFlow</link>
-      <guid isPermaLink="false">64f7dbbe608e89dbc8f9dd430184d806e2256de5:PianoFlow</guid>
-      <pubDate>Thu, 17 Dec 2026 13:47:22 GMT</pubDate>
-      <category>Educação</category>
-      <description>Category: Educação
-App: PianoFlow
-Description: Aplicativo macOS em SwiftUI sem dependências para aprender piano, com partituras vetoriais, visão cascata, teclado MIDI e detecção acústica de notas por microfone, além de catálogo gratuito do Mutopia.
-Open Source: https://github.com/samuelsluiter-cyber/PianoFlow
-Commit: Add PianoFlow to Education (#5965)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5</description>
-      <content:encoded><![CDATA[Category: Educação<br/>App: PianoFlow<br/>Description: Aplicativo macOS em SwiftUI sem dependências para aprender piano, com partituras vetoriais, visão cascata, teclado MIDI e detecção acústica de notas por microfone, além de catálogo gratuito do Mutopia.<br/>Open Source: https://github.com/samuelsluiter-cyber/PianoFlow<br/>Commit: Add PianoFlow to Education (#5965)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/64f7dbbe608e89dbc8f9dd430184d806e2256de5]]></content:encoded>
-    </item>
-    <item>
-      <title>Supermessage</title>
-      <link>https://github.com/tairabun/supermessage</link>
-      <guid isPermaLink="false">8d577bc69df7760d8cc8c3405c851217759d1a10:Supermessage</guid>
-      <pubDate>Thu, 17 Dec 2026 04:18:42 GMT</pubDate>
-      <category>Comunicação / Colaboração e Ferramentas de Equipe</category>
-      <description>Category: Comunicação / Colaboração e Ferramentas de Equipe
-App: Supermessage
-Description: Cliente do Apple Mensagens focado no teclado, com busca local rápida e assistente de IA opcional com o seu próprio modelo.
-Open Source: https://github.com/tairabun/supermessage
-Commit: Add Supermessage to Communication (#5961)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d577bc69df7760d8cc8c3405c851217759d1a10</description>
-      <content:encoded><![CDATA[Category: Comunicação / Colaboração e Ferramentas de Equipe<br/>App: Supermessage<br/>Description: Cliente do Apple Mensagens focado no teclado, com busca local rápida e assistente de IA opcional com o seu próprio modelo.<br/>Open Source: https://github.com/tairabun/supermessage<br/>Commit: Add Supermessage to Communication (#5961)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/8d577bc69df7760d8cc8c3405c851217759d1a10]]></content:encoded>
-    </item>
-    <item>
-      <title>Lighter</title>
-      <link>https://github.com/416rehman/Lighter</link>
-      <guid isPermaLink="false">3310266ef736d35314caa122e28b6a5a5caf078b:Lighter</guid>
-      <pubDate>Thu, 17 Dec 2026 04:02:36 GMT</pubDate>
-      <category>Utilitários / Ferramentas do Finder</category>
-      <description>Category: Utilitários / Ferramentas do Finder
-App: Lighter
-Description: Aplicativo nativo em Rust de código aberto com ação no Finder, CLI e interface web local para comprimir e converter 136 formatos offline.
-Open Source: https://github.com/416rehman/Lighter
-Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas do Finder<br/>App: Lighter<br/>Description: Aplicativo nativo em Rust de código aberto com ação no Finder, CLI e interface web local para comprimir e converter 136 formatos offline.<br/>Open Source: https://github.com/416rehman/Lighter<br/>Commit: Add Lighter to Finder Tools (EN/ZH/JA/KO/PT) (#5960)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/3310266ef736d35314caa122e28b6a5a5caf078b]]></content:encoded>
-    </item>
-    <item>
-      <title>SnipToss</title>
-      <link>https://github.com/Moy339339/SnipToss</link>
-      <guid isPermaLink="false">24580bb70e9ce51022ef5c682ebed793e522d25d:SnipToss</guid>
-      <pubDate>Thu, 17 Dec 2026 03:51:00 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: SnipToss
-Description: App de código aberto para fixar notas em imagens, vídeos ou qualquer coisa na tela e entregá-las à IA como uma única imagem ou como arquivos que o Claude Code e o Codex conseguem ler.
-Open Source: https://github.com/Moy339339/SnipToss
-Commit: Add SnipToss to AI Tools (#4198)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: SnipToss<br/>Description: App de código aberto para fixar notas em imagens, vídeos ou qualquer coisa na tela e entregá-las à IA como uma única imagem ou como arquivos que o Claude Code e o Codex conseguem ler.<br/>Open Source: https://github.com/Moy339339/SnipToss<br/>Commit: Add SnipToss to AI Tools (#4198)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/24580bb70e9ce51022ef5c682ebed793e522d25d]]></content:encoded>
-    </item>
-    <item>
-      <title>Pi Bot</title>
-      <link>https://pibot.space</link>
-      <guid isPermaLink="false">cc3d506a692e7adea33ee83cf4b8c239710f0d6b:Pi Bot</guid>
-      <pubDate>Thu, 17 Dec 2026 03:44:50 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: Pi Bot
-Description: Aplicativo de código aberto e local-first para equipes de agentes de IA que executa Claude Code, Codex, Cursor, Ollama e suas próprias chaves em sandbox do sistema, com rotinas de verificação com 0 tokens, MCP e aprovação no celular.
-Website: https://pibot.space
-Open Source: https://github.com/w01fb0ss/PiBot
-Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Pi Bot<br/>Description: Aplicativo de código aberto e local-first para equipes de agentes de IA que executa Claude Code, Codex, Cursor, Ollama e suas próprias chaves em sandbox do sistema, com rotinas de verificação com 0 tokens, MCP e aprovação no celular.<br/>Website: https://pibot.space<br/>Open Source: https://github.com/w01fb0ss/PiBot<br/>Commit: Add Pi Bot to AI Tools (EN/ZH/JA/KO/PT) (#5958)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/cc3d506a692e7adea33ee83cf4b8c239710f0d6b]]></content:encoded>
-    </item>
-    <item>
-      <title>DualSenseMac</title>
-      <link>https://github.com/samuelsluiter-cyber/DualSenseMac</link>
-      <guid isPermaLink="false">09bddaee7e65b2ac852fb69a584e1814f65b3a1e:DualSenseMac</guid>
-      <pubDate>Wed, 16 Dec 2026 09:45:01 GMT</pubDate>
-      <category>Software para Jogos</category>
-      <description>Category: Software para Jogos
-App: DualSenseMac
-Description: Aplicativo nativo em Swift 6 para macOS para controles PS5 DualSense e DualShock 4, com gatilhos adaptáveis personalizados, Audio-to-Haptics ao vivo via USB-C (sem BlackHole), controle completo do Mac e ponte UDP para Wine/CrossOver.
-Open Source: https://github.com/samuelsluiter-cyber/DualSenseMac
-Commit: Add DualSenseMac to Gaming Software (#5948)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09bddaee7e65b2ac852fb69a584e1814f65b3a1e</description>
-      <content:encoded><![CDATA[Category: Software para Jogos<br/>App: DualSenseMac<br/>Description: Aplicativo nativo em Swift 6 para macOS para controles PS5 DualSense e DualShock 4, com gatilhos adaptáveis personalizados, Audio-to-Haptics ao vivo via USB-C (sem BlackHole), controle completo do Mac e ponte UDP para Wine/CrossOver.<br/>Open Source: https://github.com/samuelsluiter-cyber/DualSenseMac<br/>Commit: Add DualSenseMac to Gaming Software (#5948)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/09bddaee7e65b2ac852fb69a584e1814f65b3a1e]]></content:encoded>
-    </item>
-    <item>
-      <title>Holler</title>
-      <link>https://fermium.ltd.uk/apps/holler/</link>
-      <guid isPermaLink="false">302c002aeb824606ac1a440ca88c9c1776ea5c98:Holler</guid>
-      <pubDate>Wed, 16 Dec 2026 09:31:55 GMT</pubDate>
-      <category>Ferramentas de IA</category>
-      <description>Category: Ferramentas de IA
-App: Holler
-Description: Notificações grandes e sonoras para agentes de IA: um sinal sonoro, uma mensagem falada e texto grande na tela, por meio de um servidor MCP local ou API HTTP.
-Website: https://fermium.ltd.uk/apps/holler/
-Open Source: https://github.com/Fermium/holler
-Commit: Add Holler to AI Tools (#5943)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/302c002aeb824606ac1a440ca88c9c1776ea5c98</description>
-      <content:encoded><![CDATA[Category: Ferramentas de IA<br/>App: Holler<br/>Description: Notificações grandes e sonoras para agentes de IA: um sinal sonoro, uma mensagem falada e texto grande na tela, por meio de um servidor MCP local ou API HTTP.<br/>Website: https://fermium.ltd.uk/apps/holler/<br/>Open Source: https://github.com/Fermium/holler<br/>Commit: Add Holler to AI Tools (#5943)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/302c002aeb824606ac1a440ca88c9c1776ea5c98]]></content:encoded>
-    </item>
-    <item>
-      <title>Peel Good Inc.</title>
-      <link>https://fermium.ltd.uk/apps/peel-good-inc/</link>
-      <guid isPermaLink="false">11c7a21397c77dd71373f1d9af95466beffd7144:Peel Good Inc.</guid>
-      <pubDate>Wed, 16 Dec 2026 09:29:15 GMT</pubDate>
-      <category>Utilitários / Ferramentas da Barra de Menus</category>
-      <description>Category: Utilitários / Ferramentas da Barra de Menus
-App: Peel Good Inc.
-Description: Aplicativo de barra de menus que imprime qualquer PDF, captura de tela ou SVG como etiqueta de impressora térmica, com suporte nativo a Zebra ZPL.
-Website: https://fermium.ltd.uk/apps/peel-good-inc/
-Open Source: https://github.com/Fermium/peel-good-inc
-Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144</description>
-      <content:encoded><![CDATA[Category: Utilitários / Ferramentas da Barra de Menus<br/>App: Peel Good Inc.<br/>Description: Aplicativo de barra de menus que imprime qualquer PDF, captura de tela ou SVG como etiqueta de impressora térmica, com suporte nativo a Zebra ZPL.<br/>Website: https://fermium.ltd.uk/apps/peel-good-inc/<br/>Open Source: https://github.com/Fermium/peel-good-inc<br/>Commit: Add Peel Good Inc. to Menu Bar Tools (#5942)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/11c7a21397c77dd71373f1d9af95466beffd7144]]></content:encoded>
-    </item>
-    <item>
-      <title>Hyperbox</title>
-      <link>https://hyperbox.email</link>
-      <guid isPermaLink="false">ab3d575f5a9a7d02addb4e4c27298a91407f75fc:Hyperbox</guid>
-      <pubDate>Wed, 16 Dec 2026 09:22:15 GMT</pubDate>
-      <category>Comunicação / Clientes de E-mail</category>
-      <description>Category: Comunicação / Clientes de E-mail
-App: Hyperbox
-Description: Cliente de e-mail e calendário de código aberto escrito em Rust e Qt, com busca offline e e-mails HTML desenhados sem web view.
-Website: https://hyperbox.email
-Open Source: https://github.com/daedlock/hyperbox
-Commit: Add Hyperbox to Email Clients (#5939)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc</description>
-      <content:encoded><![CDATA[Category: Comunicação / Clientes de E-mail<br/>App: Hyperbox<br/>Description: Cliente de e-mail e calendário de código aberto escrito em Rust e Qt, com busca offline e e-mails HTML desenhados sem web view.<br/>Website: https://hyperbox.email<br/>Open Source: https://github.com/daedlock/hyperbox<br/>Commit: Add Hyperbox to Email Clients (#5939)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/ab3d575f5a9a7d02addb4e4c27298a91407f75fc]]></content:encoded>
     </item>
   </channel>
 </rss>
