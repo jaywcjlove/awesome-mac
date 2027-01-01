@@ -1492,6 +1492,7 @@ Awesome Mac
 * [Dynamic Menu Bar](https://dynamicmenubar.com) - macOS 메뉴 막대의 색과 모양을 바꾸는 도구. 화면에 맞춘 실시간 색상, 그라데이션, 음악 비주얼라이저, 앱별 프로필.
 * [DynamicHorizon](https://dynamichorizon.app) - 노치 영역에 미디어 제어, 알림, 시스템 표시를 추가하는 도구.
 * [FestiveLights](https://www.blackbox.ms/festive/en/) - 메뉴 막대 아래와 Dock에 크리스마스 조명을 달고 창 위에 눈이 쌓이게 하는 도구. [![][OSS]](https://github.com/krystofbe/festive-lights) ![][FREE] ![][NAT]
+* [FocusNotch](https://focusnotch.dev/) - 로컬 학습 시간 추적, Spotify/Apple Music/YouTube 미디어 제어, 오프라인 AVAudioEngine 집중 사운드가 포함된 뽀모도로, Apple 캘린더, 온디바이스 Vision OCR, macOS 26/27 호환 메뉴 막대 아이콘 숨기기 기능을 갖춘 네이티브 SwiftUI/AppKit 노치 허브(무료 버전 + 일회성 Pro). ![][NAT]
 * [Frostline](https://yorben.me/frostline/) - 모든 창 위에 눈이 쌓이고, 작은 빨간 제설차가 가끔 와서 눈을 밀어 떨어뜨리는 앱. Windows도 지원. [![][OSS]](https://github.com/Yvsleyen00941/Frostline) ![][FREE]
 * [Glowbar](https://kombuchelada.github.io/glowbar/) - GIGABYTE AORUS FO 시리즈 모니터의 RGB LED 라이트 바를 제어하는 오픈 소스 메뉴 막대 앱으로, CLI와 Home Assistant를 지원합니다. [![][OSS]](https://github.com/Kombuchelada/glowbar) ![][FREE] ![][NAT]
 * [GravityBox](https://github.com/Enzoo404/gravitybox) - Google Antigravity용 네이티브 Swift 메뉴 막대 패널 및 콘솔로, 5시간/주간 할당량 모니터링, 실시간 생성 텔레메트리 HUD, API 비용 분석, 안전한 계정 전환 및 HTTP 프록시를 지원합니다. [![][OSS]](https://github.com/Enzoo404/gravitybox) ![][FREE] ![][NAT]
