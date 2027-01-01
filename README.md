@@ -1867,6 +1867,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Nightbar](https://nightbar.app) - Makes the menu bar black with white icons on any wallpaper, so the notch blends in. ![][FREE] ![][NAT]
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - Control center around the MacBook notch with system metrics, media controls, quick notes, screen recording and task profiles. [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
 * [Notchly](https://notchly.xyz) - Lightweight Dynamic Island for macOS with AI coding agent notifications. [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
+* [Notcholino](https://notcholino.giulapi.dev) - Notch app you fill yourself: pick buttons from a plugin store, add whole pages such as sticky notes or a teleprompter, or write your own with the SDK. [![][OSS]](https://github.com/Peppe37/Notcholino) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - Turns the MacBook notch into live activities and a command center for music, files, clipboard, calendar, notes and tools. [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - Open-source menu bar app for monitoring remote NVIDIA GPU servers over SSH. [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
 * [One Thing](https://sindresorhus.com/one-thing) - Put a single task or goal in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id1604176982?platform=mac)
