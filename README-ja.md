@@ -1778,6 +1778,7 @@ Awesome Mac
 * [Storbit](https://wangchujiang.com/storbit/) - ディスクの使用量と空き容量をメニューバーに表示し、残量が少なくなると通知します。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6850116642?platform=mac)
 * [BeardedSpice](https://github.com/beardedspice/beardedspice) - メディアキーでWebプレーヤーや一部アプリの再生を操作できるツール。 [![][OSS]](https://github.com/beardedspice/beardedspice) ![][FREE]
 * [Blink](https://github.com/megootronic/Blink) - メニューバーで実行中の開発サーバーと iOS シミュレータを見守る小さなロボット。ターミナルに戻らずにサーバーを再起動できる。 [![][OSS]](https://github.com/megootronic/Blink) ![][FREE] ![][NAT]
+* [Blobkin](https://blobkin.app) - Claude Code や Codex の作業中に一緒に運動し、セッションに質問があると手を振って知らせ、利用上限をクッキーで表示するオープンソースのデスクトップペット。 [![][OSS]](https://github.com/hailq/blobkin) ![][FREE] ![][NAT]
 * [Boring Notch](https://theboring.name/) - MacBookのノッチを音楽とファイルコントロールセンターに変える。 [![][OSS]](https://github.com/TheBoredTeam/boring.notch) ![][FREE]
 * [Not Boring Notch](https://github.com/AllenReder/not-boring-notch) - コーディングエージェント（Claude Code、Codex、pi、OpenCode）の状態、同期歌詞付きの音楽、ファイルシェルフ、アプリランチャーをまとめたノッチアプリ。 [![][OSS]](https://github.com/AllenReder/not-boring-notch) ![][FREE] ![][NAT]
 * [Bye AppQuit](https://github.com/designsbymuzeer/Bye-Mac-App) - 実行中のプロセスを素早く表示・終了するためのミニマルなメニューバーアプリ。 [![][OSS]](https://github.com/designsbymuzeer/Bye-Mac-App) ![][FREE]
