@@ -1849,6 +1849,7 @@ Awesome Mac
 * [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) - システム指標、メディア操作、クイックメモ、画面収録、タスクプロファイルを備えた、MacBookのノッチを中心としたコントロールセンター。 [![][OSS]](https://github.com/systemAdmin-ai/NotchDeck) ![][FREE] ![][NAT]
 * [Notchly](https://notchly.xyz) - AIコーディングエージェント通知に対応した、macOS向けの軽量なDynamic Island。 [![][OSS]](https://github.com/Notchly/Notchly) ![][FREE] ![][NAT]
 * [NØTH](https://github.com/manugowda19/noth) - MacBookのノッチを、音楽・ファイル・クリップボード・カレンダー・メモ・ツールをまとめたライブアクティビティとコマンドセンターに変えるアプリ。 [![][OSS]](https://github.com/manugowda19/noth) ![][FREE] ![][NAT]
+* [ntfy-mac](https://github.com/jkrumm/ntfy-mac) - 履歴検索とおやすみ時間に対応し、スクリプトやコーディングエージェント向けの JSON CLI を備えたオープンソースの ntfy クライアント。 [![][OSS]](https://github.com/jkrumm/ntfy-mac) ![][FREE] ![][NAT]
 * [NVBeacon](https://jaein4722.github.io/NVBeacon/) - SSH経由でリモートのNVIDIA GPUサーバーを監視するオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/jaein4722/NVBeacon) ![][FREE] ![][NAT]
 * [One Thing](https://sindresorhus.com/one-thing) - メニューバーに1つのタスクや目標を表示。 ![][FREE] [![][APP]](https://apps.apple.com/app/id1604176982?platform=mac)
 * [One Switch](https://fireball.studio/oneswitch) - Macのメニューバーにさまざまなスイッチを追加するメニューバーアプリ。
