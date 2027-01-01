@@ -871,6 +871,7 @@ Awesome Mac
 * [Relay](https://github.com/ahmetcankacar54/relay) - 在多个账号之间切换 Claude 应用，在所有账号上保留 Claude Code 历史，并查看每个账号的 5 小时和每周限额。 [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
 * [Rota](https://github.com/psardana/rota) - 开源的守门工具，带菜单栏应用，告诉 Claude Code、Codex 等编程智能体何时可以使用 Mac 的 CPU、内存和 GPU，并让它们的任务避开你预留的时间。 [![][OSS]](https://github.com/psardana/rota) ![][FREE] ![][NAT]
 * [MiniClaw](https://miniclaw.bot) - 具备记忆和自动化能力的本地优先个人 AI 代理。 ![][FREE]
+* [MinoMeter](https://minodeck.com/minometer) - 在菜单栏显示 Claude Code 和 Codex 的剩余额度及重置时间，并可开启悬浮小组件。 ![][FREE]
 * [Miolo](https://miolo.migsilva.dev) - 开源个人 AI 智能体应用，每个机器人负责你工作的一部分，行动前先征求你的同意，并把学到的内容存入同一份记忆。 [![][OSS]](https://github.com/migsilva89/miolo) ![][FREE]
 * [MLX Stack](https://github.com/mukhanov/mlx-stack) - 原生菜单栏应用：按内存预算加载 MLX 与 llama.cpp 模型，为编程智能体提供本机 OpenAI/Anthropic 兼容 API、配置备份与恢复及实时监控。 [![][OSS]](https://github.com/mukhanov/mlx-stack) ![][FREE] ![][NAT]
 * [MoMo Agent](https://github.com/Miri-Labs/MoMo-Agent) - 专为 Apple Watch、iPhone 与 Mac 原生打造的开源自托管全天候个人智能体，支持端侧 CoreML 免费语音转录、内置 Tailscale 与多级双链 Markdown 记忆库。 [![][OSS]](https://github.com/Miri-Labs/MoMo-Agent) ![][FREE] ![][NAT]
