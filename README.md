@@ -1029,6 +1029,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [AppIconBuilder](https://apps.apple.com/app/shotbuilder/id1294179975?platform=mac) - Export icons for multi-platform[![][APP]](https://apps.apple.com/app/shotbuilder/id1294179975?platform=mac)
 * [uPic](https://github.com/gee1k/uPic) - macOS native app, powerful terse image hosting client. [![][OSS] ![][FREE]](https://github.com/gee1k/uPic)
 * [Vaquero](https://github.com/BitWise-0x/Vaquero) - Learns a face from a few photos, then finds every photo and video of that person in your folders, fully offline. [![][OSS]](https://github.com/BitWise-0x/Vaquero) ![][FREE]
+* [ViewRS](https://github.com/pandaJS404/ViewRS) - Fast, minimalist GPU-accelerated image viewer built with Rust and GPUI supporting 43 formats (24 RAW previews, SVG/JXL/AVIF), native OCR, and EXIF/AI metadata. [![][OSS]](https://github.com/pandaJS404/ViewRS) ![][FREE] ![][NAT]
 * [Zipic](https://zipic.app/) - Batch image compression tool with presets and automation.
 
 ## AI Tools
