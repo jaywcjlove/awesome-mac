@@ -1932,6 +1932,7 @@ Awesome Mac
 * [Luster](https://atelier-astra.github.io/luster/) - 無料・オープンソースのネイティブ SwiftUI 製 Mac クリーナー。マルチコア APFS ツリーマップによる容量分析、Docker/Podman やローカル LLM の整理、アプリアンインストーラー、アクティブポート監視を備え、ゴミ箱移動＋取り消し対応・テレメトリーなし。 [![][OSS]](https://github.com/atelier-astra/luster) ![][FREE] ![][NAT]
 * [Mac Cache Cleaner](https://github.com/kaunteya/MacCacheCleaner) - Mac用キャッシュクリーナー。 [![][OSS]](https://github.com/kaunteya/MacCacheCleaner) ![][FREE]
 * [MAC-LIMPO](https://alexkads.github.io/MAC-LIMPO/) - Xcode、Docker、シミュレータ、node_modules などの開発者向けキャッシュを掃除するメニューバーアプリ。2D/3D のツリーマップでディスク使用量を表示。 [![][OSS]](https://github.com/alexkads/MAC-LIMPO) ![][FREE]
+* [mac-ops](https://github.com/seunggabi/mac-ops) - launchd が 1 時間ごとに実行するオープンソースの CLI。古いキャッシュ、一時ファイル、ログを専用のゴミ箱に移し、72 時間以内なら項目単位でも実行単位でも復元できる。 [![][OSS]](https://github.com/seunggabi/mac-ops) ![][FREE]
 * [MacClean](https://github.com/jinglings/MacClean) - WeChat メディア、システムデータ、Xcode や AI のキャッシュを確認してから削除できる無料のローカル Mac ディスククリーナー。 [![][OSS]](https://github.com/jinglings/MacClean) ![][FREE]
 * [MacDirStat](https://github.com/phalladar/MacDirStat) - 何が容量を占めているかをインタラクティブなツリーマップで表示する、WinDirStatに着想を得たオープンソースのディスク容量アナライザー。 [![][OSS]](https://github.com/phalladar/MacDirStat) ![][FREE]
 * [MacSift](https://lcharvol.github.io/MacSift/) - ファイルをアプリごとにまとめてゴミ箱へ移動するオープンソースのディスククリーナー。 [![][OSS]](https://github.com/Lcharvol/MacSift) ![][FREE]

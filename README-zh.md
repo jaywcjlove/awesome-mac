@@ -2075,6 +2075,7 @@ Awesome Mac
 * [Luster](https://atelier-astra.github.io/luster/) - 免费开源的原生 SwiftUI Mac 清理与维护工具，集成多核 APFS 矩形树图空间分析、Docker/Podman 与本地大模型清理、应用彻底卸载及实时活动端口监控，默认移入废纸篓可撤销且零遥测。 [![][OSS]](https://github.com/atelier-astra/luster) ![][FREE] ![][NAT]
 * [Mac Cache Cleaner](https://github.com/kaunteya/MacCacheCleaner) - 缓存清理工具 [![][OSS]](https://github.com/kaunteya/MacCacheCleaner) ![][FREE]
 * [MAC-LIMPO](https://alexkads.github.io/MAC-LIMPO/) - 面向开发者的菜单栏清理工具，清理 Xcode、Docker、模拟器、node_modules 等缓存，并用 2D/3D 矩形树图展示磁盘占用。 [![][OSS]](https://github.com/alexkads/MAC-LIMPO) ![][FREE]
+* [mac-ops](https://github.com/seunggabi/mac-ops) - 开源命令行工具，由 launchd 每小时运行一次，把旧缓存、临时文件和日志移入自带的回收站，72 小时内可恢复单个项目或整次运行。 [![][OSS]](https://github.com/seunggabi/mac-ops) ![][FREE]
 * [MacClean](https://github.com/jinglings/MacClean) - 免费本地 Mac 清理工具，可先查看微信媒体、系统数据与 Xcode/AI 缓存再清理。 [![][OSS]](https://github.com/jinglings/MacClean) ![][FREE]
 * [MacDirStat](https://github.com/phalladar/MacDirStat) - 受 WinDirStat 启发的开源磁盘空间分析工具，用交互式矩形树图展示空间占用情况。 [![][OSS]](https://github.com/phalladar/MacDirStat) ![][FREE]
 * [MacSift](https://lcharvol.github.io/MacSift/) - 按应用分组文件并移入废纸篓的开源磁盘清理工具。 [![][OSS]](https://github.com/Lcharvol/MacSift) ![][FREE]
