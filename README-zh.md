@@ -1964,6 +1964,7 @@ Awesome Mac
 * [Thaw](https://github.com/stonerl/Thaw) - 强大的菜单栏管理工具，用于隐藏和显示菜单栏项目。[![][OSS]](https://github.com/stonerl/Thaw)
 * [Tactile](https://tactile.masn.studio/) - 当光标悬停在可点击元素上时提供触控板轻触反馈，并可显示可选视觉提示。 [![][OSS]](https://github.com/Mason363/Tactile) ![][FREE]
 * [Tarn](https://github.com/jakeantelis/Tarn) - 用于专注工作和缓慢呼吸的平静菜单栏应用，可选环境音。 [![][OSS]](https://github.com/jakeantelis/Tarn) ![][FREE]
+* [Text Lens](https://sindresorhus.com/text-lens) - 通过离线 OCR 复制屏幕任意区域中无法选中的文本，支持表格和条码识别。 [![][APP]](https://apps.apple.com/app/id6743369285?platform=mac) ![][NAT]
 * [TocaPad](https://github.com/getguruhat/tocapad-macos) - 滑动触控板边缘调节音量和亮度，双击角落触发快捷操作。 [![][OSS]](https://github.com/getguruhat/tocapad-macos) ![][FREE] ![][NAT]
 * [Today](https://sindresorhus.com/today) - 在菜单栏查看今天日程和日历事件。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6443714928?platform=mac)
 * [Top Frame](https://top-frame.github.io/top-frame/) - 开源菜单栏应用，可隐藏菜单栏图标并监控系统状态、网络和电池。 [![][OSS]](https://github.com/top-frame/top-frame) ![][FREE]

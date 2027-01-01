@@ -1871,6 +1871,7 @@ Awesome Mac
 * [Sysbar](https://sysbar.atanur.dev/) - ウィンドウスイッチャー、ランチャー、音声入力、システムモニタなどの日常ツールをノッチのまわりに集めるオープンソースアプリ。 [![][OSS]](https://github.com/Atanur/sysbar) ![][FREE] ![][NAT]
 * [Tactile](https://tactile.masn.studio/) - クリック可能な要素にカーソルを合わせるとトラックパッドに軽い触覚フィードバックを返し、視覚的な補助表示も可能。 [![][OSS]](https://github.com/Mason363/Tactile) ![][FREE]
 * [Tarn](https://github.com/jakeantelis/Tarn) - 集中作業のラウンドとゆっくりした呼吸のための、穏やかなメニューバーアプリ。環境音は任意。 [![][OSS]](https://github.com/jakeantelis/Tarn) ![][FREE]
+* [Text Lens](https://sindresorhus.com/text-lens) - オフラインOCRで画面上の選択できないテキストをコピーし、表やバーコードの認識にも対応。 [![][APP]](https://apps.apple.com/app/id6743369285?platform=mac) ![][NAT]
 * [TextSniper](https://textsniper.app/) - メニューバーに常駐するシンプルだが強力なOCRアプリ。どこからでも即座にテキストをコピー＆ペースト。 [![][APP]](https://apps.apple.com/app/id1528890965?platform=mac)
 * [Thrum](https://nazaroff.studio/thrum) - MacBookのトラックパッドに触覚フィードバックを追加：スクロール時の刻み、ピンチ時のクリック感、デスクトップ切り替えのスワイプが決まったときの振動、ポインタが画面の端に当たったときのノック。 [![][OSS]](https://github.com/aonetimeusername/thrum) ![][FREE] ![][NAT]
 * [TocaPad](https://github.com/getguruhat/tocapad-macos) - トラックパッドの端をなぞって音量と明るさを調整し、角をダブルタップしてショートカットを実行するツール。 [![][OSS]](https://github.com/getguruhat/tocapad-macos) ![][FREE] ![][NAT]
