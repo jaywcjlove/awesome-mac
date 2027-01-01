@@ -1436,6 +1436,7 @@ Awesome Mac
 ## 输入法
 
 * [AllInOneIME](https://allinoneime.com) - 在任意输入框中使用 @improve、@translate、@question 等 AI 命令的输入法，内置拼音输入。 ![][FREE] ![][NAT]
+* [Durn 启椟](https://github.com/haxitag/durn) - 本地优先的中英文混输拼音输入法，支持个性化候选排序和可选的后台大模型增强。 [![][OSS]](https://github.com/haxitag/durn) ![][FREE]
 * [imewlconverter](https://github.com/studyzy/imewlconverter) 深蓝词库转换,一款开源免费的输入法词库转换程序 [![][OSS]](https://github.com/studyzy/imewlconverter) ![][FREE]
 * [fcitx5-macos](https://github.com/fcitx-contrib/fcitx5-macos) - 小企鹅输入法 macOS版本 [![][OSS]](https://github.com/fcitx-contrib/fcitx5-macos) ![][FREE]
 * [FastRevers](https://fastrevers.com) - 俄语/英语键盘布局切换工具，自动重新输入在错误布局下键入的单词并切换布局。 [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]
