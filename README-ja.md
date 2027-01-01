@@ -443,6 +443,7 @@ Awesome Mac
 
 ### IDE
 
+* [Align](https://github.com/kevinflynn0503/align) - Apple シリコン搭載 Mac で Claude Code と Codex を別々の Git ワークツリーで並行実行し、マージ前にタスクごとの差分を確認できます。 ![][FREE]
 * [Alook](https://alook.ai/) - Claude Code や Codex などのコーディングエージェントと人が共有ルームで協働できる、オープンソースのローカルファーストなグループチャット。 [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Intellij IDEAベースのAndroid公式IDE。 [![][OSS]](http://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - 無限ズームキャンバス上のオープンソース IDE。エディタ、ターミナル、ブラウザ、AI エージェントのパネルを空間的に配置できます。 [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]

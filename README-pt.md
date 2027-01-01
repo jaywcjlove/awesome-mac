@@ -430,6 +430,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### IDEs
 
+* [Align](https://github.com/kevinflynn0503/align) - Execute Claude Code e Codex em árvores de trabalho Git separadas e revise as alterações de cada tarefa antes da mesclagem em Macs com Apple Silicon. ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - A IDE oficial para Android, baseada no IntelliJ IDEA. [![][OSS]](https://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - IDE de código aberto em uma tela infinita com zoom, com painéis de editor, terminal, navegador e agente de IA organizados em um espaço de trabalho espacial. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
 * [CodeRunner](https://coderunnerapp.com) - Editor de texto e IDE leve de programação, com suporte a várias linguagens.

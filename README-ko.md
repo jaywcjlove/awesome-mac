@@ -416,6 +416,7 @@ Awesome Mac
 
 ### IDE / 코드 편집기
 
+* [Align](https://github.com/kevinflynn0503/align) - Apple Silicon Mac에서 Claude Code와 Codex를 별도의 Git 작업 트리에서 병렬로 실행하고 병합 전에 작업별 변경 사항을 검토할 수 있습니다. ![][FREE]
 * [Alook](https://alook.ai/) - 사람과 Claude Code, Codex 등의 코딩 에이전트가 공유 방에서 협업하는 오픈소스 로컬 우선 그룹 채팅. [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Android의 공식 IDE로 IntelliJ IDEA를 기반으로 함. ![][FREE]
 * [AppCode](https://www.jetbrains.com/objc/) - iOS/macOS 개발을 위한 스마트 IDE.
