@@ -999,6 +999,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Linger](https://withlinger.com/) - Local-first visual reference library for saving images, source links, and notes, with keyword search and collections.
 * [Louppe](https://louppe.eu/) - Photo and video viewer and sorter for browsing JPEG, RAW, and video folders, choosing keepers with the keyboard, and copying them without a library import. [![][OSS]](https://github.com/murlexander/louppe-media-culler) ![][FREE] [![][APP]](https://apps.apple.com/app/louppe/id6820131477)
 * [LumaView](https://ixiehao.github.io/LumaView/en/) - Minimal native image viewer for browsing folders, inspecting EXIF metadata, and reading multipage PDFs. [![][OSS]](https://github.com/ixiehao/LumaView) ![][FREE]
+* [MachoRoll](https://machoroll.escapinggravity.ltd/) - Groups similar photos on your Mac, picks a favorite from each group and crops it for your post without filters or uploads. [![][APP]](https://apps.apple.com/us/app/machoroll-photo-culling/id6821314693?platform=mac&pt=127615569&ct=mr1231-awmac&mt=12) ![][NAT]
 * [Mark Man](https://getmarkman.com/) - Measure & Spec Fast.
 * [Mottie](https://recouse.me/apps/mottie/) - A native Lottie animation player with Quick Look extension for dotLottie files. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id6743446238?pt=120474400&ct=awesome-mac&mt=8)
 * [Nucleo](https://nucleoapp.com/) - Icon manager. Import, export, customize and convert icon libraries.
