@@ -218,6 +218,7 @@ Awesome Mac
 
 * [Alook](https://alook.ai/) - 开源、本地优先的群聊，让人与 Claude Code、Codex 等编程代理在共享房间协作。 [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Android 的官方 IDE，基于 Intellij IDEA。 [![][OSS]](http://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
+* [Assieme](https://assieme.dev) - 开源应用，让 Claude Code 和 Codex 代理组成一支像素风乐团协同工作：每个负责修改代码的代理使用独立的 git worktree，由只读的审查代理检查成果，并在合并前运行测试。 [![][OSS]](https://github.com/MoatCast/assieme) ![][FREE]
 * [Aurora Editor](https://auroraeditor.com/) - 适用于 macOS 的轻量级代码编辑器 (IDE)。 [![][OSS]](https://github.com/AuroraEditor/AuroraEditor)
 * [Brackets](http://brackets.io) - Adobe 推出的 Brackets 免费/开源编辑器。[![][OSS]](https://github.com/adobe/brackets/) ![][FREE]
 * [BBEdit](http://www.barebones.com/products/bbedit/) - 强大的文件编辑器，用于编辑文件，文本文件及程序源代码。
