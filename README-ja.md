@@ -2169,6 +2169,7 @@ Awesome Mac
 * [Verve](https://www.parthjadhav.com/products/verve) - キーボードでアプリやファイル、フォルダを検索し、その場で計算もできるランチャー。 [![][OSS]](https://github.com/ParthJadhav/Verve) ![][FREE]
 * [Volant](https://usevolant.com) - アプリ、ファイル、計算、メモ、クリップボード履歴、コーディングエージェントをまとめて扱える、プライバシー重視のオープンソースランチャー。 [![][OSS]](https://github.com/mysticcoders/volant) ![][FREE] ![][NAT]
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - アニメーションするウクライナ刺繍、天気予報、システム操作を備えたオープンソースの Touch Bar 置き換えツール。 [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]
+* [WebSite Locker](https://websitelocker.app) - 迷惑なウェブサイトやアプリをブロックするネイティブ macOS アプリ。集中セッション、1日の制限、ローカルの使用時間記録に対応。 ![][FREE] ![][NAT]
 * [Wox](https://wox-launcher.github.io/Wox/) - 高速なローカル検索とプラグイン拡張を備えたオープンソースのクロスプラットフォームランチャー。 [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 画面上のレイアウトやグラフィックを計測・検査するツールセット。
 * [Z](https://github.com/rupa/z) - 部分一致でよく使うディレクトリへ移動できるツール。
