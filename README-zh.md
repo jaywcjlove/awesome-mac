@@ -1683,6 +1683,7 @@ Awesome Mac
 * [HTTrack](http://www.httrack.com) - 可以下载整个网站和离线浏览。![][FREE]
 * [Hue Configurator](https://github.com/syky27/hue-configurator) - 设置 Philips Hue 家居：房间和区域、场景、开关和人体感应器程序、固件更新以及网桥备份，只通过本地网络。 [![][OSS]](https://github.com/syky27/hue-configurator) ![][FREE]
 * [Hungrymark](https://zhengying.github.io/hungrymark) - 收藏文件、文件夹和链接，并从菜单栏快速访问。
+* [IERL Motors OBD2](https://ierlmotors.com/software) - 搭配 ELM327 车载适配器读取发动机故障码，读码免费，付费许可证可使用实时仪表和行车数据记录。
 * [HWSensors](https://sourceforge.net/projects/hwsensors) - 自带FakeSMC的黑苹果硬件状态监控插件。 [![][OSS]](https://bitbucket.org/kozlek/hwsensors/overview) ![][FREE]
 * [Hyperkey](https://hyperkey.app/) - 将 Caps Lock 或其他修饰键变成 Hyper 键。 ![][FREE]
 * [Hypermouse](https://github.com/Dazfasta/hypermouse) - 按应用重新映射任意鼠标的每个按键，支持宏、连发、轻按/长按，并实时显示你按下的按键。 [![][OSS]](https://github.com/Dazfasta/hypermouse) ![][FREE] ![][NAT]
