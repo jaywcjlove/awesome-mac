@@ -319,6 +319,7 @@ Awesome Mac
 ### 저널링
 
 * [Day One](https://dayoneapp.com/) - 텍스트, 사진, 비디오 등을 사용하는 훌륭한 저널링 앱. [![][APP]](https://apps.apple.com/us/app/day-one/id1055511498?platform=mac)
+* [Hexis](https://hexis.you/) - 아침에는 네 가지, 저녁에는 다섯 가지 질문에 답하며 쓰는 일기 앱. [![][APP]](https://apps.apple.com/app/id6776019075?platform=mac)
 * [Journey](https://journey.cloud/) - 모든 플랫폼에서 사용 가능한 기능이 풍부한 저널링 앱. [![][APP]](https://apps.apple.com/us/app/journey-diary-journal/id1300202543?platform=mac)
 * [Life Note](https://mylifenote.ai) - 인류 역사상 가장 위대한 정신들과 대화하는 저널. ![][FREE]
 * [linked](https://github.com/lostdesign/linked) - 생각을 날짜별로 연결합니다. [![][OSS]](https://github.com/lostdesign/linked)
