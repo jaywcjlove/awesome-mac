@@ -1632,6 +1632,7 @@ Awesome Mac
 
 ### 파일 정리 도구
 
+* [Cubby](https://trycubby.app/) - Apple Intelligence를 활용한 파일 정리, 스크린샷 이름 변경, 파일 내용 검색을 지원하는 Finder 대체 앱.
 * [7-Zip for Mac](https://github.com/marekkijo/7zip-mac) - 압축을 풀기 전에 아카이브 내용을 볼 수 있는 7-Zip 파일 관리자의 네이티브 포팅. Finder 메뉴와 체크섬 지원. [![][OSS]](https://github.com/marekkijo/7zip-mac) ![][FREE] ![][NAT]
 * [AppPorts](https://github.com/wzh4869/AppPorts) - `/Applications`의 실행 링크를 유지한 채 앱을 외부 저장소로 옮기는 도구. [![][OSS]](https://github.com/wzh4869/AppPorts) ![][FREE]
 * [Archivator](https://github.com/davidpraznik/Archivator) - 파일을 휠에 끌어다 놓아 압축하고 푸는 메뉴 바 아카이브 도구. [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
