@@ -344,6 +344,7 @@ Awesome Mac
 
 ### 전자책
 
+* [ArticleFerry](https://quietmooringsoftware.com/articleferry/) - 광고 등을 제거한 웹 문서를 Kindle에서 읽을 수 있도록 EPUB 3 전자책으로 저장하는 브라우저 확장 프로그램.
 * [Calibre](http://calibre-ebook.com/) - 무료 오픈 소스 전자책 관리자 및 리더. [![][OSS]](https://github.com/kovidgoyal/calibre) ![][FREE]
 * [BookShelves](https://getbookshelves.app/) - 퍼블릭 도메인 도서와 동기화를 지원하는 전자책 리더 및 라이브러리 관리자. ![][FREE] [![][APP]](https://apps.apple.com/app/bookshelves-ebook-reader/id6756848973?platform=mac)
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - PDF, EPUB, CHM, MOBI를 위한 탭 스타일 전자책 리더. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
