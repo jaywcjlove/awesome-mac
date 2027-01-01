@@ -728,6 +728,7 @@ Awesome Mac
 * [Affinity Photo](https://affinity.serif.com/en-us/photo/) - 전문적인 이미지 편집 소프트웨어.
 * [Blender](https://www.blender.org/) - 무료 오픈 소스 3D 제작 소프트웨어. [![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - 오픈 소스 색상 조작 및 선택 도구. [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
+* [Congregation](https://iisacc.com/AllProducts/Congregation) - 레이어와 타임라인을 갖춘 무료 이미지 편집기로, Apple 실리콘 Mac에서 Society 앱을 통해 설치한다. ![][FREE]
 * [darktable](https://www.darktable.org) - 오픈 소스 사진 워크플로우 및 RAW 현상 프로그램. [![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Figma](https://www.figma.com/) - 벡터 그래픽과 UI 프로토타이핑을 위한 협업 디자인 도구. ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 무료 오픈 소스 글꼴 편집기. [![][OSS]](https://github.com/fontforge) ![][FREE]
@@ -833,6 +834,7 @@ Awesome Mac
 * [Assetizr](https://assetizr.com) - 이미지 크기 조정 및 최적화. ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 녹화나 화면 공유 중 민감한 화면 내용을 즉시 흐리게 처리하는 도구.
 * [Diffusion Bee](https://diffusionbee.com/) - Stable Diffusion AI 아트 생성 도구. [![][OSS]](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/) ![][FREE]
+* [Dreamscapes](https://iisacc.com/AllProducts/Dreamscapes) - 직접 추가한 모델로 이미지를 로컬에서 생성한 뒤 레이어로 편집하고 PNG로 내보내는 데스크톱 앱.
 * [Eagle App](https://en.eagle.cool/) - 이미지, 비디오, 오디오, 폰트, 디자인 파일을 관리하는 에셋 매니저.
 * [ExifCleaner](https://exifcleaner.com) - 이미지 및 비디오의 EXIF 데이터 제거. [![][OSS]](https://github.com/szTheory/exifcleaner) ![][FREE]
 * [Featherview](https://featherview.mynetx.net) - 폴더 속 이미지를 키보드로 빠르게 넘겨 볼 수 있고 일괄 변환도 지원하는 오픈소스 이미지 뷰어. [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]

@@ -568,6 +568,7 @@ Awesome Mac
 * [Art Text 3](https://www.belightsoft.com/art-text/) - 生成各种特效字体。
 * [Blender](https://www.blender.org/) - 全功能可扩展的跨平台 3D 内容套件。[![][OSS] ![][FREE]](https://developer.blender.org/)
 * [Colorpicker](https://colorpicker.fr/) - 一个完整的开源颜色处理工具！ [![][OSS]](https://github.com/toinane/colorpicker) ![][FREE]
+* [Congregation](https://iisacc.com/AllProducts/Congregation) - 带图层和时间轴的免费图像编辑器，在 Apple 芯片 Mac 上通过 Society 应用安装。 ![][FREE]
 * [darktable](https://www.darktable.org) - 开源摄影工作流程应用程序和 RAW 开发工具。[![][OSS]](https://github.com/darktable-org/darktable) ![][FREE]
 * [Figma](https://www.figma.com/) - 一款基于 Web 的实时协作的云设计软件。 ![][FREE]
 * [FontForge](http://fontforge.github.io/) - 字体编辑工具。 [![][OSS]](https://github.com/fontforge) ![][FREE]
@@ -715,6 +716,7 @@ Awesome Mac
 * [APNGb](https://github.com/mancunianetz/APNGb) - 编辑 png 图片格式的软件。 [![][OSS]](https://github.com/mancunianetz/APNGb) ![][FREE]
 * [Apolo](https://apolo.webcafeina.com/en/) - 开源图片优化工具，可压缩并转换为 WebP、AVIF、JPEG XL、JPEG 和 PNG，保存前显示画质损失及 SSIMULACRA 2 评分。 [![][OSS]](https://github.com/webcafeina/Apolo) ![][FREE]
 * [Droply](https://convergencelab.gumroad.com/l/droply) - 离线批量图片去背景工具。
+* [Dreamscapes](https://iisacc.com/AllProducts/Dreamscapes) - 使用自行添加的模型在本地生成图像，再进行图层编辑并导出 PNG 的桌面应用。
 * [AppIconBuilder(图标构建)](https://apps.apple.com/cn/app/shotbuilder/id1294179975?platform=mac) - App图标多平台一键导出。[![][APP]](https://apps.apple.com/cn/app/shotbuilder/id1294179975?platform=mac)
 * [Couleurs](http://couleursapp.com) - 简单的屏幕取色应用程序。 ![][FREE]
 * [Eagle App](https://cn.eagle.cool/) - 用于管理图片、视频、音频、字体和设计素材的资源库工具。
