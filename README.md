@@ -1276,6 +1276,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [BlackHole](https://github.com/ExistentialAudio/BlackHole) - Freemium, open-source virtual output/input audio driver for recording/routing internal audio. [![][OSS]](https://github.com/ExistentialAudio/BlackHole) [![][FREE]](https://github.com/ExistentialAudio/BlackHole)
 * [Camera Preview](https://sindresorhus.com/camera-preview) - Preview your webcam, take photos, and use it as a mirror. ![][FREE] [![][APP]](https://apps.apple.com/app/id1632827132?platform=mac)
 * [Carol](https://github.com/AnaghSharma/Carol) - A minimal and beautiful lyrics app for macOS. [![][OSS]](https://github.com/AnaghSharma/Carol) ![][FREE]
+* [ClipArray](https://ixiehao.github.io/ClipArray/) - Turn videos into storyboard images with smart frame selection, manual refinement, and local PNG/JPG export. [![][OSS]](https://github.com/ixiehao/ClipArray) ![][FREE]
 * [Clipshaper](https://hollowbit.dev/clipshaper/) - Free, offline clip maker that turns long videos into short vertical clips with captions and no watermark. [![][OSS]](https://github.com/hollowbit-dev/clipshaper) ![][FREE]
 * [Cog](https://cogx.org/) - Free, open-source audio player. [![][OSS]](https://github.com/losnoco/cog) ![][FREE] [![][APP]](https://apps.apple.com/us/app/cog-kode54/id1630499622?platform=mac)
 * [CutVoke](https://github.com/frankShan001/CutVoke) - Open-source, local-first video editor with a built-in MCP server, so AI agents and you edit the same multi-track timeline. [![][OSS]](https://github.com/frankShan001/CutVoke) ![][FREE]
@@ -1346,7 +1347,6 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Sangeet](https://github.com/YashvardhanATRgithub/Sangeet) - A beautiful audiophile music player with 10-band EQ, karaoke mode, and time-synced lyrics. ![][OSS] ![][FREE]
 * [ScreenFlow](https://www.telestream.net/screenflow/) - Screencasting and video editing software.
 * [Shotcut](https://www.shotcut.org) - Free open-source video editor. [![][OSS]](https://github.com/mltframework/shotcut) ![][FREE]
-* [ClipArray](https://ixiehao.github.io/ClipArray/) - Turn videos into storyboard images with smart frame selection, manual refinement, and local PNG/JPG export. [![][OSS]](https://github.com/ixiehao/ClipArray) ![][FREE]
 * [Smorza](https://smorza.app) - Menu bar volume mixer that gives each app its own volume, mute, and output device. [![][OSS]](https://github.com/rokoov/smorza) ![][FREE]
 * [Sonar](https://github.com/can4hou6joeng4/Sonar) - Native music player with synchronized lyrics and menu bar and notch playback controls. [![][OSS]](https://github.com/can4hou6joeng4/Sonar) ![][FREE]
 * [Songtide](https://songtide.dcoded.dev) - Native YouTube Music app with an equalizer, visualizer and synced lyrics. [![][OSS]](https://github.com/dcoded-dev/songtide) ![][FREE]
