@@ -1232,6 +1232,7 @@ Awesome Mac
 * [ReadKit](http://readkitapp.com/) - 书签 RSS 管理客户端。
 * [Reeder 5](http://reederapp.com/) - RSS 服务订阅 [![][APP]](https://apps.apple.com/cn/app/reeder-5/id1529448980?platform=mac)
 * [Saga Reader](https://github.com/sopaco/saga-reader) - AI 驱动的网页与 RSS 阅读器。 [![][OSS]](https://github.com/brentsimmons/NetNewsWire) ![][FREE]
+* [Study Desk](https://orbilla.com/study-desk/) - 注重隐私的阅读器，支持 RSS、已保存的文章、PDF 和 EPUB，并提供高亮、回忆卡片和朗读功能。 [![][APP]](https://apps.apple.com/us/app/study-desk-read-with-orbilla/id6838641824?pt=129415932&ct=awesomemac-sd&mt=8&platform=mac)
 * [Vienna](http://viennarss.github.io/) - RSS/Atom 新闻阅读客户端。[![][OSS]](https://github.com/ViennaRSS/vienna-rss) ![][FREE]
 
 ### Markdown
