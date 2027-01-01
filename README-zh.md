@@ -811,6 +811,7 @@ Awesome Mac
 * [Bob the Notchling](https://notchling.souravdey.space) - 驻留在 MacBook 刘海中的开源 AI 伙伴，可查看 Claude Code 会话状态、经你允许后在各个应用中执行任务，并把你的口述输入到光标处，支持 Claude、Gemini 或本地模型。 [![][OSS]](https://github.com/Souravdey777/notchling) ![][FREE]
 * [BotArk](https://qybaihe.github.io/botark/) - 开源（MIT）跨平台原生桌面工作台，聚合 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark、Cue 与 Hermes，支持跨平台多 Agent 协作室、单账号独立代理隔离与受控本地 MCP。 [![][OSS]](https://github.com/qybaihe/botark) ![][FREE]
 * [ChatGPT](https://openai.com/chatgpt/mac/) - OpenAI官方出品的Apple Silicon 支持客户端
+* [Clam 潮](https://clam.day/zh/) - 原生 Swift + Rust 打造的 Mac 轻量 Coding Agent 客户端，一个窗口并行运行 Claude、Codex、Cursor、Antigravity、Grok Build、DeepSeek Harness、GitHub Copilot、OpenCode 与 Pi，支持实时 Diff 与免费 iPhone/iPad/Android 手机审批。 ![][NAT]
 * [Claude](https://claude.ai/download) - 你的桌面 AI 伙伴。快速、专注，专为深度工作设计。
 * [Claude God](https://claudegod.app) - 用于监控 Claude 用量、成本和会话统计的工具。 [![][OSS]](https://github.com/Lcharvol/Claude-God) ![][FREE]
 * [Claude Usage](https://github.com/Bread-bang/claude-usage) - 用于 Claude Code 的菜单栏应用，在状态行中分窗格显示上下文，会话与每周用量始终可见。无需运行 usage、context 等命令即可查看。 [![][OSS]](https://github.com/Bread-bang/claude-usage) ![][FREE]
