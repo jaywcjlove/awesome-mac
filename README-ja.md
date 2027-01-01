@@ -571,6 +571,7 @@ Awesome Mac
 * [Responsively](https://responsively.app) - レスポンシブWeb開発を高速化するWeb開発者必携のDevTool。 [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
 * [RexPhone](https://github.com/lusor-ai/rexphone) - Rex のターミナルペインに Android 実機やエミュレーターの画面を表示し、操作できるツール。 [![][OSS]](https://github.com/lusor-ai/rexphone) ![][FREE]
 * [Runner](https://github.com/yicheng47/runner) - Claude Code、Codex、Copilot CLI、pi などの CLI コーディングエージェントがクルーとして一つのタスクに協力して取り組み、それぞれが本物のターミナルで動作するオープンソースのワークスペース。 [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]
+* [Runtray](https://areko.app/runtray) - 保存したターミナルコマンドや複数ステップのランブックを、普段使いのターミナルまたはバックグラウンドで実行するメニューバーランチャー。 ![][NAT]
 * [SCM Breeze](https://github.com/scmbreeze/scm_breeze) - gitとの対話を強化するシェルスクリプトセット（bashおよびzsh用）。 ![][FREE] [![][OSS]](https://github.com/scmbreeze/scm_breeze)
 * [SecureCRT](https://www.vandyke.com/products/securecrt/) - SSH、Telnet、その他のプロトコルをサポートするターミナルエミュレーション。
 * [Site Sucker](https://ricks-apps.com/osx/sitesucker/) - ウェブサイトを自動的にダウンロードするツール。 [![][APP]](https://apps.apple.com/in/app/sitesucker/id442168834?platform=mac)
