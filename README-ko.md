@@ -1901,6 +1901,7 @@ Awesome Mac
 * [AnyDesk](https://anydesk.com/) - 빠르고 안전한 원격 데스크톱 소프트웨어. ![][FREE]
 * [ClawTank](https://github.com/HMAKT99/ClawTank) - Windows App, mstsc 등 표준 원격 데스크톱 클라이언트로 Mac에 접속할 수 있는 오픈 소스 RDP 서버. [![][OSS]](https://github.com/HMAKT99/ClawTank) ![][FREE]
 * [Glass](https://glassdesk.dev) - 어떤 브라우저에서든 볼 수 있고, 보는 쪽에는 아무것도 설치할 필요가 없는 Mac 및 Linux용 저지연 원격 데스크톱. [![][OSS]](https://github.com/Ntarasiuk/glass) ![][FREE]
+* [Glasswing Remote](https://www.brrai.nz/products/glasswing/) - Mac을 원격으로 제어하고 Mac의 Codex 및 Claude Code 세션에서 지원되는 질문에 iPhone 알림으로 답할 수 있는 도구. ![][FREE]
 * [Hop](https://sercanatalik.github.io/hop-remote-launcher/) - 원격 Mac, Tailscale 검색, 화면 공유 및 SSH를 위한 메뉴 막대 런처. [![][OSS]](https://github.com/sercanatalik/hop-remote-launcher) ![][FREE]
 * [HopToDesk](https://www.hoptodesk.com/) - 종단간 암호화를 지원하는 오픈 소스 원격 데스크톱 및 원격 지원 도구. [![][OSS]](https://gitlab.com/hoptodesk/hoptodesk) ![][FREE]
 * [MoonProxy](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRP의 GUI 클라이언트. 클릭 한 번으로 로컬 서비스를 인터넷에 공개. [![][OSS]](https://github.com/MoonProxyHQ/moonproxy-desktop) ![][FREE]
