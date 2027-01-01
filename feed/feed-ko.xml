@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>한국어 목록 기준으로 최근 추가된 macOS 앱입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:08:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:46:01 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ko.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Clew</title>
+      <link>https://github.com/RutaTang/Clew</link>
+      <guid isPermaLink="false">c5fd300e68f36333230da66d48e61b3b10de0ca9:Clew</guid>
+      <pubDate>Fri, 01 Jan 2027 02:46:01 GMT</pubDate>
+      <category>개발 도구 / 개발자 유틸리티</category>
+      <description>Category: 개발 도구 / 개발자 유틸리티
+App: Clew
+Description: AI가 생성한 코드와 사람이 작성한 코드를 읽고, 탐색하고, 이해하기 위한 오픈소스 통합 이해 환경(IUE).
+Open Source: https://github.com/RutaTang/Clew
+Commit: Add Clew to Developer Utilities (#6317)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5fd300e68f36333230da66d48e61b3b10de0ca9</description>
+      <content:encoded><![CDATA[Category: 개발 도구 / 개발자 유틸리티<br/>App: Clew<br/>Description: AI가 생성한 코드와 사람이 작성한 코드를 읽고, 탐색하고, 이해하기 위한 오픈소스 통합 이해 환경(IUE).<br/>Open Source: https://github.com/RutaTang/Clew<br/>Commit: Add Clew to Developer Utilities (#6317)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5fd300e68f36333230da66d48e61b3b10de0ca9]]></content:encoded>
+    </item>
     <item>
       <title>Tymbloc</title>
       <link>https://shahriarpshuvo.github.io/tymbloc/</link>
@@ -730,21 +744,6 @@ Open Source: https://github.com/Davin-X/mergefolders
 Commit: Add MergeFolders to Finder Tools (#6187)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22</description>
       <content:encoded><![CDATA[Category: 유틸리티 / 파일 정리 도구<br/>App: MergeFolders<br/>Description: 이름이 같은 파일을 덮어쓰지 않고 보존하며 폴더를 병합하는 오픈 소스 Finder 확장 프로그램 및 CLI.<br/>Open Source: https://github.com/Davin-X/mergefolders<br/>Commit: Add MergeFolders to Finder Tools (#6187)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/98b6092b9bb110443c9cb29e2a23280d7488ec22]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenDive</title>
-      <link>https://tony-sha.github.io/opendive/</link>
-      <guid isPermaLink="false">56136a967c3bdead52e7897fc41b71c1bff1aab9:OpenDive</guid>
-      <pubDate>Fri, 25 Dec 2026 07:52:21 GMT</pubDate>
-      <category>AI 도구</category>
-      <description>Category: AI 도구
-App: OpenDive
-Description: 4채널 하이브리드 가속(359ms 패스트패스, Chrome/Arc CDP, 스트리밍 배치 DSL), Apple Liquid Glass HUD, 인플레이스 확인 링, 프라이버시 실드, 로컬 SQLite 메모리, MCP 및 선택적 라이브 음성 컴패니언을 제공하는 네이티브 macOS AI 데스크톱 에이전트.
-Website: https://tony-sha.github.io/opendive/
-Open Source: https://github.com/tony-sha/opendive
-Commit: Add OpenDive to AI Tools (EN/ZH/JA/KO/PT) (#6131)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/56136a967c3bdead52e7897fc41b71c1bff1aab9</description>
-      <content:encoded><![CDATA[Category: AI 도구<br/>App: OpenDive<br/>Description: 4채널 하이브리드 가속(359ms 패스트패스, Chrome/Arc CDP, 스트리밍 배치 DSL), Apple Liquid Glass HUD, 인플레이스 확인 링, 프라이버시 실드, 로컬 SQLite 메모리, MCP 및 선택적 라이브 음성 컴패니언을 제공하는 네이티브 macOS AI 데스크톱 에이전트.<br/>Website: https://tony-sha.github.io/opendive/<br/>Open Source: https://github.com/tony-sha/opendive<br/>Commit: Add OpenDive to AI Tools (EN/ZH/JA/KO/PT) (#6131)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/56136a967c3bdead52e7897fc41b71c1bff1aab9]]></content:encoded>
     </item>
   </channel>
 </rss>
