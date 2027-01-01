@@ -1804,6 +1804,7 @@ Awesome Mac
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - 免费的剪贴板历史管理工具，支持搜索、固定，并用 ⌘⇧V 恢复文本、链接、图片和文件，数据仅存储在本地。 [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]
 * [ClipHistory](https://github.com/weiykong/ClipHistory) - 轻量的原生剪贴板管理器，支持热键弹窗、搜索、置顶和文本/图片历史。 [![][OSS]](https://github.com/weiykong/ClipHistory) ![][FREE]
 * [Clipivo](https://clipivo.jishnumahanta.in) - 本地优先的原生剪贴板管理器，让剪贴板历史可搜索、有条理且保持私密。 ![][FREE] ![][NAT]
+* [Clipo](https://clipo.aluo.app/) - 轻量的纯原生 Swift 剪贴板管理器，集成横/纵向滚动截图、标注编辑、离线 Vision OCR、录屏/GIF 与局域网手机互传。 [![][OSS]](https://github.com/aluoapp/clipo) ![][FREE] ![][NAT]
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - 键盘优先的剪贴板历史弹窗，边输入边筛选，一键粘贴。 [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
 * [Clipsa](https://clipsa.dev) - 在本机加密保存历史记录的剪贴板管理工具，支持搜索和键盘快速选取面板。 [![][OSS]](https://github.com/mordamax/clipsa) ![][FREE]
 * [Clipy](https://clipy-app.com/) - 基于 ClipMenu 继续开发的强大的剪切板管理器。 [![][OSS]](https://github.com/Clipy/Clipy) ![][FREE]
