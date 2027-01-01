@@ -343,6 +343,7 @@ Awesome Mac
 * [Clearview](https://clearview-reader.github.io/clearview-x/index.html) - PDF, EPUB, CHM, MOBI를 위한 탭 스타일 전자책 리더. [![][APP]](https://apps.apple.com/us/app/clearview/id557090104?platform=mac)
 * [Comic Commander](https://krocon.de/products/comiccommander/) - CBZ, CBR, CB7, CBT, PDF 파일을 위한 만화 라이브러리 브라우저 및 리더. [![][OSS]](https://github.com/krocon/comic-commander-tauri) ![][FREE]
 * [Drop2Read](https://escapism-commits.github.io/Drop2Read/en/?utm_source=github&utm_medium=referral&utm_campaign=awesome_mac&utm_content=ko) - Apple Mail을 통해 Finder에서 전자책과 문서를 Kindle로 보낼 수 있습니다. [![][OSS]](https://github.com/escapism-commits/Drop2Read) ![][FREE]
+* [Hoofy Reader](https://github.com/HendryAvila/hoofy-reader) - Obsidian 동기화와 간격 반복을 지원하는 GPU 가속 네이티브 PDF, EPUB, MOBI, 만화, Markdown 리더. [![][OSS]](https://github.com/HendryAvila/hoofy-reader) ![][FREE] ![][NAT]
 * [iChm](https://github.com/NSGod/ichm) - CHM 파일용 전자책 리더. [![][OSS]](https://github.com/NSGod/ichm) ![][FREE]
 * [Kindle App](https://www.amazon.com/l/16571048011) - Amazon Kindle 공식 앱.
 * [Klib](http://klib.me/) - Kindle 및 iBooks의 하이라이트를 관리하는 새로운 방법. ![][FREE] [![][APP]](https://apps.apple.com/app/id1196268448?at=1000lv4R&ct=klib_me&platform=mac)
