@@ -225,6 +225,7 @@ Awesome Mac
 
 ### 오피스
 
+* [Eddocu](https://eddocu.com) - PDF, Word, PowerPoint 파일을 하나의 앱에서 편집하고 Keynote, Pages, LaTeX 프로젝트를 가져올 수 있으며 오프라인으로 작동. ![][FREE] [![][APP]](https://apps.apple.com/app/id6770074455?platform=mac)
 * [Kantor](https://kantor.paparanai.id) - Excel, Word, PowerPoint 파일을 열고 저장하는 네이티브 오피스 스위트(Sheets, Docs, Slides). [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 멋진 프레젠테이션 제작. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LeanDoc](https://abooodbah.github.io/leandoc/) - Word(.docx) 문서를 페이지 단위로 보여 주는 오픈 소스 읽기 전용 뷰어로, 매크로를 실행하지 않고 문서가 가리키는 외부 콘텐츠도 불러오지 않습니다(macOS 버전은 프리뷰). [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]

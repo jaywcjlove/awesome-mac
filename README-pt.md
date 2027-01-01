@@ -248,6 +248,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Escritório
 
+* [Eddocu](https://eddocu.com) - Edite arquivos PDF, Word e PowerPoint em um só app; importa projetos Keynote, Pages e LaTeX e funciona offline. ![][FREE] [![][APP]](https://apps.apple.com/app/id6770074455?platform=mac)
 * [Kantor](https://kantor.paparanai.id) - Suíte de escritório nativa (Sheets, Docs, Slides) que abre e salva arquivos do Excel, Word e PowerPoint. [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - Crie apresentações impressionantes. ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LeanDoc](https://abooodbah.github.io/leandoc/) - Visualizador de código aberto e somente leitura que mostra documentos do Word (.docx) em páginas, sem executar macros nem carregar nada que o documento referencie (a versão para macOS é uma prévia). [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]

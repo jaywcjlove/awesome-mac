@@ -251,6 +251,7 @@ Awesome Mac
 
 ### オフィス
 
+* [Eddocu](https://eddocu.com) - PDF、Word、PowerPoint ファイルを1つのアプリで編集でき、Keynote・Pages・LaTeX プロジェクトの読み込みとオフライン利用にも対応。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6770074455?platform=mac)
 * [Kantor](https://kantor.paparanai.id) - Excel、Word、PowerPointのファイルを開いて保存できるネイティブのオフィススイート（Sheets、Docs、Slides）。 [![][OSS]](https://github.com/dzulfikar08/kantor) ![][FREE]
 * [Keynote](https://apps.apple.com/app/keynote/id361285480?platform=mac) - 美しいプレゼンテーションを作成。 ![][FREE] [![][APP]](https://apps.apple.com/app/keynote/id361285480?platform=mac)
 * [LeanDoc](https://abooodbah.github.io/leandoc/) - Word（.docx）文書をページ単位で表示する、オープンソースの読み取り専用ビューア。マクロを実行せず、文書が参照する外部の内容も取得しません（macOS版はプレビュー版）。 [![][OSS]](https://github.com/abooodbah/leandoc) ![][FREE]
