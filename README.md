@@ -479,6 +479,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [VSCodium](https://vscodium.com/) - Community-driven libre binaries of VS Code. [![][OSS]](https://github.com/vscodium/vscodium) ![][FREE]
 * [Wavefunction](https://www.wavefunction.si) - Open-source desktop coding agent that runs parallel chats on local models, your own API keys, or a ChatGPT sign-in. [![][OSS]](https://github.com/stoyan-stoyanov/wavefunction) ![][FREE]
 * [Windsurf](https://windsurf.com/) - The first agentic IDE where developers and AI flow together for a magical coding experience.
+* [xMatrix](https://xmatrix.page) - Live-document collaboration platform for teams and 35+ local coding agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode) running in parallel git worktrees on your own machines. ![][FREE]
 * [Xcode](https://developer.apple.com/xcode/) - Essential IDE for iOS/macOS development. [![][APP]](https://apps.apple.com/app/id497799835?platform=mac)
 * [Zed](https://zed.dev/) - A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. [![][OSS]](https://github.com/zed-industries/zed) ![][FREE]
 * [Spyder](https://www.spyder-ide.org/) - Powerful scientific environment written in Python, for Python.
