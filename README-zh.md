@@ -1495,6 +1495,7 @@ Awesome Mac
 * [Opera](http://www.opera.com/zh-cn) - Opera 浏览器。![][FREE]
 * [Pilion](https://pilion.echovic.com/) - 开源浏览器，让 Claude Code、Codex 等 ACP Agent 通过 MCP 操作你已登录的标签页，可审批、随时接管。 [![][OSS]](https://github.com/echoVic/pilion-browser) ![][FREE]
 * [QQ浏览器](http://browser.qq.com/mac/) - QQ 浏览器－腾讯出品。![][FREE]
+* [Quorum Browser](https://quorumproof.com/browser/) - 开源桌面浏览器，支持并排页面对比、文本指纹变更检查和工作流验证。 [![][OSS]](https://github.com/Quorum-Proof/quorum-browser) ![][FREE]
 * [Roar](https://roarbrowser.app/) - 用本地或自带 AI 模型替你打开网页、阅读与填表的开源智能体浏览器。 [![][OSS]](https://github.com/roarbrowser/roar) ![][FREE]
 * [Safari](http://www.apple.com/cn/safari/) - Mac 预装自带浏览器。![][FREE] [![][AL]](https://github.com/learn-anything/safari-extensions#readme)
 * [Stedding](https://stedding.dev/) - 基于 Chromium 的开源 Arc 风格浏览器，支持 Spaces、垂直标签页、置顶文件夹、命令栏和 Arc 导入。[![][OSS]](https://github.com/ysalitrynskyi/stedding-browser) ![][FREE]
