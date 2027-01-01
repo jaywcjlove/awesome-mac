@@ -770,6 +770,7 @@ Awesome Mac
 * [macshot](https://github.com/sw33tlie/macshot) - 화면 녹화, 스크롤 캡처, OCR을 지원하는 스크린샷 주석 도구. [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
 * [MSnip](https://msnip.online/?lang=en) - 스크린샷, 주석, 핀 고정, 양방향 스크롤 캡처, MP4/GIF 녹화, 오프라인 OCR, 인플레이스 및 선택 번역을 담은 약 3 MB의 네이티브 Swift 메뉴 막대 도구. ![][FREE] ![][NAT]
 * [OhMyShot](https://www.ohmyshot.org/) - 스크린샷, 스크롤 캡처, 주석, 핀 고정, Studio 자동 줌 화면 녹화, 온디바이스 OCR을 지원하는 네이티브 메뉴 막대 도구. [![][OSS]](https://github.com/MMFoundation/OhMyShot) ![][FREE] ![][NAT]
+* [PandaShot](https://pandashot.app) - macOS와 Windows용 무료 오픈 소스 오프라인 스크린샷 도구로, 로컬 OCR(영어, 터키어, 프랑스어)을 통해 네트워크 연결 없이 픽셀 단위 무손실 검색 가능 PDF로 저장합니다. [![][OSS]](https://github.com/orcunkoraliseri/pandashot) ![][FREE]
 * [Photon](https://www.piedol.top/photon/) - macOS와 Windows를 지원하는 오픈 소스 스크린샷, 주석, 화면 녹화 도구로, 네트워크 코드가 없습니다. [![][OSS]](https://github.com/piedol/photon) ![][FREE] ![][NAT]
 * [Pinstill](https://pinstill.echovic.com/en/) - 선택 영역에 바로 주석을 달고 복사, 저장, 데스크톱 고정까지 할 수 있는 오픈 소스 스크린샷 도구. [![][OSS]](https://github.com/echoVic/Pinstill) ![][FREE]
 * [Scap](https://wangchujiang.com/scap/) - 블러, 모자이크, 워터마크를 지원하는 스크린샷 주석 및 캔버스 도구. [![][APP]](https://apps.apple.com/app/Scap/6758053530?platform=mac)
