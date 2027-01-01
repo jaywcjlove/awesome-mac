@@ -1648,6 +1648,7 @@ Awesome Mac
 * [AI Actions](https://sindresorhus.com/ai-actions) - 快捷指令应用的AI操作。![][FREE] [![][APP]](https://apps.apple.com/app/id6465250302)
 * [AirServer](http://www.airserver.com/Download) - 将手机投影到电脑上。
 * [Alfred](https://www.alfredapp.com/) - 效率神器。 [![][AL]](https://github.com/learn-anything/alfred-workflows#readme)
+* [Allglow](https://github.com/Kartikm09/magic-brightness) - 菜单栏应用，自动调暗未在使用的显示器，并可调节外接显示器的亮度。 ![][FREE] ![][NAT]
 * [AltStore](https://altstore.io/) - 非越狱 iOS 设备的替代应用商店。[![][OSS]](https://altstore.io/#Downloads) ![][FREE]
 * [Archivator](https://github.com/davidpraznik/Archivator) - 菜单栏压缩和解压工具，拖动文件到转盘上即可操作。 [![][OSS]](https://github.com/davidpraznik/Archivator) ![][FREE] ![][NAT]
 * [Beamstream](https://getbeamstream.github.io) - 开源键盘启动器，支持剪贴板历史、文本片段、窗口布局和脚本扩展。 [![][OSS]](https://github.com/getbeamstream/beamstream) ![][FREE]
