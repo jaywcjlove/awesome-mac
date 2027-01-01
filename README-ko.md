@@ -1534,6 +1534,7 @@ Awesome Mac
 * [Swamp Converter](https://github.com/aansonsa/swamp-converter) - 파일을 드래그하는 중 키를 누르고 휠에 놓으면 비디오, 오디오, 이미지, PDF를 변환할 수 있는 메뉴 바 파일 변환기. [![][OSS]](https://github.com/aansonsa/swamp-converter) ![][FREE] ![][NAT]
 * [SwitchStation Rail](https://switchstation.sssflow.com/rail) - Claude Code, Codex, Antigravity 중 어떤 세션이 입력을 기다리는지 메뉴 막대에 보여주고 한 번의 클릭으로 해당 창을 앞으로 가져오는 오픈 소스 도구. [![][OSS]](https://github.com/sssflow/switchstation-rail-mac) ![][FREE]
 * [Sysbar](https://sysbar.atanur.dev/) - 창 전환기, 실행기, 받아쓰기, 시스템 모니터 같은 일상 도구를 노치 주변에 모아 주는 오픈 소스 앱. [![][OSS]](https://github.com/Atanur/sysbar) ![][FREE] ![][NAT]
+* [System Monitor](https://github.com/delarc0/system-monitor) - 메뉴 막대에서 앱별 CPU와 메모리 사용량을 Claude Code와 Codex의 주간 사용량과 함께 확인할 수 있는 도구입니다. [![][OSS]](https://github.com/delarc0/system-monitor) ![][FREE]
 * [NetFluss](https://www.ranagmbh.de/netfluss/) - 실시간 업로드·다운로드 속도와 대역폭 사용 앱을 보여주는 네이티브 메뉴 바 앱입니다. [![][OSS]](https://github.com/rana-gmbh/netfluss) ![][FREE] ![][NAT]
 * [Netty](https://alvaldes.github.io/netty/) - 인터넷이 실제로 응답하는지 보여 주고 지연 시간, 지터, 패킷 손실, 속도 테스트도 제공하는 오픈 소스 메뉴 바 앱입니다. [![][OSS]](https://github.com/alvaldes/netty) ![][FREE] ![][NAT]
 * [Nightbar](https://nightbar.app) - 어떤 배경화면에서도 메뉴 막대를 검은 바탕에 흰색 아이콘으로 표시해 노치가 자연스럽게 섞이도록 합니다. ![][FREE] ![][NAT]

@@ -2169,6 +2169,7 @@ Awesome Mac
 * [SleepWatcher](https://www.bernhard-baehr.de/) - 可以在MacBook合盖和开盖时执行自定义脚本，比如开关蓝牙等。可以通过`homebrew`安装。[![][OSS]](https://www.bernhard-baehr.de/) ![][FREE]
 * [SwiftQuit](https://swiftquit.com/) - 关闭窗口时自动退出 macOS 应用程序。![][FREE] [![][OSS]](https://github.com/onebadidea/swiftquit)
 * [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) - 用于在 Mac 与 Android 设备之间浏览和传输文件的开源 MTP 管理工具。 [![][OSS]](https://github.com/Neighbor-Z/SwiftMTP) ![][FREE]
+* [System Monitor](https://github.com/delarc0/system-monitor) - 在菜单栏中查看各应用的 CPU 和内存占用，以及 Claude Code 和 Codex 的每周用量。 [![][OSS]](https://github.com/delarc0/system-monitor) ![][FREE]
 * [TG Pro](https://www.tunabellysoftware.com/tgpro/) - 温度监控，风扇控制和硬件诊断，帮助您保持 Mac的 凉爽和健康。
 * [ThermalBar](https://github.com/evilork/thermalbar) - 适用于 Apple Silicon 的菜单栏温度监控工具，同时显示功耗、内存压力和过热降频，并可导出历史记录。 ![][FREE] ![][NAT]
 * [TurboControl](https://github.com/vladsboev-web/TurboControl) - 适用于 Intel Mac 的轻量级菜单栏工具：一键切换 Intel Turbo Boost、风扇转速控制和实时 CPU/GPU 温度监控。 [![][OSS]](https://github.com/vladsboev-web/TurboControl) ![][FREE] ![][NAT]
