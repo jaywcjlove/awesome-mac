@@ -5,9 +5,23 @@
     <link>https://jaywcjlove.github.io/awesome-mac</link>
     <description>日本語リストを元にした最近追加の macOS アプリです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:24:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:33:19 GMT</lastBuildDate>
     <atom:link href="https://jaywcjlove.github.io/awesome-mac/feed/feed-ja.xml" rel="self" type="application/rss+xml" />
     <generator>build/feed.mjs</generator>
+    <item>
+      <title>Crimson Download Manager</title>
+      <link>https://github.com/arsch4n/Softwares/tree/main/Crimson%20Download%20Manager</link>
+      <guid isPermaLink="false">d5a6ef06a4e106cb6f2bf508cf8205d796c3bf39:Crimson Download Manager</guid>
+      <pubDate>Fri, 01 Jan 2027 16:33:19 GMT</pubDate>
+      <category>ダウンロード管理ツール</category>
+      <description>Category: ダウンロード管理ツール
+App: Crimson Download Manager
+Description: 一時停止・再開、スケジュールキュー、ブラウザ拡張連携に対応したオープンソースのマルチコネクション HTTP/HTTPS ダウンロードマネージャー。
+Open Source: https://github.com/arsch4n/Softwares
+Commit: Add Crimson Download Manager to Download Management Tools (#6328)
+Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5a6ef06a4e106cb6f2bf508cf8205d796c3bf39</description>
+      <content:encoded><![CDATA[Category: ダウンロード管理ツール<br/>App: Crimson Download Manager<br/>Description: 一時停止・再開、スケジュールキュー、ブラウザ拡張連携に対応したオープンソースのマルチコネクション HTTP/HTTPS ダウンロードマネージャー。<br/>Open Source: https://github.com/arsch4n/Softwares<br/>Commit: Add Crimson Download Manager to Download Management Tools (#6328)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/d5a6ef06a4e106cb6f2bf508cf8205d796c3bf39]]></content:encoded>
+    </item>
     <item>
       <title>SoloMD</title>
       <link>https://solomd.app</link>
@@ -730,21 +744,6 @@ Open Source: https://github.com/khlq29/riffle
 Commit: Add Riffle to Other Tools (#6200)
 Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe</description>
       <content:encoded><![CDATA[Category: デザインとプロダクト / その他のツール<br/>App: Riffle<br/>Description: 写真を1枚開くだけで、スワイプ・スクロール・矢印キーでフォルダ内の写真をすべて閲覧できる、オープンソースのフルスクリーン写真ビューアー。<br/>Open Source: https://github.com/khlq29/riffle<br/>Commit: Add Riffle to Other Tools (#6200)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/82a5926f834527dd79f266a7164e185d2f5e14fe]]></content:encoded>
-    </item>
-    <item>
-      <title>Shotty</title>
-      <link>https://sanyyxx.github.io/Shotty/</link>
-      <guid isPermaLink="false">c5b0c852b095dcff78094e39acc606e7ada8cca7:Shotty</guid>
-      <pubDate>Sat, 26 Dec 2026 21:04:46 GMT</pubDate>
-      <category>デザインとプロダクト / スクリーンショットツール</category>
-      <description>Category: デザインとプロダクト / スクリーンショットツール
-App: Shotty
-Description: 撮影した画像を直接クリップボードへ送り、ドラッグで取り出せるフローティング履歴、スクロールキャプチャ、ぼかし、OCR、GIF または MP4 録画に対応したオープンソースのスクリーンショットツール。
-Website: https://sanyyxx.github.io/Shotty/
-Open Source: https://github.com/sanyyxx/Shotty
-Commit: Add Shotty to Screenshot Tools (#6199)
-Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7</description>
-      <content:encoded><![CDATA[Category: デザインとプロダクト / スクリーンショットツール<br/>App: Shotty<br/>Description: 撮影した画像を直接クリップボードへ送り、ドラッグで取り出せるフローティング履歴、スクロールキャプチャ、ぼかし、OCR、GIF または MP4 録画に対応したオープンソースのスクリーンショットツール。<br/>Website: https://sanyyxx.github.io/Shotty/<br/>Open Source: https://github.com/sanyyxx/Shotty<br/>Commit: Add Shotty to Screenshot Tools (#6199)<br/>Commit URL: https://github.com/jaywcjlove/awesome-mac/commit/c5b0c852b095dcff78094e39acc606e7ada8cca7]]></content:encoded>
     </item>
   </channel>
 </rss>
