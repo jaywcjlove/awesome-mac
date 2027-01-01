@@ -1889,6 +1889,7 @@ Awesome Mac
 * [SaneBar](https://sanebar.com) - 带隐藏区域和自动化能力的隐私优先菜单栏管理器。 [![][OSS]](https://github.com/sane-apps/SaneBar) ![][FREE]
 * [BeardedSpice](https://github.com/beardedspice/beardedspice) - 用媒体键控制网页播放器和部分应用播放。 [![][OSS]](https://github.com/beardedspice/beardedspice) ![][FREE]
 * [Blink](https://github.com/megootronic/Blink) - 菜单栏里的小机器人，盯着正在运行的开发服务器和 iOS 模拟器，无需回到终端即可重启服务器。 [![][OSS]](https://github.com/megootronic/Blink) ![][FREE] ![][NAT]
+* [Blobkin](https://blobkin.app) - 开源桌面宠物，在 Claude Code 和 Codex 工作时一起健身，会话有问题时挥手提醒，并用饼干显示用量额度。 [![][OSS]](https://github.com/hailq/blobkin) ![][FREE] ![][NAT]
 * [Boring Notch](https://theboring.name/) - 让 MacBook 刘海变身音乐与文件控制中心。 [![][OSS]](https://github.com/TheBoredTeam/boring.notch) ![][FREE]
 * [Not Boring Notch](https://github.com/AllenReder/not-boring-notch) - 刘海应用，显示编程 Agent 的状态（Claude Code、Codex、pi、OpenCode），并提供带同步歌词的音乐、文件置物架和应用启动器。 [![][OSS]](https://github.com/AllenReder/not-boring-notch) ![][FREE] ![][NAT]
 * [BitBar](https://getbitbar.com/) - 支持使用各种语言将信息展示到 Mac OS 的菜单栏。[![][OSS]](https://github.com/matryer/bitbar) ![][FREE]
