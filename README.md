@@ -1273,6 +1273,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [Adapter](https://macroplant.com/adapter) -  Free audio, video and image conversion software. ![][FREE]
 * [Aegisub](https://github.com/Aegisub/Aegisub) - Open-source subtitle editor with timing and styling tools. [![][OSS]](https://github.com/Aegisub/Aegisub/) ![][FREE]
+* [Alocut](https://alocut.com/) - Video editor with no editing window that makes a video filmed at home on a phone look shot in a studio, just by asking Claude, ChatGPT or Codex. ![][FREE]
 * [AMR](https://amraudio.app) - Menu bar server for Apple Music with automatic bit-perfect DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control. [![][OSS]](https://github.com/1orgar/amr) ![][FREE]
 * [Ardour](https://ardour.org/) - Cross-platform audio software for multi-track recording and editing. [![][OSS]](https://github.com/Ardour/ardour)
 * [Audacity](https://www.audacityteam.org/) - Free, open-source, cross-platform audio software for multi-track recording and editing. [![][OSS] ![][FREE]](https://github.com/audacity/audacity)
