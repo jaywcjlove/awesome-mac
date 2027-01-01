@@ -171,6 +171,7 @@ Awesome Command Line Apps
 
 * [ack](https://beyondgrep.com) - プログラマー向けに最適化されたgrep風ツール。 ![][FREE]
 * [Airlift](https://github.com/TheAcharya/Airlift) - 添付ファイル付きデータをAirtableにアップロード＆マージ。 [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
+* [airplay-screen](https://github.com/drumandbytes/airplay-screen) - コマンドラインから AirPlay 画面ミラーリングを開始・停止。メニューバーを隠したままでも使えます。 [![][OSS]](https://github.com/drumandbytes/airplay-screen) ![][FREE]
 * [archey-osx](http://obihann.github.io/archey-osx/) - OS X向けのarcheyスクリプト。 [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - ターミナルセッションを簡単に録画し、ターミナルやWebブラウザで再生。 [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
 * [autojump](https://github.com/wting/autojump/wiki) - インテリジェントなautojumpで`cd`を置き換え。 [![][OSS]](https://github.com/wting/autojump) ![][FREE]
