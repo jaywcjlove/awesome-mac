@@ -754,6 +754,7 @@ Awesome Mac
 * [Tropy](https://tropy.org/) - 照片档案管理工具。[![][OSS]](https://github.com/tropy/tropy) ![][FREE]
 * [uPic](https://github.com/gee1k/uPic) - macOS 原生应用，功能强大且简洁的图床客户端。 [![][OSS] ![][FREE]](https://github.com/gee1k/uPic)
 * [Vaquero](https://github.com/BitWise-0x/Vaquero) - 从几张照片学习人脸，在文件夹中找出此人的所有照片和视频，完全离线运行。 [![][OSS]](https://github.com/BitWise-0x/Vaquero) ![][FREE]
+* [VistoGallery](https://github.com/Davin-X/visto-gallery) - 开源图库，可浏览、查看和播放照片与视频，编辑 RAW 文件，并查找重复和连拍照片。 [![][OSS]](https://github.com/Davin-X/visto-gallery) ![][FREE]
 * [Zipic](https://zipic.app/) - 支持预设和自动化的批量图片压缩工具。
 * [马克鳗](http://getmarkman.com/) - 高效的设计稿标注、测量工具。
 
