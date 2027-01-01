@@ -2094,6 +2094,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Better Wacom](https://github.com/myyccccc/Better-Wacom) - Per-app ExpressKeys, long-press actions and multi-mode dials for the Wacom Intuos Pro M (2025, PTK-670), running next to the official driver. [![][OSS]](https://github.com/myyccccc/Better-Wacom) ![][FREE] ![][NAT]
 * [BetterMouse](https://better-mouse.com) - Customize scrolling, acceleration, buttons, and gestures for third-party mice.
 * [BetterTouchTool](https://folivora.ai/) - Customize gestures, shortcuts, and input actions across trackpads, mice, and keyboards.
+* [BloodmarQ](https://swondev.github.io/BloodmarQ/) - Native Mac bookmark library with semantic search, offline page archives, a local AI assistant, and Mac-to-Mac sync. [![][OSS]](https://github.com/SwonDev/BloodmarQ) ![][FREE] ![][NAT]
 * [Brink](https://brinknotch.site) - A notch on your screen edge that keeps your Notion pages and tasks one hover away. [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [Browserdoor](https://github.com/schowave/browserdoor) - Open-source link picker that asks which browser, browser profile, or Zen space should open each link. [![][OSS]](https://github.com/schowave/browserdoor) ![][FREE]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - Stop the Magic Mouse scrolling the page every time you click. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]

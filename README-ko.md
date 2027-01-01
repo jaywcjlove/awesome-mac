@@ -1735,6 +1735,7 @@ Awesome Mac
 * [Better Wacom](https://github.com/myyccccc/Better-Wacom) - Wacom Intuos Pro M(2025, PTK-670)용 앱별 ExpressKey, 길게 누르기 동작, 다중 모드 다이얼을 설정하는 도구로, 공식 드라이버와 함께 실행된다. [![][OSS]](https://github.com/myyccccc/Better-Wacom) ![][FREE] ![][NAT]
 * [BetterMouse](https://better-mouse.com) - 서드파티 마우스의 스크롤, 가속, 버튼, 제스처를 조정하는 도구.
 * [BetterTouchTool](https://folivora.ai/) - 트랙패드, 마우스, 키보드의 제스처와 동작을 세밀하게 설정하는 도구.
+* [BloodmarQ](https://swondev.github.io/BloodmarQ/) - 의미 기반 검색, 웹 페이지 오프라인 보관, 로컬 AI 도우미 및 Mac 간 동기화를 지원하는 네이티브 북마크 관리 앱. [![][OSS]](https://github.com/SwonDev/BloodmarQ) ![][FREE] ![][NAT]
 * [Brink](https://brinknotch.site) - 화면 가장자리에 노치를 표시해 마우스를 올리는 것만으로 Notion 페이지와 작업에 접근하는 도구. [![][OSS]](https://github.com/StepanBlaha/Brink) ![][FREE]
 * [CalmMouse](https://calmmouse.malikzhang.com/) - 클릭할 때마다 페이지가 스크롤되는 Magic Mouse 동작을 막아주는 도구. [![][OSS]](https://github.com/Malik1942/CalmMouse) ![][FREE]
 * [Clickless](https://github.com/smresponsibilities/clickless) - 화면의 대상 격자와 Vim 스타일 이동으로 키보드에서 마우스 포인터를 제어하는 도구(macOS 지원은 실험 단계). [![][OSS]](https://github.com/smresponsibilities/clickless) ![][FREE]
