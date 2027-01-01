@@ -1773,6 +1773,7 @@ Awesome Mac
 * [LoopIt](https://itchworks.net/loopit) - 키보드와 마우스 동작을 한 번 기록해 원하는 만큼 반복 재생하는 도구로, F8로 기록하고 F9로 재생. [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
 * [Magic Switch](https://magic-switch.com/) - 여러 Mac 사이에서 Magic Keyboard, Mouse, Trackpad를 전환하는 도구.
 * [MagicInput](https://bullfighterstudio.com/magicinput) - 화면 가장자리 너머로 포인터를 옮겨 Mac과 Windows PC에서 하나의 키보드와 마우스를 함께 쓰는 도구로, 클립보드 동기화와 파일 전송을 지원합니다. [![][OSS]](https://github.com/betoxf/Magicinput) ![][FREE]
+* [Mashi](https://notxnarayan.github.io/mashi/) - 마우스, 트랙패드, 펜 태블릿으로 어떤 앱 위에든 그리고 쓸 수 있는 도구. [![][OSS]](https://github.com/notxnarayan/mashi) ![][FREE] ![][NAT]
 * [Metrune](https://treafree.github.io/Metrune/ko/) - 작업, AI 코딩, GitHub 활동, 기기 이벤트, 배지, 리포트를 MacBook 노치에 모으는 로컬 우선 집중 작업 공간. ![][FREE]
 * [MindMac](https://mindmac.app/) - 여러 AI 서비스를 한곳에서 쓰는 채팅 클라이언트.
 * [MyDay](https://trymyday.com) - 하루 24시간을 업무, 여가, 사람, 수면, 이동으로 자동 분류하는 시간 기록 도구로, 데이터는 Mac에만 저장됩니다. [![][OSS]](https://github.com/Ghaith-Ayadi/myday-app) ![][FREE]

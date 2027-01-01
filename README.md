@@ -2149,6 +2149,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [LoopIt](https://itchworks.net/en/loopit) - Records keyboard and mouse actions once and plays them back as many times as you like, with F8 to record and F9 to play. [![][OSS]](https://github.com/taeStyle/LoopIt) ![][FREE] ![][NAT]
 * [Macaify](https://macaify.com) - Fast use of ChatGPT, lightweight, clean, keyboard-first. ![][FREE]
 * [Mac Mouse Fix](https://macmousefix.com) - A simple way to make your mouse better. [![][OSS]](https://github.com/noah-nuebling/mac-mouse-fix) ![][FREE]
+* [Mashi](https://notxnarayan.github.io/mashi/) - Draw and write on top of any app with a mouse, trackpad or drawing tablet. [![][OSS]](https://github.com/notxnarayan/mashi) ![][FREE] ![][NAT]
 * [Memo Widget](https://sindresorhus.com/memo-widget) - Sticky notes on your desktop. ![][FREE] [![][APP]](https://apps.apple.com/app/id6465682248?platform=mac)
 * [Metrune](https://treafree.github.io/Metrune/en/) - Local-first focus workspace that brings tasks, AI coding, GitHub activity, device events, badges, and reports into the MacBook notch. ![][FREE]
 * [MindMac](https://mindmac.app/) - AI chat client for multiple providers in one place.

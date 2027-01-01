@@ -2125,6 +2125,7 @@ Awesome Mac
 * [TaBear](https://www.tabear.app/) - サイトやリンク元のアプリごとのルールで、各リンクを開くブラウザやブラウザプロファイルを選べるオープンソースのブラウザピッカー。 [![][OSS]](https://github.com/rgdevment/LinkUnbound) ![][FREE]
 * [Macaify](https://macaify.com) - ChatGPTの高速利用、軽量、クリーン、キーボードファースト。 ![][FREE]
 * [Mac Mouse Fix](https://www.mousefix.org/) - マウスをより快適にするシンプルな方法。 [![][OSS]](https://github.com/noah-nuebling/mac-mouse-fix) ![][FREE]
+* [Mashi](https://notxnarayan.github.io/mashi/) - マウス、トラックパッド、ペンタブレットを使って、どのアプリの上にも描いたり書いたりできるツール。 [![][OSS]](https://github.com/notxnarayan/mashi) ![][FREE] ![][NAT]
 * [Memo Widget](https://sindresorhus.com/memo-widget) - デスクトップ上の付箋。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6465682248?platform=mac)
 * [Metrune](https://treafree.github.io/Metrune/ja/) - タスク、AIコーディング、GitHubアクティビティ、デバイスイベント、バッジ、レポートをMacBookのノッチに集約するローカルファーストの集中ワークスペース。 ![][FREE]
 * [MindMac](https://mindmac.app/) - 複数のAIサービスを一つで使えるチャットクライアント。
