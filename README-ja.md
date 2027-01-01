@@ -279,6 +279,7 @@ Awesome Mac
 * [LeanMark](https://abooodbah.github.io/leanmark/) - 数式とMermaid図をオフラインで表示し、ファイルの変更時に再読み込みする、オープンソースの読み取り専用Markdownビューア（macOS版はプレビュー版）。 [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - ライブプレビューおよびHTML/PDF出力に対応した、macOS向けのオープンソースMarkdownエディタ。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](http://marked2app.com/) - すべてのライターのための洗練された強力なツールセットを備えたMarkdownプレビュー。
+* [Markio](https://markio.korchasa.dev/) - Mermaid 図、数式、Finder の Quick Look プレビューに対応したネイティブ Markdown ビューア。 [![][APP]](https://apps.apple.com/app/id6781874190?platform=mac)
 * [MarkText](https://github.com/marktext/marktext) - macOS、Windows、Linuxで動作する次世代Markdownエディタ。 [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - macOS向けのMarkdownビューア兼エディタ、AI支援編集機能付き。 ![][FREE]
 * [Marp](https://marp.app) - クロスプラットフォーム対応のMarkdownプレゼンテーション作成ツール。 [![][OSS]](https://github.com/marp-team/marp) ![][FREE]

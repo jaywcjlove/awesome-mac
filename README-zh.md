@@ -1255,6 +1255,7 @@ Awesome Mac
 * [LeanMark](https://abooodbah.github.io/leanmark/) - 开源只读 Markdown 查看器，离线渲染数学公式和 Mermaid 图表，文件更改时自动重新加载（macOS 版本为预览版）。 [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - macOS 开源 Markdown 编辑器，支持实时预览以及导出为 HTML 或 PDF。 [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](http://marked2app.com/) - Markdown 文本预览编辑，为所有作家提供一套优雅而强大的工具。
+* [Markio](https://markio.korchasa.dev/) - 原生 Markdown 阅读工具，支持 Mermaid 图表、数学公式和 Finder 快速查看预览。 [![][APP]](https://apps.apple.com/app/id6781874190?platform=mac)
 * [MarkText](https://marktext.app/) - 简单而优雅的 Markdown 编辑器，专注于速度和可用性。 [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - 适用于 macOS 的 Markdown 查看器和编辑器，支持 AI 辅助编辑。 ![][FREE]
 * [Marp](https://marp.app) - Markdown 制作幻灯片编辑器。[![][OSS]](https://github.com/marp-team/marp) ![][FREE]

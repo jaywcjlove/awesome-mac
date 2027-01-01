@@ -253,6 +253,7 @@ Awesome Mac
 * [LeanMark](https://abooodbah.github.io/leanmark/) - 수식과 Mermaid 다이어그램을 오프라인으로 렌더링하고 파일이 바뀌면 다시 불러오는 오픈 소스 읽기 전용 마크다운 뷰어(macOS 버전은 프리뷰). [![][OSS]](https://github.com/abooodbah/leanmark) ![][FREE]
 * [MacDown](https://macdown.uranusjr.com/) - 실시간 미리보기와 HTML/PDF 내보내기를 지원하는 macOS용 오픈 소스 마크다운 편집기. [![][OSS]](https://github.com/MacDownApp/macdown) ![][FREE]
 * [Marked 2](http://marked2app.com/) - 작가들을 위한 우아하고 강력한 도구 세트를 갖춘 마크다운 미리보기.
+* [Markio](https://markio.korchasa.dev/) - Mermaid 다이어그램, 수식, Finder Quick Look 미리보기를 지원하는 네이티브 Markdown 뷰어. [![][APP]](https://apps.apple.com/app/id6781874190?platform=mac)
 * [MarkText](https://github.com/marktext/marktext) - 차세대 마크다운 편집기. [![][OSS]](https://github.com/marktext/marktext) ![][FREE]
 * [MarkViewer](https://markviewer.com) - macOS용 마크다운 뷰어 겸 에디터, AI 보조 편집 지원. ![][FREE]
 * [Marp](https://marp.app) - 교차 플랫폼을 지원하는 마크다운 프레젠테이션 작성기. [![][OSS]](https://github.com/marp-team/marp) ![][FREE]
