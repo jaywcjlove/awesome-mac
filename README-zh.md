@@ -1874,6 +1874,7 @@ Awesome Mac
 * [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - 将任意 PDF、截图或 SVG 打印为热敏打印机标签的菜单栏应用，原生支持 Zebra ZPL。 [![][OSS]](https://github.com/Fermium/peel-good-inc) ![][FREE] ![][NAT]
 * [Perch](https://perchapp.dev) - 键盘优先的 MacBook 刘海应用，集中管理 Claude Code、Codex、OpenCode 与 pi 会话：查看每个会话的进展、直接在刘海中回复，并一键跳回对应的窗口或终端窗格。 [![][OSS]](https://github.com/asafofer/perch) ![][FREE]
 * [Polka](https://romabmstu.github.io/polka/) - 把 MacBook 刘海变成控制中心，集中管理 VPN 连接、任意浏览器的标签页分组、正在播放、日历、本地翻译和剪贴板历史。 [![][OSS]](https://github.com/romabmstu/polka) ![][FREE] ![][NAT]
+* [ReachBar](https://manreilab.vercel.app/reachbar) - 在超宽屏上轻触任意分屏窗口顶部边缘，即可在光标正上方打开该应用的原生横向菜单栏。 ![][NAT]
 * [Relaycat](https://github.com/krutikJain/relaycat) - 运行多个 Claude 桌面账号，一键切换并带上聊天记录，同时显示每个账号的会话和每周用量限制。 [![][OSS]](https://github.com/krutikJain/relaycat) ![][FREE]
 * [Roomie](https://lesheess.github.io/small-living-things/) - 住在菜单栏里的一对卡通眼睛，会对你的操作做出反应，并从刘海中弹出，提醒你休息眼睛、起身走走和按时睡觉。 ![][FREE] ![][NAT]
 * [SaneBar](https://sanebar.com) - 带隐藏区域和自动化能力的隐私优先菜单栏管理器。 [![][OSS]](https://github.com/sane-apps/SaneBar) ![][FREE]
@@ -2219,6 +2220,8 @@ Awesome Mac
 * [Topit](https://github.com/lihaoyun6/Topit) - 在Mac上将你的任何窗口强制置顶 [![][OSS] ![][FREE]](https://github.com/lihaoyun6/Topit)
 * [Total Spaces](http://totalspaces.binaryage.com/) - 为工作区提供快捷键和空间总览的管理工具。
 * [Tungsten Edge 钨极](https://tungstenedge.app) - 以「窗口」为单位的底部任务条，替代系统 Dock：多窗口应用一窗口一张卡片，单窗口应用保持紧凑图标。 [![][OSS]](https://github.com/moonbai-studio/tungsten-edge) ![][FREE]
+* [Under](https://manreilab.vercel.app/under) - 按住 Option 并在任意窗口或分屏区域滚动，原地前后切换重叠窗口而不影响另一侧分屏。 ![][NAT]
+* [Waku](https://manreilab.vercel.app/waku) - 保存带浏览器 URL 和项目文件夹的多显示器桌面布局，将线稿快捷图标固定到程序坞并一键恢复工作区。 ![][NAT]
 * [WindowShade](https://windowshade.aaronlau.me/) - 双击标题栏，窗口就卷成停在原处的一条细栏，再双击展开；另有固定预览和画中画。 [![][OSS]](https://github.com/surfine/WindowShade) ![][FREE] ![][NAT]
 * [WinPlug](https://winplug.app/) - 为从 Windows 转到 Mac 的用户打造的一体化应用，提供带窗口预览的 Windows 风格任务栏、按窗口切换的 Alt-Tab、截图工具和 Ctrl 快捷键。
 * [yabai](https://github.com/koekeishiya/yabai) - 键盘驱动的平铺式窗口管理器。 [![][OSS] ![][FREE]](https://github.com/koekeishiya/yabai/wiki)
