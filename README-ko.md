@@ -821,7 +821,7 @@ Awesome Mac
 * [Assetizr](https://assetizr.com) - 이미지 크기 조정 및 최적화. ![][FREE]
 * [BlurScreen App](https://www.blurscreen.app) - 녹화나 화면 공유 중 민감한 화면 내용을 즉시 흐리게 처리하는 도구.
 * [Diffusion Bee](https://diffusionbee.com/) - Stable Diffusion AI 아트 생성 도구. [![][OSS]](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/) ![][FREE]
-* [Dreamscapes](https://iisacc.com/AllProducts/Dreamscapes) - 직접 추가한 모델로 이미지를 로컬에서 생성한 뒤 레이어로 편집하고 PNG로 내보내는 데스크톱 앱. ![][FREE]
+* [Dreamscapes](https://iisacc.com/AllProducts/Dreamscapes) - 직접 추가한 모델로 이미지를 로컬에서 생성한 뒤 레이어로 편집하고 PNG로 내보내는 데스크톱 앱.
 * [Eagle App](https://en.eagle.cool/) - 이미지, 비디오, 오디오, 폰트, 디자인 파일을 관리하는 에셋 매니저.
 * [ExifCleaner](https://exifcleaner.com) - 이미지 및 비디오의 EXIF 데이터 제거. [![][OSS]](https://github.com/szTheory/exifcleaner) ![][FREE]
 * [Featherview](https://featherview.mynetx.net) - 폴더 속 이미지를 키보드로 빠르게 넘겨 볼 수 있고 일괄 변환도 지원하는 오픈소스 이미지 뷰어. [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
