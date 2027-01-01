@@ -1116,6 +1116,7 @@ Awesome Mac
 * [Tendbar](https://github.com/DabuSoft-pl/tendbar) - どの Claude Code セッションが完了したか、入力待ちか、失敗したかを表示し、該当するターミナルのタブへすぐ戻れて、各アカウントの利用上限も追跡するネイティブのメニューバーアプリ。 [![][OSS]](https://github.com/DabuSoft-pl/tendbar) ![][FREE] ![][NAT]
 * [ThinkWatch Lite](https://thinkwat.ch/lite/) - クライアント設定を変えずに接続先を切り替え、リクエストごとの費用を記録し、送信前に API キーを置き換える、Claude Code や Codex などの AI コーディングクライアント向けのローカルゲートウェイ。 [![][OSS]](https://github.com/ThinkWatchProject/ThinkWatch-Lite) ![][FREE]
 * [Tivano](https://tivano.app/) - Claude Code や Codex などのコーディングエージェント CLI を、リードとサブエージェントのチームとして動かすネイティブな macOS ワークスペース。 [![][OSS]](https://github.com/elijah7x/tivano) ![][FREE] ![][NAT]
+* [TokenDot](https://tokendot.app/ja/) - 週間上限の 1% で使えるトークン数をモデルごとに比較し、Claude Code や Codex などのコーディングエージェントの応答時間とエラーを追跡できます。 [![][OSS]](https://github.com/710leo/tokendot) ![][FREE]
 * [TokenGauge](https://tokengauge.stevenacz.com/) - Claude Code と Codex の残りクォータ、リセット時刻、使用量の予測をメニューバーに表示し、履歴をローカルに保存するオープンソースアプリ。 [![][OSS]](https://github.com/StevenACZ/TokenGauge) ![][FREE] ![][NAT]
 * [TokenMeter](https://priyans-hu.github.io/tokenmeter/) - Claude Codeの使用量、レート制限、コスト、アクティビティのヒートマップを追跡するツール。 [![][OSS]](https://github.com/Priyans-hu/tokenmeter) ![][FREE]
 * [TokenTracker](https://www.tokentracker.cc) - 20以上のAIコーディングツールのトークン使用量とコストをローカルで追跡するメニューバーアプリとCLI。 [![][OSS]](https://github.com/mm7894215/TokenTracker) ![][FREE]
