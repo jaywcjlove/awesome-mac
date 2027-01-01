@@ -1204,6 +1204,7 @@ Awesome Mac
 * [LibreOffice](https://www.libreoffice.org) - 免费开源的办公软件，广泛被用户社区日常使用和测试。[![][OSS]](https://www.libreoffice.org/about-us/source-code/) ![][FREE]
 * [Microsoft Office](https://products.office.com/zh-cn/mac) - 微软Office办公套件
 * [Numbers 表格](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac) - 创建令人印象深刻的电子表格。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/numbers/id361304891?platform=mac)
+* [OmniDoc](https://omnidoc.top/zh/) - 免费桌面办公套件与排版保真 AI 文档翻译工具，支持 PDF、Word（.docx）、PowerPoint（.pptx）、Excel（.xlsx）、LaTeX、EPUB 等 22 种格式与 259 种语言，并自带本地 MCP 服务。 ![][FREE]
 * [OnlyOffice](https://www.onlyoffice.com/) - 集成文档、表格和演示编辑器的办公套件。 [![][OSS]](https://github.com/ONLYOFFICE/DesktopEditors) ![][FREE]
 * [Pages 文稿](https://apps.apple.com/cn/app/pages/id361309726?platform=mac) - 引人注目的文稿。 ![][FREE] [![][APP]](https://apps.apple.com/cn/app/pages/id361309726?platform=mac)
 * [WPS](https://www.wps.cn/product/wpsmac/) - 是一套跨平台的办公室软件套件。 ![][FREE]
