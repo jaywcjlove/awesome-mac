@@ -906,6 +906,7 @@ Awesome Mac
 * [Flameshot](https://github.com/flameshot-org/flameshot) - 強力でありながらシンプルなスクリーンショットソフトウェア。 ![][OSS] ![][FREE]
 * [Glint](https://github.com/brentc22/glint) - 共有する前に、メールアドレス、IBAN、カード番号、APIキーをデバイス上で検出してモザイク処理するオープンソースのスクリーンショットツール。 [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
 * [Lightshot](https://app.prntscr.com/) - カスタマイズ可能なスクリーンショットを撮る最速の方法。 ![][FREE]
+* [LucidShot](https://congxiao9399.github.io/LucidShot/) - スクリーンショット、オンデバイス PII 自動マスキング、自動ズーム MP4/GIF 録画、美化、ピン留め、オフライン OCR、AI ビジョンを備えたオープンソースのネイティブ Swift メニューバーツール。 [![][OSS]](https://github.com/congxiao9399/LucidShot) ![][FREE] ![][NAT]
 * [Lumela](https://github.com/tw4/lumela) - メールアドレス、カード番号、IPアドレス、APIキーをデバイス上のOCRで検出してぼかし、スクリーンショットを美しく整えるクロスプラットフォームのツール。 [![][OSS]](https://github.com/tw4/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - 画面録画、スクロールキャプチャ、OCRに対応したスクリーンショット注釈ツール。 [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
 * [MSnip](https://msnip.online/?lang=en) - スクリーンショット、注釈、ピン留め、双方向スクロールキャプチャ、MP4/GIF 録画、オフライン OCR、インプレース・選択翻訳を備えた約 3 MB のネイティブ Swift メニューバーツール。 ![][FREE] ![][NAT]

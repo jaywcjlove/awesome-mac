@@ -908,6 +908,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software. ![][OSS] ![][FREE]
 * [Glint](https://github.com/brentc22/glint) - Open-source screenshot tool that finds and pixelates emails, IBANs, card numbers, and API keys on-device before you share. [![][OSS]](https://github.com/brentc22/glint) ![][FREE] ![][NAT]
 * [Lightshot](https://app.prntscr.com/) - The fastest way to take a customizable screenshot. ![][FREE]
+* [LucidShot](https://congxiao9399.github.io/LucidShot/) - Open-source native Swift menu bar tool for screenshots, on-device PII auto-redaction, auto-zoom MP4/GIF recording, beautification, floating pins, offline OCR, and AI vision. [![][OSS]](https://github.com/congxiao9399/LucidShot) ![][FREE] ![][NAT]
 * [Lumela](https://github.com/mert-turkoglu/lumela) - Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then beautifies the shot. [![][OSS]](https://github.com/mert-turkoglu/lumela) ![][FREE]
 * [macshot](https://github.com/sw33tlie/macshot) - Screenshot and annotation tool with screen recording, scrolling capture, and OCR. [![][OSS]](https://github.com/sw33tlie/macshot) ![][FREE]
 * [MSnip](https://msnip.online/?lang=en) - ~3 MB native Swift menu bar tool for screenshots, pinning, two-way scrolling capture, MP4/GIF recording, offline OCR, and in-place or selection translation. ![][FREE] ![][NAT]
