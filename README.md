@@ -598,6 +598,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Regex](https://motionobj.com/regex/) - Regular expression testing tool with an emphasis on simplicity.
 * [RegExRX](https://www.mactechnologies.com/index.php?page=downloads#regexrx) - Development tool for regular expressions.
 * [RegexMate](https://apps.apple.com/app/6479819388?platform=mac) - A regular expression testing tool with a built-in quick reference guide.
+* [RegexPilot](https://regexpilot.com) - Native macOS visual regex builder in Rust with 21 real language engines, step-by-step match debugger, unit tests, VS Code sync, AI, and built-in MCP server.
 
 ### API Development and Analysis
 
