@@ -373,6 +373,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Scribus](https://www.scribus.net/) - Software profissional de diagramação e publicação. [![][OSS]](https://sourceforge.net/projects/scribus/) ![][FREE]
 * [Sigil](https://sigil-ebook.com/) - Editor de ebooks EPUB multiplataforma. [![][OSS] ![][FREE]](https://github.com/Sigil-Ebook/Sigil)
 * [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac) - Leitor de e-books para os formatos PDF, CBZ e CBR, com busca por Texto ao Vivo. [![][OSS]](https://github.com/MaddTheSane/Simple-Comic) ![][FREE] [![][APP]](https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac)
+* [ToldIt](https://tinkerfold.com/toldit) - Lê em voz alta livros EPUB, MOBI e PDF, documentos e quadrinhos com vozes no próprio aparelho, marcando cada palavra. Gratuito para livros. ![][NAT]
 
 ### RSS
 
