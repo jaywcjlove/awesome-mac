@@ -866,6 +866,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### File Sharing
 
+* [AirSend](https://airsend.onecat.work/) - Open-source menu bar tool for local file, Live Photo / Motion Photo, and clipboard transfer across Mac, Windows, Linux, iOS, and Android over mutual TLS 1.3, with a CLI for scripts and AI agents. [![][OSS]](https://github.com/EvilIrving/nsgo-airsend) ![][FREE]
 * [Cyberduck](https://cyberduck.io) - Free FTP, SFTP, WebDAV, S3, Backblaze B2, Azure and OpenStack Swift browser. ![Freeware][Freeware Icon]
 * [Dropshare](https://dropshare.app) - File sharing tool for screenshots, screen recordings, and other files.
 * [Flow](http://fivedetails.com/flow/) - Award-winning, beautiful, fast, and reliable FTP + SFTP client.
