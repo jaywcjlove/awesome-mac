@@ -660,6 +660,7 @@ Awesome Mac
 
 ### 文件共享
 
+* [AirSend](https://airsend.onecat.work/) - 开源的菜单栏局域网快传与剪贴板同步工具，基于双向 TLS 1.3 在 Mac、Windows、Linux、iOS 与 Android 间直传原文件并双向无损互转实况与动态照片，内置供脚本和 AI 助手调用的命令行。 [![][OSS]](https://github.com/EvilIrving/nsgo-airsend) ![][FREE]
 * [Cyberduck](https://cyberduck.io) - 免费 FTP，SFTP，S3 和 WebDAV 客户端 & OpenStack Swift Client。![Freeware][Freeware Icon]
 * [Dropshare](https://dropshare.app) - 用于分享截图、录屏和其他文件的工具。
 * [Flow](http://fivedetails.com/flow/) - 支持简单的 FTP + SFTP 客户端。
