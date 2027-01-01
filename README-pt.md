@@ -2160,6 +2160,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - App na barra de menus que ejeta o disco de backup do Time Machine quando um backup termina e o monta novamente quando um backup agendado está previsto. [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - Estúdio nativo em SwiftUI/AppKit para personalizar a Touch Bar do macOS com perfis, larguras em pixels, brilho 3-em-1 (Tela/OLED/Teclado), 6 mini-apps integrados, animações de repouso e ajuste de janelas. [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
 * [Tuxera NTFS](https://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Compatibilidade total de leitura e escrita com unidades formatadas em NTFS em um Mac.
+* [Unsleep](https://fndri.github.io/unsleep/) - Mantém a tela do Mac ligada por um período definido ou enquanto os apps escolhidos estiverem abertos e depois permite que ele volte a entrar em repouso. [![][OSS]](https://github.com/fndri/unsleep) ![][FREE] ![][NAT]
 * [WattMate](https://wattmateapp.com) - Veja quais apps e agentes de programação com IA estão consumindo a bateria do seu MacBook, direto na barra de menus, em watts reais e nos minutos que você ganha ao fechar um deles. [![][APP]](https://apps.apple.com/app/id6803641012)
 * [Overkill](https://github.com/KrauseFx/overkill-for-mac) - Impede que o iTunes abra quando você conectar seu iPhone.
 
