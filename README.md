@@ -1591,6 +1591,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Honeyguide](https://github.com/anton15656/Honeyguide) - Open-source helper for learning any app: ask a question and it points at the answer on your screen or guides you step by step, using your Claude or ChatGPT plan or a local model. [![][OSS]](https://github.com/anton15656/Honeyguide) ![][FREE] ![][NAT]
 * [Leafy](https://leafyapp.uk/) - Look up any word on screen with ⌥A, including in PDFs and images, and save it to a searchable local library. ![][FREE]
 * [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) - Zero-dependency SwiftUI piano learning app for macOS with vector sheet music engraving, waterfall view, MIDI keyboard & acoustic microphone pitch detection, and a free Mutopia song catalog. [![][OSS] ![][FREE]](https://github.com/samuelsluiter-cyber/PianoFlow)
+* [School of Voice](https://eugene-tea.github.io/school-of-voice/) - Local AI pronunciation coach that scores everyday speech overnight and shows what to practice in the morning. [![][OSS]](https://github.com/eugene-tea/school-of-voice) ![][FREE]
 * [Wokabulary](https://wokabulary.com/) - Collect, practice, and organize your individual foreign language vocabulary. [![][APP]](https://apps.apple.com/app/apple-store/id1667619825?platform=mac)
 
 ## Finance
