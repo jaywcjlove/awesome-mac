@@ -146,6 +146,7 @@
 ## 개발자 도구
 
 * [agentsync](https://github.com/x0c/agentsync) - 하나의 로컬 소스에서 Claude Code, Cursor, Codex 등의 규칙, Skills, MCP 설정을 동기화. [![][OSS]](https://github.com/x0c/agentsync) ![][FREE]
+* [aheno](https://github.com/farilyaz/ahenobarbus) - AI 에이전트용 로드 밸런서. Claude Code, Codex 등의 무거운 빌드와 테스트를 순서대로 실행하고, Mac이 뜨거워지거나 메모리가 부족하면 작업을 느리게 하거나 일시 중지한다. [![][OSS]](https://github.com/farilyaz/ahenobarbus) ![][FREE]
 * [ai-quota-swap](https://github.com/seangeng/ai-quota-swap) - Claude Code와 Codex CLI 계정을 수동으로 또는 한도에 가까워지면 자동으로 전환하고 각 계정의 5시간 및 주간 사용량을 표시. [![][OSS]](https://github.com/seangeng/ai-quota-swap) ![][FREE]
 * [aisw](https://aiswitcher.dev) - 이름이 지정된 프로필로 Claude Code, Codex, Gemini, Antigravity CLI 계정을 전환하고 저장소별로 사용할 계정을 고정. [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - 터미널에서 Claude Code, Codex, OpenCode, Cursor를 나란히 실행하고 iPhone이나 Mac에서 이어서 작업하는 세션 관리자. [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
