@@ -864,6 +864,7 @@ Awesome Mac
 
 ### ファイル共有
 
+* [AirSend](https://airsend.onecat.work/ja/) - 相互TLS 1.3でMac、Windows、Linux、iOS、Android間のファイル、Live Photos / モーションフォト、クリップボードをローカル転送できるオープンソースのメニューバーアプリ（スクリプトやAIエージェント向けCLI同梱）。 [![][OSS]](https://github.com/EvilIrving/nsgo-airsend) ![][FREE]
 * [Cyberduck](https://cyberduck.io) - 無料のFTP、SFTP、WebDAV、S3、Backblaze B2、AzureおよびOpenStack Swiftブラウザ。 ![Freeware][Freeware Icon]
 * [Dropshare](https://dropshare.app) - スクリーンショット、画面録画、その他のファイルを共有するツール。
 * [Flow](http://fivedetails.com/flow/) - 受賞歴のある、美しく、高速で信頼性の高いFTP + SFTPクライアント。
