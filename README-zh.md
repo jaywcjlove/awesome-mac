@@ -984,6 +984,7 @@ Awesome Mac
 
 ### 文件共享
 
+* [Bridge](https://mohi1038.github.io/bridge/) - 面向 macOS 与 Android 的本地优先文件传输、离线 OCR 收件箱、图片剪贴板、验证码同步与零知识中继工具。[![][OSS]](https://github.com/Mohi1038/bridge) ![][FREE]
 * [Cyberduck](https://cyberduck.io) - 免费 FTP，SFTP，S3 和 WebDAV 客户端 & OpenStack Swift Client。![][FREE]
 * [Dropshare](https://dropshare.app) - 用于分享截图、录屏和其他文件的工具。
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 通过局域网 Wi-Fi 在电脑与手机之间点对点传输文件。![][FREE]

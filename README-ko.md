@@ -1068,6 +1068,7 @@ Awesome Mac
 
 ### 파일 공유
 
+* [Bridge](https://mohi1038.github.io/bridge/) - macOS와 Android를 위한 로컬 우선 파일 전송, 오프라인 OCR 받은편지함, 이미지 클립보드, 2FA OTP 복사, 제로 지식 릴레이 도구. [![][OSS]](https://github.com/Mohi1038/bridge) ![][FREE]
 * [Cyberduck](https://cyberduck.io/) - FTP, SFTP, WebDAV, S3 등을 지원하는 브라우저. [![][OSS]](https://github.com/iterate-ch/cyberduck) ![][FREE]
 * [Dropshare](https://dropshare.app) - 스크린샷, 화면 녹화, 기타 파일을 공유하는 도구.
 * [FileShipper](https://getapps.cafe/app/fileshipper) - 로컬 Wi-Fi로 컴퓨터와 휴대폰 사이에서 파일을 P2P 전송하는 도구. ![][FREE]
