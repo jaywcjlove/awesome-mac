@@ -734,6 +734,7 @@ Awesome Mac
 
 * [Apache Directory Studio](https://directory.apache.org/studio/) - LDAPブラウザおよびActive Directoryクライアント。 [![][OSS]](https://directory.apache.org/sources.html) ![][FREE]
 * [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) - より高速で安定したRedisデスクトップマネージャー。[![][OSS]](https://directory.apache.org/sources.html)![][FREE]
+* [Bakrac](https://github.com/okan/bakrac) - Query DSL の自動補完、インラインのマッピング診断、macOS キーチェーン連携を備えた Elasticsearch 向けデスクトップコンソール。 [![][OSS]](https://github.com/okan/bakrac) ![][FREE]
 * [Base 2](http://menial.co.uk/base/) - SQLite 3データベースファイルの作成、設計、編集、ブラウジング用アプリケーション。
 * [Beekeeper Studio](https://www.beekeeperstudio.io) - スムーズなSQLエディターとデータベースマネージャー。 [![][OSS]](https://github.com/beekeeper-studio/beekeeper-studio) ![][FREE]
 * [Bdash](https://github.com/bdash-app/bdash) - MySQL、PostgreSQL (Redshift)、BigQueryをサポートするモダンなSQLクライアントアプリケーション。[![][OSS] ](https://github.com/bdash-app/bdash) ![][FREE]
