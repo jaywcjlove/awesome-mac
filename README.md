@@ -1699,6 +1699,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [DNS Easy Switcher](https://github.com/glinford/dns-easy-switcher) - Menu bar tool for switching DNS providers or custom resolvers. [![][OSS]](https://github.com/glinford/dns-easy-switcher) ![][FREE]
 * [Dropshelf](https://pilotmoon.com/dropshelf/) - A drag and drop helper app for macOS. ![][FREE]
 * [Dropover](https://dropoverapp.com/) - Temporary shelf for collecting and moving dragged files, text, and links. [![][APP]](https://apps.apple.com/us/app/dropover-easier-drag-drop/id1355679052?platform=mac)
+* [Paw-Paw](https://paw-paw.pet/) - Native desktop pet that taps along as you type and click with zero Accessibility permissions, cross-platform friend visits, focus timers, and custom art uploads. ![][FREE] ![][NAT]
 * [cmd+x](https://apps.apple.com/app/cmd-x/id6754665762?platform=mac) - Launch Activity Monitor with Ctrl+Opt+Delete, cut and move files in Finder with Cmd+X.
 
 ### Clipboard Tools
