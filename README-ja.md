@@ -561,6 +561,7 @@ Awesome Mac
 * [Project Purge](https://github.com/Davin-X/project-purge) - ビルドフォルダ、パッケージキャッシュ、Xcodeのデータを検出し、選択した項目をゴミ箱に移動するオープンソースのアプリとCLI。 [![][OSS]](https://github.com/Davin-X/project-purge) ![][FREE]
 * [PushMate](https://pushmate.app) - macOSでのプッシュ通知に関する一般的な問題を解決するツール。
 * [Qubit](https://usequbit.app) - オープンソースのネイティブ Kubernetes・SSH アプリ。すべてのクラスターリソースの閲覧、ログのストリーミング、コンテナへの exec、SSH ホスト・鍵・SFTP・ポートフォワーディングの管理に対応。 [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
+* [Release Desk](https://www.youssefmohamed.dev/apps/release-desk) - Flutter アプリをビルド、署名し、App Store、TestFlight、Google Play、Huawei AppGallery、Microsoft Store へアップロードして、リリースノートの入力と審査への提出まで行う。ビルドは Mac 上でも GitHub Actions でも可能。 [![][OSS]](https://github.com/youssef-mohamed07/release-desk) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - レスポンシブWeb開発を高速化するWeb開発者必携のDevTool。 [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
 * [RexPhone](https://github.com/lusor-ai/rexphone) - Rex のターミナルペインに Android 実機やエミュレーターの画面を表示し、操作できるツール。 [![][OSS]](https://github.com/lusor-ai/rexphone) ![][FREE]
 * [Runner](https://github.com/yicheng47/runner) - Claude Code、Codex、Copilot CLI、pi などの CLI コーディングエージェントがクルーとして一つのタスクに協力して取り組み、それぞれが本物のターミナルで動作するオープンソースのワークスペース。 [![][OSS]](https://github.com/yicheng47/runner) ![][FREE]

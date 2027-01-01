@@ -527,6 +527,7 @@ Awesome Mac
 * [PPRows](https://github.com/jkpang/PPRows) - 코드 라인 수 계산기. ![][FREE] [![][OSS]](https://github.com/jkpang/PPRows)
 * [Project Purge](https://github.com/Davin-X/project-purge) - 빌드 폴더, 패키지 캐시, Xcode 데이터를 찾아 선택한 항목을 휴지통으로 옮기는 오픈 소스 앱 및 CLI. [![][OSS]](https://github.com/Davin-X/project-purge) ![][FREE]
 * [Qubit](https://usequbit.app) - 오픈 소스 네이티브 Kubernetes·SSH 앱. 모든 클러스터 리소스 탐색, 로그 스트리밍, 컨테이너 exec, SSH 호스트·키·SFTP·포트 포워딩 관리를 지원합니다. [![][OSS]](https://github.com/loopyreviews/qubit) ![][FREE] ![][NAT]
+* [Release Desk](https://www.youssefmohamed.dev/apps/release-desk) - Flutter 앱을 빌드하고 서명해 App Store, TestFlight, Google Play, Huawei AppGallery, Microsoft Store에 업로드하고, 릴리스 노트 입력과 심사 제출까지 처리한다. 빌드는 Mac 또는 GitHub Actions에서 실행된다. [![][OSS]](https://github.com/youssef-mohamed07/release-desk) ![][FREE] ![][NAT]
 * [Responsively](https://responsively.app) - 반응형 웹 개발 도구. [![][OSS]](https://github.com/responsively-org/responsively-app) ![][FREE]
 * [RexPhone](https://github.com/lusor-ai/rexphone) - Rex 터미널 창에서 Android 기기와 에뮬레이터의 화면을 보고 제어할 수 있는 도구. [![][OSS]](https://github.com/lusor-ai/rexphone) ![][FREE]
 * [Runjs](https://runjs.app/) - JavaScript 플레이그라운드. ![][FREE]
