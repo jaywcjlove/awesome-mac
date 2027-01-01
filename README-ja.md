@@ -1171,7 +1171,7 @@ Awesome Mac
 * [Vahren](https://vahren.rall.digital/) - ローカル優先の暗号化プライベート AI チャット、RAM 専用エフェメラルチャット、およびノート・PDF・音声メモ向けの XChaCha20-Poly1305 暗号化ボールト（Apple Silicon Metal ローカル AI・Touch ID・オプションの E2EE 同期対応）。 [![][OSS]](https://github.com/ericrall/vahren) ![][FREE]
 * [Verre](https://github.com/EveningStudy/verre) - Claude Code、Codex など 22 種のコーディングエージェント CLI をプロンプト注入なしで 1 つのウィンドウに統合し、生の JSON ログ検証・親子セッション並列表示・Tailscale モバイル承認に対応する約 14 MB の Rust 製オープンソースクライアント。 [![][OSS]](https://github.com/EveningStudy/verre) ![][FREE]
 * [Witsy](https://github.com/nbonamy/witsy) - デスクトップAIアシスタント / ユニバーサルMCPクライアント。 [![][OSS] ![][FREE]](https://github.com/nbonamy/witsy)
-* [remio](https://www.remio.ai/?utm_source=github_list) - 自分の知識ベースを使って応答するローカルファーストのAIチャットクライアント。 [![][FREE]](https://www.remio.ai/?utm_source=github_list)
+* [remio](https://www.remio.ai/?utm_source=github_list) - ファイル、会議、メール、調査資料をもとに、編集可能な文書、スプレッドシート、プレゼンテーションを作成するデスクトップ AI エージェント。 [![][FREE]](https://www.remio.ai/?utm_source=github_list)
 * [Warden](https://karatsidhu.gumroad.com/l/warden) - 独自のAPIキーを使って複数のLLMモデルを実行できるネイティブSwift macOSアプリ。 [![][OSS] ![][FREE]](https://github.com/SidhuK/WardenApp)
 * [Wayfinder](https://wayfinder-ai.pages.dev/) - CodexとClaude Codeのセッション、分岐、失敗、判断、ファイル変更を保存するローカルファーストのビジュアル航海図。 [![][OSS]](https://github.com/StayCurious-Xuan/wayfinder) ![][FREE]
 * [Yardlet](https://yardlet.app) - 各エージェント自身のログインとセッション履歴をそのまま使い、Codex や Claude Code などのコーディングエージェント CLI を1つのウィンドウで並べて実行できるオープンソースアプリ。 [![][OSS]](https://github.com/zzunkie/yardlet) ![][FREE] ![][NAT]
