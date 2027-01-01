@@ -368,6 +368,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - Rewrite text, fix grammar, and edit Word, LaTeX and PDF files. ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - Open-source plain text editor for writing novels with minimal markdown-like syntax. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - The quintessential word processor for writers.
+* [TextWatcher](https://aslamanver.github.io/textwatcher/) - Open-source grammar and spelling fixer: type `.,` after your text in any app and Gemini corrects the paragraph in place, using your own API key. [![][OSS]](https://github.com/aslamanver/textwatcher) ![][FREE] ![][NAT]
 * [THORN](https://thorn.so) - All you need to power personal writing and website building.
 
 ### Ebooks

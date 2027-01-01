@@ -1324,6 +1324,7 @@ Awesome Mac
 * [Retrotype](https://retrotype.ink/) - 有趣且极简的写作应用，带来真实打字机的手感。 ![][FREE]
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 改写文本、修正语法，并编辑 Word、LaTeX 和 PDF 文件。 ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - 一个开源的纯文本编辑器，专为写小说设计。它支持类似 Markdown 的最小语法来格式化文本。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
+* [TextWatcher](https://aslamanver.github.io/textwatcher/) - 开源语法和拼写纠正工具：在任意应用的文本后输入 `.,`，即可通过 Gemini 就地修正整个段落，需使用自己的 API 密钥。 [![][OSS]](https://github.com/aslamanver/textwatcher) ![][FREE] ![][NAT]
 * [THORN](https://thorn.red) - 一站式个人写作与建站平台
 * [WonderPen](https://www.momothink.com/wonderpen) - 专注于写作的应用，支持 markdown，很多贴心细节，支持长文写作，可导出多种格式。[![][APP]](https://apps.apple.com/cn/app/wonderpen/id1173437104?platform=mac)
 
