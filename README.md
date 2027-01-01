@@ -242,6 +242,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Vimr](https://vimr.org/) - Refined Vim Experience for OS X. [![][OSS]](https://github.com/qvacua/vimr/) ![][FREE]
 * [Windsurf](https://windsurf.com/) - AI code editor with agentic coding, autocomplete, and MCP support. ![][FREE]
 * [Zed](https://zed.dev/) - A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. [![][OSS]](https://github.com/zed-industries/zed) ![][FREE]
+* [Neo Cortex PDF Tools](https://neocortexai.in/pdf-tools) - 40+ free, local-first browser PDF tools (compress, merge, split, sign, OCR) with zero server uploads.
 
 ### Office
 
