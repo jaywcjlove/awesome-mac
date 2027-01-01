@@ -1188,6 +1188,7 @@ Awesome Mac
 * [NexQ](https://getnexq.com/) - 开源会议助手，实时转写通话双方的声音，无需机器人加入，可使用本地模型或你自己的 AI 服务商。 [![][OSS]](https://github.com/naxhq/NexQ) ![][FREE]
 * [PitchTap](https://github.com/gkudva96/pitchtap) - 开源菜单栏应用，可实时升降任意应用音频的音调，且不改变播放速度。 [![][OSS]](https://github.com/gkudva96/pitchtap) ![][FREE]
 * [Segue](https://segue.npearce.me/) - 面向直播电台和播客的广播音频播出工具，支持交叉淡入淡出、裁剪、倒计时提示和暂停垫乐。 [![][OSS]](https://github.com/pearcenuk/Segue) ![][FREE]
+* [Separatit](https://openstring.fyi/) - 在本地将系统音频实时分成人声、贝斯、鼓和其他乐器四轨，可静音任一声部跟练。 [![][OSS]](https://github.com/open-string/Separatit) ![][FREE]
 * [Shiyin](https://shiyin.weibuilds.com) - 开源的会议录音工具，在设备上完成转写并区分说话人，再用你自己的 Claude 或 ChatGPT 订阅生成带时间戳的会议纪要。 [![][OSS]](https://github.com/juinwei7/Shiyin) ![][FREE]
 * [Stelix](https://getstelix.com) - Mac 实时音轨分离：将任意应用正在播放的音频实时分离为人声、鼓、贝斯和其他，可调节每个声部的音量或单独收听，全部在本机运行。 [![][OSS]](https://github.com/stelix-app/stelix) ![][FREE]
 * [Stenografista](https://github.com/pantafive/stenografista) - 通话录音工具，在设备上对任意应用中的通话进行转写、区分说话人并生成摘要，支持全文搜索，并提供供 AI 智能体使用的本地 MCP 服务器。 [![][OSS]](https://github.com/pantafive/stenografista) ![][FREE]
