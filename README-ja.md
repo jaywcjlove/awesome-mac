@@ -978,6 +978,7 @@ Awesome Mac
 * [Eagle App](https://en.eagle.cool/) - 画像、動画、音声、フォント、デザイン素材を管理するアセットマネージャー。
 * [ExifCleaner](https://exifcleaner.com) - ドラッグアンドドロップで画像や動画からExifメタデータを削除。 [![][OSS] ![][FREE]](https://github.com/szTheory/exifcleaner)
 * [Featherview](https://featherview.mynetx.net) - フォルダ内の画像をキーボードで素早く閲覧でき、一括変換にも対応するオープンソースの画像ビューアー。 [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
+* [Float](https://zacaria.github.io/float/) - macOS と Windows で参考画像を作業画面の上に表示し続けるオープンソースの画像ビューアー。 [![][OSS]](https://github.com/Zacaria/float) ![][FREE]
 * [Fotohaus](https://github.com/aelnagish/Fotohaus) - 既存のフォルダをそのまま使い、端末上での顔認識・検索・非破壊編集に対応するオープンソースの写真管理アプリ。 [![][OSS]](https://github.com/aelnagish/Fotohaus) ![][FREE]
 * [Flipic](https://github.com/xmasdong/flipic) - 撮影後のセレクト（カルリング）用ビューア。矢印キーでフォルダを閲覧、100%フォーカス確認、Lightroomが読めるXMP評価、オンデバイスのクリーンアップモード。 [![][OSS]](https://github.com/xmasdong/flipic) ![][FREE]
 * [Graphis](https://github.com/Campfire7/graphis) - MOSS-Imageモデルを使い、Appleシリコン上でテキストから画像をローカル生成するオープンソースアプリ。 [![][OSS]](https://github.com/Campfire7/graphis) ![][FREE]

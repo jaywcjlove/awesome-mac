@@ -825,6 +825,7 @@ Awesome Mac
 * [Eagle App](https://en.eagle.cool/) - 이미지, 비디오, 오디오, 폰트, 디자인 파일을 관리하는 에셋 매니저.
 * [ExifCleaner](https://exifcleaner.com) - 이미지 및 비디오의 EXIF 데이터 제거. [![][OSS]](https://github.com/szTheory/exifcleaner) ![][FREE]
 * [Featherview](https://featherview.mynetx.net) - 폴더 속 이미지를 키보드로 빠르게 넘겨 볼 수 있고 일괄 변환도 지원하는 오픈소스 이미지 뷰어. [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
+* [Float](https://zacaria.github.io/float/) - macOS와 Windows에서 참고 이미지를 작업 화면 위에 유지하는 오픈 소스 이미지 뷰어. [![][OSS]](https://github.com/Zacaria/float) ![][FREE]
 * [Fotohaus](https://github.com/aelnagish/Fotohaus) - 기존 폴더를 그대로 사용하며 기기 내 얼굴 인식, 검색, 비파괴 편집을 지원하는 오픈소스 사진 관리자. [![][OSS]](https://github.com/aelnagish/Fotohaus) ![][FREE]
 * [Flipic](https://github.com/xmasdong/flipic) - 사진 선별(컬링)용 뷰어: 방향키로 폴더 넘겨 보기, 100% 포커스 확인, Lightroom에서 읽히는 XMP 평점, 온디바이스 정리 모드. [![][OSS]](https://github.com/xmasdong/flipic) ![][FREE]
 * [Graphis](https://github.com/Campfire7/graphis) - MOSS-Image 모델을 사용해 Apple 실리콘에서 텍스트로 이미지를 로컬 생성하는 오픈 소스 앱. [![][OSS]](https://github.com/Campfire7/graphis) ![][FREE]
