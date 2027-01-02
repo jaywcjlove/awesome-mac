@@ -2006,6 +2006,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - Turn any video into a native Aerial wallpaper for the lock screen and desktop, in its own group in System Settings. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [AirServer](https://www.airserver.com/Download) - Most advanced screen mirroring software receiver for Mac, PC and Xbox One.
+* [Arras](https://tryarras.tech/) - Desktop photo widgets, editable collages and slideshows that keep every photo in its own shape. [![][OSS]](https://github.com/yashashwi-s/Arras) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6824271927?platform=mac)
 * [Cadran](https://cadranapp.com) - Renders 22 customizable clock faces on your Mac desktop wallpaper and screensaver.
 * [Corbase](https://corbase.app) - Local-first desktop app for Apple Health recovery, sleep, and endurance analytics powered by embedded DuckDB. [![][OSS]](https://github.com/apogex/corbase) ![][FREE]
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - A DNS changer and performance‑benchmarking tool for Apple devices (macOS & iOS). ![][FREE] [![][APP]](https://apps.apple.com/us/app/dns-optimizer/id6741016224?platform=mac)

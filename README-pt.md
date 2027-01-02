@@ -1795,6 +1795,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 * [AerialSwap](https://github.com/mxpalm/AerialSwap) - Transforme qualquer vídeo em um papel de parede Aerial nativo para a tela de bloqueio e a área de trabalho, em seu próprio grupo nas Configurações do Sistema. [![][OSS]](https://github.com/mxpalm/AerialSwap) ![][FREE]
 * [AirServer](https://www.airserver.com/Download) - Software receptor de espelhamento de tela mais avançado para Mac, PC e Xbox One.
+* [Arras](https://tryarras.tech/) - Widgets de fotos, colagens editáveis e apresentações de slides na mesa do Mac, com cada foto no seu próprio formato. [![][OSS]](https://github.com/yashashwi-s/Arras) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/id6824271927?platform=mac)
 * [Cadran](https://cadranapp.com) - Exibe 22 relógios personalizáveis no papel de parede e no protetor de tela do seu Mac.
 * [Corbase](https://corbase.app) - App desktop local-first para análise de recuperação, sono e resistência no Apple Health com DuckDB integrado. [![][OSS]](https://github.com/apogex/corbase) ![][FREE]
 * [DNS Optimizer](https://www.appecosys.com/apps/dns-optimizer/) - Um alterador de DNS e ferramenta de teste de desempenho para dispositivos Apple (macOS e iOS). ![][FREE] [![][APP]](https://apps.apple.com/us/app/dns-optimizer/id6741016224?platform=mac)
