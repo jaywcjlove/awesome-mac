@@ -939,6 +939,7 @@ Awesome Mac
 * [SeeU](https://github.com/Mr-Bingoo/seeu-computeruse) - AI 에이전트가 Mac 앱, Safari 및 Chrome 탭, iPhone 미러링을 백그라운드에서 조작하게 해 주는 오픈 소스 MCP 서버 겸 Python 라이브러리. 단계마다 결과를 확인합니다. [![][OSS]](https://github.com/Mr-Bingoo/seeu-computeruse) ![][FREE]
 * [Sesame](https://github.com/qiwei66/sesame) - Claude Code와 Codex가 만들어 준 대시보드, 보고서, 사이트, PR, 파일을 로컬에 모아 두고 몇 글자 입력하거나 한마디 말하면 다시 열어 주는 오픈 소스 앱. [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 * [Seshka](https://seshka.dev) - 종료된 Claude Code 세션이 남겨 둔 개발 서버, 워처, 브라우저를 찾아 종료하는 오픈 소스 메뉴 막대 앱. [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
+* [SleepBanana](https://sleepbanana.com) - Claude Code, Codex 같은 AI 코딩 에이전트를 각각 별도의 Git worktree에서 한 프로젝트에 나란히 실행하고, 파일, Markdown 칸반 보드, 터미널을 한 창에서 쓰는 무료 앱. ![][FREE]
 * [SnipToss](https://github.com/Moy339339/SnipToss) - 이미지, 동영상 등 화면에 보이는 모든 것에 메모를 달아 한 장의 이미지나 Claude Code와 Codex가 읽을 수 있는 파일로 AI에 전달하는 오픈 소스 앱. [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
 * [SpaceO](https://www.parthjadhav.com/products/spaceo) - AI 에이전트가 별도의 가상 디스플레이에서 Mac 앱을 조작하는 동안 사용자가 작업을 계속할 수 있게 해 주는 오픈 소스 도구. [![][OSS]](https://github.com/ParthJadhav/SpaceO) ![][FREE] ![][NAT]
 * [SpecWithCode](https://specwithcode.com) - Claude Code, Codex, GitHub Copilot 스레드를 나란히 실행하는 오픈 소스(MIT) 데스크톱 앱으로, 프로젝트 코디네이터가 있고 작업마다 별도의 git worktree를 사용합니다. [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
