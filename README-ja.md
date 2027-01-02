@@ -499,6 +499,7 @@ Awesome Mac
 * [Clew](https://github.com/RutaTang/Clew) - AIが生成したコードも人が書いたコードも、読み、探索し、理解するためのオープンソースの統合理解環境（IUE）。 [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - コンパイルと自動リフレッシュのためのWeb開発ツール。
 * [CodeMenu](https://extiri.com/codemenu.html) - IDE統合、自然言語検索などを備えた高度なスニペット管理ツール。
+* [Codex Sidebar Kit](https://forrestsweet.github.io/codex-sidebar-kit/) - Codex Sidebar Kit は、設定可能なサイドバーアプリを Codex Desktop に追加し、タスクをネイティブの Codex コンポーザーへ引き継ぐためのオープンソーススターターで、OpenAI Codex の支援を受けたことを明示しています。 [![][OSS]](https://github.com/forrestsweet/codex-sidebar-kit) ![][FREE]
 * [CoilPad](https://coilpad.com) - 即時プロトタイピングとインタラクティブな学習のために設計されたネイティブmacOS Pythonスクラッチパッド。 ![][FREE]
 * [Conduktor](https://www.conduktor.io) - Kafkaデスクトップクライアント。 ![][FREE]
 * [Swifka](https://github.com/Ender-Wang/Swifka) - トピック、メッセージ、コンシューマー状態を安全に確認できる読み取り専用Kafkaモニター。 [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
