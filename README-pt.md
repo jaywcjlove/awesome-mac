@@ -1840,6 +1840,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Velvane](https://github.com/aonetimeusername/velvane) - Papel de parede animado, uma ilha no notch para música e arquivos, e relógios, textos e imagens na mesa. [![][OSS]](https://github.com/aonetimeusername/velvane) ![][FREE] ![][NAT]
 * [Vidwall](https://apps.apple.com/app/Vidwall/6747587746?platform=mac) - Importe facilmente vídeos MP4/MOV como papéis de parede do sistema e animações da tela de bloqueio. [![][OSS]](https://github.com/jaywcjlove/vidwall) ![][FREE]
 * [WaifuX](https://jipika.github.io/WaifuX) - App ACG de código aberto para papéis de parede, fundos animados e vídeos de anime. [![][OSS]](https://github.com/jipika/WaifuX) ![][FREE]
+* [Widgix](https://github.com/Fendrar/Widgix) - Widget de mesa que mostra fotos aleatórias de toda a fototeca ou dos álbuns que você escolher, enquadradas em rostos e animais. [![][OSS]](https://github.com/Fendrar/Widgix) ![][FREE] ![][NAT]
 * [CapsLockNoDelay](https://github.com/gkpln3/CapsLockNoDelay) - Remove o atraso de ativação da tecla Caps Lock para quem digita rápido. [![][OSS] ![][FREE]](https://github.com/gkpln3/CapsLockNoDelay)
 * [Seodisias](https://seodisias.com) - Rastreador de SEO que audita sites em busca de problemas técnicos e oportunidades de otimização. [![][FREE]](https://seodisias.com)
 
