@@ -1231,6 +1231,7 @@ Awesome Mac
 * [EnviousWispr](https://enviouswispr.com/) - 음성을 다듬어진 텍스트로 빠르게 바꿔 바로 붙여넣을 수 있는 온디바이스 AI 받아쓰기 도구. ![][FREE]
 * [FnKey](https://github.com/evoleinik/fnkey) - 누르고 말한 뒤 놓으면 전사 텍스트를 바로 붙여넣는 음성 입력 도구. [![][OSS]](https://github.com/evoleinik/fnkey) ![][FREE]
 * [Google AI Edge Eloquent](https://developers.google.com/edge/eloquent) - Google의 무료 온디바이스 AI 받아쓰기·음성 편집 도구로, 어떤 앱에서나 사용할 수 있으며 현재는 영어만 지원합니다. ![][FREE]
+* [Hearline](https://hearline-app.vercel.app/en) - 외국어 영상·팟캐스트·강의를 위한 100% 온디바이스 실시간 이중 언어 플로팅 자막 및 음성 번역 앱. 문장별 원음 재생, 개인 용어집, 6가지 형식 내보내기 지원. [![][APP]](https://apps.apple.com/app/id6835448054?platform=mac) ![][NAT]
 * [HuiYi](https://huiyi.cturing.cn/?lang=en) - 가상 드라이버 없이 Core Audio로 회의 음성을 캡처하고 99개 언어 오프라인 전사, 실시간 이중 언어 자막, 화자 분리, AI 회의록 및 동시통역을 지원하는 무료 오픈소스 로컬 AI 회의 도우미. [![][OSS]](https://github.com/LingyiChen-AI/huiyi) ![][FREE]
 * [inlaut](https://inlaut.de) - 독일어와 영어를 지원하는 완전 로컬 푸시투토크 받아쓰기 도구로, 기기에서 Parakeet 모델을 실행해 커서 위치에 입력합니다. [![][OSS]](https://github.com/tobymarks/inlaut) ![][FREE]
 * [iRemote](https://github.com/jono-shaw/iRemote) - 1세대 Apple TV Siri Remote를 푸시투토크 받아쓰기 마이크와 트랙패드로 바꿔 주는 오픈 소스 메뉴 막대 앱. 받아쓰기는 whisper.cpp로 기기에서 처리합니다. [![][OSS]](https://github.com/jono-shaw/iRemote) ![][FREE] ![][NAT]
