@@ -466,6 +466,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Utilitários para Desenvolvedores
 
+* [Apple Docs 2.0 MCP](https://github.com/mishafyi/Apple-Docs-2.0-MCP) - Servidor MCP de código aberto que permite que agentes de programação com IA leiam a documentação para desenvolvedores da Apple e as sessões da WWDC e encontrem APIs desatualizadas no código Swift. [![][OSS]](https://github.com/mishafyi/Apple-Docs-2.0-MCP) ![][FREE]
 * [AXe](https://github.com/cameroncooke/AXe) - Ferramenta de linha de comando para controlar Simuladores de iOS por meio das APIs de Acessibilidade e automação HID. [![][OSS]](https://github.com/cameroncooke/AXe) ![][FREE]
 * [baton](https://baton.kurnaz.dev) - App de barra de menus e CLI que move o Claude Code e o Claude Desktop para outra das suas assinaturas do Claude quando a atual atinge o limite de uso. [![][OSS]](https://github.com/DogukanK/baton) ![][FREE]
 * [BetterRename](https://www.publicspace.net/BetterRename/) - O aplicativo de renomeação de arquivos para Mac mais poderoso e completo do mercado. [![][APP]](https://apps.apple.com/us/app/better-rename-11/id1501308038?platform=mac)
