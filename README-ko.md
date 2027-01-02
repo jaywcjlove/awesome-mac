@@ -1717,6 +1717,7 @@ Awesome Mac
 * [ThermalBar](https://github.com/evilork/thermalbar) - 전력 소비, 메모리 압력, 서멀 스로틀링도 보여 주고 기록을 내보낼 수 있는 Apple Silicon용 메뉴 바 온도 모니터. ![][FREE] ![][NAT]
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - Time Machine 백업이 끝나면 백업 디스크를 추출하고, 예약된 백업 시간이 되면 다시 마운트하는 메뉴 바 앱. [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - 프로필, 사용자 지정 픽셀 너비, 3-in-1 밝기 제어(디스플레이/OLED/키보드), 6가지 내장 미니 앱, 유휴 애니메이션, 창 스냅을 지원하는 SwiftUI/AppKit 기반 네이티브 Touch Bar 커스터마이징 도구. [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
+* [ZyManager](https://conaksoft.com/work/zymanager) - Windows 스타일 작업 관리자에 개발자 캐시와 오래된 프로젝트 의존성 정리 기능을 더한 도구로, 개인 및 비상업적 이용은 무료. ![][FREE] ![][NAT]
 
 ### 할 일 목록 (To-Do Lists)
 
