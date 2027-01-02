@@ -1946,6 +1946,7 @@ Awesome Mac
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 無料オープンソースのディスク使用量アナライザー。サンバーストとツリーマップでディスクやクラウドストレージを可視化。 [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
 * [Sseuksak](https://itchworks.net/en/sseuksak) - スケジュールに合わせてキャッシュ・ログ・開発ツールの不要ファイル・古い大きなファイル・重複ファイル・アプリの残りを探し、すべてゴミ箱へ移すメニューバークリーナー。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
 * [Sweep](https://github.com/amlun/sweep) - キャッシュ、ログ、開発ツールやAIツールのデータを確認用のリストにまとめるオープンソースのクリーンアップ・容量整理ツール。スキャンは読み取りのみで、結果はデフォルトで未選択のまま、確認するまでゴミ箱には移動しません。 [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
+* [Sweep](https://sweep.byjrmy.dev) - AIコーディングエージェントが git worktree、ビルドフォルダ、ツールのキャッシュに残したディスク容量を、先に git の状態と実行中のセッションを確認してから取り戻す、ファイルを直接削除しないオープンソースのコマンドラインツール兼メニューバーアプリ。 [![][OSS]](https://github.com/jrmy-dev/sweep) ![][FREE]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - アプリを関連ファイルごとアンインストールし、削除済みアプリの残りファイルを見つけ、開発者キャッシュを消去し、ディスク使用量を表示して壊れた設定をリセットする、すべてゴミ箱へ移すオープンソースのクリーナー。 [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 項目をゴミ箱へ移すだけのオープンソースのディスククリーナー。重複ファイルの削除前にプロジェクトのスクリプトが参照していないか確認。 [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
 
