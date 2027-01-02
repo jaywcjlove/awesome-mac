@@ -1914,6 +1914,7 @@ Awesome Mac
 * [ClearDisk](https://github.com/bysiber/cleardisk) - 開発者キャッシュを可視化・整理して容量を確保するツール。 [![][OSS]](https://github.com/bysiber/cleardisk) ![][FREE]
 * [DaisyDisk](https://daisydiskapp.com/) - ディスク使用量の分析とクリーナー。
 * [DiskPilot](https://diskpilot.live) - 各フォルダ（Docker、node_modules、Xcode DerivedData、AI ツールのキャッシュ）が何かを説明し、安全に削除できるものを示して、すべてをまずゴミ箱へ移動する、開発者向けの無料・オープンソースのストレージ分析ツール。 [![][OSS]](https://github.com/Devanshgoel-123/diskpilot) ![][FREE]
+* [Disk Timeline](https://disk-timeline.2tsoftware.app/) - フォルダのサイズを記録し、2回のスキャンの間にどのフォルダやファイルが増えたかを表示。 [![][OSS]](https://github.com/2tsoftwareapp/disk-timeline) ![][FREE]
 * [DiskWise](https://github.com/DreamOfXM/diskwise) - 削除手段をゴミ箱への移動のみに限定したオープンソースのディスククリーナー。セッション内の元に戻すと各キャッシュ項目の説明に対応。 [![][OSS]](https://github.com/DreamOfXM/diskwise) ![][FREE]
 * [Dormant](https://nexusstack.eu/en/dormant) - すべてプッシュ済みの場合にだけローカルのコピーを削除し、シークレットと未追跡ファイルを保管庫に残して、ワンクリックで元の場所に復元できる、使っていない Git プロジェクトを休眠させるオープンソースのメニューバーアプリ。 [![][OSS]](https://github.com/NexusSync-Systems/dormant) ![][FREE]
 * [Dusty](https://toprak.sh/dusty) - 固定の許可リスト内だけを削除し、削除前にすべてのパスを表示して、クリーンアップを取り消せるオープンソースのメニューバー型ディスククリーナー。 [![][OSS]](https://github.com/yagcioglutoprak/dusty) ![][FREE]
