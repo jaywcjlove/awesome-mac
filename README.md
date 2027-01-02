@@ -607,6 +607,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Cocoa Rest Client](https://mmattozzi.github.io/cocoa-rest-client/) - Free, open-source, native Apple OS X app for testing HTTP/REST endpoints. [![][OSS]](https://github.com/mmattozzi/cocoa-rest-client) ![][FREE]
 * [CurlGo](https://curlgo.echovic.com/en/) - Open-source API client for HTTP, SSE and WebSocket that keeps workspaces on your Mac and imports curl, Postman and Bruno collections. [![][OSS]](https://github.com/echoVic/curlgo) ![][FREE]
 * [Echolon](https://echolon.app) - Open-source API client and Postman alternative.
+* [Gostman](https://gostman.com) - Open-source API client for REST, GraphQL, gRPC and WebSocket that keeps collections as plain YAML files and needs no account. [![][OSS]](https://github.com/kunalgoesbyken/gostman) ![][FREE]
 * [HTTPie](https://httpie.io/) - HTTPie is making APIs simple and intuitive for those building the tools of our time. ![][FREE]
 * [Hoppscotch](https://docs.hoppscotch.io/documentation/clients/desktop) - A lightweight, fast, and full-featured API debugging tool. [![][OSS] ![][FREE]](https://github.com/hoppscotch/hoppscotch)
 * [Insomnia](https://insomnia.rest/) - The most intuitive cross-platform REST API Client. [![][OSS]](https://github.com/getinsomnia/insomnia) ![][FREE]

@@ -606,6 +606,7 @@ Awesome Mac
 * [Cocoa Rest Client](https://mmattozzi.github.io/cocoa-rest-client/) - HTTP/RESTエンドポイントをテストするための、無料でオープンソースのネイティブApple OS Xアプリ。 [![][OSS]](https://github.com/mmattozzi/cocoa-rest-client) ![][FREE]
 * [CurlGo](https://curlgo.echovic.com/en/) - HTTP、SSE、WebSocket に対応し、ワークスペースをローカルに保存して curl、Postman、Bruno のコレクションを読み込めるオープンソースの API クライアント。 [![][OSS]](https://github.com/echoVic/curlgo) ![][FREE]
 * [Echolon](https://echolon.app) - オープンソースのAPIクライアントで、Postmanの代替ツール。
+* [Gostman](https://gostman.com) - REST、GraphQL、gRPC、WebSocket に対応し、コレクションをプレーンな YAML ファイルとして保存する、アカウント不要のオープンソース API クライアント。 [![][OSS]](https://github.com/kunalgoesbyken/gostman) ![][FREE]
 * [HTTPie](https://httpie.io/) - 現代のツールを構築する人々のためにAPIをシンプルで直感的にするツール。 ![][FREE]
 * [Hoppscotch](https://docs.hoppscotch.io/documentation/clients/desktop) - 軽量で高速、フル機能のAPIデバッグツール。 [![][OSS] ![][FREE]](https://github.com/hoppscotch/hoppscotch)
 * [Insomnia](https://insomnia.rest/) - 最も直感的なクロスプラットフォームREST APIクライアント。 [![][OSS]](https://github.com/getinsomnia/insomnia) ![][FREE]
