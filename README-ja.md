@@ -1091,6 +1091,7 @@ Awesome Mac
 * [RecurseChat](https://recurse.chat) - カスタマイズ可能なローカルファーストのAIチャットアプリ。
 * [Relay](https://github.com/ahmetcankacar54/relay) - Claudeアプリを複数のアカウント間で切り替え、すべてのアカウントでClaude Codeの履歴を保ち、各アカウントの5時間・週間の上限を表示。 [![][OSS]](https://github.com/ahmetcankacar54/relay) ![][FREE]
 * [Rota](https://github.com/psardana/rota) - Claude Code や Codex などのコーディングエージェントに、Mac の CPU・メモリ・GPU をいつ使ってよいかを伝え、あなたが確保した時間を避けて作業を動かす、メニューバーアプリ付きのオープンソースのゲートキーパー。 [![][OSS]](https://github.com/psardana/rota) ![][FREE] ![][NAT]
+* [Routey](https://routey.cc) - 自分のすべてのコンピュータで、チャット、画像、動画、音声の AI モデルを 1 つの画面から動かせるアプリ。設定は自動で、友だちの GPU も暗号化された接続で利用可能。 ![][FREE]
 * [Runtime](https://github.com/runtime-org/runtime) - AIタスクメイトでWebとオフィスツールをコントロール。
 * [SeeU](https://github.com/Mr-Bingoo/seeu-computeruse) - AI エージェントが Mac アプリ、Safari や Chrome のタブ、iPhone ミラーリングをバックグラウンドで操作できる、オープンソースの MCP サーバー兼 Python ライブラリ。操作ごとに結果を確認。 [![][OSS]](https://github.com/Mr-Bingoo/seeu-computeruse) ![][FREE]
 * [Sesame](https://github.com/qiwei66/sesame) - Claude Code や Codex が納品したダッシュボード、レポート、サイト、PR、ファイルをローカルに収録し、数文字入力するか一言話すだけで開き直せるオープンソースアプリ。 [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
