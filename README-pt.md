@@ -425,6 +425,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### IDEs
 
+* [Agent Hive](https://github.com/ericwang915/agent-hive) - App de código aberto que executa agentes de programação (Claude Code, Codex, Gemini CLI, Cursor Agent) como uma equipe, em que cada um tem uma função e uma memória e passa o trabalho ao próximo para revisão. [![][OSS]](https://github.com/ericwang915/agent-hive) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - A IDE oficial para Android, baseada no IntelliJ IDEA. [![][OSS]](https://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - IDE de código aberto em uma tela infinita com zoom, com painéis de editor, terminal, navegador e agente de IA organizados em um espaço de trabalho espacial. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
 * [CodeRunner](https://coderunnerapp.com) - Editor de texto e IDE leve de programação, com suporte a várias linguagens.

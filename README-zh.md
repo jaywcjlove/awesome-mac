@@ -208,6 +208,7 @@ Awesome Mac
 
 *一种用于编辑纯文本文件的程序，建议使用免费开源的编辑器*
 
+* [Agent Hive](https://github.com/ericwang915/agent-hive) - 开源应用，让多个编程代理（Claude Code、Codex、Gemini CLI、Cursor Agent）组成团队，每个代理有自己的分工和记忆，做完交给下一个评审。 [![][OSS]](https://github.com/ericwang915/agent-hive) ![][FREE]
 * [Alook](https://alook.ai/) - 开源、本地优先的群聊，让人与 Claude Code、Codex 等编程代理在共享房间协作。 [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Android 的官方 IDE，基于 Intellij IDEA。 [![][OSS]](http://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Aurora Editor](https://auroraeditor.com/) - 适用于 macOS 的轻量级代码编辑器 (IDE)。 [![][OSS]](https://github.com/AuroraEditor/AuroraEditor)

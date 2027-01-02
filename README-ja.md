@@ -436,6 +436,7 @@ Awesome Mac
 
 ### IDE
 
+* [Agent Hive](https://github.com/ericwang915/agent-hive) - コーディングエージェント（Claude Code、Codex、Gemini CLI、Cursor Agent）をチームとして動かすオープンソースアプリ。それぞれが役割と記憶を持ち、終えた作業を次のエージェントに渡してレビューさせる。 [![][OSS]](https://github.com/ericwang915/agent-hive) ![][FREE]
 * [Alook](https://alook.ai/) - Claude Code や Codex などのコーディングエージェントと人が共有ルームで協働できる、オープンソースのローカルファーストなグループチャット。 [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Intellij IDEAベースのAndroid公式IDE。 [![][OSS]](http://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - 無限ズームキャンバス上のオープンソース IDE。エディタ、ターミナル、ブラウザ、AI エージェントのパネルを空間的に配置できます。 [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]
