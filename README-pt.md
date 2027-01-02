@@ -2132,6 +2132,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Monny](https://monny.moduix.dev) - Monitor de sistema de código aberto na barra de menus, com consulta de processos e limite de carga da bateria. [![][OSS]](https://github.com/Blinks44/monny) ![][FREE]
 * [Mounty](https://mounty.app) - Ferramenta pequena para remontar volumes NTFS protegidos contra gravação no Mac OS X 10.9+ em modo de leitura e escrita. ![][FREE]
 * [NitroShare](https://nitroshare.net/) - Utilitário multiplataforma para transferência de arquivos em rede. [![][OSS]](https://github.com/nitroshare/nitroshare-desktop) ![][FREE]
+* [NotchFPS](https://github.com/aronhrynko-creator/notchfps) - Mostra o FPS da tela, o ping e os watts do carregador ao lado do notch do MacBook, para Macs com Apple Silicon. [![][OSS]](https://github.com/aronhrynko-creator/notchfps) ![][FREE]
 * [NTFSTool](https://ntfstool.com) - NTFS gratuito e de código aberto com leitura e escrita para Mac, sem extensão de kernel. [![][OSS]](https://github.com/ntfstool/ntfstool) [![][APP]](https://apps.apple.com/app/id1510209857) ![][FREE]
 * [OnyX](https://www.titanium-software.fr/en/onyx.html) - Utilitário de manutenção do sistema para limpeza, verificação e configurações ocultas. ![][FREE]
 * [Paragon NTFS](https://www.paragon-software.com/home/ntfs-mac/) - Acesso de leitura e escrita ao NTFS no macOS Sierra.
