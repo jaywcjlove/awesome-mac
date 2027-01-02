@@ -439,6 +439,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### IDEs
 
+* [Agent Hive](https://github.com/ericwang915/agent-hive) - Open-source app that runs coding agents (Claude Code, Codex, Gemini CLI, Cursor Agent) as a team, where each has a role and a memory and hands its work to the next for review. [![][OSS]](https://github.com/ericwang915/agent-hive) ![][FREE]
 * [Alook](https://alook.ai/) - Open-source, local-first group chat where people and coding agents such as Claude Code and Codex work together in shared rooms. [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - The official IDE for Android, based on Intellij IDEA. [![][OSS]](https://tools.android.com/) ![][FREE] [![][AL]](https://github.com/balsikandar/Android-Studio-Plugins#readme)
 * [Cate](https://cate.cero-ai.com) - Open-source IDE on an infinite zoomable canvas, with editor, terminal, browser, and AI agent panels arranged in a spatial workspace. [![][OSS]](https://github.com/0-AI-UG/cate) ![][FREE]

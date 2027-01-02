@@ -410,6 +410,7 @@ Awesome Mac
 
 ### IDE / 코드 편집기
 
+* [Agent Hive](https://github.com/ericwang915/agent-hive) - 코딩 에이전트(Claude Code, Codex, Gemini CLI, Cursor Agent)를 하나의 팀으로 실행하는 오픈소스 앱. 각 에이전트가 역할과 기억을 갖고, 끝낸 작업을 다음 에이전트에게 넘겨 리뷰하게 한다. [![][OSS]](https://github.com/ericwang915/agent-hive) ![][FREE]
 * [Alook](https://alook.ai/) - 사람과 Claude Code, Codex 등의 코딩 에이전트가 공유 방에서 협업하는 오픈소스 로컬 우선 그룹 채팅. [![][OSS]](https://github.com/alookai/alook) ![][FREE]
 * [Android Studio](https://developer.android.com/studio/index.html) - Android의 공식 IDE로 IntelliJ IDEA를 기반으로 함. ![][FREE]
 * [Aptana](http://www.aptana.com/) - 강력한 오픈 소스 웹 개발 IDE. [![][OSS] ![][FREE]](https://github.com/aptana/studio3)
