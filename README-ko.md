@@ -448,6 +448,7 @@ Awesome Mac
 * [Xcode](https://developer.apple.com/xcode/) - Swift 및 Objective-C용 IDE. ![][FREE]
 * [Nimbalyst](https://nimbalyst.com/) - AI 코딩 세션, 작업, 프로젝트 파일을 관리하는 시각적 워크스페이스.
 * [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - 기존 CLI 구독으로 Claude Code, Codex, Gemini가 한 공간에서 상호 리뷰하고 git 기반 Markdown 공유 메모리를 함께 쓰는 로컬 우선 오픈소스 작업 공간. [![][OSS]](https://github.com/0xTaoZ/onebrain-rooms) ![][FREE]
+* [OpenProgram](https://openprogram.io) - Claude Code, Codex, Gemini CLI와 직접 만든 에이전트를 나란히 실행하는 오픈소스 데스크톱 앱. 사이드바에서 실행 중인 것과 응답을 기다리는 것을 볼 수 있습니다. [![][OSS]](https://github.com/Fzkuji/OpenProgram) ![][FREE]
 * [Orca](https://onorca.dev) - 여러 AI 코딩 에이전트를 각각 독립된 git 워크트리에서 병렬로 실행하는 오픈소스 IDE. [![][OSS]](https://github.com/stablyai/orca) ![][FREE]
 * [Piⁿ](https://github.com/zhexusun10/Pi-n) - Pi 에이전트 하나로 코드를 작성하거나 작업을 나눠 여러 Pi 에이전트로 병렬 실행할 수 있는 오픈소스 개발 환경. [![][OSS]](https://github.com/zhexusun10/Pi-n) ![][FREE]
 * [Sikemux](https://sikemux.com) - 각 채팅 옆에 터미널, Git, 편집기, 브라우저 탭을 갖춘 코딩 에이전트(Claude Code, Codex, OpenCode, Pi)용 오픈소스 네이티브 작업 공간. [![][OSS]](https://github.com/nodelike/sikemux) ![][FREE]
