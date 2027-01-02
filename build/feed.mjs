@@ -265,14 +265,15 @@ function extractNewAppsFromCommit(commit, readmePath) {
     }));
 }
 
+// Diff entries and section lookup must recognize the same nested app bullets.
+function matchAppEntry(line) {
+  return line.match(/^[ \t]*\* \[([^\]]+)\]\(([^)]+)\)\s+-\s+(.+)$/);
+}
+
 // Parse one added or removed README bullet line into a structured app record.
 function parseDiffAppLine(line, sign) {
-  const escaped = sign ? (sign === '+' ? '\\+' : '-') : '';
-
-  // README app entries consistently use:
-  //   * [App Name](url) - Description
-  // We only treat those bullet lines as candidate app additions/removals.
-  const match = line.match(new RegExp(`^${escaped}\\* \\[([^\\]]+)\\]\\(([^)]+)\\)\\s+-\\s+(.+)$`));
+  if (!line.startsWith(sign)) return null;
+  const match = matchAppEntry(line.slice(sign.length));
   if (!match) return null;
 
   const primaryUrl = match[2].trim();
@@ -318,7 +319,7 @@ function buildSectionMapForCommit(hash, readmePath) {
       continue;
     }
 
-    const appMatch = line.match(/^\* \[([^\]]+)\]\(([^)]+)\)\s+-\s+(.+)$/);
+    const appMatch = matchAppEntry(line);
     if (!appMatch) continue;
 
     const name = appMatch[1].trim();

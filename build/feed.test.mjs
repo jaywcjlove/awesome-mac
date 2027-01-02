@@ -38,12 +38,14 @@ before(() => {
   git('config', 'user.name', 'Feed Test');
   git('config', 'user.email', 'feed@example.com');
   git('config', 'commit.gpgsign', 'false');
-  for (const [readme] of targets) writeFileSync(join(root, readme), '# Apps\n\n## Utilities\n');
+  const group = '# Apps\n\n## Utilities\n### Editors\n* Suite\n';
+  const existing = `* [Existing](${website}) - Already listed.`;
+  for (const [readme] of targets) writeFileSync(join(root, readme), `${group}  ${existing}\n`);
   git('add', '.');
   git('commit', '-m', 'Initial readmes');
   const entries = cases.map(({ name, url, tail }) => `* [${name}](${url}) - Useful app. ${tail}`);
   for (const [readme] of targets) {
-    writeFileSync(join(root, readme), `# Apps\n\n## Utilities\n${entries.join('\n')}\n`);
+    writeFileSync(join(root, readme), `${group}  * [Nested](${website}) - New editor.\n${existing}\n${entries.join('\n')}\n`);
   }
   git('add', '.');
   git('commit', '-m', 'Add apps');
@@ -60,6 +62,17 @@ after(() => {
     assert.equal(dirname(resolve(root)), resolve(tmpdir()));
     assert.ok(basename(root).startsWith('awesome-mac-feed-'));
     rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('RSS includes nested apps in their section and ignores indentation changes', () => {
+  for (const xml of feeds.flat()) {
+    const items = xml.match(/<item>[\s\S]*?<\/item>/g) ?? [];
+    const nested = items.find((item) => item.includes('<title>Nested</title>'));
+    assert.ok(nested);
+    assert.ok(nested.includes('<category>Utilities / Editors</category>'));
+    const moved = items.find((item) => item.includes('<title>Existing</title>'));
+    assert.ok(moved?.includes('Commit: Initial readmes'));
   }
 });
 
