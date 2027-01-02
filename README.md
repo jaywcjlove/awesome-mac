@@ -2060,7 +2060,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Verticar](https://github.com/sarogreco/Verticar) - Open-source app for using an iPad as a portrait second display over Sidecar. [![][OSS]](https://github.com/sarogreco/Verticar) ![][FREE] ![][NAT]
 * [Vidwall](https://apps.apple.com/app/Vidwall/6747587746?platform=mac) - Easily import MP4/MOV videos as system wallpapers and lock screen animations. [![][OSS]](https://github.com/jaywcjlove/vidwall) ![][FREE]
 * [WaifuX](https://jipika.github.io/WaifuX) - Open-source ACG app for wallpapers, animated backgrounds, and anime videos. [![][OSS]](https://github.com/jipika/WaifuX) ![][FREE]
-* [Yado](https://yado.house/) - Native Mac app for managing an iPhone: clear duplicate photos, large videos and unused apps, arrange the Home Screen, move files and keep backups on the Mac. ![][NAT]
+* [Yado](https://yado.house/) - Native Mac app for managing your iPhone & iPad (duplicate photo cleanup, verified exports, browsable encrypted backups, IPA versions) plus free iPhone-to-Mac walk-away lock, unlock, trackpad and presentation remote. ![][NAT]
 * [CapsLockNoDelay](https://github.com/gkpln3/CapsLockNoDelay) - Removes caps-lock key activation delay for fast typers. [![][OSS] ![][FREE]](https://github.com/gkpln3/CapsLockNoDelay)
 * [Seodisias](https://seodisias.com) - SEO crawler that audits sites for technical issues and optimization opportunities. [![][FREE]](https://seodisias.com)
 

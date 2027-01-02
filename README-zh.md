@@ -1779,7 +1779,7 @@ Awesome Mac
 * [VYSHYVKA BAR](https://sapio-sat.github.io/vyshyvka-bar/) - 开源 Touch Bar 替代工具，带有动态乌克兰刺绣、天气预报和系统控制。 [![][OSS]](https://github.com/sapio-sat/vyshyvka-bar) ![][FREE] ![][NAT]
 * [Wallpaper Player](https://github.com/haren724/wallpaper-player-mac) - 一款强大的开源 Mac 动态壁纸应用，支持导入 Wallpaper Engine 上的壁纸。 [![][OSS]](https://github.com/haren724/wallpaper-player-mac) ![][FREE]
 * [WaifuX](https://jipika.github.io/WaifuX) - 集壁纸、动态背景和动漫视频于一体的开源 ACG 应用。 [![][OSS]](https://github.com/jipika/WaifuX) ![][FREE]
-* [Yado](https://yado.house/zh/) - 在 Mac 上管理 iPhone 的原生 App，清理重复照片、大视频和不用的 App，整理主屏幕，传文件，备份留在 Mac 上。 ![][NAT]
+* [Yado](https://yado.house/zh/) - 在 Mac 上管理 iPhone 和 iPad 的原生 App：清理重复照片与大视频、校验导出、可浏览加密本地备份与 IPA 版本管理，并附带免费离开自动锁屏、靠近解锁、触控板与演讲遥控。 ![][NAT]
 * [WWDC](https://github.com/insidegui/WWDC) - 非官方的 WWDC Mac APP。[![][OSS]](https://github.com/insidegui/WWDC) ![][FREE]
 * [Wox](https://wox-launcher.github.io/Wox/) - 开源跨平台启动器，支持快速本地搜索和插件扩展。 [![][OSS]](https://github.com/Wox-launcher/Wox) ![][FREE]
 * [xScope](http://xscopeapp.com/) - 用于测量、检查和测试屏幕布局的工具集。
