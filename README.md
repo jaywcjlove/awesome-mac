@@ -2033,6 +2033,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [LaunchNext](https://github.com/RoversX/LaunchNext) - Classic Launchpad experience, relive old macOS. [![][OSS]](https://github.com/RoversX/LaunchNext) ![][FREE]
 * [lo-rain](https://lo.cafe/lo-rain) - Create a customizable rain over your desktop and apps, with splash over the dock.
 * [Memo](https://memo-app.net/) - Simple and elegant app. Unlock memos even more quickly using Touch ID. ![][FREE] [![][APP]](https://apps.apple.com/app/id1212409035?platform=mac)
+* [Mirror Copilot for iOS](https://github.com/soloong/iOS-Mirror-Copilot) - Mirror iPhones, iPads and iOS simulators and automate UI tests with WebDriverAgent. [![][OSS]](https://github.com/soloong/iOS-Mirror-Copilot) ![][FREE]
 * [MirrorAct](https://mirroract.com) - Open-source app for mirroring, framing and recording an iPhone, iPad or Android phone over a cable or wirelessly. [![][OSS]](https://github.com/sopitz/MirrorAct) ![][FREE] ![][NAT]
 * [Mirrorcord](https://az-13.github.io/mirrorcord/) - Open-source app for seeing and controlling a USB-connected iPhone in a window, for Macs that can't run iPhone Mirroring. [![][OSS]](https://github.com/az-13/mirrorcord) ![][FREE] ![][NAT]
 * [Nifro](https://github.com/PathGao/Nifro) - Turn websites into configurable desktop wallpapers, with separate views for each display. [![][OSS] ![][FREE]](https://github.com/PathGao/Nifro)
