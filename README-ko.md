@@ -269,6 +269,7 @@ Awesome Mac
 * [Agenda](https://agenda.com/) - 프로젝트 계획 및 문서화를 위한 날짜 중심 노트 앱. [![][APP]](https://apps.apple.com/app/id1287445660?platform=mac)
 * [Anytype](https://anytype.io/) - 로컬 우선의 노트 및 지식 관리 앱. ![][FREE]
 * [AppFlowy](https://www.appflowy.io/) - Notion의 오픈 소스 대안. [![][OSS]](https://github.com/AppFlowy-IO/appflowy) ![][FREE]
+* [BaseStudio](https://basestudio.dev/?utm_source=github&utm_medium=referral&utm_campaign=basestudio_launch&utm_content=awesome_mac) - Markdown 노트와 SQLite 파일을 위한 로컬 데이터베이스 앱. 명령줄 도구와 MCP 서버 제공. ![][FREE]
 * [Bear Writer](http://www.bear-writer.com/) - 노트와 산문을 작성하기 위한 아름답고 유연한 쓰기 앱. [![][APP]](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?platform=mac)
 * [Boostnote](https://boostnote.io/) - 프로그래머를 위해 제작된 노트 앱. [![][OSS]](https://github.com/BoostIO/Boostnote)
 * [Craft](https://www.craft.do/) - 노트 작성과 쓰기를 아름답게. [![][APP]](https://apps.apple.com/se/app/craft-docs-and-notes-editor/id1487937127?platform=mac)
