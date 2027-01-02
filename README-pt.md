@@ -486,6 +486,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Dash](https://kapeli.com/dash) - Excelente navegador de documentação de APIs e gerenciador de trechos de código. ![][FREE]
 * [Deeplink Buddy](https://deeplinkbuddy.com) - Gerenciadores de deeplinks, feitos por desenvolvedores para desenvolvedores.
 * [Device Hub Pro](https://github.com/gitemre/device-hub-pro) - Espelhe, controle e teste emuladores e celulares Android, além de simuladores e iPhones iOS, lado a lado. [![][OSS]](https://github.com/gitemre/device-hub-pro) ![][FREE] ![][NAT]
+* [DevStation](https://www.ekim.dev/devstation/) - Ambiente de desenvolvimento web local que executa Apache, Nginx, MySQL, PHP e phpMyAdmin a partir de um único aplicativo. ![][FREE]
 * [DiffMerge](https://sourcegear.com/diffmerge/) - Aplicativo para comparar e mesclar arquivos visualmente. ![][FREE]
 * [Eleven](https://github.com/Zfinix/eleven) - Aplicativo de engenharia reversa de código aberto em que agentes de programação leem, renomeiam e corrigem binários, apps Android e kernels de GPU junto com você. [![][OSS]](https://github.com/Zfinix/eleven) ![][FREE]
 * [EnvPane](https://github.com/hschmidt/EnvPane) - Painel de preferências do OS X para variáveis de ambiente. [![][OSS] ![][FREE]](https://github.com/hschmidt/EnvPane)
