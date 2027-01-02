@@ -172,6 +172,7 @@ Awesome Mac
 - [入力方法](#入力方法)
 - [音声テキスト変換](#音声テキスト変換)
 - [ブラウザ](#ブラウザ)
+    - [ブラウザ拡張機能](#ブラウザ拡張機能)
 - [翻訳ツール](#翻訳ツール)
 - [教育](#教育)
 - [ファイナンス](#ファイナンス)
@@ -1543,6 +1544,10 @@ Awesome Mac
 * [Yandex](https://browser.yandex.com/) - Yandexによるコンピューター用の高速でセキュアなブラウザ。 ![][FREE]
 * [Zen](https://zen-browser.app/) - 美しくデザインされた、プライバシー重視で機能豊富なブラウザ ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
 * [Zigzag](https://zigzagbrowser.com/) - Safari と同じ WebKit を使った軽量なネイティブブラウザ。サイドバーのタブをスペースで整理でき、分割表示、Arc からの読み込み、Chrome と Firefox の拡張機能に対応。 [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
+
+### ブラウザ拡張機能
+
+* [Fullscreen Anywhere](https://fullscreenanywhere.com/guide) - macOS の Safari と Chrome で、別の macOS 操作スペースを開かずにウェブ動画をブラウザウィンドウ全体に拡大するブラウザ拡張機能。
 
 ## 翻訳ツール
 
