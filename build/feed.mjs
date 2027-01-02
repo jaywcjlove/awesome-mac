@@ -490,7 +490,8 @@ function buildFeedXml({ items, title, description, language, feedUrl }) {
 
 // Extract website/source/App Store links from one README entry based on badge markers.
 function parseEntryMetadata(primaryUrl, rawTail) {
-  const badgeLinks = [...rawTail.matchAll(/\[(!\[[^\]]*\]\[[^\]]+\])\]\(([^)]+)\)/g)].map((match) => ({
+  // A single link can wrap several badges, e.g. [![][OSS] ![][FREE]](url).
+  const badgeLinks = [...rawTail.matchAll(/\[((?:!\[[^\]]*\]\[[^\]]+\]\s*)+)\]\(([^)]+)\)/g)].map((match) => ({
     text: match[1].trim(),
     url: match[2].trim(),
   }));
@@ -500,12 +501,16 @@ function parseEntryMetadata(primaryUrl, rawTail) {
   let appStoreUrl = '';
 
   for (const link of badgeLinks) {
+    // A shared badge URL is a fallback, not a replacement for a dedicated link.
+    const grouped = link.text.includes('![', 1);
     if (link.text.includes('![][OSS]')) {
+      if (grouped && (sourceUrl || isRepositoryUrl(primaryUrl))) continue;
       sourceUrl = link.url;
       continue;
     }
 
     if (link.text.includes('![][APP]')) {
+      if (grouped && (appStoreUrl || isAppStoreUrl(primaryUrl))) continue;
       appStoreUrl = link.url;
     }
   }

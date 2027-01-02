@@ -20,8 +20,12 @@ const storeBadge = `[![][APP]](${store})`;
 const cases = [
   { name: 'Both badges', url: website, tail: `${sourceBadge} ${storeBadge}`, website, source, store },
   { name: 'Source badge', url: website, tail: sourceBadge, website, source },
+  { name: 'Combined source and free', url: website, tail: `[![][OSS] ![][FREE]](${source})`, website, source },
+  { name: 'Free before source', url: website, tail: `[![][FREE] ![][OSS]](${source})`, website, source },
+  { name: 'Combined store and free', url: website, tail: `[![][APP] ![][FREE]](${store})`, website, store },
   { name: 'Store badge', url: website, tail: storeBadge, website, store },
   { name: 'Repository homepage', url: source, tail: '', source },
+  { name: 'Repository with grouped badges', url: source, tail: '[![][OSS] ![][FREE]](https://github.com/example/other)', source },
   { name: 'Store homepage', url: store, tail: '', store },
   { name: 'Ordinary link', url: website, tail: `[Documentation](${source})`, website },
 ];
