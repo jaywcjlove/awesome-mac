@@ -2310,6 +2310,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [RClick](https://github.com/wflixu/RClick) - Add new functionality to the macOS Finder context menu.  [![][OSS]](https://github.com/wflixu/RClick) ![][FREE]
 * [Strata Files](https://stratafiles.app) - Open-source file manager and Finder alternative with instant search, live folder sizes, a disk usage map and dual pane. [![][OSS]](https://github.com/cristipufu/strata-files) ![][FREE]
 * [SwiftyMenu](https://apps.apple.com/us/app/swiftymenu/id1567748223?platform=mac) - Finder extension for opening selected files or folders with custom app shortcuts.
+* [ThatOneFile](https://thatonefile.com/) - Instant cross-platform file search engine written in pure Rust with live indexing, Spacebar QuickLook, disk usage treemap, and duplicate finder; free for personal use. ![][NAT]
 * [TotalFinder](https://totalfinder.binaryage.com/) - Chrome-styled Finder substitute.
 * [Treewise](https://treewise.m-domain.me) - File manager that works like Windows Explorer: a folder tree, cut and paste, and two windows side by side. [![][OSS]](https://github.com/mag243/treewise) ![][FREE] ![][NAT]
 * [XtraFinder](https://www.trankynam.com/xtrafinder/) - Adds tabs and cut to Mac Finder. ![][FREE]
