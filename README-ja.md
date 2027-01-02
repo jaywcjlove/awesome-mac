@@ -279,6 +279,7 @@ Awesome Mac
 * [MWeb](http://www.mweb.im/) - プロ仕様のMarkdownライティングおよび静的ブログジェネレーターアプリ。
 * [Obsidian](https://obsidian.md) - あなたのための第二の脳、永遠に。
 * [Pixley Reader](https://github.com/Applacat/PixleyReader) - AIツールで生成されたMarkdown仕様、ドキュメント、変更履歴を読むためのリーダー。 [![][OSS]](https://github.com/Applacat/PixleyReader) [![][APP]](https://apps.apple.com/app/id6758722045?platform=mac)
+* [Pyrus](https://insight4core.github.io/markdown_reader/en/) - タブ閲覧、ページ内検索、Mermaid ライトボックス、PDF 書き出し、ローカル知識エコーを備えたローカルファーストの Markdown リーダー。 [![][OSS]](https://github.com/Insight4Core/markdown_reader) ![][FREE]
 * [Quill](https://quill.hridya.tech) - Claude Code、Codex、Cursor が下書きをその場で編集し、変更ごとに残すか取り消すかを選べる Markdown エディタ。 [![][OSS]](https://github.com/hridaya423/quill) ![][FREE] ![][NAT]
 * [Scratch](https://www.ericli.io/scratch) - WYSIWYGエディタとローカルAIエージェントをサポートした軽量オフラインファーストMarkdownメモアプリ。 [![][OSS]](https://github.com/erictli/scratch) ![][FREE]
 * [SoloMD](https://solomd.app) - Tauri 2 + Rust で構築されたローカルファーストのオープンソース Markdown エディタ兼ナレッジワークスペース。ノート全体のロスレス・マインドマップ、Excalidraw/tldraw ホワイトボード、E2EE 同期、MCP サーバーを内蔵。 [![][OSS]](https://github.com/zhitongblog/solomd) ![][FREE] [![][APP]](https://apps.apple.com/app/id6762498874)
