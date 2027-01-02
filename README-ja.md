@@ -1640,6 +1640,7 @@ Awesome Mac
 * [DashVPN](https://getdashvpn.com/) - VLESS、Shadowsocks、HTTPSサブスクリプションに対応したスマートルーティング対応プロキシクライアント。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/dash-vpn-for-outline-vless/id6758860923?platform=mac)
 * [HacBox](https://github.com/hacrubin/HacBox) - macOS・Windows・Android 向けの sing-box ベースクロスプラットフォームプロキシクライアント。VLESS (XHTTP/ECH)、Hysteria2、TUIC、TrustTunnel、Clash/Mihomo YAML インポート、アプリ別 TUN ルーティング、AES-256 WebDAV 同期に対応。 [![][OSS]](https://github.com/hacrubin/HacBox) ![][FREE]
 * [Hiddify](https://github.com/hiddify/hiddify-app) - 複数のプロキシプロトコルとサブスクリプションを扱えるマルチプラットフォームクライアント。 [![][OSS]](https://github.com/hiddify/hiddify-app) ![][FREE]
+* [HProxy](https://hproxy.com/proxy-checker) - プロキシリスト全体を HTTP、HTTPS、SOCKS4、SOCKS5 で同時にテストし、ワンクリックで任意のプロキシ経由で接続でき、出口 IP の不正スコアも表示するプロキシチェッカー兼スイッチャー。 [![][OSS]](https://github.com/hproxy-com/proxy-all-in-one-tool) ![][FREE]
 * [Jumper VPN](https://jumpervpn.com/) - Macおよびその他のプラットフォーム用のVPNクライアント。セキュアで高速なVPNプロキシ。
 * [Lantern](https://getlantern.org) - オープンなインターネットへの高速で信頼性の高いセキュアなアクセスを提供する無料アプリケーション。 [![][OSS] ![][FREE]](https://github.com/getlantern/lantern)
 * [LockPlus](https://github.com/steiale/lockplus) - macOS 自体が強制するキルスイッチを備えた WireGuard と OpenVPN のクライアント。 [![][OSS]](https://github.com/steiale/lockplus) ![][FREE] ![][NAT]
