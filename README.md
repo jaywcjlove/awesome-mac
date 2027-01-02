@@ -983,6 +983,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Eagle App](https://en.eagle.cool/) - Asset manager for images, videos, audio, fonts, and design files.
 * [ExifCleaner](https://exifcleaner.com) - Remove exif metadata from images and videos with drag and drop. [![][OSS] ![][FREE]](https://github.com/szTheory/exifcleaner)
 * [Featherview](https://featherview.mynetx.net) - Open-source, keyboard-driven image viewer for flipping through folders, with batch conversion. [![][OSS]](https://github.com/featherview/featherview) ![][FREE] ![][NAT]
+* [Float](https://zacaria.github.io/float/) - Open-source viewer that keeps reference images above your workspace on macOS and Windows. [![][OSS]](https://github.com/Zacaria/float) ![][FREE]
 * [Fotohaus](https://github.com/aelnagish/Fotohaus) - Open-source photo organizer that works on your existing folders, with on-device face recognition, search and non-destructive editing. [![][OSS]](https://github.com/aelnagish/Fotohaus) ![][FREE]
 * [Flipic](https://github.com/xmasdong/flipic) - Photo culling viewer: arrow-key paging through a folder, 100% focus check, XMP ratings that Lightroom and Capture One read, on-device cleanup mode. [![][OSS]](https://github.com/xmasdong/flipic) ![][FREE]
 * [Graphis](https://github.com/Campfire7/graphis) - Open-source app that generates images from text with the MOSS-Image model, locally on Apple silicon. [![][OSS]](https://github.com/Campfire7/graphis) ![][FREE]

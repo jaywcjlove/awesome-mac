@@ -726,6 +726,7 @@ Awesome Mac
 * [QuickFaceBlur](https://github.com/plan-teddy/QuickFaceBlur) - 开源的本地离线人脸与车牌打码应用，支持单点取消打码、批量导出以及自动清除 EXIF/GPS 信息。 [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 * [PicGo](https://github.com/Molunerfinn/PicGo) - 支持常用 cdn 的图床工具。[![][OSS]](https://github.com/Molunerfinn/PicGo)
 * [Lap](https://github.com/julyx10/lap) - 一款用于离线浏览与整理个人照片媒体库的本地照片管理工具。 [![][OSS]](https://github.com/julyx10/lap) ![][FREE]
+* [Float](https://zacaria.github.io/float/) - 开源图片查看器，可在 macOS 和 Windows 上将参考图片保持在工作区上方。 [![][OSS]](https://github.com/Zacaria/float) ![][FREE]
 * [Fotohaus](https://github.com/aelnagish/Fotohaus) - 开源照片管理工具，直接整理现有文件夹，支持本地人脸识别、搜索和无损编辑。 [![][OSS]](https://github.com/aelnagish/Fotohaus) ![][FREE]
 * [Flipic](https://github.com/xmasdong/flipic) - 摄影师挑片用的看图软件：方向键翻页、100% 查焦点、Lightroom 能读的 XMP 评分、本机清理模式。 [![][OSS]](https://github.com/xmasdong/flipic) ![][FREE]
 * [Graphis](https://github.com/Campfire7/graphis) - 开源的本地 AI 图像生成应用，基于 MOSS-Image 模型，在 Apple 芯片上根据文字描述生成图像。 [![][OSS]](https://github.com/Campfire7/graphis) ![][FREE]
