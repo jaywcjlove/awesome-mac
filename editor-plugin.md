@@ -3,6 +3,23 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Ask Codex or Claude Code, “Put my repo’s star count in the menu bar.”</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">Run 3 tools at once for free. Save <b>20%</b> with code</a > <code>AWESOME-MAC</code>.
+  <br/><br/>
+
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - The professional Git client, rendered entirely on the GPU.</a><br/>
+  <a href="https://geetree.app">Built for huge repositories: millions of commits open in a second, instant search, JetBrains-grade diff and merge. Free.</a>
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -18,14 +35,6 @@
   <br>
   <a href="https://enconvo.com/" target="_blank"><b>Enconvo</b> - An AI agent that works across your Mac</a><br/>
   <a href="https://enconvo.com/" target="_blank">It sees your screen, works in your apps, and gets things done.</a>
-  <br><br>
-
-
-  <a href="https://getapps.cafe/">
-    <img alt="getapps.cafe" width="400" src="https://jaywcjlove.github.io/sponsor/getapps.cafe.png">
-  </a>
-  <br>
-  <a href="https://getapps.cafe/">getapps.cafe, 60+ native Mac apps across utilities, office, creative, and productivity categories, all running locally so your data never leaves your machine.</a>
   <br><br>
 
 
@@ -49,6 +58,7 @@
 
 <p style="display: inline_block">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>

@@ -3,6 +3,23 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Ask Codex or Claude Code, “Put my repo’s star count in the menu bar.”</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">Run 3 tools at once for free. Save <b>20%</b> with code</a > <code>AWESOME-MAC</code>.
+  <br/><br/>
+
+  <a href="https://geetree.app">
+      <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+  </a>
+  <br/>
+  <a href="https://geetree.app"><b>Geetree</b> - The professional Git client, rendered entirely on the GPU.</a><br/>
+  <a href="https://geetree.app">Built for huge repositories: millions of commits open in a second, instant search, JetBrains-grade diff and merge. Free.</a>
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
@@ -16,16 +33,8 @@
     <img alt="Enconvo" width="400" src="https://jaywcjlove.github.io/sponsor/enconvo.com.png">
   </a>
   <br>
-  <a href="https://enconvo.com/" target="_blank"><b>Enconvo</b> - An AI agent that works across your Mac</a><br/>
-  <a href="https://enconvo.com/" target="_blank">It sees your screen, works in your apps, and gets things done.</a>
-  <br><br>
-
-
-  <a href="https://getapps.cafe/">
-    <img alt="getapps.cafe" width="400" src="https://jaywcjlove.github.io/sponsor/getapps.cafe.png">
-  </a>
-  <br>
-  <a href="https://getapps.cafe/">getapps.cafe, 60+ native Mac apps across utilities, office, creative, and productivity categories, all running locally so your data never leaves your machine.</a>
+  <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank"><b>Enconvo</b> - An AI agent that works across your Mac</a><br/>
+  <a href="https://enconvo.com/?via=kennyiseeyou" target="_blank">It sees your screen, works in your apps, and gets things done.</a>
   <br><br>
 
 
@@ -48,6 +57,7 @@
 
 <p style="display: inline_block">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup><br/>
+  <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6850116642" title="Storbit"><img alt="Storbit" height="52" src="https://wangchujiang.com/appicon/storbit.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
@@ -123,10 +133,12 @@ A curated list of useful command line apps
 
 * [mycli](https://github.com/dbcli/mycli) - CLI for MySQL that can do auto-completion and syntax highlighting. [![][OSS]](https://github.com/dbcli/mycli) ![][FREE]
 * [pgcli](https://www.pgcli.com) - Pgcli is a command line interface for Postgres with auto-completion and syntax
+* [RowSafe](https://rowsafe.sh) - Apache-2.0 CLI for PostgreSQL health checks, query diagnostics and tuning through a direct database connection. [![][OSS]](https://github.com/rowsafe/rowsafe) ![][FREE]
 
 ## Media
 
 * [cmus](https://cmus.github.io/) - Small, fast and powerful console music player for Unix-like operating systems. [![][OSS]](https://github.com/cmus) ![][FREE]
+* [murmurs](https://github.com/thoughtpunch/murmurs) - Read-only CLI, zero-dependency Python library, and MCP server for searching and exporting Apple Voice Memos and their built-in on-device transcripts to Markdown, SRT, VTT, and JSON. [![][OSS]](https://github.com/thoughtpunch/murmurs) ![][FREE]
 * [trackmend](https://github.com/Bouliw/trackmend) - Repairs a Music library of local files: clean titles, artwork and album info from Deezer, lyrics from LRCLIB, duplicates removed and full albums split into tracks. [![][OSS]](https://github.com/Bouliw/trackmend) ![][FREE]
 * [youtube-dl](https://ytdl-org.github.io/youtube-dl/) - Download videos from YouTube.com and a few more sites. [![][OSS]](https://github.com/ytdl-org/youtube-dl)
 
@@ -137,7 +149,7 @@ A curated list of useful command line apps
 * [aisw](https://aiswitcher.dev) - Switch Claude Code, Codex, Gemini and Antigravity CLI accounts with named profiles and per-repository account guards. [![][OSS]](https://github.com/burakdede/aisw) ![][FREE]
 * [corral](https://github.com/corral-dev/corral) - Terminal session manager to run Claude Code, Codex, OpenCode, and Cursor side by side in tmux and continue from iPhone or Mac. [![][OSS]](https://github.com/corral-dev/corral) ![][FREE]
 * [Fruitbox](https://github.com/urjitbhatia/fruitbox) - Docker Compose-compatible CLI for Apple's native container runtime on Apple silicon. [![][OSS]](https://github.com/urjitbhatia/fruitbox) ![][FREE]
-* [httpie](https://httpie.org) - Modern command line HTTP client. [![OSS][OSS Icon]](https://github.com/jakubroztocil/httpie) ![][FREE]
+* [httpie](https://httpie.org) - Modern command line HTTP client. [![][OSS]](https://github.com/jakubroztocil/httpie) ![][FREE]
 * [JSON Schema CLI](https://github.com/sourcemeta/jsonschema) - The CLI for working with JSON Schema. Covers formatting, linting, testing, bundling, and more for both local development and CI/CD pipelines. [![][OSS]](https://github.com/sourcemeta/jsonschema) ![][FREE]
 * [macup](https://hmarzban.github.io/macup/) - Fast, DAG-parallel macOS update orchestrator for Homebrew, toolchains, editor extensions, and apps with a Bubble Tea TUI, silent launchd Autopilot, and offline rollback. [![][OSS]](https://github.com/HMarzban/macup) ![][FREE]
 * [mdctl](https://github.com/samzong/mdctl) - A command-line tool for processing Markdown files. Download Images, Translate Files, etc. ![][OSS] ![][FREE]
@@ -146,6 +158,7 @@ A curated list of useful command line apps
 * [say-it](https://pronounce.renlab.ai) - Pronounce developer jargon out loud — community dictionary of 1,650+ sourced entries (kubectl, nginx, GIF, JSON) on top of the macOS say command. [![][OSS]](https://github.com/anzy-renlab-ai/pronounce) ![][FREE]
 * [SimTool](https://github.com/azizuysal/simtool) - Terminal UI for iOS Simulator management with powerful app browsing and file viewing capabilities. [![][OSS]](https://github.com/azizuysal/simtool) ![][FREE]
 * [subswap](https://github.com/x0c/subswap) - Check quota and switch Claude Code, Codex, Cursor, Kimi Code, and OpenCode accounts without logging out. [![][OSS]](https://github.com/x0c/subswap) ![][FREE]
+* [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) - Find unused code, imports, dependencies, files and assets in SwiftPM packages and Xcode projects. [![][OSS]](https://github.com/ivan-magda/swift-dead-code) ![][FREE]
 
 ## Other
 
@@ -153,14 +166,15 @@ A curated list of useful command line apps
 * [Airlift](https://github.com/TheAcharya/Airlift) - Upload & Merge Data with Attachments to Airtable. [![][OSS]](https://github.com/TheAcharya/Airlift) ![][FREE]
 * [archey-osx](http://obihann.github.io/archey-osx/) - An archey script for OS X. [![][OSS]](https://github.com/obihann/archey-osx) ![][FREE]
 * [asciinema](https://github.com/asciinema/asciinema) - Easily record terminal sessions and replay them in a terminal as well as in a web browser. [![][OSS]](https://github.com/asciinema/asciinema) ![][FREE]
-* [autojump](https://github.com/wting/autojump/wiki) - Replace `cd` with intelligent autojump. [![OSS][OSS Icon]](https://github.com/wting/autojump) ![][FREE]
+* [autojump](https://github.com/wting/autojump/wiki) - Replace `cd` with intelligent autojump. [![][OSS]](https://github.com/wting/autojump) ![][FREE]
+* [Autotouch CLI](https://www.autotouch.ai/docs/api/cli) - Command-line interface for the Autotouch AI B2B sales engagement platform, installable via Homebrew, to search and manage leads, companies, and outreach workflows. [![][OSS]](https://github.com/Autotouch-AI/homebrew-tap) ![][FREE]
 * [bash-it](https://github.com/Bash-it/bash-it) - Shameless ripoff of oh-my-zsh for bash. ![][OSS] ![][FREE]
 * [bat](https://github.com/sharkdp/bat) - A `cat(1)` clone with syntax highlighting and Git integration. [![][OSS]](https://github.com/sharkdp/bat) ![][FREE]
 * [bclm](https://github.com/zackelia/bclm) - macOS command-line utility to limit max battery charge. [![][OSS]](https://github.com/zackelia/bclm) ![][FREE]
 * [Clipport](https://github.com/arihantsethia/clipport) - Paste Mac clipboard text and screenshots into remote iTerm SSH sessions. [![][OSS]](https://github.com/arihantsethia/clipport) ![][FREE]
 * [ccat](https://github.com/jingweno/ccat) - The colorizing cat which works similar to cat but displays content with syntax highlighting. [![][OSS]](https://github.com/jingweno/ccat) ![][FREE]
-* [ClamAV](https://www.clamav.net/) - Cross-platform, open-source antivirus engine. [![OSS][OSS Icon]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
-* [cmatrix](https://github.com/abishekvashok/cmatrix/) - Terminal screensaver inspired by "The Matrix" movie. [![OSS][OSS Icon]](https://github.com/abishekvashok/cmatrix/) ![][FREE]
+* [ClamAV](https://www.clamav.net/) - Cross-platform, open-source antivirus engine. [![][OSS]](https://github.com/Cisco-Talos/clamav/) ![][FREE]
+* [cmatrix](https://github.com/abishekvashok/cmatrix/) - Terminal screensaver inspired by "The Matrix" movie. [![][OSS]](https://github.com/abishekvashok/cmatrix/) ![][FREE]
 * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - Good looking terminal emulator which mimics the old cathode display. [![][OSS] ![][FREE]](https://github.com/Swordfish90/cool-retro-term)
 * [CSV2Notion Neo](https://github.com/TheAcharya/csv2notion-neo) - Upload & Merge CSV or JSON Data with Images to Notion Database. [![][OSS]](https://github.com/TheAcharya/csv2notion-neo) ![][FREE]
 * [dark-mode](https://github.com/sindresorhus/dark-mode) - Control dark mode from the command-line. ![][OSS] ![][FREE]
@@ -179,22 +193,25 @@ A curated list of useful command line apps
 * [m-cli](https://github.com/rgcr/m-cli) - Swiss Army Knife for macOS. [![][OSS]](https://github.com/rgcr/m-cli) ![][FREE]
 * [mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) - macOS disk cleanup TUI with a preview-first workflow: scan caches and development artifacts, preview results, and move selected items to Trash. [![][OSS]](https://github.com/2ykwang/mac-cleanup-go) ![][FREE]
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - The ultimate tool to manage your Mac. Automatize the usage of your OS X system. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [mac-keepawake](https://github.com/fainir/mac-keepawake) - Keep a MacBook awake with the lid closed (automatic on AC, on demand on battery) and turn the backlight off while it is shut. [![][OSS]](https://github.com/fainir/mac-keepawake) ![][FREE]
 * [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/) - Get Things From One Computer To Another, Safely. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
 * [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor) - Marker metadata extraction and conversion tool and library for Final Cut Pro. [![][OSS]](https://github.com/TheAcharya/MarkersExtractor) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - Simple command line interface for the Mac App Store. [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [Miller](https://miller.readthedocs.io/en/latest/) - Like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON. [![][OSS]](https://github.com/johnkerl/miller) ![][FREE]
 * [Mole](https://github.com/tw93/Mole) - Clean, uninstall, analyze, optimize, and monitor your Mac from the terminal. [![][OSS]](https://github.com/tw93/Mole) ![][FREE]
 * [ndm](https://720kb.github.io/ndm/) - Manage [npm](http://npmjs.org/) straight from the couch. [![][OSS]](https://github.com/720kb/ndm) ![][FREE]
+* [nfd2nfc](https://github.com/elgar328/nfd2nfc) - Watches folders and converts NFD filenames to NFC in the background, with a TUI and CLI. [![][OSS]](https://github.com/elgar328/nfd2nfc) ![][FREE]
 * [nushell](https://github.com/nushell/nushell) - nushell is a modern, GitHub-era shell written in Rust. [![][OSS]](https://sourceforge.net/projects/zsh/) ![][FREE]
-* [nvm](https://github.com/nvm-sh/nvm) - POSIX-compliant bash script to manage multiple active node.js versions. [![OSS][OSS Icon]](https://github.com/nvm-sh/nvm) ![][FREE]
+* [nvm](https://github.com/nvm-sh/nvm) - POSIX-compliant bash script to manage multiple active node.js versions. [![][OSS]](https://github.com/nvm-sh/nvm) ![][FREE]
 * [OpenBoot](https://github.com/openbootdotdev/openboot) - Mac dev environment manager that captures and restores Homebrew packages, casks, dotfiles, shell config, git settings, and macOS preferences. [![][OSS]](https://github.com/openbootdotdev/openboot) ![][FREE]
-* [OpenRecall](https://github.com/openrecall/openrecall) - Access your digital history, enhance memory and productivity, while maintaining privacy. [![OSS][OSS Icon]](https://github.com/openrecall/openrecall) ![][FREE]
+* [OpenRecall](https://github.com/openrecall/openrecall) - Access your digital history, enhance memory and productivity, while maintaining privacy. [![][OSS]](https://github.com/openrecall/openrecall) ![][FREE]
 * [purge-cli](https://github.com/soummyaanon/purge) - Terminal disk cleaner that finds regenerable build output, caches and Xcode DerivedData, and deletes only what you leave checked in an interactive checklist. [![][OSS]](https://github.com/soummyaanon/purge) ![][FREE]
 highlighting. [![][OSS]](https://github.com/dbcli/pgcli) ![][FREE]
 * [Rebound](https://github.com/shobrook/rebound/) - Instantly browse Stack Overflow results in your terminal when you get a compiler error. ![][OSS] ![][FREE]
 * [renamed.to](https://github.com/upspawn/cli.renamed.to) - AI-powered CLI for bulk file renaming using document content and OCR. Installable via Homebrew (`brew tap renamed-to/cli`). [![][OSS]](https://github.com/upspawn/cli.renamed.to) ![][FREE]
 * [ripgrep (rg)](https://github.com/BurntSushi/ripgrep) - Very fast text searching tool similar to (but faster than) ack, ag or grep ![][FREE]
 * [rustnet](https://github.com/domcyrus/rustnet) - A cross-platform network monitoring TUI with process identification and deep packet inspection. [![][OSS]](https://github.com/domcyrus/rustnet) ![][FREE]
+* [sashko-bash](https://github.com/strtp-org/sashko-bash) - Open-source zsh and bash setup with short aliases, a searchable command menu, 15 themes, and an ask command that explains command output with a local or CLI AI model. [![][OSS]](https://github.com/strtp-org/sashko-bash) ![][FREE]
 * [Serial](https://www.decisivetactics.com/products/serial/) - Full-featured serial terminal for the Mac.
 * [shallow-backup](https://github.com/alichtman/shallow-backup) - Easily create text documentation of installed applications, dotfiles, and more. ![][OSS] ![][FREE]
 * [ShellHistory](https://loshadki.app/shellhistory/) - Backup, sync and organize your shell history [![][APP]](https://apps.apple.com/us/app/shellhistory/id1564015476?mt=12&platform=mac)
@@ -206,7 +223,7 @@ highlighting. [![][OSS]](https://github.com/dbcli/pgcli) ![][FREE]
 * [TextQL](https://github.com/dinedal/textql) - Execute SQL against structured text like CSV or TSV. [![][OSS]](https://github.com/dinedal/textql) ![][FREE]
 * [thefuck](https://github.com/nvbn/thefuck) - A interesting software that corrects errors in previous console commands. [![][OSS]](https://github.com/nvbn/thefuck)
 * [tldr](https://tldr.sh/) - Collaborative cheatsheets for console commands. [![][OSS]](https://github.com/tldr-pages/tldr) ![][FREE]
-* [tmux](https://github.com/tmux/tmux) - Terminal multiplexer to manage multiple terminals from a single terminal. [![OSS][OSS Icon]](https://github.com/tmux/tmux)
+* [tmux](https://github.com/tmux/tmux) - Terminal multiplexer to manage multiple terminals from a single terminal. [![][OSS]](https://github.com/tmux/tmux)
 * [tmuxinator](https://github.com/tmuxinator/tmuxinator) - Manage complex tmux sessions easily. [![][OSS]](https://github.com/tmuxinator/tmuxinator)
 * [trash](https://github.com/sindresorhus/trash) - Move files and directories to the trash. ![][OSS]
 * [VisiData](https://visidata.org) - Terminal spreadsheet multitool for discovering and arranging data. [![][OSS]](https://github.com/saulpw/visidata) ![][FREE]
