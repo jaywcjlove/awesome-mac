@@ -173,6 +173,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 - [Métodos de Entrada](#métodos-de-entrada)
 - [Voz para Texto](#voz-para-texto)
 - [Navegadores](#navegadores)
+    - [Extensões de Navegador](#extensões-de-navegador)
 - [Ferramentas de Tradução](#ferramentas-de-tradução)
 - [Educação](#educação)
 - [Finanças](#finanças)
@@ -1403,6 +1404,10 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Yandex](https://browser.yandex.com/) - O navegador rápido e seguro da Yandex para computadores. ![][FREE]
 * [Zen](https://zen-browser.app/) - Um navegador lindamente projetado, focado em privacidade e com muitos recursos ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
 * [Zigzag](https://zigzagbrowser.com/) - Navegador nativo e leve baseado no WebKit do Safari, com abas na barra lateral organizadas em espaços, tela dividida, importação do Arc e extensões do Chrome e do Firefox. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
+
+### Extensões de Navegador
+
+* [Fullscreen Anywhere](https://fullscreenanywhere.com/guide) - Extensão de navegador que expande vídeos da web para preencher a janela do navegador no Safari e no Chrome para macOS, sem abrir um Space separado do macOS.
 
 ## Ferramentas de Tradução
 

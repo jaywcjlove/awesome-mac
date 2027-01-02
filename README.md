@@ -173,6 +173,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 - [Input Methods](#input-methods)
 - [Voice-to-Text](#voice-to-text)
 - [Browsers](#browsers)
+    - [Browser Extensions](#browser-extensions)
 - [Translation Tools](#translation-tools)
 - [Education](#education)
 - [Finance](#finance)
@@ -1558,6 +1559,10 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Yandex](https://browser.yandex.com/) - The quick and secure browser from Yandex for computers. ![][FREE]
 * [Zen](https://zen-browser.app/) - A beautifully designed, privacy-focused, and feature-rich browser ![][FREE] [![][OSS]](https://github.com/zen-browser/desktop)
 * [Zigzag](https://zigzagbrowser.com/) - Lightweight native browser built on Safari's WebKit, with sidebar tabs organized into spaces, split view, Arc import, and Chrome and Firefox extensions. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
+
+### Browser Extensions
+
+* [Fullscreen Anywhere](https://fullscreenanywhere.com/guide) - Browser extension that expands web videos to fill their browser window in macOS Safari and Chrome without opening a separate macOS Space.
 
 ## Translation Tools
 

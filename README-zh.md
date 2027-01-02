@@ -175,6 +175,7 @@ Awesome Mac
 - [网盘](#网盘)
 - [输入法](#输入法)
 - [浏览器](#浏览器)
+    - [浏览器扩展](#浏览器扩展)
 - [翻译工具](#翻译工具)
 - [教育](#教育)
 - [安全工具](#安全工具)
@@ -1500,6 +1501,10 @@ Awesome Mac
 * [傲游云浏览器](http://www.maxthon.cn/mac/) - 傲游云浏览器。![][FREE]
 * [360极速浏览器](https://browser.360.cn/ee/mac/index.html) - 更好用，不将就。![][FREE]
 * [洋葱浏览器](https://www.torproject.org/download/) - 面向匿名浏览的隐私浏览器。![][FREE]
+
+### 浏览器扩展
+
+* [Fullscreen Anywhere](https://fullscreenanywhere.com/guide) - 可在 macOS 的 Safari 和 Chrome 中将网页视频扩展至整个浏览器窗口的扩展程序，无需打开单独的 macOS 空间。
 
 ## 翻译工具
 

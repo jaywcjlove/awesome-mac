@@ -168,6 +168,7 @@ Awesome Mac
 - [입력기](#입력기)
 - [음성 텍스트 변환 (Voice-to-Text)](#음성-텍스트-변환-voice-to-text)
 - [브라우저](#브라우저)
+    - [브라우저 확장 프로그램](#브라우저-확장-프로그램)
 - [번역 도구](#번역-도구)
 - [교육](#교육)
 - [금융](#금융)
@@ -1286,6 +1287,10 @@ Awesome Mac
 * [Vivaldi](https://vivaldi.com/) - 사용자가 제어하는 브라우저. ![][FREE]
 * [Yalqen](https://yalqen.com/) - 수직 탭, 키보드 중심 명령 바, 내장 개발자 도구, 광고 및 추적기 차단 기능을 갖춘 개발자용 오픈 소스 Chromium 브라우저. [![][OSS]](https://github.com/YSamed/yalqen) ![][FREE]
 * [Zigzag](https://zigzagbrowser.com/) - Safari와 같은 WebKit 기반의 가벼운 네이티브 브라우저. 사이드바 탭을 스페이스로 정리하고 분할 보기, Arc 가져오기, Chrome 및 Firefox 확장 프로그램을 지원합니다. [![][OSS]](https://github.com/ZigaoWang/zigzag) ![][FREE]
+
+### 브라우저 확장 프로그램
+
+* [Fullscreen Anywhere](https://fullscreenanywhere.com/guide) - 별도의 macOS Space를 열지 않고 macOS의 Safari와 Chrome에서 웹 동영상을 브라우저 창 전체로 확장하는 브라우저 확장 프로그램.
 
 ## 번역 도구
 
