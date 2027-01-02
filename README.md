@@ -2462,6 +2462,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [TeamViewer](https://www.teamviewer.com/en) - Remote support and screen sharing tool. ![][FREE]
 * [tether](https://github.com/p1e2r/tether) - Self-hosted remote desktop and RustDesk alternative with a web console, user accounts and single sign-on. [![][OSS]](https://github.com/p1e2r/tether) ![][FREE]
 * [Windows App](https://apps.apple.com/us/app/windows-app/id1295203466?platform=mac) - Connect to a remote PC or virtual apps and desktops made available by your admin. ![][FREE]
+* [Zampino](https://getzampino.com/en/) - Control your Mac from your iPhone with a trackpad, keyboard, live screen, apps and files in one app. ![][FREE]
 
 ## QuickLook Plugins
 

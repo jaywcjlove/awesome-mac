@@ -2326,6 +2326,7 @@ Awesome Mac
 * [TeamViewer](https://www.teamviewer.com) - 用于远程协助和屏幕共享的工具。![][FREE]
 * [tether](https://github.com/p1e2r/tether) - 自托管的远程桌面，RustDesk 的替代品，带网页控制台、用户账户和单点登录。[![][OSS]](https://github.com/p1e2r/tether) ![][FREE]
 * [Windows App](https://apps.apple.com/cn/app/windows-app/id1295203466?platform=mac) - 微软官方的远程桌面连接工具 [![][APP]](https://apps.apple.com/cn/app/windows-app/id1295203466?platform=mac) [![][FREE]](https://go.microsoft.com/fwlink/?linkid=868963)
+* [Zampino](https://getzampino.com/en/) - 用 iPhone 控制 Mac：触控板、键盘、实时屏幕、应用和文件，集于一个应用。 ![][FREE]
 
 ## QuickLook插件
 
