@@ -486,6 +486,7 @@ Awesome Mac
 
 * [AGASTHY](https://github.com/HMAKT99/Agasthy) - リポジトリ、ランタイム、パッケージ、AIコーディングエージェントを1つのナレッジグラフにまとめ、トークン使用量、影響分析、安全なディスククリーンアップを提供するオープンソースアプリ。 [![][OSS]](https://github.com/HMAKT99/Agasthy) ![][FREE]
 * [Agent Monitor](https://github.com/paveler/agent-monitor) - Claude Code と Codex のどのセッションがあなたの対応を待っているかを表示し、クリックでそのセッションを開き、使用量の上限も追跡するオープンソースのデスクトップウィジェット兼メニューバーアプリ。 [![][OSS]](https://github.com/paveler/agent-monitor) ![][FREE] ![][NAT]
+* [AgentMeter](https://kit3713.github.io/AgentMeter/) - コーディングエージェントごとのトークン使用量と、各エージェントが起動したツールの CPU 使用率、メモリ使用量、ディスク書き込み量を表示します。 [![][OSS]](https://github.com/Kit3713/AgentMeter) ![][FREE] ![][NAT]
 * [apksim](https://apksim.dev) - エミュレーターや仮想マシンなしで、Android の APK とその UI テストを Apple Silicon 上の単一プロセスとして実行するオープンソースのシミュレーター。 [![][OSS]](https://github.com/aglose/apksim) ![][FREE]
 * [AXe](https://github.com/cameroncooke/AXe) - アクセシビリティAPIとHID自動化でiOSシミュレーターを操作できるCLIツール。 [![][OSS]](https://github.com/cameroncooke/AXe) ![][FREE]
 * [baton](https://baton.kurnaz.dev) - 使用中のアカウントが利用上限に達すると、Claude Code と Claude Desktop を別の Claude サブスクリプションに切り替えるメニューバーアプリ兼 CLI。 [![][OSS]](https://github.com/DogukanK/baton) ![][FREE]
