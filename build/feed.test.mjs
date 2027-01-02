@@ -63,6 +63,16 @@ after(() => {
   }
 });
 
+test('RSS self links point to the XML files published at the site root', () => {
+  for (const [run, localizedFeeds] of feeds.entries()) {
+    for (const [language, xml] of localizedFeeds.entries()) {
+      const [, output] = targets[language];
+      const selfLink = xml.match(/<atom:link href="([^"]+)" rel="self"/)?.[1];
+      assert.equal(selfLink, `${website}/${output}`, `${output}, run ${run + 1}`);
+    }
+  }
+});
+
 for (const entry of cases) {
   test(`RSS preserves metadata for ${entry.name.toLowerCase()}`, () => {
     for (const [run, localizedFeeds] of feeds.entries()) {
