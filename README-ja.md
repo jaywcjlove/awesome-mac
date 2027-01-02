@@ -804,6 +804,7 @@ Awesome Mac
 * [Tabby (formerly Terminus)](https://github.com/Eugeny/tabby) - TypeScriptで構築された無料のターミナルツール。Hyperに強く触発されている。 [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
 * [Tako](https://takocore.com) - セッションサイドバー、タイル型とフローティングのペイン、全タブの履歴検索を備えたネイティブ macOS ターミナル。Rust 製エンジンは iOS の SSH アプリでも動作。 [![][OSS]](https://github.com/alex09x/tako) ![][FREE]
 * [Termius](https://www.termius.com/) - Mac用の美しいSSHおよびSFTPクライアント。モバイルでも利用可能。 ![][FREE] [![][APP]](https://apps.apple.com/us/app/termius-terminal-ssh-client/id549039908?platform=mac)
+* [Termphin](https://termphin.dev) - 接続が切れてもセッションが維持される SSH・SFTP クライアント。 [![][OSS]](https://github.com/Termphin/Termphin) ![][FREE]
 * [Termstead](https://khorenyan.com/termstead/) - セッションツリー、踏み台サーバー、ターミナル横のSFTPを備えたネイティブSSHクライアント。 [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - 複数のプロジェクトとその中のコーディングエージェントをまとめて扱い、どのエージェントが入力を待っているかを表示するターミナルワークスペース。 [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - 純粋なRustで書かれたGPUレンダリングのデーモンバックドターミナル。tmuxなしでセッションを永続化できます。 [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]

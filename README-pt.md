@@ -759,6 +759,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [SSHTermaq](https://f1resh.github.io/sshtermaq/) - Terminal SSH, Telnet e serial compatível com PuTTY, com abas, painéis divididos, gerenciador de arquivos SFTP/SCP e importação de sessões do PuTTY com um clique. [![][OSS]](https://github.com/f1resh/sshtermaq) ![][FREE]
 * [Tabby (formerly Terminus)](https://github.com/Eugeny/tabby) - Ferramenta de terminal gratuita, desenvolvida com TypeScript e muito inspirada no Hyper. [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
 * [Termius](https://www.termius.com/) - Um cliente SSH e SFTP bonito para Mac. Também está disponível para celulares. ![][FREE] [![][APP]](https://apps.apple.com/us/app/termius-terminal-ssh-client/id549039908?platform=mac)
+* [Termphin](https://termphin.dev) - Cliente SSH e SFTP cujas sessões sobrevivem a quedas de conexão. [![][OSS]](https://github.com/Termphin/Termphin) ![][FREE]
 * [Termstead](https://khorenyan.com/termstead/) - Cliente SSH nativo com árvore de sessões, hosts de salto e SFTP ao lado do terminal. [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - Terminal renderizado por GPU, baseado em daemon e escrito em Rust puro, com sessões que permanecem ativas sem o tmux. [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]
 * [Vesta](https://github.com/vestaterm/Vesta) - Terminal nativo do macOS construído com libghostty para executar agentes de programação em paralelo. [![][OSS]](https://github.com/vestaterm/Vesta) ![][FREE]

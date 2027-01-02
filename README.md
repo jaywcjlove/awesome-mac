@@ -807,6 +807,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Tabby (formerly Terminus)](https://github.com/Eugeny/tabby) - Free terminal tool, built with TypeScript, heavily inspired by Hyper. [![][OSS]](https://github.com/Eugeny/terminus) ![][FREE]
 * [Tako](https://takocore.com) - Native macOS terminal with a session sidebar, tiled and floating panes, and search across every tab's history; its Rust engine also runs in an iOS SSH app. [![][OSS]](https://github.com/alex09x/tako) ![][FREE]
 * [Termius](https://www.termius.com/) - A beautiful SSH and SFTP client for Mac. It is also available for mobile. ![][FREE] [![][APP]](https://apps.apple.com/us/app/termius-terminal-ssh-client/id549039908?platform=mac)
+* [Termphin](https://termphin.dev) - SSH and SFTP client whose sessions survive dropped connections. [![][OSS]](https://github.com/Termphin/Termphin) ![][FREE]
 * [Termstead](https://khorenyan.com/termstead/) - Native SSH client with a session tree, jump hosts and SFTP beside the terminal. [![][OSS]](https://github.com/pkhorenyan/termstead) ![][FREE]
 * [TernaryCode](https://ilhamnadhif.github.io/ternarycode/) - Terminal workspace for many projects and the coding agents in them that shows which agent is waiting for you. [![][OSS]](https://github.com/ilhamnadhif/ternarycode) ![][FREE]
 * [tty7](https://github.com/l0ng-ai/tty7) - A GPU-rendered, daemon-backed terminal in pure Rust with sessions that stay alive without tmux. [![][OSS]](https://github.com/l0ng-ai/tty7) ![][FREE]
