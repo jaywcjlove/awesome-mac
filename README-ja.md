@@ -1068,6 +1068,7 @@ Awesome Mac
 * [Doan](https://doan.design) - Claude Code や Codex などのコーディングエージェントがリポジトリ内に HTML キャンバスでデザイン案を描き、フレームや要素を指し示しながらエージェントと対話できるオープンソースのアプリと CLI。 [![][OSS]](https://github.com/SinhyeokKang/doan-design) ![][FREE]
 * [EdgeDock](https://github.com/z5396120-maker/edgedock) - 画面端にレールを表示し、Claude Code・Codex・Antigravity の各セッションの進捗確認、権限リクエストの承認、各社の使用量確認ができる Mac アプリ。 [![][FREE]](https://github.com/z5396120-maker/edgedock)
 * [Enconvo](https://www.enconvo.com/ja) - 画面を理解し、さまざまなアプリで作業をこなすAIエージェント。
+* [Epitome](https://opanchenko.com/epitome/) - Apple のオンデバイスモデルで Web ページ、YouTube 動画、PDF を要約し、内容に関する質問に答える Safari 拡張機能。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6815580120?platform=mac)
 * [Even](https://even.dev) - Claude Code、Codex、opencode、Grokを実際のターミナルペインで実行し、エージェントごとに独立したGit worktreeを使い、エージェントがMCP経由で操作できるブラウザを内蔵したデスクトップワークスペース。 ![][FREE]
 * [Fazm](https://fazm.ai) - アプリ、ファイル、ワークフローを音声で操作できるオープンソースのAIエージェント。 [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
 * [Flock](https://github.com/Divagation/flock) - 1つのワークスペースで複数のClaude Codeとシェルセッションを並列実行できるターミナルマルチプレクサ。 [![][OSS]](https://github.com/Divagation/flock) ![][FREE]

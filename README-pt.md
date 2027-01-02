@@ -997,6 +997,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [DeepDeck](https://deepdeck.getmegaportal.com/) - Workspace de IA para desktop criado com o DeepSeek Harness para criar e reutilizar ferramentas WebMCP para tarefas em sites. [![][OSS]](https://github.com/jo32/DeepDeck) ![][FREE]
 * [Desktop Control](https://github.com/yaroshevych/desktopctl) - CLI acelerada por GPU para agentes de IA controlarem qualquer app do macOS por meio de tela, mouse e teclado.
 * [Enconvo](https://www.enconvo.com/) - Agente de IA que entende sua tela e conclui tarefas em vários apps.
+* [Epitome](https://opanchenko.com/epitome/) - Extensão do Safari que resume páginas da web, vídeos do YouTube e PDFs e responde a perguntas sobre eles com o modelo da Apple no próprio dispositivo. ![][FREE] [![][APP]](https://apps.apple.com/app/id6815580120?platform=mac)
 * [Fazm](https://fazm.ai) - Agente de IA de código aberto controlado por voz para apps, arquivos e fluxos de trabalho. [![][OSS] ![][FREE]](https://github.com/m13v/fazm)
 * [Flock](https://github.com/Divagation/flock) - Multiplexador de terminal para executar várias sessões do Claude Code e de shell em um único workspace. [![][OSS]](https://github.com/Divagation/flock) ![][FREE]
 * [Fluent](https://fluentmac.app) - Assistente de IA que funciona entre apps, com integração de modelo e contexto.
