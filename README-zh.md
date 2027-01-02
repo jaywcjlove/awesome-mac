@@ -2167,6 +2167,7 @@ Awesome Mac
 * [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) - 在 Time Machine 备份完成后推出备份磁盘，并在定时备份到期时重新装载的菜单栏工具。 [![][OSS]](https://github.com/wata/TimeMachineEjector) ![][FREE] ![][NAT]
 * [TouchBar Studio](https://github.com/csmunozgonzalez/touchbar-studio) - 基于 SwiftUI 和 AppKit 的原生 macOS Touch Bar 定制中心，支持多配置文件、自定义像素宽度、三合一亮度控制（屏幕/OLED/键盘）、6 款内置迷你应用、待机动画与窗口分屏。 [![][OSS]](https://github.com/csmunozgonzalez/touchbar-studio) ![][FREE] ![][NAT]
 * [Tuxera NTFS](http://www.tuxera.com/products/tuxera-ntfs-for-mac/) - Mac 上的 NTFS 文件系统驱动。
+* [Updater](https://github.com/lu-zhengda/updater) - 菜单栏应用和命令行工具，可检查并安装来自 Mac App Store、Homebrew、Sparkle 和 GitHub Releases 的更新。 [![][OSS]](https://github.com/lu-zhengda/updater) ![][FREE]
 * [Uptick](https://chengffei.github.io/uptick/) - 开源的应用更新工具，从 App Store、Sparkle、Electron 更新源和 Homebrew 查找更新，安装前核对每个下载包。 [![][OSS]](https://github.com/chengffei/uptick) ![][FREE]
 * [WattMate](https://wattmateapp.com) - 在菜单栏中直接查看哪些应用和 AI 编程代理在消耗 MacBook 电池，显示真实瓦数，以及退出某个应用能换回的分钟数。 [![][APP]](https://apps.apple.com/app/id6803641012)
 
