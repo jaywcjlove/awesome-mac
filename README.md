@@ -944,6 +944,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Capty](https://capty.app/) - Screen capture and recording tool with built-in editing and annotations.
 * [Caplo](https://github.com/icloudza/caplo) - Screen recorder and editor with automatic camera moves, cursor effects, canvas, and captions.
 * [Capso](https://github.com/lzhgus/Capso) - Open-source screenshot and screen recording tool with annotations, OCR, and webcam overlays. [![][OSS]](https://github.com/lzhgus/Capso) ![][FREE]
+* [FramioCam](https://framiocam.com/desktop) - Screen recorder and screenshot editor with auto-zoom on clicks, on-device captions, and an MCP server for AI assistants.
 * [Gifox](https://gifox.app) - Gif Recording and Sharing.
 * [Grip](https://bestboy.dev/grip) - Open-source screen recorder and editor that zooms where you click, smooths the cursor, and captions your voice on device. [![][OSS]](https://github.com/bestboystudio/grip) ![][FREE]
 * [Kap](https://getkap.co/) - Open-source screen-recorder built with web technology. [![][OSS]](https://github.com/wulkano/kap) ![][FREE]
