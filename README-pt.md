@@ -794,6 +794,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [MakeHuman](https://www.makehumancommunity.org) - Modelador humano 3D poderoso e gratuito. ![][FREE]
 * [Monodraw](https://monodraw.helftone.com) - Editor poderoso de arte ASCII projetado para o Mac. [![][APP]](https://apps.apple.com/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - Nik Collection da DxO.
+* [OpenFigma MCP](https://github.com/mishafyi/OpenFigma-MCP) - Servidor MCP e plugin do Figma de código aberto que permitem que agentes de IA leiam e editem os arquivos abertos no aplicativo do Figma para desktop. [![][OSS]](https://github.com/mishafyi/OpenFigma-MCP) ![][FREE]
 * [Paintbrush](https://paintbrush.sourceforge.net/) - Editor de imagens em bitmap. [![][OSS]](https://sourceforge.net/projects/paintbrush/files/) ![][FREE]
 * [Pencil2D](https://www.pencil2d.org) - Uma ferramenta fácil e intuitiva para criar animações 2D desenhadas à mão. [![][OSS]](https://github.com/pencil2d/pencil) ![][FREE]
 * [Pixelmator](https://www.pixelmator.com/mac/) - Editor de imagens completo para Mac.
