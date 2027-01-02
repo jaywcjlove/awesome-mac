@@ -124,7 +124,8 @@ function generateFeedForTarget(target) {
   );
 
   const outputPath = resolve(feedDir, target.outputName);
-  const feedUrl = siteUrl ? `${siteUrl}/feed/${target.outputName}` : `feed/${target.outputName}`;
+  // Deployment copies feed/*.xml to the site root, not a feed/ subdirectory.
+  const feedUrl = siteUrl ? `${siteUrl}/${target.outputName}` : target.outputName;
   const feedXml = buildFeedXml({
     items: feedItems,
     title: target.title,
