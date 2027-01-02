@@ -1497,6 +1497,7 @@ Awesome Mac
 * [VoiceInk](https://tryvoiceink.com/) - リアルタイム音声テキスト変換アプリ。 [![][OSS]](https://github.com/Beingpax/VoiceInk)
 * [Voltip](https://voltip.firlab.app/) - ローカルまたはクラウドの音声認識と AI による整文に対応し、ペアリングした Android スマートフォンをマイクとしても使えるオープンソースのプッシュトゥトーク音声入力ツール。 [![][OSS]](https://github.com/sunerpy/voltip) ![][FREE]
 * [VoxFlow](https://github.com/xingbofeng/VoxFlow) - ローカル/クラウドASR、OCR、履歴、コーディングエージェントのワークフローに対応したオープンソース音声入力ワークスペース。 [![][OSS]](https://github.com/xingbofeng/VoxFlow) ![][FREE]
+* [VoxStudio](https://voxstudio.me) - 画面と音声を記録し、話者ラベル付きのオンデバイス文字起こし、他のアプリへの音声入力、字幕付き動画のマルチトラック編集に対応したツール。
 * [VoxtMini](https://actnow.dev/voxtmini) - ローカルモデルで動く音声入力。どのアプリでも書き起こし・翻訳・書き換えができ、英語・中国語・日本語に対応。 [![][OSS]](https://github.com/hehehai/VoxtMini) ![][FREE]
 * [Wavo](https://github.com/vladkens/wavo-app) - Macを遅くしない音声入力ツール。Neural Engineで動作し、音声をクラウドに送らず、話した内容をどこで入力していてもその場所に打ち込みます。 [![][OSS]](https://github.com/vladkens/wavo-app) ![][FREE] ![][NAT]
 * [WhisPaste](https://whispaste.de/en/) - macOS、Windows、Linux 向けのプッシュトゥトーク音声入力ツール。Whisper または Parakeet でローカルに文字起こしし、任意のアプリのカーソル位置に貼り付けます。 [![][OSS]](https://github.com/whispaste/whispaste) ![][FREE]
