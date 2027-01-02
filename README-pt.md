@@ -1986,6 +1986,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Encaje](https://encaje.stevenacz.com/) - Gerenciador de janelas de código aberto em que você desenha suas próprias zonas em uma grade, atribui atalhos de teclado a elas e move janelas entre monitores. [![][OSS]](https://github.com/StevenACZ/Encaje) ![][FREE] ![][NAT]
 * [Flickbar](https://flickbar.github.io/) - Gerenciador de janelas de código aberto controlado por gestos do trackpad nas barras de título. [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
 * [Hummingbird](https://finestructure.co/hummingbird) - Mova e redimensione janelas facilmente, sem cliques do mouse, a partir de qualquer ponto da janela.  [![][OSS] ![][FREE]](https://github.com/finestructure/Hummingbird)
+* [Initials](https://initials.tianli.cyou/en/) - Abra, alterne ou oculte um app com a tecla Command e uma letra. [![][OSS]](https://github.com/zengtianli/initials) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - Oculta o Dock automaticamente.
 * [JankyBorders](https://github.com/FelixKratz/JankyBorders) - Um sistema leve de bordas para janelas no macOS. [![][OSS]](https://github.com/FelixKratz/JankyBorders) ![][FREE]
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - Gerenciador de janelas em mosaico que funciona de imediato, sem arquivo de configuração, com um app de Ajustes nativo e que se atualiza pelo próprio app. ![][FREE]

@@ -2228,6 +2228,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Flickbar](https://flickbar.github.io/) - Open-source window manager driven by trackpad gestures on window title bars. [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
 * [Hummingbird](https://finestructure.co/hummingbird) - Easily move and resize windows without mouse clicks, from anywhere within a window.  [![][OSS] ![][FREE]](https://github.com/finestructure/Hummingbird)
 * [HyprMac](https://hyprmac.app) - Keyboard-driven tiling window manager inspired by Hyprland, with automatic dwindle layout and ten workspaces. [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
+* [Initials](https://initials.tianli.cyou/en/) - Open, switch to or hide an app with the Command key and one letter. [![][OSS]](https://github.com/zengtianli/initials) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - Hides the Dock, Automatically.
 * [JankyBorders](https://github.com/FelixKratz/JankyBorders) - A lightweight window border system for macOS. [![][OSS]](https://github.com/FelixKratz/JankyBorders) ![][FREE]
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - Tiling window manager that works out of the box with no config file, has a native Settings app, and updates itself from inside the app. ![][FREE]
