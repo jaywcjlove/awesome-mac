@@ -1524,6 +1524,7 @@ Awesome Mac
 * [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) - 모든 디스크의 사용 공간과 남은 공간을 메뉴 막대(링, 막대, 숫자)와 데스크톱 위젯에 표시하고, 공간이 부족하면 색으로 알려 줍니다. [![][OSS]](https://github.com/DenisVisualStudio/SpaceGlance) ![][FREE] ![][NAT]
 * [Stash](https://github.com/brentc22/stash) - macOS 27용 오픈 소스 메뉴 막대 아이콘 숨김 도구로, 상태 항목을 하나의 화살표 뒤로 접어 줍니다. [![][OSS]](https://github.com/brentc22/stash) ![][FREE] ![][NAT]
 * [Stats](https://github.com/exelban/stats) - 메뉴 바의 시스템 상태 모니터. [![][OSS]](https://github.com/exelban/stats) ![][FREE]
+* [SteadyBar](https://clane.app/steadybar/) - 메모리를 가득 채우는 앱이나 AI 코딩 세션을 메뉴 바에 표시하고, Mac이 멈추기 전에 일시 중지하거나 종료할 수 있습니다. ![][FREE]
 * [Swamp Converter](https://github.com/aansonsa/swamp-converter) - 파일을 드래그하는 중 키를 누르고 휠에 놓으면 비디오, 오디오, 이미지, PDF를 변환할 수 있는 메뉴 바 파일 변환기. [![][OSS]](https://github.com/aansonsa/swamp-converter) ![][FREE] ![][NAT]
 * [SwitchStation Rail](https://switchstation.sssflow.com/rail) - Claude Code, Codex, Antigravity 중 어떤 세션이 입력을 기다리는지 메뉴 막대에 보여주고 한 번의 클릭으로 해당 창을 앞으로 가져오는 오픈 소스 도구. [![][OSS]](https://github.com/sssflow/switchstation-rail-mac) ![][FREE]
 * [Sysbar](https://sysbar.atanur.dev/) - 창 전환기, 실행기, 받아쓰기, 시스템 모니터 같은 일상 도구를 노치 주변에 모아 주는 오픈 소스 앱. [![][OSS]](https://github.com/Atanur/sysbar) ![][FREE] ![][NAT]
