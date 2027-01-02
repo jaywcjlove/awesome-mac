@@ -1720,6 +1720,7 @@ Awesome Mac
 
 ### 할 일 목록 (To-Do Lists)
 
+* [100xF](https://100xf.app) - 노치에 세션 타이머를 표시하고 계획한 시간과 실제 시간을 나란히 보여 주는 하루 플래너.
 * [Lotti](https://matthiasn.github.io/lotti/) - 할 일, 시간 추적, 저널, 습관을 기록하는 개인 로그북으로, 종단 간 암호화 동기화와 선택형 AI 에이전트를 지원합니다. [![][OSS]](https://github.com/matthiasn/lotti) ![][FREE]
 * [Nozbe](https://nozbe.com) - 개인과 팀을 위한 GTD 작업 관리자. [![][APP]](https://apps.apple.com/pl/app/nozbe-tasks-projects-team/id508957583?platform=mac)
 * [Super Productivity](https://super-productivity.com) - 타임박싱과 시간 추적을 갖춘 작업 관리자. [![][OSS]](https://github.com/super-productivity/super-productivity) ![][FREE] [![][APP]](https://apps.apple.com/app/super-productivity/id1482572463?platform=mac)

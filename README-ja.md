@@ -2040,6 +2040,7 @@ Awesome Mac
 
 ### ToDoリスト
 
+* [100xF](https://100xf.app) - ノッチに表示されるセッションタイマーを備え、予定時間と実際の時間を並べて確認できるデイプランナー。
 * [2Do](http://www.2doapp.com/) - 優れたTodoアプリ。
 * [Day-O 2](http://www.shauninman.com/archive/2016/10/20/day_o_2_mac_menu_bar_clock) - カレンダー内蔵のメニューバー時計の代替アプリ。 ![][FREE]
 * [Fantastical](https://flexibits.com/fantastical) - 手放せなくなるカレンダーアプリ。
