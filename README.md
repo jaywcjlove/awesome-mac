@@ -1657,6 +1657,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [HacBox](https://github.com/hacrubin/HacBox) - Cross-platform sing-box proxy client for macOS, Windows, and Android supporting VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, NaiveProxy, MASQUE, Clash/Mihomo YAML import, per-app TUN routing, and AES-256 WebDAV sync. [![][OSS]](https://github.com/hacrubin/HacBox) ![][FREE]
 * [Hiddify](https://github.com/hiddify/hiddify-app) - Multi-platform proxy client for managing subscriptions and multiple proxy protocols. [![][OSS]](https://github.com/hiddify/hiddify-app) ![][FREE]
 * [Jumper VPN](https://jumpervpn.com/) - VPN Client for Mac and other platforms, secure, fast VPN proxy.
+* [KakoCloud](https://kakox.net) - Official client for the KakoCloud subscription network service. Free app; paid plans required.
 * [Lantern](https://getlantern.org) - Free application that delivers fast, reliable and secure access to the open internet. [![][OSS] ![][FREE]](https://github.com/getlantern/lantern)
 * [LockPlus](https://github.com/steiale/lockplus) - WireGuard and OpenVPN client with a kill switch that macOS itself enforces. [![][OSS]](https://github.com/steiale/lockplus) ![][FREE] ![][NAT]
 * [Mullvad VPN](https://mullvad.net) - Privacy-focused VPN service with anonymous accounts and flat-rate access. [![][OSS]](https://github.com/mullvad/mullvadvpn-app)
