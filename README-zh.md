@@ -2091,6 +2091,7 @@ Awesome Mac
 * [Sweep](https://github.com/amlun/sweep) - 开源的清理与空间整理工具，将缓存、日志、开发工具和 AI 工具数据整理成可审查的列表；扫描只读，结果默认不勾选，确认后才会移入废纸篓。 [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - 开源清理工具，可连同文件一起卸载应用、找出已删除应用的残留文件、清理开发者缓存、查看磁盘占用并重置损坏的设置，所有项目都会先移到废纸篓。 [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - 开源磁盘清理工具，只将项目移至废纸篓，并在删除重复文件前检查项目脚本是否仍在引用它。 [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [Unfluff](https://unfluff.app/) - 清理工具，用通俗的文字说明每个文件是什么，显示“系统数据”里的内容，卸载应用时一并移除残留文件，清理后可以撤销。 ![][NAT]
 * [腾讯柠檬清理](https://lemon.qq.com/) - 一款免费的 Mac 系统清理软件，替代原来的 Mac 电脑管家，腾讯出品。[![][OSS] ![][FREE]](https://github.com/Tencent/lemon-cleaner)
 
 ### 系统相关工具
