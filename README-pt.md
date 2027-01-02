@@ -1524,6 +1524,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ### Ferramentas de Área de Transferência
 
+* [Better Clipppy](https://github.com/naluthi/BetterClipppy) - Histórico de área de transferência de código aberto na barra de menus, com seleção por teclas numéricas, busca e fixação de textos e imagens. [![][OSS]](https://github.com/naluthi/BetterClipppy) ![][FREE] ![][NAT]
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - Gerenciador de área de transferência nativo e leve, com marcadores e OCR para imagens. [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - O gerenciador de área de transferência mais limpo do macOS, de todos os tempos! ![][FREE]
 * [Clipbara](https://github.com/mobrava/Clipbara) - Gerenciador de área de transferência gratuito semelhante ao Paste, com painéis fixos, visualizações Quick Look e cópia com um clique. [![][OSS]](https://github.com/mobrava/Clipbara) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/clipbara/id6803537696?platform=mac)
@@ -1532,7 +1533,6 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Clippy](https://github.com/yarasaa/Clippy) - Gerenciador inteligente de área de transferência com visualizações sensíveis ao conteúdo, transformações com IA, editor de capturas de tela integrado e conversor de arquivos. [![][OSS]](https://github.com/yarasaa/Clippy) ![][FREE]
 * [ClipHistory](https://github.com/weiykong/ClipHistory) - Gerenciador de área de transferência nativo e leve, com pop-up de atalho instantâneo, busca, fixação e histórico de texto e imagens. [![][OSS]](https://github.com/weiykong/ClipHistory) ![][FREE]
 * [Clipivo](https://clipivo.jishnumahanta.in) - Gerenciador de área de transferência nativo, com prioridade local, que mantém seu histórico pesquisável, organizado e privado. ![][FREE] ![][NAT]
-* [Clipppy](https://github.com/naluthi/Clipppy) - Histórico de área de transferência de código aberto na barra de menus, com seleção por teclas numéricas, busca e fixação de textos e imagens. [![][OSS]](https://github.com/naluthi/Clipppy) ![][FREE] ![][NAT]
 * [ClipRecallBar](https://turhe123.github.io/clip-recall-bar/) - Pop-up de histórico da área de transferência com foco no teclado, que filtra enquanto você digita e cola com uma única tecla. [![][OSS]](https://github.com/turhe123/clip-recall-bar) ![][FREE] ![][NAT]
 * [Clipsa](https://clipsa.dev) - Gerenciador de área de transferência que guarda o histórico criptografado no dispositivo, com busca e um seletor rápido por teclado. [![][OSS]](https://github.com/mordamax/clipsa) ![][FREE]
 * [Clipstack](https://chiranjeebhub.github.io/clipstack-site/) - Histórico nativo da área de transferência com busca, filtros por tipo, fixações e sincronização opcional com o iCloud. [![][OSS]](https://github.com/chiranjeebhub/ClipStack) ![][FREE] ![][NAT]
