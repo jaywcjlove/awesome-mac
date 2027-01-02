@@ -1942,6 +1942,7 @@ Awesome Mac
 * [RefreshYourMac](https://refreshyourmac.com/) - すべてのカテゴリーを「安全に削除可能」「要確認」「バックアップへ移動」「保護」で評価し、削除する前に残存元のアプリを表示する Mac クリーナー。 ![][NAT]
 * [Sectr](https://sectr.one/) - クリックで掘り下げられるサンバーストマップ、週ごとの増加の追跡、削除前に確認できる開発・AI の残りファイル向けクリーナーを備えた、ソース公開のディスク容量アナライザー。 [![][OSS]](https://github.com/OlixIgnacious/sectr) ![][FREE] ![][NAT]
 * [ShinyMac](https://github.com/pballada/shinyMac) - ワンスキャンの Smart Care、残りファイルも見つけるアプリアンインストーラー、Xcode クリーンアップ、Space Lens ディスクマップ、隠し設定を備えたオープンソースの SwiftUI 製 Mac クリーナー。 [![][OSS]](https://github.com/pballada/shinyMac) ![][FREE] ![][NAT]
+* [Shrinkers](https://github.com/anthony-rm/shrinkers) - 大きな写真や動画を端末上で再エンコードして iCloud の空き容量を増やし、コピーを検証してから「写真」が元のファイルを「最近削除した項目」へ移すオープンソースアプリ。 [![][OSS]](https://github.com/anthony-rm/shrinkers) ![][FREE]
 * [SpaceMap](https://github.com/renkagod/spacemap) - ディスクをズームで掘り下げられる入れ子のツリーマップとして描くディスク使用量アナライザー。スキャン中もリアルタイムに表示されます。 [![][OSS]](https://github.com/renkagod/spacemap) ![][FREE] ![][NAT]
 * [SquirrelDisk](https://github.com/adileo/squirreldisk) - 無料オープンソースのディスク使用量アナライザー。サンバーストとツリーマップでディスクやクラウドストレージを可視化。 [![][OSS]](https://github.com/adileo/squirreldisk) ![][FREE]
 * [Sseuksak](https://itchworks.net/en/sseuksak) - スケジュールに合わせてキャッシュ・ログ・開発ツールの不要ファイル・古い大きなファイル・重複ファイル・アプリの残りを探し、すべてゴミ箱へ移すメニューバークリーナー。 [![][OSS]](https://github.com/taeStyle/Sseuksak) ![][FREE] ![][NAT]
