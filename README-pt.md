@@ -403,6 +403,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [OffPDF](https://offpdf.com/) - Caixa de ferramentas de PDF offline e de código aberto para Macs com chip Apple silicon, que mescla, divide, converte, comprime e aplica OCR em arquivos localmente. [![][OSS]](https://github.com/McanKul/offpdf) ![][FREE]
 * [PDF Auditor](https://pura-vida.in/apps/pdf-auditor/?utm_source=github&utm_medium=awesome-mac) - Ferramenta de inspeção de PDF para analisar metadados, estrutura e riscos de segurança. [![][APP]](https://apps.apple.com/app/apple-store/id6738956506?pt=127483661&ct=GitHub&mt=8&platform=mac)
 * [PDF Expert](https://pdfexpert.com/) - Leia, anote e edite PDFs, altere textos e imagens.
+* [PDF Markdown](https://pdfmarkdown.app) - Conversor de PDF para Markdown, com versão web gratuita e aplicativo desktop totalmente offline para Mac e Windows.
 * [PDF Pals](https://pdfpals.com) - App de Chat com PDF para Mac. Sem limite de tamanho de arquivo!
 * [PDFgear](https://www.pdfgear.com/) - Editor de PDF com integração de IA. ![][FREE] [![][APP]](https://apps.apple.com/app/pdfgear-pdf-editor-reader/id6469021132?platform=mac)
 * [PDF Reader Pro](https://www.pdfreaderpro.com) - Você pode visualizar, criar, assinar, converter e comprimir qualquer documento PDF. [![][APP]](https://apps.apple.com/us/app/pdf-reader-pro-your-pdf-office/id825459243?platform=mac)
