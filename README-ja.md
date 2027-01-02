@@ -1240,6 +1240,7 @@ Awesome Mac
 * [LocalSend](https://localsend.org/) - AirDropに代わるオープンソースのクロスプラットフォームアプリ。 [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
 * [Nearby Drop](https://arslanbasharat-o-o.github.io/NearByDrop/) - 互換性のある Android デバイスとの双方向 Google Quick Share 転送に対応する独立した macOS メニューバーアプリで、USB MTP、Finder 共有、QR ツール、実験的な Windows 連携も備えています。 ![][FREE]
 * [NearDrop](https://github.com/grishka/NearDrop) - macOS用の非公式Google Nearby Share/Quick Shareアプリ。 [![][OSS]](https://github.com/localsend/localsend) ![][FREE]
+* [NotchLink](https://github.com/Rubik3x3/notchlink) - ローカルWi-Fi経由で、AndroidスマートフォンとMacのノッチの間でファイル転送、クリップボード共有、通知表示を行うアプリ。 [![][OSS]](https://github.com/Rubik3x3/notchlink) ![][FREE] ![][NAT]
 * [Rclone UI](https://rcloneui.com/) - RcloneとS3のためのGUI。 [![][APP]](https://apps.apple.com/app/rclone-ui/id6756127598?platform=mac) [![][OSS]](https://github.com/rclone-ui/rclone-ui) ![][FREE]
 * [Transmit](https://panic.com/transmit/) - 非常に柔軟で直感的なFTPクライアント。SFTP、S3、iDisk/WebDAVをサポート。
 
