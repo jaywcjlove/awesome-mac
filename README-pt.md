@@ -511,6 +511,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [JET Pilot](https://jet-pilot.app/) - Cliente desktop de Kubernetes de código aberto para trabalhar com vários clusters, namespaces e contas de nuvem. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - Espaço de trabalho JSON local-first para formatar, editar, comparar, converter, validar e extrair JSON de logs. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - Compare textos, imagens e pastas.
+* [Kelroam](https://kelroam.com/) - Acompanhe diariamente a posição do seu app nas buscas da App Store por palavra-chave e país e prepare capturas de tela localizadas em Macs com Apple Silicon.
 * [Koala](https://koala-app.com) - Aplicativo com interface gráfica para compilar Less, Sass, Compass e CoffeeScript. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - Analise, revise e edite traduções de aplicativos.
 * [LINQPad](https://www.linqpad.net/) - .NET scratchpad para executar código, consultas e explorar bancos de dados. ![][FREE]
