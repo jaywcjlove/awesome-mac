@@ -1906,6 +1906,7 @@ Awesome Mac
 * [RustDesk](https://rustdesk.com/) - 오픈 소스 원격 데스크톱 솔루션. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/) - 원격 지원과 화면 공유를 위한 도구. ![][FREE]
 * [tether](https://github.com/p1e2r/tether) - 웹 콘솔, 사용자 계정, 싱글 사인온을 갖춘 셀프 호스팅 원격 데스크톱, RustDesk 대안. [![][OSS]](https://github.com/p1e2r/tether) ![][FREE]
+* [Wireless Dock](https://github.com/pr0ddd/wireless-dock) - 로컬 네트워크를 통해 Windows PC에 연결된 모니터를 Mac의 확장 디스플레이로 사용할 수 있습니다. [![][OSS]](https://github.com/pr0ddd/wireless-dock) ![][FREE]
 
 ## QuickLook 플러그인
 
