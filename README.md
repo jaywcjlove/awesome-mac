@@ -1000,6 +1000,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Louppe](https://louppe.eu/) - Photo and video viewer and sorter for browsing JPEG, RAW, and video folders, choosing keepers with the keyboard, and copying them without a library import. [![][OSS]](https://github.com/murlexander/louppe-media-culler) ![][FREE] [![][APP]](https://apps.apple.com/app/louppe/id6820131477)
 * [LumaView](https://ixiehao.github.io/LumaView/en/) - Minimal native image viewer for browsing folders, inspecting EXIF metadata, and reading multipage PDFs. [![][OSS]](https://github.com/ixiehao/LumaView) ![][FREE]
 * [Mark Man](https://getmarkman.com/) - Measure & Spec Fast.
+* [MartLLM](https://martllm.com/download?ref=agent:awesome-mac) - Desktop agent app that turns plain-language requests into AI pictures, videos, music, files and websites, paid per use from a prepaid balance.
 * [Mottie](https://recouse.me/apps/mottie/) - A native Lottie animation player with Quick Look extension for dotLottie files. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id6743446238?pt=120474400&ct=awesome-mac&mt=8)
 * [Nucleo](https://nucleoapp.com/) - Icon manager. Import, export, customize and convert icon libraries.
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - Image viewer and editor for cropping, resizing, annotating, and converting between PNG, JPG, WebP, and HEIC. ![][FREE]

@@ -935,6 +935,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Louppe](https://louppe.eu/) - Visualizador e organizador de fotos e vídeos para navegar em pastas JPEG, RAW e de vídeo, escolher os melhores arquivos pelo teclado e copiá-los sem importar para uma biblioteca. [![][OSS]](https://github.com/murlexander/louppe-media-culler) ![][FREE] [![][APP]](https://apps.apple.com/app/louppe/id6820131477)
 * [LumaView](https://ixiehao.github.io/LumaView/en/) - Visualizador de imagens nativo e minimalista para navegar em pastas, inspecionar metadados EXIF e ler PDFs de várias páginas. [![][OSS]](https://github.com/ixiehao/LumaView) ![][FREE]
 * [Mark Man](https://getmarkman.com/) - Meça e especifique rapidamente.
+* [MartLLM](https://martllm.com/download?ref=agent:awesome-mac) - App de agentes para desktop que transforma pedidos em linguagem simples em imagens, vídeos, música, arquivos e sites com IA, pago por uso a partir de um saldo pré-pago.
 * [Mottie](https://recouse.me/apps/mottie/) - Um player de animações Lottie nativo com extensão Quick Look para arquivos dotLottie. ![][FREE] [![][APP]](https://apps.apple.com/app/apple-store/id6743446238?pt=120474400&ct=awesome-mac&mt=8)
 * [Nucleo](https://nucleoapp.com/) - Gerenciador de ícones. Importe, exporte, personalize e converta bibliotecas de ícones.
 * [Pixpresso](https://getapps.cafe/app/pixpresso) - Visualizador e editor de imagens para recortar, redimensionar, anotar e converter entre PNG, JPG, WebP e HEIC. ![][FREE]
