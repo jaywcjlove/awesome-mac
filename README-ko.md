@@ -1906,6 +1906,7 @@ Awesome Mac
 * [RustDesk](https://rustdesk.com/) - 오픈 소스 원격 데스크톱 솔루션. [![][OSS]](https://github.com/rustdesk/rustdesk) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/) - 원격 지원과 화면 공유를 위한 도구. ![][FREE]
 * [tether](https://github.com/p1e2r/tether) - 웹 콘솔, 사용자 계정, 싱글 사인온을 갖춘 셀프 호스팅 원격 데스크톱, RustDesk 대안. [![][OSS]](https://github.com/p1e2r/tether) ![][FREE]
+* [Zampino](https://getzampino.com/en/) - iPhone으로 Mac을 제어합니다. 트랙패드, 키보드, 실시간 화면, 앱, 파일을 하나의 앱에 담았습니다. ![][FREE]
 
 ## QuickLook 플러그인
 

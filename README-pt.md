@@ -2195,6 +2195,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Sunshine](https://github.com/LizardByte/Sunshine) - Host de streaming de jogos auto-hospedado para o Moonlight. [![][OSS]](https://github.com/LizardByte/Sunshine) ![][FREE]
 * [TeamViewer](https://www.teamviewer.com/en) - Ferramenta de suporte remoto e compartilhamento de tela. ![][FREE]
 * [Windows App](https://apps.apple.com/us/app/windows-app/id1295203466?platform=mac) - Conecte-se a um PC remoto ou a apps e áreas de trabalho virtuais disponibilizados pelo seu administrador. ![][FREE]
+* [Zampino](https://getzampino.com/en/) - Controle o Mac pelo iPhone: trackpad, teclado, tela ao vivo, apps e arquivos em um só app. ![][FREE]
 
 ## Plugins do QuickLook
 
