@@ -2202,6 +2202,7 @@ Awesome Mac
 * [Flickbar](https://flickbar.github.io/) - ウィンドウのタイトルバー上のトラックパッドジェスチャーで操作するオープンソースのウィンドウ管理ツール。 [![][OSS]](https://github.com/flickbar/flickbar) ![][FREE]
 * [Hummingbird](https://finestructure.co/hummingbird) - ウィンドウ内のどこからでも、マウスクリックなしでウィンドウを簡単に移動・リサイズ。 [![][OSS] ![][FREE]](https://github.com/finestructure/Hummingbird)
 * [HyprMac](https://hyprmac.app) - Hyprlandに着想を得たキーボード操作のタイリングウィンドウマネージャー。自動dwindleレイアウトと10個のワークスペースを備える。 [![][OSS]](https://github.com/zacharytgray/HyprMac) ![][FREE] ![][NAT]
+* [Initials](https://initials.tianli.cyou/en/) - Command キーと 1 文字でアプリを開く、切り替える、隠す。 [![][OSS]](https://github.com/zengtianli/initials) ![][FREE] ![][NAT]
 * [IntelliDock](https://mightymac.app/intellidock/) - Dockを自動的に非表示に。
 * [JankyBorders](https://github.com/FelixKratz/JankyBorders) - macOS用の軽量ウィンドウボーダーシステム。 [![][OSS]](https://github.com/FelixKratz/JankyBorders) ![][FREE]
 * [KiwiDesk](https://kiwidesk.kiwicanopy.com/) - 設定ファイル不要ですぐに使え、ネイティブの設定アプリを備え、アプリ内で自動アップデートするタイリングウィンドウマネージャー。 ![][FREE]
