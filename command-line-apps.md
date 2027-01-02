@@ -195,6 +195,7 @@ A curated list of useful command line apps
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - The ultimate tool to manage your Mac. Automatize the usage of your OS X system. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
 * [mac-keepawake](https://github.com/fainir/mac-keepawake) - Keep a MacBook awake with the lid closed (automatic on AC, on demand on battery) and turn the backlight off while it is shut. [![][OSS]](https://github.com/fainir/mac-keepawake) ![][FREE]
 * [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/) - Get Things From One Computer To Another, Safely. [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [manotify](https://manotify.kartinul.me) - Send native notifications with any SF Symbol or image as the icon, and wait for button clicks or typed replies in scripts. [![][OSS]](https://github.com/kartinul/manotify) ![][FREE]
 * [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor) - Marker metadata extraction and conversion tool and library for Final Cut Pro. [![][OSS]](https://github.com/TheAcharya/MarkersExtractor) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - Simple command line interface for the Mac App Store. [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [Miller](https://miller.readthedocs.io/en/latest/) - Like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON. [![][OSS]](https://github.com/johnkerl/miller) ![][FREE]
