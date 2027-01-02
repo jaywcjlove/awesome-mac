@@ -1541,6 +1541,7 @@ Awesome Mac
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - 仿 Windows HTS 的韩股、美股只读看盘工具，支持十档盘口、四图表布局、自选股和工作区保存，实时行情需使用自己的 Kiwoom REST API 密钥。 ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 覆盖六大市场的股票、指数、加密货币和外汇看盘软件，内置 92 个指标、选股器、价格提醒和交易日志；无需账户，数据只保存在你的 Mac 上。 [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
+* [Poolser](https://poolser.app/) - 在菜单栏查看 Uniswap v3 和 v4 流动性仓位的工具，显示总价值、未领取手续费、每日手续费图表以及是否超出价格区间；无需账户，需要自备免费的 Infura API 密钥。 [![][OSS]](https://github.com/poolser-app/native) ![][FREE] [![][APP]](https://apps.apple.com/app/poolser/id6762252798?platform=mac) ![][NAT]
 * [Posnic](https://www.posnic.com/) - 面向零售商店和餐厅的离线优先开源 POS 与计费软件。 [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 原生菜单栏行情工具，支持美股、港股、A 股、加密货币、指数、ETF 和持仓盈亏。 [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
 * [Skyrocket](https://skyrocket-downloads.pages.dev/) - Mac 桌面股价小窗，查看价格和分时，到价提醒。 [![][OSS]](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases) ![][FREE]

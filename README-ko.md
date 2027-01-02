@@ -1318,6 +1318,7 @@ Awesome Mac
 
 * [HTS for Mac](https://github.com/duct-tape2/hts-for-mac) - 윈도우 HTS처럼 국내·미국 주식을 보는 조회 전용 도구. 10단계 호가, 4차트 배치, 관심종목, 작업공간 저장을 지원하며 실시간 시세는 본인 키움 REST API 키로 받음. ![][FREE]
 * [OpenWick](https://openwick.netlify.app) - 6개 시장의 주식, 지수, 암호화폐, 외환을 위한 차트 앱. 92개 지표, 스크리너, 알림, 매매 일지를 제공하며 계정이 필요 없고 데이터는 Mac에만 저장됨. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
+* [Poolser](https://poolser.app/) - Uniswap v3 및 v4 유동성 포지션을 메뉴 막대에서 확인하는 앱. 총 가치, 미수령 수수료, 일별 수수료 차트, 가격 범위 이탈 여부를 표시하며 계정이 필요 없고 무료 Infura API 키가 필요함. [![][OSS]](https://github.com/poolser-app/native) ![][FREE] [![][APP]](https://apps.apple.com/app/poolser/id6762252798?platform=mac) ![][NAT]
 * [Posnic](https://www.posnic.com/) - 소매점과 레스토랑을 위한 오프라인 우선 오픈 소스 POS 및 청구 소프트웨어. [![][OSS]](https://github.com/Posnic/POS)
 * [Pulse](https://www.pulseticker.app/) - 미국·홍콩·중국 주식, 암호화폐, 지수, ETF 및 포트폴리오 손익을 보여주는 네이티브 메뉴 막대 시세 도구. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
 * [Skyrocket](https://skyrocket-downloads.pages.dev/) - 주가, 장중 차트, 목표가 알림을 보여주는 Mac용 작은 창. [![][OSS]](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases) ![][FREE]
