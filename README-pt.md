@@ -1765,6 +1765,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Sweep](https://github.com/amlun/sweep) - Ferramenta de código aberto de limpeza e organização de espaço que reúne caches, logs e dados de ferramentas de desenvolvimento e de IA em uma lista para revisão; a varredura é somente leitura, os resultados ficam desmarcados por padrão e nada vai para a Lixeira até você confirmar. [![][OSS]](https://github.com/amlun/sweep) ![][FREE] ![][NAT]
 * [TidyLeft](https://github.com/seanay-sys/tidyleft) - Limpador de código aberto que desinstala apps com seus arquivos, encontra restos de apps já apagados, limpa caches de desenvolvimento, mostra o uso de disco e redefine ajustes corrompidos, movendo tudo para a Lixeira. [![][OSS]](https://github.com/seanay-sys/tidyleft) ![][FREE] ![][NAT]
 * [Tidymint](https://tidymint.app) - Limpador de disco de código aberto que apenas move itens para a Lixeira e verifica se seus scripts de projeto ainda referenciam uma duplicata antes de removê-la. [![][OSS]](https://github.com/HaiTrung-Workspace/tidymint) ![][FREE]
+* [Unfluff](https://unfluff.app/) - Limpador que explica em palavras simples o que é cada arquivo, mostra o que há dentro de Dados do Sistema, desinstala apps com seus resíduos e permite desfazer uma limpeza. ![][NAT]
 
 ### Ferramentas de Organização de Arquivos
 
