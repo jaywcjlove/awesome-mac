@@ -360,6 +360,7 @@ Awesome Mac
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 文章の書き換えと文法の修正ができ、Word・LaTeX・PDF ファイルも編集できるエディタ。 ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - 最小限のMarkdown風構文で小説を書くためのオープンソースプレーンテキストエディタ。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - ライターのための定番ワードプロセッサ。
+* [SealDraft](https://sealdraft.com) - 文字数や時間の目標を達成するまで全ディスプレイをロックし、オフラインの SHA-256 執筆記録を出力できる 100% オフラインのネイティブ macOS 集中エディタ（Rust + AppKit）。 ![][NAT]
 * [THORN](https://thorn.so) - パーソナルライティングとWebサイト構築に必要なすべてを。
 
 ### 電子書籍
