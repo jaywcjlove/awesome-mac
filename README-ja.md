@@ -2347,6 +2347,7 @@ Awesome Mac
 * [iStats](https://github.com/Chris911/iStats) - コマンドライン対応のシステム情報ツール。 [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
 * [Juice](https://github.com/brianmichel/Juice) - 強化されたバッテリー情報表示。 [![][OSS]](https://github.com/brianmichel/Juice) ![][FREE]
 * [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - ダークモード対応のCaffeine代替。 [![][OSS]](https://github.com/newmarcel/KeepingYouAwake)
+* [Kipless](https://shiinalabs.com/kipless/) - システム、ディスプレイ、閉じた状態のスリープをタイマーで制御するメニューバーユーティリティ。 [![][OSS]](https://github.com/ShiinaLabs/Kipless) ![][FREE] ![][NAT]
 * [Kombucha](https://github.com/askuksov/kombucha) - 設定した残量で充電を止め、バッテリー寿命を延ばすメニューバー用の充電制限ツール。 [![][OSS]](https://github.com/askuksov/kombucha) ![][FREE] ![][NAT]
 * [LD Manager](https://codonic.dev/apps/ldmanager) - すべての LaunchAgent と LaunchDaemon を表示し、ジョブが動かない理由を説明し、差分とバックアップ付きで plist を損失なく編集できるオープンソースの launchd マネージャー。 [![][OSS]](https://github.com/roeehrl/ldmanager) ![][FREE] ![][NAT]
 * [Lockpaw](https://getlockpaw.com) - AI コーディングエージェントの実行中に画面を覆って Mac をスリープさせず、エージェントの対応が必要になると画面が光って知らせるツール。 [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]

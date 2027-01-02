@@ -2375,6 +2375,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [iStats](https://github.com/Chris911/iStats) - Command-line system information tool. [![][OSS] ![][FREE]](https://github.com/Chris911/iStats)
 * [Juice](https://github.com/brianmichel/Juice) - Enhanced battery information display. [![][OSS]](https://github.com/brianmichel/Juice) ![][FREE]
 * [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - Caffeine alternative with dark mode support. [![][OSS]](https://github.com/newmarcel/KeepingYouAwake)
+* [Kipless](https://shiinalabs.com/kipless/) - Menu bar utility for timed control of system, display, and closed-lid sleep. [![][OSS]](https://github.com/ShiinaLabs/Kipless) ![][FREE] ![][NAT]
 * [Kombucha](https://github.com/askuksov/kombucha) - Menu bar battery charge limiter that stops charging at a chosen level to extend battery lifespan. [![][OSS]](https://github.com/askuksov/kombucha) ![][FREE] ![][NAT]
 * [LD Manager](https://codonic.dev/apps/ldmanager) - Open-source launchd manager that shows every LaunchAgent and LaunchDaemon, explains why a job isn't running, and edits plists losslessly with diffs and backups. [![][OSS]](https://github.com/roeehrl/ldmanager) ![][FREE] ![][NAT]
 * [Lockpaw](https://getlockpaw.com) - Covers the screen and keeps your Mac awake while AI coding agents run, and glows when one needs you. [![][OSS]](https://github.com/sorkila/lockpaw) ![][FREE]
