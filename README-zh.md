@@ -569,6 +569,7 @@ Awesome Mac
 * [MakeHuman](http://www.makehumancommunity.org) - 功能强大且免费的3D人体建模器。 ![][FREE]
 * [Monodraw](https://helftone.com/) - macOS 平台上强大的 ASCII 设计流程编辑器。 [![][APP]](https://apps.apple.com/cn/app/monodraw/id920404675?platform=mac)
 * [Nik Collection](https://nikcollection.dxo.com/) - 专业照片后期制作工具，Google 收购后免费![][FREE]
+* [OpenFigma MCP](https://github.com/mishafyi/OpenFigma-MCP) - 开源 MCP 服务器和 Figma 插件，让 AI 代理读取和编辑在 Figma 桌面应用中打开的文件。 [![][OSS]](https://github.com/mishafyi/OpenFigma-MCP) ![][FREE]
 * [openSolid](https://github.com/winterlzd/openSolid) - 参数化 CAD 原型，可从草图创建零件并生成工程图。
 * [RawTherapee](https://rawtherapee.com/) - 免费的跨平台原始图像处理程序。![][FREE] [![][OSS]](https://github.com/Beep6581/RawTherapee)
 * [Paintbrush](http://paintbrush.sourceforge.net/) - 位图图像编辑器。[![][OSS]](https://sourceforge.net/projects/paintbrush/files/) ![][FREE]
