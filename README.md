@@ -540,6 +540,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [JET Pilot](https://jet-pilot.app/) - Open-source Kubernetes desktop client for working across clusters, namespaces and cloud accounts. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - Local-first JSON workspace for formatting, editing, diffing, converting, validating, and extracting JSON from logs. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - Compare text, images, and folders.
+* [Keepers](https://github.com/anthony-rm/keepers) - Open-source app that groups near-duplicate photos in Apple Photos and lets you choose what stays before Photos moves the rest to Recently Deleted. [![][OSS]](https://github.com/anthony-rm/keepers) ![][FREE]
 * [Koala](https://koala-app.com) - GUI application for Less, Sass, Compass and CoffeeScript compilation. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - Analyze, review, and edit app translations.
 * [LINQPad](https://www.linqpad.net/) - .NET scratchpad for running code, queries, and database exploration. ![][FREE]

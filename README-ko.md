@@ -507,6 +507,7 @@ Awesome Mac
 * [JET Pilot](https://jet-pilot.app/) - 여러 클러스터, 네임스페이스, 클라우드 계정을 넘나들며 작업할 수 있는 오픈 소스 Kubernetes 데스크톱 클라이언트. [![][OSS]](https://github.com/unxsist/jet-pilot) ![][FREE]
 * [JsonStudio](https://jsonstudio.js.org/) - JSON 포맷팅, 편집, 비교, 변환, 검증, 로그 추출을 지원하는 로컬 우선 JSON 워크스페이스. [![][OSS]](https://github.com/sundegan/JsonStudio) ![][FREE]
 * [Kaleidoscope](https://www.kaleidoscopeapp.com/) - 텍스트, 이미지 및 폴더 비교.
+* [Keepers](https://github.com/anthony-rm/keepers) - Apple Photos의 비슷한 중복 사진을 그룹으로 묶고 남길 사진만 선택하면 ‘사진’ 앱이 나머지를 ‘최근 삭제된 항목’으로 옮기는 오픈소스 앱. [![][OSS]](https://github.com/anthony-rm/keepers) ![][FREE]
 * [Koala](http://koala-app.com) - Less, Sass, Compass 컴파일 도구. [![][OSS] ![][FREE]](https://github.com/oklai/koala/)
 * [LINQPad](https://www.linqpad.net/) - 코드 실행, 쿼리 작성, 데이터베이스 탐색을 위한 .NET 스크래치패드. ![][FREE]
 * [Loca Studio](https://www.cunningo.com/locastudio/index.html) - 앱 번역 분석 및 편집.
