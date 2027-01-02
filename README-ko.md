@@ -951,6 +951,7 @@ Awesome Mac
 * [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Claude Code, Codex 같은 코딩 에이전트를 프로젝트의 쓰기 시 복사 클론 위 Linux 마이크로 VM에서 실행하고, 풀 리퀘스트처럼 변경 사항을 검토하고 적용하는 오픈 소스 앱 및 CLI. [![][OSS]](https://github.com/Kernel-Hunter/mudroom) ![][FREE] ![][NAT]
 * [Murmury](https://github.com/GianlucaBave/murmury) - 화상 통화 중 내 문서를 바탕으로 질문에 답하는 플로팅 창. 화면 공유에 잡히지 않으며 음성 인식은 기기에서 처리합니다. [![][OSS]](https://github.com/GianlucaBave/murmury) ![][FREE]
 * [MyAgents](https://myagents.io/) - Tauri 2 기반의 Apache-2.0 로컬 우선 AI 어시스턴트 워크벤치. 멀티 런타임 세션 인계, 제로 토큰 조건부 예약 작업, IM 동기화 및 E2EE AgentNet 지원. [![][OSS]](https://github.com/hAcKlyc/MyAgents) ![][FREE]
+* [NEUROBOY](https://neuroboy.ai) - Apple Silicon에서 오프라인으로 실행되는 전문 AI 콘솔 및 MCP 서버로, 단일 9B 코어에서 32 MB 도메인 전문 카트리지(금융, 시스템 개발, 파라메트릭 3D CAD, 법률, 임상)를 핫스왑할 수 있습니다.
 * [Notchi](https://notch.website/?utm_source=awesome-mac&utm_medium=listing&utm_campaign=evergreen) - Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key. [![][OSS]](https://github.com/cyrus-cai/notchi) ![][FREE] ![][NAT]
 * [Octuo](https://www.tutuo.ai/en/octuo/) - AI, 도구, 전문 서비스를 아우르는 개인 비서. 연결하고 승인한 도구와 계정을 조율하며, 목표를 중심으로 진행 상황을 추적하고 결과를 모아 줌.
 * [Off Grid AI Desktop](https://getoffgridai.co/desktop) - 비공개 로컬 우선 AI 도구. 로컬 LLM 채팅, 이미지 생성, 음성 받아쓰기, 메모리 검색을 모두 기기 내에서 실행. [![][OSS]](https://github.com/off-grid-ai/off-grid-ai-desktop) ![][FREE]
