@@ -282,6 +282,7 @@ Awesome Mac
 * [Gooba](https://goobapp.com/) - 간단하고 대화형 디자인의 쓰기 앱 및 작업 관리자.
 * [Inkdrop](https://www.inkdrop.info/) - Electron 기반의 마크다운 애호가를 위한 노트북 앱.
 * [Joplin](https://joplinapp.org/) - 마크다운과 할 일 관리를 지원하는 오픈 소스 메모장. [![][OSS]](https://github.com/laurent22/joplin) ![][FREE]
+* [King Note](https://kingnote.ai/) - 사이드 노트, 암기 테이프, 강의 녹음 핀, 9가지 디자인 테마, iCloud 동기화를 지원하는 Mac·iPad·iPhone용 네이티브 PDF·손글씨 노트 앱. [![][APP]](https://apps.apple.com/app/king-note-pdf-notebook/id6838776579) ![][FREE] ![][NAT]
 * [Knopo](https://github.com/alkalim/Knopo) - 노트를 일반 Markdown 파일로 저장하는 macOS 네이티브 로컬 우선 아웃라이너. [![][OSS]](https://github.com/alkalim/Knopo) ![][FREE] ![][NAT]
 * [Knovum](https://github.com/madebyzan/knovum) - 알고 있는 것을 연결해 다음 창작으로 이어가는 로컬 우선 AI 지식 작업 공간. [![][OSS]](https://github.com/madebyzan/knovum) ![][FREE]
 * [Koru](https://www.koru.do/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-mac) - 기기 간 종단 간 암호화 동기화를 지원하는, Rust로 만든 오프라인 우선 오픈 소스 노트·문서 워크스페이스. [![][OSS]](https://github.com/koruworks/mono) ![][FREE]
