@@ -1695,7 +1695,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ### Clipboard Tools
 
-* [Better Clipppy](https://github.com/naluthi/BetterClipppy) - Open-source menu bar clipboard history with number-key selection, search, and pinning for text and images. [![][OSS]](https://github.com/naluthi/BetterClipppy) ![][FREE] ![][NAT]
+* [BetterClippy](https://github.com/naluthi/BetterClippy) - Open-source menu bar clipboard history with number-key selection, search, and pinning for text and images. [![][OSS]](https://github.com/naluthi/BetterClippy) ![][FREE] ![][NAT]
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - Lightweight native clipboard manager with bookmarks and OCR for images. [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - The cleanest Clipboard Manager on macOS, ever! ![][FREE]
 * [Clipbara](https://github.com/mobrava/Clipbara) - Free Paste-like clipboard manager with pinboards, Quick Look previews, and one-click copying. [![][OSS]](https://github.com/mobrava/Clipbara) ![][FREE] ![][NAT] [![][APP]](https://apps.apple.com/app/clipbara/id6803537696?platform=mac)

@@ -1678,7 +1678,7 @@ Awesome Mac
 
 ### クリップボードツール
 
-* [Better Clipppy](https://github.com/naluthi/BetterClipppy) - 数字キーでの選択、検索、ピン留めに対応した、テキストと画像のためのオープンソースのメニューバー常駐クリップボード履歴アプリ。 [![][OSS]](https://github.com/naluthi/BetterClipppy) ![][FREE] ![][NAT]
+* [BetterClippy](https://github.com/naluthi/BetterClippy) - 数字キーでの選択、検索、ピン留めに対応した、テキストと画像のためのオープンソースのメニューバー常駐クリップボード履歴アプリ。 [![][OSS]](https://github.com/naluthi/BetterClippy) ![][FREE] ![][NAT]
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - 画像OCRとブックマークに対応した軽量なネイティブクリップボードマネージャー。 [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - macOS史上最もクリーンなクリップボードマネージャー！ ![][FREE]
 * [Clipboard](https://getclipboard.app/) - すべてのプラットフォーム対応の使いやすいターミナルクリップボードマネージャー。 [![][OSS]](https://github.com/Slackadays/Clipboard) ![][FREE]

@@ -1392,7 +1392,7 @@ Awesome Mac
 
 ### 클립보드 도구
 
-* [Better Clipppy](https://github.com/naluthi/BetterClipppy) - 숫자 키 선택, 검색, 고정 기능을 갖춘 텍스트와 이미지용 오픈 소스 메뉴 막대 클립보드 기록 앱. [![][OSS]](https://github.com/naluthi/BetterClipppy) ![][FREE] ![][NAT]
+* [BetterClippy](https://github.com/naluthi/BetterClippy) - 숫자 키 선택, 검색, 고정 기능을 갖춘 텍스트와 이미지용 오픈 소스 메뉴 막대 클립보드 기록 앱. [![][OSS]](https://github.com/naluthi/BetterClippy) ![][FREE] ![][NAT]
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - 이미지 OCR과 북마크를 지원하는 가벼운 네이티브 클립보드 관리자입니다. [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [Clippy](https://github.com/yarasaa/Clippy) - 콘텐츠 인식 미리보기, AI 변환, 내장 스크린샷 편집기, 파일 변환기를 갖춘 스마트 클립보드 관리자. [![][OSS]](https://github.com/yarasaa/Clippy) ![][FREE]
 * [ClipHat](https://github.com/getguruhat/cliphat-macos) - 검색, 고정, ⌘⇧V 복원을 지원하는 무료 클립보드 기록 도구. 텍스트, 링크, 이미지, 파일을 로컬에 저장. [![][OSS]](https://github.com/getguruhat/cliphat-macos) ![][FREE] ![][NAT]

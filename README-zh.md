@@ -1788,7 +1788,7 @@ Awesome Mac
 
 ### 剪贴板工具
 
-* [Better Clipppy](https://github.com/naluthi/BetterClipppy) - 开源的菜单栏剪贴板历史工具，支持数字键快速选择、搜索和置顶文本与图片。 [![][OSS]](https://github.com/naluthi/BetterClipppy) ![][FREE] ![][NAT]
+* [BetterClippy](https://github.com/naluthi/BetterClippy) - 开源的菜单栏剪贴板历史工具，支持数字键快速选择、搜索和置顶文本与图片。 [![][OSS]](https://github.com/naluthi/BetterClippy) ![][FREE] ![][NAT]
 * [Buffer](https://samirpatil2000.github.io/products/buffer/) - 轻量的原生剪贴板管理工具，支持图片 OCR 和书签。 [![][OSS]](https://github.com/samirpatil2000/Buffer) ![][FREE] ![][NAT]
 * [CleanClip](https://cleanclip.cc) - 最简洁的剪贴板管理器。 ![][FREE]
 * [ClipMenu](http://www.clipmenu.com) - 一个剪贴板操作的管理器。[![][OSS]](https://github.com/naotaka/ClipMenu) ![][FREE]
