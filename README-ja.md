@@ -1798,6 +1798,7 @@ Awesome Mac
 * [Hidden](https://github.com/dwarvesf/hidden) - メニューバーアイコンの非表示を支援する超軽量macOSユーティリティ。 [![][OSS]](https://github.com/dwarvesf/hidden) ![][FREE]
 * [HideNotch](https://hidenotch.app) - メニューバーを黒く塗って MacBook のノッチを目立たなくし、画面の角を丸くすることもできます。 [![][OSS]](https://github.com/niklasravnsborg/HideNotch) ![][FREE] ![][NAT]
 * [Hmunmawi](https://github.com/priyevsingh/hmunmawi) - インディーメーカー向けの無料オープンソースのコマンドセンター。メニューバーから成果、注目すべき点、次にやることを確認できます。 [![][OSS]](https://github.com/priyevsingh/hmunmawi) ![][FREE] ![][NAT]
+* [HowMuchLeft](https://howmuchleft.app) - Claude、Codex、Gemini、Cursor、GitHub Copilot、OpenRouter のセッション・週間・月間の残り利用枠とローカルモデルサーバーの状態をメニューバーに表示するネイティブ macOS アプリ。 ![][NAT]
 * [Hue in the Menu](https://apps.apple.com/gb/app/hue-in-the-menu/id1534707384?platform=mac) - マルチルーム対応のメニューバーでのPhilips Hueライト管理。 [![][APP]](https://apps.apple.com/gb/app/hue-in-the-menu/id1534707384?platform=mac) ![][FREE]
 * [Ice](https://github.com/jordanbaird/Ice) - メニューバーアイコンを非表示・整理できる管理ツール。 [![][OSS]](https://github.com/jordanbaird/Ice) ![][FREE]
 * [ILoveNotch](https://github.com/niyamvora/ILoveNotch) - MacBook のノッチを、メディア、ファイル、カレンダー、リマインダー、メモ、タイマーのためのトレイに変えます。 [![][OSS]](https://github.com/niyamvora/ILoveNotch) ![][FREE] ![][NAT]
