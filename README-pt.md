@@ -354,6 +354,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - Reescreve textos, corrige a gramática e edita arquivos Word, LaTeX e PDF. ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - Editor de texto simples de código aberto para escrever romances, com sintaxe mínima semelhante ao Markdown. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - O processador de texto por excelência para escritores.
+* [SealDraft](https://sealdraft.com) - Editor nativo de foco 100% offline para macOS (Rust + AppKit) que bloqueia todas as telas até você atingir a meta de palavras ou tempo e exporta um registro offline SHA-256 de escrita. ![][NAT]
 * [THORN](https://thorn.so) - Tudo o que você precisa para escrever e criar sites.
 
 ### Ebooks

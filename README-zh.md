@@ -1313,6 +1313,7 @@ Awesome Mac
 * [Retrotype](https://retrotype.ink/) - 有趣且极简的写作应用，带来真实打字机的手感。 ![][FREE]
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - 改写文本、修正语法，并编辑 Word、LaTeX 和 PDF 文件。 ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - 一个开源的纯文本编辑器，专为写小说设计。它支持类似 Markdown 的最小语法来格式化文本。 [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
+* [SealDraft](https://sealdraft.com) - 100% 离线的原生 macOS 专注写作编辑器（Rust + AppKit），在达成字数或时间目标前锁定所有屏幕，并支持导出离线 SHA-256 写作记录。 ![][NAT]
 * [THORN](https://thorn.red) - 一站式个人写作与建站平台
 * [WonderPen](https://www.momothink.com/wonderpen) - 专注于写作的应用，支持 markdown，很多贴心细节，支持长文写作，可导出多种格式。[![][APP]](https://apps.apple.com/cn/app/wonderpen/id1173437104?platform=mac)
 

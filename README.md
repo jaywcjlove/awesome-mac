@@ -363,6 +363,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [Rewrite](https://samratduttaofficial.github.io/Rewrite/) - Rewrite text, fix grammar, and edit Word, LaTeX and PDF files. ![][FREE]
 * [novelWriter](https://github.com/vkbo/novelWriter) - Open-source plain text editor for writing novels with minimal markdown-like syntax. [![][OSS]](https://github.com/vkbo/novelWriter) ![][FREE]
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - The quintessential word processor for writers.
+* [SealDraft](https://sealdraft.com) - 100% offline native focus editor (Rust + AppKit) that locks every display until your word or time goal is met and optionally exports an offline SHA-256 writing record. ![][NAT]
 * [THORN](https://thorn.so) - All you need to power personal writing and website building.
 
 ### Ebooks
