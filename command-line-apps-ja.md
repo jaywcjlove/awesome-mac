@@ -194,6 +194,7 @@ Awesome Command Line Apps
 * [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) - Macを管理する究極のツール。OS Xシステムの使用を自動化。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
 * [mac-keepawake](https://github.com/fainir/mac-keepawake) - MacBook を蓋を閉じたまま起動状態に保ち（電源接続時は自動、バッテリー時は必要なときだけ）、閉じている間はバックライトを消します。 [![][OSS]](https://github.com/fainir/mac-keepawake) ![][FREE]
 * [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/) - コンピューター間で安全にファイルを転送。 [![][OSS]](https://github.com/guarinogabriel/Mac-CLI) ![][FREE]
+* [manotify](https://manotify.kartinul.me) - SF Symbolsや画像をアイコンにしたネイティブ通知を送信し、ボタンのクリックや入力された返信をスクリプトで受け取れるツール。 [![][OSS]](https://github.com/kartinul/manotify) ![][FREE]
 * [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor) - Final Cut Pro用のマーカーメタデータ抽出・変換ツールおよびライブラリ。 [![][OSS]](https://github.com/TheAcharya/MarkersExtractor) ![][FREE]
 * [mas](https://github.com/mas-cli/mas) - Mac App Store用のシンプルなコマンドラインインターフェース。 [![][OSS]](https://github.com/mas-cli/mas) ![][FREE]
 * [Miller](https://miller.readthedocs.io/en/latest/) - CSV、TSV、表形式JSONなどの名前付きインデックスデータに対するawk、sed、cut、join、sortのようなツール。 [![][OSS]](https://github.com/johnkerl/miller) ![][FREE]
