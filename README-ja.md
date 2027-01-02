@@ -2192,6 +2192,7 @@ Awesome Mac
 * [DockDoor](https://dockdoor.net) - macOS用の無料でオープンソースのウィンドウプレビュー＆Alt-Tab。 [![][OSS] ![][FREE]](https://github.com/ejbills/DockDoor)
 * [DockFixer](https://reppden.github.io/dockfixer/) - Dockが大きくなっても、小さくなっても、別のモニターに移っても、ウィンドウを常にDockのすぐ端に保ち、Dockの下に隠れないようにする。 [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - Dockのウィンドウリスト（ブラウザのタブ付き）、Flip 3D風の⌘Tabウィンドウスイッチャー、Windows風のスナップを1つにまとめたアプリ。 [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
+* [DockFlow](https://minosssh1.github.io/) - Dockアイコンをクリックしてウィンドウを最小化・復元し、ウィンドウを閉じたときにアプリを終了する設定も可能。 [![OSS][OSS] ![FREE][FREE]](https://github.com/minosssh1/DockFlow)
 * [Dockit](https://dockit-docs.pages.dev) - 任意のウィンドウを画面の端にドッキングできるアプリケーション。 [![][OSS] ![][FREE]](https://github.com/XiCheng148/Dockit)
 * [Docklane](https://github.com/mertdurukan/docklane) - すべてのデスクトップのウィンドウをライブサムネールで一覧でき、⌘Tabウィンドウスイッチャーも備えたオープンソースのメニューバーアプリ。 [![][OSS] ![][FREE]](https://github.com/mertdurukan/docklane)
 * [DockLens](https://github.com/firstfu/DockLens-app) - Dockのアイコンにポインタを置くと、そのアプリのすべてのウィンドウのライブサムネールを表示し、切り替え・閉じる・最小化ができるツール。 [![][OSS] ![][FREE]](https://github.com/firstfu/DockLens-app)

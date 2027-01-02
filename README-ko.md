@@ -1831,6 +1831,7 @@ Awesome Mac
 * [DockDart](https://www.dockdart.com) - 앱, 브라우저 탭, AI 채팅, Notion 노트, 창 미리보기 및 일상적인 Mac 유틸리티에 원클릭으로 접근하는 네이티브 Dock 사이드바. ![][FREE] ![][NAT]
 * [DockFixer](https://reppden.github.io/dockfixer/) - Dock이 커지거나 작아지거나 다른 모니터로 옮겨 가도 창을 항상 Dock 가장자리에 딱 맞춰 두고, 절대 Dock 아래로 가려지지 않게 합니다. [![][OSS] ![][FREE]](https://github.com/ReppDen/dockfixer)
 * [DockFlip](https://geezery.github.io/DockFlip/) - 브라우저 탭까지 보여 주는 Dock 창 목록, Flip 3D 스타일의 ⌘Tab 창 전환, Windows식 창 스냅을 하나로 묶은 앱. [![][OSS] ![][FREE]](https://github.com/geezery/DockFlip)
+* [DockFlow](https://minosssh1.github.io/) - Dock 아이콘을 클릭해 창을 최소화하거나 복원하며, 창을 닫을 때 앱을 종료하도록 설정할 수 있습니다. [![OSS][OSS] ![FREE][FREE]](https://github.com/minosssh1/DockFlow)
 * [Docklane](https://github.com/mertdurukan/docklane) - 모든 데스크톱의 모든 창을 실시간 썸네일로 보여 주고 ⌘Tab 창 전환기를 제공하는 오픈 소스 메뉴 막대 앱. [![][OSS] ![][FREE]](https://github.com/mertdurukan/docklane)
 * [DockLens](https://github.com/firstfu/DockLens-app) - Dock 아이콘에 포인터를 올리면 해당 앱의 모든 창의 실시간 썸네일을 보여 주며, 전환·닫기·최소화할 수 있습니다. [![][OSS] ![][FREE]](https://github.com/firstfu/DockLens-app)
 * [Encaje](https://encaje.stevenacz.com/) - 그리드에 원하는 영역을 직접 그리고 단축키를 지정하며 디스플레이 간에 창을 이동할 수 있는 오픈 소스 창 관리자. [![][OSS]](https://github.com/StevenACZ/Encaje) ![][FREE] ![][NAT]
