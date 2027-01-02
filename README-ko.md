@@ -1207,6 +1207,7 @@ Awesome Mac
 
 ## 입력기
 
+* [Aleph Keys](https://peretz.agency/products/aleph-keys) - 잘못된 키보드 레이아웃으로 입력한 단어와 오타를 스페이스 키를 누를 때 고쳐 주는 도구. 영어, 우크라이나어, 러시아어, 히브리어, 그리스어, 아랍어 지원. [![][OSS]](https://github.com/peretzagency-creator/aleph-keys) ![][FREE] ![][NAT]
 * [AllInOneIME](https://allinoneime.com) - 텍스트 입력란에서 @improve, @translate, @question 같은 AI 명령을 사용할 수 있는 입력기로, 중국어 병음 입력도 지원합니다. ![][FREE] ![][NAT]
 * [Kawa](https://github.com/utatti/kawa) - OS X용 단축키 기반 입력 소스 전환기. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - 러시아어/영어 키보드 레이아웃 전환기로, 잘못된 레이아웃으로 입력한 단어를 다시 입력하고 레이아웃을 전환합니다. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]

@@ -1313,6 +1313,7 @@ Se você tiver alguma sugestão, ideia ou descobrir um software excelente, sinta
 
 ## Métodos de Entrada
 
+* [Aleph Keys](https://peretz.agency/products/aleph-keys) - Corrige palavras digitadas no layout de teclado errado, e erros de digitação, ao pressionar espaço, em inglês, ucraniano, russo, hebraico, grego e árabe. [![][OSS]](https://github.com/peretzagency-creator/aleph-keys) ![][FREE] ![][NAT]
 * [AllInOneIME](https://allinoneime.com) - Método de entrada que adiciona comandos de IA como @improve, @translate e @question a qualquer campo de texto, com entrada pinyin integrada. ![][FREE] ![][NAT]
 * [Kawa](https://github.com/utatti/kawa) - Seletor de fonte de entrada melhor para OS X. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - Alternador de layout de teclado russo/inglês que redigita a palavra digitada no layout errado e troca o layout. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]

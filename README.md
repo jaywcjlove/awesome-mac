@@ -1453,6 +1453,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 ## Input Methods
 
+* [Aleph Keys](https://peretz.agency/products/aleph-keys) - Fixes words typed in the wrong keyboard layout, and typos, as you press space, in English, Ukrainian, Russian, Hebrew, Greek and Arabic. [![][OSS]](https://github.com/peretzagency-creator/aleph-keys) ![][FREE] ![][NAT]
 * [AllInOneIME](https://allinoneime.com) - Input method that adds AI commands such as @improve, @translate and @question to every text field, with built-in pinyin input. ![][FREE] ![][NAT]
 * [Kawa](https://github.com/utatti/kawa) - Better input source switcher for OS X. [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - Russian/English keyboard layout switcher that retypes a word typed in the wrong layout and switches the layout. [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]

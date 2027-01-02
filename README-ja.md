@@ -1440,6 +1440,7 @@ Awesome Mac
 
 ## 入力方法
 
+* [Aleph Keys](https://peretz.agency/products/aleph-keys) - 間違ったキーボード配列で入力した単語や打ち間違いを、スペースキーを押したときに直すツール。英語、ウクライナ語、ロシア語、ヘブライ語、ギリシャ語、アラビア語に対応。 [![][OSS]](https://github.com/peretzagency-creator/aleph-keys) ![][FREE] ![][NAT]
 * [AllInOneIME](https://allinoneime.com) - テキスト入力欄で @improve、@translate、@question などの AI コマンドを使える入力メソッドで、中国語のピンイン入力にも対応しています。 ![][FREE] ![][NAT]
 * [Kawa](https://github.com/utatti/kawa) - OS X用のより良い入力ソース切り替え。 [![][OSS]](https://github.com/utatti/kawa) ![][FREE]
 * [FastRevers](https://fastrevers.com) - ロシア語と英語のキーボード配列切り替えツール。間違った配列で入力した単語を打ち直し、配列を切り替えます。 [![][OSS]](https://github.com/U-Said/FastRevers) ![][FREE]

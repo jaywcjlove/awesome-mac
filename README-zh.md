@@ -1434,6 +1434,7 @@ Awesome Mac
 
 ## 输入法
 
+* [Aleph Keys](https://peretz.agency/products/aleph-keys) - 按下空格时自动纠正在错误键盘布局下键入的单词和拼写错误，支持英语、乌克兰语、俄语、希伯来语、希腊语和阿拉伯语。 [![][OSS]](https://github.com/peretzagency-creator/aleph-keys) ![][FREE] ![][NAT]
 * [AllInOneIME](https://allinoneime.com) - 在任意输入框中使用 @improve、@translate、@question 等 AI 命令的输入法，内置拼音输入。 ![][FREE] ![][NAT]
 * [imewlconverter](https://github.com/studyzy/imewlconverter) 深蓝词库转换,一款开源免费的输入法词库转换程序 [![][OSS]](https://github.com/studyzy/imewlconverter) ![][FREE]
 * [fcitx5-macos](https://github.com/fcitx-contrib/fcitx5-macos) - 小企鹅输入法 macOS版本 [![][OSS]](https://github.com/fcitx-contrib/fcitx5-macos) ![][FREE]
