@@ -1521,7 +1521,7 @@ Awesome Mac
 * [Hop Browser](https://hop.800liangshan.com/) - ローカルMCPサーバーを内蔵したネイティブWebKitブラウザ。AIエージェントが専用のAIスペースで作業する様子を見守れる。 [![][OSS]](https://github.com/ldd502966120-ux/hop-browser-open) ![][FREE]
 * [Lilo](https://getlilo.app/) - Arcスタイルのスペース、Chrome拡張機能、サイドバーのターミナルタブ、AIエージェント向けの内蔵MCPサーバーを備えたネイティブWebKitブラウザ。 [![][OSS]](https://github.com/Alexays/Lilo) ![][FREE]
 * [Lun](https://lunbrowser.com/) - サイドバーのタブ、スペース、スプリットビュー、Chrome拡張機能、Arcからの読み込みを備えた、小さく静かなWebKitブラウザ。 [![][OSS]](https://github.com/petterblaasmo/lun) ![][FREE]
-* [Meridian](https://undermove.github.io/meridian-browser/) - Chromiumベースのオープンソース Arc スタイルブラウザ。スペース、ピン留めタブ、コマンドバー、Arc と Chrome からのワンクリックインポート、AIエージェント向けの内蔵MCPサーバーを備える。 [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
+* [Meridian](https://meridianbrowser.app/) - Chromiumベースのオープンソース Arc スタイルブラウザ。スペース、ピン留めタブ、コマンドバー、Arc と Chrome からのワンクリックインポート、AIエージェント向けの内蔵MCPサーバーを備える。 [![][OSS]](https://github.com/Undermove/meridian-browser) ![][FREE]
 * [Microsoft Edge](https://www.microsoft.com/edge) - Chromiumベースだが、Microsoftが構築したMicrosoft Edge ![][FREE]
 * [Min](https://minbrowser.org/) - プライバシーを保護する高速でミニマルなブラウザ。 [![][OSS]](https://github.com/minbrowser/min) ![][FREE]
 * [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - 独立したローカルプロファイルで複数のアカウントに同時にログインし、Web アプリをテストできる Chromium ベースのブラウザ。 [![][OSS] ![][FREE]](https://github.com/yushui2022/Moltskin-Browser)
