@@ -1126,6 +1126,7 @@ Awesome Mac
 * [Memozia](https://github.com/oceanix-pr/Memozia) - 기기 내 전사, 화자 표시, 요약, 편집 가능한 할 일을 지원하는 오픈 소스 회의 녹음 도구. [![][OSS]](https://github.com/oceanix-pr/Memozia) ![][FREE]
 * [mm2t](https://mm2t.yuzen.dev/en/) - 데이터를 로컬에 저장하고 기기에서 화자를 식별하며 선택한 서비스로 전사와 요약을 생성하는 회의 녹음 도구. [![][OSS]](https://github.com/yuzen9622/mm2t) ![][FREE]
 * [Movie Catcher](https://evilcult.github.io/moviecatcher/) - 영화와 영상 콘텐츠를 검색하고 스트리밍하거나 오프라인 다운로드하는 도구. [![][OSS]](https://github.com/EvilCult/moviecatcher) ![][FREE]
+* [Movie Duo](https://github.com/khondamir-rasulov/movie-duo) - Mac의 소리를 두 헤드폰으로 동시에 재생하고 음량을 한 번에 조절하는 오픈 소스 메뉴 막대 앱. 노이즈 캔슬링을 켠 채로 서로 대화할 수 있습니다. [![][OSS]](https://github.com/khondamir-rasulov/movie-duo) ![][FREE] ![][NAT]
 * [mpv](https://www.mpv.io/) - 무료 오픈 소스 멀티미디어 플레이어. [![][OSS]](https://github.com/mpv-player/mpv) ![][FREE]
 * [Mooziac](https://mooziac.pages.dev) - YouTube Music 및 로컬 오디오를 지원하는 가벼운 네이티브 macOS 메뉴 막대 플레이어. [![][OSS]](https://github.com/shirkeharsh/mooziac) ![][FREE]
 * [MySpotify](https://margbug01.github.io/MySpotify/en.html) - Go(MyGo)로 제작된 가벼운 비공식 네이티브 Spotify 데스크톱 클라이언트. 플로팅 데스크톱 가사, 동기화 가사 보완, 뮤직비디오, 비디오 팟캐스트, 노치 플레이어를 지원합니다. [![][OSS]](https://github.com/margbug01/MySpotify) ![][FREE] ![][NAT]
