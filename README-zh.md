@@ -290,6 +290,7 @@ Awesome Mac
 * [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) - 开源工具，清理 Xcode 留下的 DerivedData、缓存、归档以及旧的模拟器和运行时，释放磁盘空间。 [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
 * [Clew](https://github.com/RutaTang/Clew) - 开源的集成理解环境（IUE），用于阅读、探索和理解 AI 生成及人工编写的代码。 [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 * [CodeKit](https://codekitapp.com/) - 自动编译 Less、Sass、Stylus、CoffeeScript、Jade & Haml等文件。
+* [Codex Sidebar Kit](https://forrestsweet.github.io/codex-sidebar-kit/) - 这款开源起步模板可为 Codex Desktop 添加可配置的侧栏应用，并支持将任务交接至原生 Codex 输入区，项目公开披露了 OpenAI Codex 的协助。 [![][OSS]](https://github.com/forrestsweet/codex-sidebar-kit) ![][FREE]
 * [Cacher](https://www.cacher.io/) - 基于云的团队代码片段管理器，具有Gist同步，VSCode/Atom/Sublime软件包和Mac/Windows/Linux/Web客户端。
 * [Swifka](https://github.com/Ender-Wang/Swifka) - 只读 Kafka 监控工具，可安全查看主题、消息和消费状态。 [![][OSS]](https://github.com/Ender-Wang/Swifka) ![][FREE]
 * [Configs](https://github.com/iHongRen/configEditor) - 配置文件管理器，用于快速查看、编辑和管理配置文件。 [![][OSS]](https://github.com/iHongRen/configEditor) ![][FREE]
