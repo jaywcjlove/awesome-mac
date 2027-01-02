@@ -1160,6 +1160,7 @@ Awesome Mac
 ### 音频录制与编辑
 
 * [akou](https://geiserx.github.io/akou/) - 开源的通话与会议录音工具，在设备上完成转写并标注说话人，可让 Claude Code 或 Codex 通过 MCP 对通话提问。 [![][OSS]](https://github.com/GeiserX/akou) ![][FREE]
+* [AudioRefine](https://getaudiorefine.com/) - 在设备上去除录音和视频中的背景噪音，支持处理前后对比试听和批量导出。 [![][APP]](https://apps.apple.com/app/audiorefine-ai-noise-remover/id6831219211?platform=mac) ![][NAT]
 * [CamiTune](https://github.com/Shuail135/CamiTune) - 适用于 macOS 13 及以上版本的系统级音频均衡器，支持参数均衡、按应用独立音频控制、AutoEQ、AU/VST3 插件及高级 DSP 处理。[![][OSS]](https://github.com/Shuail135/CamiTune) ![][FREE]
 * [CapSoftware](https://github.com/CapSoftware/Cap) - 开源的 Loom 替代品。美观、可分享的屏幕录制工具。 [![][OSS]](https://github.com/CapSoftware/Cap) ![][FREE]
 * [Carbon](https://carbon.alexandrejoly.me) - 无需机器人或云端，在设备上转写会议并将每场会议保存为 Markdown 文件的菜单栏应用。 [![][OSS]](https://github.com/AlexDemzz/carbon) ![][FREE]
