@@ -1841,6 +1841,7 @@ Awesome Mac
 * [LumaRing](https://github.com/potatoQi/LumaRing) - 원형 메뉴로 앱, 창, 브라우저 탭을 전환하는 도구. [![][OSS]](https://github.com/potatoQi/LumaRing) ![][FREE]
 * [MakeItHome](https://github.com/Geckos-Ink/MakeItHome) - 화면 가장자리를 포인터 기반 빠른 작업 공간으로 확장하는 도구. [![][APP]](https://apps.apple.com/it/app/makeithome-screen-extender/id6444596296?l=en-GB&platform=mac)
 * [mFix](https://github.com/Zingzy/mFix) - 키보드와 드래그 창 스냅, 스냅 레이아웃, 실시간 미리보기가 있는 Cmd+Tab 창 전환기, Dock 창 미리보기를 갖춘 오픈 소스 창 관리자. [![][OSS]](https://github.com/Zingzy/mFix) ![][FREE]
+* [MiniDock](https://github.com/okxiaochen/MiniDock) - 실행 중인 앱을 펼칠 수 있는 폴더에 모으고 오랫동안 사용하지 않은 앱을 표시해 주는 오픈 소스 Dock 대체 앱. [![][OSS]](https://github.com/okxiaochen/MiniDock) ![][FREE] ![][NAT]
 * [Moom](http://manytricks.com/moom/) - 창 이동, 크기 조절, 배치 저장을 쉽게 해주는 도구.
 * [NimbleTab](https://github.com/zzzziqi/nimbletab) - 실시간 미리보기를 제공하는 오픈 소스 창 전환기로, 코딩 에이전트가 사용할 수 있는 명령줄도 지원합니다. [![][OSS]](https://github.com/zzzziqi/nimbletab) ![][FREE] ![][NAT]
 * [Nudge](https://nudge.run) - 키보드 단축키와 드래그 제스처로 창을 관리하는 도구. [![][OSS]](https://github.com/mikusnuz/nudge) ![][FREE]
