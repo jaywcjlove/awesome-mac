@@ -1908,6 +1908,7 @@ Awesome Mac
 * [HiddenBar](https://github.com/dwarvesf/hidden) - 一个超轻MacOS实用工具，帮助隐藏菜单栏图标。。 ![][FREE] [![][OSS]](https://github.com/dwarvesf/hidden) [![][APP]](https://apps.apple.com/cn/app/hidden-bar/id1452453066?platform=mac)
 * [HideNotch](https://hidenotch.app) - 将菜单栏涂成黑色，让 MacBook 的刘海与之融为一体，还可以为屏幕加上圆角。 [![][OSS]](https://github.com/niklasravnsborg/HideNotch) ![][FREE] ![][NAT]
 * [Hmunmawi](https://github.com/priyevsingh/hmunmawi) - 面向独立创作者的免费开源命令中心，可在菜单栏查看已取得的成果、需要关注的事项以及下一步行动。 [![][OSS]](https://github.com/priyevsingh/hmunmawi) ![][FREE] ![][NAT]
+* [HowMuchLeft](https://howmuchleft.app) - 原生 macOS 菜单栏应用，实时追踪 Claude、Codex、Gemini、Cursor、GitHub Copilot 和 OpenRouter 的剩余会话、每周及每月额度，并显示本地模型服务状态。 ![][NAT]
 * [Laylakqor](https://github.com/Abbos29/laylakqor) - 让雪落在窗口上并可跟随真实天气，屏幕底部的积雪可作为专注计时器，还有鼠标划过会叮当作响的新年彩灯和雪人。 [![][OSS]](https://github.com/Abbos29/laylakqor) ![][FREE] ![][NAT]
 * [Sharptooth](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac) - 用快捷键和自动化管理蓝牙设备的菜单栏工具。 [![][FREE]](https://apps.apple.com/app/sharptooth-bluetooth-hotkeys/id6748440814?platform=mac)
 * [Storbit](https://wangchujiang.com/storbit/) - 在菜单栏显示磁盘已用和剩余空间，并在空间不足时提醒。 ![][FREE] [![][APP]](https://apps.apple.com/app/id6850116642?platform=mac)
